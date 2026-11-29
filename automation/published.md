@@ -304,3 +304,5 @@
 - 2026-11-29-facts-ramayan-02-hanuman-naam | youtube: https://youtube.com/shorts/8k-EaI85D-4 (public at 2026-11-29T11:30:00.000Z) | facts ramayan/illustrated, 32 s, made 29 Nov 12:14 IST | social: fb: https://www.facebook.com/reel/2614713735672516 (scheduled 2026-11-29T11:30:00.000Z) | ig: pending 2026-11-29T11:30:00.000Z
 - 2026-11-30-morning-somvar-mahadev | claim: 2026-11-30 morning by run 46228178221.1 at 2026-11-29T07:10:13.541Z
 - 2026-11-30-morning-somvar-mahadev | youtube: https://youtube.com/shorts/3febRNRuzuo (public at 2026-11-30T00:30:00.000Z) | status variant, made 29 Nov 12:40 IST | social: fb: https://www.facebook.com/reel/40385135221100771 (scheduled 2026-11-30T00:30:00.000Z) | ig: pending 2026-11-30T00:30:00.000Z
+- 2026-11-29-evening-sankat-mochan-varanasi-emotional | instagram: https://www.instagram.com/reel/DgU8O7iqYhN/
+- 2026-11-29-facts-ramayan-02-hanuman-naam | instagram: https://www.instagram.com/reel/DgU8VHshS6l/
