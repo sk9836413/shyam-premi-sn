@@ -13,12 +13,34 @@
    "reply": "जय श्री श्याम 🙏 बाबा श्याम आपके घर में सुख-शांति बनाए रखें।",
    "source": "template",
    "replyId": "18351465778252751"
+  },
+  "ig:18006130382808153": {
+   "at": "2026-11-29T14:16:55.948Z",
+   "action": "replied",
+   "reply": "Bajrangbali ki kripa aap aur aapke parivar par sada bani rahe. Jai Bajrangbali 🙏",
+   "source": "template",
+   "replyId": "18031540334698869"
+  },
+  "ig:17946599601387152": {
+   "at": "2026-11-29T14:17:09.775Z",
+   "action": "replied",
+   "reply": "Bajrangbali ki kripa se aapka har din mangalmay ho. Jai Shree Hanuman 🙏",
+   "source": "template",
+   "replyId": "18185743807445404"
   }
  },
  "recent": [
   {
    "text": "जय श्री श्याम 🙏 बाबा श्याम आपके घर में सुख-शांति बनाए रखें।",
    "at": "2026-11-28T03:43:55.970Z"
+  },
+  {
+   "text": "Bajrangbali ki kripa aap aur aapke parivar par sada bani rahe. Jai Bajrangbali 🙏",
+   "at": "2026-11-29T14:16:55.948Z"
+  },
+  {
+   "text": "Bajrangbali ki kripa se aapka har din mangalmay ho. Jai Shree Hanuman 🙏",
+   "at": "2026-11-29T14:17:09.775Z"
   }
  ],
  "flags": [],
@@ -27,7 +49,12 @@
    "yt": 0,
    "fb": 0,
    "ig": 1
+  },
+  "2026-11-29": {
+   "yt": 0,
+   "fb": 0,
+   "ig": 2
   }
  },
- "lastRun": "2026-11-28T03:43:55.970Z"
+ "lastRun": "2026-11-29T14:17:09.775Z"
 }
