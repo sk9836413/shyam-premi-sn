@@ -1,0 +1,88 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "illustrated",
+  "release": "2026-11-29",
+  "publish_at": "17:00",
+  "topic": "ramayan-02-hanuman-naam",
+  "slug": "2026-11-29-facts-ramayan-02-hanuman-naam",
+  "title": "Hanuman naam kaise pada",
+  "kicker": "Ramayan Tathya 2/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Bajrangbali",
+  "style": "warm hand-drawn illustration, clean outlines, soft sunset light, expressive faces, traditional Indian devotional art, no text, no letters, no writing",
+  "hook": "Hanuman ji ka naam kyon pada?",
+  "cover": "हनुमान नाम कैसे पड़ा",
+  "cover_lines": ["हनुमान जी का", "नाम हनुमान", "क्यों पड़ा?"],
+  "source": "Valmiki Ramayan, Kishkindha Kand, Sarga 66",
+  "deity": "Hanuman ji",
+  "summary": "Ramayan Tathya 2/60: Jambavan ji ne bachpan yaad dilaya, Indra ke vajra se hanu par chot, Hanuman naam (Valmiki Ramayan, Kishkindha Kand, Sarga 66)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up portrait of Hanuman ji in his traditional vanara form, orange-vermilion face, clean-shaven vanara face, no beard, golden mukut, gada on his shoulder, calm powerful eyes, soft golden light, no text",
+      "tts": "क्या आप जानते हैं? हनुमान जी का नाम हनुमान क्यों पड़ा?",
+      "sub": "Kya aap jaante hain? Hanuman ji ka naam Hanuman kyon pada?",
+      "motion": "in",
+      "animate": "the golden light glows softly and a gentle breeze stirs the sash around his shoulders"
+    },
+    {
+      "beat": "fact",
+      "prompt": "the wise elderly bear king Jambavan with white-grey fur and folded hands speaking gently to Hanuman ji, who sits listening on a seashore at dusk, clean-shaven vanara face, no beard, orange-vermilion body, golden mukut, a group of vanaras behind them, no text",
+      "tts": "जाम्बवान जी ने हनुमान जी को उनका बचपन याद दिलाया।",
+      "sub": "Jambavan ji ne Hanuman ji ko unka bachpan yaad dilaya.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "a small child Hanuman, orange-vermilion young vanara, clean-shaven vanara face, no beard, falling gently through the sky towards a tall mountain peak, a bright thunderbolt of Indra flashing in the clouds above, golden light, no gore, no text",
+      "tts": "इंद्र के वज्र से वे पर्वत की चोटी पर गिरे, और उनकी हनु, यानी ठोड़ी, पर चोट लगी।",
+      "sub": "Indra ke vajra se woh parvat ki choti par gire, aur unki hanu, yaani thodi, par chot lagi.",
+      "motion": "in",
+      "animate": "the clouds drift and the thunderbolt glows softly while the young Hanuman floats slowly down"
+    },
+    {
+      "beat": "fact",
+      "prompt": "young Hanuman ji resting on a mountain peak at sunrise, orange-vermilion vanara, clean-shaven vanara face, no beard, a soft divine glow around him and petals floating in the air, gods watching kindly from the clouds, no text",
+      "tts": "तभी से वे हनुमान नाम से जाने गए।",
+      "sub": "Tabhi se woh Hanuman naam se jaane gaye.",
+      "motion": "out"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Kishkindha Kand, Sarga 66",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand in a quiet forest hermitage, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के किष्किंधा कांड में है।",
+      "sub": "Valmiki Ramayan, Kishkindha Kand, Sarga 66",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "Hanuman ji seated in peaceful devotion with folded hands before a small glowing diya at golden hour, orange-vermilion vanara, clean-shaven vanara face, no beard, hopeful mood, no text",
+      "tts": "बचपन की चोट भी हनुमान जी की पहचान बन गई; कठिनाई भी आशीर्वाद बन सकती है।",
+      "sub": "Bachpan ki chot bhi Hanuman ji ki pehchaan ban gayi; kathinai bhi aashirvaad ban sakti hai.",
+      "motion": "in",
+      "animate": "the diya flame flickers gently and soft golden light glows around him"
+    },
+    {
+      "endcard": true,
+      "tts": "जय बजरंगबली! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Bajrangbali! Aise hi rochak tathya ke liye Like, Share aur Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Jambavan reminds Hanuman of his childhood: Indra's vajra struck, Hanuman fell on a mountain peak and his hanu (jaw) was hurt, and from then he is called Hanuman.",
+      "source": "Valmiki Ramayan, Kishkindha Kand, Sarga 66",
+      "sources": ["https://heritage.iitk.ac.in/VRAM/4.66.24", "https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 2/60: Hanuman naam kaise pada? | रामायण तथ्य 2: हनुमान नाम #Shorts",
+  "youtube_description": "Ramayan Tathya 2/60: Jambavan ji ne Hanuman ji ko bachpan yaad dilaya, aur Hanuman naam ki kahani batayi.\nIndra ke vajra se hanu par chot lagi, tabhi se Hanuman naam.\nहनुमान जी का नाम हनुमान क्यों पड़ा: जाम्बवान जी का बताया प्रसंग।\nSource: Valmiki Ramayan, Kishkindha Kand, Sarga 66\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Bajrangbali 🙏\n#ramayan #facts #hanuman #jaibajrangbali",
+  "youtube_tags": "Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, वाल्मीकि रामायण, Hanuman naam, हनुमान नाम, Hanuman ji, हनुमान जी, Jambavan, जाम्बवान, Ramayan Tathya",
+  "instagram_caption": "Hanuman ji ka naam Hanuman kyon pada? Jambavan ji ne bachpan ka prasang yaad dilaya (Valmiki Ramayan, Kishkindha Kand). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiBajrangbali #Hanuman #RamayanFacts",
+  "facebook_caption": "जय बजरंगबली 🙏 क्या आपने हनुमान नाम की यह कथा पहले सुनी थी?\nजाम्बवान जी ने हनुमान जी को उनका बचपन याद दिलाया।\nValmiki Ramayan, Kishkindha Kand ka prasang.\n#HanumanJi #JaiHanuman #Bhakti"
+}
