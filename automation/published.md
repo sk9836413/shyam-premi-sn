@@ -296,3 +296,5 @@
 - 2026-11-29-owner-pandal-se-darshan-tak | youtube: https://youtube.com/shorts/NyN2w4MOA0w (public at 2026-11-29T01:45:00.000Z) | owner-footage Short (clip 04, real footage), made 28 Nov 18:47 IST | social: fb: https://www.facebook.com/reel/2416667845838299 (scheduled 2026-11-29T02:00:00.000Z) | ig: pending 2026-11-29T01:45:00.000Z
 - 2026-11-28-evening-ambaji-mata-banaskantha-darshan | instagram: https://www.instagram.com/reel/DgSXZkXBBAo/
 - 2026-11-29-facts-ramayan-02-hanuman-naam | skipped: pronunciation gate (names not heard right: scene 7 श्याम->शाम) 28 Nov 19:23 IST
+- 2026-11-29-morning-ravivar-surya-dev | instagram: https://www.instagram.com/reel/DgT5JfJBv0c/
+- 2026-11-29-owner-pandal-se-darshan-tak | instagram: https://www.instagram.com/reel/DgT5NpZx66n/
