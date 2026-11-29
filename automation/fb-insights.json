@@ -1,20 +1,20 @@
 {
  "_about": "Facebook Page SHYAM PREMI SKA: daily Page views and plays per Reel (scripts/fb-daily.mjs insights). days: Meta day (Pacific) -> metric values. reels: post id -> lifetime numbers. challenge.line = 30-day progress toward 1,000,000 views.",
- "updated": "2026-11-29T04:43:50.170Z",
+ "updated": "2026-11-29T05:13:25.268Z",
  "challenge": {
   "metric": "page_media_view",
   "start": "2026-11-11",
   "end": "2026-12-10",
   "goal": 1000000,
-  "total": 499,
+  "total": 501,
   "percent": 0.05,
   "day": 19,
   "daysLeft": 12,
   "needPerDay": 83292,
-  "line": "FB views (page_media_view) 2026-11-11..2026-12-10: 499 / 1,000,000 (0.05%), day 19/30, need 83,292/day for the remaining 12 day(s)"
+  "line": "FB views (page_media_view) 2026-11-11..2026-12-10: 501 / 1,000,000 (0.05%), day 19/30, need 83,292/day for the remaining 12 day(s)"
  },
  "last7": {
-  "reels": 39,
+  "reels": 40,
   "plays": 223
  },
  "metrics": {
@@ -43,7 +43,7 @@
    "page_video_views": 0,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 0,
-   "page_follows": 1014
+   "page_follows": 1013
   },
   "2026-10-29": {
    "page_media_view": 0,
@@ -51,7 +51,7 @@
    "page_video_views": 0,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 0,
-   "page_follows": 1014
+   "page_follows": 1013
   },
   "2026-10-30": {
    "page_media_view": 0,
@@ -59,7 +59,7 @@
    "page_video_views": 0,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 0,
-   "page_follows": 1014
+   "page_follows": 1013
   },
   "2026-10-31": {
    "page_media_view": 0,
@@ -67,7 +67,7 @@
    "page_video_views": 0,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 0,
-   "page_follows": 1014
+   "page_follows": 1013
   },
   "2026-11-01": {
    "page_media_view": 1,
@@ -75,7 +75,7 @@
    "page_video_views": 0,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 0,
-   "page_follows": 1014
+   "page_follows": 1013
   },
   "2026-11-02": {
    "page_media_view": 1,
@@ -83,7 +83,7 @@
    "page_video_views": 1,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 0,
-   "page_follows": 1013
+   "page_follows": 1012
   },
   "2026-11-03": {
    "page_media_view": 0,
@@ -91,7 +91,7 @@
    "page_video_views": 0,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 0,
-   "page_follows": 1013
+   "page_follows": 1012
   },
   "2026-11-04": {
    "page_media_view": 0,
@@ -99,7 +99,7 @@
    "page_video_views": 0,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 0,
-   "page_follows": 1013
+   "page_follows": 1012
   },
   "2026-11-05": {
    "page_media_view": 6,
@@ -107,7 +107,7 @@
    "page_video_views": 3,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 1,
-   "page_follows": 1014
+   "page_follows": 1013
   },
   "2026-11-06": {
    "page_media_view": 4,
@@ -115,7 +115,7 @@
    "page_video_views": 2,
    "page_post_engagements": 3,
    "page_daily_follows_unique": 0,
-   "page_follows": 1013
+   "page_follows": 1012
   },
   "2026-11-07": {
    "page_media_view": 6,
@@ -123,7 +123,7 @@
    "page_video_views": 1,
    "page_post_engagements": 1,
    "page_daily_follows_unique": 0,
-   "page_follows": 1013
+   "page_follows": 1012
   },
   "2026-11-08": {
    "page_media_view": 0,
@@ -131,7 +131,7 @@
    "page_video_views": 0,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 0,
-   "page_follows": 1013
+   "page_follows": 1012
   },
   "2026-11-09": {
    "page_media_view": 9,
@@ -139,7 +139,7 @@
    "page_video_views": 0,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 0,
-   "page_follows": 1013
+   "page_follows": 1012
   },
   "2026-11-10": {
    "page_media_view": 0,
@@ -147,7 +147,7 @@
    "page_video_views": 0,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 1,
-   "page_follows": 1014
+   "page_follows": 1013
   },
   "2026-11-11": {
    "page_media_view": 47,
@@ -155,7 +155,7 @@
    "page_video_views": 2,
    "page_post_engagements": 91,
    "page_daily_follows_unique": 0,
-   "page_follows": 1014
+   "page_follows": 1013
   },
   "2026-11-12": {
    "page_media_view": 50,
@@ -163,7 +163,7 @@
    "page_video_views": 4,
    "page_post_engagements": 2,
    "page_daily_follows_unique": 0,
-   "page_follows": 1014
+   "page_follows": 1013
   },
   "2026-11-13": {
    "page_media_view": 48,
@@ -171,7 +171,7 @@
    "page_video_views": 3,
    "page_post_engagements": 2,
    "page_daily_follows_unique": 3,
-   "page_follows": 1016
+   "page_follows": 1015
   },
   "2026-11-14": {
    "page_media_view": 0,
@@ -179,7 +179,7 @@
    "page_video_views": 0,
    "page_post_engagements": 1,
    "page_daily_follows_unique": 3,
-   "page_follows": 1018
+   "page_follows": 1017
   },
   "2026-11-15": {
    "page_media_view": 7,
@@ -187,7 +187,7 @@
    "page_video_views": 1,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 0,
-   "page_follows": 1017
+   "page_follows": 1016
   },
   "2026-11-16": {
    "page_media_view": 23,
@@ -195,7 +195,7 @@
    "page_video_views": 5,
    "page_post_engagements": 4,
    "page_daily_follows_unique": 1,
-   "page_follows": 1017
+   "page_follows": 1016
   },
   "2026-11-17": {
    "page_media_view": 24,
@@ -203,7 +203,7 @@
    "page_video_views": 2,
    "page_post_engagements": 2,
    "page_daily_follows_unique": 0,
-   "page_follows": 1015
+   "page_follows": 1014
   },
   "2026-11-18": {
    "page_media_view": 4,
@@ -211,7 +211,7 @@
    "page_video_views": 0,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 0,
-   "page_follows": 1015
+   "page_follows": 1014
   },
   "2026-11-19": {
    "page_media_view": 11,
@@ -219,7 +219,7 @@
    "page_video_views": 1,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 0,
-   "page_follows": 1015
+   "page_follows": 1014
   },
   "2026-11-20": {
    "page_media_view": 9,
@@ -227,7 +227,7 @@
    "page_video_views": 2,
    "page_post_engagements": 1,
    "page_daily_follows_unique": 0,
-   "page_follows": 1014
+   "page_follows": 1013
   },
   "2026-11-21": {
    "page_media_view": 11,
@@ -235,7 +235,7 @@
    "page_video_views": 1,
    "page_post_engagements": 2,
    "page_daily_follows_unique": 1,
-   "page_follows": 1015
+   "page_follows": 1014
   },
   "2026-11-22": {
    "page_media_view": 2,
@@ -243,7 +243,7 @@
    "page_video_views": 0,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 0,
-   "page_follows": 1015
+   "page_follows": 1014
   },
   "2026-11-23": {
    "page_media_view": 11,
@@ -251,7 +251,7 @@
    "page_video_views": 2,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 0,
-   "page_follows": 1015
+   "page_follows": 1014
   },
   "2026-11-24": {
    "page_media_view": 190,
@@ -259,7 +259,7 @@
    "page_video_views": 17,
    "page_post_engagements": 5,
    "page_daily_follows_unique": 0,
-   "page_follows": 1015
+   "page_follows": 1014
   },
   "2026-11-25": {
    "page_media_view": 32,
@@ -267,7 +267,7 @@
    "page_video_views": 3,
    "page_post_engagements": 2,
    "page_daily_follows_unique": 0,
-   "page_follows": 1015
+   "page_follows": 1014
   },
   "2026-11-26": {
    "page_media_view": 14,
@@ -275,7 +275,7 @@
    "page_video_views": 2,
    "page_post_engagements": 2,
    "page_daily_follows_unique": 0,
-   "page_follows": 1015
+   "page_follows": 1014
   },
   "2026-11-27": {
    "page_media_view": 8,
@@ -283,14 +283,14 @@
    "page_video_views": 6,
    "page_post_engagements": 5,
    "page_daily_follows_unique": 0,
-   "page_follows": 1015
+   "page_follows": 1014
   },
   "2026-11-28": {
-   "page_media_view": 8,
-   "page_total_media_view_unique": 3,
+   "page_media_view": 10,
+   "page_total_media_view_unique": 4,
    "page_video_views": 3,
    "page_post_engagements": 2,
-   "page_daily_follows_unique": 0,
+   "page_daily_follows_unique": 1,
    "page_follows": 1015
   },
   "2026-11-29": {
@@ -299,17 +299,25 @@
    "page_video_views": 0,
    "page_post_engagements": 0,
    "page_daily_follows_unique": 0,
-   "page_follows": 1015
+   "page_follows": 1014
   }
  },
  "reels": {
+  "1143181838706946": {
+   "type": "video",
+   "created": "2026-11-29T04:44:13+0000",
+   "slug": null,
+   "seconds": 18,
+   "views": 0,
+   "checked": "2026-11-29T05:13:25.268Z"
+  },
   "2416667845838299": {
    "type": "reel",
    "created": "2026-11-28T13:17:24+0000",
    "slug": "2026-11-29-owner-pandal-se-darshan-tak",
    "seconds": 30,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -324,7 +332,7 @@
    "slug": "2026-11-29-morning-ravivar-surya-dev",
    "seconds": 18,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -339,7 +347,7 @@
    "slug": "2026-11-28-evening-ambaji-mata-banaskantha-darshan",
    "seconds": 21,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -354,7 +362,7 @@
    "slug": null,
    "seconds": 17,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z"
+   "checked": "2026-11-29T05:13:25.268Z"
   },
   "2258972304650085": {
    "type": "reel",
@@ -362,7 +370,7 @@
    "slug": "2026-11-28-owner-pandal-darshan",
    "seconds": 16,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 1,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 0,
@@ -377,7 +385,7 @@
    "slug": "2026-11-28-kailash-parvati-tapasya",
    "seconds": 74,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 1,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 0,
@@ -392,7 +400,7 @@
    "slug": "2026-11-28-morning-shanivar-shani-dev",
    "seconds": 17,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -407,7 +415,7 @@
    "slug": "2026-11-27-evening-mahakaleshwar-ujjain-emotional",
    "seconds": 33,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 1,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 0,
@@ -422,7 +430,7 @@
    "slug": null,
    "seconds": 18,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z"
+   "checked": "2026-11-29T05:13:25.268Z"
   },
   "2946291799079029": {
    "type": "reel",
@@ -430,7 +438,7 @@
    "slug": "2026-11-27-morning-trinetra-ganesh-ranthambore",
    "seconds": 30,
    "views": 2,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 2,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 1,
@@ -445,7 +453,7 @@
    "slug": "2026-11-27-owner-jyot-aur-darshan",
    "seconds": 14,
    "views": 2,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 2,
    "blue_reels_play_count": 2,
    "fb_reels_replay_count": 0,
@@ -460,7 +468,7 @@
    "slug": "2026-11-27-pov-maa-ka-phone",
    "seconds": 67,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 1,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 0,
@@ -475,7 +483,7 @@
    "slug": "2026-11-27-status-sankashti-chaturthi",
    "seconds": 18,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 1,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 0,
@@ -490,7 +498,7 @@
    "slug": "2026-11-26-evening-ramdevra-baba-ramdev-darshan",
    "seconds": 21,
    "views": 2,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 2,
    "blue_reels_play_count": 2,
    "fb_reels_replay_count": 0,
@@ -505,7 +513,7 @@
    "slug": null,
    "seconds": 18,
    "views": 3,
-   "checked": "2026-11-29T04:43:50.170Z"
+   "checked": "2026-11-29T05:13:25.268Z"
   },
   "1187918870594911": {
    "type": "reel",
@@ -513,7 +521,7 @@
    "slug": "2026-11-26-owner-baba-ka-darbar",
    "seconds": 12,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -528,7 +536,7 @@
    "slug": "2026-11-26-kailash-sankashti-mushak-chand",
    "seconds": 42,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -543,7 +551,7 @@
    "slug": "2026-11-26-facts-ramayan-01-krauncha-shlok",
    "seconds": 42,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -558,7 +566,7 @@
    "slug": "2026-11-26-morning-guruvar-vishnu",
    "seconds": 18,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -573,7 +581,7 @@
    "slug": "2026-11-25-evening-kashi-vishwanath-emotional",
    "seconds": 21,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -588,7 +596,7 @@
    "slug": null,
    "seconds": 27,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z"
+   "checked": "2026-11-29T05:13:25.268Z"
   },
   "1169203402473245": {
    "type": "reel",
@@ -596,7 +604,7 @@
    "slug": "2026-11-25-noon-karni-mata-deshnoke",
    "seconds": 100,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -611,7 +619,7 @@
    "slug": null,
    "seconds": 19,
    "views": 191,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 191,
    "blue_reels_play_count": 178,
    "fb_reels_replay_count": 13,
@@ -628,7 +636,7 @@
    "slug": "2026-11-25-facts-jigyasa-ganesh-tulsi-varjit",
    "seconds": 34,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -643,7 +651,7 @@
    "slug": "2026-11-25-owner-laal-shringar-darshan",
    "seconds": 12,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -658,7 +666,7 @@
    "slug": "2026-11-25-morning-budhvar-ganesh",
    "seconds": 27,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -673,7 +681,7 @@
    "slug": "2026-11-24-evening-mehandipur-balaji-darshan",
    "seconds": 19,
    "views": 2,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 2,
    "blue_reels_play_count": 2,
    "fb_reels_replay_count": 0,
@@ -688,7 +696,7 @@
    "slug": null,
    "seconds": 17,
    "views": 3,
-   "checked": "2026-11-29T04:43:50.170Z"
+   "checked": "2026-11-29T05:13:25.268Z"
   },
   "1824124151965670": {
    "type": "reel",
@@ -696,7 +704,7 @@
    "slug": "2026-11-24-owner-gulab-shringar-darshan",
    "seconds": 12,
    "views": 2,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 2,
    "blue_reels_play_count": 2,
    "fb_reels_replay_count": 0,
@@ -711,7 +719,7 @@
    "slug": "2026-11-24-statusday-dev-deepawali-kashi",
    "seconds": 17,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 1,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 0,
@@ -726,7 +734,7 @@
    "slug": "2026-11-24-status-kartik-purnima",
    "seconds": 17,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -741,7 +749,7 @@
    "slug": "2026-11-23-eve-dev-deepawali",
    "seconds": 17,
    "views": 2,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 2,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 1,
@@ -756,7 +764,7 @@
    "slug": "2026-11-23-evening-salasar-balaji-emotional",
    "seconds": 20,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 1,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 0,
@@ -771,7 +779,7 @@
    "slug": null,
    "seconds": 19,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z"
+   "checked": "2026-11-29T05:13:25.268Z"
   },
   "28873688298997996": {
    "type": "reel",
@@ -779,7 +787,7 @@
    "slug": "2026-11-23-owner-akhand-jyot-darshan",
    "seconds": 14,
    "views": 2,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 2,
    "blue_reels_play_count": 2,
    "fb_reels_replay_count": 0,
@@ -794,7 +802,7 @@
    "slug": "2026-11-23-status-baikunth-chaturdashi",
    "seconds": 19,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -809,7 +817,7 @@
    "slug": "2026-11-22-eve-vaikuntha-chaturdashi",
    "seconds": 17,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -824,7 +832,7 @@
    "slug": "2026-11-22-evening-rani-sati-dadi-jhunjhunu-darshan",
    "seconds": 19,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -839,7 +847,7 @@
    "slug": null,
    "seconds": 20,
    "views": 2,
-   "checked": "2026-11-29T04:43:50.170Z"
+   "checked": "2026-11-29T05:13:25.268Z"
   },
   "1477552064566784": {
    "type": "reel",
@@ -847,7 +855,7 @@
    "slug": "2026-11-22-owner-shringar-close-darshan",
    "seconds": 18,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 1,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 0,
@@ -862,7 +870,7 @@
    "slug": "2026-11-22-status-ravi-pradosh-vrat",
    "seconds": 20,
    "views": 2,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 2,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 1,
@@ -877,7 +885,7 @@
    "slug": "2026-11-21-evening-khatu-shyam-haare-ka-sahara-emotional",
    "seconds": 21,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -892,7 +900,7 @@
    "slug": null,
    "seconds": 15,
    "views": 3,
-   "checked": "2026-11-29T04:43:50.170Z"
+   "checked": "2026-11-29T05:13:25.268Z"
   },
   "1163812412809866": {
    "type": "reel",
@@ -900,7 +908,7 @@
    "slug": "2026-11-21-morning-dwarkadhish-tulsi-vivah-darshan",
    "seconds": 27,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -915,7 +923,7 @@
    "slug": "2026-11-21-owner-darshan",
    "seconds": 22,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -930,7 +938,7 @@
    "slug": "2026-11-20-owner-safed-shringar-darshan",
    "seconds": 18,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 1,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 0,
@@ -945,7 +953,7 @@
    "slug": "2026-11-21-status-tulsi-vivah",
    "seconds": 15,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -960,7 +968,7 @@
    "slug": null,
    "seconds": 15,
    "views": 2,
-   "checked": "2026-11-29T04:43:50.170Z"
+   "checked": "2026-11-29T05:13:25.268Z"
   },
   "1659894745920584": {
    "type": "reel",
@@ -968,7 +976,7 @@
    "slug": "2026-11-20-statusday-khatu-shyam-birthday",
    "seconds": 15,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 1,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 0,
@@ -983,7 +991,7 @@
    "slug": "2026-11-20-status-dev-uthani-ekadashi",
    "seconds": 15,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 1,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 0,
@@ -998,7 +1006,7 @@
    "slug": "2026-11-19-eve-khatu-shyam-janmotsav",
    "seconds": 15,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 1,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 0,
@@ -1013,7 +1021,7 @@
    "slug": "2026-11-19-morning-guruvar-vishnu",
    "seconds": 16,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -1028,7 +1036,7 @@
    "slug": "2026-11-18-eve-shyam-baba-janmotsav",
    "seconds": 15,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 1,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 0,
@@ -1051,7 +1059,7 @@
    "slug": "2026-11-20-movie-khatu-shyam-amar-katha-part-4",
    "seconds": 108,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 1,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 0,
@@ -1066,7 +1074,7 @@
    "slug": "2026-11-18-status-akshaya-navami",
    "seconds": 16,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -1097,7 +1105,7 @@
    "slug": "2026-11-19-movie-khatu-shyam-amar-katha-part-3",
    "seconds": 115,
    "views": 1,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 1,
    "blue_reels_play_count": 1,
    "fb_reels_replay_count": 0,
@@ -1112,7 +1120,7 @@
    "slug": "2026-11-17-status-gopashtami",
    "seconds": 19,
    "views": 2,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 2,
    "blue_reels_play_count": 2,
    "fb_reels_replay_count": 0,
@@ -1127,7 +1135,7 @@
    "slug": "2026-11-18-movie-khatu-shyam-amar-katha-part-2",
    "seconds": 125,
    "views": 0,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 0,
    "blue_reels_play_count": 0,
    "fb_reels_replay_count": 0,
@@ -1142,7 +1150,7 @@
    "slug": "2026-11-17-facts-khatu-baba-ke-naam",
    "seconds": 120,
    "views": 2,
-   "checked": "2026-11-29T04:43:50.170Z",
+   "checked": "2026-11-29T05:13:25.268Z",
    "fb_reels_total_plays": 2,
    "blue_reels_play_count": 2,
    "fb_reels_replay_count": 0,
