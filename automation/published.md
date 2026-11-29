@@ -298,3 +298,4 @@
 - 2026-11-29-facts-ramayan-02-hanuman-naam | skipped: pronunciation gate (names not heard right: scene 7 श्याम->शाम) 28 Nov 19:23 IST
 - 2026-11-29-morning-ravivar-surya-dev | instagram: https://www.instagram.com/reel/DgT5JfJBv0c/
 - 2026-11-29-owner-pandal-se-darshan-tak | instagram: https://www.instagram.com/reel/DgT5NpZx66n/
+- 2026-11-29-evening-sankat-mochan-varanasi-emotional | claim: 2026-11-29 evening by run 46228178221.1 at 2026-11-29T05:37:24.288Z
