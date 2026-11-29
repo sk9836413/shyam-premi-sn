@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-30",
+  "weekday": "Somvar",
+  "festival": null,
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-11-30T01:00:00.000Z",
+      "igAt": "2026-11-30T03:43:00.000Z",
+      "kind": "darshan",
+      "temple": "arunachaleswarar",
+      "templeName": "Arunachaleswarar (Annamalaiyar), Tiruvannamalai",
+      "category": "shiv",
+      "photos": [
+        {
+          "file": "footage/arunachaleswarar/commons-arunchala-temple-4f5912.jpg",
+          "credit": "Photo: Lallis77, CC BY 4.0, via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Arunchala_temple.jpg",
+          "licence": "CC BY 4.0",
+          "author": "Lallis77",
+          "title": "File:Arunchala temple.jpg"
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    }
+  ]
+}
