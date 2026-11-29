@@ -1,0 +1,2031 @@
+{
+ "date": "2026-11-29",
+ "mode": "daily",
+ "queries": [
+  "राधा कृष्ण",
+  "श्री राम"
+ ],
+ "thresholds": {
+  "views": 100000,
+  "fastViews": 30000,
+  "fastDays": 3,
+  "multiple": 5,
+  "minShorts": 3,
+  "strongMedian": 40000,
+  "maxSeconds": 180
+ },
+ "quota": {
+  "searches": 2,
+  "list_calls": 54,
+  "units": 254,
+  "cap": 900
+ },
+ "counts": {
+  "found": 100,
+  "shorts": 99,
+  "over_threshold": 99,
+  "viral": 37,
+  "strong": 1,
+  "likely_reuploads": 14
+ },
+ "viral": [
+  {
+   "id": "QRk1_OFp4U4",
+   "url": "https://youtube.com/shorts/QRk1_OFp4U4",
+   "title": "जोडी हों तो ऐसी हो राधा श्याम जैसी हो #खुबसूरत #पल🦚🙏🏻🌹 #राधा कृष्ण जी",
+   "channel": "pastel dreams ",
+   "channelId": "UCwvkyuSOUQ-4xp0WcRfZJRw",
+   "published": "2026-11-25T16:45:34Z",
+   "ageDays": 3.5,
+   "seconds": 11,
+   "views": 1097810,
+   "likes": 5038,
+   "thumb": "https://i.ytimg.com/vi/QRk1_OFp4U4/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 6530,
+   "median": 1080,
+   "n_shorts": 29,
+   "multiple": 1016.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "emotional",
+    "hooks": [
+     "emotional",
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "topic": "Radha-Krishna jodi couplet, pouring at a fire",
+    "cover_style": "wide cinematic frame: woman pours water by a fire, Krishna in smoke at right, no text",
+    "art_style": "cinematic",
+    "why": "Jodi couplet is the hook (name plus romance), no question; the cover carries mood, not a question.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "IjPakdSG4Xo",
+   "url": "https://youtube.com/shorts/IjPakdSG4Xo",
+   "title": "🙏❤️ नन्हे से रामलला की मनमोहक छवि 😍 | बाल स्वरूप श्रीराम के दिव्य दर्शन 🚩✨ #JaiShriRam🌺 #shorts",
+   "channel": "जय माता दी 🙏🏻",
+   "channelId": "UCJvrvw2ByG1J6CNoEBbguQA",
+   "published": "2026-11-23T06:26:18Z",
+   "ageDays": 5.9,
+   "seconds": 10,
+   "views": 747577,
+   "likes": 4327,
+   "thumb": "https://i.ytimg.com/vi/IjPakdSG4Xo/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 3520,
+   "median": 1594,
+   "n_shorts": 29,
+   "multiple": 469,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "darshan",
+    "deity": "other",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "emotional",
+    "hooks": [
+     "emotional"
+    ],
+    "format": "darshan",
+    "deity": "ram",
+    "topic": "Baal Ramlala darshan",
+    "cover_style": "close-up baby with bow, peacock feather in crown, soft bokeh, Hindi caption above",
+    "art_style": "cinematic",
+    "why": "Pure darshan beauty shot with a warm line; 747k views at 469x. The peacock feather on a Ram bow is a mismatch to avoid.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "KsbVtLWNK_Y",
+   "url": "https://youtube.com/shorts/KsbVtLWNK_Y",
+   "title": "जोड़ी हो तो ऐसी हो ❤️ श्री राधे श्याम जैसी हो | कान्हा ने राधा को बचाया 🙏 #RadhaKrishna #love #radha",
+   "channel": "Maa_ki_laadli1984",
+   "channelId": "UCTzANuUd7lbRaDpf3-CkZcA",
+   "published": "2026-11-22T23:36:14Z",
+   "ageDays": 6.2,
+   "seconds": 10,
+   "views": 2404028,
+   "likes": 10054,
+   "thumb": "https://i.ytimg.com/vi/KsbVtLWNK_Y/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 11500,
+   "median": 5592,
+   "n_shorts": 30,
+   "multiple": 429.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "emotional",
+    "hooks": [
+     "emotional",
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "topic": "Radha ko Kanha ne bachaya (jodi)",
+    "cover_style": "seated woman with feet in a river, huge golden fish at right edge, no text",
+    "art_style": "cinematic",
+    "why": "Jodi couplet plus a rescue promise in the title; the calm image relies on the title line.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "vzzeKXpjSoI",
+   "url": "https://youtube.com/shorts/vzzeKXpjSoI",
+   "title": "#Radhe Radhe 🙏❤️🥰#radha krishna #Krishna Radhe",
+   "channel": "Sushma Shorts",
+   "channelId": "UCcZRjfe6DlZreyF2_Br1vww",
+   "published": "2026-11-24T12:19:32Z",
+   "ageDays": 4.6,
+   "seconds": 4,
+   "views": 1320575,
+   "likes": 1015,
+   "thumb": "https://i.ytimg.com/vi/vzzeKXpjSoI/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 9250,
+   "median": 4184,
+   "n_shorts": 29,
+   "multiple": 315.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "topic": "Radhe Radhe greeting",
+    "cover_style": "unrelated joke meme: couple walking beside a train, three Hindi text bands on marriage cost, emoji row",
+    "art_style": "real-photo",
+    "why": "Greeting title only; the cover is a non-devotional marriage-cost joke, so the title carries the Short.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "NAVI6D7aOjE",
+   "url": "https://youtube.com/shorts/NAVI6D7aOjE",
+   "title": "क्या प्रभु श्री राम की भी एक सगी बड़ी बहन थीं? #facts",
+   "channel": "@SanataniGyankund",
+   "channelId": "UCpmthFMkAZGVj_mzQv72GPQ",
+   "published": "2026-11-22T13:45:32Z",
+   "ageDays": 6.6,
+   "seconds": 171,
+   "views": 891921,
+   "likes": 37282,
+   "thumb": "https://i.ytimg.com/vi/NAVI6D7aOjE/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 20400,
+   "median": 3224,
+   "n_shorts": 29,
+   "multiple": 276.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "ram",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question"
+    ],
+    "format": "facts",
+    "deity": "ram",
+    "topic": "Ram ki behen Shanta ka sawaal",
+    "cover_style": "question headline on top, AI palace family scene with a small girl, flower border at bottom",
+    "art_style": "cinematic",
+    "why": "Question headline in the cover and the title on a facts format; 892k views at 277x, the best facts pattern of the week.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "-c7rhX9kFpU",
+   "url": "https://youtube.com/shorts/-c7rhX9kFpU",
+   "title": "जोड़ी हो तो ऐसी हो श्री राधे श्याम जैसी हो 🙏 | Radhe Krishna jodi #radhakrishna #jodi #sanatan",
+   "channel": "Neha ji",
+   "channelId": "UCOCrvJMAK1AuSGiGjdts0pQ",
+   "published": "2026-11-22T05:30:37Z",
+   "ageDays": 6.9,
+   "seconds": 52,
+   "views": 4634700,
+   "likes": 61963,
+   "thumb": "https://i.ytimg.com/vi/-c7rhX9kFpU/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 10100,
+   "median": 17183,
+   "n_shorts": 29,
+   "multiple": 269.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "emotional",
+    "hooks": [
+     "emotional",
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "topic": "Radha Krishna jodi, Rajasthani street",
+    "cover_style": "three women in lehenga walking an arched street, no text",
+    "art_style": "cinematic",
+    "why": "Jodi couplet hook on a cinematic street scene; 4.6M views at 270x with no question.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "ovv2y-YRpWE",
+   "url": "https://youtube.com/shorts/ovv2y-YRpWE",
+   "title": "27.11.2026  जय श्री राम जय हनुमान जी",
+   "channel": "Naresh Kumar",
+   "channelId": "UCgo1GXhFLSVZBBmSHnU5jvQ",
+   "published": "2026-11-26T15:19:46Z",
+   "ageDays": 2.5,
+   "seconds": 61,
+   "views": 328933,
+   "likes": 17938,
+   "thumb": "https://i.ytimg.com/vi/ovv2y-YRpWE/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 72100,
+   "median": 1316,
+   "n_shorts": 29,
+   "multiple": 249.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "hanuman",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "hanuman",
+    "topic": "Jai Shri Ram, Jai Hanuman ji (dated)",
+    "cover_style": "three stacked photos (baby, couple, man with glasses beside a Hanuman image), red headline band",
+    "art_style": "real-photo",
+    "why": "Dated Hanuman greeting with a real-people collage; the name headline carries it. Health-style words in the cover are not ours to copy.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "Sa3SjzBvlB4",
+   "url": "https://youtube.com/shorts/Sa3SjzBvlB4",
+   "title": "🌸 जोड़ी हो तो ऐसी हो, श्री राधे श्याम जैसी हो 💕🙏 #love#radhakrishna #shortsfeed ❤️🙏🚩",
+   "channel": "Maa_ki_laadli1984",
+   "channelId": "UCTzANuUd7lbRaDpf3-CkZcA",
+   "published": "2026-11-24T06:35:38Z",
+   "ageDays": 4.9,
+   "seconds": 10,
+   "views": 851760,
+   "likes": 4187,
+   "thumb": "https://i.ytimg.com/vi/Sa3SjzBvlB4/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 11500,
+   "median": 5592,
+   "n_shorts": 30,
+   "multiple": 152.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "emotional",
+    "hooks": [
+     "emotional",
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "topic": "Radha Krishna jodi in snow",
+    "cover_style": "Krishna and Radha on a snow-covered bike in a pine forest, no text",
+    "art_style": "cinematic",
+    "why": "Jodi couplet with a striking snow scene; 852k views at 152x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "uMHnjNTaJEo",
+   "url": "https://youtube.com/shorts/uMHnjNTaJEo",
+   "title": "Kanhaiya ye to bata do mujhe🦚 Radha Krishna status #shorts #radhakrishna #wednesday",
+   "channel": "Radha Krishna ki bhakt 108 ",
+   "channelId": "UCdCMaYZu8AP88cvRz1_hVvA",
+   "published": "2026-11-22T13:59:18Z",
+   "ageDays": 6.6,
+   "seconds": 32,
+   "views": 647372,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/uMHnjNTaJEo/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 84200,
+   "median": 5040,
+   "n_shorts": 30,
+   "multiple": 128.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "loop",
+    "deity": "krishna",
+    "topic": "Kanhaiya bhajan status (peacock garland)",
+    "cover_style": "peacock with a marigold garland, one 'कन्हैया' tag, Krishna icon in the corner",
+    "art_style": "cinematic",
+    "why": "Bhajan status loop with one name tag; a calm image, 647k views at 128x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "lmXcA7OLWt0",
+   "url": "https://youtube.com/shorts/lmXcA7OLWt0",
+   "title": "🙏 गोवर्धनधारी श्री कृष्ण 🦚🦌 | Jai Shree Radhe Krishna 🚩 | Krishna with Peacock & Deer #bhakti",
+   "channel": "Bhakti Janak",
+   "channelId": "UCOEsSbAaeG9x2IXK9Ok-hnw",
+   "published": "2026-11-24T11:44:10Z",
+   "ageDays": 4.7,
+   "seconds": 10,
+   "views": 2889405,
+   "likes": 9515,
+   "thumb": "https://i.ytimg.com/vi/lmXcA7OLWt0/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 16300,
+   "median": 24065,
+   "n_shorts": 30,
+   "multiple": 120.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "veer",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "veer",
+    "deity": "krishna",
+    "topic": "Govardhandhari with animals",
+    "cover_style": "boy in yellow with a disc on a cow-chair, peacock and deer around, yellow text band 'Jai Shree Krishna'",
+    "art_style": "real-photo",
+    "why": "Greeting name over a staged real-photo scene; the animals carry the cover. 2.9M views at 120x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "sjUD_Uw-zVs",
+   "url": "https://youtube.com/shorts/sjUD_Uw-zVs",
+   "title": "जय श्री राम अद्भुत राम भक्त हनुमान जी Resin Art Idol Making #shorts #resinart #ramayan #hanuman #yt",
+   "channel": "Shiv Amrit !!!!",
+   "channelId": "UC4Dk3J-S1aKAfH1sgurU3JQ",
+   "published": "2026-11-24T18:07:55Z",
+   "ageDays": 4.4,
+   "seconds": 21,
+   "views": 1080784,
+   "likes": 10347,
+   "thumb": "https://i.ytimg.com/vi/sjUD_Uw-zVs/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 6180,
+   "median": 12976,
+   "n_shorts": 29,
+   "multiple": 83.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "hanuman",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "hanuman",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "3RJfkDqMxP8",
+   "url": "https://youtube.com/shorts/3RJfkDqMxP8",
+   "title": "जोड़ी हो तो अहसी हो ‼️राधे राधे ‼️ #radhakrishna #laddugopal #laddu #bhakti #viral #reels #shorts",
+   "channel": "Creator Amit Bhakti ",
+   "channelId": "UCKULn_2VGDtFLxnQkKx0paA",
+   "published": "2026-11-24T13:39:38Z",
+   "ageDays": 4.6,
+   "seconds": 9,
+   "views": 3624045,
+   "likes": 13703,
+   "thumb": "https://i.ytimg.com/vi/3RJfkDqMxP8/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 20300,
+   "median": 44532,
+   "n_shorts": 30,
+   "multiple": 81.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "FZdm5YjTa7c",
+   "url": "https://youtube.com/shorts/FZdm5YjTa7c",
+   "title": "राधा की तमन्ना ❤️ कान्हा मुझे मिल जाए 🙏🦚 #RadhaKrishna #Shorts",
+   "channel": "RJ BHAKTI WORLD",
+   "channelId": "UCocenZBGJoi32XGzLx_ITeg",
+   "published": "2026-11-23T01:33:57Z",
+   "ageDays": 6.1,
+   "seconds": 12,
+   "views": 2387317,
+   "likes": 14390,
+   "thumb": "https://i.ytimg.com/vi/FZdm5YjTa7c/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 9420,
+   "median": 32079.5,
+   "n_shorts": 30,
+   "multiple": 74.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "Cw0rM7BhSxk",
+   "url": "https://youtube.com/shorts/Cw0rM7BhSxk",
+   "title": "🙏 गोवर्धनधारी श्री कृष्ण 🙏🌺 | जय श्री राधे कृष्ण 🦚 Jai Shree Krishna with Peacock & Cow  #bhakti",
+   "channel": "Bhakti Janak",
+   "channelId": "UCOEsSbAaeG9x2IXK9Ok-hnw",
+   "published": "2026-11-22T02:50:08Z",
+   "ageDays": 7,
+   "seconds": 10,
+   "views": 1426885,
+   "likes": 5003,
+   "thumb": "https://i.ytimg.com/vi/Cw0rM7BhSxk/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 16300,
+   "median": 24065,
+   "n_shorts": 30,
+   "multiple": 59.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "veer",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "veer",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "ECFoPKudHjY",
+   "url": "https://youtube.com/shorts/ECFoPKudHjY",
+   "title": "Radha Krishna #new #shorts #viralvideo #youtubeshorts #trending #radhakrishna #radheradhe",
+   "channel": "Subash Kumar",
+   "channelId": "UCLQzyfckkWyq9cqpv5UCuxA",
+   "published": "2026-11-22T02:30:00Z",
+   "ageDays": 7.1,
+   "seconds": 21,
+   "views": 3771905,
+   "likes": 19837,
+   "thumb": "https://i.ytimg.com/vi/ECFoPKudHjY/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 37200,
+   "median": 74697,
+   "n_shorts": 29,
+   "multiple": 50.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "LdsWAE06RIo",
+   "url": "https://youtube.com/shorts/LdsWAE06RIo",
+   "title": "एक राम भक्त की कहानी 🙏🚩||जय श्री राम|| #short #trending #viral #youtubeshorts",
+   "channel": "Official naughty boy 2.0",
+   "channelId": "UCzTEhuica4yUN15aEK4yU8Q",
+   "published": "2026-11-27T01:52:43Z",
+   "ageDays": 2.1,
+   "seconds": 21,
+   "views": 1139571,
+   "likes": 6511,
+   "thumb": "https://i.ytimg.com/vi/LdsWAE06RIo/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 52600,
+   "median": 31718,
+   "n_shorts": 29,
+   "multiple": 35.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "ram",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "95VwoyVs6kQ",
+   "url": "https://youtube.com/shorts/95VwoyVs6kQ",
+   "title": "एक सच्चे राम भक्त की कहानी 🚩🙏|श्री राम स्टेटस|राम नवम| जा रहा हूं किंडर जॉय को खाने🤨|#shorts #ram",
+   "channel": "Sacha ram  Bhakt",
+   "channelId": "UCTHogODp11joWXotuHN4RPg",
+   "published": "2026-11-24T04:42:34Z",
+   "ageDays": 5,
+   "seconds": 20,
+   "views": 1364577,
+   "likes": 6434,
+   "thumb": "https://i.ytimg.com/vi/95VwoyVs6kQ/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 1700,
+   "median": 39509,
+   "n_shorts": 29,
+   "multiple": 34.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "ram",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "fM3Y_tiAvPM",
+   "url": "https://youtube.com/shorts/fM3Y_tiAvPM",
+   "title": "एक राम भक्त की कहानी 🚩🙏 || जय श्री राम || राम नवम || राम जी स्टेटस #shorts #ram ll",
+   "channel": "Full_of_fun",
+   "channelId": "UCaOvHD8AXn2dl51w7_Vy0cA",
+   "published": "2026-11-23T07:30:39Z",
+   "ageDays": 5.8,
+   "seconds": 16,
+   "views": 892737,
+   "likes": 4972,
+   "thumb": "https://i.ytimg.com/vi/fM3Y_tiAvPM/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 961,
+   "median": 26789,
+   "n_shorts": 29,
+   "multiple": 33.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "tiny channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "ram",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "AprEceHjyJQ",
+   "url": "https://youtube.com/shorts/AprEceHjyJQ",
+   "title": "राधे श्याम जैसी जोड़ी हो 🥰 #shorts #radhakrishna #radha #masti #bhakti #bhaktisong #ytshorts",
+   "channel": "Creator Amit Bhakti ",
+   "channelId": "UCKULn_2VGDtFLxnQkKx0paA",
+   "published": "2026-11-26T05:06:12Z",
+   "ageDays": 2.9,
+   "seconds": 15,
+   "views": 1227197,
+   "likes": 6126,
+   "thumb": "https://i.ytimg.com/vi/AprEceHjyJQ/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 20300,
+   "median": 41455,
+   "n_shorts": 29,
+   "multiple": 29.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "loop",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "loop",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "ZaUZNkYd4zU",
+   "url": "https://youtube.com/shorts/ZaUZNkYd4zU",
+   "title": "श्री राम जी के लिए इतनी भक्ति ❤️🙏 #shorts #bhakti #explore #hanuman #hanumanji 🔱🙏🙏",
+   "channel": "OP Mahakal YT",
+   "channelId": "UCZuw6uezmALiJWTkNSDKvHQ",
+   "published": "2026-11-25T01:30:14Z",
+   "ageDays": 4.1,
+   "seconds": 57,
+   "views": 1564014,
+   "likes": 52266,
+   "thumb": "https://i.ytimg.com/vi/ZaUZNkYd4zU/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 88200,
+   "median": 53773,
+   "n_shorts": 29,
+   "multiple": 29.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "hanuman",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "hanuman",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "iLhR8HZ-vFI",
+   "url": "https://youtube.com/shorts/iLhR8HZ-vFI",
+   "title": "tu radha meri mia shyam tera yejodi na pabe jamane me 950❤💞❤#radhaandkrishna #radha #krishna",
+   "channel": "vishnu singh 2.0",
+   "channelId": "UC866zr7n17OPPHqVKaesQcg",
+   "published": "2026-11-27T04:30:26Z",
+   "ageDays": 2,
+   "seconds": 19,
+   "views": 7064951,
+   "likes": 29322,
+   "thumb": "https://i.ytimg.com/vi/iLhR8HZ-vFI/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 17200,
+   "median": 275101,
+   "n_shorts": 29,
+   "multiple": 25.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "lb-F1qDiT4M",
+   "url": "https://youtube.com/shorts/lb-F1qDiT4M",
+   "title": "राधा की तमन्ना ❤️ कान्हा मुझे मिल जाए 🙏🦚 #RadhaKrishna #Shorts",
+   "channel": "RJ BHAKTI WORLD",
+   "channelId": "UCocenZBGJoi32XGzLx_ITeg",
+   "published": "2026-11-24T13:58:18Z",
+   "ageDays": 4.6,
+   "seconds": 11,
+   "views": 666481,
+   "likes": 2677,
+   "thumb": "https://i.ytimg.com/vi/lb-F1qDiT4M/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 9420,
+   "median": 31797,
+   "n_shorts": 29,
+   "multiple": 21,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "_fw6-U4NT1Y",
+   "url": "https://youtube.com/shorts/_fw6-U4NT1Y",
+   "title": "एक राम भक्त की कहानी🚩🙏| जय श्री राम| श्री राम स्टेटस| रहा हूं किंडर जॉय खाने🤫|#ram #shorts",
+   "channel": "tua shorts 5.0",
+   "channelId": "UCPPrwJSOlfQcIE7gCuoFdNw",
+   "published": "2026-11-23T03:58:10Z",
+   "ageDays": 6,
+   "seconds": 20,
+   "views": 856616,
+   "likes": 5052,
+   "thumb": "https://i.ytimg.com/vi/_fw6-U4NT1Y/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 5310,
+   "median": 43811,
+   "n_shorts": 29,
+   "multiple": 19.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "ram",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "DNjzIZ9Lz5M",
+   "url": "https://youtube.com/shorts/DNjzIZ9Lz5M",
+   "title": "अजब गजब अदाओं की निशानी 😎 #shorts #bhakti #radhakrishna #cute #viral #youtubeshorts",
+   "channel": "Creator Amit Bhakti ",
+   "channelId": "UCKULn_2VGDtFLxnQkKx0paA",
+   "published": "2026-11-22T09:52:44Z",
+   "ageDays": 6.7,
+   "seconds": 19,
+   "views": 868150,
+   "likes": 5346,
+   "thumb": "https://i.ytimg.com/vi/DNjzIZ9Lz5M/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 20300,
+   "median": 44532,
+   "n_shorts": 30,
+   "multiple": 19.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "vQAG0guua74",
+   "url": "https://youtube.com/shorts/vQAG0guua74",
+   "title": "Aakhir Radha Ke Sath Kaun Raas Rachayega?  | Radha Krishna #shorts #trendingshorts #radheradhe",
+   "channel": "Prem Bhakti Vani",
+   "channelId": "UCYyDTnhKTBce3Ok8dgBKWlA",
+   "published": "2026-11-24T09:01:12Z",
+   "ageDays": 4.8,
+   "seconds": 171,
+   "views": 1021878,
+   "likes": 18920,
+   "thumb": "https://i.ytimg.com/vi/vQAG0guua74/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 16400,
+   "median": 54793,
+   "n_shorts": 29,
+   "multiple": 18.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "krishna",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question"
+    ],
+    "format": "facts",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "Ao5AhyfVcM4",
+   "url": "https://youtube.com/shorts/Ao5AhyfVcM4",
+   "title": "एक राम भक्त की कहानी🚩🙏| जय श्री राम| श्री राम स्टेटस| दीदी ने डरा दिया भूत से😱|#shorts #ram",
+   "channel": "tua shorts 5.0",
+   "channelId": "UCPPrwJSOlfQcIE7gCuoFdNw",
+   "published": "2026-11-28T03:55:13Z",
+   "ageDays": 1,
+   "seconds": 21,
+   "views": 751674,
+   "likes": 3914,
+   "thumb": "https://i.ytimg.com/vi/Ao5AhyfVcM4/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 5310,
+   "median": 43811,
+   "n_shorts": 29,
+   "multiple": 17.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "ram",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "ZUcXmAf4sfA",
+   "url": "https://youtube.com/shorts/ZUcXmAf4sfA",
+   "title": "जब राम नाम ने महादेव और नारायण की लाखों वर्षों की क्रीड़ा रोक दी! 🙏 | जय श्री राम #shorts",
+   "channel": "deva.toontales",
+   "channelId": "UCWJXhH-8tQdZjV8UMvJwtEg",
+   "published": "2026-11-23T01:39:53Z",
+   "ageDays": 6.1,
+   "seconds": 151,
+   "views": 624077,
+   "likes": 40808,
+   "thumb": "https://i.ytimg.com/vi/ZUcXmAf4sfA/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 76300,
+   "median": 46295,
+   "n_shorts": 29,
+   "multiple": 13.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "jab"
+    ],
+    "hook": "jab",
+    "format": "other",
+    "deity": "shiv",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "jab",
+    "hooks": [
+     "jab"
+    ],
+    "format": "other",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "KhX6UXJzG6U",
+   "url": "https://youtube.com/shorts/KhX6UXJzG6U",
+   "title": "#radheradhe #krishna #radha #radhakrishna",
+   "channel": "Neelam",
+   "channelId": "UCC5Vh1BsRh4Y9wshmI7xAIQ",
+   "published": "2026-11-23T08:51:47Z",
+   "ageDays": 5.8,
+   "seconds": 11,
+   "views": 1027093,
+   "likes": 6460,
+   "thumb": "https://i.ytimg.com/vi/KhX6UXJzG6U/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 3760,
+   "median": 89914,
+   "n_shorts": 29,
+   "multiple": 11.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "0OJMhVf2cXk",
+   "url": "https://youtube.com/shorts/0OJMhVf2cXk",
+   "title": "Radha Gives Krishna a Beauty Treatment… 😂💙 #Shorts",
+   "channel": "@itsakshaya",
+   "channelId": "UCf4ThPtfVtZKNeuy2qYgLIw",
+   "published": "2026-11-24T09:47:59Z",
+   "ageDays": 4.7,
+   "seconds": 18,
+   "views": 871047,
+   "likes": 10902,
+   "thumb": "https://i.ytimg.com/vi/0OJMhVf2cXk/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 167000,
+   "median": 77253.5,
+   "n_shorts": 30,
+   "multiple": 11.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "YG7HYLLuy7Y",
+   "url": "https://youtube.com/shorts/YG7HYLLuy7Y",
+   "title": "एक राम भक्त की कहानी 🙏🏼🚩जय श्री राम 🚩🚩 #shortvideo #jaishreeram #trending",
+   "channel": "Dil se bhakti",
+   "channelId": "UCmseLkfJqEkAfQ9ZGbH7Nlg",
+   "published": "2026-11-23T00:00:05Z",
+   "ageDays": 6.2,
+   "seconds": 11,
+   "views": 1695616,
+   "likes": 5584,
+   "thumb": "https://i.ytimg.com/vi/YG7HYLLuy7Y/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 262000,
+   "median": 165056,
+   "n_shorts": 29,
+   "multiple": 10.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "ram",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "oXidopFXxhA",
+   "url": "https://youtube.com/shorts/oXidopFXxhA",
+   "title": "लंका विजय के बाद श्रीराम को आया रहस्यमय पत्र! 😮 | Ram in Mithila | #shorts",
+   "channel": "deva.toontales",
+   "channelId": "UCWJXhH-8tQdZjV8UMvJwtEg",
+   "published": "2026-11-27T17:12:30Z",
+   "ageDays": 1.4,
+   "seconds": 147,
+   "views": 482792,
+   "likes": 16928,
+   "thumb": "https://i.ytimg.com/vi/oXidopFXxhA/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 76300,
+   "median": 49417.5,
+   "n_shorts": 30,
+   "multiple": 9.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "ram",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "srPz7sL0UEo",
+   "url": "https://youtube.com/shorts/srPz7sL0UEo",
+   "title": "एक सच्चे राम भक्त की कहानी 🚩🙏|श्री राम स्टेटस|राम नवम| भैया मैं स्कूल पढ़ने जा रही हू😱|#shorts #ram",
+   "channel": "Sacha ram  Bhakt",
+   "channelId": "UCTHogODp11joWXotuHN4RPg",
+   "published": "2026-11-25T11:39:46Z",
+   "ageDays": 3.7,
+   "seconds": 23,
+   "views": 373350,
+   "likes": 2244,
+   "thumb": "https://i.ytimg.com/vi/srPz7sL0UEo/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 1700,
+   "median": 39509,
+   "n_shorts": 29,
+   "multiple": 9.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "ram",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "1piXwCtkJao",
+   "url": "https://youtube.com/shorts/1piXwCtkJao",
+   "title": "राम कथा सुनकर राजा सचमुच रावण से युद्ध करने चल पड़े! 😱। @BhaktiPath #ramayana #indreshji #shorts",
+   "channel": "Our Anmol talk's ",
+   "channelId": "UCtLNHSNscmWIMABCvZ22z9Q",
+   "published": "2026-11-26T01:30:37Z",
+   "ageDays": 3.1,
+   "seconds": 156,
+   "views": 291768,
+   "likes": 8295,
+   "thumb": "https://i.ytimg.com/vi/1piXwCtkJao/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 166000,
+   "median": 34935,
+   "n_shorts": 30,
+   "multiple": 8.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "ram",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "UQyps0x2_R8",
+   "url": "https://youtube.com/shorts/UQyps0x2_R8",
+   "title": "Radha Rani's Food Time… Krishna Wants a Bite! 😂💙 | Radha Krishna Comedy #Shorts",
+   "channel": "@itsakshaya",
+   "channelId": "UCf4ThPtfVtZKNeuy2qYgLIw",
+   "published": "2026-11-26T12:50:38Z",
+   "ageDays": 2.6,
+   "seconds": 31,
+   "views": 558468,
+   "likes": 14892,
+   "thumb": "https://i.ytimg.com/vi/UQyps0x2_R8/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 167000,
+   "median": 77253.5,
+   "n_shorts": 30,
+   "multiple": 7.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "ulQ1tddmaWc",
+   "url": "https://youtube.com/shorts/ulQ1tddmaWc",
+   "title": "रावण के मरते ही खुद श्री राम ने क्यों तोड़ दिया था राम सेतु? 😱",
+   "channel": "Priyansh Shukla",
+   "channelId": "UCdefYfRohqSQt6EI4DVC_9w",
+   "published": "2026-11-23T12:58:59Z",
+   "ageDays": 5.6,
+   "seconds": 143,
+   "views": 3972422,
+   "likes": 156731,
+   "thumb": "https://i.ytimg.com/vi/ulQ1tddmaWc/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 2670000,
+   "median": 662724.5,
+   "n_shorts": 30,
+   "multiple": 6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "hook": "kyon",
+    "format": "facts",
+    "deity": "ram",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "9yzUz24oweU",
+   "url": "https://youtube.com/shorts/9yzUz24oweU",
+   "title": "28Story of a Ram devotee 🚩🙏🏼 || Jai Shri Ram || Navam || Ram Ji Status | #ram #youtubeshorts #shorts",
+   "channel": "mmmagic702",
+   "channelId": "UCvVnOkS1p5kRiAKTrTKWRLg",
+   "published": "2026-11-28T02:37:33Z",
+   "ageDays": 1,
+   "seconds": 9,
+   "views": 1554662,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/9yzUz24oweU/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 17200,
+   "median": 309553,
+   "n_shorts": 29,
+   "multiple": 5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "ram",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "CTAf7PvPEB8",
+   "url": "https://youtube.com/shorts/CTAf7PvPEB8",
+   "title": "अयन की चाल से राधा को श्राप देने वाले थे ऋषि अष्टावक्र!",
+   "channel": "RadhaKrishn Hindi Shorts",
+   "channelId": "UCOGl2LVUANOvdBXCJLijfvw",
+   "published": "2026-11-23T07:30:09Z",
+   "ageDays": 5.8,
+   "seconds": 66,
+   "views": 747344,
+   "likes": 18980,
+   "thumb": "https://i.ytimg.com/vi/CTAf7PvPEB8/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 18700,
+   "median": 148528.5,
+   "n_shorts": 30,
+   "multiple": 5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  }
+ ],
+ "strong": [
+  {
+   "id": "oQd0WBN8wy8",
+   "url": "https://youtube.com/shorts/oQd0WBN8wy8",
+   "title": "केवट का अनोखा प्रेम देखकर भावुक हो गए प्रभु श्री राम 🙏❤️ | राम और केवट की कथा #ramayan",
+   "channel": "Factorial xyz",
+   "channelId": "UC_ySFz0XNyK1s16XGu4fxmg",
+   "published": "2026-11-23T07:07:30Z",
+   "ageDays": 5.9,
+   "seconds": 117,
+   "views": 2640566,
+   "likes": 116981,
+   "thumb": "https://i.ytimg.com/vi/oQd0WBN8wy8/hqdefault.jpg",
+   "query": "श्री राम",
+   "subs": 1030000,
+   "median": 670523,
+   "n_shorts": 30,
+   "multiple": 3.9,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "3.9x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "ram",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "emotional",
+    "hooks": [
+     "emotional"
+    ],
+    "format": "katha",
+    "deity": "ram",
+    "topic": "Ram-Kevat prem katha",
+    "cover_style": "Ram with a woman by a river, boats, no text",
+    "art_style": "cinematic",
+    "why": "Emotional katha title from a strong channel (2.6M at 3.9x its median): a steady hit, not a spike.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  }
+ ],
+ "near": [
+  {
+   "id": "bkNhqobWABY",
+   "url": "https://youtube.com/shorts/bkNhqobWABY",
+   "title": "JATAYU OWNS THIS SONG🔥 | JATAYU EDIT🦅 | JAI SHRI RAM #shorts",
+   "channel": "Rahul_Cutz...",
+   "views": 1205137,
+   "multiple": 120.2,
+   "why_not": []
+  },
+  {
+   "id": "glHnuMW2RgY",
+   "url": "https://youtube.com/shorts/glHnuMW2RgY",
+   "title": "जय श्री राधा कृष्णा ❤️🙏🏻",
+   "channel": "motivation vlogs",
+   "views": 1143605,
+   "multiple": 82,
+   "why_not": []
+  },
+  {
+   "id": "G2UyYbHfWi8",
+   "url": "https://youtube.com/shorts/G2UyYbHfWi8",
+   "title": "🐇 Radha Krishna 💞 | #radhakrishna #shorts #viral #video #radheradhe #trending #radheshyam",
+   "channel": "Bhakti Pooja Sangeet",
+   "views": 843256,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "xfJ-UrY9cf0",
+   "url": "https://youtube.com/shorts/xfJ-UrY9cf0",
+   "title": "जब हनुमान जी ने श्रीराम से मांगे 2 वरदान🙏🏻 | भावुक हो गई पूरी राजसभा! 😭#shorts",
+   "channel": "Bhagwat Vandan",
+   "views": 820440,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "2hBSLguoySs",
+   "url": "https://youtube.com/shorts/2hBSLguoySs",
+   "title": "Jodi bus Radha Krishna Ji Jaisi honi chahie|🙏|#shorts​ #trending​ #radhakrishna​",
+   "channel": "Anita Rani",
+   "views": 808939,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "4ylf5FyPtPY",
+   "url": "https://youtube.com/shorts/4ylf5FyPtPY",
+   "title": "कान्हा की प्यारी कृष्ण लीला 💙🙏   Kanhaji Balram Radha Krishna #Shorts",
+   "channel": "Bal Krishna TV",
+   "views": 790409,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "V0zNNlKmIQo",
+   "url": "https://youtube.com/shorts/V0zNNlKmIQo",
+   "title": "एक राम भक्त की कहानी 🚩 जय श्री राम🚩🙏 #shorts #trend #jaishreeram #ram #bhakti #viralvideo #trending",
+   "channel": "bhagat maurya",
+   "views": 789483,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "LQboaYPFt6E",
+   "url": "https://youtube.com/shorts/LQboaYPFt6E",
+   "title": "द्वारका के द्वार पर पहुंचीं राधा रानी! क्या कान्हा से होगा मिलन? 🙏💙",
+   "channel": "Sita official 2026",
+   "views": 772288,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  }
+ ],
+ "reuploads": [
+  {
+   "id": "NT3LzDpIKq0",
+   "url": "https://youtube.com/shorts/NT3LzDpIKq0",
+   "title": "Radha Krishna ka amar Prem❤️😘 #radheradhe #radhakrishna #shortsfeed #viral",
+   "channel": "Bhakti Vibez 97",
+   "views": 1747628,
+   "signals": [
+    "views far beyond subscribers",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "YhzMx7NfhsI",
+   "url": "https://youtube.com/shorts/YhzMx7NfhsI",
+   "title": "😭 राधा ने क्यों छोड़ा कान्हा का साथ?#RadhaKrishna #RadhaRani #Krishna #ViralShorts#shorts #song",
+   "channel": "Chintu_Melora",
+   "views": 707184,
+   "signals": [
+    "views far beyond subscribers",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "dgJd5E4EcmE",
+   "url": "https://youtube.com/shorts/dgJd5E4EcmE",
+   "title": "अगर रामायण में श्री कृष्ण होते तो क्या होता? 😱🔥 | Ramayana Meets Krishna #shorts",
+   "channel": " YUGAANTRA ॐ",
+   "views": 696507,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "b_V46a6PygU",
+   "url": "https://youtube.com/shorts/b_V46a6PygU",
+   "title": "राधा की तमन्ना हे की 🙏🍓 #radhakrishna #status #bhakti #bhajan #song #krishnastatus #love #ytshorts",
+   "channel": "KARTIK DIVINE WORLD 🙏",
+   "views": 635620,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "X00LuvEBsZ8",
+   "url": "https://youtube.com/shorts/X00LuvEBsZ8",
+   "title": "Radha Krishna decor from Meesho #homedecor #radhakrishna #meeshofinds",
+   "channel": "Sasta Selling Items",
+   "views": 630174,
+   "signals": [
+    "new channel",
+    "random topics",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "s6p73c55qjk",
+   "url": "https://youtube.com/shorts/s6p73c55qjk",
+   "title": "कान्हा ने किया राधा का श्रंगार ☺️ #radhakrishna #bhakti #shorts",
+   "channel": "@chaudharysahab ",
+   "views": 625584,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "i9G9QgK9754",
+   "url": "https://youtube.com/shorts/i9G9QgK9754",
+   "title": "💞Radha ki Tamanna Hai ki Kanha ❤️mujhe mil jaaye✨#shorts #viral #love #trending #explore 🎇✨",
+   "channel": "जय साँवरिया सरकार 🙏",
+   "views": 622385,
+   "signals": [
+    "views far beyond subscribers",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "zzhQkPZrGdY",
+   "url": "https://youtube.com/shorts/zzhQkPZrGdY",
+   "title": "जोड़ी हो तो ऐसी हो श्री राधा कृष्ण जैसी हो #radhakrishna #bhaktisong#bhajan #trendingshorts #viral",
+   "channel": "Prabhu ji  ki bhakti ",
+   "views": 592242,
+   "signals": [
+    "views far beyond subscribers",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "Y9U-HPsqpVU",
+   "url": "https://youtube.com/shorts/Y9U-HPsqpVU",
+   "title": "🙏 प्रभु श्रीराम, माता सीता, लक्ष्मण और हनुमान जी की अद्भुत🌺दिव्य जोड़ी ❤️🚩 जय श्रीराम 🙏#",
+   "channel": "Abhishek Kumar",
+   "views": 582261,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "X35DCbGiVFE",
+   "url": "https://youtube.com/shorts/X35DCbGiVFE",
+   "title": "Bharat ka bacha jai Shri Ram Bhole 🤣🤣￼#subhashextravlogs #trending #rambhajan #funny #shortvideo",
+   "channel": "SUBHASH EXTRA VLOGS",
+   "views": 537884,
+   "signals": [
+    "spammy title",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "_ZIFM-6haU0",
+   "url": "https://youtube.com/shorts/_ZIFM-6haU0",
+   "title": "✨ जोड़ी हो तो ऐसी हो ,श्री राधे श्याम जैसी हो💖🙏 #radhakrishna #trending #ytshorts #shorts #viral",
+   "channel": "Monikashakti",
+   "views": 533976,
+   "signals": [
+    "views far beyond subscribers",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "cgQOICm3PHI",
+   "url": "https://youtube.com/shorts/cgQOICm3PHI",
+   "title": "🙏 Prabhu Shri Ram Murti 🙏🚩✨ Jai Shree Ram ❤️श्री राम",
+   "channel": "Naresh-Stone-Artist ",
+   "views": 502150,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "Ajf6nXvN8os",
+   "url": "https://youtube.com/shorts/Ajf6nXvN8os",
+   "title": "अद्भुत दृश्य ll जय श्री राम #ram #hanuman",
+   "channel": "MISHRA VLOG",
+   "views": 426161,
+   "signals": [
+    "views far beyond subscribers",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "wI_daXHcKVo",
+   "url": "https://youtube.com/shorts/wI_daXHcKVo",
+   "title": "🙏 प्रभु श्री राम, माता सीता और भक्त हनुमान जी की दिव्य झलक ❤️ जय श्री राम 🚩#",
+   "channel": "Abhishek Kumar",
+   "views": 400256,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "ley3NYk9Fk8",
+   "url": "https://youtube.com/shorts/ley3NYk9Fk8",
+   "title": "22.11.2026  जय श्री राम",
+   "channel": "Naresh Kumar",
+   "views": 11740231,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "hjnMVETUYTk",
+   "url": "https://youtube.com/shorts/hjnMVETUYTk",
+   "title": "Little Krishna#radhakrishna#shorts",
+   "channel": "kanha Bisht ",
+   "views": 1908495,
+   "signals": [
+    "views far beyond subscribers",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "wnqkb-POGCQ",
+   "url": "https://youtube.com/shorts/wnqkb-POGCQ",
+   "title": "🚩श्री राम और परशुराम जी का अद्भुत संवाद 🌹👃जय सियाराम 👃🌹",
+   "channel": "Rahul Yadav",
+   "views": 302501,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "1tDpRU0CmiQ",
+   "url": "https://youtube.com/shorts/1tDpRU0CmiQ",
+   "title": "रामायण -EP 30 -शूर्पणखा का खर-दूषण के पास जाना। खर दूषण का वध।रावण द्वारा शिव ताण्डव स्तोत्र की रचना",
+   "channel": "Shakti bhakti ai   ",
+   "views": 501883,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "Gn3inw_RQHE",
+   "url": "https://youtube.com/shorts/Gn3inw_RQHE",
+   "title": "Little Krishna#radhakrishna#shorts",
+   "channel": "kanha Bisht ",
+   "views": 689104,
+   "signals": [
+    "views far beyond subscribers",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  }
+ ],
+ "ideas_added": [
+  "facts:radar-radha-naam-granth",
+  "facts:radar-ram-behen-shanta",
+  "facts:radar-draupadi-laaj-kisne",
+  "kailash:radar-chhat-tapki",
+  "pov:radar-bheetar-dekho"
+ ],
+ "analysis_problems": []
+}

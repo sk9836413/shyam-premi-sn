@@ -5619,6 +5619,95 @@
     "added": "2026-11-28"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-radha-naam-granth",
+   "p": 2,
+   "deity": "krishna",
+   "name": "Radha ji",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Radha ka naam kis granth mein hai?",
+   "hook_hi": "राधा का नाम किस ग्रंथ में है?",
+   "angle": "The Bhagavata Purana speaks of the gopis and does not name Radha; her name is in the Brahmavaivarta Purana (Krishna Janma Khanda) and in Jayadeva's Gita Govinda, where she is the beloved. Tell it as a question the texts answer, with respect for both traditions, and end on the Radha-Krishna bhakti of the parampara.",
+   "cite": {
+    "work": "TODO: verify (likely Brahmavaivarta Purana, Krishna Janma Khanda; Gita Govinda of Jayadeva)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "radha naam",
+    "gita govinda"
+   ],
+   "from": {
+    "source": "viral-radar 2026-11-29",
+    "refs": [
+     "https://www.youtube.com/shorts/KsbVtLWNK_Y"
+    ],
+    "added": "2026-11-29"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-ram-behen-shanta",
+   "p": 2,
+   "deity": "ram",
+   "name": "Shri Ram parivar",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "hook": "Dashrath ki beti Shanta ka rahasya",
+   "hook_hi": "दशरथ की पुत्री शांता का रहस्य",
+   "angle": "Valmiki Bala Kand: Dashrath's daughter Shanta is given to the childless king Romapada of Anga, who raises her as his own; the rishi Rishyashringa later brings rain to Anga and marries her. Tell it as the lesser-known family thread of Ram's house, say which part is the text, and check which Ramayan versions name her.",
+   "cite": {
+    "work": "TODO: verify (likely Valmiki Ramayan, Bala Kand sarga 8-9)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "shanta ram",
+    "dashrath beti"
+   ],
+   "from": {
+    "source": "viral-radar 2026-11-29",
+    "refs": [
+     "https://www.youtube.com/watch?v=NAVI6D7aOjE"
+    ],
+    "added": "2026-11-29"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-draupadi-laaj-kisne",
+   "p": 2,
+   "deity": "krishna",
+   "name": "Draupadi aur Krishna",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Draupadi ki laaj kisne bachayi?",
+   "hook_hi": "द्रौपदी की लाज किसने बचाई?",
+   "angle": "Mahabharata, Sabha Parva: in the dice hall Draupadi calls on Krishna, and the text says the cloth keeps growing as it is pulled, so her dignity is kept. Tell the scene respectfully, with no mockery of anyone, and end on the faith that the Lord answers the one who calls him in trouble.",
+   "cite": {
+    "work": "TODO: verify (likely Mahabharata, Sabha Parva, chir-haran prasang)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "draupadi chir",
+    "krishna laaj"
+   ],
+   "from": {
+    "source": "viral-radar 2026-11-29",
+    "refs": [
+     "https://www.youtube.com/shorts/Sa3SjzBvlB4"
+    ],
+    "added": "2026-11-29"
+   },
+   "status": "idea"
   }
  ]
 }
