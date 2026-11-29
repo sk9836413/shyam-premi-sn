@@ -14,6 +14,23 @@
         "at": "2026-11-29T03:44:15.119Z"
       },
       "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-11-29-morning.jpg"
+    },
+    {
+      "key": "video",
+      "type": "video",
+      "source": "2026-11-29-morning-ravivar-surya-dev",
+      "fb": {
+        "claim": {
+          "run": "46226054791.1",
+          "at": "2026-11-29T04:44:04.219Z"
+        }
+      },
+      "ig": {
+        "claim": {
+          "run": "46226054791.1",
+          "at": "2026-11-29T04:44:04.219Z"
+        }
+      }
     }
   ]
 }
