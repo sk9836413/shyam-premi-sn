@@ -306,3 +306,4 @@
 - 2026-11-30-morning-somvar-mahadev | youtube: https://youtube.com/shorts/3febRNRuzuo (public at 2026-11-30T00:30:00.000Z) | status variant, made 29 Nov 12:40 IST | social: fb: https://www.facebook.com/reel/40385135221100771 (scheduled 2026-11-30T00:30:00.000Z) | ig: pending 2026-11-30T00:30:00.000Z
 - 2026-11-29-evening-sankat-mochan-varanasi-emotional | instagram: https://www.instagram.com/reel/DgU8O7iqYhN/
 - 2026-11-29-facts-ramayan-02-hanuman-naam | instagram: https://www.instagram.com/reel/DgU8VHshS6l/
+- 2026-11-30-facts-ramayan-03-ravan-naam | claim: 2026-11-30 facts by run 46266601354.1 at 2026-11-29T13:50:10.913Z
