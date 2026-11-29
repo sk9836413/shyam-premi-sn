@@ -1,0 +1,88 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "cinematic",
+  "release": "2026-11-30",
+  "publish_at": "17:00",
+  "topic": "ramayan-03-ravan-naam",
+  "slug": "2026-11-30-facts-ramayan-03-ravan-naam",
+  "title": "Ravan naam kisne diya",
+  "kicker": "Ramayan Tathya 3/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Ram",
+  "style": "hyper-real cinematic, golden epic light, dramatic depth, rich detail, traditional Indian devotional epic look, no text, no letters, no writing",
+  "hook": "Ravan ko naam kisne diya?",
+  "cover": "रावण नाम किसने दिया",
+  "cover_lines": ["रावण को यह", "नाम शिव जी", "ने दिया था!"],
+  "source": "Valmiki Ramayan, Uttar Kand, Sarga 16",
+  "deity": "Ravan / Shiv ji (Ramayan)",
+  "summary": "Ramayan Tathya 3/60: Kailash hilane par Dashanan ke 'rav' se Shiv ji ne naam diya Ravan (Valmiki Ramayan, Uttar Kand, Sarga 16)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up portrait of the ten-headed Ravan, regal and powerful, golden crown, solemn intense eyes, stormy golden light behind him, no text",
+      "tts": "क्या आप जानते हैं? रावण को यह नाम शिव जी ने दिया था!",
+      "sub": "Kya aap jaante hain? Ravan ko yeh naam Shiv ji ne diya tha!",
+      "motion": "in",
+      "animate": "stormy golden clouds drift slowly behind him as the light flickers across his crowns"
+    },
+    {
+      "beat": "fact",
+      "prompt": "the regal ten-headed Dashanan with mighty arms straining to lift the snowy Kailash mountain, golden dusk light, dust and clouds swirling, serene Shiv ji meditating high on the peak, no gore, no text",
+      "tts": "दशानन ने एक बार कैलाश पर्वत को हिलाने की कोशिश की।",
+      "sub": "Dashanan ne ek baar Kailash parvat ko hilane ki koshish ki.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Lord Shiv ji with matted locks, crescent moon and calm face, gently pressing the great Kailash mountain with his toe, Dashanan beneath the mountain, shockwaves of golden light and clouds rolling, no gore, no text",
+      "tts": "शिव जी ने पर्वत को दबाया, तो वह बहुत ज़ोर से चिल्लाया।",
+      "sub": "Shiv ji ne parvat ko dabaya, to woh bahut zor se chillaya.",
+      "motion": "in",
+      "animate": "golden shockwave ripples outward and the clouds roll around the mountain"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Lord Shiv ji standing on the Kailash peak, pleased and calm, speaking to the kneeling Dashanan, the three worlds shown as glowing sky, earth and heavens trembling softly below, golden light, no text",
+      "tts": "शिव जी ने प्रसन्न होकर कहा, तुम्हारे इस रव से तीनों लोक काँप उठे। इसलिए तुम्हारा नाम रावण होगा।",
+      "sub": "Shiv ji ne prasann hokar kaha, tumhare is 'rav' se teeno lok kaanp uthe, isliye tumhara naam Ravan hoga.",
+      "motion": "out"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Uttar Kand, Sarga 16",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand in a quiet forest hermitage, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के उत्तरकांड में है।",
+      "sub": "Valmiki Ramayan, Uttar Kand, Sarga 16",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "Lord Shiv ji seated in peaceful meditation on snowy Kailash at golden hour, a small glowing diya before him, calm hopeful mood, no text",
+      "tts": "नाम कर्म से बनता है; जैसा कर्म, वैसी पहचान।",
+      "sub": "Naam karm se banta hai; jaisa karm, waisi pehchaan.",
+      "motion": "in",
+      "animate": "the diya flame flickers gently and soft golden light glows around him"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री राम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Shri Ram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "When Dashanan (Ravan) tried to shake Kailash, Shiv ji pressed the mountain and Ravan cried out; Shiv ji, pleased, said the three worlds cried out in fear at that rava, so he would be named Ravan.",
+      "source": "Valmiki Ramayan, Uttar Kand, Sarga 16",
+      "sources": ["https://heritage.iitk.ac.in/VRAM/7.16.38", "https://sanskritdocuments.org/mirrors/ramayana/utf/7_uttarakanda_16.html"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 3/60: Ravan naam kisne diya? | रामायण तथ्य 3: रावण नाम #Shorts",
+  "youtube_description": "Ramayan Tathya 3/60: Ravan ko yeh naam Shiv ji ne diya tha.\nKailash parvat dabne par Dashanan ke 'rav' se tino lok kaanp uthe, tabhi Ravan naam mila.\nरावण को यह नाम शिव जी ने दिया था: वाल्मीकि रामायण का प्रसंग।\nSource: Valmiki Ramayan, Uttar Kand, Sarga 16\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Har Har Mahadev 🙏\n#ramayan #facts #ravan #mahadev",
+  "youtube_tags": "Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, वाल्मीकि रामायण, Ravan naam, रावण नाम, Shiv ji, शिव जी, Kailash, कैलाश, Ramayan Tathya",
+  "instagram_caption": "Ravan ko yeh naam Shiv ji ne diya tha! Kailash ki yeh kahani Valmiki Ramayan, Uttar Kand mein hai. Aisi rochak baaton ke liye follow karein.\n#Ramayan #HarHarMahadev #Ravan #RamayanFacts",
+  "facebook_caption": "हर हर महादेव 🙏 क्या आपने रावण नाम की यह कथा पहले सुनी थी?\nदशानन के रव से तीनों लोक काँप उठे, तब शिव जी ने यह नाम दिया।\nValmiki Ramayan, Uttar Kand ka prasang.\n#Mahadev #Shiv #Bhakti"
+}
