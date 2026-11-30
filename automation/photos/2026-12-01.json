@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-01",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "hanuman-garhi",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/hanuman-garhi/commons-hanuman-garhi-temple-20-c27d21.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-01T01:00:00.000Z",
+      "igAt": "2026-12-01T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-01-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Mangalvar ka din Hanuman ji ko samarpit hai.\nअयोध्या की हनुमान गढ़ी के दर्शन करके दिन की शुरुआत करें।\nSankat haran Bajrangbali ka naam lete hi man ko shaanti milti hai.\nJai Bajrangbali.\nAapne Hanuman Garhi ke darshan kab kiye the?\n\n📷 Photo: Immanuelle, CC BY 4.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Hanuman_Garhi_Temple-20.jpg\n\n#HanumanGarhi #Ayodhya #JaiBajrangbali #Hanuman #MangalvarSpecial",
+      "fbCaption": "सुप्रभात 🙏 जय बजरंगबली। क्या आपने कभी अयोध्या की हनुमान गढ़ी के दर्शन किए हैं?\nमंगलवार का दिन हनुमान जी को समर्पित है।\nसंकट मोचन बजरंगबली की कृपा आप पर बनी रहे।\n\n📷 Photo: Immanuelle, CC BY 4.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Hanuman_Garhi_Temple-20.jpg\n\n#Hanuman #JaiBajrangbali #HanumanGarhi",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1624722936337337",
+        "scheduled": "2026-12-01T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-01T03:43:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}

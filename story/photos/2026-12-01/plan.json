@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-01",
+  "weekday": "Mangalvar",
+  "festival": null,
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-12-01T01:00:00.000Z",
+      "igAt": "2026-12-01T03:43:00.000Z",
+      "kind": "darshan",
+      "temple": "hanuman-garhi",
+      "templeName": "Hanuman Garhi, Ayodhya",
+      "category": "hanuman",
+      "photos": [
+        {
+          "file": "footage/hanuman-garhi/commons-hanuman-garhi-temple-20-c27d21.jpg",
+          "credit": "Photo: Immanuelle, CC BY 4.0, via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Hanuman_Garhi_Temple-20.jpg",
+          "licence": "CC BY 4.0",
+          "author": "Immanuelle",
+          "title": "File:Hanuman Garhi Temple-20.jpg"
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    }
+  ]
+}
