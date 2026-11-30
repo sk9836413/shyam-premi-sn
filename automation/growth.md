@@ -12,6 +12,7 @@ Data API lifetime views: younger videos have had less time, so compare "views pe
 | 2026-11-09 | 43 | 4558 | 106 |
 | 2026-11-16 | 47 | 6055 | 134 |
 | 2026-11-23 | 51 | 8784 | 159 |
+| 2026-11-30 | 52 | 10500 | 189 |
 
 ## Facts review 2026-11-25
 
@@ -49,6 +50,109 @@ time); judge on views per day of age and the first-24-h views against the 09:30 
 it was already scheduled) and the 08:30 Janmotsav statusday (20 Nov). Few data points (1 owner Short a day, ~2
 statusday Shorts in 2 weeks): keep the new times unless they are clearly worse; YouTube says Shorts are not ranked by
 upload hour, so this is a tie-breaker about when the audience is awake and searching.
+
+## Week of 2026-11-30
+
+| Window | Dates | Uploads | Shorts | Avg views/Short | Avg views/Short/day of age | Shorts with <=15 views | Best Short |
+|---|---|---|---|---|---|---|---|
+| Before (3-6 a day) | 2026-11-02 to 2026-11-08 (7 d) | 29 (4.1/day) | 23 | 88.2 | 3.6 | 10 | 806: Choti Diwali Status 2026 / छोटी दिवाली स्टेटस वीडियो #Shorts |
+| After (max 3 a day) | 2026-11-10 to 2026-11-16 (7 d) | 30 (4.3/day) | 26 | 48.6 | 3 | 12 | 243: Chhath Usha Arghya Status 2026 / छठ उषा अर्घ्य स्टेटस वीडियो |
+| Last 7 days | 2026-11-23 to 2026-11-29 (7 d) | 31 (4.4/day) | 31 | 45.6 | 9.7 | 16 | 648: Happy Kartik Purnima Status 2026 ✨ / कार्तिक पूर्णिमा स्टेटस |
+
+- Average views per Short, after vs before: **-45%** (48.6 vs 88.2).
+
+By format, videos public 2026-11-16 to 2026-11-29 (facts variant / art / length, loop vs veer and the evening hook A/B are rows of their own):
+
+| Format | Videos | Avg views | Avg views/day of age | Best |
+|---|---|---|---|---|
+| festival status | 14 | 239.9 | 26.5 | 956: Gopashtami Status 2026 / गोपाष्टमी स्टेटस वीडियो # |
+| facts story | 1 | 60 | 4.7 | 60: Khatu Shyam ke 5 naam ka rahasya 😱 #facts / Khatu |
+| facts 100-180 s | 1 | 60 | 4.7 | 60: Khatu Shyam ke 5 naam ka rahasya 😱 #facts / Khatu |
+| day status | 5 | 27.6 | 6.7 | 58: Guruvar Sai Baba Status / गुरुवार साईं बाबा स्टेटस |
+| time test: owner 07:15 | 9 | 24.6 | 7.9 | 47: Khatu Shyam Gulab Shringar Darshan / गुलाब श्रृंगा |
+| evening darshan (name hook) | 4 | 23.5 | 7 | 36: Baba Ramdev ji Ramdevra Darshan / बाबा रामदेव जी र |
+| owner | 10 | 22.9 | 7.2 | 47: Khatu Shyam Gulab Shringar Darshan / गुलाब श्रृंगा |
+| movie | 5 | 20.8 | 1.7 | 59: Khatu Shyam ji ki Amar Katha Part 1 / खाटू श्याम ज |
+| time test: statusday 08:30 | 1 | 20 | 2 | 20: Khatu Shyam Birthday Status 2026 / खाटू श्याम जन्म |
+| facts art cinematic | 4 | 18.8 | 1.6 | 60: Khatu Shyam ke 5 naam ka rahasya 😱 #facts / Khatu |
+| bhajan Short | 2 | 18.5 | 1.3 | 19: Usha Arghya Geet 2026 / Chhath Puja Song / Bhakti  |
+| facts art illustrated | 2 | 10 | 3.7 | 16: Ganesh puja mein Tulsi varjit kyun? 😱 #facts / Ga |
+| pov | 1 | 10 | 3.3 | 10: Reels ke liye time hai, maa ke phone ke liye? 👀 / |
+| facts kyun | 3 | 9 | 1.4 | 16: Ganesh puja mein Tulsi varjit kyun? 😱 #facts / Ga |
+| morning darshan | 2 | 8 | 2.4 | 13: Trinetra Ganesh Darshan, Ranthambore / त्रिनेत्र ग |
+| time test: owner 22:19 | 1 | 8 | 0.8 | 8: Khatu Shyam Baba Safed Shringar Darshan / खाटू श्य |
+| facts 45-65 s | 5 | 7 | 1.9 | 16: Ganesh puja mein Tulsi varjit kyun? 😱 #facts / Ga |
+| long | 1 | 7 | 0.5 | 7: Chhath Surya Mandir, Parana aur Niyam / छठ सूर्य म |
+| time test: statusday 07:30 | 1 | 6 | 1 | 6: Happy Dev Deepawali Kashi Status 2026 ✨ / काशी देव |
+| facts ramayan | 2 | 4 | 2.5 | 4: Ramayan Tathya 2/60: Hanuman naam kaise pada? / रा |
+| noon | 1 | 3 | 0.6 | 3: Karni Mata Mandir Deshnoke Katha / करणी माता मंदिर |
+| evening darshan (emotional hook) | 5 | 2.8 | 0.9 | 8: Jab Himmat Tute, Salasar Balaji Darshan / जब हिम्म |
+| kailash | 2 | 1.5 | 0.5 | 2: 😱 चाँद निकलने तक भूखे रहे मूषक जी! फिर गणेश जी ने |
+
+### Retention (Shorts feed): the last 30 public Shorts, YouTube Analytics to 2026-11-30
+
+"Kept at N s" = audienceWatchRatio at that second (share of views still watching; replays push it above 100%). Relative
+retention 1.0 = like other YouTube videos of that length. "Viewed vs swiped away" is not in the API: see Studio.
+
+| Format | Shorts (with curve) | Avg length | Avg views | Avg % viewed | Kept at 0 s | Kept at 3 s | Drop in first 3 s | End (>100 = replays) | Rel. retention at 3 s | Search % | Shorts feed % | Likes+comments+shares /100 views | Shares | Subs gained |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| status | 9 (2) | 19.3 s | 90 | 40.1% | 110.4% | 84.4% | 26.2 pts | 15.6% | 0.25 | 65.1% | 18.7% | 4.6 | 18 | 0 |
+| darshan | 13 (1) | 21.1 s | 14.5 | 43.5% | 120% | 110% | 10 pts | 20% | 0.26 | 24.5% | 70.6% | 7.9 | 0 | 0 |
+| owner | 1 (0) | 12 s | 36 | 74.5% | - | - | - | - | - | 0% | 96.4% | 8.3 | 0 | 0 |
+| facts | 3 (0) | 36.3 s | 6.7 | 81.9% | - | - | - | - | - | 23.5% | 64.7% | 15 | 0 | 0 |
+| pov | 1 (0) | 67 s | 10 | 42.3% | - | - | - | - | - | 0% | 0% | 30 | 2 | 0 |
+| katha | 1 (0) | 101 s | 3 | 100% | - | - | - | - | - | 33.3% | 0% | 33.3 | 0 | 0 |
+| kailash | 2 (0) | 58 s | 1 | 101.9% | - | - | - | - | - | - | - | 50 | 0 | 0 |
+
+### Shorts of the last 7 days (2026-11-23 to 2026-11-29, YouTube Analytics to 2026-11-30)
+
+| Short | Format | Length | Views | Engaged views | Avg % viewed | Shorts feed % | Search % |
+|---|---|---|---|---|---|---|---|
+| Sankat Mochan Hanuman Darshan / जब संकट आए… संकट मोचन स | darshan | 21 s | 0 | - | - | - | - |
+| Ramayan Tathya 2/60: Hanuman naam kaise pada? / रामायण  | facts | 32 s | 0 | - | - | - | - |
+| Pandal Se Darshan Tak / खाटू श्याम बाबा के दर्शन / Jai  | darshan | 31 s | 0 | - | - | - | - |
+| Sunday Surya Dev Status / रविवार सूर्य नारायण स्टेटस वी | status | 19 s | 0 | - | - | - | - |
+| Ambaji Mata Dham Darshan / अंबाजी माता धाम दर्शन | darshan | 21 s | 0 | - | - | - | - |
+| 😱 गणेश जी हार मानने वाले थे! फिर माता पार्वती ने जो सु | kailash | 74 s | 0 | - | - | - | - |
+| Shyam Baba Pandal Darshan / श्याम बाबा पंडाल दर्शन / Ja | darshan | 16 s | 5 | 0 | 0% | - | - |
+| Saturday Shani Dev Status / शनिवार शनि महाराज स्टेटस वी | status | 18 s | 5 | 4 | 6.81% | - | - |
+| Waqt Bura Ho, Mahakal Darshan / जब वक़्त बुरा हो… महाका | darshan | 33 s | 2 | 0 | 0% | 100% | 0% |
+| Trinetra Ganesh Darshan, Ranthambore / त्रिनेत्र गणेश द | darshan | 30 s | 13 | 2 | 15.329999999999998% | 72.7% | 27.3% |
+| Reels ke liye time hai, maa ke phone ke liye? 👀 / Ghar | pov | 67 s | 10 | 8 | 42.25% | 0% | 0% |
+| Shyam Baba Jyot Aur Darshan / ज्योत और दर्शन / Jai Shre | darshan | 15 s | 19 | 5 | 38.53% | 100% | 0% |
+| Sankashti Chaturthi Status 2026 🙏 / संकष्टी चतुर्थी स् | status | 19 s | 48 | 30 | 13.84% | 0% | 0% |
+| Baba Ramdev ji Ramdevra Darshan / बाबा रामदेव जी रामदेव | darshan | 21 s | 20 | 6 | 20% | 5% | 95% |
+| Ramayan Tathya 1/60: Pehla shlok kaise bana? / रामायण त | facts | 42 s | 4 | 1 | 100.48000000000002% | 0% | 100% |
+| 😱 चाँद निकलने तक भूखे रहे मूषक जी! फिर गणेश जी ने जो क | kailash | 42 s | 2 | 1 | 101.9% | - | - |
+| Baba Shyam Ka Darbar / बाबा श्याम का दरबार / Jai Shree  | owner | 12 s | 36 | 7 | 74.47% | 96.4% | 0% |
+| Thursday Vishnu ji Status / गुरुवार श्री हरि स्टेटस वीड | status | 19 s | 47 | 9 | 93.38% | 96.3% | 3.7% |
+| Sab Saath Chhod Dein, Mahadev Darshan / सब साथ छोड़ दें | darshan | 21 s | 1 | 0 | 0% | 0% | 0% |
+| Ganesh puja mein Tulsi varjit kyun? 😱 #facts / Ganesh  | facts | 35 s | 16 | 6 | 63.36999999999999% | 73.3% | 13.3% |
+| Karni Mata Mandir Deshnoke Katha / करणी माता मंदिर देशन | katha | 101 s | 3 | 1 | 100% | 0% | 33.3% |
+| Shyam Baba Laal Shringar Darshan / लाल श्रृंगार दर्शन / | darshan | 13 s | 46 | 11 | 69.57% | 100% | 0% |
+| Ganpati Bappa Status / गणपति बप्पा स्टेटस वीडियो | status | 27 s | 13 | 5 | 78.12% | 66.7% | 33.3% |
+| Mehandipur Balaji Dham Darshan / मेहंदीपुर बालाजी धाम द | darshan | 20 s | 29 | 5 | 39.78% | 34.5% | 58.6% |
+| Happy Dev Deepawali Kashi Status 2026 ✨ / काशी देव दीपा | status | 18 s | 6 | 3 | 17.13% | 33.3% | 0% |
+| Khatu Shyam Gulab Shringar Darshan / गुलाब श्रृंगार दर् | darshan | 12 s | 47 | 9 | 206.55% | 87.9% | 3% |
+| Happy Kartik Purnima Status 2026 ✨ / कार्तिक पूर्णिमा स | status | 18 s | 647 | 304 | 42.03% | 6.1% | 77.9% |
+| Happy Dev Deepawali Status 2026 ✨ / देव दीपावली स्टेटस  | status | 18 s | 44 | 23 | 29.609999999999996% | 13.6% | 63.6% |
+| Jab Himmat Tute, Salasar Balaji Darshan / जब हिम्मत टूट | darshan | 20 s | 7 | 1 | 45.45% | 71.4% | 0% |
+
+- Totals: 1070 views, 441 engaged views; average % viewed 52.1% (mean of the Shorts).
+- Top 3 by Shorts feed share (at least 10 views): 1. Shyam Baba Laal Shringar Darshan / लाल श्रृंगार दर्शन / (100% feed, 46 views, 69.57% viewed); 2. Shyam Baba Jyot Aur Darshan / ज्योत और दर्शन / Jai Shre (100% feed, 19 views, 38.53% viewed); 3. Baba Shyam Ka Darbar / बाबा श्याम का दरबार / Jai Shree  (96.4% feed, 36 views, 74.47% viewed).
+- **Viewed vs swiped away** is not in the YouTube Analytics API: owner, please send the Studio number (Content -> the Short -> Analytics -> Engagement) for the top 3 above.
+- **Instagram / Facebook insights** are not available through the API (the token lacks the insights permission): owner, please send a screenshot of Instagram Insights (Reels: watch time, sends/reach, likes/reach of the top 3) and the Facebook Professional Dashboard (Reels plays, last 7 days).
+
+### What's working outside (viral radar, last 7 days; automation/viral-radar.md)
+
+- 191 truly viral devotional Shorts in 7 days (>= 100k or 30k in 3 days, >= 5x their channel's median).
+- Hooks: name / plain 105, other question 13, जब… 12, emotional-motivational line 12.
+- Formats: other 91, facts 34, katha 19, kailash 15; deities: shiv 54, krishna 33, ram 30, devi 22.
+- Art: cinematic 34, real-photo 18, illustrated 10, murti-darshan 5; length: <=30 s 101, 31-60 s 36, 121-180 s 34, 61-120 s 20.
+- Best: "जब वृद्ध के प्राण लेने पहुँचे यमराज, तो महादेव को झाड़ू लगात" 8.2 L (6011.8x, जब…); "#mahabharth के अनुसार पांडवों, कर्ण और द्रौपदी का जन्म इन दे" 4.1 L (1689.6x, other question); "लक्ष्मण 14 साल तक क्यों नहीं सोए? 😱 उर्मिला ने किया था सबसे" 11.9 L (1488.5x, 😱 क्यों?).
+- New ideas in the banks (status "idea", citation to verify): facts:radar-andhak-janm, facts:radar-kali-krodh-shiv, facts:radar-vidur-neeti, kailash:radar-der-se-ghar-aaye, pov:radar-jalan-shant, facts:radar-khatu-lakhdatar, facts:radar-shiv-sharabh-roop, facts:radar-hanuman-sanjeevani-pahad, kailash:radar-chudiyan-gayab, pov:radar-mandir-na-ja-paaye, facts:radar-trimbak-teen-mukh, facts:radar-angarmoti-naam, kailash:radar-chhata-kisne-liya, pov:radar-line-dhairya, facts:radar-pandav-devta-ansh, facts:radar-janki-kund-rahasya, facts:radar-jatasur-chhal, kailash:radar-mushak-ghamand, pov:radar-smaran-samay, facts:radar-gajasur-pet-mahadev, facts:radar-nandi-shilad-putra, kailash:radar-trishul-chhupa, pov:radar-mrityu-ka-dar, facts:radar-nagpash-ram-lakshman, facts:radar-gita-3-35-svadharma, facts:radar-leta-hanuman-prayagraj, kailash:radar-nandi-ghanti-kho-gayi, pov:radar-bachchon-ko-kahani, facts:radar-radha-naam-granth, facts:radar-ram-behen-shanta, facts:radar-draupadi-laaj-kisne, kailash:radar-chhat-tapki, pov:radar-bheetar-dekho.
+
+- Subscribers: **52** (+9 since 2026-11-09), +1 since 2026-11-23.
 
 ## Week of 2026-11-23
 
