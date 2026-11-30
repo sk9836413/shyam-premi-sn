@@ -309,3 +309,4 @@
 - 2026-11-30-facts-ramayan-03-ravan-naam | claim: 2026-11-30 facts by run 46266601354.1 at 2026-11-29T13:50:10.913Z
 - 2026-11-30-facts-ramayan-03-ravan-naam | youtube: https://youtube.com/shorts/MAGZZn49HRo (public at 2026-11-30T11:30:00.000Z) | facts ramayan/cinematic, 33 s, made 29 Nov 19:20 IST | social: fb: https://www.facebook.com/reel/1169141172166412 (scheduled 2026-11-30T11:30:00.000Z) | ig: pending 2026-11-30T11:30:00.000Z
 - 2026-11-30-morning-somvar-mahadev | instagram: https://www.instagram.com/reel/DgWd6G4zdcg/
+- 2026-11-30-evening-khatu-shyam-teen-baan-dhari | claim: 2026-11-30 evening by run 46358102888.1 at 2026-11-30T05:37:21.761Z
