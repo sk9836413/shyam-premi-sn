@@ -134,3 +134,4 @@
 2026-11-30 | morning | 2026-11-30-morning-somvar-mahadev | Somvar Shiv ji | Day status Short "Somvar Shiv ji Status" (12-20 s loop, download link), public 06:00 IST
 2026-11-30 | facts | 2026-11-30-facts-ramayan-03-ravan-naam | Ravan / Shiv ji (Ramayan) | Ramayan Tathya 3/60: Kailash hilane par Dashanan ke 'rav' se Shiv ji ne naam diya Ravan (Valmiki Ramayan, Uttar Kand, Sarga 16) (variant ramayan, art cinematic, 33 s)
 2026-11-30 | evening | 2026-11-30-evening-khatu-shyam-teen-baan-dhari | Khatu Shyam ji (Barbarik, lok katha) | Darshan Short: Teen Baan Dhari kyun kehte hain, Barbarik ke teen baan (manyata), sheesh darshan, Haare ka Sahara jaikara (even day, name-first curiosity hook, 4 scenes + endcard; trend file 30 Nov missing, used 27 Nov; Khatu last evening 21 Nov)
+2026-11-30 | eve | 2026-11-30-eve-kaal-bhairav-jayanti | Kaal Bhairav Jayanti | status Short variant 1 "Kaal Bhairav Jayanti Status 2026 🙏" (12-20 s loop, download link), public 20:00 IST
