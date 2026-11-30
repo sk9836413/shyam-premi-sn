@@ -314,3 +314,4 @@
 - 2026-11-30-eve-kaal-bhairav-jayanti | claim: 2026-11-30 eve by run 46358102888.1 at 2026-11-30T06:04:45.630Z
 - 2026-11-30-eve-kaal-bhairav-jayanti | youtube: https://youtube.com/shorts/UdIiAayfB3Q (public at 2026-11-30T14:30:00.000Z) | status variant, made 30 Nov 11:35 IST | social: fb: https://www.facebook.com/reel/1127724493585052 (scheduled 2026-11-30T14:30:00.000Z) | ig: pending 2026-11-30T14:30:00.000Z
 - 2026-12-01-status-kalbhairav-ashtami | claim: 2026-12-01 status by run 46358102888.1 at 2026-11-30T06:05:52.192Z
+- 2026-12-01-status-kalbhairav-ashtami | youtube: https://youtube.com/shorts/TL0I89YJS38 (public at 2026-11-30T19:00:00.000Z) | status variant, made 30 Nov 11:36 IST | social: fb: https://www.facebook.com/reel/1191611703219953 (scheduled 2026-11-30T19:00:00.000Z) | ig: pending 2026-11-30T19:00:00.000Z
