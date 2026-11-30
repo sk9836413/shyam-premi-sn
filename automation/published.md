@@ -311,3 +311,4 @@
 - 2026-11-30-morning-somvar-mahadev | instagram: https://www.instagram.com/reel/DgWd6G4zdcg/
 - 2026-11-30-evening-khatu-shyam-teen-baan-dhari | claim: 2026-11-30 evening by run 46358102888.1 at 2026-11-30T05:37:21.761Z
 - 2026-11-30-evening-khatu-shyam-teen-baan-dhari | youtube: https://youtube.com/shorts/K-XHdehEvCQ (public at 2026-11-30T13:30:00.000Z) | social: fb: https://www.facebook.com/reel/1823168855563930 (scheduled 2026-11-30T13:00:00.000Z) | ig: pending 2026-11-30T13:30:00.000Z
+- 2026-11-30-eve-kaal-bhairav-jayanti | claim: 2026-11-30 eve by run 46358102888.1 at 2026-11-30T06:04:45.630Z
