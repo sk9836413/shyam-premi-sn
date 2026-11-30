@@ -1,0 +1,135 @@
+{
+ "batch": "bhajan-2026w49",
+ "songs": [
+  {
+   "slot": 1,
+   "deity": "khatu",
+   "mood": "thaath",
+   "festival": "ekadashi",
+   "title_hi": "उत्पन्ना एकादशी श्याम",
+   "title_roman": "Utpanna Ekadashi Shyam",
+   "lyrics": "[chorus]\nआज एकादशी आई, झूमे श्याम के प्यारे\nखाटू वाले श्याम की जय, गूंजे सारे नज़ारे\n[verse]\nव्रत रखा है मन से हमने, दीप जलाया द्वार\nशीश के दानी तेरे दर पे, आए हैं हर बार\n[chorus]\nआज एकादशी आई, झूमे श्याम के प्यारे\nखाटू वाले श्याम की जय, गूंजे सारे नज़ारे",
+   "public_domain_text": null
+  },
+  {
+   "slot": 2,
+   "deity": "shiv",
+   "mood": "thaath",
+   "festival": "pradosh",
+   "title_hi": "रवि प्रदोष का डमरू",
+   "title_roman": "Ravi Pradosh Ka Damru",
+   "lyrics": "[chorus]\nडम डम डमरू बाजे, भोले के द्वार\nरवि प्रदोष की संध्या में, गूंजे जयकार\n[verse]\nजल चढ़ाएं बेलपत्र से, महादेव के नाम\nहर हर बोलो मिलकर सारे, बनते बिगड़े काम\n[chorus]\nडम डम डमरू बाजे, भोले के द्वार\nरवि प्रदोष की संध्या में, गूंजे जयकार",
+   "public_domain_text": null
+  },
+  {
+   "slot": 3,
+   "deity": "shiv",
+   "mood": "thaath",
+   "festival": "shivratri",
+   "title_hi": "मासिक शिवरात्रि की रात",
+   "title_roman": "Masik Shivratri Ki Raat",
+   "lyrics": "[chorus]\nजागो जागो रात है शिव की, बोलो हर हर महादेव\nढोल बजाओ नाचो गाओ, जय जय शंकर देव\n[verse]\nगंगा जटा में सोहे, माथे चंदा प्यारा\nनीलकंठ की भक्ति से ही, खुलता है उजियारा\n[chorus]\nजागो जागो रात है शिव की, बोलो हर हर महादेव\nढोल बजाओ नाचो गाओ, जय जय शंकर देव",
+   "public_domain_text": null
+  },
+  {
+   "slot": 4,
+   "deity": "khatu",
+   "mood": "thaath",
+   "festival": null,
+   "title_hi": "श्याम धणी का दरबार",
+   "title_roman": "Shyam Dhani Ka Darbar",
+   "lyrics": "[chorus]\nसज गया दरबार मेरे श्याम धणी का\nभक्तों की लगी कतार, मेरे श्याम धणी का\n[verse]\nहारे का सहारा बनके, सबको गले लगाता\nलखदातार हमारा सांवरा, सबकी झोली भरता\n[chorus]\nसज गया दरबार मेरे श्याम धणी का\nभक्तों की लगी कतार, मेरे श्याम धणी का",
+   "public_domain_text": null
+  },
+  {
+   "slot": 5,
+   "deity": "khatu",
+   "mood": "bhaavuk",
+   "festival": null,
+   "title_hi": "हारा हूँ तेरे द्वार",
+   "title_roman": "Hara Hoon Tere Dwar",
+   "lyrics": "[chorus]\nहारा हुआ आया हूँ मैं, तेरे द्वार ओ श्याम\nथाम ले मेरा हाथ बाबा, बस तेरा ही नाम\n[verse]\nआँखों में आँसू हैं लेकिन, मन में तेरी आस\nशीश के दानी तू ही मेरा, सबसे सच्चा खास\n[chorus]\nहारा हुआ आया हूँ मैं, तेरे द्वार ओ श्याम\nथाम ले मेरा हाथ बाबा, बस तेरा ही नाम",
+   "public_domain_text": null
+  },
+  {
+   "slot": 6,
+   "deity": "shiv",
+   "mood": "thaath",
+   "festival": null,
+   "title_hi": "शिव शंभू का नाम",
+   "title_roman": "Shiv Shambhu Ka Naam",
+   "lyrics": "[chorus]\nशिव शिव बोलो भोले का जयकारा लगाओ\nमस्ती में झूमो गाओ, भोले को मनाओ\n[verse]\nभस्म रमाए बैठा जोगी, कैलाश का वासी\nडमरू वाला दानी बाबा, हर लेता उदासी\n[chorus]\nशिव शिव बोलो भोले का जयकारा लगाओ\nमस्ती में झूमो गाओ, भोले को मनाओ",
+   "public_domain_text": null
+  },
+  {
+   "slot": 7,
+   "deity": "hanuman",
+   "mood": "thaath",
+   "festival": null,
+   "title_hi": "बजरंग बली का जयकारा",
+   "title_roman": "Bajrang Bali Ka Jaikara",
+   "lyrics": "[chorus]\nबोलो बजरंग बली की जय, बालाजी की जय\nसंकट मोचन हनुमान की जय, हर पल हर समय\n[verse]\nलाल सिंदूर चढ़ा है तन पे, गदा है कंधे पर\nराम नाम का रसिया है ये, झूमे हर घर घर\n[chorus]\nबोलो बजरंग बली की जय, बालाजी की जय\nसंकट मोचन हनुमान की जय, हर पल हर समय",
+   "public_domain_text": null
+  },
+  {
+   "slot": 8,
+   "deity": "khatu",
+   "mood": "thaath",
+   "festival": null,
+   "title_hi": "खाटू नगरी चलो",
+   "title_roman": "Khatu Nagri Chalo",
+   "lyrics": "[chorus]\nचलो चलो खाटू नगरी, श्याम बुलाए\nनिशान उठाए भक्त चले, श्याम बुलाए\n[verse]\nनीले घोड़े का वो सवार, सबका है रखवाला\nहारे का है साथी बाबा, सबसे प्यारा निराला\n[chorus]\nचलो चलो खाटू नगरी, श्याम बुलाए\nनिशान उठाए भक्त चले, श्याम बुलाए",
+   "public_domain_text": null
+  },
+  {
+   "slot": 9,
+   "deity": "krishna",
+   "mood": "bhaavuk",
+   "festival": null,
+   "title_hi": "वासुदेव मंत्र और कान्हा",
+   "title_roman": "Vasudev Mantra Aur Kanha",
+   "lyrics": "[chorus]\nॐ नमो भगवते वासुदेवाय\nमेरे कान्हा तेरा नाम गाऊं\n[verse]\nमन की हर उलझन मेरी, तेरे चरणों में रख दूं\nगोविंद तेरी शरण में आकर, चैन सुकून मैं पा लूं\n[chorus]\nॐ नमो भगवते वासुदेवाय\nमेरे कान्हा तेरा नाम गाऊं",
+   "public_domain_text": "Vedic / Vaishnava mantra: Om Namo Bhagavate Vasudevaya"
+  },
+  {
+   "slot": 10,
+   "deity": "ganesh",
+   "mood": "thaath",
+   "festival": null,
+   "title_hi": "गणपति बप्पा आ जाओ",
+   "title_roman": "Ganpati Bappa Aa Jao",
+   "lyrics": "[chorus]\nगणपति गणपति बोलो, ढोल बजाओ रे\nगणेश जी के आगे, सब मिल गाओ रे\n[verse]\nमोदक का भोग लगाओ, दूर्वा चढ़ाओ\nविघ्न हरो मंगल करो, सबके घर आओ\n[chorus]\nगणपति गणपति बोलो, ढोल बजाओ रे\nगणेश जी के आगे, सब मिल गाओ रे",
+   "public_domain_text": null
+  },
+  {
+   "slot": 11,
+   "deity": "khatu",
+   "mood": "bhaavuk",
+   "festival": null,
+   "title_hi": "श्याम तेरे सहारे",
+   "title_roman": "Shyam Tere Sahare",
+   "lyrics": "[chorus]\nश्याम तेरे सहारे जीता हूँ मैं\nतेरा नाम लेके हर दुख पीता हूँ मैं\n[verse]\nजब कोई न था साथ मेरे, तूने थामा हाथ\nखाटू वाले बाबा मेरे, रखना सिर पे हाथ\n[chorus]\nश्याम तेरे सहारे जीता हूँ मैं\nतेरा नाम लेके हर दुख पीता हूँ मैं",
+   "public_domain_text": null
+  },
+  {
+   "slot": 12,
+   "deity": "shiv",
+   "mood": "bhaavuk",
+   "festival": null,
+   "title_hi": "भोले मेरे मन में",
+   "title_roman": "Bhole Mere Man Mein",
+   "lyrics": "[chorus]\nभोले मेरे मन में बसना, बस इतनी सी आस\nतेरे चरणों में ही रहना, है मेरा विश्वास\n[verse]\nशांत करो मन की ये लहरें, दे दो थोड़ा प्यार\nमहादेव तू ही सहारा, तू ही है आधार\n[chorus]\nभोले मेरे मन में बसना, बस इतनी सी आस\nतेरे चरणों में ही रहना, है मेरा विश्वास",
+   "public_domain_text": null
+  },
+  {
+   "slot": 13,
+   "deity": "hanuman",
+   "mood": "bhaavuk",
+   "festival": null,
+   "title_hi": "बालाजी मेरे साथ",
+   "title_roman": "Balaji Mere Sath",
+   "lyrics": "[chorus]\nबालाजी मेरे साथ रहना, हर राह में हर घड़ी\nहनुमान तेरे नाम से ही, मुश्किल लगे छोटी बड़ी\n[verse]\nराम का नाम जपते जपते, तू आया मेरे पास\nथका हूँ पर टूटा नहीं हूँ, तुझसे है विश्वास\n[chorus]\nबालाजी मेरे साथ रहना, हर राह में हर घड़ी\nहनुमान तेरे नाम से ही, मुश्किल लगे छोटी बड़ी",
+   "public_domain_text": null
+  }
+ ]
+}
