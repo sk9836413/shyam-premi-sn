@@ -5708,6 +5708,92 @@
     "added": "2026-11-29"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-ahiravan-patal",
+   "p": 2,
+   "deity": "hanuman",
+   "name": "Hanuman ji aur Ahiravan (Patal)",
+   "playlist": "Hanuman ji ki Kathayein",
+   "label": "scripture",
+   "hook": "Patal mein Hanuman ji kisse lade?",
+   "hook_hi": "पाताल में हनुमान जी किससे लड़े?",
+   "angle": "Ahiravan ne Ram aur Lakshman ko Patal kyun le jaaya, aur Hanuman ji wahan kaise pahunche: Adbhut Ramayan ka prasang shuru se ant tak, sirf wahi bolo jo granth mein likha ho.",
+   "cite": {
+    "work": "TODO: verify (likely Adbhut Ramayan, Patal / Ahiravan prasang)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "Hanuman Patal",
+    "Ahiravan"
+   ],
+   "variant_only": "kyun",
+   "from": {
+    "source": "viral-radar 2026-11-30",
+    "refs": [
+     "https://www.youtube.com/shorts/L9jY1iz9Dj8"
+    ],
+    "added": "2026-11-30"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-durga-vahan-sher",
+   "p": 2,
+   "deity": "devi",
+   "name": "Maa Durga ka vahan sher",
+   "playlist": "Maa Durga aur Devi ki Kathayein",
+   "label": "tradition",
+   "hook": "Maa Durga ka vahan sher kyun?",
+   "hook_hi": "माँ दुर्गा का वाहन शेर ही क्यों?",
+   "angle": "Devi ka sher par savaar hona kis katha ya parampara se jodta hai: Devi Mahatmya aur lok roop mein sher ka arth, bina koi naya dhaarmik daava kiye; jo likha hai wahi batao.",
+   "cite": {
+    "work": "TODO: verify (likely Devi Mahatmya / Durga Saptashati, vahan prasang)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "Maa Durga",
+    "sher vahan"
+   ],
+   "variant_only": "kyun",
+   "from": {
+    "source": "viral-radar 2026-11-30",
+    "refs": [
+     "https://www.youtube.com/shorts/yTFb5o_raks"
+    ],
+    "added": "2026-11-30"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-ganesh-durva",
+   "p": 2,
+   "deity": "ganesh",
+   "name": "Ganesh ji aur Durva",
+   "playlist": "Ganesh ji ki Kathayein",
+   "label": "tradition",
+   "kind": "jigyasa",
+   "hook": "Ganesh ji ko doob kyun chadhti?",
+   "hook_hi": "गणेश जी को दूब क्यों चढ़ती है?",
+   "angle": "Anal asur ki katha: Ganesh ji ke pet mein agni ki jalan, rishiyon ka doob chadhana aur shaanti; kis granth mein yeh likha hai aur ritual mein kya maana jaata hai, pehle check karo.",
+   "cite": {
+    "work": "TODO: verify (likely Ganesh Purana / Mudgal Purana, durva prasang)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "Ganesh ji",
+    "doob"
+   ],
+   "variant_only": "kyun",
+   "from": {
+    "source": "viral-radar 2026-11-30",
+    "refs": [],
+    "added": "2026-11-30"
+   },
+   "status": "idea"
   }
  ]
 }
