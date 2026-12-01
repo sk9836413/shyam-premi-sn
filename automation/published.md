@@ -334,3 +334,4 @@
 - 2026-12-01-facts-ramayan-04-lakshman-nupur | claim: 2026-12-01 facts by run 46581333581.1 at 2026-12-01T07:57:16.335Z
 - 2026-12-01-facts-ramayan-04-lakshman-nupur | youtube: https://youtube.com/shorts/G0hJ2WGWxUs (public at 2026-12-01T11:30:00.000Z) | facts ramayan/illustrated, 33 s, made 01 Dec 13:27 IST | social: fb: https://www.facebook.com/reel/4774003489499507 (scheduled 2026-12-01T11:30:00.000Z) | ig: pending 2026-12-01T11:30:00.000Z
 - 2026-12-02-morning-budhvar-ganesh | claim: 2026-12-02 morning by run 46581333581.1 at 2026-12-01T08:32:18.546Z
+- 2026-12-02-morning-budhvar-ganesh | youtube: https://youtube.com/shorts/_FjtiHpalJM (public at 2026-12-02T00:30:00.000Z) | status variant, made 01 Dec 14:02 IST | social: fb: https://www.facebook.com/reel/1906918774005222 (scheduled 2026-12-02T00:30:00.000Z) | ig: pending 2026-12-02T00:30:00.000Z
