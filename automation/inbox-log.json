@@ -78,19 +78,19 @@
       "files": {
         "drive:1nDj5bxAkQ3vm8qg33krhBdfY2WvRqPlu": {
           "name": "IMG_2315.mov",
-          "status": "waiting",
-          "why": "Drive file private hai (\"Anyone with the link\" nahi). Share -> \"Anyone with the link\" kar dein, apne aap utha lenge"
+          "status": "rejected",
+          "why": "10 din tak file nahi mil payi (Drive private / process nahi hui); dobara bhejein"
         },
         "drive:1rf_SPjTvUE46QU2PjjKXMF8EfhOLqoW2": {
           "name": "IMG_2314.mov",
-          "status": "waiting",
-          "why": "Drive file private hai (\"Anyone with the link\" nahi). Share -> \"Anyone with the link\" kar dein, apne aap utha lenge"
+          "status": "rejected",
+          "why": "10 din tak file nahi mil payi (Drive private / process nahi hui); dobara bhejein"
         }
       },
       "clips": [],
       "stills": [],
-      "receipts": 1,
-      "status": "waiting"
+      "receipts": 2,
+      "status": "done"
     },
     "1a1fa38f0694b97e": {
       "subject": "Shyam Baidyanath dham deoghar",
@@ -108,14 +108,14 @@
       "files": {
         "drive:1LjrRgsTPOg1Ci_YQTHV3dTi6TtShewli": {
           "name": "IMG_2305.mov",
-          "status": "waiting",
-          "why": "Drive file private hai (\"Anyone with the link\" nahi). Share -> \"Anyone with the link\" kar dein, apne aap utha lenge"
+          "status": "rejected",
+          "why": "10 din tak file nahi mil payi (Drive private / process nahi hui); dobara bhejein"
         }
       },
       "clips": [],
       "stills": [],
-      "receipts": 1,
-      "status": "waiting"
+      "receipts": 2,
+      "status": "done"
     }
   }
 }
