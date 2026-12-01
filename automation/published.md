@@ -331,3 +331,4 @@
 - 2026-12-01-dhandhan-tida-gela-dadi-darshan | youtube: https://youtube.com/shorts/X_B7zHXeaXw (public now) | daily darshan Short (dhandhan), made 01 Dec 10:20 IST | social: meta error Bad --publish-at 1 (HH:MM or YYYY-MM-DDTHH:MM, IST)
 - 2026-12-01-evening-tirupati-balaji-emotional | claim: 2026-12-01 evening by run 46581333581.1 at 2026-12-01T06:36:55.021Z
 - 2026-12-01-evening-tirupati-balaji-emotional | youtube: https://youtube.com/shorts/oggGYeuUHNs (public at 2026-12-01T13:30:00.000Z) | social: fb: https://www.facebook.com/reel/1146024301468001 (scheduled 2026-12-01T15:00:00.000Z) | ig: pending 2026-12-01T13:30:00.000Z | animated 2/3
+- 2026-12-01-facts-ramayan-04-lakshman-nupur | claim: 2026-12-01 facts by run 46581333581.1 at 2026-12-01T07:57:16.335Z
