@@ -346,3 +346,4 @@
 - 2026-12-02-dhandhan-tida-gela-dadi-darshan | youtube: https://youtube.com/shorts/lO7mQqj4ZUM (public at 2026-12-02T05:00:00.000Z) | daily darshan Short (dhandhan), made 01 Dec 18:52 IST | social: fb: https://www.facebook.com/reel/4607808119488219 (scheduled 2026-12-02T05:00:00.000Z) | ig: pending 2026-12-02T05:00:00.000Z
 - 2026-12-01-evening-tirupati-balaji-emotional | instagram: https://www.instagram.com/reel/DgaFzjOCTsk/
 - 2026-12-01-facts-ramayan-04-lakshman-nupur | instagram: https://www.instagram.com/reel/DgaF6pvxkqp/
+- 2026-12-02-facts-ramayan-05-kevat-shart | claim: 2026-12-02 facts by run 46654645451.1 at 2026-12-01T13:53:59.051Z
