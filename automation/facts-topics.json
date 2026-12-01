@@ -5794,6 +5794,94 @@
     "added": "2026-11-30"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-nidhivan-raat-kyun",
+   "p": 2,
+   "deity": "krishna",
+   "name": "Nidhivan, Vrindavan",
+   "playlist": "Krishna Leela Dham",
+   "label": "tradition",
+   "variant_only": "kyun",
+   "hook": "Nidhivan mein raat ko kyun nahi rukte?",
+   "hook_hi": "निधिवन में रात को क्यों नहीं रुकते?",
+   "angle": "Vrindavan ki parampara: shaam dhalte hi Nidhivan ke dwaar band hote aur log nikal jaate hain; maanyata hai ki raat ko Radha-Krishna ki raas-leela hoti hai. Say it as manyata, end on bhakti; no ghost or fear claim.",
+   "cite": {
+    "work": "TODO: verify (likely Lok parampara, Vrindavan Nidhivan; Bhagavata Purana, Dashm Skandh, Rasa-panchadhyayi)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "nidhivan raat",
+    "vrindavan rahasya"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-01",
+    "refs": [
+     "https://youtube.com/shorts/-nn5bHaBJRI"
+    ],
+    "added": "2026-12-01"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-mahakal-shayan-aarti",
+   "p": 2,
+   "deity": "shiv",
+   "name": "Mahakaleshwar, Ujjain",
+   "playlist": "12 Jyotirlinga",
+   "label": "tradition",
+   "variant_only": "kyun",
+   "hook": "Mahakal ko raat mein kaun sulata hai?",
+   "hook_hi": "महाकाल को रात में कौन सुलाता है?",
+   "angle": "Mahakaleshwar Ujjain ki Shayan Aarti: raat ko aarti karke Mahakal ko sulaane ki parampara, aur maanyata ki Mahakal Ujjain ke raja hain. Tell the custom and the bhakti only; no claim about history or kings; end on the naam.",
+   "cite": {
+    "work": "TODO: verify (likely Mahakaleshwar Ujjain Shayan Aarti parampara; Shiva Purana, Koti Rudra Samhita)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "mahakal shayan aarti",
+    "ujjain rahasya"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-01",
+    "refs": [
+     "https://youtube.com/shorts/DMrqlum1LGI"
+    ],
+    "added": "2026-12-01"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-bahuchar-murga-kyun",
+   "p": 2,
+   "kind": "lokdevta",
+   "deity": "devi",
+   "name": "Bahuchar Mata (Gujarat-Rajasthan)",
+   "playlist": "Maa Durga aur Devi ki Kathayein",
+   "label": "tradition",
+   "variant_only": "kyun",
+   "hook": "Bahuchar Maa ka murga kyun?",
+   "hook_hi": "बहुचर माता का मुर्गा क्यों?",
+   "angle": "Bahuchar Mata ki lok-parampara (Gujarat, Rajasthan): murga unka prateek mana jaata hai; maanyata ka arth aur bhakton ki shraddha ka sandesh. Label tradition; no chamatkar and no sacrifice claim.",
+   "cite": {
+    "work": "TODO: verify (likely Lok parampara, Bahuchar Mata Gujarat-Rajasthan; Devi Bhagavata or local sthal-katha)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "bahuchar mata",
+    "devi lok katha"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-01",
+    "refs": [
+     "https://youtube.com/shorts/KvatlNn7Gu0"
+    ],
+    "added": "2026-12-01"
+   },
+   "status": "idea"
   }
  ]
 }

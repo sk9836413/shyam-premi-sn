@@ -1,0 +1,822 @@
+{
+ "date": "2026-12-01",
+ "mode": "daily",
+ "queries": [
+  "रहस्य मंदिर",
+  "गरुड़ पुराण"
+ ],
+ "thresholds": {
+  "views": 100000,
+  "fastViews": 30000,
+  "fastDays": 3,
+  "multiple": 5,
+  "minShorts": 3,
+  "strongMedian": 40000,
+  "maxSeconds": 180
+ },
+ "quota": {
+  "searches": 2,
+  "list_calls": 38,
+  "units": 238,
+  "cap": 900
+ },
+ "counts": {
+  "found": 100,
+  "shorts": 91,
+  "over_threshold": 23,
+  "viral": 12,
+  "strong": 2,
+  "likely_reuploads": 6
+ },
+ "viral": [
+  {
+   "id": "2GvRtVn0RM0",
+   "url": "https://youtube.com/shorts/2GvRtVn0RM0",
+   "title": "Kedarnath Mandir ke samne pathar ka Rahasya hai re /kedarnath Mandir",
+   "channel": "Rakesh kumar sharma ",
+   "channelId": "UCvwDfxqCGk4au9B3DYTRmmg",
+   "published": "2026-11-30T03:23:15Z",
+   "ageDays": 1,
+   "seconds": 11,
+   "views": 38433,
+   "likes": 468,
+   "thumb": "https://i.ytimg.com/vi/2GvRtVn0RM0/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 117,
+   "median": 129,
+   "n_shorts": 8,
+   "multiple": 297.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "tiny channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "other",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "topic": "Kedarnath temple stone secret",
+    "cover_style": "presenter face-cam, rock with marigold garland, temple behind, no text",
+    "art_style": "real-photo",
+    "why": "11 s vlog clip of a temple stone; the rahasya word and a face-cam presenter, ~300x its channel median",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "Frw0klihLeI",
+   "url": "https://youtube.com/shorts/Frw0klihLeI",
+   "title": "आत्मा की 13 दिन की यात्रा का खौफनाक सच! #GarudPuran #DeathMystery #Viral",
+   "channel": "BABY CRAFT",
+   "channelId": "UCdvst-EN1A6bOOWTuZdFl9g",
+   "published": "2026-11-28T03:27:55Z",
+   "ageDays": 3,
+   "seconds": 61,
+   "views": 35304,
+   "likes": 613,
+   "thumb": "https://i.ytimg.com/vi/Frw0klihLeI/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 1600,
+   "median": 141,
+   "n_shorts": 29,
+   "multiple": 250.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "hook": "listicle",
+    "format": "other",
+    "deity": "vishnu",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "katha",
+    "deity": "vishnu",
+    "topic": "soul's 13-day journey after death (Garud Purana)",
+    "cover_style": "illustrated yamdoots holding a bare soul figure between ropes, red sky, no text",
+    "art_style": "illustrated",
+    "why": "striking afterlife scene carries the cover; the fear wording (khaufnaak) is not our style, the scene is the lift",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "gq7NkSUvDtA",
+   "url": "https://youtube.com/shorts/gq7NkSUvDtA",
+   "title": "🤯 बिना पाइप के इस शिव मंदिर में 24 घंटे पानी कहाँ से आता है? Tuti Jharna Mandir Mystery #Shorts",
+   "channel": "Rahasya TV",
+   "channelId": "UCfykBIXLOhnao94WrJLuclg",
+   "published": "2026-11-28T15:30:03Z",
+   "ageDays": 2.5,
+   "seconds": 152,
+   "views": 512510,
+   "likes": 17927,
+   "thumb": "https://i.ytimg.com/vi/gq7NkSUvDtA/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 19200,
+   "median": 3249,
+   "n_shorts": 29,
+   "multiple": 157.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "rahasya",
+     "question"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "shiv",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "topic": "water flowing over a Shivling",
+    "cover_style": "goddess statue pours water on a Shivling, large Devanagari question band, red corner banner",
+    "art_style": "cinematic",
+    "why": "one bold question over a striking image; a 152 s long-form-length Short with 158x its channel median",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "ehDdz1P1x4I",
+   "url": "https://youtube.com/shorts/ehDdz1P1x4I",
+   "title": "पति-पत्नी का रिश्ता संयोग नहीं, TO KYA HAI 🙏 गरुड़ पुराण #sanatandharma #shorts",
+   "channel": "FILM KA TUKDA",
+   "channelId": "UCt_G2-TlKiMXF_Qb_EWFn_g",
+   "published": "2026-11-29T13:07:27Z",
+   "ageDays": 1.6,
+   "seconds": 115,
+   "views": 165243,
+   "likes": 6284,
+   "thumb": "https://i.ytimg.com/vi/ehDdz1P1x4I/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 617,
+   "median": 1146.5,
+   "n_shorts": 10,
+   "multiple": 144.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "tiny channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "other",
+    "deity": "vishnu",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question"
+    ],
+    "format": "katha",
+    "deity": "vishnu",
+    "topic": "marriage bond and karma (Garud Purana)",
+    "cover_style": "flat animated mandap, two figures joined by a line, two text bands, lamps",
+    "art_style": "infographic-2d",
+    "why": "question hook on a family topic with a flat explainer cover; the channel name says film clips but the cover is not a film still",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "KEv7kzLfBXE",
+   "url": "https://youtube.com/shorts/KEv7kzLfBXE",
+   "title": "Amarkantak पत्थर के हाथी में लड़का फँस गया! 😱 देखें असली रहस्य 🚩 #amarkantak #shorts",
+   "channel": "yogendra puri",
+   "channelId": "UCdYgrSIjE06QP06UEtXZJQw",
+   "published": "2026-11-24T13:39:15Z",
+   "ageDays": 6.6,
+   "seconds": 31,
+   "views": 131826,
+   "likes": 1608,
+   "thumb": "https://i.ytimg.com/vi/KEv7kzLfBXE/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 2000,
+   "median": 1166,
+   "n_shorts": 29,
+   "multiple": 113.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "other",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "strange-visual",
+    "hooks": [
+     "strange-visual",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "other",
+    "topic": "boy under a painted elephant at Amarkantak",
+    "cover_style": "real photo, orange elephant with a boy under its leg, red arrow and yellow ring, shocked presenter face, two text bands",
+    "art_style": "real-photo",
+    "why": "one odd scene (a boy under an elephant) plus a question band: the classic strange-visual cover",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "TzMcTO5TMq8",
+   "url": "https://youtube.com/shorts/TzMcTO5TMq8",
+   "title": "Jagannath Puri का सबसे बड़ा रहस्य! 12 साल में लाइट क्यों बंद होती है? 😱🙏 #shorts #jagannathpuri",
+   "channel": "Vedic Path",
+   "channelId": "UCqkpRIuLMqOgA7bt-piDXsw",
+   "published": "2026-11-25T12:00:11Z",
+   "ageDays": 5.7,
+   "seconds": 89,
+   "views": 249062,
+   "likes": 3953,
+   "thumb": "https://i.ytimg.com/vi/TzMcTO5TMq8/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 22600,
+   "median": 4653,
+   "n_shorts": 28,
+   "multiple": 53.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "kyon",
+     "rahasya",
+     "question"
+    ],
+    "hook": "kyon",
+    "format": "facts",
+    "deity": "other",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon",
+     "rahasya",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "krishna",
+    "topic": "Jagannath Puri light secret",
+    "cover_style": "glowing Jagannath deity with spiral light and a small Krishna figure, cut-off Devanagari band",
+    "art_style": "illustrated",
+    "why": "kyon question with a secret; the glowing deity art draws the eye, 54x its channel median",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "KvatlNn7Gu0",
+   "url": "https://youtube.com/shorts/KvatlNn7Gu0",
+   "title": "बहुचराजी मंदिर का रहस्य: मुर्गे की एक बाँग और भागती सेना | Bahuchar Maa Katha",
+   "channel": "देवथान | Devthaan",
+   "channelId": "UCnk6uTBw9qTKdF33xq_XrUg",
+   "published": "2026-11-24T06:48:56Z",
+   "ageDays": 6.9,
+   "seconds": 65,
+   "views": 510281,
+   "likes": 22825,
+   "thumb": "https://i.ytimg.com/vi/KvatlNn7Gu0/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 4830,
+   "median": 21871,
+   "n_shorts": 16,
+   "multiple": 23.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "other",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "strange-visual"
+    ],
+    "format": "katha",
+    "deity": "devi",
+    "topic": "Bahuchar Mata rooster and the temple secret",
+    "cover_style": "winged rooster with a glowing halo in front of a temple, two-line Devanagari text band",
+    "art_style": "illustrated",
+    "why": "odd scene (a winged rooster as the focus) plus a secret band; a Devi katha Short at 23x its channel median",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "5e-5h71Og58",
+   "url": "https://youtube.com/shorts/5e-5h71Og58",
+   "title": "😱 वृंदावन के इस प्राचीन कुएँ में छिपा है सदियों पुराना रहस्य!🦚 99% लोग नहीं जानते राधा रानी 🙏",
+   "channel": "vrindavan Dharam🦚",
+   "channelId": "UCroVs61Z3tAfMd5sgV_ejnQ",
+   "published": "2026-11-27T12:30:08Z",
+   "ageDays": 3.6,
+   "seconds": 8,
+   "views": 701714,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/5e-5h71Og58/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 4270,
+   "median": 51410,
+   "n_shorts": 29,
+   "multiple": 13.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "krishna",
+    "topic": "Vrindavan old well and Radha Rani",
+    "cover_style": "real photo of a deep stone well from above, two Devanagari text bands with emoji, no face",
+    "art_style": "real-photo",
+    "why": "8 s clip with a secret claim and a percentage line; a simple well photo that reached 700k views",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "LBhtfYdDyS0",
+   "url": "https://youtube.com/shorts/LBhtfYdDyS0",
+   "title": "मरने के बाद क्या होता है? गरुड़ पुराण के अनुसार आत्मा का सफर #hindumythology #animation #garudpuran",
+   "channel": "The ShoNty Show ",
+   "channelId": "UCGnTWL-lUM8D15Iu8qZWUrg",
+   "published": "2026-11-29T06:42:00Z",
+   "ageDays": 1.9,
+   "seconds": 117,
+   "views": 102008,
+   "likes": 1946,
+   "thumb": "https://i.ytimg.com/vi/LBhtfYdDyS0/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 25100,
+   "median": 7656,
+   "n_shorts": 29,
+   "multiple": 13.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "vishnu",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question"
+    ],
+    "format": "katha",
+    "deity": "vishnu",
+    "topic": "afterlife journey with a yamdoot (Garud Purana)",
+    "cover_style": "2D cartoon: horned yamdoot and a small child figure on red background, speech box, subtitle line",
+    "art_style": "illustrated",
+    "why": "question about what happens after death, carried by a cartoon cover; 13x its channel median",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "-nn5bHaBJRI",
+   "url": "https://youtube.com/shorts/-nn5bHaBJRI",
+   "title": "निधिवन का रात का अनसुलझा रहस्य😱😱 #nidhivan #nidhivanvrindavan #vrindavan #mystery #shorts",
+   "channel": "Vishal Vrindavan",
+   "channelId": "UCdEE14DArrmZxGxQEGwVUcg",
+   "published": "2026-11-25T06:53:55Z",
+   "ageDays": 5.9,
+   "seconds": 11,
+   "views": 117704,
+   "likes": 1438,
+   "thumb": "https://i.ytimg.com/vi/-nn5bHaBJRI/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 50400,
+   "median": 8990,
+   "n_shorts": 29,
+   "multiple": 13.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "strange-visual",
+    "hooks": [
+     "strange-visual",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "krishna",
+    "topic": "Nidhivan trees and the night secret",
+    "cover_style": "real photo of tree roots, red circle highlight, two text lines, channel logo bottom",
+    "art_style": "real-photo",
+    "why": "odd tree shape asked as a question inside a red circle on a real photo; an 11 s Short at 13x its channel median",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "DMrqlum1LGI",
+   "url": "https://youtube.com/shorts/DMrqlum1LGI",
+   "title": "उज्जैन में रात क्यों नहीं रुकता कोई राजा? महाकाल का रहस्य 😱 |Ujjain Mahakal Myster #mahakal #facts",
+   "channel": "Pathak Mythology",
+   "channelId": "UCTVaEc6boBrOMqBXjjpqqVw",
+   "published": "2026-11-28T14:03:24Z",
+   "ageDays": 2.6,
+   "seconds": 154,
+   "views": 36984,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/DMrqlum1LGI/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 8650,
+   "median": 3452,
+   "n_shorts": 29,
+   "multiple": 10.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "varjit",
+     "kyon",
+     "rahasya",
+     "question"
+    ],
+    "hook": "varjit",
+    "format": "facts",
+    "deity": "shiv",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "varjit",
+    "hooks": [
+     "varjit",
+     "kyon",
+     "rahasya",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "topic": "Ujjain Mahakal night rule",
+    "cover_style": "collage: Mahakal face, temple photo, man in saffron walking away, bold two-line question band, news-style inset",
+    "art_style": "real-photo",
+    "why": "a niyam question (why no one stays the night) with a deity face; the news inset about a politician is a line we do not copy",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "43z9L2Lim8U",
+   "url": "https://youtube.com/shorts/43z9L2Lim8U",
+   "title": "Ujjain काल भैरव मंदिर का रहस्य| Ujjain Kaal Bhairav Temple Secret #shorts #kaalbhairav #ujjain",
+   "channel": "Talk And Thoughts With Arnit",
+   "channelId": "UC3BUNhf9fTKpo7PPSFofV9w",
+   "published": "2026-11-29T14:30:37Z",
+   "ageDays": 1.6,
+   "seconds": 31,
+   "views": 33235,
+   "likes": 1160,
+   "thumb": "https://i.ytimg.com/vi/43z9L2Lim8U/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 52000,
+   "median": 4615,
+   "n_shorts": 29,
+   "multiple": 7.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "other",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "topic": "Kaal Bhairav prasad debate",
+    "cover_style": "two presenters at a podcast mic desk, Kaal Bhairav idol top-left, three bold text bands",
+    "art_style": "real-photo",
+    "why": "a debate question with two presenters and a deity idol; a podcast-set still, so check it is the channel's own footage before any use",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  }
+ ],
+ "strong": [
+  {
+   "id": "hnffiwM7-ik",
+   "url": "https://youtube.com/shorts/hnffiwM7-ik",
+   "title": "DANGEROUS है गरुड़ पुराण पढ़ना?👁️।#shorts",
+   "channel": "Nilkamal Mahto ",
+   "channelId": "UC2VUTQL3LxyBy4qlHhNmRtg",
+   "published": "2026-11-26T13:06:40Z",
+   "ageDays": 4.6,
+   "seconds": 51,
+   "views": 134765,
+   "likes": 5314,
+   "thumb": "https://i.ytimg.com/vi/hnffiwM7-ik/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 377000,
+   "median": 96085.5,
+   "n_shorts": 30,
+   "multiple": 1.4,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "1.4x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "vishnu",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question",
+     "strange-visual"
+    ],
+    "format": "facts",
+    "deity": "vishnu",
+    "topic": "reading Garud Purana (fear framing)",
+    "cover_style": "AI eagle-man Garud carrying a small human, glowing Vishnu figure at right, red DANGER card and arrow",
+    "art_style": "illustrated",
+    "why": "a question with a fear word (DANGER); the odd eagle-man scene is the lift, the fear framing is not ours",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "rLKZLvV4Lq8",
+   "url": "https://youtube.com/shorts/rLKZLvV4Lq8",
+   "title": "खल्लारी माता मंदिर का रहस्य! भीम के पदचिन्ह, रहस्यमयी चट्टानें और भालु #KhallariMata #KhallariDham",
+   "channel": "CG Hindi Fact",
+   "channelId": "UC49AhTBc3HScO8L-36VA1_Q",
+   "published": "2026-11-26T12:12:11Z",
+   "ageDays": 4.6,
+   "seconds": 165,
+   "views": 122980,
+   "likes": 2586,
+   "thumb": "https://i.ytimg.com/vi/rLKZLvV4Lq8/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 11700,
+   "median": 46229,
+   "n_shorts": 30,
+   "multiple": 2.7,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "2.7x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "devi",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "devi",
+    "topic": "Khallari Mata, Bhim footprints and Hidimba",
+    "cover_style": "AI forest illustration with a warrior and a small figure, one Devanagari word band, no face",
+    "art_style": "illustrated",
+    "why": "a 165 s facts Short from a strong channel; the cover word (looks like Hidimba) differs from the Khallari Mata title",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  }
+ ],
+ "near": [
+  {
+   "id": "6i8ypcRUmWE",
+   "url": "https://youtube.com/shorts/6i8ypcRUmWE",
+   "title": "गरुड़ पुराण की चेतावनी 99% लोग ये गलती करते हैं!#गरुड़पुराण#motivationalvideo #positivethoughtsvideo",
+   "channel": "सम्पूर्ण जीवन A to Z",
+   "views": 34819,
+   "multiple": 14.4,
+   "why_not": []
+  }
+ ],
+ "reuploads": [
+  {
+   "id": "Mdr7DZelEko",
+   "url": "https://youtube.com/shorts/Mdr7DZelEko",
+   "title": "टूटे बाल बेचते हैं? गरुड़ पुराण में लिखी है इसकी सज़ा #shorts",
+   "channel": "Sanatan Rahasya (सनातन रहस्य)",
+   "views": 234036,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "XkXKawoZ7xw",
+   "url": "https://youtube.com/shorts/XkXKawoZ7xw",
+   "title": "मौत से एक घंटा पहले क्या होता है?  | Garud Puran Mystery",
+   "channel": "Bhagwan._.Tales4",
+   "views": 200222,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "BbfOD4Xi51k",
+   "url": "https://youtube.com/shorts/BbfOD4Xi51k",
+   "title": "गरुड़ पुराण के अनुसार #Video #trending #KK gorakhpur",
+   "channel": "KK gorakhpur ",
+   "views": 153350,
+   "signals": [
+    "random topics",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "-LAlg2zBqkY",
+   "url": "https://youtube.com/shorts/-LAlg2zBqkY",
+   "title": "Hunter Goddess! बिना छत का देवी मंदिर! आखिर क्या है रहस्य? #shorts #youtubeshorts #devi #foryou #maa",
+   "channel": "Myth and Mystery",
+   "views": 111552,
+   "signals": [
+    "tiny channel",
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "bttETXcmE5w",
+   "url": "https://youtube.com/shorts/bttETXcmE5w",
+   "title": "जगन्नाथ पुरी रत्न भंडार का रहस्य | भाग 5 | भंडार खुला | पुरी धाम",
+   "channel": "Neural Nandi",
+   "views": 61648,
+   "signals": [
+    "tiny channel",
+    "random topics"
+   ]
+  },
+  {
+   "id": "FptLYKsN8Rc",
+   "url": "https://youtube.com/shorts/FptLYKsN8Rc",
+   "title": "एक साथ हजारों मौतें होने पर यमराज प्राण कैसे हरते हैं?  | Garud Puran Mystery",
+   "channel": "Bhagwan._.Tales4",
+   "views": 44129,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "B6bUZleeOkM",
+   "url": "https://youtube.com/shorts/B6bUZleeOkM",
+   "title": "पशुपतिनाथ मंदिर का रहस्य! भगवान शिव हिरण क्यों बने थे?😱#Pashupatinath #Mahadev #ShivKatha #LordShiva",
+   "channel": "Vedic Path",
+   "views": 39565,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  }
+ ],
+ "ideas_added": [
+  "facts:radar-nidhivan-raat-kyun",
+  "facts:radar-mahakal-shayan-aarti",
+  "facts:radar-bahuchar-murga-kyun",
+  "kailash:radar-mushak-bil-baadh",
+  "pov:radar-patthar-mein-paani"
+ ],
+ "analysis_problems": []
+}
