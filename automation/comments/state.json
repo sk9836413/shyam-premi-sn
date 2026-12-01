@@ -27,6 +27,27 @@
    "reply": "Bajrangbali ki kripa se aapka har din mangalmay ho. Jai Shree Hanuman 🙏",
    "source": "template",
    "replyId": "18185743807445404"
+  },
+  "ig:17916887775481442": {
+   "at": "2026-12-01T03:44:03.342Z",
+   "action": "replied",
+   "reply": "जय श्री श्याम 🙏 बाबा श्याम आपको सदा प्रसन्न रखें।",
+   "source": "template",
+   "replyId": "17981058306170810"
+  },
+  "ig:18138906100737291": {
+   "at": "2026-12-01T03:44:25.737Z",
+   "action": "replied",
+   "reply": "Video dekhne ke liye dhanyavaad 🙏",
+   "source": "template",
+   "replyId": "18131130271857127"
+  },
+  "ig:18101546459430295": {
+   "at": "2026-12-01T03:44:43.379Z",
+   "action": "replied",
+   "reply": "आपका बहुत-बहुत धन्यवाद 🙏",
+   "source": "template",
+   "replyId": "18415683298095232"
   }
  },
  "recent": [
@@ -41,6 +62,18 @@
   {
    "text": "Bajrangbali ki kripa se aapka har din mangalmay ho. Jai Shree Hanuman 🙏",
    "at": "2026-11-29T14:17:09.775Z"
+  },
+  {
+   "text": "जय श्री श्याम 🙏 बाबा श्याम आपको सदा प्रसन्न रखें।",
+   "at": "2026-12-01T03:44:03.342Z"
+  },
+  {
+   "text": "Video dekhne ke liye dhanyavaad 🙏",
+   "at": "2026-12-01T03:44:25.737Z"
+  },
+  {
+   "text": "आपका बहुत-बहुत धन्यवाद 🙏",
+   "at": "2026-12-01T03:44:43.379Z"
   }
  ],
  "flags": [],
@@ -54,7 +87,12 @@
    "yt": 0,
    "fb": 0,
    "ig": 2
+  },
+  "2026-12-01": {
+   "yt": 0,
+   "fb": 0,
+   "ig": 3
   }
  },
- "lastRun": "2026-11-29T14:17:09.775Z"
+ "lastRun": "2026-12-01T03:44:43.380Z"
 }
