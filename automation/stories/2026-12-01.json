@@ -20,17 +20,18 @@
       "type": "video",
       "source": "2026-12-01-status-kalbhairav-ashtami",
       "fb": {
-        "claim": {
-          "run": "46570609597.1",
-          "at": "2026-12-01T03:46:00.957Z"
-        }
+        "id": "1125101730143627",
+        "at": "2026-12-01T03:46:24.715Z"
       },
       "ig": {
-        "claim": {
-          "run": "46570609597.1",
-          "at": "2026-12-01T03:46:00.957Z"
-        }
-      }
+        "id": "17897190453617696",
+        "at": "2026-12-01T03:47:04.597Z"
+      },
+      "seconds": {
+        "source": 18,
+        "story": 17.7
+      },
+      "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-01-video.mp4"
     }
   ]
 }
