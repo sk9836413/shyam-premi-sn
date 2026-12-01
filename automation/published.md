@@ -340,3 +340,4 @@
 - 2026-12-01-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgZ3P-2svc9/ (posted by hand 1 Dec, same bug)
 - 2026-12-02-shyamdaily-khatu-shyam-darshan | claim: 2026-12-02 shyamdaily by run 46654645451.1 at 2026-12-01T13:19:02.731Z
 - 2026-12-02-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/RllR6WVZ_6U (public at 2026-12-02T01:00:00.000Z) | daily darshan Short (shyamdaily), made 01 Dec 18:49 IST | social: fb: https://www.facebook.com/reel/1510722544287130 (scheduled 2026-12-02T02:00:00.000Z) | ig: pending 2026-12-02T01:00:00.000Z
+- 2026-12-02-ranisati-rani-sati-dadi-darshan | claim: 2026-12-02 ranisati by run 46654645451.1 at 2026-12-01T13:20:45.761Z
