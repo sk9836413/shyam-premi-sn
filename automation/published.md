@@ -318,3 +318,5 @@
 - 2026-12-01-status-kalbhairav-ashtami-trial | instagram trial reel (SS_PERFORMANCE) of 2026-12-01-status-kalbhairav-ashtami, made 30 Nov 11:37 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-01T03:30:00.000Z
 - 2026-11-30-facts-ramayan-03-ravan-naam | instagram: https://www.instagram.com/reel/DgXffqOCXho/
 - 2026-11-30-evening-khatu-shyam-teen-baan-dhari | instagram: https://www.instagram.com/reel/DgXg_ElhYPp/
+- 2026-11-30-eve-kaal-bhairav-jayanti | instagram: skipped (missed the 2026-11-30T14:30:00.000Z slot by 12 h)
+- 2026-12-01-status-kalbhairav-ashtami | instagram: skipped (missed the 2026-11-30T19:00:00.000Z slot by 7 h)
