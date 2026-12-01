@@ -1,0 +1,69 @@
+{
+  "slug": "2026-12-01-morning-kaal-bhairav-ujjain",
+  "title": "Kaal Bhairav Mandir Ujjain",
+  "kicker": "Kaal Bhairav Jayanti",
+  "playlist": "Shiv ji ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "hook": "Ujjain ke Kaal Bhairav kyun khaas?",
+  "cover": "काल भैरव उज्जैन",
+  "scenes": [
+    {
+      "prompt": "Close-up darshan of the Kaal Bhairav murti at a temple in Ujjain: dark stone-black fierce yet calm Bhairav face with three eyes, large red vermilion tilak, thick orange marigold garlands, silver crown, trident and damaru beside him, brass diyas glowing, front-facing and symmetrical, warm golden light",
+      "tts": "काल भैरव मंदिर, उज्जैन। आज भैरव जयंती है, दर्शन कीजिए।",
+      "sub": "Kaal Bhairav Mandir, Ujjain. Aaj Bhairav Jayanti hai, darshan kijiye.",
+      "motion": "in",
+      "deity": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the diya flames flicker softly, a few marigold petals drift in the background",
+      "video": "clips/0.mp4"
+    },
+    {
+      "prompt": "Wide view of an ancient stone temple with a tall deepmala lamp tower beside a calm river at dawn in Ujjain, devotees with diyas on the ghat, soft golden morning mist, no text",
+      "tts": "शिप्रा नदी के किनारे बसा है यह प्राचीन मंदिर।",
+      "sub": "Shipra nadi ke kinare basa hai yeh prachin mandir.",
+      "motion": "pan",
+      "animate": "the river water ripples softly, the diya flames flicker and the morning mist drifts slowly",
+      "video": "clips/1.mp4"
+    },
+    {
+      "prompt": "Interior of a temple sanctum with a dark Bhairav murti in the distance, a devotee folding hands in front, glowing brass diyas, incense smoke curling, warm light, respectful and calm",
+      "tts": "मान्यता है, काल भैरव उज्जैन के क्षेत्रपाल हैं। नगर के रक्षक।",
+      "sub": "Manyata hai, Kaal Bhairav Ujjain ke kshetrapal hain. Nagar ke rakshak.",
+      "motion": "out",
+      "deity": true,
+      "animate": "incense smoke curls upward and the diya flames flicker softly, the murti stays still"
+    },
+    {
+      "prompt": "Mahakaleshwar-style temple shikhar in Ujjain at sunrise, saffron flags fluttering, golden sky, a line of devotees walking calmly toward the temple, no text",
+      "tts": "कहते हैं, महाकाल के दर्शन के बाद भक्त यहाँ भी आते हैं।",
+      "sub": "Kehte hain, Mahakal ke darshan ke baad bhakt yahan bhi aate hain.",
+      "motion": "in"
+    },
+    {
+      "prompt": "A brass aarti thali with lit diyas, marigold flowers and a small bell in front of a dark Bhairav murti, warm golden glow, Ujjain temple, soft bokeh",
+      "tts": "आज बाबा के आगे एक दीया जलाइए। मन से नमन कीजिए।",
+      "sub": "Aaj Baba ke aage ek diya jalaiye. Man se naman kijiye.",
+      "motion": "pan"
+    },
+    {
+      "endcard": true,
+      "tts": "ॐ कालभैरवाय नमः। लाइक, शेयर और सब्सक्राइब करें। जय काल भैरव!",
+      "sub": "Om Kaalbhairavaya Namah. Like, Share aur Subscribe karein. Jai Kaal Bhairav!"
+    }
+  ],
+  "youtube_title": "Kaal Bhairav Mandir Ujjain Darshan | काल भैरव मंदिर उज्जैन दर्शन #Shorts",
+  "youtube_description": "Kaal Bhairav Jayanti par Kaal Bhairav Mandir, Ujjain (Shipra kinare) ke darshan. Manyata hai ki Kaal Bhairav Ujjain ke kshetrapal hain (parampara ke anusar).\nकाल भैरव मंदिर उज्जैन दर्शन, काल भैरव जयंती।\nॐ कालभैरवाय नमः\nChitra AI dwara banaye gaye hain (sanketik).\nJai Shree Shyam 🙏\nVideo achha lage to like, share aur subscribe karein.\n#KaalBhairav #Ujjain #KaalBhairavJayanti #Shorts",
+  "youtube_tags": "Kaal Bhairav Mandir Ujjain, काल भैरव मंदिर उज्जैन, Kaal Bhairav Jayanti, काल भैरव जयंती, Kaal Bhairav darshan, काल भैरव दर्शन, Ujjain Kaal Bhairav, Kalbhairav Ashtami, कालभैरव अष्टमी, Ujjain mandir, उज्जैन मंदिर, Bhairav ji, भैरव बाबा, Om Kaalbhairavaya Namah",
+  "instagram_caption": "Kaal Bhairav Mandir, Ujjain: Kaal Bhairav Jayanti ke darshan 🙏\nManyata hai ki Baba Ujjain ke kshetrapal hain. Om Kaalbhairavaya Namah\nLike, share aur follow karein.\n#KaalBhairav #Ujjain #KaalBhairavJayanti #Bhairav #Mahakal",
+  "facebook_caption": "जय काल भैरव 🙏 क्या आपने कभी उज्जैन के काल भैरव मंदिर के दर्शन किए हैं?\nशिप्रा किनारे बसे इस मंदिर के भैरव जयंती के दर्शन। मान्यता है कि बाबा उज्जैन के क्षेत्रपाल हैं।\n#KaalBhairav #Ujjain #Bhakti",
+  "music": {
+    "id": "cc-tambura-eb-temple-bells",
+    "mood": "calm",
+    "title": "Tambura in Eb with temple bells",
+    "licence": "original arrangement of CC0 / public-domain-dedicated recordings (Shyam Premi SN, music/build-library.mjs)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": false
+  }
+}
