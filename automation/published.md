@@ -350,3 +350,4 @@
 - 2026-12-02-facts-ramayan-05-kevat-shart | youtube: https://youtube.com/shorts/GiOegRlEeBc (public at 2026-12-02T11:30:00.000Z) | facts ramayan/cinematic, 38 s, made 01 Dec 19:24 IST | social: fb: https://www.facebook.com/reel/2366483034185159 (scheduled 2026-12-02T11:30:00.000Z) | ig: pending 2026-12-02T11:30:00.000Z
 - 2026-12-01-eve-rani-sati-dadi-vivah-utsav | claim: 2026-12-01 eve by run 46695061800.1 at 2026-12-01T16:47:50.122Z
 - 2026-12-01-eve-rani-sati-dadi-vivah-utsav | youtube: https://youtube.com/shorts/yrjnljOsBck (public now) | daily darshan Short (eve), made 01 Dec 22:18 IST | social: fb: https://www.facebook.com/reel/1837054304219091 | ig: https://www.instagram.com/reel/DgacdRKtM0F/
+- 2026-12-01-statusday-rani-sati-dadi-vivah-utsav | claim: 2026-12-01 statusday by run 46695061800.1 at 2026-12-01T16:49:58.598Z
