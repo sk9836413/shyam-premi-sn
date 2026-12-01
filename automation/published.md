@@ -329,3 +329,4 @@
 - 2026-12-01-ranisati-rani-sati-dadi-darshan | youtube: https://youtube.com/shorts/2Xs8tzEXR_I (public now) | daily darshan Short (ranisati), made 01 Dec 10:19 IST | social: meta error Bad --publish-at 1 (HH:MM or YYYY-MM-DDTHH:MM, IST)
 - 2026-12-01-dhandhan-tida-gela-dadi-darshan | claim: 2026-12-01 dhandhan by run 46577805033.1 at 2026-12-01T04:50:29.421Z
 - 2026-12-01-dhandhan-tida-gela-dadi-darshan | youtube: https://youtube.com/shorts/X_B7zHXeaXw (public now) | daily darshan Short (dhandhan), made 01 Dec 10:20 IST | social: meta error Bad --publish-at 1 (HH:MM or YYYY-MM-DDTHH:MM, IST)
+- 2026-12-01-evening-tirupati-balaji-emotional | claim: 2026-12-01 evening by run 46581333581.1 at 2026-12-01T06:36:55.021Z
