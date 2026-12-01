@@ -1,0 +1,88 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "illustrated",
+  "release": "2026-12-01",
+  "publish_at": "17:00",
+  "topic": "ramayan-04-lakshman-nupur",
+  "slug": "2026-12-01-facts-ramayan-04-lakshman-nupur",
+  "title": "Lakshman ji aur nupur",
+  "kicker": "Ramayan Tathya 4/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Ram",
+  "style": "warm hand-drawn illustration, clean outlines, soft sunset light, expressive faces, traditional Indian devotional art, no text, no letters, no writing",
+  "hook": "Lakshman ji ne kaun se gehne pehchaane?",
+  "cover": "लक्ष्मण जी और नूपुर",
+  "cover_lines": ["लक्ष्मण जी ने", "कौन से गहने", "पहचाने?"],
+  "source": "Valmiki Ramayan, Kishkindha Kand, Sarga 6",
+  "deity": "Lakshman ji / Mata Sita",
+  "summary": "Ramayan Tathya 4/60: Sugriv ne Sita ji ke gire aabhushan dikhaye, Lakshman ji ne sirf nupur pehchaane (Valmiki Ramayan, Kishkindha Kand, Sarga 6)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "close-up portrait of Lakshman ji in traditional attire with a golden mukut and a quiver of arrows, a calm devoted gaze, soft warm forest light, respectful framing, no text",
+      "tts": "लक्ष्मण जी ने माता सीता के कौन से गहने पहचाने थे?",
+      "sub": "Lakshman ji ne Mata Sita ke kaun se gehne pehchaane the?",
+      "motion": "in",
+      "animate": "a gentle breeze stirs the forest leaves and the light flickers softly on his face"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Sugriv, a regal vanara king with clean-shaven vanara face and golden crown, gently presenting a folded cloth holding fallen jewels to dark blue-complexioned Shri Ram in yellow pitambar with Lakshman ji beside him, on a Kishkindha hilltop, no text",
+      "tts": "सुग्रीव ने श्री राम को सीता जी के गिरे हुए आभूषण दिखाए।",
+      "sub": "Sugriv ne Shri Ram ko Sita ji ke gire hue aabhushan dikhaye.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Lakshman ji with folded hands and lowered gaze, gently shaking his head at an armlet and earrings laid on a cloth, dark blue-complexioned Shri Ram watching with a tender expression, soft golden light, no text",
+      "tts": "लक्ष्मण जी ने कहा, मैं बाजूबंद और कुंडल नहीं पहचानता।",
+      "sub": "Lakshman ji ne kaha, main baajuband aur kundal nahi pehchaanta.",
+      "motion": "in"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Lakshman ji with moist eyes and folded hands gazing respectfully at a pair of delicate golden anklets on the cloth, a soft glow around them, modest devotional mood, no text",
+      "tts": "मैं सिर्फ़ नूपुर पहचानता हूँ, क्योंकि मैं रोज़ उनके चरणों में प्रणाम करता था।",
+      "sub": "Main sirf nupur pehchaanta hoon, kyonki main roz unke charanon mein pranaam karta tha.",
+      "motion": "out",
+      "animate": "the golden anklets glimmer softly and the glow around them pulses gently"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Kishkindha Kand, Sarga 6",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand in a quiet forest hermitage, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के किष्किंधाकांड में है।",
+      "sub": "Valmiki Ramayan, Kishkindha Kand, Sarga 6",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "Lakshman ji standing in humble devotion with folded hands beside dark blue-complexioned Shri Ram at golden hour, a peaceful forest behind them, serene mood, no text",
+      "tts": "सच्चा आदर नज़र को भी मर्यादा में रखता है।",
+      "sub": "Sachcha aadar nazar ko bhi maryada mein rakhta hai.",
+      "motion": "in",
+      "animate": "soft golden light shifts slowly across the forest as the leaves sway gently"
+    },
+    {
+      "endcard": true,
+      "tts": "जय सियाराम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Siyaram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Sugriv showed Shri Ram the ornaments Sita ji had dropped; Lakshman ji said he knew neither the armlets nor the earrings, only the anklets, because he bowed at her feet daily.",
+      "source": "Valmiki Ramayan, Kishkindha Kand, Sarga 6",
+      "sources": ["https://heritage.iitk.ac.in/VRAM/4.6.22", "https://www.valmikiramayan.net/utf8/kish/sarga6/kishkindhasans6.htm"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 4/60: Lakshman ji aur nupur | रामायण तथ्य 4: लक्ष्मण जी और नूपुर #Shorts",
+  "youtube_description": "Ramayan Tathya 4/60: Sugriv ne Sita ji ke gire aabhushan dikhaye, aur Lakshman ji ne sirf nupur pehchaane.\nलक्ष्मण जी ने सिर्फ़ नूपुर पहचाने, क्योंकि वे रोज़ चरणों में प्रणाम करते थे।\nSource: Valmiki Ramayan, Kishkindha Kand, Sarga 6\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Siyaram 🙏\n#ramayan #facts #lakshman #jaisiyaram",
+  "youtube_tags": "Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, वाल्मीकि रामायण, Lakshman ji, लक्ष्मण, nupur, नूपुर, Ramayan Tathya, Mata Sita, माता सीता",
+  "instagram_caption": "Lakshman ji ne Mata Sita ke kaun se gehne pehchaane the? Sirf nupur, kyonki woh roz unke charanon mein pranaam karte the (Valmiki Ramayan, Kishkindha Kand). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiSiyaRam #Lakshman #RamayanFacts",
+  "facebook_caption": "जय सियाराम 🙏 क्या आपने लक्ष्मण जी के नूपुर पहचानने का यह प्रसंग सुना था?\nसुग्रीव ने सीता जी के गिरे आभूषण दिखाए, और लक्ष्मण जी ने सिर्फ़ नूपुर पहचाने।\nValmiki Ramayan, Kishkindha Kand ka prasang.\n#ShreeRam #JaiShreeRam #Bhakti"
+}

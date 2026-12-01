@@ -332,3 +332,4 @@
 - 2026-12-01-evening-tirupati-balaji-emotional | claim: 2026-12-01 evening by run 46581333581.1 at 2026-12-01T06:36:55.021Z
 - 2026-12-01-evening-tirupati-balaji-emotional | youtube: https://youtube.com/shorts/oggGYeuUHNs (public at 2026-12-01T13:30:00.000Z) | social: fb: https://www.facebook.com/reel/1146024301468001 (scheduled 2026-12-01T15:00:00.000Z) | ig: pending 2026-12-01T13:30:00.000Z | animated 2/3
 - 2026-12-01-facts-ramayan-04-lakshman-nupur | claim: 2026-12-01 facts by run 46581333581.1 at 2026-12-01T07:57:16.335Z
+- 2026-12-01-facts-ramayan-04-lakshman-nupur | youtube: https://youtube.com/shorts/G0hJ2WGWxUs (public at 2026-12-01T11:30:00.000Z) | facts ramayan/illustrated, 33 s, made 01 Dec 13:27 IST | social: fb: https://www.facebook.com/reel/4774003489499507 (scheduled 2026-12-01T11:30:00.000Z) | ig: pending 2026-12-01T11:30:00.000Z
