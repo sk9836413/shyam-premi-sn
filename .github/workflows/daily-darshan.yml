@@ -193,6 +193,9 @@ jobs:
           failed=0
           while IFS=$'\t' read -r slot day at pat catchup; do
             [ -n "$slot" ] || continue
+            # Empty fields are written as "-" (tab is whitespace to read, so a real empty field would collapse and shift
+            # the next one: 1 Dec 2026 "--publish-at 1", no Instagram Reels).
+            [ "$at" = - ] && at=""; [ "$pat" = - ] && pat=""; [ "$catchup" = - ] && catchup=""
             echo "::group::$day $slot (${pat:-now}${catchup:+, catch-up})"
             if ! short "$slot" "$day" "$at" "$pat" "$catchup" < /dev/null; then
               failed=1

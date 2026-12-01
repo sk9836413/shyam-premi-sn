@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { AI_PICS_LINE, DAILY_DARSHAN_AT, DAILY_DARSHAN_FROM, LEAD_MIN, NOTICE_HEADING, REAL_PICS_LINE, SERIES, addNotice, buildSpec, dueSeries } from './daily-darshan.mjs';
+import { AI_PICS_LINE, DAILY_DARSHAN_AT, DAILY_DARSHAN_FROM, LEAD_MIN, NOTICE_HEADING, REAL_PICS_LINE, SERIES, addNotice, buildSpec, dueSeries, itemsTsv } from './daily-darshan.mjs';
 import { DARSHAN_SLOTS } from './upload-guard.mjs';
 import { amazonExcluded } from './amazon.mjs';
 import { clashes } from './topics.mjs';
@@ -163,4 +163,24 @@ test('the daily series never block another upload\'s subject (topics.mjs)', () =
   const evening = { slug: '2026-12-02-evening-khatu-shyam-darshan', title: 'Khatu Shyam Status | x #Shorts' };
   const daily = { slug: '2026-12-02-shyamdaily-khatu-shyam-darshan', title: 'Khatu Shyam Status | खाटू श्याम स्टेटस वीडियो #Shorts', day: '2026-12-02', slot: 'shyamdaily' };
   assert.deepEqual(clashes(evening, [daily]), []);
+});
+
+describe('items file for the workflow loop', () => {
+  test('a catch-up item (no publish_at) keeps its empty field through bash read (1 Dec 2026: "--publish-at 1")', () => {
+    const tsv = itemsTsv([
+      { slot: 'dhandhan', day: '2026-12-01', at: '10:30', publish_at: '', catchup: true },
+      { slot: 'ranisati', day: '2026-12-02', at: '08:30', publish_at: '2026-12-02T08:30', catchup: false },
+    ]);
+    assert.equal(tsv, 'dhandhan\t2026-12-01\t10:30\t-\t1\nranisati\t2026-12-02\t08:30\t2026-12-02T08:30\t-\n');
+    // The workflow's own read loop (daily-darshan.yml), run on the file.
+    const f = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'dd-')), 'items.tsv');
+    fs.writeFileSync(f, tsv);
+    const sh = `while IFS=$'\t' read -r slot day at pat catchup; do [ "$at" = - ] && at=""; [ "$pat" = - ] && pat=""; [ "$catchup" = - ] && catchup=""; echo "$slot|$at|$pat|$catchup"; done < "$1"`;
+    const r = spawnSync('bash', ['-c', sh, 'x', f], { encoding: 'utf8' });
+    assert.equal(r.stdout, 'dhandhan|10:30||1\nranisati|08:30|2026-12-02T08:30|\n');
+  });
+
+  test('an empty list writes an empty file', () => {
+    assert.equal(itemsTsv([]), '');
+  });
 });

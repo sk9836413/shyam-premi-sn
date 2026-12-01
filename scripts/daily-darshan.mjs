@@ -173,13 +173,24 @@ export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily
 
 // ---------------------------------------------------------------- CLI
 
+/**
+ * The items file the workflow reads with `IFS=$'\t' read -r slot day at pat catchup`. Tab counts as whitespace in
+ * bash, so an EMPTY field collapses and the next one shifts left: on 1 Dec 2026 the catch-up items (no publish_at)
+ * read as pat="1", meta.mjs got "--publish-at 1" and no Instagram Reel went out. Empty fields are written as "-";
+ * the workflow turns "-" back into "".
+ */
+export function itemsTsv(items) {
+  const f = (v) => (v === undefined || v === null || v === '' ? '-' : String(v));
+  return items.map((x) => [x.slot, x.day, x.at, x.publish_at, x.catchup ? 1 : ''].map(f).join('\t')).join('\n') + (items.length ? '\n' : '');
+}
+
 function main() {
   const args = process.argv.slice(2);
   const opt = (k) => (args.includes(k) ? args[args.indexOf(k) + 1] : '');
   const [cmd] = args;
   if (cmd === 'due') {
     const r = dueSeries({ day: opt('--day'), log: read(path.join(ROOT, 'automation', 'log.md')), series: opt('--series'), publishNow: args.includes('--now'), dry: args.includes('--dry') });
-    if (opt('--out')) fs.writeFileSync(opt('--out'), r.items.map((x) => [x.slot, x.day, x.at, x.publish_at, x.catchup ? 1 : ''].join('\t')).join('\n') + (r.items.length ? '\n' : ''));
+    if (opt('--out')) fs.writeFileSync(opt('--out'), itemsTsv(r.items));
     if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `count=${r.items.length}\nday=${r.day}\n`);
     console.log(JSON.stringify(r));
     return;
