@@ -6,7 +6,9 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { AI_PICS_LINE, DAILY_DARSHAN_AT, DAILY_DARSHAN_FROM, LEAD_MIN, NOTICE_HEADING, REAL_PICS_LINE, SERIES, addNotice, buildSpec, dueSeries, itemsTsv } from './daily-darshan.mjs';
+import { AI_PICS_LINE, DAILY_DARSHAN_AT, DAILY_DARSHAN_FROM, LEAD_MIN, NOTICE_HEADING, REAL_PICS_LINE, SERIES, SPECIALS, addNotice, buildSpec, dueSeries, itemsTsv, mixedPicsLine, specialFor } from './daily-darshan.mjs';
+import { fbSubject, fbVideoCaption } from './fb.mjs';
+import { kindOf } from './upload-guard.mjs';
 import { DARSHAN_SLOTS } from './upload-guard.mjs';
 import { amazonExcluded } from './amazon.mjs';
 import { clashes } from './topics.mjs';
@@ -109,40 +111,41 @@ describe('specs', () => {
 describe('dueSeries (which Shorts a run makes)', () => {
   const day = '2026-12-02';
   const logged = (d, ...slots) => slots.map((s) => `${d} | ${s} | ${d}-${s}-x | x | y\n`).join('');
+  const due = (o) => dueSeries({ specials: [], ...o }); // the three series alone (festival specials: their own tests)
   test('from 17:00 IST: tomorrow\'s three with publishAt (today\'s all logged)', () => {
-    const r = dueSeries({ now: at('2026-12-01', '18:46'), log: logged('2026-12-01', ...DARSHAN_SLOTS) });
+    const r = due({ now: at('2026-12-01', '18:46'), log: logged('2026-12-01', ...DARSHAN_SLOTS) });
     assert.equal(r.day, day);
     assert.deepEqual(r.items.map((x) => [x.slot, x.publish_at, Boolean(x.catchup)]), [['shyamdaily', `${day}T06:30`, false], ['ranisati', `${day}T08:30`, false], ['dhandhan', `${day}T10:30`, false]]);
   });
   test('CATCH-UP (owner, 1 Dec 2026): today\'s missed Short goes out at once, the others keep their time', () => {
-    const r = dueSeries({ now: at(day, '08:15'), log: logged(day, 'shyamdaily') });
+    const r = due({ now: at(day, '08:15'), log: logged(day, 'shyamdaily') });
     assert.equal(r.day, day);
     // 06:30 is logged; 08:30 is under LEAD_MIN ahead: made now; 10:30 still scheduled
     assert.deepEqual(r.items.map((x) => [x.slot, x.publish_at, Boolean(x.catchup)]), [['ranisati', '', true], ['dhandhan', `${day}T10:30`, false]]);
     assert.equal(LEAD_MIN, 20);
     // a 10:43 IST run with nothing logged: all three caught up
-    assert.deepEqual(dueSeries({ now: at(day, '10:43') }).items.map((x) => [x.slot, x.publish_at, x.catchup]), DARSHAN_SLOTS.map((s) => [s, '', true]));
+    assert.deepEqual(due({ now: at(day, '10:43') }).items.map((x) => [x.slot, x.publish_at, x.catchup]), DARSHAN_SLOTS.map((s) => [s, '', true]));
     // dawn: all three still ahead
-    assert.deepEqual(dueSeries({ now: at(day, '05:47') }).items.map((x) => x.publish_at), [`${day}T06:30`, `${day}T08:30`, `${day}T10:30`]);
+    assert.deepEqual(due({ now: at(day, '05:47') }).items.map((x) => x.publish_at), [`${day}T06:30`, `${day}T08:30`, `${day}T10:30`]);
     // the evening run first catches up today's missing one, then makes tomorrow's three
-    const eve = dueSeries({ now: at(day, '18:46'), log: logged(day, 'shyamdaily', 'dhandhan') });
+    const eve = due({ now: at(day, '18:46'), log: logged(day, 'shyamdaily', 'dhandhan') });
     assert.deepEqual(eve.days, [day, '2026-12-03']);
     assert.deepEqual(eve.items.map((x) => `${x.day} ${x.slot} ${x.publish_at || 'now'}`), [`${day} ranisati now`, '2026-12-03 shyamdaily 2026-12-03T06:30', '2026-12-03 ranisati 2026-12-03T08:30', '2026-12-03 dhandhan 2026-12-03T10:30']);
     // a past day is never made (its log line would land on the wrong date)
-    assert.deepEqual(dueSeries({ now: at(day, '09:00'), day: '2026-12-01' }).items, []);
+    assert.deepEqual(due({ now: at(day, '09:00'), day: '2026-12-01' }).items, []);
   });
   test('already in log.md: skipped; series filter; now=true publishes at once', () => {
     const log = logged(day, 'ranisati') + logged('2026-12-01', ...DARSHAN_SLOTS);
-    assert.deepEqual(dueSeries({ now: at('2026-12-01', '19:46'), log }).items.map((x) => x.slot), ['shyamdaily', 'dhandhan']);
-    assert.deepEqual(dueSeries({ now: at('2026-12-01', '19:46'), log, series: 'dhandhan' }).items.map((x) => x.slot), ['dhandhan']);
-    const now = dueSeries({ now: at(day, '12:00'), day, publishNow: true });
+    assert.deepEqual(due({ now: at('2026-12-01', '19:46'), log }).items.map((x) => x.slot), ['shyamdaily', 'dhandhan']);
+    assert.deepEqual(due({ now: at('2026-12-01', '19:46'), log, series: 'dhandhan' }).items.map((x) => x.slot), ['dhandhan']);
+    const now = due({ now: at(day, '12:00'), day, publishNow: true });
     assert.deepEqual(now.items.map((x) => [x.slot, x.publish_at]), [['shyamdaily', ''], ['ranisati', ''], ['dhandhan', '']]);
   });
   test('dry run: every series of the day at its planned time; nothing before the start date', () => {
-    const r = dueSeries({ now: at(day, '15:00'), day: '2026-12-01', dry: true, log: '2026-12-01 | shyamdaily | a | b | c\n' });
+    const r = due({ now: at(day, '15:00'), day: '2026-12-01', dry: true, log: '2026-12-01 | shyamdaily | a | b | c\n' });
     assert.deepEqual(r.items.map((x) => x.publish_at), ['2026-12-01T06:30', '2026-12-01T08:30', '2026-12-01T10:30']);
     assert.equal(DAILY_DARSHAN_FROM, '2026-12-01');
-    assert.deepEqual(dueSeries({ now: at('2026-11-30', '12:00') }).items, []);
+    assert.deepEqual(due({ now: at('2026-11-30', '12:00') }).items, []);
   });
 });
 
@@ -182,5 +185,70 @@ describe('items file for the workflow loop', () => {
 
   test('an empty list writes an empty file', () => {
     assert.equal(itemsTsv([]), '');
+  });
+});
+
+describe('festival specials (Rani Sati Dadi Vivah Utsav, owner 1 Dec 2026)', () => {
+  const log = '';
+  test('two public on the evening before (publish now when late), one in the morning; ordinary Short slots under the daily cap', () => {
+    const sp = SPECIALS.find((x) => x.theme === 'rani-sati-vivah-utsav');
+    assert.deepEqual(sp.items.map((x) => [x.slot, x.day, x.at]), [['eve', '2026-12-01', '22:30'], ['statusday', '2026-12-01', '23:00'], ['status', '2026-12-02', '05:30']]);
+    for (const it of sp.items) assert.equal(kindOf(it.slot), 'short'); // never the series' own cap of 1
+    const late = dueSeries({ now: at('2026-12-01', '22:35'), log, series: 'special' });
+    assert.deepEqual(late.items.map((x) => [x.slot, x.day, x.publish_at, Boolean(x.catchup)]), [
+      ['eve', '2026-12-01', '', true], ['statusday', '2026-12-01', '2026-12-01T23:00', false], ['status', '2026-12-02', '2026-12-02T05:30', false]]);
+    const now = dueSeries({ now: at('2026-12-01', '22:15'), day: '2026-12-01', publishNow: true, series: 'ranisati' });
+    assert.deepEqual(now.items.map((x) => [x.slot, x.publish_at]), [['ranisati', ''], ['eve', ''], ['statusday', '']]);
+    const done = dueSeries({ now: at('2026-12-02', '01:00'), log: '2026-12-02 | status | 2026-12-02-status-rani-sati-dadi-vivah-utsav | x | y\n' });
+    assert.equal(done.items.some((x) => x.theme === 'rani-sati-vivah-utsav'), false);
+    // the other series never pick the specials up
+    assert.equal(dueSeries({ now: at('2026-12-01', '22:35'), series: 'dhandhan' }).items.some((x) => x.theme === 'rani-sati-vivah-utsav'), false);
+  });
+
+  test('specs: sati-temple rules pass validate.mjs, distinct titles and pictures, real photos labelled, AI label kept, no bhajan', () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'dd-sp-'));
+    try {
+      const specs = [['eve', '2026-12-01'], ['statusday', '2026-12-01'], ['status', '2026-12-02']].map(([slot, d]) => {
+        assert.ok(specialFor(slot, d));
+        const s = buildSpec(slot, d, { outDir: dir });
+        const f = path.join(dir, `${s.slug}.json`);
+        fs.writeFileSync(f, JSON.stringify(s));
+        const r = spawnSync(process.execPath, ['scripts/validate.mjs', f], { cwd: ROOT, encoding: 'utf8' });
+        assert.equal(r.status, 0, `${s.slug}: ${r.stdout}${r.stderr}`);
+        return s;
+      });
+      assert.equal(new Set(specs.map((s) => s.youtube_title)).size, 3);
+      assert.equal(new Set(specs.map((s) => s.scenes[0].image)).size, 3);
+      for (const s of specs) {
+        assert.match(s.slug, /^2026-12-0[12]-(eve|statusday|status)-rani-sati-dadi-vivah-utsav$/);
+        assert.match(s.youtube_title, /^(Rani Sati Dadi|Dadi ji) Vivah Utsav .*Status/);
+        assert.match(s.instagram_caption.split('\n')[0], /Vivah Utsav/); // the searched phrase first
+        assert.match(s.youtube_description.split('\n')[0], /रानी सती दादी विवाह उत्सव की बधाई/);
+        assert.equal(s.no_bhajan, true);
+        assert.equal(bhajanFor(s, { env: { BHAJAN_VOCALS: 'on' } }), null);
+        assert.ok(amazonExcluded(s));
+        assert.doesNotMatch(text(s), /मेला|यात्रा|अमावस्या|\bmela\b|\byatra\b|अग्नि|चिता/);
+        assert.match(s.youtube_description, /sanketik/); // AI pictures appear in every one of them
+        assert.deepEqual(fbSubject(s).tags, ['#RaniSatiDadi', '#DadiVivahUtsav', '#JaiDadiMaa']);
+      }
+      // the owner's real photos (1 Dec 2026): named real, the AI label only for the others, on YouTube, Instagram, Facebook
+      assert.match(specs[0].youtube_description, /Chitra 1: asli darshan \(koi AI nahi\)\. Chitra 2, 3 AI dwara banaye gaye hain \(sanketik\)\./);
+      assert.match(specs[0].instagram_caption, /Chitra 1: asli darshan/);
+      assert.match(fbVideoCaption(specs[0]).text, /Chitra 1: asli darshan \(koi AI nahi\)/);
+      assert.match(specs[1].scenes[1].image, /footage\/rani-sati-dadi\/owner-shringar-02\.jpg$/);
+      assert.equal(specs[2].pics_line, undefined);
+      assert.ok(specs[2].instagram_caption.includes(AI_PICS_LINE));
+    } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+  });
+
+  test('mixedPicsLine', () => {
+    assert.equal(mixedPicsLine([1], 3), 'Chitra 1: asli darshan (koi AI nahi). Chitra 2, 3 AI dwara banaye gaye hain (sanketik).');
+    assert.equal(mixedPicsLine([1, 2, 3], 3), 'Chitra 1, 2, 3: asli darshan (koi AI nahi).');
+  });
+
+  test('the daily Dadi Reels get the Dadi\'s own Facebook hashtags (were #VishnuJi #JaiShreeHari)', () => {
+    assert.deepEqual(fbSubject(buildSpec('ranisati', '2026-12-03')).tags, ['#RaniSatiDadi', '#JaiDadiMaa', '#Jhunjhunu']);
+    assert.deepEqual(fbSubject(buildSpec('dhandhan', '2026-12-03')).tags, ['#TidaGelaDadi', '#DhandhanDham', '#DhandhanwaliDadi']);
+    assert.equal(fbSubject(buildSpec('shyamdaily', '2026-12-03')).kind, 'khatu');
   });
 });

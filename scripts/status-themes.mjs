@@ -600,3 +600,57 @@ export const DAILY_THEMES = {
     tags: ['Tida Gela Dadi', 'Teda Gila Dadi', 'Dhandhanwali Dadi', 'Dhandhanwali Dadi whatsapp status', 'Dhandhan Dham', 'Dhandhan Sati Dadi ji', 'धांधन धाम', 'धांधनवाली दादी'],
   }),
 };
+
+/**
+ * Festival SPECIALS of a daily darshan series (scripts/daily-darshan.mjs SPECIALS): extra status loops for one utsav,
+ * built from the series' own picture bank, one fixed hook + title + 3 texts per variant (k = 0, 1, 2), so no two
+ * variants share a title, a hook or a picture set. Same rules as the series (sati-temple rules on the Dadi series:
+ * darshan, temple, bhakti and the utsav greeting only; no history claim, never the act, a mela / yatra / procession /
+ * amavasya, praise words or fire; the AI picture label; no AI bhajan).
+ * A picture "real:<name>" is a REAL photo in footage/<series temple>/<name>.jpg (+ .licence.json; the owner's photos of 1
+ * Dec 2026); the description then names which picture is real and keeps the AI label for the others.
+ * Rani Sati Dadi Vivah Utsav, 2 Dec 2026: the owner's date (1 Dec 2026: "kal Rani Sati Dadi ka shaadi ka din hai, utsav
+ * hoga, log status bhajan video khojenge"); web sources on the tithi disagree, so no tithi or history line is stated.
+ */
+export const SPECIAL_THEMES = {
+  'rani-sati-vivah-utsav': {
+    key: 'rani-sati-vivah-utsav', base: 'daily-rani-sati-dadi', slug: 'rani-sati-dadi-vivah-utsav',
+    canonical: { en: 'Rani Sati Dadi Vivah Utsav', hi: 'रानी सती दादी विवाह उत्सव' },
+    desc: 'रानी सती दादी विवाह उत्सव की बधाई: Rani Sati Dadi ji (Jhunjhunu, Rajasthan) ke Vivah Utsav par darshan aur jaikare',
+    hashtags: ['#RaniSatiDadi', '#DadiVivahUtsav', '#JaiDadiMaa', '#Jhunjhunu', '#RaniSatiDadiStatus'],
+    tags: ['Rani Sati Dadi Vivah Utsav 2026', 'Dadi ji Vivah Utsav status', 'Rani Sati Dadi status 2026', 'रानी सती दादी विवाह उत्सव की बधाई', 'दादी जी विवाह उत्सव', 'Jai Dadi Maa'],
+    wish: ['विवाह उत्सव की बधाई', 'जय दादी माँ, कृपा बनी रहे 🙏'],
+    variants: [
+      {
+        title: 'Rani Sati Dadi Vivah Utsav Status 2026 🙏 | दादी जी विवाह उत्सव स्टेटस वीडियो #Shorts',
+        hook: { hi: 'दादी जी के विवाह उत्सव की बधाई 🙏', roman: 'Dadi ji ke Vivah Utsav ki badhai 🙏' },
+        pictures: ['real:owner-shringar-01', 'chunari-shringar-thali', 'marble-hall-florals'],
+        texts: [
+          { big: 'जय दादी माँ', line: 'रानी सती दादी विवाह उत्सव', tts: 'रानी सती दादी जी के विवाह उत्सव की आपको और आपके परिवार को बधाई।', sub: 'Rani Sati Dadi ji ke Vivah Utsav ki aapko aur aapke parivaar ko badhai.' },
+          { big: 'चुनरी और श्रृंगार', line: 'उत्सव पर श्रद्धा की चुनरी', tts: 'उत्सव के दिन, श्रद्धा की चुनरी दादी जी के चरणों में।', sub: 'Utsav ke din, shraddha ki chunari Dadi ji ke charanon mein.' },
+          { big: 'दादी का आशीर्वाद', line: 'घर में सुख, शांति और खुशियाँ', tts: 'दादी जी का आशीर्वाद, हर घर में सुख, शांति और खुशियाँ लाए।', sub: 'Dadi ji ka ashirwad, har ghar mein sukh, shanti aur khushiyan laaye.' },
+        ],
+      },
+      {
+        title: 'Dadi ji Vivah Utsav Status 🙏 | रानी सती दादी विवाह उत्सव स्टेटस वीडियो #Shorts',
+        hook: { hi: 'जय दादी माँ, मंगल विवाह उत्सव 🙏', roman: 'Jai Dadi Maa, mangal Vivah Utsav 🙏' },
+        pictures: ['aarti-thali-trishul', 'real:owner-shringar-02', 'facade-dawn'],
+        texts: [
+          { big: 'मंगल उत्सव', line: 'झुंझुनूं वाली दादी जी की जय', tts: 'झुंझुनूं वाली दादी जी के मंगल उत्सव की बधाई।', sub: 'Jhunjhunu wali Dadi ji ke mangal utsav ki badhai.' },
+          { big: 'दादी जी का दरबार', line: 'श्रद्धा से शीश झुकाएं', tts: 'विवाह उत्सव पर दादी जी के दरबार में श्रद्धा से शीश झुकाइए।', sub: 'Vivah Utsav par Dadi ji ke darbar mein shraddha se sheesh jhukaiye.' },
+          { big: 'झुंझुनूं धाम', line: 'राजस्थान के झुंझुनूं में दादी जी का मंदिर', tts: 'राजस्थान के झुंझुनूं में दादी जी का भव्य मंदिर है।', sub: 'Rajasthan ke Jhunjhunu mein Dadi ji ka bhavya mandir hai.' },
+        ],
+      },
+      {
+        title: 'Rani Sati Dadi Vivah Utsav Badhai Status 🙏 | दादी जी विवाह उत्सव स्टेटस वीडियो #Shorts',
+        hook: { hi: 'आज दादी जी का विवाह उत्सव 🙏', roman: 'Aaj Dadi ji ka Vivah Utsav 🙏' },
+        pictures: ['trishul-sanctum-wide', 'chunari-shringar-thali', 'mirror-mosaic-corridor'],
+        texts: [
+          { big: 'विवाह उत्सव की बधाई', line: 'जय रानी सती दादी', tts: 'दादी जी के विवाह उत्सव पर, सबके घर में खुशियाँ आएं।', sub: 'Dadi ji ke Vivah Utsav par, sabke ghar mein khushiyan aayen.' },
+          { big: 'उत्सव का श्रृंगार', line: 'लाल चुनरी, फूल और दीप', tts: 'लाल चुनरी, फूल और दीप, दादी जी के उत्सव का श्रृंगार।', sub: 'Laal chunari, phool aur deep, Dadi ji ke utsav ka shringar.' },
+          { big: 'जय दादी माँ', line: 'दादी जी की कृपा सब पर बनी रहे', tts: 'जय दादी माँ! दादी जी की कृपा सब पर बनी रहे।', sub: 'Jai Dadi Maa! Dadi ji ki kripa sab par bani rahe.' },
+        ],
+      },
+    ],
+  },
+};

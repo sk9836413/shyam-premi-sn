@@ -37,7 +37,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { DARSHAN_SLOTS } from './upload-guard.mjs';
 import { STATUS_HOLD, compose, dayTitle } from './status-engine.mjs';
-import { DAILY_THEMES } from './status-themes.mjs';
+import { DAILY_THEMES, SPECIAL_THEMES } from './status-themes.mjs';
 import { relStill, shyamStills } from './shyam-darshan.mjs';
 import { creditLine } from './real-photos.mjs';
 
@@ -48,6 +48,24 @@ export const SERIES = { shyamdaily: 'daily-khatu-shyam', ranisati: 'daily-rani-s
 export const EVENING_FROM_H = 17; // from 17:00 IST a run makes TOMORROW's three
 export const LEAD_MIN = 20; // scheduled only while its time is this far ahead (render + upload ~5-10 min); else made now
 export const AI_PICS_LINE = 'Chitra AI dwara banaye gaye hain (sanketik).';
+// Festival SPECIALS (owner, 1 Dec 2026: "kal Rani Sati Dadi ka shaadi ka din hai, utsav hoga, log status bhajan video
+// khojenge" and "rani sati wala aaj post hoga tab kal views aayenge"): extra status loops of a series for one utsav,
+// public BEFORE and on the day so search finds them (status-themes.mjs SPECIAL_THEMES, variant k). They use the
+// ordinary Short slots (eve / statusday / status on their public day), so they count against the daily Shorts cap
+// (upload-guard DAILY_CAP), never against the series' own cap of 1, and the upload-guard claim stops a second copy.
+// dueSeries adds them like the series (catch-up when the time has passed; --now publishes at once).
+export const SPECIALS = [
+  { theme: 'rani-sati-vivah-utsav', series: 'ranisati', festival: '2026-12-02', items: [
+    { slot: 'eve', day: '2026-12-01', at: '22:30', k: 0 },
+    { slot: 'statusday', day: '2026-12-01', at: '23:00', k: 1 },
+    { slot: 'status', day: '2026-12-02', at: '05:30', k: 2 },
+  ] },
+];
+/** The special of slot + public day, or null: { ...item, theme, series, festival }. */
+export const specialFor = (slot, day, specials = SPECIALS) => {
+  for (const sp of specials) for (const it of sp.items) if (it.slot === slot && it.day === day) return { ...it, theme: sp.theme, series: sp.series, festival: sp.festival };
+  return null;
+};
 export const REAL_PICS_LINE = 'Chitra: asli darshan, koi AI chitra nahi.';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -67,7 +85,7 @@ const posix = (p) => p.split(path.sep).join('/');
  * apply, so it can never double-post. A past day is never made. publishNow = every missing one at once; dry = every
  * series of the day at its planned time (a test render: nothing is uploaded or logged).
  */
-export function dueSeries({ now = Date.now(), day = '', log = '', series = '', publishNow = false, dry = false } = {}) {
+export function dueSeries({ now = Date.now(), day = '', log = '', series = '', publishNow = false, dry = false, specials = SPECIALS } = {}) {
   const ist = new Date(now + IST).toISOString();
   const today = ist.slice(0, 10);
   const days = day ? [day] : Number(ist.slice(11, 13)) >= EVENING_FROM_H ? [today, addDays(today, 1)] : [today];
@@ -84,6 +102,17 @@ export function dueSeries({ now = Date.now(), day = '', log = '', series = '', p
       if (publishNow) item.publish_at = '';
       else if (Date.parse(`${date}T${at}:00+05:30`) - now < LEAD_MIN * 60e3) Object.assign(item, { publish_at: '', catchup: true });
       res.items.push(item);
+    }
+    for (const sp of specials) {
+      if (series && ![sp.series, SERIES[sp.series], sp.theme, 'special'].includes(series)) continue;
+      for (const it of sp.items.filter((x) => x.day === date)) {
+        const item = { slot: it.slot, theme: sp.theme, day: date, at: it.at, publish_at: `${date}T${it.at}` };
+        if (dry) { res.items.push(item); continue; }
+        if (new RegExp(`^${date} \\| ${it.slot} \\|`, 'm').test(log)) { res.skipped.push(`${date} ${it.slot} (${sp.theme}): already in log.md`); continue; }
+        if (publishNow) item.publish_at = '';
+        else if (Date.parse(`${date}T${it.at}:00+05:30`) - now < LEAD_MIN * 60e3) Object.assign(item, { publish_at: '', catchup: true });
+        res.items.push(item);
+      }
     }
   }
   return res;
@@ -129,6 +158,8 @@ export function picturesFor(t, n, { stills } = {}) {
  * relative to it, as story/render-story.mjs resolves scene.image). stills = the real Khatu stills (tests).
  */
 export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily-darshan', 'work'), stills, root = ROOT } = {}) {
+  const sp = specialFor(slot, date);
+  if (sp) return buildSpecial(sp, { outDir, root });
   const t = DAILY_THEMES[SERIES[slot]];
   if (!t) throw new Error(`unknown daily darshan slot "${slot}" (${DARSHAN_SLOTS.join(', ')})`);
   const n = dayNo(date);
@@ -168,6 +199,64 @@ export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily
     ig.splice(ig.length - 1, 0, AI_PICS_LINE);
     spec.instagram_caption = ig.join('\n');
   }
+  return spec;
+}
+
+/** The picture line of a Short with some real photos (numbers 1-based) among AI pictures. */
+export const mixedPicsLine = (realNos, total) => {
+  const ai = Array.from({ length: total }, (_, i) => i + 1).filter((n) => !realNos.includes(n));
+  const real = `Chitra ${realNos.join(', ')}: asli darshan (koi AI nahi).`;
+  return ai.length ? `${real} Chitra ${ai.join(', ')} AI dwara banaye gaye hain (sanketik).` : real;
+};
+
+/** A festival special's spec (SPECIALS item + SPECIAL_THEMES variant k): the series' bank pictures (AI-labelled) and
+ *  any "real:<name>" photos of footage/<temple>/ (labelled real). */
+export function buildSpecial(sp, { outDir = path.join(ROOT, 'story', 'daily-darshan', 'work'), root = ROOT } = {}) {
+  const st = SPECIAL_THEMES[sp.theme];
+  const t = st && DAILY_THEMES[st.base];
+  const v = st?.variants?.[sp.k];
+  if (!v || !t) throw new Error(`unknown special ${sp.theme} variant ${sp.k}`);
+  const all = [...t.pictures.lead, ...t.pictures.rest];
+  const motions = ['in', 'pan', 'out'];
+  const real = [];
+  const scenes = v.pictures.map((file, i) => {
+    let sc;
+    const own = /^real:(.+)$/.exec(file);
+    if (own) {
+      // a REAL photo of the temple's own folder (licence.json beside it); the prompt is only the renderer's fallback
+      const jpg = path.join(root, 'footage', t.temple, `${own[1]}.jpg`);
+      const lic = JSON.parse(fs.readFileSync(jpg.replace(/\.jpg$/, '.licence.json'), 'utf8'));
+      if (lic.ai !== false) throw new Error(`${sp.theme}: ${own[1]} is not marked as a real (non-AI) photo`);
+      real.push({ n: i + 1, lic });
+      sc = { ...v.texts[i], motion: motions[i], hold: STATUS_HOLD, prompt: t.pictures.lead[0].prompt, image: posix(path.relative(outDir, jpg)), real_photo: own[1] };
+    } else {
+      const p = all.find((x) => x.file === file);
+      if (!p) throw new Error(`${sp.theme}: picture ${file} is not in brand/photo-bank/${t.bank}`);
+      sc = { ...v.texts[i], motion: motions[i], hold: STATUS_HOLD, prompt: p.prompt, image: posix(path.relative(outDir, path.join(root, 'brand', 'photo-bank', t.bank, `${file}.jpg`))) };
+    }
+    if (i === 0) { sc.deity = true; if (t.face === false) sc.face = false; }
+    return sc;
+  });
+  const hook = { hi: v.hook.hi, say: noEmoji(v.hook.hi).replace(/:/g, ',').replace(/!?$/, '!'), roman: v.hook.roman };
+  const base = { slug: `daily-${t.key}`, festival: st.canonical.en, playlist: t.playlist, voice: t.voice, signoff: 'Jai Shree Shyam' };
+  const spec = compose({
+    base, scenes, hook, slug: `${sp.day}-${sp.slot}-${st.slug}`, date: sp.day, title: v.title, name: st.canonical, desc: st.desc,
+    hashtags: st.hashtags, tags: st.tags, wish: st.wish,
+    extra: { deity: t.deity, ...(t.temple ? { temple: t.temple } : {}), daily_darshan: sp.series, special: sp.theme, utsav_date: sp.festival, slot: sp.slot, publish_at: sp.at, no_bhajan: true, title_name: st.canonical.en },
+  });
+  // Search first: the searched phrase (the title's Roman part) opens the Instagram and Facebook captions; the AI
+  // picture label as its own Roman line before the hashtags.
+  const searched = v.title.split(' | ')[0];
+  // Picture labels: real photos named by their number, the AI label for the rest (never "AI" on a real photo).
+  const picsLine = real.length ? mixedPicsLine(real.map((r) => r.n), scenes.length) : AI_PICS_LINE;
+  if (real.length) spec.youtube_description = spec.youtube_description.replace(/Chitra AI dwara banaye gaye hain \(sanketik\)\./, picsLine);
+  const ig = spec.instagram_caption.split('\n');
+  ig.splice(ig.length - 1, 0, picsLine);
+  spec.instagram_caption = [searched, ...ig].join('\n');
+  // Facebook: the spec keeps a Roman caption (validate.mjs); scripts/fb.mjs composes the posted text (a Devanagari bhaav
+  // line with a question, the Dadi's own 3 hashtags) and adds the picture line (pics_line).
+  spec.facebook_caption = `${searched}\n${spec.facebook_caption}`;
+  if (real.length) spec.pics_line = picsLine;
   return spec;
 }
 

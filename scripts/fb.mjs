@@ -335,6 +335,9 @@ export const BASE_TAGS = KHATU_TAGS; // the old name
 // Tags that only belong on Khatu Shyam ji content (Facebook and Instagram).
 export const KHATU_ONLY = /^#(khatushyam\w*|jaishreeshyam|shyambaba|babashyam|haarekasahara|khatudham|khatuwale\w*|shyamdhani)$/i;
 // Deity content (categoryOfText keys): [name tag, greeting tag, other accepted tags...].
+const DADI_RE = /rani[\s-]*sati|sati[\s-]*dadi|dhandhan|t[ie]d[ae][\s-]*g[ei]la/i;
+const DADI_TAG_RE = /dadi|sati|jhunjhunu|dhandhan|tida|teda|gela/i;
+const DADI_TAGS = { ranisati: ['#RaniSatiDadi', '#JaiDadiMaa', '#Jhunjhunu'], dhandhan: ['#DhandhanDham', '#TidaGelaDadi', '#DhandhanwaliDadi'] };
 const DEITY_TAGS = {
   shiv: ['#Mahadev', '#HarHarMahadev', '#Shiv', '#ShivJi', '#Bholenath', '#OmNamahShivaya', '#Jyotirlinga'],
   hanuman: ['#HanumanJi', '#JaiHanuman', '#Hanuman', '#Bajrangbali', '#Balaji', '#SalasarBalaji', '#MehandipurBalaji', '#JaiShreeRam'],
@@ -404,6 +407,16 @@ export function fbSubject(spec = {}) {
   const templeTag = str(spec.temple) ? camel(spec.temple.replace(/-/g, ' ')) : null;
   const pool = [...(Array.isArray(spec.hashtags) ? spec.hashtags : []), ...([spec.facebook_caption, spec.instagram_caption, spec.youtube_description].map(str).join(' ').match(/#[A-Za-z][A-Za-z0-9_]{2,40}/g) || [])];
   const festMatch = (t) => FESTIVAL_TAGS.find(([re]) => re.test(t));
+  // Sati-temple Dadi content (Rani Sati Dadi, Dhandhan / Tida Gela Dadi): the Dadi's own tags, never another deity's
+  // (1 Dec 2026: "Narayani" in the deity line read as Vishnu, so the daily Rani Sati Reels went out as #VishnuJi
+  // #JaiShreeHari). The spec's own Dadi hashtags first, else the series' defaults.
+  const dadi = DADI_RE.exec(`${str(spec.slug)} ${str(spec.temple)} ${str(spec.deity)}`);
+  if (dadi) {
+    const dhandhan = /dhandhan|t[ie]d[ae][\s-]*g[ei]la/i.test(dadi[0]);
+    const own = [...new Set(pool)].filter((t) => DADI_TAG_RE.test(t));
+    const tags = [...new Set([...own, ...(dhandhan ? DADI_TAGS.dhandhan : DADI_TAGS.ranisati)])].slice(0, 3);
+    return { kind: 'dadi', tags, accept: [...new Set([...own, ...DADI_TAGS.dhandhan, ...DADI_TAGS.ranisati])] };
+  }
   if (cat?.[0] === 'khatu') {
     const fm = fest ? festMatch(fest) : null;
     const isBase = (t) => !t || KHATU_TAGS.some((b) => b.toLowerCase() === t.toLowerCase()) || FORMAT_TAG.test(t);
@@ -583,7 +596,8 @@ export function fbVideoCaption(spec, { kind } = {}) {
   // real_image on every scene): its line says so instead of claiming AI pictures (the voice is still AI).
   const realPics = !real && Boolean(spec.daily_darshan) && aiLook(spec) === 'none';
   const ai = real ? aiDisclosure(spec).meta : true;
-  const aiLine = real ? 'Sangeet AI se banaya gaya hai; darshan asli hain.' : realPics ? 'Chitra: asli darshan, koi AI chitra nahi. Awaaz AI se.' : undefined;
+  // pics_line: a Short with some real photos among AI pictures names which are which (scripts/daily-darshan.mjs specials)
+  const aiLine = real ? 'Sangeet AI se banaya gaya hai; darshan asli hain.' : realPics ? 'Chitra: asli darshan, koi AI chitra nahi. Awaaz AI se.' : spec.pics_line || undefined;
   const mine = assemble({ lines: own.body, tags, links: own.links, credits, ai, aiLine, bhajan });
   if (own.tags.length && !checkFbCaption(mine, { subject: spec }).length) return { text: mine, source: 'spec' };
   const c = composeVideoBody(spec, k);
