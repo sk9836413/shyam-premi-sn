@@ -179,7 +179,7 @@ jobs:
             cp "$file" "story/published/$slug.json"
             yt=$(j "$RUNNER_TEMP/yt.json" "const y=j.youtube; y.url+(y.publishAt?' (public at '+y.publishAt+')':' (public now)')")
             social=$(j "$RUNNER_TEMP/meta.json" "' | social: '+j.summary")
-            pics=$(j "$file" "j.scenes.every(s=>s.real_image)?'real pandal stills':'AI picture bank (sanketik)'")
+            pics=$(j "$file" "j.scenes.every(s=>s.real_image)?'real pandal stills':j.pics_line?'real photo + AI picture bank, labelled by number':'AI picture bank (sanketik)'")
             echo "$day | $slot | $slug | $(j "$file" "j.deity") | Daily darshan status Short \"$(j "$file" "j.youtube_title.split(' | ')[0]")\" (12-20 s loop, $pics, download link), public ${pat:+$at IST}${pat:-on upload}${catchup:+ (catch-up: $at IST had passed)}" >> automation/log.md
             echo "- $slug | youtube: $yt | daily darshan Short ($slot), made $(TZ=Asia/Kolkata date '+%d %b %H:%M') IST$social" >> automation/published.md
             git add automation/log.md automation/published.md "story/published/$slug.json"

@@ -137,7 +137,24 @@ export function addNotice(md, line, key = '') {
 }
 
 /** The 3 pictures of day n: { kind: 'still' | 'bank', ... } x 3 (frame 0 = a darshan picture). Consecutive days share none. */
-export function picturesFor(t, n, { stills } = {}) {
+/**
+ * REAL photos of a Dadi series' temple (owner, 1 Dec 2026: "real photo ... ranisati series"): footage/<temple>/*.jpg
+ * whose licence.json says ai: false, licence "own" (the inbox's camera originals, scripts/inbox.mjs) or "owner-sent"
+ * (the photos the owner mailed on 1 Dec 2026), and not "withdrawn". [{ file, name, lic }], sorted by name.
+ */
+export function realPhotosFor(temple, root = ROOT) {
+  const dir = path.join(root, 'footage', String(temple || ''));
+  if (!temple || !fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir).filter((f) => /\.jpe?g$/i.test(f)).sort().flatMap((f) => {
+    const side = path.join(dir, f.replace(/\.jpe?g$/i, '.licence.json'));
+    let lic;
+    try { lic = JSON.parse(fs.readFileSync(side, 'utf8')); } catch { return []; }
+    if (lic.ai !== false || lic.withdrawn || !/^(own|owner-sent)$/i.test(String(lic.licence || ''))) return [];
+    return [{ file: path.join(dir, f), name: f.replace(/\.jpe?g$/i, ''), lic }];
+  });
+}
+
+export function picturesFor(t, n, { stills, real = [] } = {}) {
   if (t.real === 'shyam') {
     const list = stills || shyamStills({ face: false });
     // face stills interleaved by shringar (safed / gulab / ...), so a day mostly gets one of each; the rest = darbar / jyot
@@ -150,14 +167,18 @@ export function picturesFor(t, n, { stills } = {}) {
     return [face[(2 * n) % face.length], other[n % other.length], face[(2 * n + 1) % face.length]].map((s) => ({ kind: 'still', still: s }));
   }
   const { lead, rest } = t.pictures;
-  return [lead[n % lead.length], rest[(2 * n) % rest.length], rest[(2 * n + 1) % rest.length]].map((p) => ({ kind: 'bank', ...p }));
+  const out = [lead[n % lead.length], rest[(2 * n) % rest.length], rest[(2 * n + 1) % rest.length]].map((p) => ({ kind: 'bank', ...p }));
+  // frame 0 = a real photo when the temple has them (two or more: every day, rotating; one: every other day, so two
+  // consecutive days never open on the same picture); the other two stay the AI bank's (labelled by number)
+  if (real.length >= 2 || (real.length === 1 && n % 2 === 0)) out[0] = { kind: 'real', ...real[n % real.length] };
+  return out;
 }
 
 /**
  * The status-loop spec of one series on one day. outDir = the folder the spec is written to (bank picture paths are
  * relative to it, as story/render-story.mjs resolves scene.image). stills = the real Khatu stills (tests).
  */
-export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily-darshan', 'work'), stills, root = ROOT } = {}) {
+export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily-darshan', 'work'), stills, real, root = ROOT } = {}) {
   const sp = specialFor(slot, date);
   if (sp) return buildSpecial(sp, { outDir, root });
   const t = DAILY_THEMES[SERIES[slot]];
@@ -167,7 +188,7 @@ export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily
   const h = t.hooks[n % t.hooks.length];
   const hook = { hi: h.hi, say: noEmoji(h.hi).replace(/:/g, ',').replace(/!?$/, '!'), roman: h.roman };
   const texts = [t.lead[n % t.lead.length], t.lines[(2 * n) % t.lines.length], t.lines[(2 * n + 1) % t.lines.length]];
-  const pics = picturesFor(t, n, { stills });
+  const pics = picturesFor(t, n, { stills, real: t.real ? [] : real ?? realPhotosFor(t.temple, root) });
   const motions = ['in', 'pan', 'out'];
   const scenes = pics.map((p, i) => {
     const sc = { ...texts[i], motion: motions[i], hold: STATUS_HOLD };
@@ -175,6 +196,11 @@ export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily
     if (p.kind === 'still') {
       sc.prompt = t.prompts[p.still.kind] || t.prompts.safed;
       sc.real_still = relStill(p.still);
+    } else if (p.kind === 'real') {
+      // a real temple photo (the prompt is only the renderer's fallback)
+      sc.prompt = t.pictures.lead[0].prompt;
+      sc.image = posix(path.relative(outDir, p.file));
+      sc.real_photo = p.name;
     } else {
       sc.prompt = p.prompt;
       sc.image = posix(path.relative(outDir, path.join(root, 'brand', 'photo-bank', t.bank, `${p.file}.jpg`)));
@@ -194,9 +220,16 @@ export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily
     const credit = [...new Set(pics.map((p) => creditLine(p.still)))].join('\n');
     spec.youtube_description = `${spec.youtube_description.replace(aiLine, REAL_PICS_LINE)}\n\n${credit}`;
   } else {
-    // Instagram: the AI picture label as its own Roman line before the hashtags
+    // Instagram: the picture label as its own Roman line before the hashtags: AI (sanketik), or, with a real photo
+    // among them, which picture is real and which are AI (YouTube description too; fb.mjs reads pics_line)
+    const realNos = pics.flatMap((p, i) => (p.kind === 'real' ? [i + 1] : []));
+    const line = realNos.length ? mixedPicsLine(realNos, pics.length) : AI_PICS_LINE;
+    if (realNos.length) {
+      spec.youtube_description = spec.youtube_description.replace(aiLine, line);
+      spec.pics_line = line;
+    }
     const ig = spec.instagram_caption.split('\n');
-    ig.splice(ig.length - 1, 0, AI_PICS_LINE);
+    ig.splice(ig.length - 1, 0, line);
     spec.instagram_caption = ig.join('\n');
   }
   return spec;

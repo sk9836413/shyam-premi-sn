@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { AI_PICS_LINE, DAILY_DARSHAN_AT, DAILY_DARSHAN_FROM, LEAD_MIN, NOTICE_HEADING, REAL_PICS_LINE, SERIES, SPECIALS, addNotice, buildSpec, dueSeries, itemsTsv, mixedPicsLine, specialFor } from './daily-darshan.mjs';
+import { AI_PICS_LINE, DAILY_DARSHAN_AT, DAILY_DARSHAN_FROM, LEAD_MIN, NOTICE_HEADING, REAL_PICS_LINE, SERIES, SPECIALS, addNotice, buildSpec, dueSeries, itemsTsv, mixedPicsLine, realPhotosFor, specialFor } from './daily-darshan.mjs';
 import { fbSubject, fbVideoCaption } from './fb.mjs';
 import { kindOf } from './upload-guard.mjs';
 import { DARSHAN_SLOTS } from './upload-guard.mjs';
@@ -71,7 +71,7 @@ describe('specs', () => {
   test('Dadi series: bank pictures with the AI label (description + Instagram), sati rules, no disclaimer, no Amazon', () => {
     for (const slot of ['ranisati', 'dhandhan']) {
       for (const d of DAYS.slice(0, 3)) {
-        const s = buildSpec(slot, d);
+        const s = buildSpec(slot, d, { real: [] }); // the AI bank alone (the real photos: their own test)
         const all = text(s);
         for (const sc of s.scenes) {
           assert.match(sc.image, /brand\/photo-bank\/(rani-sati-dadi|dhandhan-sati-dadi)\/[a-z0-9-]+\.jpg$/);
@@ -238,6 +238,37 @@ describe('festival specials (Rani Sati Dadi Vivah Utsav, owner 1 Dec 2026)', () 
       assert.match(specs[1].scenes[1].image, /footage\/rani-sati-dadi\/owner-shringar-02\.jpg$/);
       assert.equal(specs[2].pics_line, undefined);
       assert.ok(specs[2].instagram_caption.includes(AI_PICS_LINE));
+    } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+  });
+
+  test('the daily Rani Sati Short opens on a REAL photo when footage/rani-sati-dadi has them, labelled by number', () => {
+    const real = realPhotosFor('rani-sati-dadi');
+    assert.deepEqual(real.map((r) => r.name), ['owner-shringar-01', 'owner-shringar-02']);
+    assert.deepEqual(realPhotosFor('dhandhan-sati-dadi'), []);
+    const a = buildSpec('ranisati', '2026-12-03');
+    const b = buildSpec('ranisati', '2026-12-04');
+    assert.notEqual(a.scenes[0].image, b.scenes[0].image); // consecutive days never open on the same picture
+    for (const s of [a, b]) {
+      assert.match(s.scenes[0].image, /footage\/rani-sati-dadi\/owner-shringar-0[12]\.jpg$/);
+      assert.match(s.scenes[1].image, /brand\/photo-bank\/rani-sati-dadi\//);
+      assert.match(s.youtube_description, /Chitra 1: asli darshan \(koi AI nahi\)\. Chitra 2, 3 AI dwara banaye gaye hain \(sanketik\)\./);
+      assert.ok(s.instagram_caption.includes(s.pics_line));
+      assert.match(fbVideoCaption(s).text, /Chitra 1: asli darshan/);
+    }
+    // one real photo: every other day only
+    const one = real.slice(0, 1);
+    const days = DAYS.map((d) => buildSpec('ranisati', d, { real: one }).scenes[0].real_photo || null);
+    assert.ok(days.some((x) => x) && days.some((x) => !x));
+    for (let i = 1; i < days.length; i++) assert.ok(!(days[i] && days[i - 1]), 'never two days in a row');
+    // a withdrawn or AI-marked photo is never used
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'dd-real-'));
+    try {
+      fs.mkdirSync(path.join(dir, 'footage', 'x'), { recursive: true });
+      for (const [n, lic] of [['a', { ai: false, licence: 'own' }], ['b', { ai: false, licence: 'owner-sent', withdrawn: true }], ['c', { ai: true, licence: 'own' }], ['d', { ai: false, licence: 'CC BY-SA 4.0' }]]) {
+        fs.writeFileSync(path.join(dir, 'footage', 'x', `${n}.jpg`), 'x');
+        fs.writeFileSync(path.join(dir, 'footage', 'x', `${n}.licence.json`), JSON.stringify(lic));
+      }
+      assert.deepEqual(realPhotosFor('x', dir).map((r) => r.name), ['a']);
     } finally { fs.rmSync(dir, { recursive: true, force: true }); }
   });
 
