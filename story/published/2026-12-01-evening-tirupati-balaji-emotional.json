@@ -1,0 +1,63 @@
+{
+  "slug": "2026-12-01-evening-tirupati-balaji-emotional",
+  "title": "Tirupati Balaji Darshan",
+  "kicker": "Tirumala Dham",
+  "playlist": "Vishnu ji aur Krishna ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "hook_style": "emotional",
+  "temple": "tirupati-balaji",
+  "hook": "Sab chhode, par Balaji nahi chhodte",
+  "cover": "बालाजी नहीं छोड़ते",
+  "scenes": [
+    {
+      "prompt": "Close-up of the dark stone murti of Lord Venkateswara (Tirupati Balaji), dark-skinned, standing, tall golden conical crown, vertical white and red namam on the forehead, large gold ornaments, heavy marigold and rose garlands, in a dark sanctum lit only by rows of small brass diyas, deep shadows, warm golden glow, face in the middle of the frame, front-facing and symmetrical",
+      "tts": "सब साथ छोड़ दें… तब भी बालाजी साथ रहते हैं।",
+      "sub": "Sab saath chhod dein… tab bhi Balaji saath rehte hain.",
+      "motion": "in",
+      "mood": "emotional",
+      "deity": true,
+      "hero": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the diya flames flicker softly, a few petals drift in the foreground",
+      "video": "clips/0.mp4"
+    },
+    {
+      "prompt": "A lone devotee with folded hands standing in a dark temple sanctum before rows of glowing brass diyas, seen from behind, a faint golden light ahead, quiet and hopeful mood, marigold garlands, soft smoke curling upward",
+      "tts": "तिरुमला की पहाड़ियों पर, भगवान वेंकटेश्वर का धाम।",
+      "sub": "Tirumala ki pahadiyon par, Bhagwan Venkateshwar ka dham.",
+      "motion": "out",
+      "animate": "the diya flames flicker softly, thin incense smoke drifts upward, the devotee breathes gently",
+      "video": "clips/1.mp4"
+    },
+    {
+      "prompt": "The golden vimana (gilded tower) of the Tirumala Venkateswara temple at night, lit by warm lamps against a deep blue sky",
+      "tts": "मान्यता है, सच्चे मन से पुकारो, तो बालाजी सुनते हैं।",
+      "sub": "Manyata hai, sachche man se pukaro, to Balaji sunte hain.",
+      "motion": "in",
+      "real": true,
+      "mood": "calm",
+      "animate": "the lamps on the vimana glow and flicker softly, a few stars twinkle gently in the night sky",
+      "real_image": "footage/tirupati-balaji/commons-a-decoration-at-tirumala-tirupati-temple-02207b.jpg"
+    },
+    {
+      "endcard": true,
+      "tts": "गोविंदा गोविंदा! अच्छा लगे तो लाइक, शेयर और सब्सक्राइब करें। जय तिरुपति बालाजी!",
+      "sub": "Govinda Govinda! Achha lage to Like, Share aur Subscribe karein. Jai Tirupati Balaji!"
+    }
+  ],
+  "youtube_title": "Sab chhode, par Balaji nahi: Divya Darshan | बालाजी नहीं छोड़ते 🙏 #Shorts",
+  "youtube_description": "Tirupati Balaji Darshan: Tirumala ki pahadiyon par Bhagwan Venkateswara ka dham, Andhra Pradesh. Manyata hai ki sachche man se pukaro to Balaji sunte hain.\nतिरुपति बालाजी दर्शन: जब कोई साथ न दे, तब बालाजी का सहारा।\nगोविंदा गोविंदा! 🙏\nChitra AI dwara banaye gaye hain (sanketik). Mandir ke bahari drishya ki asli tasveer ka credit upar likha hai.\nJai Shree Shyam 🙏\nVideo achha lage to like, share aur subscribe karein.\n#TirupatiBalaji #Venkateswara #Govinda #Tirumala #Bhakti\n\nPhoto: vijay chennupati from sydney, australia, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:A_decoration_at_Tirumala_Tirupati_temple.jpg)",
+  "youtube_tags": "Tirupati Balaji darshan, तिरुपति बालाजी दर्शन, Tirumala Venkateswara, तिरुमला, Balaji darshan, बालाजी दर्शन, Govinda Govinda, गोविंदा गोविंदा, Tirupati Balaji mandir, तिरुपति बालाजी मंदिर, Venkateswara swamy, वेंकटेश्वर",
+  "instagram_caption": "Sab saath chhod dein… par Balaji nahi chhodte 🙏\nTirumala ki pahadiyon par Venkateswara ka dham. Govinda Govinda!\nVideo achha lage to like, share aur follow karein.\n#TirupatiBalaji #Venkateswara #Govinda #Tirumala #Bhakti\n\nPhoto: vijay chennupati from sydney, australia, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:A_decoration_at_Tirumala_Tirupati_temple.jpg)",
+  "facebook_caption": "जब कोई साथ न दे, बालाजी का सहारा 🙏 क्या आपने कभी तिरुपति बालाजी के दर्शन किए हैं?\nतिरुमला की पहाड़ियों पर भगवान वेंकटेश्वर का धाम, आंध्र प्रदेश।\n#TirupatiBalaji #Venkateswara #Bhakti\n\nPhoto: vijay chennupati from sydney, australia, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:A_decoration_at_Tirumala_Tirupati_temple.jpg)",
+  "music": {
+    "id": "cc-veena-kiravani-alapana-1",
+    "mood": "calm",
+    "title": "Veena alapana in Kiravani (L. Ramakrishnan), part 1",
+    "licence": "Public Domain Dedication (excerpt, loudness-normalised; Internet Archive)",
+    "licence_url": "https://creativecommons.org/licenses/publicdomain/",
+    "attribution": null,
+    "reused": false
+  }
+}
