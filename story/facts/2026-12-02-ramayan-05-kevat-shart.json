@@ -1,0 +1,96 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "cinematic",
+  "release": "2026-12-02",
+  "publish_at": "17:00",
+  "topic": "ramayan-05-kevat-shart",
+  "slug": "2026-12-02-facts-ramayan-05-kevat-shart",
+  "title": "Kevat ki shart",
+  "kicker": "Ramayan Tathya 5/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Ram",
+  "style": "hyper-real cinematic, golden epic light, dramatic depth, rich detail, traditional Indian devotional epic look, no text, no letters, no writing",
+  "hook": "Kevat ne naav se pehle kya maanga?",
+  "cover": "केवट की शर्त",
+  "cover_lines": [
+    "केवट ने नाव से",
+    "पहले क्या",
+    "माँगा?"
+  ],
+  "source": "Shri Ramcharitmanas, Ayodhya Kand, Doha 100-101",
+  "deity": "Shri Ram / Kevat",
+  "summary": "Ramayan Tathya 5/60: Kevat ne Ganga kinare naav nahi laayi, pehle Shri Ram ke charan dhone ki maang rakhi (Shri Ramcharitmanas, Ayodhya Kand, Doha 100-101)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Kevat, a humble boatman with a devoted, earnest face and folded hands, standing at the Ganga bank at dawn, soft golden light on the water, respectful framing, no text",
+      "tts": "केवट ने श्री राम को नाव में बिठाने से पहले क्या माँगा?",
+      "sub": "Kevat ne Shri Ram ko naav mein bithane se pehle kya maanga?",
+      "motion": "in",
+      "animate": "the Ganga ripples gently and the morning light flickers softly on his face"
+    },
+    {
+      "beat": "fact",
+      "prompt": "a serene stone slab on a forest path with a graceful sage's wife rising from it in a soft glow of light, a faint lotus-feet dust shimmering in the air, divine golden light, respectful depiction, no text",
+      "tts": "गंगा के किनारे केवट नाव नहीं लाया। उसने कहा, आपके चरणों की धूल से पत्थर नारी बन गई थी।",
+      "sub": "Ganga ke kinare Kevat naav nahi laaya. Usne kaha, aapke charanon ki dhool se patthar naari ban gayi thi.",
+      "motion": "in",
+      "animate": "golden dust motes drift slowly through the glowing light around the stone"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Kevat gazing worriedly and lovingly at his small wooden boat on the Ganga, a soft golden shimmer hinting it might change, dark blue-complexioned Shri Ram smiling kindly in the background, no text",
+      "tts": "कहीं मेरी नाव भी न बदल जाए, इसलिए पहले चरण धोने दीजिए।",
+      "sub": "Kahin meri naav bhi na badal jaaye, isliye pehle charan dhone dijiye.",
+      "motion": "out"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Kevat kneeling on the Ganga bank washing the lotus feet of dark blue-complexioned Shri Ram in yellow pitambar with a golden mukut in a wooden basin with tears of joy, Shri Ram smiling gently, Mata Sita and Lakshman ji beside, golden sunrise on the river, flower petals falling, no text",
+      "tts": "प्रभु मुस्कुराए, और केवट ने प्रेम से चरण धोकर उन्हें पार उतारा।",
+      "sub": "Prabhu muskuraye, aur Kevat ne prem se charan dhokar unhe paar utaara.",
+      "motion": "in",
+      "animate": "the river water ripples softly and petals drift down in the golden light"
+    },
+    {
+      "beat": "source",
+      "source_line": "Shri Ramcharitmanas, Ayodhya Kand, Doha 100-101",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand on a quiet Ganga ghat, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग रामचरितमानस के अयोध्याकांड में है।",
+      "sub": "Shri Ramcharitmanas, Ayodhya Kand, Doha 100-101",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "Kevat with folded hands and a glowing smile beside dark blue-complexioned Shri Ram in yellow pitambar with a golden mukut on a boat gliding over the golden Ganga, serene mood, no text",
+      "tts": "भोली भक्ति में भी गहरी समझ होती है। प्रेम से माँगो, तो प्रभु मुस्कुरा देते हैं।",
+      "sub": "Bholi bhakti mein bhi gehri samajh hoti hai; prem se maango to Prabhu muskura dete hain.",
+      "motion": "in",
+      "animate": "the boat glides gently as soft golden light shimmers on the river"
+    },
+    {
+      "endcard": true,
+      "tts": "जय सियाराम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Siyaram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "At the Ganga bank Kevat did not bring his boat; he said the dust of Ram's feet turned a stone into a woman, so he feared his boat would change and asked to wash the feet first. Ram smiled, Kevat washed his feet with love and ferried him across.",
+      "source": "Shri Ramcharitmanas, Ayodhya Kand, Doha 100-101",
+      "sources": [
+        "https://heritage.iitk.ac.in/RCM/2.100",
+        "https://www.bhaktibharat.com/granth/shri-ramcharitmanas-ayodhya-kand-pad-100"
+      ]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 5/60: Kevat ki shart | रामायण तथ्य 5: केवट की शर्त #Shorts",
+  "youtube_description": "Ramayan Tathya 5/60: Kevat ne Ganga kinare naav nahi laayi, pehle Shri Ram ke charan dhone ki baat rakhi.\nकेवट ने प्रेम से प्रभु के चरण धोकर उन्हें पार उतारा।\nSource: Shri Ramcharitmanas, Ayodhya Kand, Doha 100-101\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Siyaram 🙏\n#ramayan #facts #kevat #jaisiyaram",
+  "youtube_tags": "Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Ramcharitmanas, रामचरितमानस, Kevat, केवट, Ramayan Tathya, Shri Ram, श्री राम",
+  "instagram_caption": "Kevat ne Shri Ram ko naav mein bithane se pehle kya maanga? Pehle charan dhone ki ijaazat (Shri Ramcharitmanas, Ayodhya Kand). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiSiyaRam #Kevat #RamayanFacts",
+  "facebook_caption": "जय सियाराम 🙏 क्या आपने केवट और श्री राम का यह प्रसंग सुना था?\nकेवट ने पहले चरण धोने की बात कही, फिर प्रेम से प्रभु को पार उतारा।\nShri Ramcharitmanas, Ayodhya Kand ka prasang.\n#ShreeRam #JaiShreeRam #Bhakti"
+}

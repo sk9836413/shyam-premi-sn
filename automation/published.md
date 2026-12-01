@@ -347,3 +347,4 @@
 - 2026-12-01-evening-tirupati-balaji-emotional | instagram: https://www.instagram.com/reel/DgaFzjOCTsk/
 - 2026-12-01-facts-ramayan-04-lakshman-nupur | instagram: https://www.instagram.com/reel/DgaF6pvxkqp/
 - 2026-12-02-facts-ramayan-05-kevat-shart | claim: 2026-12-02 facts by run 46654645451.1 at 2026-12-01T13:53:59.051Z
+- 2026-12-02-facts-ramayan-05-kevat-shart | youtube: https://youtube.com/shorts/GiOegRlEeBc (public at 2026-12-02T11:30:00.000Z) | facts ramayan/cinematic, 38 s, made 01 Dec 19:24 IST | social: fb: https://www.facebook.com/reel/2366483034185159 (scheduled 2026-12-02T11:30:00.000Z) | ig: pending 2026-12-02T11:30:00.000Z
