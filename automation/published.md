@@ -338,3 +338,4 @@
 - 2026-12-01-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DgZ2vILsbfE/ (posted by hand 1 Dec after the "--publish-at 1" bug, fixed in d8cc91b; Facebook had it already)
 - 2026-12-01-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/DgZ2-gss54-/ (posted by hand 1 Dec, same bug)
 - 2026-12-01-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgZ3P-2svc9/ (posted by hand 1 Dec, same bug)
+- 2026-12-02-shyamdaily-khatu-shyam-darshan | claim: 2026-12-02 shyamdaily by run 46654645451.1 at 2026-12-01T13:19:02.731Z
