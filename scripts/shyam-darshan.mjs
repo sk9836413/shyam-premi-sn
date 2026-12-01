@@ -107,15 +107,24 @@ export function realScenesFor(spec, { root, landscape = false } = {}) {
   const out = new Map();
   if (!spec || !realShyamOn(spec)) return out;
   const list = shyamStills({ root, landscape, face: !landscape });
-  if (!list.length) return out;
+  // A scene may name its still (`real_still`: "footage/<dir>/<file>.jpg"; scripts/daily-darshan.mjs rotates them by day):
+  // that still is shown, face or not, when it is one of the licence-checked real stills.
+  const named = (spec.scenes || []).some((s) => s?.real_still) ? shyamStills({ root, face: false }) : [];
+  if (!list.length && !named.length) return out;
   const used = [];
   (spec.scenes || []).forEach((s, i) => {
-    if (!s || s.endcard || s.ai_only || !showsShyamDarshan(s.prompt)) return;
+    if (!s || s.endcard || s.ai_only) return;
+    const own = s.real_still && named.find((p) => stillKey(p) === String(s.real_still).split('/').slice(-2).join('/'));
+    if (own) { used.push(own.file); out.set(i, own); return; }
+    if (!list.length || !showsShyamDarshan(s.prompt)) return;
     const still = pickStill(list, s.prompt, `${spec.slug || ''}-${i}`, used);
     if (still) { used.push(still.file); out.set(i, still); }
   });
   return out;
 }
+
+/** "<folder>/<file>" of a still (the last two parts of its path; a spec's `real_still` ends with the same). */
+export const stillKey = (still) => `${path.basename(path.dirname(still.file))}/${path.basename(still.file)}`;
 
 /** Image index -> landscape real still for the long video's Shyam Baba darshan images (spec.images, 16:9 frames). */
 export function longImagesFor(spec, { root } = {}) {

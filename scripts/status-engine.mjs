@@ -69,9 +69,10 @@ export const IG_TAGS_MAX = 5;
 export const TRIAL_GRADUATION = 'SS_PERFORMANCE';
 export const TRIAL_AT = '09:00';
 export const FACE_FIRST = "the deity's face large, sharp and clearly visible in the upper half of the picture";
-/** A deity scene's prompt asks for the face large and clear (frame 0 is a deity picture); a Shivling has no face. */
+/** A deity scene's prompt asks for the face large and clear (frame 0 is a deity picture); a Shivling has no face, nor
+ *  a scene marked `face: false` (the Rani Sati Dadi trishul of scripts/daily-darshan.mjs). */
 export function faceFirst(scene) {
-  if (scene?.deity && scene.prompt && !/shivling/i.test(scene.prompt) && !scene.prompt.includes(FACE_FIRST)) scene.prompt = `${scene.prompt}, ${FACE_FIRST}`;
+  if (scene?.deity && scene.face !== false && scene.prompt && !/shivling/i.test(scene.prompt) && !scene.prompt.includes(FACE_FIRST)) scene.prompt = `${scene.prompt}, ${FACE_FIRST}`;
   return scene;
 }
 /** The forwardable greeting of the last seconds: { pre, big, line } (theme `wish` or DEFAULT_WISH; {name} = Hindi name). */
@@ -212,8 +213,9 @@ function reuseAssets(scene, j, base, dir) {
   return scene;
 }
 
-/** Shared by festival variants and day status Shorts: hook on the first frame, the status ask (cta pill) on every scene, loop. */
-function compose({ base, scenes, hook, slug, date, title, name, desc, hashtags, tags, festival, wish, extra = {} }) {
+/** Shared by festival variants, day status Shorts and the daily darshan series (scripts/daily-darshan.mjs): hook on the
+ *  first frame, the status ask (cta pill) on every scene, loop. */
+export function compose({ base, scenes, hook, slug, date, title, name, desc, hashtags, tags, festival, wish, extra = {} }) {
   const s = scenes.map((x) => { const c = faceFirst(clone(x)); delete c.endcard; c.hold = Math.min(c.hold || STATUS_HOLD, STATUS_HOLD); return c; });
   // Frame 0 = the deity's face (research 20 Nov 2026), moving where possible (feed audit 17 Nov 2026: animated first
   // scenes held viewers): a deity scene with a clip, else a deity scene, else a scene with a clip, else the first pick.

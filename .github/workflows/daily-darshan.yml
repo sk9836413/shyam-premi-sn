@@ -1,0 +1,215 @@
+# Daily darshan series (owner, 30 Nov 2026: "Instagram, Facebook and YouTube teeno pe daily 1-1 video EXTRA jana chaiye,
+# 3 series: Teda Gela Dadi, Khatu Shyam ji, Rani Sati Dadi. Baki jo jaise chal rha h wo chalne do"; scripts/daily-darshan.mjs):
+# THREE EXTRA status-loop Shorts a day, each in its own upload-guard slot with its own cap of 1 (outside the daily Shorts
+# cap): Khatu Shyam ji 06:30 IST (`shyamdaily`, the owner's real pandal stills), Rani Sati Dadi 08:30 (`ranisati`) and
+# Dhandhan / Tida Gela Dadi 10:30 (`dhandhan`, both from their AI picture banks, labelled sanketik; sati-temple rules).
+# Public on YouTube via publishAt, Facebook Reel at the time scripts/fb.mjs flags gives (90 min from the other Reels),
+# Instagram queued (daily.yml's `instagram` job flushes it). No Claude, no Kaggle, no Workers AI (SPS_WORKERS_AI=0).
+# No cron of its own: daily.yml calls it on every trigger (like owner-footage.yml). From 17:00 IST it makes TOMORROW's
+# three (the 18:46 / 19:46 IST evening dispatches render them the evening before). CATCH-UP (owner, 1 Dec 2026): every
+# run first makes TODAY's missing ones; one whose time has passed is published at once (the upload-guard claim and the
+# cap of 1 per series still apply), and a catch-up or a failed series is reported in the run summary and in
+# automation/growth.md "## Daily darshan series". A series already in log.md ("<day> | <slot> |") is skipped; one
+# failing series never stops the other two. workflow_dispatch: a day, one series, publish now (now=true), or a dry run.
+name: Daily darshan
+
+on:
+  workflow_call:
+    inputs:
+      day: { type: string, default: '' }
+      now: { type: boolean, default: false }
+      dry_run: { type: boolean, default: false }
+      series: { type: string, default: '' }
+  workflow_dispatch:
+    inputs:
+      day:
+        description: IST date YYYY-MM-DD (empty = tomorrow from 17:00 IST, else today)
+        required: false
+        default: ''
+      now:
+        description: Publish at once instead of the series' times (today's missing ones)
+        type: boolean
+        default: false
+      dry_run:
+        description: Render the Shorts and show the upload lines; upload and record nothing
+        type: boolean
+        default: false
+      series:
+        description: Only one series (shyamdaily, ranisati or dhandhan; empty = all three)
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  darshan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    concurrency:
+      group: shyam-daily-darshan
+      cancel-in-progress: false
+    env:
+      FFMPEG_PATH: ffmpeg
+      PYTHON: python
+      KOKORO_DIR: ${{ github.workspace }}/.kokoro
+      SUB_FONT: /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
+      MEDIA_URL: https://shyam-premi-media.sk9836413.workers.dev
+      MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+      # licence-checked library music under the narration (music/engine.mjs), as every other Short
+      MUSIC_ENGINE: ${{ vars.MUSIC_ENGINE }}
+      # the pictures exist already (real stills / the banks): never a Workers AI image from this job
+      SPS_WORKERS_AI: '0'
+      STILLS_DIR: story/daily-darshan/work/no-stills
+      W: story/daily-darshan/work
+      DRY: ${{ inputs.dry_run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Which Shorts are due
+        id: due
+        run: |
+          git fetch -q origin main && git checkout -q origin/main -- automation/log.md
+          mkdir -p "$W"
+          node scripts/daily-darshan.mjs due ${{ inputs.day && format('--day {0}', inputs.day) || '' }} ${{ inputs.series && format('--series {0}', inputs.series) || '' }} ${{ inputs.now && '--now' || '' }} ${{ inputs.dry_run && '--dry' || '' }} --out "$RUNNER_TEMP/items.tsv" | tee "$RUNNER_TEMP/due.json"
+          node -e 'const d=require(process.argv[1]); console.log(`- Daily darshan (${d.now_ist} IST): ${d.items.length ? d.items.map((x) => `${x.day} ${x.slot} ${x.publish_at || "now"}`).join("; ") : "nothing due"}${d.skipped.length ? `; skipped: ${d.skipped.join("; ")}` : ""}`)' "$RUNNER_TEMP/due.json" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/setup-python@v5
+        if: steps.due.outputs.count != '0'
+        with:
+          python-version: '3.12'
+
+      - name: Tools
+        if: steps.due.outputs.count != '0'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-color-emoji > /dev/null
+          pip install -q kokoro-onnx==0.6.1 soundfile==0.14.0 edge-tts
+          echo "CHROME=$(command -v google-chrome || command -v chromium || command -v chromium-browser)" >> "$GITHUB_ENV"
+
+      - name: Cache Kokoro model
+        if: steps.due.outputs.count != '0'
+        uses: actions/cache@v4
+        with:
+          path: .kokoro
+          key: kokoro-v1.0
+
+      - name: Download Kokoro model
+        if: steps.due.outputs.count != '0'
+        run: |
+          mkdir -p .kokoro
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          [ -f .kokoro/kokoro-v1.0.onnx ] || curl -sSL -o .kokoro/kokoro-v1.0.onnx $base/kokoro-v1.0.onnx
+          [ -f .kokoro/voices-v1.0.bin ] || curl -sSL -o .kokoro/voices-v1.0.bin $base/voices-v1.0.bin
+
+      # One Short at a time: spec -> validate -> render (12-20 s loop) -> host + download link -> claim (upload-guard, own
+      # cap 1) -> YouTube (publishAt) -> Facebook Reel (fb.mjs flags) + Instagram queue -> log.md / published.md /
+      # story/published (committed per Short). A failed Short releases its claim; the others still go out.
+      - name: Shorts (render, host, upload, record)
+        if: steps.due.outputs.count != '0'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          git config user.name "shyam-premi-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          j() { node -p "try{const j=JSON.parse(require('fs').readFileSync('$1','utf8'));$2}catch{''}"; }
+          # Owner notice (catch-up or failure): the run summary + automation/growth.md "## Daily darshan series"
+          owner_notice() {
+            echo "- OWNER NOTICE: $1" >> "$GITHUB_STEP_SUMMARY"
+            echo "::warning::$1"
+            node scripts/daily-darshan.mjs notice --line "$1 (run $GITHUB_RUN_ID)" --key "${2:-}" > /dev/null || return 0
+            git diff --quiet -- automation/growth.md && return 0
+            git add automation/growth.md
+            git commit -qm "Daily darshan notice"
+            for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; git rebase --abort 2>/dev/null; sleep $((i * 10)); done
+          }
+          short() {
+            local slot="$1" day="$2" at="$3" pat="$4" catchup="$5" file slug url pa fb
+            file="$W/$day-$slot.json"
+            node scripts/daily-darshan.mjs spec --slot "$slot" --day "$day" --out "$file" > /dev/null || { echo "::error::$day $slot: spec failed"; return 1; }
+            slug=$(j "$file" "j.slug")
+            node scripts/validate.mjs --soft-topics "$file" || { echo "::error::$slug failed validation"; return 1; }
+            node story/render-story.mjs "$file" > "$RUNNER_TEMP/render.txt" 2>&1 || { tail -30 "$RUNNER_TEMP/render.txt"; echo "::error::$slug render failed"; return 1; }
+            tail -3 "$RUNNER_TEMP/render.txt"
+            echo "- $slug: \"$(j "$file" "j.youtube_title")\", $(ffprobe -v error -show_entries format=duration -of csv=p=0 "$W/out/$slug.mp4") s, music $(j "$file" "j.music&&j.music.id||'none'"), public ${pat:-now} IST" >> "$GITHUB_STEP_SUMMARY"
+            node scripts/publish.mjs --host-only --video "$W/out/$slug.mp4" --scenes "$file" > "$RUNNER_TEMP/host.json" || true
+            url=$(j "$RUNNER_TEMP/host.json" "j.video_url||''")
+            if [ -z "$url" ]; then
+              echo "::warning::$slug: media upload failed ($(head -c 200 "$RUNNER_TEMP/host.json")): no download link, no Instagram Reel"
+            else
+              node -e '
+                const fs = require("fs"), [f, url] = process.argv.slice(1), s = JSON.parse(fs.readFileSync(f, "utf8"));
+                const line = `Status video download karein (7 din tak, free): ${url}`;
+                for (const k of ["youtube_description", "instagram_caption", "facebook_caption"])
+                  if (s[k] && !s[k].includes(url)) s[k] = /\n\n/.test(s[k]) ? s[k].replace(/\n\n/, `\n\n${line}\n\n`) : `${s[k]}\n\n${line}`;
+                fs.writeFileSync(f, JSON.stringify(s, null, 2) + "\n");' "$file" "$url"
+            fi
+            pa=(); [ -n "$pat" ] && pa=(--publish-at "$pat")
+            fbat="$at"; [ -z "$pat" ] && fbat=$(TZ=Asia/Kolkata date +%H:%M)
+            if [ "$DRY" = true ]; then
+              node scripts/youtube.mjs upload --video "$W/out/$slug.mp4" --scenes "$file" "${pa[@]}" --dry-run > "$RUNNER_TEMP/yt-dry.json" || true
+              fb=$(node scripts/fb.mjs flags --date "$day" --slot "$slot" --at "$fbat" 2>&1 | tr '\n' ' ')
+              node scripts/meta.mjs short --video "$W/out/$slug.mp4" --scenes "$file" ${url:+--video-url "$url"} "${pa[@]}" --dry-run > "$RUNNER_TEMP/meta-dry.json" 2>&1 || true
+              echo "  - dry run: would upload \"$(j "$RUNNER_TEMP/yt-dry.json" "j.title")\" (planned ${pat:-now} IST; youtube.mjs publishAt $(j "$RUNNER_TEMP/yt-dry.json" "j.publishAt||'now (time passed or none)'"), synthetic $(j "$RUNNER_TEMP/yt-dry.json" "j.synthetic")), playlist \"$(j "$file" "j.playlist")\"; facebook: $fb; meta: $(head -c 400 "$RUNNER_TEMP/meta-dry.json" | tr '\n' ' '); download $url" >> "$GITHUB_STEP_SUMMARY"
+              return 0
+            fi
+            node scripts/upload-guard.mjs claim --day "$day" --slot "$slot" --slug "$slug" > "$RUNNER_TEMP/claim.json"
+            grep -q '"go":true' "$RUNNER_TEMP/claim.json" || { echo "::notice::$slug not uploaded: $(head -c 300 "$RUNNER_TEMP/claim.json")"; return 0; }
+            if ! node scripts/youtube.mjs upload --video "$W/out/$slug.mp4" --scenes "$file" "${pa[@]}" > "$RUNNER_TEMP/yt.json" || ! grep -q '"status":"ok"' "$RUNNER_TEMP/yt.json"; then
+              echo "::error::$slug: YouTube upload failed: $(head -c 300 "$RUNNER_TEMP/yt.json")"
+              node scripts/upload-guard.mjs release --day "$day" --slot "$slot" --slug "$slug" --reason "YouTube upload failed"
+              return 1
+            fi
+            rm -f "$RUNNER_TEMP/meta.json"
+            if [ -n "$META_PAGE_TOKEN" ] && ! grep -q '"duplicate":true' "$RUNNER_TEMP/yt.json"; then
+              fb=$(node scripts/fb.mjs flags --date "$day" --slot "$slot" --at "$fbat" || echo --no-fb)
+              node scripts/meta.mjs short --video "$W/out/$slug.mp4" --scenes "$file" ${url:+--video-url "$url"} "${pa[@]}" $fb > "$RUNNER_TEMP/meta.json" || true
+            fi
+            mkdir -p story/published
+            cp "$file" "story/published/$slug.json"
+            yt=$(j "$RUNNER_TEMP/yt.json" "const y=j.youtube; y.url+(y.publishAt?' (public at '+y.publishAt+')':' (public now)')")
+            social=$(j "$RUNNER_TEMP/meta.json" "' | social: '+j.summary")
+            pics=$(j "$file" "j.scenes.every(s=>s.real_image)?'real pandal stills':'AI picture bank (sanketik)'")
+            echo "$day | $slot | $slug | $(j "$file" "j.deity") | Daily darshan status Short \"$(j "$file" "j.youtube_title.split(' | ')[0]")\" (12-20 s loop, $pics, download link), public ${pat:+$at IST}${pat:-on upload}${catchup:+ (catch-up: $at IST had passed)}" >> automation/log.md
+            echo "- $slug | youtube: $yt | daily darshan Short ($slot), made $(TZ=Asia/Kolkata date '+%d %b %H:%M') IST$social" >> automation/published.md
+            git add automation/log.md automation/published.md "story/published/$slug.json"
+            git commit -qm "Daily darshan $slug"
+            for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; git rebase --abort 2>/dev/null; sleep $((i * 10)); done
+            echo "  - uploaded: $yt$social" >> "$GITHUB_STEP_SUMMARY"
+            if [ -n "$catchup" ]; then
+              owner_notice "$day $slot: catch-up, the $at IST Short was missing, published at once at $(TZ=Asia/Kolkata date +%H:%M) IST: $(j "$RUNNER_TEMP/yt.json" "j.youtube.url")"
+            fi
+          }
+          failed=0
+          while IFS=$'\t' read -r slot day at pat catchup; do
+            [ -n "$slot" ] || continue
+            echo "::group::$day $slot (${pat:-now}${catchup:+, catch-up})"
+            if ! short "$slot" "$day" "$at" "$pat" "$catchup" < /dev/null; then
+              failed=1
+              [ "$DRY" = true ] || owner_notice "$day $slot: FAILED (daily darshan run $GITHUB_RUN_ID; the next daily.yml trigger retries it today)" "$day $slot: FAILED"
+            fi
+            echo "::endgroup::"
+          done < "$RUNNER_TEMP/items.tsv"
+          exit $failed
+
+      - name: Keep the videos as an artifact (7 days)
+        if: always() && steps.due.outputs.count != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-darshan-${{ steps.due.outputs.day }}-${{ github.run_id }}
+          path: |
+            story/daily-darshan/work/out/
+            story/daily-darshan/work/*.json
+          retention-days: 7
+          compression-level: 0
+          if-no-files-found: ignore

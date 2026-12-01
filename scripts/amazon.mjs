@@ -25,7 +25,7 @@ export const TAG = 'shyam0414-21';
 export const DISCLOSURE = 'As an Amazon Associate, I earn from qualifying purchases.';
 export const YT_MAX = 5000; // YouTube's description limit (characters)
 // Rani Sati Dadi, Dhandhan Dham Sati Dadi (Tida-Gela Maiya), Narayani Dadi, any sati theme: no commerce (mandir-series.md).
-export const SATI = /rani[\s_-]*sati|sati[\s_-]*dadi|\bsati\b|सती(?![ऀ-ॿ])|jhunjhunu|झुंझुनू|dhandhan|ढांढण|t[ie]d[ae][\s_-]*gela|टीडा|टेडा|narayani|नारायणी/i;
+export const SATI = /rani[\s_-]*sati|sati[\s_-]*dadi|\bsati\b|सती(?![ऀ-ॿ])|jhunjhunu|झुंझुनू|dhandhan|ढांढण|धांधन|t[ie]d[ae][\s_-]*g[ei]la|टीडा|टेडा|narayani|नारायणी/i;
 // Words that never go into a product line (claims, prices, a deity as merchandise).
 export const FORBIDDEN = /abhimantrit|अभिमंत्रित|siddh|सिद्ध|energi[sz]ed|blessed|guarantee|गारंटी|manokamna|मनोकामना|lucky|chamatkar|चमत्कार|murti|मूर्ति|idol|statue|₹|\brs\.?\s*\d|\bprice\b|\bmrp\b|\boffer\b|discount/i;
 

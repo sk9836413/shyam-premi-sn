@@ -57,7 +57,7 @@ import { pathToFileURL } from 'node:url';
 import { LINKS } from './festival-links.mjs';
 import { loadInputs, planDay, addDays, istToday, DAWN_FB } from './day-plan.mjs';
 import { BHAJAN_LINE } from '../music/bhajan.mjs';
-import { aiDisclosure } from './ai-disclosure.mjs';
+import { aiDisclosure, aiLook } from './ai-disclosure.mjs';
 import { SAMAGRI_LINE } from './amazon.mjs';
 
 /** Facebook times (IST) of each Short slot. */
@@ -579,8 +579,11 @@ export function fbVideoCaption(spec, { kind } = {}) {
   // The owner's REAL darshan footage (scripts/owner-footage.mjs, real_footage) is never called AI: no AI line unless
   // ai-disclosure.mjs finds AI audio, and then the line names only the music.
   const real = spec.real_footage === true;
+  // The daily Khatu Shyam darshan (scripts/daily-darshan.mjs) shows only the owner's REAL stills (render-story writes
+  // real_image on every scene): its line says so instead of claiming AI pictures (the voice is still AI).
+  const realPics = !real && Boolean(spec.daily_darshan) && aiLook(spec) === 'none';
   const ai = real ? aiDisclosure(spec).meta : true;
-  const aiLine = real ? 'Sangeet AI se banaya gaya hai; darshan asli hain.' : undefined;
+  const aiLine = real ? 'Sangeet AI se banaya gaya hai; darshan asli hain.' : realPics ? 'Chitra: asli darshan, koi AI chitra nahi. Awaaz AI se.' : undefined;
   const mine = assemble({ lines: own.body, tags, links: own.links, credits, ai, aiLine, bhajan });
   if (own.tags.length && !checkFbCaption(mine, { subject: spec }).length) return { text: mine, source: 'spec' };
   const c = composeVideoBody(spec, k);

@@ -141,6 +141,9 @@ export function bhajanFor(spec, { env = process.env, date, publishedDir, library
         match: 'chosen', mode: 'status', licence: t.licence, model: t.model, singer: 'AI (ACE-Step 1.5), no real singer cloned' } };
   }
   if (env.BHAJAN_VOCALS !== 'on') return null;
+  // No AI bhajan on a spec that says so (scripts/daily-darshan.mjs: CC0 library music under the narration) or on sati
+  // temple content (CLAUDE.md: no Rani Sati bhajans; a Devi bhajan would sing another goddess's name there).
+  if (spec.no_bhajan || /rani[\s-]*sati|sati[\s-]*dadi|dhandhan|t[ie]d[ae][\s-]*g[ei]la/i.test(`${spec.slug || ''} ${spec.temple || ''} ${spec.deity || ''}`)) return null;
   const mode = modeFor(spec);
   const day = date || spec.date || `${spec.slug || ''}`.slice(0, 10) || new Date().toISOString().slice(0, 10);
   const deity = deityOf(spec);

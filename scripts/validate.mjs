@@ -54,6 +54,8 @@ const NAMES = new RegExp('\\b(' + [
   'sampati', 'shabari', 'vibhishan', 'sugriv', 'angad', 'kumbhakarn', 'kumbhkaran', 'kaikeyi', 'dasharath', 'sumitra', 'kaushalya',
   'janak', 'janaki', 'ahalya', 'kevat', 'marich', 'surasa', 'mainak', 'agastya', 'anasuya', 'vishwamitra', 'mandodari', 'jambavan',
   'rameshwaram', 'siya',
+  // the daily darshan series (scripts/daily-darshan.mjs; owner, 30 Nov 2026): the Dadi temples' searched names
+  'dhandhan', 'dhandhanwali', 'tida', 'teda', 'gela', 'gila', 'narayani', 'jhunjhunu',
 ].join('|') + ')', 'i');
 const GENERIC = new Set(['ki', 'ka', 'ke', 'aur', 'mein', 'me', 'se', 'ko', 'hai', 'ji', 'jai', 'shree', 'shri', 'katha', 'kahani',
   'darshan', 'status', 'video', 'shorts', 'sampoorn', 'mandir', 'dham', 'temple', 'kyun', 'kya', 'kaise', 'baba', 'part', 'the']);
@@ -429,7 +431,8 @@ if (s.bhajan_short === true) {
 // स्टेटस वीडियो #Shorts" (competitor decode 20 Nov 2026; the day status "<Day> <Deity> Status | ..."), never "सुप्रभात".
 if (s.format === 'status') {
   const loop = s.loop === true;
-  need(/^\d{4}-\d{2}-\d{2}-(status|eve|statusday|morning)-[a-z0-9-]+$/.test(s.slug || ''), 'slug must be <yyyy-mm-dd>-<status|eve|statusday|morning>-<lowercase-english-slug>');
+  // (+ the daily darshan series' own slots, scripts/daily-darshan.mjs / upload-guard DARSHAN_SLOTS; owner, 30 Nov 2026)
+  need(/^\d{4}-\d{2}-\d{2}-(status|eve|statusday|morning|shyamdaily|ranisati|dhandhan)-[a-z0-9-]+$/.test(s.slug || ''), 'slug must be <yyyy-mm-dd>-<status|eve|statusday|morning|shyamdaily|ranisati|dhandhan>-<lowercase-english-slug>');
   need(s.date && (s.slug || '').startsWith(s.date), 'date must be the public day (YYYY-MM-DD) and start the slug');
   need(s.publish_at === undefined || /^\d{2}:\d{2}$/.test(s.publish_at), 'publish_at: IST time on the public day, e.g. "00:30"');
   need(s.kicker && s.kicker.length <= 22 && !DEVANAGARI.test(s.kicker), 'kicker: Roman, 1-22 characters (drawn beside the logo)');
@@ -500,7 +503,11 @@ if (s.format === 'status') {
   need(!/^happy\b/i.test(yt) || !/amavas|pitru|pitr|shraddh|shradh|ekadashi|pradosh|\bvrat\b|sankashti|bhairav|sheetala/i.test(romanTitle(yt)), 'youtube_title: no "Happy" on a vrat or solemn tithi (Amavasya, Pitru Paksha, Ekadashi, Pradosh, Sankashti, ...)');
   checkTitle(48);
   const desc = s.youtube_description || '';
-  need(desc.length <= 4200 && /subscribe/i.test(desc) && /sanketik/i.test(desc), 'youtube_description: max 4200 characters (the download link is added on upload), a subscribe line and "Chitra AI dwara banaye gaye hain (sanketik)"');
+  // Every picture one of the owner's REAL darshan stills (scenes name them: `real_still`, the daily Khatu darshan of
+  // scripts/daily-darshan.mjs): the description says so ("asli darshan") instead of the AI picture line.
+  const allReal = scenes.length > 0 && scenes.every((sc) => sc.endcard || sc.real_still || sc.real_image) && /asli darshan/i.test(desc) && /koi AI chitra nahi/i.test(desc);
+  need(desc.length <= 4200 && /subscribe/i.test(desc) && (/sanketik/i.test(desc) || allReal), 'youtube_description: max 4200 characters (the download link is added on upload), a subscribe line and "Chitra AI dwara banaye gaye hain (sanketik)"');
+  need(!allReal || !/sanketik/i.test(desc), 'youtube_description: every picture is a real darshan still, so no "AI ... (sanketik)" picture line');
   need(!/[<>]/.test(yt + desc + (s.youtube_tags || '')), 'YouTube fields must not contain < or >');
   const tags = (s.youtube_tags || '').split(',').map((t) => t.trim()).filter(Boolean);
   need(tags.length >= 10 && tags.length <= 15 && DEVANAGARI.test(s.youtube_tags || ''), `youtube_tags: 10-15 tags with some Devanagari (has ${tags.length})`);
@@ -514,6 +521,22 @@ if (s.format === 'status') {
   } else need(s.instagram_caption && s.instagram_caption.length <= 2200 && !DEVANAGARI.test(s.instagram_caption), 'instagram_caption: Roman, 1-2200 characters');
   need((s.facebook_caption || '').trim() && !DEVANAGARI.test(s.facebook_caption), 'facebook_caption: Roman, not empty');
   need(!BAIT.test(JSON.stringify(s)), 'remove engagement bait, fear or money/miracle promises');
+  // Sati temples (automation/mandir-series.md) as status Shorts (the daily Rani Sati / Dhandhan Dadi darshan, owner 30 Nov
+  // 2026): darshan and bhakti only, never a mela / yatra / procession / amavasya, no praise of the act, no fire beyond
+  // small diyas in any picture prompt, never the practice itself, no Amazon / commerce link, the AI picture label.
+  // The Sati Nivaran Adhiniyam 1987 disclaimer: owner, 30 Nov 2026 ("no disclaimer on the new Dadi series"), so a daily
+  // darshan spec (`daily_darshan`) does not carry it and therefore must not mention the practice at all; any other sati
+  // status spec still needs it.
+  if (/sati/i.test(`${s.slug || ''} ${s.temple || ''} ${s.title || ''}`)) {
+    const all = JSON.stringify(s);
+    need(!/\b(mela|yatra|juloos|jaloos|procession|bhado|bhadi|amavasya)\b|मेला|यात्रा|भादो|भादी|अमावस्या/i.test(all), 'sati temple: never mention a mela, yatra, procession or the Bhado/Bhadi amavasya gathering (mandir-series.md)');
+    need(!/balidaan|amar tyag|mahima|chita|\bagni\b|\baag\b|बलिदान|त्याग|महिमा|चिता|अग्नि|(?<![ऀ-ॿ])आग(?![ऀ-ॿ])/i.test(all), 'sati temple: no praise of the act and no fire imagery');
+    need(!scenes.some((sc) => /\b(fire|flames?|pyre|burn\w*|blaze|cremat\w*|smoke|widow)\b/i.test(sc.prompt || '')), 'sati temple: no fire, pyre, smoke or burning in any picture prompt');
+    need(!/amazon\.|amzn\.|shyam0414/i.test(all), 'sati temple: no Amazon / commerce link (scripts/amazon.mjs)');
+    need(/sanketik/i.test(desc) || allReal, 'sati temple: the AI picture label "Chitra AI dwara banaye gaye hain (sanketik)"');
+    if (s.daily_darshan) need(!/sati\s*pratha|सती\s*प्रथा|sati\s*ho(na|ne|ti|i)\b|सती\s*हो|jauhar|जौहर|pratibandhit|प्रतिबंधित/i.test(all), 'daily darshan (sati temple, no disclaimer by the owner\'s 30 Nov 2026 decision): never mention the practice; darshan, temple and bhakti only');
+    else need(/Sati Nivaran Adhiniyam 1987/.test(all), 'sati temple: the legal disclaimer (Sati Nivaran Adhiniyam 1987) in the description');
+  }
   if (problems.length) {
     console.log(problems.map((p) => `- ${p}`).join('\n'));
     process.exit(1);

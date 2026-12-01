@@ -240,3 +240,40 @@ describe('withheld uploads (taken back before going public) do not count', () =>
     assert.equal(decide({ day: d, slot: 'facts5', slug: `${d}-facts-y`, run: '6.1', now: NOW, log, pub: pub2, cap: 3 }).go, true);
   });
 });
+
+// Owner, 30 Nov 2026: three daily darshan series (scripts/daily-darshan.mjs), each an EXTRA Short in its own slot with its
+// own cap of 1 per IST date, outside the 8-Shorts cap exactly like `owner`.
+describe('daily darshan slots (own cap 1 each, outside the Shorts cap)', async () => {
+  const { DARSHAN_CAP, DARSHAN_SLOTS } = await import('./upload-guard.mjs');
+  const day = '2026-12-01';
+  const line = (slot, slug = `${day}-${slot}-x`) => `${day} | ${slot} | ${slug} | x | y\n`;
+  const at = (slot, o = {}) => decide({ day, slot, slug: `${day}-${slot}-new`, run: '7.1', now: NOW, ...o });
+  test('three slots, each its own kind with a cap of 1', () => {
+    assert.deepEqual(DARSHAN_SLOTS, ['shyamdaily', 'ranisati', 'dhandhan']);
+    assert.equal(DARSHAN_CAP, 1);
+    for (const s of DARSHAN_SLOTS) assert.equal(kindOf(s), s);
+    assert.equal(kindOf('morning'), 'short');
+  });
+  test('8 Shorts + owner + long do not stop them, and they do not use the Shorts cap', () => {
+    const eight = ['status', 'morning', 'kailash', 'statusday', 'kalyug', 'facts', 'evening', 'eve'].map((s) => line(s)).join('') + line('owner') + line('long');
+    for (const s of DARSHAN_SLOTS) assert.equal(at(s, { log: eight }).go, true, s);
+    // with all three done, a 9th Short is still capped at 8 and the 7th Short still goes
+    const three = DARSHAN_SLOTS.map((s) => line(s)).join('');
+    assert.equal(at('noon', { log: eight + three }).cap, true);
+    const six = ['status', 'morning', 'kailash', 'statusday', 'kalyug', 'facts'].map((s) => line(s)).join('');
+    assert.equal(at('evening', { log: six + three }).go, true);
+  });
+  test('one a day per series: the same slot again (log.md) or a second slug of it (published.md) is refused', () => {
+    assert.equal(at('ranisati', { log: line('ranisati') }).go, false);
+    const pub = `- ${day}-dhandhan-other | youtube: https://youtu.be/abc (public at 2026-12-01T10:30)\n`;
+    const r = at('dhandhan', { pub });
+    assert.deepEqual([r.go, r.cap, r.kind, r.max], [false, true, 'dhandhan', 1]);
+    assert.match(r.reason, /dhandhan daily darshan Short/);
+    assert.equal(at('shyamdaily', { pub }).go, true); // another series is not affected
+  });
+  test('YouTube upload bucket with the three series: still under 100 videos.insert calls with retries', () => {
+    const most = shortsCap(day, day, `${day}:3`) + LONG_CAP + OWNER_CAP + DARSHAN_SLOTS.length * DARSHAN_CAP;
+    assert.equal(most, 17);
+    assert.ok(most * 2 < UPLOAD_CALLS_PER_DAY);
+  });
+});

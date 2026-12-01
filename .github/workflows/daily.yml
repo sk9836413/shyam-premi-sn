@@ -2841,6 +2841,15 @@ jobs:
     uses: ./.github/workflows/owner-footage.yml
     secrets: inherit
 
+  # Daily darshan series (owner, 30 Nov 2026: 3 EXTRA Shorts a day: Khatu Shyam ji 06:30, Rani Sati Dadi 08:30, Dhandhan
+  # / Tida Gela Dadi 10:30 IST; .github/workflows/daily-darshan.yml, scripts/daily-darshan.mjs): upload-guard slots
+  # shyamdaily / ranisati / dhandhan, own cap of 1 each. Runs on every trigger like owner-footage: from 17:00 IST
+  # tomorrow's three (publishAt), and every run first catches up today's missing ones (owner, 1 Dec 2026). No cron.
+  daily-darshan:
+    if: ${{ !inputs.dry_run }}
+    uses: ./.github/workflows/daily-darshan.yml
+    secrets: inherit
+
   # Darshan inbox (owner, 20 Nov 2026: "email se automate kar do"; .github/workflows/inbox.yml, scripts/inbox.mjs): the
   # owner's own darshan photos / videos sent by mail become owner-footage reels and real stills; one receipt per mail.
   # Evening triggers only (the evening schedule polls and slot=evening dispatches); a run without mails ends in seconds.

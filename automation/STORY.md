@@ -1184,3 +1184,16 @@ facts narrator chain), the licence-checked music beds only, never a song, a film
 लक्ष्मण, भरत, सुग्रीव, विभीषण, वाल्मीकि, तुलसीदास, दशरथ, अंगद, शबरी: more names checked, never fewer) and the narration CER;
 a second failure means no upload. Validate with `node scripts/validate.mjs <file>`; the sample
 `scripts/fixtures/ramayan-sample.json` (item 1) shows the shape. Do not render, upload, commit or push.
+
+## 12. Daily darshan series (3 EXTRA Shorts a day from 1 Dec 2026; job `daily-darshan`; no action from you)
+
+Owner, 30 Nov 2026: "Instagram, Facebook and YouTube teeno pe daily 1-1 video EXTRA jana chaiye, 3 series: Teda Gela Dadi,
+Khatu Shyam ji, Rani Sati Dadi. Baki jo jaise chal rha h wo chalne do." scripts/daily-darshan.mjs (themes: status-themes.mjs
+DAILY_THEMES) makes one status loop a day per series, .github/workflows/daily-darshan.yml uploads it (daily.yml calls it on
+every trigger): Khatu Shyam ji 06:30 IST (slot `shyamdaily`, the owner's real pandal stills, never "Khatu mandir"), Rani
+Sati Dadi 08:30 (`ranisati`) and Dhandhan / Tida Gela Dadi 10:30 (`dhandhan`; both from AI picture banks in
+brand/photo-bank, labelled sanketik). Each slot has its own cap of 1 outside the daily Shorts cap; nothing else in the plan
+changes. Made the evening before (publishAt); a Short missing on its day is made at once (catch-up, owner 1 Dec 2026) and
+reported in automation/growth.md "## Daily darshan series". Sati-temple rules apply in full to both Dadi series (no mela /
+yatra / amavasya, never the act, no Amazon link); by the owner's decision of 30 Nov 2026 these daily Dadi Shorts carry no Sati
+Nivaran Adhiniyam disclaimer, so they never mention the practice at all. Do not write these Shorts by hand.

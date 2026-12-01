@@ -12,6 +12,7 @@
 // Festival days may still have several festival videos, each with its own story or angle and its own title words.
 import fs from 'node:fs';
 import path from 'node:path';
+import { DARSHAN_SLOTS } from './upload-guard.mjs';
 
 // Words that say nothing about the subject (format words, particles, the year).
 const GENERIC = new Set(['ki', 'ka', 'ke', 'aur', 'mein', 'me', 'se', 'ko', 'hai', 'ji', 'jai', 'shree', 'shri', 'katha', 'kahani',
@@ -54,6 +55,9 @@ export function clashes(video, others) {
     const days = (Date.parse(v.day) - Date.parse(o.day)) / 86400e3;
     if (days < 0 || days > RECENT_DAYS) continue;
     if (days === 0 && o.slot === v.slot) continue; // an earlier attempt of this same slot
+    // The daily darshan series (scripts/daily-darshan.mjs; owner, 30 Nov 2026) repeat their subject every day by design:
+    // they never block another upload's subject (the evening Khatu / Rani Sati darshan stays free).
+    if (DARSHAN_SLOTS.includes(o.slot)) continue;
     const sameWords = v.titleWords.length > 0 && v.titleWords.length === o.titleWords.length && v.titleWords.every((w) => o.titleWords.includes(w));
     const formatted = (x) => (x.status || ['status', 'eve', 'statusday', 'movie'].includes(x.slot)); // festival status variants share words by design
     let why = '';

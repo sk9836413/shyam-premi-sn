@@ -17,7 +17,8 @@
 //          25 Nov 2026, owner 24 Nov 2026 "8 ka limit rakho daily"; 3 on earlier dates) and, separately, 1 long video per IST date
 //          (log.md / published.md lines of that date, plus live claims of other slots of the same kind). The long
 //          video never counts against the Shorts cap; neither does slot `owner` (the owner's own darshan footage, 1 a day,
-//          OWNER_CAP, scripts/owner-footage.mjs). The skip is logged as "- <slug> | skipped: daily cap ..." in
+//          OWNER_CAP, scripts/owner-footage.mjs) nor the daily darshan slots (DARSHAN_SLOTS, 1 a day each, DARSHAN_CAP;
+//          owner, 30 Nov 2026). The skip is logged as "- <slug> | skipped: daily cap ..." in
 //          published.md. EXTRA_UPLOAD_DAY=<date> (repo variable, the owner's one-day exception) adds 1 to that date's
 //          Shorts cap; EXTRA_UPLOADS="<date>:<n>,..." (one-off, guard only; see extraUploads) adds n more.
 //        Otherwise it appends "- <slug> | claim: <day> <slot> by run <id> at <ISO>" to published.md on top of
@@ -52,14 +53,22 @@ export const LONG_CAP = 1; // long videos per IST date, on top of the Shorts (ow
 // Short a day in slot `owner`, with its own cap, so it never takes one of the planned Shorts' places and they never
 // take its place.
 export const OWNER_CAP = 1;
+// Daily darshan series (owner, 30 Nov 2026: "Instagram, Facebook and YouTube teeno pe daily 1-1 video EXTRA jana chaiye,
+// 3 series: Teda Gela Dadi, Khatu Shyam ji, Rani Sati Dadi. Baki jo jaise chal rha h wo chalne do"; scripts/daily-darshan.mjs,
+// .github/workflows/daily-darshan.yml): THREE extra Shorts a day, each in its own slot with its OWN cap of 1 per IST
+// date, outside the daily Shorts cap exactly like `owner`, so they never take a planned Short's place (nor it theirs).
+export const DARSHAN_SLOTS = ['shyamdaily', 'ranisati', 'dhandhan'];
+export const DARSHAN_CAP = 1;
 
-/** Which cap a slot counts against: the 16:9 long video, the owner-footage Short, or a Short (every other vertical upload). */
-export const kindOf = (slot) => (slot === 'long' ? 'long' : slot === 'owner' ? 'owner' : 'short');
+/** Which cap a slot counts against: the 16:9 long video, the owner-footage Short, one daily darshan series (each its
+ *  own kind = its slot), or a Short (every other vertical upload). */
+export const kindOf = (slot) => (slot === 'long' ? 'long' : slot === 'owner' ? 'owner' : DARSHAN_SLOTS.includes(slot) ? slot : 'short');
+const kindLabel = (kind) => (kind === 'long' ? 'long video' : kind === 'owner' ? 'owner-footage Short' : DARSHAN_SLOTS.includes(kind) ? `${kind} daily darshan Short` : 'Short');
 
 const esc = (s) => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 /** Pure decision from the two files' text (unit-tested). */
-export function decide({ log = '', pub = '', day, slot, slug, run, now = Date.now(), ttl = CLAIM_TTL_MS, cap = dailyCap(day), longCap = LONG_CAP, ownerCap = OWNER_CAP }) {
+export function decide({ log = '', pub = '', day, slot, slug, run, now = Date.now(), ttl = CLAIM_TTL_MS, cap = dailyCap(day), longCap = LONG_CAP, ownerCap = OWNER_CAP, darshanCap = DARSHAN_CAP }) {
   if (new RegExp(`^${esc(day)} \\| ${esc(slot)} \\|`, 'm').test(log)) return { go: false, reason: `log.md already has ${day} | ${slot}` };
   if (new RegExp(`^- ${esc(slug)} \\| youtube: https?://`, 'm').test(pub)) return { go: false, reason: `published.md already has ${slug} on YouTube` };
   const claims = new Map(); // "<run>|<day> <slot>|<slug>" -> at
@@ -79,11 +88,12 @@ export function decide({ log = '', pub = '', day, slot, slug, run, now = Date.no
   }
   // Daily cap per kind (scripts/day-plan.mjs): at most `cap` Shorts and `longCap` long videos go public per IST date.
   const kind = kindOf(slot);
-  const max = kind === 'long' ? longCap : kind === 'owner' ? ownerCap : cap;
-  // (a Short's own slot never counts against it; a long video or owner Short already on YouTube under another slug does: 1 a day)
+  const max = kind === 'long' ? longCap : kind === 'owner' ? ownerCap : DARSHAN_SLOTS.includes(kind) ? darshanCap : cap;
+  // (a Short's own slot never counts against it; a long video, owner Short or daily darshan Short already on YouTube
+  // under another slug does: 1 a day)
   for (const [s, sl] of done) if (s === slug || kindOf(sl) !== kind || (sl === slot && kind === 'short')) done.delete(s);
   if (done.size >= max) {
-    const what = kind === 'long' ? 'long video' : kind === 'owner' ? 'owner-footage Short' : 'Short';
+    const what = kindLabel(kind);
     return { go: false, cap: true, kind, max, reason: `daily cap: ${day} already has ${done.size} YouTube ${what}${done.size === 1 ? '' : 's'} (${[...done.values()].sort().join(', ')}); max ${max} ${what}${max === 1 ? '' : 's'} a day` };
   }
   return { go: true };
@@ -191,7 +201,7 @@ function main() {
     if (r.go) return { go: true, claimed: `${day} ${slot}`, slug, run };
     // Over the daily cap: skip this upload and say so in published.md (once per slug and day).
     if (r.cap && !show('automation/published.md').includes(`- ${slug} | skipped: daily cap`)) {
-      try { pushLine(`- ${slug} | skipped: daily cap ${r.max} ${r.kind === 'long' ? 'long' : r.kind === 'owner' ? 'owner-footage' : 'Shorts'} (${day} ${slot}; ${r.reason.replace(/^daily cap: /, '')}) by run ${run}`, `Skip ${day} ${slot}: daily cap`); } catch (e) { r.warning = `could not log the skip: ${e.message}`; }
+      try { pushLine(`- ${slug} | skipped: daily cap ${r.max} ${r.kind === 'long' ? 'long' : r.kind === 'owner' ? 'owner-footage' : DARSHAN_SLOTS.includes(r.kind) ? `${r.kind} daily darshan` : 'Shorts'} (${day} ${slot}; ${r.reason.replace(/^daily cap: /, '')}) by run ${run}`, `Skip ${day} ${slot}: daily cap`); } catch (e) { r.warning = `could not log the skip: ${e.message}`; }
     }
     return { ...r, slug };
   } catch (e) {

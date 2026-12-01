@@ -48,7 +48,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 // "Shyam Premi SN" (the brand) is removed before matching, and hashtags are ignored (old posts carried #KhatuShyam on
 // every topic), so "Shyam" only counts when the video is about Khatu Shyam ji.
 export const DEITIES = {
-  sati: { re: /rani\s*sati|(?<![ऀ-ॿ])सती(?![ऀ-ॿ])|dhandhan|ढांढण|narayani\s*dadi|sati\s*dadi|dadi\s*(ji\s*)?(rani|sati)|jhunjhunu\s*(wali|dham|mandir)|झुंझुनू/i },
+  sati: { re: /rani\s*sati|(?<![ऀ-ॿ])सती(?![ऀ-ॿ])|dhandhan|ढांढण|धांधन|t[ie]d[ae]\s*g[ei]la|टीडा|टेडा|narayani\s*dadi|sati\s*dadi|dadi\s*(ji\s*)?(rani|sati)|jhunjhunu\s*(wali|dham|mandir)|झुंझुनू/i },
   chhath: { re: /chhath|chhathi|छठ|kharna|खरना|nahay\s*khay|नहाय|arghya|अर्घ्य/i, jai: { hi: ['जय छठी मइया 🙏'], rom: ['Jai Chhathi Maiya 🙏'] }, name: { hi: 'छठी मइया', rom: 'Chhathi Maiya', en: 'Chhathi Maiya' } },
   khatu: { re: /khatu|\bshyam\b|baba\s*shyam|barbarik|janmotsav|gyaras|lakhdatar|haare\s*ka\s*sahara|खाटू|श्याम|बर्बरीक|ग्यारस/i, jai: { hi: ['जय श्री श्याम 🙏', 'हारे का सहारा, बाबा श्याम हमारा 🙏'], rom: ['Jai Shree Shyam 🙏', 'Haare ka sahara, Baba Shyam hamara 🙏'] }, name: { hi: 'बाबा श्याम', rom: 'Baba Shyam', en: 'Baba Shyam' } },
   shiv: { re: /shiv|mahadev|bhole|jyotirling|somnath|mahakal|kedarnath|omkareshwar|mallikarjun|vishwanath|pradosh|somvar|namah\s*shivay|शिव|महादेव|भोले|ज्योतिर्लिंग|महाकाल/i, jai: { hi: ['हर हर महादेव 🙏', 'ॐ नमः शिवाय 🙏'], rom: ['Har Har Mahadev 🙏', 'Om Namah Shivaya 🙏'] }, name: { hi: 'महादेव', rom: 'Mahadev', en: 'Mahadev' } },

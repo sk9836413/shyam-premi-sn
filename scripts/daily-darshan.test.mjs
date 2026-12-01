@@ -1,0 +1,166 @@
+// scripts/daily-darshan.mjs: the three daily darshan series (owner, 30 Nov 2026). Run: node --test scripts/daily-darshan.test.mjs
+import { describe, test } from 'node:test';
+import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { AI_PICS_LINE, DAILY_DARSHAN_AT, DAILY_DARSHAN_FROM, LEAD_MIN, NOTICE_HEADING, REAL_PICS_LINE, SERIES, addNotice, buildSpec, dueSeries } from './daily-darshan.mjs';
+import { DARSHAN_SLOTS } from './upload-guard.mjs';
+import { amazonExcluded } from './amazon.mjs';
+import { clashes } from './topics.mjs';
+import { deityOf } from './comments.mjs';
+import { bhajanFor } from '../music/bhajan.mjs';
+import { realScenesFor } from './shyam-darshan.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DAYS = ['2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-05', '2026-12-06', '2026-12-07', '2026-12-08'];
+const at = (date, hm) => Date.parse(`${date}T${hm}:00+05:30`);
+const pics = (s) => s.scenes.map((x) => x.real_still || x.image);
+const text = (s) => JSON.stringify(s);
+
+describe('specs', () => {
+  test('three series, one slot each, own times', () => {
+    assert.deepEqual(Object.keys(SERIES), DARSHAN_SLOTS);
+    assert.deepEqual(DAILY_DARSHAN_AT, { shyamdaily: '06:30', ranisati: '08:30', dhandhan: '10:30' });
+    for (const slot of DARSHAN_SLOTS) {
+      const s = buildSpec(slot, '2026-12-01');
+      assert.equal(s.slug.startsWith(`2026-12-01-${slot}-`), true);
+      assert.equal(s.format, 'status');
+      assert.equal(s.loop, true);
+      assert.equal(s.scenes.length, 3);
+      assert.equal(s.scenes[0].deity, true);
+      assert.equal(s.publish_at, DAILY_DARSHAN_AT[slot]);
+      assert.equal(s.daily_darshan, slot);
+      assert.equal(s.no_bhajan, true);
+      assert.match(s.youtube_title, /^[A-Za-z].* Status \| .+ स्टेटस वीडियो #Shorts$/u);
+    }
+  });
+  test('consecutive days: different pictures, hooks and titles (rotation by day, not week)', () => {
+    for (const slot of DARSHAN_SLOTS) {
+      for (let i = 0; i + 1 < DAYS.length; i++) {
+        const a = buildSpec(slot, DAYS[i]);
+        const b = buildSpec(slot, DAYS[i + 1]);
+        assert.notEqual(a.youtube_title, b.youtube_title, `${slot} ${DAYS[i]} title`);
+        assert.notEqual(a.scenes[0].big, b.scenes[0].big, `${slot} ${DAYS[i]} hook`);
+        assert.equal(pics(a).filter((p) => pics(b).includes(p)).length, 0, `${slot} ${DAYS[i]} pictures ${pics(a)} / ${pics(b)}`);
+        assert.equal(new Set(pics(a)).size, 3, `${slot} ${DAYS[i]}: three different pictures`);
+      }
+      // a week of titles: 7 different ones
+      assert.equal(new Set(DAYS.slice(0, 7).map((d) => buildSpec(slot, d).youtube_title)).size, 7, slot);
+    }
+  });
+  test('Khatu: the owner\'s real pandal stills only, no AI picture label, never "Khatu mandir"', () => {
+    for (const d of DAYS.slice(0, 3)) {
+      const s = buildSpec('shyamdaily', d);
+      assert.ok(s.scenes.every((x) => /^footage\/shyam-baba-pandal-darshan\/.+\.jpg$/.test(x.real_still) && !x.image));
+      assert.ok(!/sanketik/i.test(s.youtube_description + s.instagram_caption));
+      assert.ok(s.youtube_description.includes(REAL_PICS_LINE));
+      assert.match(s.youtube_description, /Khatu mandir nahi/);
+      assert.ok(!s.temple);
+      assert.ok(s.scenes.every((x) => /sheesh/i.test(x.prompt) && /mukut/i.test(x.prompt) && !/flute/i.test(x.prompt.replace(/no flute/gi, ''))));
+      // render-story shows exactly the named stills
+      const real = realScenesFor(s);
+      assert.deepEqual([...real.keys()], [0, 1, 2]);
+      assert.deepEqual([...real.values()].map((p) => path.basename(p.file)), s.scenes.map((x) => path.basename(x.real_still)));
+    }
+  });
+  test('Dadi series: bank pictures with the AI label (description + Instagram), sati rules, no disclaimer, no Amazon', () => {
+    for (const slot of ['ranisati', 'dhandhan']) {
+      for (const d of DAYS.slice(0, 3)) {
+        const s = buildSpec(slot, d);
+        const all = text(s);
+        for (const sc of s.scenes) {
+          assert.match(sc.image, /brand\/photo-bank\/(rani-sati-dadi|dhandhan-sati-dadi)\/[a-z0-9-]+\.jpg$/);
+          assert.ok(fs.existsSync(path.resolve(ROOT, 'story', 'daily-darshan', 'work', sc.image)), sc.image);
+          assert.ok(!/\b(fire|flames?|pyre|burn\w*|blaze|smoke|widow)\b/i.test(sc.prompt), sc.prompt);
+        }
+        assert.match(s.youtube_description, /Chitra AI dwara banaye gaye hain \(sanketik\)/);
+        assert.ok(s.instagram_caption.includes(AI_PICS_LINE));
+        // owner, 30 Nov 2026: no Sati Nivaran Adhiniyam disclaimer, so the practice is never mentioned at all
+        assert.ok(!/Adhiniyam|pratibandhit|sati\s*pratha|सती\s*प्रथा|jauhar|जौहर/i.test(all));
+        assert.ok(!/\b(mela|yatra|juloos|procession|bhado|bhadi|amavasya)\b|मेला|यात्रा|भादो|अमावस्या/i.test(all));
+        assert.ok(!/balidaan|amar tyag|mahima|chita|\bagni\b|\baag\b|बलिदान|महिमा|चिता|अग्नि/i.test(all));
+        assert.ok(!/amazon\.|amzn|shyam0414/i.test(all));
+        assert.ok(amazonExcluded(s)); // status video and sati theme: never a commerce link
+        assert.equal(deityOf(s.youtube_title), 'sati'); // comment replies keep the fixed neutral sati rule
+        assert.equal(bhajanFor(s, { env: { BHAJAN_VOCALS: 'on' } }), null); // no Rani Sati bhajans
+      }
+    }
+    // the Rani Sati sanctum is a trishul (no idol): frame 0 never asks for a face
+    assert.ok(!/face large/.test(buildSpec('ranisati', '2026-12-01').scenes[0].prompt));
+  });
+  test('validate.mjs passes on all three series for 1 and 2 Dec 2026', () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'dd-'));
+    try {
+      for (const d of ['2026-12-01', '2026-12-02']) {
+        for (const slot of DARSHAN_SLOTS) {
+          const f = path.join(dir, `${d}-${slot}.json`);
+          fs.writeFileSync(f, JSON.stringify(buildSpec(slot, d, { outDir: dir })));
+          const r = spawnSync(process.execPath, ['scripts/validate.mjs', f], { cwd: ROOT, encoding: 'utf8' });
+          assert.equal(r.status, 0, `${d} ${slot}: ${r.stdout}${r.stderr}`);
+        }
+      }
+    } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+  });
+});
+
+describe('dueSeries (which Shorts a run makes)', () => {
+  const day = '2026-12-02';
+  const logged = (d, ...slots) => slots.map((s) => `${d} | ${s} | ${d}-${s}-x | x | y\n`).join('');
+  test('from 17:00 IST: tomorrow\'s three with publishAt (today\'s all logged)', () => {
+    const r = dueSeries({ now: at('2026-12-01', '18:46'), log: logged('2026-12-01', ...DARSHAN_SLOTS) });
+    assert.equal(r.day, day);
+    assert.deepEqual(r.items.map((x) => [x.slot, x.publish_at, Boolean(x.catchup)]), [['shyamdaily', `${day}T06:30`, false], ['ranisati', `${day}T08:30`, false], ['dhandhan', `${day}T10:30`, false]]);
+  });
+  test('CATCH-UP (owner, 1 Dec 2026): today\'s missed Short goes out at once, the others keep their time', () => {
+    const r = dueSeries({ now: at(day, '08:15'), log: logged(day, 'shyamdaily') });
+    assert.equal(r.day, day);
+    // 06:30 is logged; 08:30 is under LEAD_MIN ahead: made now; 10:30 still scheduled
+    assert.deepEqual(r.items.map((x) => [x.slot, x.publish_at, Boolean(x.catchup)]), [['ranisati', '', true], ['dhandhan', `${day}T10:30`, false]]);
+    assert.equal(LEAD_MIN, 20);
+    // a 10:43 IST run with nothing logged: all three caught up
+    assert.deepEqual(dueSeries({ now: at(day, '10:43') }).items.map((x) => [x.slot, x.publish_at, x.catchup]), DARSHAN_SLOTS.map((s) => [s, '', true]));
+    // dawn: all three still ahead
+    assert.deepEqual(dueSeries({ now: at(day, '05:47') }).items.map((x) => x.publish_at), [`${day}T06:30`, `${day}T08:30`, `${day}T10:30`]);
+    // the evening run first catches up today's missing one, then makes tomorrow's three
+    const eve = dueSeries({ now: at(day, '18:46'), log: logged(day, 'shyamdaily', 'dhandhan') });
+    assert.deepEqual(eve.days, [day, '2026-12-03']);
+    assert.deepEqual(eve.items.map((x) => `${x.day} ${x.slot} ${x.publish_at || 'now'}`), [`${day} ranisati now`, '2026-12-03 shyamdaily 2026-12-03T06:30', '2026-12-03 ranisati 2026-12-03T08:30', '2026-12-03 dhandhan 2026-12-03T10:30']);
+    // a past day is never made (its log line would land on the wrong date)
+    assert.deepEqual(dueSeries({ now: at(day, '09:00'), day: '2026-12-01' }).items, []);
+  });
+  test('already in log.md: skipped; series filter; now=true publishes at once', () => {
+    const log = logged(day, 'ranisati') + logged('2026-12-01', ...DARSHAN_SLOTS);
+    assert.deepEqual(dueSeries({ now: at('2026-12-01', '19:46'), log }).items.map((x) => x.slot), ['shyamdaily', 'dhandhan']);
+    assert.deepEqual(dueSeries({ now: at('2026-12-01', '19:46'), log, series: 'dhandhan' }).items.map((x) => x.slot), ['dhandhan']);
+    const now = dueSeries({ now: at(day, '12:00'), day, publishNow: true });
+    assert.deepEqual(now.items.map((x) => [x.slot, x.publish_at]), [['shyamdaily', ''], ['ranisati', ''], ['dhandhan', '']]);
+  });
+  test('dry run: every series of the day at its planned time; nothing before the start date', () => {
+    const r = dueSeries({ now: at(day, '15:00'), day: '2026-12-01', dry: true, log: '2026-12-01 | shyamdaily | a | b | c\n' });
+    assert.deepEqual(r.items.map((x) => x.publish_at), ['2026-12-01T06:30', '2026-12-01T08:30', '2026-12-01T10:30']);
+    assert.equal(DAILY_DARSHAN_FROM, '2026-12-01');
+    assert.deepEqual(dueSeries({ now: at('2026-11-30', '12:00') }).items, []);
+  });
+});
+
+test('owner notice: one line under "## Daily darshan series" in growth.md, newest first, a failure key not repeated', () => {
+  const md = '# Growth\n\n## Week of 2026-11-30\n\nx\n';
+  const a = addNotice(md, '2026-12-01 dhandhan: catch-up, published at 10:52 IST');
+  assert.match(a, /## Week of 2026-11-30\n\nx\n\n## Daily darshan series\n\n.+\n\n- 2026-12-01 dhandhan: catch-up/);
+  const b = addNotice(a, '2026-12-01 ranisati: FAILED (render)', '2026-12-01 ranisati: FAILED');
+  assert.ok(b.indexOf('ranisati: FAILED') < b.indexOf('dhandhan: catch-up'));
+  assert.equal(addNotice(b, '2026-12-01 ranisati: FAILED (render, again)', '2026-12-01 ranisati: FAILED'), b);
+  // a section after it is kept
+  const c = addNotice(`${b}\n## Later\n\ny\n`, 'z');
+  assert.match(c, /- z\n- 2026-12-01 ranisati: FAILED \(render\)\n- 2026-12-01 dhandhan: catch-up, published at 10:52 IST\n\n## Later\n\ny\n$/);
+  assert.equal(NOTICE_HEADING, '## Daily darshan series');
+});
+
+test('the daily series never block another upload\'s subject (topics.mjs)', () => {
+  const evening = { slug: '2026-12-02-evening-khatu-shyam-darshan', title: 'Khatu Shyam Status | x #Shorts' };
+  const daily = { slug: '2026-12-02-shyamdaily-khatu-shyam-darshan', title: 'Khatu Shyam Status | खाटू श्याम स्टेटस वीडियो #Shorts', day: '2026-12-02', slot: 'shyamdaily' };
+  assert.deepEqual(clashes(evening, [daily]), []);
+});

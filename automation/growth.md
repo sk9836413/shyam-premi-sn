@@ -273,3 +273,7 @@ By format, videos public 2026-11-02 to 2026-11-15 (facts variant / art / length,
 - New ideas in the banks (status "idea", citation to verify): facts:radar-bharat-paduka, facts:radar-navratri-kanya-poojan, kailash:radar-namak-kam-pyaar-zyada, pov:radar-ghamand-vinamrata.
 
 - Subscribers: **47** (+4 since 2026-11-09), +4 since 2026-11-09.
+
+## Daily darshan series
+
+Three EXTRA Shorts a day from 1 Dec 2026 (owner, 30 Nov 2026; scripts/daily-darshan.mjs): Khatu Shyam ji 06:30 (real pandal stills), Rani Sati Dadi 08:30 and Dhandhan / Tida Gela Dadi 10:30 IST (AI picture banks). Missed (caught up the same day) or failed Shorts are listed here, newest first.

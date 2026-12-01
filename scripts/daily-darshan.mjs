@@ -1,0 +1,219 @@
+#!/usr/bin/env node
+// Daily darshan series (owner, 30 Nov 2026: "Instagram, Facebook and YouTube teeno pe daily 1-1 video EXTRA jana chaiye,
+// 3 series: 1 Teda Gela Dadi (Dhandhan Sati Dadi), 1 Khatu Shyam ji, 1 Rani Sati Dadi. Baki jo jaise chal rha h wo
+// chalne do"): THREE EXTRA status-loop Shorts every day, one per series, each on YouTube + Facebook Reel + Instagram
+// Reel. Nothing else in the plan changes: the daily Shorts cap (day-plan CAP, upload-guard DAILY_CAP), the other slots,
+// times, Kaggle and Workers AI are untouched.
+//   series            slot (upload-guard, own cap 1)  public (IST)  pictures
+//   Khatu Shyam ji    shyamdaily                       06:30         the owner's REAL stills (footage/shyam-baba-pandal-darshan)
+//   Rani Sati Dadi    ranisati                         08:30         AI bank brand/photo-bank/rani-sati-dadi (sanketik)
+//   Dhandhan Dadi     dhandhan                         10:30         AI bank brand/photo-bank/dhandhan-sati-dadi (sanketik)
+// Format = the channel's status loop (status-engine compose: 3 scenes x STATUS_HOLD, bold Hindi hook on frame 0, the
+// darshan picture first, "स्टेटस पर लगाएं", the send line at the end), themes in status-themes.mjs DAILY_THEMES. Names,
+// hooks, lines and pictures rotate by DAY number, so two consecutive days never share a title, a hook or a picture.
+// No daily image generation and no Kaggle: the pictures are made once (the banks) or real. Soundtrack: no AI bhajan
+// (`no_bhajan`: sati rule for the Dadi series; Khatu bhajans stay for the existing Khatu Shorts' 5-day rotation), the
+// licence-checked music/library track (MUSIC_ENGINE) under the narration.
+// Labels: the Dadi pictures carry "Chitra AI dwara banaye gaye hain (sanketik)" (description, Instagram caption; fb.mjs
+// adds it on Facebook); the all-real Khatu Short says "Chitra: asli darshan, koi AI chitra nahi" with the pandal credit
+// (never "Khatu mandir"). Sati-temple rules on both Dadi series (scripts/validate.mjs): darshan, temple and bhakti only,
+// the legend only as a neutral "मान्यता", never the act, a mela / yatra / procession / amavasya, praise or fire; no Amazon
+// link (scripts/amazon.mjs); comment replies keep their fixed neutral sati rule (scripts/comments.mjs). Owner, 30 Nov
+// 2026: NO Sati Nivaran Adhiniyam 1987 disclaimer on these daily Dadi Shorts (so they never mention the practice at all).
+// Times: DAILY_DARSHAN_AT. Made by .github/workflows/daily-darshan.yml, which daily.yml calls on every trigger: from
+// 17:00 IST tomorrow's three (rendered the evening before, YouTube publishAt). CATCH-UP (owner, 1 Dec 2026: a missed
+// video goes out the same day): every run on the day first makes today's missing ones (not in log.md); one whose time
+// has passed is published at once (dueSeries `catchup`), one still ahead keeps its time. The upload-guard claim and the
+// cap of 1 per series still apply. A catch-up or a failed series writes one line to the run summary and to
+// automation/growth.md "## Daily darshan series" (addNotice; the repo's owner report, no new secret).
+//
+//   node scripts/daily-darshan.mjs due [--day D] [--now] [--series S] [--dry] [--out items.tsv]   what to make now
+//        (one TSV line per Short: slot, day, at, publish_at (empty = publish now), catchup (1 or empty); GITHUB_OUTPUT count=)
+//   node scripts/daily-darshan.mjs notice --line "..." [--key K]   one owner notice line into automation/growth.md
+//   node scripts/daily-darshan.mjs spec --slot S --day D --out <dir>/<slug>.json   the spec (picture paths relative to it)
+//   node scripts/daily-darshan.mjs plan [--from D] [--days N]   titles and pictures per day (dry overview)
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { DARSHAN_SLOTS } from './upload-guard.mjs';
+import { STATUS_HOLD, compose, dayTitle } from './status-engine.mjs';
+import { DAILY_THEMES } from './status-themes.mjs';
+import { relStill, shyamStills } from './shyam-darshan.mjs';
+import { creditLine } from './real-photos.mjs';
+
+export const DAILY_DARSHAN_FROM = '2026-12-01';
+// Public times (IST). One place to change them.
+export const DAILY_DARSHAN_AT = { shyamdaily: '06:30', ranisati: '08:30', dhandhan: '10:30' };
+export const SERIES = { shyamdaily: 'daily-khatu-shyam', ranisati: 'daily-rani-sati-dadi', dhandhan: 'daily-dhandhan-sati-dadi' };
+export const EVENING_FROM_H = 17; // from 17:00 IST a run makes TOMORROW's three
+export const LEAD_MIN = 20; // scheduled only while its time is this far ahead (render + upload ~5-10 min); else made now
+export const AI_PICS_LINE = 'Chitra AI dwara banaye gaye hain (sanketik).';
+export const REAL_PICS_LINE = 'Chitra: asli darshan, koi AI chitra nahi.';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const IST = 5.5 * 3600e3;
+const dayNo = (date) => Math.round(Date.parse(`${date}T00:00:00Z`) / 864e5);
+const addDays = (date, n) => new Date(Date.parse(`${date}T12:00:00Z`) + n * 864e5).toISOString().slice(0, 10);
+const noEmoji = (t) => String(t).replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, '').replace(/\s+/g, ' ').trim();
+const read = (f) => { try { return fs.readFileSync(f, 'utf8'); } catch { return ''; } };
+const posix = (p) => p.split(path.sep).join('/');
+
+/**
+ * What to make in this run: { day, days, now_ist, items: [{ slot, theme, day, at, publish_at, catchup? }], skipped }.
+ * Days: the given one, else TODAY, plus TOMORROW from EVENING_FROM_H IST (today's first). A slot already in log.md
+ * ("<day> | <slot> |") is skipped. CATCH-UP (owner, 1 Dec 2026: "aaj ka video kyo nahi gaya" -> a missed video goes
+ * out the same day): today's Short whose time has passed (or is under LEAD_MIN ahead) and is not in log.md is made now
+ * and published at once (publish_at '', catchup: true); the upload-guard claim and the cap of 1 per series still
+ * apply, so it can never double-post. A past day is never made. publishNow = every missing one at once; dry = every
+ * series of the day at its planned time (a test render: nothing is uploaded or logged).
+ */
+export function dueSeries({ now = Date.now(), day = '', log = '', series = '', publishNow = false, dry = false } = {}) {
+  const ist = new Date(now + IST).toISOString();
+  const today = ist.slice(0, 10);
+  const days = day ? [day] : Number(ist.slice(11, 13)) >= EVENING_FROM_H ? [today, addDays(today, 1)] : [today];
+  const res = { day: days[days.length - 1], days, now_ist: ist.slice(0, 16), items: [], skipped: [] };
+  for (const date of days) {
+    if (date < DAILY_DARSHAN_FROM) { res.skipped.push(`${date}: the daily darshan series start on ${DAILY_DARSHAN_FROM}`); continue; }
+    if (date < today && !dry) { res.skipped.push(`${date}: a past day is never made`); continue; }
+    for (const slot of DARSHAN_SLOTS) {
+      if (series && ![slot, SERIES[slot]].includes(series)) continue;
+      const at = DAILY_DARSHAN_AT[slot];
+      const item = { slot, theme: SERIES[slot], day: date, at, publish_at: `${date}T${at}` };
+      if (dry) { res.items.push(item); continue; }
+      if (new RegExp(`^${date} \\| ${slot} \\|`, 'm').test(log)) { res.skipped.push(`${date} ${slot}: already in log.md`); continue; }
+      if (publishNow) item.publish_at = '';
+      else if (Date.parse(`${date}T${at}:00+05:30`) - now < LEAD_MIN * 60e3) Object.assign(item, { publish_at: '', catchup: true });
+      res.items.push(item);
+    }
+  }
+  return res;
+}
+
+/** growth.md with one owner notice line under "## Daily darshan series" (made at the end of the file when missing;
+ *  newest first, at most 40 lines). key: a line already holding it is not repeated (one failure notice per day+slot). */
+export const NOTICE_HEADING = '## Daily darshan series';
+export function addNotice(md, line, key = '') {
+  const text = String(md || '').replace(/\r\n/g, '\n');
+  const at = text.indexOf(`\n${NOTICE_HEADING}\n`);
+  if (at < 0) return `${text.trimEnd()}\n\n${NOTICE_HEADING}\n\nMissed or failed daily darshan Shorts (scripts/daily-darshan.mjs; newest first).\n\n- ${line}\n`;
+  const start = at + NOTICE_HEADING.length + 2; // just after the heading line
+  const next = text.indexOf('\n## ', start);
+  const end = next < 0 ? text.length : next + 1;
+  const lines = text.slice(start, end).split('\n');
+  const items = lines.filter((l) => l.startsWith('- '));
+  if (key && items.some((l) => l.includes(key))) return text;
+  const intro = lines.filter((l) => l.trim() && !l.startsWith('- '));
+  const section = `\n${intro.length ? `${intro.join('\n')}\n\n` : ''}${[`- ${line}`, ...items.slice(0, 39)].join('\n')}\n${next < 0 ? '' : '\n'}`;
+  return `${text.slice(0, start)}${section}${text.slice(end)}`;
+}
+
+/** The 3 pictures of day n: { kind: 'still' | 'bank', ... } x 3 (frame 0 = a darshan picture). Consecutive days share none. */
+export function picturesFor(t, n, { stills } = {}) {
+  if (t.real === 'shyam') {
+    const list = stills || shyamStills({ face: false });
+    // face stills interleaved by shringar (safed / gulab / ...), so a day mostly gets one of each; the rest = darbar / jyot
+    const byKind = {};
+    for (const s of list.filter((x) => x.deity_face).sort((a, b) => a.file.localeCompare(b.file))) (byKind[s.kind] ||= []).push(s);
+    const face = [];
+    for (let i = 0; Object.values(byKind).some((k) => k.length > i); i++) for (const k of Object.keys(byKind).sort().reverse()) if (byKind[k][i]) face.push(byKind[k][i]);
+    const other = list.filter((x) => !x.deity_face).sort((a, b) => a.file.localeCompare(b.file));
+    if (face.length < 4 || other.length < 2) throw new Error(`Khatu stills: need 4 face and 2 other real stills (have ${face.length} + ${other.length})`);
+    return [face[(2 * n) % face.length], other[n % other.length], face[(2 * n + 1) % face.length]].map((s) => ({ kind: 'still', still: s }));
+  }
+  const { lead, rest } = t.pictures;
+  return [lead[n % lead.length], rest[(2 * n) % rest.length], rest[(2 * n + 1) % rest.length]].map((p) => ({ kind: 'bank', ...p }));
+}
+
+/**
+ * The status-loop spec of one series on one day. outDir = the folder the spec is written to (bank picture paths are
+ * relative to it, as story/render-story.mjs resolves scene.image). stills = the real Khatu stills (tests).
+ */
+export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily-darshan', 'work'), stills, root = ROOT } = {}) {
+  const t = DAILY_THEMES[SERIES[slot]];
+  if (!t) throw new Error(`unknown daily darshan slot "${slot}" (${DARSHAN_SLOTS.join(', ')})`);
+  const n = dayNo(date);
+  const name = t.names[n % t.names.length];
+  const h = t.hooks[n % t.hooks.length];
+  const hook = { hi: h.hi, say: noEmoji(h.hi).replace(/:/g, ',').replace(/!?$/, '!'), roman: h.roman };
+  const texts = [t.lead[n % t.lead.length], t.lines[(2 * n) % t.lines.length], t.lines[(2 * n + 1) % t.lines.length]];
+  const pics = picturesFor(t, n, { stills });
+  const motions = ['in', 'pan', 'out'];
+  const scenes = pics.map((p, i) => {
+    const sc = { ...texts[i], motion: motions[i], hold: STATUS_HOLD };
+    if (i === 0) { sc.deity = true; if (t.face === false) sc.face = false; }
+    if (p.kind === 'still') {
+      sc.prompt = t.prompts[p.still.kind] || t.prompts.safed;
+      sc.real_still = relStill(p.still);
+    } else {
+      sc.prompt = p.prompt;
+      sc.image = posix(path.relative(outDir, path.join(root, 'brand', 'photo-bank', t.bank, `${p.file}.jpg`)));
+    }
+    return sc;
+  });
+  const realOnly = pics.every((p) => p.kind === 'still');
+  const base = { slug: `daily-${t.key}`, festival: t.canonical.en, playlist: t.playlist, voice: t.voice, signoff: 'Jai Shree Shyam' };
+  const spec = compose({
+    base, scenes, hook, slug: `${date}-${slot}-${t.slug}`, date, title: dayTitle(name), name: t.canonical, desc: t.desc,
+    hashtags: t.hashtags, tags: t.tags, wish: t.wish,
+    extra: { deity: t.deity, ...(t.temple ? { temple: t.temple } : {}), day_status: t.key, daily_darshan: slot, slot, publish_at: DAILY_DARSHAN_AT[slot], no_bhajan: true, title_name: name.en },
+  });
+  // The picture line: all real (Khatu: the owner's pandal stills, credited, never "Khatu mandir") or AI (sanketik).
+  const aiLine = /Chitra AI dwara banaye gaye hain \(sanketik\)\.?/;
+  if (realOnly) {
+    const credit = [...new Set(pics.map((p) => creditLine(p.still)))].join('\n');
+    spec.youtube_description = `${spec.youtube_description.replace(aiLine, REAL_PICS_LINE)}\n\n${credit}`;
+  } else {
+    // Instagram: the AI picture label as its own Roman line before the hashtags
+    const ig = spec.instagram_caption.split('\n');
+    ig.splice(ig.length - 1, 0, AI_PICS_LINE);
+    spec.instagram_caption = ig.join('\n');
+  }
+  return spec;
+}
+
+// ---------------------------------------------------------------- CLI
+
+function main() {
+  const args = process.argv.slice(2);
+  const opt = (k) => (args.includes(k) ? args[args.indexOf(k) + 1] : '');
+  const [cmd] = args;
+  if (cmd === 'due') {
+    const r = dueSeries({ day: opt('--day'), log: read(path.join(ROOT, 'automation', 'log.md')), series: opt('--series'), publishNow: args.includes('--now'), dry: args.includes('--dry') });
+    if (opt('--out')) fs.writeFileSync(opt('--out'), r.items.map((x) => [x.slot, x.day, x.at, x.publish_at, x.catchup ? 1 : ''].join('\t')).join('\n') + (r.items.length ? '\n' : ''));
+    if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `count=${r.items.length}\nday=${r.day}\n`);
+    console.log(JSON.stringify(r));
+    return;
+  }
+  if (cmd === 'notice') {
+    const file = path.join(ROOT, 'automation', 'growth.md');
+    const before = read(file).replace(/\r\n/g, '\n');
+    const after = addNotice(before, opt('--line'), opt('--key'));
+    if (after !== before) fs.writeFileSync(file, after);
+    console.log(JSON.stringify({ file, added: after !== before }));
+    return;
+  }
+  if (cmd === 'spec') {
+    const out = path.resolve(opt('--out'));
+    const spec = buildSpec(opt('--slot'), opt('--day'), { outDir: path.dirname(out) });
+    fs.mkdirSync(path.dirname(out), { recursive: true });
+    fs.writeFileSync(out, `${JSON.stringify(spec, null, 2)}\n`);
+    console.log(JSON.stringify({ file: out, slug: spec.slug, title: spec.youtube_title, pictures: spec.scenes.map((s) => s.real_still || s.image) }));
+    return;
+  }
+  if (cmd === 'plan') {
+    const from = opt('--from') || new Date(Date.now() + IST).toISOString().slice(0, 10);
+    for (let i = 0; i < (Number(opt('--days')) || 7); i++) {
+      const d = addDays(from, i);
+      for (const slot of DARSHAN_SLOTS) {
+        const s = buildSpec(slot, d);
+        console.log(`${d} ${DAILY_DARSHAN_AT[slot]} ${slot.padEnd(10)} ${s.youtube_title}  [${s.scenes.map((x) => path.basename(x.real_still || x.image, '.jpg')).join(', ')}]`);
+      }
+    }
+    return;
+  }
+  throw new Error('usage: daily-darshan.mjs due | spec | plan (see the header)');
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
+  try { main(); } catch (e) { console.error(`daily-darshan: ${e.message}`); process.exit(1); }
+}

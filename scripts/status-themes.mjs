@@ -445,3 +445,158 @@ export const DAY_THEMES = {
       { prompt: `Close-up darshan of ${SHEESH}, with a fresh gajra of white flowers and peacock feathers, a soft golden glow, lit diyas in front`, deity: true, motion: 'pan', hold: 6, big: 'खाटू नरेश की जय', line: 'शीश के दानी की जय', tts: 'शीश के दानी, खाटू नरेश की जय!', sub: 'Sheesh ke daani, Khatu Naresh ki jai!' },
     ] }),
 };
+
+/**
+ * The DAILY darshan series (owner, 30 Nov 2026: "Instagram, Facebook and YouTube teeno pe daily 1-1 video EXTRA jana
+ * chaiye, 3 series: Teda Gela Dadi, Khatu Shyam ji, Rani Sati Dadi"; scripts/daily-darshan.mjs builds one status loop a
+ * day from each, rotating names / hooks / lines / pictures by DAY number so consecutive days differ). No image is made
+ * per day: Khatu = the owner's REAL stills (footage/shyam-baba-pandal-darshan; `prompts` by still kind, the AI fallback
+ * only); the Dadi series = their AI picture banks (brand/photo-bank/<bank>/, labelled "sanketik"), `lead` = the darshan
+ * pictures for frame 0, `rest` = the other two scenes. names = YouTube title variants ("<en> Status | <hi> स्टेटस वीडियो
+ * #Shorts"), `canonical` = the searched name of the tags, kicker and greeting. SATI-TEMPLE RULES on both Dadi series:
+ * darshan, temple and bhakti only; the legend only as a neutral "मान्यता"; never the act, a mela / yatra / procession /
+ * amavasya, praise words or fire beyond small diyas (scripts/validate.mjs checks every spec).
+ */
+const DT = (o) => ({ voice: 'hf_alpha', ...o });
+export const DAILY_THEMES = {
+  'daily-khatu-shyam': DT({
+    key: 'daily-khatu-shyam', slug: 'khatu-shyam-darshan', playlist: 'Khatu Shyam ji ki Kathayein', voice: 'hm_omega',
+    deity: 'Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani)', real: 'shyam',
+    canonical: { en: 'Khatu Shyam', hi: 'खाटू श्याम' },
+    names: [{ en: 'Khatu Shyam', hi: 'खाटू श्याम' }, { en: 'Shyam Baba', hi: 'श्याम बाबा' }, { en: 'Jai Shree Shyam', hi: 'जय श्री श्याम' },
+      { en: 'Khatu Shyam Baba', hi: 'खाटू श्याम बाबा' }, { en: 'Haare ka Sahara Shyam Baba', hi: 'हारे का सहारा श्याम बाबा' }, { en: 'Khatu Naresh', hi: 'खाटू नरेश' },
+      { en: 'Baba Shyam WhatsApp', hi: 'बाबा श्याम व्हाट्सएप' }, { en: 'Sheesh ke Dani Shyam Baba', hi: 'शीश के दानी श्याम बाबा' }],
+    hooks: [{ hi: 'जय श्री श्याम 🙏', roman: 'Jai Shree Shyam 🙏' }, { hi: 'हारे का सहारा, बाबा श्याम 🙏', roman: 'Haare ka Sahara, Baba Shyam 🙏' },
+      { hi: 'आज के दर्शन: श्याम बाबा 🙏', roman: 'Aaj ke darshan: Shyam Baba 🙏' }, { hi: 'खाटू नरेश की जय 🙏', roman: 'Khatu Naresh ki jai 🙏' },
+      { hi: 'शीश के दानी की जय 🙏', roman: 'Sheesh ke Dani ki jai 🙏' }],
+    lead: [
+      { big: 'जय श्री श्याम', line: 'श्याम बाबा के दर्शन', tts: 'श्याम बाबा सबकी मनोकामना पूरी करें।', sub: 'Shyam Baba sabki manokamna poori karein.' },
+      { big: 'हारे का सहारा', line: 'बाबा श्याम हमारा', tts: 'हारे का सहारा, बाबा श्याम हमारा!', sub: 'Haare ka sahara, Baba Shyam hamara!' },
+      { big: 'खाटू नरेश की जय', line: 'आज के दर्शन', tts: 'खाटू नरेश की कृपा आप पर सदा बनी रहे।', sub: 'Khatu Naresh ki kripa aap par sada bani rahe.' },
+      { big: 'शीश के दानी', line: 'बाबा श्याम की जय', tts: 'शीश के दानी, बाबा श्याम की जय!', sub: 'Sheesh ke daani, Baba Shyam ki jai!' },
+      { big: 'लखदातार की जय', line: 'बाबा सबकी झोली भरें', tts: 'लखदातार बाबा श्याम सबकी झोली भरें।', sub: 'Lakhdatar Baba Shyam sabki jholi bharein.' },
+    ],
+    lines: [
+      { big: 'श्याम नाम', line: 'मन में श्याम, घर में सुख', tts: 'मन में श्याम का नाम हो, तो घर में सुख रहता है।', sub: 'Man mein Shyam ka naam ho, to ghar mein sukh rehta hai.' },
+      { big: 'अखंड ज्योत', line: 'बाबा की ज्योत सदा जगमगाए', tts: 'बाबा श्याम की ज्योत आपके घर में सदा जगमगाए।', sub: 'Baba Shyam ki jyot aapke ghar mein sada jagmagaye.' },
+      { big: 'श्याम दरबार', line: 'श्रद्धा से शीश झुकाएं', tts: 'श्याम दरबार में श्रद्धा से शीश झुकाइए।', sub: 'Shyam darbar mein shraddha se sheesh jhukaiye.' },
+      { big: 'जय श्री श्याम', line: 'बाबा सबका भला करें', tts: 'जय श्री श्याम! बाबा सबका भला करें।', sub: 'Jai Shree Shyam! Baba sabka bhala karein.' },
+      { big: 'श्याम सुमिरन', line: 'हर दिन बोलो जय श्री श्याम', tts: 'हर दिन की शुरुआत, जय श्री श्याम के साथ।', sub: 'Har din ki shuruaat, Jai Shree Shyam ke saath.' },
+      { big: 'बाबा की कृपा', line: 'हर संकट में साथ', tts: 'बाबा श्याम हर संकट में अपने भक्तों के साथ हैं।', sub: 'Baba Shyam har sankat mein apne bhakton ke saath hain.' },
+    ],
+    // a scene's prompt by the kind of real still it shows (the AI fallback only; the still is the picture)
+    prompts: {
+      safed: `Divine darshan of ${SHEESH}, with a white flower shringar of mogra and white roses, diyas glowing in front`,
+      gulab: `Divine darshan of ${SHEESH}, with a red rose shringar, diyas glowing in front`,
+      pandal: `Darshan of the decorated darbar of ${SHEESH}, seen from a little distance with the whole flower sajavat`,
+      jyot: `Darshan of ${SHEESH}, the akhand jyot glowing in front of the darbar`,
+    },
+    wish: ['आपका दिन शुभ हो', 'जय श्री श्याम, बाबा की कृपा बनी रहे 🙏'],
+    desc: 'Shyam Baba (Khatu Shyam ji) ke roz ke darshan: Haare ka Sahara, Sheesh ke Dani, Lakhdatar',
+    hashtags: ['#KhatuShyam', '#JaiShreeShyam', '#ShyamBaba', '#HaareKaSahara', '#KhatuShyamStatus'],
+    tags: ['Shyam Baba status', 'Haare ka Sahara', 'Jai Shree Shyam', 'Khatu Shyam ji', 'श्याम बाबा स्टेटस', 'हारे का सहारा', 'Baba Shyam darshan', 'Sheesh ke Dani'],
+  }),
+  // Rani Sati Dadi, Jhunjhunu (Narayani Devi). Real look (coordinator's research, 30 Nov 2026: Wikipedia "Rani Sati
+  // Temple" and travel sites): NO idol; the sanctum worships a TRISHUL adorned with a red chunari, a bindi and a gold
+  // nath, in a silver-framed sanctum; white marble with floral wall paintings and mirror mosaic; a multi-storey
+  // mint-green and cream Shekhawati facade; a big Shiva statue in the garden. The murals' story scenes are never shown.
+  'daily-rani-sati-dadi': DT({
+    key: 'daily-rani-sati-dadi', slug: 'rani-sati-dadi-darshan', playlist: 'Maa Durga aur Devi ki Kathayein',
+    deity: 'Rani Sati Dadi ji (Jhunjhunu, Narayani Devi)', temple: 'rani-sati-dadi', sati: true, face: false,
+    canonical: { en: 'Rani Sati Dadi', hi: 'रानी सती दादी' },
+    names: [{ en: 'Rani Sati Dadi', hi: 'रानी सती दादी' }, { en: 'Jai Dadi Maa Rani Sati', hi: 'जय दादी माँ रानी सती' },
+      { en: 'Jhunjhunu wali Rani Sati Dadi', hi: 'झुंझुनूं वाली रानी सती दादी' }, { en: 'Rani Sati Dadi WhatsApp', hi: 'रानी सती दादी व्हाट्सएप' },
+      { en: 'Narayani Dadi Rani Sati', hi: 'नारायणी दादी रानी सती' }, { en: 'Jai Rani Sati Dadi', hi: 'जय रानी सती दादी' },
+      { en: 'Rani Sati Dadi Jhunjhunu', hi: 'रानी सती दादी झुंझुनूं' }, { en: 'Dadi Maa Jhunjhunu wali', hi: 'दादी माँ झुंझुनूं वाली' }],
+    hooks: [{ hi: 'जय दादी माँ 🙏', roman: 'Jai Dadi Maa 🙏' }, { hi: 'जय रानी सती दादी 🙏', roman: 'Jai Rani Sati Dadi 🙏' },
+      { hi: 'झुंझुनूं वाली दादी के दर्शन 🙏', roman: 'Jhunjhunu wali Dadi ke darshan 🙏' }, { hi: 'दादी जी की कृपा बनी रहे 🙏', roman: 'Dadi ji ki kripa bani rahe 🙏' },
+      { hi: 'श्रद्धा से बोलिए, जय दादी माँ 🙏', roman: 'Shraddha se boliye, Jai Dadi Maa 🙏' }],
+    lead: [
+      { big: 'जय दादी माँ', line: 'रानी सती दादी के दर्शन', tts: 'रानी सती दादी जी की कृपा आप पर सदा बनी रहे।', sub: 'Rani Sati Dadi ji ki kripa aap par sada bani rahe.' },
+      { big: 'झुंझुनूं वाली दादी', line: 'दादी जी के दर्शन करें', tts: 'झुंझुनूं वाली दादी जी, सबकी झोली खुशियों से भरें।', sub: 'Jhunjhunu wali Dadi ji, sabki jholi khushiyon se bharein.' },
+      { big: 'जय रानी सती दादी', line: 'दादी जी सबका मंगल करें', tts: 'दादी जी, आपके परिवार का सदा मंगल करें।', sub: 'Dadi ji, aapke parivaar ka sada mangal karein.' },
+      { big: 'नारायणी दादी', line: 'दादी जी को नारायणी देवी भी कहते हैं', tts: 'मान्यता है, दादी जी को नारायणी देवी भी कहते हैं।', sub: 'Manyata hai, Dadi ji ko Narayani Devi bhi kehte hain.' },
+    ],
+    lines: [
+      { big: 'दादी जी का दरबार', line: 'श्रद्धा से शीश झुकाएं', tts: 'दादी जी के दरबार में श्रद्धा से शीश झुकाइए।', sub: 'Dadi ji ke darbar mein shraddha se sheesh jhukaiye.' },
+      { big: 'चुनरी और श्रृंगार', line: 'श्रद्धा की चुनरी, दादी के चरणों में', tts: 'श्रद्धा की चुनरी, दादी जी के चरणों में।', sub: 'Shraddha ki chunari, Dadi ji ke charanon mein.' },
+      { big: 'झुंझुनूं धाम', line: 'राजस्थान के झुंझुनूं में दादी जी का मंदिर', tts: 'राजस्थान के झुंझुनूं में दादी जी का भव्य मंदिर है।', sub: 'Rajasthan ke Jhunjhunu mein Dadi ji ka bhavya mandir hai.' },
+      { big: 'त्रिशूल के दर्शन', line: 'गर्भगृह में त्रिशूल की पूजा', tts: 'दादी जी के मंदिर में त्रिशूल की पूजा होती है।', sub: 'Dadi ji ke mandir mein trishul ki pooja hoti hai.' },
+      { big: 'जय दादी माँ', line: 'दादी जी की कृपा सब पर बनी रहे', tts: 'जय दादी माँ! दादी जी की कृपा सब पर बनी रहे।', sub: 'Jai Dadi Maa! Dadi ji ki kripa sab par bani rahe.' },
+      { big: 'दादी का आशीर्वाद', line: 'घर में सुख, शांति और प्रेम', tts: 'दादी जी का आशीर्वाद, घर में सुख और शांति लाए।', sub: 'Dadi ji ka ashirwad, ghar mein sukh aur shanti laaye.' },
+    ],
+    bank: 'rani-sati-dadi',
+    pictures: {
+      lead: [
+        { file: 'trishul-sanctum-close', prompt: 'Close-up darshan of a silver trishul adorned with a red chunari with a gold border, a red bindi and a gold nath, red rose and marigold garlands, an ornate silver-framed sanctum, small brass diyas' },
+        { file: 'trishul-sanctum-wide', prompt: 'A silver-framed sanctum with carved silver doors, a silver trishul draped in a red chunari in the centre, marigold and rose garlands, mirror mosaic walls, small brass diyas' },
+        { file: 'aarti-thali-trishul', prompt: 'A brass aarti thali with small diyas, kumkum and rose petals before a silver sanctum with a trishul draped in a red chunari, warm golden light' },
+      ],
+      rest: [
+        { file: 'facade-dawn', prompt: 'A multi-storey Shekhawati temple facade at dawn with arched jharokha balconies, mint-green and cream walls, small domes and saffron flags' },
+        { file: 'mirror-mosaic-corridor', prompt: 'A temple corridor covered in glittering glass mirror mosaic of floral and geometric patterns, white marble floor, warm lamp light' },
+        { file: 'shiva-statue-garden', prompt: 'A huge white statue of Lord Shiva in meditation in a green temple garden courtyard with white marble buildings, morning light' },
+        { file: 'chunari-shringar-thali', prompt: 'A red chunari with a gold border folded on a brass thali with glass bangles, a sindoor box, a coconut in red cloth and marigold flowers' },
+        { file: 'marble-hall-florals', prompt: 'A white marble temple hall with carved pillars, floral wall paintings and marigold torans, small brass diyas, morning light' },
+        { file: 'folded-hands-roses', prompt: 'Close-up of devotee hands in prayer holding red rose petals, red bangles, a blurred silver sanctum with small diyas behind' },
+      ],
+    },
+    wish: ['आपका दिन शुभ हो', 'जय दादी माँ, कृपा बनी रहे 🙏'],
+    desc: 'Rani Sati Dadi ji (Jhunjhunu, Rajasthan) ke roz ke darshan aur jaikare; manyata hai ki Dadi ji ko Narayani Devi bhi kehte hain',
+    hashtags: ['#RaniSatiDadi', '#JaiDadiMaa', '#Jhunjhunu', '#DadiMaa', '#RaniSatiDadiStatus'],
+    tags: ['Jai Dadi Maa', 'Rani Sati Dadi Jhunjhunu', 'Jhunjhunu wali Dadi', 'Narayani Dadi', 'रानी सती दादी झुंझुनूं', 'जय दादी माँ', 'Dadi Maa status', 'Rani Sati Dadi darshan'],
+  }),
+  // Tida-Gela Dadi ("Teda Gela"), Dhandhan Dham (Dhandhan, Fatehpur tehsil, Sikar, Rajasthan). Real look (official site
+  // dhandhandham.com, coordinator's research 30 Nov 2026): two near-identical carved white marble shrines, each with a
+  // golden-yellow face (mukh), large dark eyes, a red bindi, a red chunari with gold embroidery over a red triangular
+  // form, a small silver chhatra, rose and marigold garlands; the sisters are regarded as forms of Maa Durga. The
+  // exterior picture is a neutral Shekhawati village temple, not an exact likeness. Search spellings (owner, 30 Nov
+  // 2026): Teda Gela / Tida Gela / Teda Gila Dadi, Dhandhanwali Dadi, Dhandhan Dham, Dhandhan Sati Dadi ji, WhatsApp Status.
+  'daily-dhandhan-sati-dadi': DT({
+    key: 'daily-dhandhan-sati-dadi', slug: 'tida-gela-dadi-darshan', playlist: 'Maa Durga aur Devi ki Kathayein',
+    deity: 'Tida Gela Dadi ji, Dhandhan Dham (Dhandhanwali Dadi, kul devi)', temple: 'dhandhan-sati-dadi', sati: true,
+    canonical: { en: 'Teda Gela Dadi', hi: 'टीडा गेला दादी' },
+    names: [{ en: 'Teda Gela Dadi', hi: 'टीडा गेला दादी' }, { en: 'Dhandhanwali Dadi WhatsApp', hi: 'धांधनवाली दादी व्हाट्सएप' },
+      { en: 'Dhandhan Dham', hi: 'धांधन धाम दादी जी' }, { en: 'Dhandhan Sati Dadi ji', hi: 'धांधन सती दादी जी' },
+      { en: 'Tida Gela Dadi', hi: 'टीडा गेला दादी' }, { en: 'Dhandhanwali Dadi', hi: 'धांधनवाली दादी' },
+      { en: 'Jai Dhandhan wali Dadi', hi: 'जय धांधन वाली दादी' }, { en: 'Teda Gila Dadi Dhandhan', hi: 'टीडा गेला दादी धांधन' }],
+    hooks: [{ hi: 'आदेश धांधनवाली 🙏', roman: 'Aadesh Dhandhanwali 🙏' }, { hi: 'जय धांधन वाली दादी 🙏', roman: 'Jai Dhandhan wali Dadi 🙏' },
+      { hi: 'जय टीडा दादी, जय गेला दादी 🙏', roman: 'Jai Tida Dadi, Jai Gela Dadi 🙏' }, { hi: 'धांधन धाम के दर्शन 🙏', roman: 'Dhandhan Dham ke darshan 🙏' },
+      { hi: 'जय दादी माँ 🙏', roman: 'Jai Dadi Maa 🙏' }],
+    lead: [
+      { big: 'जय धांधन वाली दादी', line: 'धांधन धाम के दर्शन', tts: 'धांधन वाली दादी जी की कृपा आप पर सदा बनी रहे।', sub: 'Dhandhan wali Dadi ji ki kripa aap par sada bani rahe.' },
+      { big: 'आदेश धांधनवाली', line: 'टीडा दादी, गेला दादी की जय', tts: 'आदेश धांधनवाली! टीडा दादी और गेला दादी की जय।', sub: 'Aadesh Dhandhanwali! Tida Dadi aur Gela Dadi ki jai.' },
+      { big: 'जय टीडा गेला दादी', line: 'दादी जी सबका मंगल करें', tts: 'टीडा गेला दादी जी, आपके परिवार का सदा मंगल करें।', sub: 'Tida Gela Dadi ji, aapke parivaar ka sada mangal karein.' },
+      { big: 'धांधन धाम', line: 'धांधन, सीकर, राजस्थान', tts: 'राजस्थान के सीकर ज़िले के धांधन गाँव में दादी जी का धाम है।', sub: 'Rajasthan ke Sikar zile ke Dhandhan gaon mein Dadi ji ka dham hai.' },
+    ],
+    lines: [
+      { big: 'दो दादी, एक धाम', line: 'टीडा दादी और गेला दादी का धाम', tts: 'मान्यता है, धांधन धाम में टीडा दादी और गेला दादी की पूजा होती है।', sub: 'Manyata hai, Dhandhan Dham mein Tida Dadi aur Gela Dadi ki pooja hoti hai.' },
+      { big: 'माँ दुर्गा का रूप', line: 'दादी जी में माँ दुर्गा का रूप', tts: 'मान्यता है, दादी जी को माँ दुर्गा का रूप माना जाता है।', sub: 'Manyata hai, Dadi ji ko Maa Durga ka roop maana jata hai.' },
+      { big: 'दादी जी का दरबार', line: 'श्रद्धा से शीश झुकाएं', tts: 'दादी जी के दरबार में श्रद्धा से शीश झुकाइए।', sub: 'Dadi ji ke darbar mein shraddha se sheesh jhukaiye.' },
+      { big: 'लाल चुनरी', line: 'श्रद्धा की चुनरी, दादी के चरणों में', tts: 'श्रद्धा की लाल चुनरी, दादी जी के चरणों में।', sub: 'Shraddha ki laal chunari, Dadi ji ke charanon mein.' },
+      { big: 'कौन ममतावाली?', line: 'धांधन वाली दादी माँ', tts: 'कौन ममतावाली? धांधन वाली दादी माँ!', sub: 'Kaun mamtawali? Dhandhan wali Dadi Maa!' },
+      { big: 'जय दादी माँ', line: 'दादी जी की कृपा सब पर बनी रहे', tts: 'जय दादी माँ! दादी जी की कृपा सब पर बनी रहे।', sub: 'Jai Dadi Maa! Dadi ji ki kripa sab par bani rahe.' },
+    ],
+    bank: 'dhandhan-sati-dadi',
+    pictures: {
+      // frame 0: the pictures closest to the real form (a golden-yellow mukh on a red-chunari triangular form)
+      lead: [
+        { file: 'shrine-niche-close', prompt: 'Darshan of a stylised Rajasthani kul devi form in a carved white marble niche: a golden-yellow face with large dark eyes and a red bindi, a red chunari with gold sequins, a small silver chhatra, rose and marigold garlands' },
+        { file: 'dark-two-shrines-kalash', prompt: 'Two carved white marble shrine niches glowing in warm gold light, each with a kul devi form in a red chunari with a golden-yellow face, two brass kalash lamps, a dark background' },
+        { file: 'two-red-trishuls', prompt: 'Two red trishuls side by side draped with red chunaris with gold borders on a white marble altar, marigold garlands, small brass diyas' },
+      ],
+      rest: [
+        { file: 'village-temple-dawn', prompt: 'A Shekhawati village temple with a white marble shikhara and saffron flags at dawn, golden desert sand and khejri trees' },
+        { file: 'carved-canopy', prompt: 'An intricately carved ivory-white marble shrine canopy with a small silver chhatra, red rose and marigold garlands on both sides' },
+        { file: 'chunari-gota-thali', prompt: 'A red chunari with gold gota and sequins folded on a brass thali with bangles, a sindoor box, a coconut in red cloth and marigolds' },
+        { file: 'dark-sanctum-kalash', prompt: 'A glowing ornate sanctum in warm gold light with a kul devi form in a red chunari, two tall brass kalash lamps, a dark background' },
+        { file: 'folded-hands-marigold', prompt: 'Close-up of devotee hands folded in prayer with yellow marigold flowers, red bangles, a blurred white marble shrine behind' },
+        { file: 'marigold-steps-diyas', prompt: 'White marble temple steps at dusk with marigold garlands, a row of small brass diyas and rose petals, a carved doorway with a red curtain' },
+      ],
+    },
+    wish: ['आपका दिन शुभ हो', 'जय धांधन वाली दादी, कृपा बनी रहे 🙏'],
+    desc: 'Dhandhan Dham (Dhandhan, Sikar, Rajasthan) ki Tida Gela Dadi ji (Teda Gela Dadi, Dhandhanwali Dadi) ke roz ke darshan aur jaikare',
+    hashtags: ['#TidaGelaDadi', '#DhandhanDham', '#DhandhanwaliDadi', '#TedaGelaDadi', '#DhandhanSatiDadi'],
+    tags: ['Tida Gela Dadi', 'Teda Gila Dadi', 'Dhandhanwali Dadi', 'Dhandhanwali Dadi whatsapp status', 'Dhandhan Dham', 'Dhandhan Sati Dadi ji', 'धांधन धाम', 'धांधनवाली दादी'],
+  }),
+};
