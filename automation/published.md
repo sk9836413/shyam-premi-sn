@@ -325,3 +325,4 @@
 - 2026-12-01-status-kalbhairav-ashtami-trial | instagram: https://www.instagram.com/reel/DgZCuOfibIV/ (trial reel, SS_PERFORMANCE)
 - 2026-12-01-shyamdaily-khatu-shyam-darshan | claim: 2026-12-01 shyamdaily by run 46577805033.1 at 2026-12-01T04:48:06.954Z
 - 2026-12-01-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/GfTij31p-UU (public now) | daily darshan Short (shyamdaily), made 01 Dec 10:18 IST | social: meta error Bad --publish-at 1 (HH:MM or YYYY-MM-DDTHH:MM, IST)
+- 2026-12-01-ranisati-rani-sati-dadi-darshan | claim: 2026-12-01 ranisati by run 46577805033.1 at 2026-12-01T04:49:20.095Z
