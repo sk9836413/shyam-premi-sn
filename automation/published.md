@@ -335,3 +335,6 @@
 - 2026-12-01-facts-ramayan-04-lakshman-nupur | youtube: https://youtube.com/shorts/G0hJ2WGWxUs (public at 2026-12-01T11:30:00.000Z) | facts ramayan/illustrated, 33 s, made 01 Dec 13:27 IST | social: fb: https://www.facebook.com/reel/4774003489499507 (scheduled 2026-12-01T11:30:00.000Z) | ig: pending 2026-12-01T11:30:00.000Z
 - 2026-12-02-morning-budhvar-ganesh | claim: 2026-12-02 morning by run 46581333581.1 at 2026-12-01T08:32:18.546Z
 - 2026-12-02-morning-budhvar-ganesh | youtube: https://youtube.com/shorts/_FjtiHpalJM (public at 2026-12-02T00:30:00.000Z) | status variant, made 01 Dec 14:02 IST | social: fb: https://www.facebook.com/reel/1906918774005222 (scheduled 2026-12-02T00:30:00.000Z) | ig: pending 2026-12-02T00:30:00.000Z
+- 2026-12-01-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DgZ2vILsbfE/ (posted by hand 1 Dec after the "--publish-at 1" bug, fixed in d8cc91b; Facebook had it already)
+- 2026-12-01-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/DgZ2-gss54-/ (posted by hand 1 Dec, same bug)
+- 2026-12-01-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgZ3P-2svc9/ (posted by hand 1 Dec, same bug)
