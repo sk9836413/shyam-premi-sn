@@ -1,0 +1,83 @@
+{
+  "slug": "2026-12-01-ranisati-rani-sati-dadi-darshan",
+  "format": "status",
+  "loop": true,
+  "date": "2026-12-01",
+  "festival": "Rani Sati Dadi",
+  "family": "daily-daily-rani-sati-dadi",
+  "title": "Shyam Premi SN",
+  "kicker": "Rani Sati Dadi",
+  "playlist": "Maa Durga aur Devi ki Kathayein",
+  "voice": "hf_alpha",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm festive colours, glowing diyas, vertical friendly centred composition, no text, no letters, no writing",
+  "cta": "स्टेटस पर लगाएं 📲",
+  "share_line": "📲 अपने WhatsApp स्टेटस पर लगाएं और परिवार में शेयर करें 🙏",
+  "send": {
+    "pre": "आपका दिन शुभ हो",
+    "big": "जय दादी माँ, कृपा बनी रहे 🙏",
+    "pill": "इसे अपने परिवार को भेजें 🙏",
+    "seconds": 3
+  },
+  "greeting": "आपका दिन शुभ हो, जय दादी माँ, कृपा बनी रहे 🙏",
+  "status_name": {
+    "en": "Rani Sati Dadi",
+    "hi": "रानी सती दादी"
+  },
+  "deity": "Rani Sati Dadi ji (Jhunjhunu, Narayani Devi)",
+  "temple": "rani-sati-dadi",
+  "day_status": "daily-rani-sati-dadi",
+  "daily_darshan": "ranisati",
+  "slot": "ranisati",
+  "publish_at": "08:30",
+  "no_bhajan": true,
+  "title_name": "Narayani Dadi Rani Sati",
+  "scenes": [
+    {
+      "big": "दादी जी की कृपा बनी रहे 🙏",
+      "line": "जय दादी माँ",
+      "tts": "दादी जी की कृपा बनी रहे! रानी सती दादी जी की कृपा आप पर सदा बनी रहे।",
+      "sub": "Dadi ji ki kripa bani rahe! Rani Sati Dadi ji ki kripa aap par sada bani rahe.",
+      "motion": "in",
+      "hold": 6,
+      "deity": true,
+      "face": false,
+      "prompt": "A silver-framed sanctum with carved silver doors, a silver trishul draped in a red chunari in the centre, marigold and rose garlands, mirror mosaic walls, small brass diyas",
+      "image": "../../../brand/photo-bank/rani-sati-dadi/trishul-sanctum-wide.jpg"
+    },
+    {
+      "big": "झुंझुनूं धाम",
+      "line": "राजस्थान के झुंझुनूं में दादी जी का मंदिर",
+      "tts": "राजस्थान के झुंझुनूं में दादी जी का भव्य मंदिर है।",
+      "sub": "Rajasthan ke Jhunjhunu mein Dadi ji ka bhavya mandir hai.",
+      "motion": "pan",
+      "hold": 6,
+      "prompt": "A huge white statue of Lord Shiva in meditation in a green temple garden courtyard with white marble buildings, morning light",
+      "image": "../../../brand/photo-bank/rani-sati-dadi/shiva-statue-garden.jpg"
+    },
+    {
+      "big": "त्रिशूल के दर्शन",
+      "line": "गर्भगृह में त्रिशूल की पूजा",
+      "tts": "दादी जी के मंदिर में त्रिशूल की पूजा होती है।",
+      "sub": "Dadi ji ke mandir mein trishul ki pooja hoti hai.",
+      "motion": "out",
+      "hold": 6,
+      "prompt": "A red chunari with a gold border folded on a brass thali with glass bangles, a sindoor box, a coconut in red cloth and marigold flowers",
+      "image": "../../../brand/photo-bank/rani-sati-dadi/chunari-shringar-thali.jpg"
+    }
+  ],
+  "youtube_title": "Narayani Dadi Rani Sati Status | नारायणी दादी रानी सती स्टेटस वीडियो #Shorts",
+  "youtube_description": "Dadi ji ki kripa bani rahe! Rani Sati Dadi ji (Jhunjhunu, Rajasthan) ke roz ke darshan aur jaikare; manyata hai ki Dadi ji ko Narayani Devi bhi kehte hain. WhatsApp status ke liye sundar video.\nदादी जी की कृपा बनी रहे 🙏 जय दादी माँ\nआपका दिन शुभ हो, जय दादी माँ, कृपा बनी रहे 🙏\n\nStatus video download karein (7 din tak, free): https://shyam-premi-media.sk9836413.workers.dev/m/2026-12-01-ranisati-rani-sati-dadi-darshan.mp4\n\nIs status video ko download karke apne WhatsApp / Instagram status par lagayein.\n\nShyam Premi SN ki taraf se aapko aur aapke parivaar ko dher saari shubhkamnayein. Jai Shree Shyam 🙏\nAchha lage to Like karein, apno ko bhejein aur channel Subscribe karein.\n#RaniSatiDadi #JaiDadiMaa #Jhunjhunu #DadiMaa #RaniSatiDadiStatus\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.",
+  "youtube_tags": "Rani Sati Dadi status, रानी सती दादी स्टेटस, Rani Sati Dadi whatsapp status, Rani Sati Dadi status video, रानी सती दादी स्टेटस वीडियो, रानी सती दादी व्हाट्सएप स्टेटस, Jai Dadi Maa, Rani Sati Dadi Jhunjhunu, Jhunjhunu wali Dadi, Narayani Dadi, रानी सती दादी झुंझुनूं, जय दादी माँ, Dadi Maa status, Rani Sati Dadi darshan, Shyam Premi SN",
+  "instagram_caption": "आपका दिन शुभ हो, जय दादी माँ, कृपा बनी रहे 🙏\nDadi ji ki kripa bani rahe 🙏 Rani Sati Dadi ji ki kripa aap par sada bani rahe.\nइसे अपने परिवार को भेजें 🙏\nChitra AI dwara banaye gaye hain (sanketik).\n#RaniSatiDadi #JaiDadiMaa #Jhunjhunu #DadiMaa #RaniSatiDadiStatus\n\nStatus video download karein (7 din tak, free): https://shyam-premi-media.sk9836413.workers.dev/m/2026-12-01-ranisati-rani-sati-dadi-darshan.mp4",
+  "facebook_caption": "Dadi ji ki kripa bani rahe 🙏\nRani Sati Dadi ji ki kripa aap par sada bani rahe.\n#RaniSatiDadi #JaiDadiMaa #Jhunjhunu\n\nStatus video download karein (7 din tak, free): https://shyam-premi-media.sk9836413.workers.dev/m/2026-12-01-ranisati-rani-sati-dadi-darshan.mp4",
+  "music": {
+    "id": "gen-i-aarti-kirtan-groove",
+    "mood": "aarti",
+    "title": "i-aarti-kirtan-groove",
+    "licence": "original, generated by ACE-Step 1.5 (MIT; commercial use of outputs allowed per the model card)",
+    "licence_url": "https://huggingface.co/ACE-Step/Ace-Step1.5",
+    "attribution": null,
+    "reused": false
+  }
+}
