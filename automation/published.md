@@ -320,3 +320,4 @@
 - 2026-11-30-evening-khatu-shyam-teen-baan-dhari | instagram: https://www.instagram.com/reel/DgXg_ElhYPp/
 - 2026-11-30-eve-kaal-bhairav-jayanti | instagram: skipped (missed the 2026-11-30T14:30:00.000Z slot by 12 h)
 - 2026-12-01-status-kalbhairav-ashtami | instagram: skipped (missed the 2026-11-30T19:00:00.000Z slot by 7 h)
+- 2026-12-01-morning-kaal-bhairav-ujjain | claim: 2026-12-01 morning by run 46561118755.1 at 2026-12-01T03:21:58.739Z
