@@ -144,3 +144,4 @@
 2026-12-01 | facts | 2026-12-01-facts-ramayan-04-lakshman-nupur | Lakshman ji / Mata Sita | Ramayan Tathya 4/60: Sugriv ne Sita ji ke gire aabhushan dikhaye, Lakshman ji ne sirf nupur pehchaane (Valmiki Ramayan, Kishkindha Kand, Sarga 6) (variant ramayan, art illustrated, 33 s)
 2026-12-02 | morning | 2026-12-02-morning-budhvar-ganesh | Budhvar Ganpati | Day status Short "Budhvar Ganpati Status" (12-20 s loop, download link), public 06:00 IST
 2026-12-02 | shyamdaily | 2026-12-02-shyamdaily-khatu-shyam-darshan | Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani) | Daily darshan status Short "Khatu Naresh Status" (12-20 s loop, real pandal stills, download link), public 06:30 IST2026-12-02T06:30
+2026-12-02 | ranisati | 2026-12-02-ranisati-rani-sati-dadi-darshan | Rani Sati Dadi ji (Jhunjhunu, Narayani Devi) | Daily darshan status Short "Jai Rani Sati Dadi Status" (12-20 s loop, AI picture bank (sanketik), download link), public 08:30 IST2026-12-02T08:30
