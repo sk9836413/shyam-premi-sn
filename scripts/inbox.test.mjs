@@ -93,9 +93,29 @@ describe('sender allow-list', () => {
 
 describe('subject -> place / deity / slug', () => {
   const p = (s) => parseSubject(s);
-  test('only a leading word "Shyam" (any case)', () => {
-    for (const s of ['Shyam chath puja', 'SHYAM darshan Salasar', 'shyam', 'Shyam: darshan']) assert.equal(p(s).ok, true, s);
-    for (const s of ['Shyamlal ji', 'Fwd: Shyam darshan', 'Re: Shyam darshan', 'darshan Shyam', '']) assert.equal(p(s).ok, false, s);
+  test('the word "Shyam" / "Khatu" anywhere (owner, 1 Dec 2026: "Use in Shyam reeels"); never a forward or a reply', () => {
+    for (const s of ['Shyam chath puja', 'SHYAM darshan Salasar', 'shyam', 'Shyam: darshan', 'darshan Shyam', 'Use in Shyam reeels', 'Khatu darshan']) assert.equal(p(s).ok, true, s);
+    for (const s of ['Shyamlal ji', 'Fwd: Shyam darshan', 'Re: Shyam darshan', 'FW: Rani sati dadi', 'Hello', '']) assert.equal(p(s).ok, false, s);
+    const reels = p('Use in Shyam reeels');
+    assert.equal(reels.kind, 'shyam');
+    assert.equal(reels.bank, true); // the Shyam Baba real-stills bank
+    assert.equal(reels.place, null); // "use in ... reels" are not a place
+  });
+  test('the sati-temple Dadis: their own real-photo bank, never the Shyam bank or a reel', () => {
+    for (const [s, dadi, temple] of [['Rani sati dadi', 'ranisati', 'rani-sati-dadi'], ['Sati Dadi ji shringar', 'ranisati', 'rani-sati-dadi'], ['Dhandhan dadi darshan', 'dhandhan', 'dhandhan-sati-dadi'], ['Teda gela dadi', 'dhandhan', 'dhandhan-sati-dadi']]) {
+      const r = p(s);
+      assert.equal(r.ok, true, s);
+      assert.equal(r.kind, 'dadi', s);
+      assert.equal(r.dadi, dadi, s);
+      assert.equal(r.temple, temple, s);
+      assert.equal(r.bank, false, s);
+      const t = stillTarget(r, { mail: 'abcdef123456', day: '2026-12-01', k: 1, src: 'IMG_1.jpg', size: [1080, 1440], faces: false });
+      assert.equal(t.dir, temple);
+      assert.match(t.base, /^own-20261201-123456-01$/);
+      assert.equal(t.licence.bank, dadi);
+      assert.equal(t.licence.ai, false);
+      assert.equal(t.licence.sati_rules, true);
+    }
   });
   test('"Shyam Baidyanath dham deoghar": Baba Baidyanath Dham, Deoghar, Shiv (not the Shyam bank)', () => {
     const s = p('Shyam Baidyanath dham deoghar');

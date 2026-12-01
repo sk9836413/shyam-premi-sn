@@ -1,7 +1,7 @@
 {
-  "note": "Darshan inbox (scripts/inbox.mjs, .github/workflows/inbox.yml): the owner mails his OWN darshan photos / videos with a subject that starts with the word 'Shyam' (any case); daily.yml's evening run picks them up, edits them and puts them into the owner-footage lane (automation/owner-footage.json) and the real-stills banks (footage/). Allowed senders are NOT listed here (public repo): they are the repo secret INBOX_ALLOWED_SENDERS (comma-separated) plus the inbox account itself. Mail from anyone else is labelled 'shyam-ignored' and never answered.",
+  "note": "Darshan inbox (scripts/inbox.mjs, .github/workflows/inbox.yml): the owner mails his OWN darshan photos / videos with the deity named in the subject: \"Shyam ...\" (anywhere in the subject since 1 Dec 2026, e.g. \"Use in Shyam reels\"), \"Rani Sati Dadi ...\" or \"Dhandhan Dadi ...\"; daily.yml's evening run picks them up, edits them and puts them into the owner-footage lane (automation/owner-footage.json; Shyam only) and the real-photo banks (footage/: the Shyam Baba stills bank, the Rani Sati / Dhandhan Dadi banks of the daily Dadi darshan Shorts). Only camera originals (EXIF camera maker/model) count as real darshan photos (photo.require_camera). Allowed senders are NOT listed here (public repo): they are the repo secret INBOX_ALLOWED_SENDERS (comma-separated) plus the inbox account itself. Mail from anyone else is labelled 'shyam-ignored' and never answered.",
   "subject_word": "shyam",
-  "query": "in:inbox subject:shyam newer_than:30d -label:shyam-ingested -label:shyam-ignored",
+  "query": "in:inbox newer_than:30d -label:shyam-ingested -label:shyam-ignored {subject:shyam subject:khatu subject:dadi subject:sati subject:dhandhan subject:tida subject:teda}",
   "label_done": "shyam-ingested",
   "label_ignored": "shyam-ignored",
   "allowed_senders": [],
@@ -10,11 +10,35 @@
   "max_attachment_mb": 25,
   "max_drive_mb": 1500,
   "waiting_days": 10,
-  "photo": { "types": ["jpg", "jpeg", "png", "heic", "heif"], "min_side": 600, "min_sharp": 40, "long_side": 1080 },
+  "photo": {
+    "types": [
+      "jpg",
+      "jpeg",
+      "png",
+      "heic",
+      "heif"
+    ],
+    "min_side": 600,
+    "min_sharp": 40,
+    "long_side": 1080,
+    "require_camera": true
+  },
   "video": {
-    "types": ["mp4", "mov", "3gp", "m4v"],
-    "min_cut": 12, "max_cut": 30, "max_cuts_per_video": 4, "max_reels_per_mail": 8,
-    "blur_rel": 0.1, "blur_abs": 20, "shake_px": 60, "bridge_s": 2, "face_share": 0.15
+    "types": [
+      "mp4",
+      "mov",
+      "3gp",
+      "m4v"
+    ],
+    "min_cut": 12,
+    "max_cut": 30,
+    "max_cuts_per_video": 4,
+    "max_reels_per_mail": 8,
+    "blur_rel": 0.1,
+    "blur_abs": 20,
+    "shake_px": 60,
+    "bridge_s": 2,
+    "face_share": 0.15
   },
   "music_prefix": "cc-",
   "other_playlist": "Asli Darshan | असली दर्शन"

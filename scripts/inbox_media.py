@@ -3,7 +3,8 @@
 
   python scripts/inbox_media.py still <in> <out.jpg>   photo (jpg/png/heic) -> jpg, EXIF rotation applied and EXIF/GPS
         stripped, long side max 1080 px (Lanczos), light contrast/colour only. Prints JSON {w, h, src_w, src_h, sharp,
-        faces, out}. The deity is never altered: no retouch, no generated pixels.
+        faces, camera, out}; camera = the EXIF names a camera maker / model (a camera original, not a forward,
+        download, screenshot or AI picture). The deity is never altered: no retouch, no generated pixels.
   python scripts/inbox_media.py video <in.mp4>         per-sample measurements (4 a second) for the cut planner:
         {duration, w, h, fps, samples: [{t, sharp, shift, scene, faces}]}
         sharp = variance of the Laplacian (focus), shift = global camera movement since the last sample (px at 320 px
@@ -77,6 +78,13 @@ def still(src, out):
         import pillow_heif  # noqa: F401  (registers the HEIF opener)
         pillow_heif.register_heif_opener()
     im = Image.open(src)
+    # a camera original carries its maker / model in EXIF (0x010F Make, 0x0110 Model); WhatsApp forwards, web downloads,
+    # screenshots and AI pictures do not (owner mail of 1 Dec 2026: three AI-made Shyam pictures)
+    try:
+        exif = im.getexif()
+        camera = bool(str(exif.get(0x010F) or "").strip() or str(exif.get(0x0110) or "").strip())
+    except Exception:  # noqa: BLE001
+        camera = False
     im = ImageOps.exif_transpose(im).convert("RGB")  # phone rotation; the EXIF (GPS) is not copied
     sw, sh = im.size
     long_side = max(sw, sh)
@@ -87,7 +95,7 @@ def still(src, out):
     im = ImageEnhance.Contrast(im).enhance(1.04)
     im = ImageEnhance.Color(im).enhance(1.06)
     bgr = cv2.cvtColor(np.asarray(im), cv2.COLOR_RGB2BGR)
-    res = {"w": im.size[0], "h": im.size[1], "src_w": sw, "src_h": sh, "sharp": round(sharpness(bgr, 540), 1), "faces": visitor_faces(bgr)}
+    res = {"w": im.size[0], "h": im.size[1], "src_w": sw, "src_h": sh, "sharp": round(sharpness(bgr, 540), 1), "faces": visitor_faces(bgr), "camera": camera}
     if out:
         im.save(out, "JPEG", quality=90, optimize=True, progressive=True)
         res["out"] = out

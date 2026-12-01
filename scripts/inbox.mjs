@@ -157,7 +157,7 @@ export const RETRACT = /\bnot\s+mine\b|\bmera\s+nahi\b|\bmeri\s+nahi\b|\bkisi\s+
 
 // ============================================================ subject -> place / deity / slug
 
-const FILLER = new Set(['darshan', 'darshana', 'darsan', 'ke', 'ki', 'ka', 'se', 'me', 'mein', 'main', 'aaj', 'today', 'live', 'new', 'latest', 'video', 'videos', 'photo', 'photos', 'pic', 'pics', 'image', 'images', 'clip', 'clips', 'ai', 'the', 'of', 'and', 'at', 'in', 'from', 'hd', '4k']);
+const FILLER = new Set(['use', 'for', 'reel', 'reels', 'reeel', 'reeels', 'short', 'shorts', 'status', 'post', 'upload', 'insta', 'instagram', 'youtube', 'facebook', 'darshan', 'darshana', 'darsan', 'ke', 'ki', 'ka', 'se', 'me', 'mein', 'main', 'aaj', 'today', 'live', 'new', 'latest', 'video', 'videos', 'photo', 'photos', 'pic', 'pics', 'image', 'images', 'clip', 'clips', 'ai', 'the', 'of', 'and', 'at', 'in', 'from', 'hd', '4k']);
 const SPELL = { chath: 'chhath', chhat: 'chhath', chat: 'chhath', chhatt: 'chhath', dhaam: 'dham', baidhyanath: 'baidyanath', vaidhyanath: 'vaidyanath', baijnath: 'baijnath', ladoo: 'laddu', laddoo: 'laddu', ladu: 'laddu', ganpati: 'ganpati', pooja: 'puja' };
 // words that name a deity / form, not a place
 const DEITY_WORDS = new Set(['shyam', 'baba', 'ji', 'shri', 'shree', 'sri', 'laddu', 'gopal', 'kanha', 'krishna', 'radha', 'bihari', 'thakur', 'shiv', 'shiva', 'mahadev', 'bholenath', 'bhole', 'hanuman', 'bajrang', 'bajrangbali', 'balaji', 'ganesh', 'ganpati', 'vinayak', 'mata', 'maa', 'maiya', 'durga', 'devi', 'rani', 'ram', 'sita', 'lakshmi', 'vishnu', 'narayan', 'surya', 'shani', 'bhairav', 'prabhu', 'bhagwan', 'shringar', 'sringar', 'aarti', 'arti', 'jyot', 'bhog', 'murti', 'sheesh']);
@@ -266,9 +266,19 @@ export const slugify = (s) => String(s).toLowerCase().normalize('NFKD').replace(
  * temple (footage/temples.json key or null), festival, place (null = not named), city, slug, en, hi, jai, bank }.
  */
 export function parseSubject(subject, { temples } = {}) {
-  const s = String(subject || '').replace(/\s+/g, ' ').trim();
+  const s0 = String(subject || '').replace(/\s+/g, ' ').trim();
+  // a forward (someone else's media) or a reply (runInbox reads "NOT MINE" replies itself) is never a new upload
+  if (/^(fwd?|fw|re|aw)\s*:/i.test(s0)) return { ok: false, why: 'a forward / reply, not a new mail of his own' };
+  // Owner, 1 Dec 2026: "me photo clip bhejta rahunga shyam bhakt se" with subjects like "Use in Shyam reeels" and "Rani
+  // sati dadi": the deity may be named anywhere in the subject. A sati-temple Dadi (Rani Sati Dadi, Dhandhan / Tida Gela
+  // Dadi) goes to that Dadi's real-photo bank (dadiSubject); otherwise the words from "Shyam" / "Khatu" on are read as
+  // before, and a subject naming none of them is not ours.
+  const dadi = dadiOf(s0);
+  if (dadi) return dadiSubject(s0, dadi);
+  const hint = s0.match(/(?<![\p{L}\p{N}])(shyam|khatu)(?![\p{L}\p{N}])/iu);
+  const s = hint ? `${/^shyam$/i.test(hint[1]) ? '' : 'Shyam '}${s0.slice(hint.index)}` : s0;
   const m = s.match(/^shyam(?![\p{L}\p{N}])[\s:,.\-–|]*(.*)$/iu);
-  if (!m) return { ok: false, why: 'subject does not start with the word "Shyam"' };
+  if (!m) return { ok: false, why: 'subject names no deity of ours (Shyam / Khatu / Rani Sati Dadi / Dhandhan Dadi)' };
   const rest = m[1].trim();
   const raw = rest.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean).map((w) => SPELL[w] || w);
   const words = raw.filter((w) => !FILLER.has(w));
@@ -305,6 +315,29 @@ export function parseSubject(subject, { temples } = {}) {
     pandal: /\bpandal\b/.test(joined),
     // a Shyam Baba darshan picture (not a festival / other deity): joins the real-stills bank of scripts/shyam-darshan.mjs
     bank: deity === 'shyam' && !fest,
+  };
+}
+
+// The sati-temple Dadis (automation/mandir-series.md sati rules): their photos only feed the Dadi's real-photo bank
+// (footage/<temple>/, read by scripts/daily-darshan.mjs for the daily Dadi darshan Shorts); their videos never become an
+// automatic owner-footage reel (the reel texts and the sati-temple rules are not built for it): held, the receipt says so.
+export const DADIS = {
+  ranisati: { re: /rani\s*sati|jhunjhunu|narayani\s*dadi/i, temple: 'rani-sati-dadi', en: 'Rani Sati Dadi', hi: 'रानी सती दादी', name: 'Rani Sati Dadi ji (Jhunjhunu)', jai: 'Jai Dadi Maa' },
+  dhandhan: { re: /dhandhan|t[ie]d[ae]\s*g[ei]la|tida|teda/i, temple: 'dhandhan-sati-dadi', en: 'Dhandhan Dadi', hi: 'धांधन वाली दादी', name: 'Tida Gela Dadi ji (Dhandhan Dham)', jai: 'Jai Dadi Maa' },
+};
+/** The Dadi a subject names: 'ranisati' | 'dhandhan' | null (a bare "Dadi" / "Sati Dadi" = Rani Sati Dadi). */
+export function dadiOf(subject) {
+  const s = String(subject || '');
+  for (const [k, d] of Object.entries(DADIS)) if (d.re.test(s)) return k;
+  return /(?<![\p{L}])(sati\s*dadi|dadi\s*(ji|maa)?)(?![\p{L}])/iu.test(s) ? 'ranisati' : null;
+}
+export function dadiSubject(subject, key) {
+  const d = DADIS[key];
+  const words = String(subject).toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter((w) => w && !FILLER.has(w));
+  return {
+    ok: true, rest: subject, words, label: d.en, kind: 'dadi', dadi: key, deity: 'devi', temple: d.temple, festival: null,
+    place: null, head: null, city: null, deity_only: true, place_named: false, en: d.en, hi: d.hi, head_hi: null, jai: d.jai,
+    deity_name: d.name, slug: `${d.temple}-own`, pandal: false, bank: false,
   };
 }
 
@@ -502,6 +535,8 @@ export function queuedBefore(plan, { log = '', pub = '', skip = '', index = plan
 
 // ============================================================ stills
 
+export const NO_CAMERA = 'is photo mein camera ki jaankari (EXIF) nahi hai: ye WhatsApp forward / internet / AI wali photo lagti hai, isliye "asli darshan" mein nahi lagegi. Apne phone camera se li hui original photo bhejein (attach karte waqt "original / actual size")';
+
 /** Where a still goes and its licence.json. */
 export function stillTarget(subj, { mail, day, k, src, size, faces }) {
   const dir = subj.temple && subj.temple !== 'khatu-shyam-mandir' ? subj.temple : subj.slug;
@@ -517,6 +552,8 @@ export function stillTarget(subj, { mail, day, k, src, size, faces }) {
     url: '', recorded_by: 'Shyam Premi SN', ...P, date: day,
     deity: subj.deity_name, ...(kind ? { kind } : {}), view: 'unknown',
     ...(subj.bank ? { bank: 'shyam-darshan', deity_face: !/\b(jyot|sajavat|bhajan|kirtan|bheed|crowd|nishan|yatra|mela)\b/.test(subj.words.join(' ')), pandal: subj.pandal } : {}),
+    // a Dadi's photo: that Dadi's real-photo bank (scripts/daily-darshan.mjs realPhotosFor), sati-temple rules there
+    ...(subj.dadi ? { bank: subj.dadi, deity_face: false, sati_rules: true } : {}),
     focus: { x: 0.5, y: 0.45 }, size,
     from: `owner mail ${day}, file ${src}`,
     processing: 'EXIF rotation, max 1080 px long side (Lanczos), light contrast/colour; no AI, deity unaltered; EXIF/GPS removed',
@@ -548,6 +585,7 @@ export function receiptText(r) {
   const s = r.subj;
   if (!r.update && r.items.some((i) => i.status !== 'rejected')) {
     if (s.festival) L.push(`Samjha: ${s.en} ka video/photo (tyohar).${s.place ? ` Jagah: ${s.place}.` : ''}`);
+    else if (s.kind === 'dadi') L.push(`Samjha: ${s.en} ji ke darshan (photo ${s.en} ji ke asli-photo bank mein jayegi).`);
     else if (s.place) L.push(`Samjha: ${s.place}, ${DEITIES[s.deity].en} ke darshan (jagah aapke subject se).`);
     else L.push(`Samjha: ${s.label && s.deity_only ? s.label : DEITIES[s.deity].en} ke darshan. Jagah subject mein nahi thi, isliye "${placeOf(s).place_label}" likha jayega (naam chahiye to subject mein likhein, jaise "Shyam darshan Salasar").`);
   }
@@ -558,7 +596,7 @@ export function receiptText(r) {
   for (const i of ok) {
     if (i.status === 'queued') L.push(`✓ ${i.name}: ${i.reels.length} reel${i.reels.length > 1 ? 's' : ''} bani (${i.reels.map((x) => `${Math.round(x.seconds)} s`).join(', ')}), queue no. ${i.reels.map((x) => x.id).join(', ')}${i.faces ? '; jin hisson mein logon ke chehre paas se the, wo chhod diye' : ''}${i.dropped ? `; hilta / dhundhla hissa kaat diya` : ''}`);
     if (i.status === 'bank') L.push(`✓ ${i.name}: Shyam Baba ke asli darshan photo bank mein (Shorts aur photo posts mein asli photo, AI nahi)`);
-    if (i.status === 'stored') L.push(`✓ ${i.name}: asli photo ke roop mein save (${s.temple ? `${s.en} wale videos/posts mein` : 'aage ke posts ke liye'})`);
+    if (i.status === 'stored') L.push(`✓ ${i.name}: asli photo ke roop mein save (${s.kind === 'dadi' ? `roz ke ${s.en} darshan Shorts mein, "asli darshan" label ke saath` : s.temple ? `${s.en} wale videos/posts mein` : 'aage ke posts ke liye'})`);
   }
   for (const i of bad) L.push(`✗ ${i.name || 'file'}: ${i.why}`);
   for (const i of wait) L.push(`⏳ ${i.name || 'Drive file'}: ${i.why}`);
@@ -574,7 +612,7 @@ export function receiptText(r) {
   }
   if (wait.some((i) => /private|Anyone/i.test(i.why || ''))) L.push('', `Private Drive files: Drive mein file kholein -> Share -> General access -> "Anyone with the link" (Viewer). Dobara mail ki zarurat nahi: agle ${r.waitingDays} din tak har shaam (5:30-11 baje IST) check hoga aur file milte hi utha lenge.`);
   L.push('', 'Zaroori: ye photo/video aapne khud record kiye hain na? Agar koi file kisi aur ki hai, isi mail ke reply mein sirf NOT MINE likh dein, hum is mail ki sab reels/photos hata denge.');
-  L.push('', 'Bhejne ka tareeka: subject "Shyam ..." se shuru (jaise "Shyam Baidyanath dham deoghar"), baaki subject mein jagah / tyohar. Photo: jpg/png/heic. Video: mp4/mov. Attachment 25 MB tak; bada video Google Drive link se ("Anyone with the link", 1.5 GB tak) ya video ko 2-3 hisson mein kaat kar alag mail.');
+  L.push('', 'Bhejne ka tareeka: subject mein bhagwan ka naam likhein: "Shyam ..." (jaise "Shyam Baidyanath dham deoghar"), "Rani Sati Dadi ..." ya "Dhandhan Dadi ..."; baaki subject mein jagah / tyohar. Sirf apne camera ki original photo / video (forward, internet ya AI wali nahi). Photo: jpg/png/heic. Video: mp4/mov. Attachment 25 MB tak; bada video Google Drive link se ("Anyone with the link", 1.5 GB tak) ya video ko 2-3 hisson mein kaat kar alag mail.');
   return L.join('\n');
 }
 
@@ -711,6 +749,9 @@ export async function processFiles({ subj, mail, day, files, work, plan, cfg, mu
         if (Math.min(res.src_w, res.src_h) < cfg.photo.min_side) { items.push({ key: f.key, name: f.name, kind: 'photo', status: 'rejected', why: `photo bahut chhoti hai (${res.src_w}x${res.src_h}, kam se kam ${cfg.photo.min_side} px)` }); continue; }
         if (res.sharp < cfg.photo.min_sharp) { items.push({ key: f.key, name: f.name, kind: 'photo', status: 'rejected', why: 'photo dhundhli hai (focus / hilne se), use nahi hogi' }); continue; }
         if (res.faces > 0) { items.push({ key: f.key, name: f.name, kind: 'photo', status: 'held', why: 'photo mein logon ke chehre paas se dikh rahe hain (privacy), isliye use nahi ki' }); continue; }
+        // only a camera original is called "asli darshan" (owner mail of 1 Dec 2026: three AI-made Shyam pictures and
+        // web-sized Dadi pictures, none with EXIF): a forward / download / screenshot / AI picture is held
+        if (cfg.photo.require_camera !== false && res.camera === false) { items.push({ key: f.key, name: f.name, kind: 'photo', status: 'held', why: NO_CAMERA }); continue; }
         const lic = stillTarget(subj, { mail, day, k, src: f.name, size: [res.w, res.h], faces: false }).licence;
         if (writeStills && !dryRun) {
           fs.mkdirSync(dir, { recursive: true });
@@ -721,6 +762,7 @@ export async function processFiles({ subj, mail, day, files, work, plan, cfg, mu
         continue;
       }
       // video
+      if (subj.kind === 'dadi') { items.push({ key: f.key, name: f.name, kind: 'video', status: 'held', why: `${subj.en} ji ke videos se abhi automatic reel nahi banti (sati-mandir ke niyam); photos bhejein, wo roz ke ${subj.en} darshan Shorts mein lagengi` }); continue; }
       if (reelsLeft <= 0) { items.push({ key: f.key, name: f.name, kind: 'video', status: 'rejected', why: `ek mail se max ${cfg.video.max_reels_per_mail} reels; ye video agle mail mein bhejein` }); continue; }
       const mezz = path.join(work, `${path.basename(f.path)}.mezz.mp4`);
       const info = mezzanine(f.path, mezz);
