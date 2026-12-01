@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-02",
+  "weekday": "Budhvar",
+  "festival": null,
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-12-02T01:00:00.000Z",
+      "igAt": "2026-12-02T03:43:00.000Z",
+      "kind": "darshan",
+      "temple": "siddhivinayak-mumbai",
+      "templeName": "Siddhivinayak, Mumbai",
+      "category": "ganesh",
+      "photos": [
+        {
+          "file": "footage/siddhivinayak-mumbai/commons-siddhivinayak-temple-c742de.jpg",
+          "credit": "Photo: Abhijeet Rane, CC BY 2.0, via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Siddhivinayak_Temple.jpg",
+          "licence": "CC BY 2.0",
+          "author": "Abhijeet Rane",
+          "title": "File:Siddhivinayak Temple.jpg"
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    }
+  ]
+}

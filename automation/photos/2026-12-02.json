@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-02",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "siddhivinayak-mumbai",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/siddhivinayak-mumbai/commons-siddhivinayak-temple-c742de.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-02T01:00:00.000Z",
+      "igAt": "2026-12-02T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-02-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Budhvar ka din Shri Ganesh ji ko samarpit hai.\nआज सिद्धिविनायक मंदिर, मुंबई के दर्शन कीजिए।\nBappa ka naam lekar din ki shuruaat karein, har kaam shubh ho.\nगणपति बाप्पा मोरया।\nAapne Siddhivinayak ke darshan kab kiye the?\n\n📷 Photo: Abhijeet Rane, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Siddhivinayak_Temple.jpg\n\n#Ganesh #GanpatiBappa #Siddhivinayak #GaneshJi #Mumbai",
+      "fbCaption": "सुप्रभात 🙏 गणपति बाप्पा मोरया। क्या आपने कभी मुंबई के सिद्धिविनायक मंदिर के दर्शन किए हैं?\nबुधवार का दिन श्री गणेश जी को समर्पित माना जाता है। बाप्पा का नाम लेकर दिन शुरू करें।\n\n📷 Photo: Abhijeet Rane, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Siddhivinayak_Temple.jpg\n\n#Ganesh #GanpatiBappa #Siddhivinayak",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1626093019533662",
+        "scheduled": "2026-12-02T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-02T03:43:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
