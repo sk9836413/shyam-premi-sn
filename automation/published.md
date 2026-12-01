@@ -324,3 +324,4 @@
 - 2026-12-01-morning-kaal-bhairav-ujjain | youtube: https://youtube.com/shorts/KpbNonQv1FQ | social: fb: https://www.facebook.com/reel/1890350895312456 (scheduled 2026-12-01T05:00:00.000Z) | ig: https://www.instagram.com/reel/DgZAOqYubKZ/ | animated 2/5
 - 2026-12-01-status-kalbhairav-ashtami-trial | instagram: https://www.instagram.com/reel/DgZCuOfibIV/ (trial reel, SS_PERFORMANCE)
 - 2026-12-01-shyamdaily-khatu-shyam-darshan | claim: 2026-12-01 shyamdaily by run 46577805033.1 at 2026-12-01T04:48:06.954Z
+- 2026-12-01-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/GfTij31p-UU (public now) | daily darshan Short (shyamdaily), made 01 Dec 10:18 IST | social: meta error Bad --publish-at 1 (HH:MM or YYYY-MM-DDTHH:MM, IST)
