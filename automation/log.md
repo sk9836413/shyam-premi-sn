@@ -145,3 +145,4 @@
 2026-12-02 | morning | 2026-12-02-morning-budhvar-ganesh | Budhvar Ganpati | Day status Short "Budhvar Ganpati Status" (12-20 s loop, download link), public 06:00 IST
 2026-12-02 | shyamdaily | 2026-12-02-shyamdaily-khatu-shyam-darshan | Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani) | Daily darshan status Short "Khatu Naresh Status" (12-20 s loop, real pandal stills, download link), public 06:30 IST2026-12-02T06:30
 2026-12-02 | ranisati | 2026-12-02-ranisati-rani-sati-dadi-darshan | Rani Sati Dadi ji (Jhunjhunu, Narayani Devi) | Daily darshan status Short "Jai Rani Sati Dadi Status" (12-20 s loop, AI picture bank (sanketik), download link), public 08:30 IST2026-12-02T08:30
+2026-12-02 | dhandhan | 2026-12-02-dhandhan-tida-gela-dadi-darshan | Tida Gela Dadi ji, Dhandhan Dham (Dhandhanwali Dadi, kul devi) | Daily darshan status Short "Dhandhanwali Dadi Status" (12-20 s loop, AI picture bank (sanketik), download link), public 10:30 IST2026-12-02T10:30
