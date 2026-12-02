@@ -5942,6 +5942,66 @@
     "added": "2026-12-02"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-ganesh-bade-kaan",
+   "p": 2,
+   "deity": "ganesh",
+   "name": "Ganesh ji ke bade kaan",
+   "playlist": "Ganesh ji ki Kathayein",
+   "label": "tradition",
+   "hook": "Ganesh ji ke kaan bade kyun?",
+   "hook_hi": "गणेश जी के कान इतने बड़े क्यों?",
+   "angle": "Folk belief and parampara, not one scripture line: big ears read as a sign of a listener who hears everything, and the lok stories about it. Tell it as 'kehte hain', name the tradition, and check the Ganesh Purana chapter on his birth before any claim about the ears.",
+   "cite": {
+    "work": "TODO: verify (likely Ganesh Purana / lok parampara, label tradition)",
+    "ref": "TODO: verify (likely the chapter on Ganesh's form, if the text mentions the ears)"
+   },
+   "sources": [],
+   "keywords": [
+    "ganesh kaan",
+    "ganesh ji"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-03",
+    "refs": [
+     "https://youtube.com/shorts/GZ1yqwBO_HE"
+    ],
+    "added": "2026-12-03"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-durga-das-haath",
+   "p": 2,
+   "deity": "devi",
+   "name": "Maa Durga ke das haath",
+   "playlist": "Maa Durga aur Devi ki Kathayein",
+   "label": "scripture",
+   "hook": "Maa Durga ke das haath kyun?",
+   "hook_hi": "माँ दुर्गा के दस हाथ क्यों?",
+   "angle": "Devi Mahatmya (Durga Saptashati), the Mahishasura-vadh section: the gods give the Devi their weapons and ornaments, and the text lists them. Say only what the chapter lists, name the adhyay in the description, and keep the story as devotion, not a fight scene.",
+   "cite": {
+    "work": "TODO: verify (likely Devi Mahatmya / Durga Saptashati)",
+    "ref": "TODO: verify (likely Adhyay 2, devataon ke shastra)"
+   },
+   "sources": [],
+   "keywords": [
+    "durga das haath",
+    "maa durga"
+   ],
+   "numbers_ok": [
+    "das",
+    "दस"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-03",
+    "refs": [
+     "https://youtube.com/shorts/8PyGqIQSgPU"
+    ],
+    "added": "2026-12-03"
+   },
+   "status": "idea"
   }
  ]
 }
