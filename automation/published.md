@@ -367,3 +367,4 @@
 - 2026-12-02-facts-ramayan-05-kevat-shart | youtube: https://youtube.com/shorts/HsDkRcfa-9U (public at 2026-12-02T11:30:00.000Z) | facts ramayan/cinematic, 38 s, made 02 Dec 11:03 IST | social: fb: https://www.facebook.com/reel/1896216108222669 (scheduled 2026-12-02T11:30:00.000Z) | ig: pending 2026-12-02T11:30:00.000Z
 - 2026-12-02-evening-jeen-mata-sikar-darshan | claim: 2026-12-02 evening by run 46815493787.1 at 2026-12-02T06:25:56.203Z
 - 2026-12-02-evening-jeen-mata-sikar-darshan | youtube: https://youtube.com/shorts/50LQoypjJQE (public at 2026-12-02T13:30:00.000Z) | social: fb: https://www.facebook.com/reel/1463429992073118 (scheduled 2026-12-02T15:00:00.000Z) | ig: pending 2026-12-02T13:30:00.000Z | animated 4/4
+- 2026-12-03-morning-guruvar-vishnu | claim: 2026-12-03 morning by run 46815493787.1 at 2026-12-02T07:08:06.708Z
