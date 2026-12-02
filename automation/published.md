@@ -354,3 +354,7 @@
 - 2026-12-01-statusday-rani-sati-dadi-vivah-utsav | youtube: https://youtube.com/shorts/RPZbABM2JO0 (public now) | daily darshan Short (statusday), made 01 Dec 22:20 IST | social: fb: https://www.facebook.com/reel/1602163961955559 (scheduled 2026-12-01T18:30:00.000Z) | ig: https://www.instagram.com/reel/DgacsWxOSzF/
 - 2026-12-02-status-rani-sati-dadi-vivah-utsav | claim: 2026-12-02 status by run 46696651180.1 at 2026-12-01T16:55:21.769Z
 - 2026-12-02-status-rani-sati-dadi-vivah-utsav | youtube: https://youtube.com/shorts/tlUd772LvPg (public at 2026-12-02T00:00:00.000Z) | daily darshan Short (status), made 01 Dec 22:25 IST | social: fb: https://www.facebook.com/reel/2409064193168001 (scheduled 2026-12-02T06:30:00.000Z) | ig: pending 2026-12-02T00:00:00.000Z
+- 2026-12-02-morning-budhvar-ganesh | instagram: https://www.instagram.com/reel/DgbnjoGBn57/
+- 2026-12-02-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgbnuZvoICR/
+- 2026-12-02-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/DgbnzyJhnab/
+- 2026-12-02-status-rani-sati-dadi-vivah-utsav | instagram: https://www.instagram.com/reel/Dgbn5JHpHaO/
