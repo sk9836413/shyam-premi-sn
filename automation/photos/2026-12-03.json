@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-03",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "padmanabhaswamy",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/padmanabhaswamy/commons-the-world-s-richest-temple-4d321d.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-03T01:00:00.000Z",
+      "igAt": "2026-12-03T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-03-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Guruvar ka din Bhagwan Vishnu ko samarpit mana jata hai.\nआज के दर्शन: श्री पद्मनाभस्वामी मंदिर, तिरुवनंतपुरम, केरल।\nYahan Bhagwan Vishnu ki anant shayan roop mein pooja hoti hai.\nॐ नमो भगवते वासुदेवाय।\nAapne Padmanabhaswamy mandir ke darshan kabhi kiye hain, ya Guruvar ko aap kaun sa Vishnu path karte hain?\n\n📷 Photo: soni.deepesh@ymail.com, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:The_world%27s_richest_temple.jpg\n\n#Padmanabhaswamy #JaiShreeShyam #Thiruvananthapuram #Kerala #Vishnu",
+      "fbCaption": "सुप्रभात 🙏 जय श्री हरि। क्या आपने कभी पद्मनाभस्वामी मंदिर, तिरुवनंतपुरम के दर्शन किए हैं?\nगुरुवार भगवान विष्णु का दिन माना जाता है। केरल के इस मंदिर में उनकी अनंतशयन रूप में पूजा होती है।\n\n📷 Photo: soni.deepesh@ymail.com, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:The_world%27s_richest_temple.jpg\n\n#Vishnu #Padmanabhaswamy #Thiruvananthapuram",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1627280366081594",
+        "scheduled": "2026-12-03T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-03T03:43:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
