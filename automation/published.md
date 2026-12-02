@@ -380,3 +380,4 @@
 - 2026-12-03-ranisati-rani-sati-dadi-darshan | youtube: https://youtube.com/shorts/jwiyFYm_Nk4 (public at 2026-12-03T03:00:00.000Z) | daily darshan Short (ranisati), made 02 Dec 18:51 IST | social: fb: https://www.facebook.com/reel/1583356573818441 (scheduled 2026-12-03T05:30:00.000Z) | ig: pending 2026-12-03T03:00:00.000Z
 - 2026-12-03-dhandhan-tida-gela-dadi-darshan | claim: 2026-12-03 dhandhan by run 46889781471.1 at 2026-12-02T13:22:34.249Z
 - 2026-12-03-dhandhan-tida-gela-dadi-darshan | youtube: https://youtube.com/shorts/pvwSuHRYItg (public at 2026-12-03T05:00:00.000Z) | daily darshan Short (dhandhan), made 02 Dec 18:52 IST | social: fb: https://www.facebook.com/reel/1887034622465534 (scheduled 2026-12-03T07:00:00.000Z) | ig: pending 2026-12-03T05:00:00.000Z
+- 2026-12-02-facts-ramayan-05-kevat-shart | facebook: withheld post 388779648425633_1626135272862770 deleted 2026-12-02 (owner OK), the remake reel 1896216108222669 stays
