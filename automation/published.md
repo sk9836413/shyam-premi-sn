@@ -375,3 +375,4 @@
 - 2026-12-03-kailash-nandi-ki-pratiksha | youtube: https://youtube.com/shorts/Fquk3mzfPYQ (public at 2026-12-03T02:30:00.000Z) | Kailash Parivar (mini, realistic, 42.29 s, clips 2, lip-sync 3/3, 61.2 GPU min), made 02 Dec 13:41 IST | social: fb: https://www.facebook.com/reel/1488816180014678 (scheduled 2026-12-03T02:30:00.000Z) | ig: pending 2026-12-03T02:30:00.000Z
 - 2026-12-02-noon-shrinathji-nathdwara | instagram: https://www.instagram.com/reel/DgcZS4BS0Gy/
 - 2026-12-03-shyamdaily-khatu-shyam-darshan | claim: 2026-12-03 shyamdaily by run 46889781471.1 at 2026-12-02T13:19:07.819Z
+- 2026-12-03-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/epg1B_JqorE (public at 2026-12-03T01:00:00.000Z) | daily darshan Short (shyamdaily), made 02 Dec 18:49 IST | social: fb: https://www.facebook.com/reel/1851640806037523 (scheduled 2026-12-03T04:00:00.000Z) | ig: pending 2026-12-03T01:00:00.000Z

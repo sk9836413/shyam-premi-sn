@@ -156,3 +156,4 @@
 2026-12-03 | morning | 2026-12-03-morning-guruvar-vishnu | Guruvar Vishnu ji | Day status Short "Guruvar Vishnu ji Status" (12-20 s loop, download link), public 06:00 IST
 2026-12-03 | facts | 2026-12-03-facts-ramayan-06-saat-saal-vriksh | Shri Ram / Sugriv | Ramayan Tathya 6/60: Sugriv ka bharosa jeetne ke liye Shri Ram ka ek baan saal ke saat pedon ko bhed gaya (Valmiki Ramayan, Kishkindha Kand, Sarga 12) (variant ramayan, art illustrated, 33 s)
 2026-12-03 | kailash | 2026-12-03-kailash-nandi-ki-pratiksha | Mahadev Nandi Kartikeya | Kailash Parivar mini: barfeele toofaan mein Nandi Mahadev ki pratiksha mein baithe rahe; dhyan se uthkar Mahadev sabse pehle Nandi ke paas aaye
+2026-12-03 | shyamdaily | 2026-12-03-shyamdaily-khatu-shyam-darshan | Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani) | Daily darshan status Short "Baba Shyam WhatsApp Status" (12-20 s loop, real pandal stills, download link), public 06:30 IST2026-12-03T06:30
