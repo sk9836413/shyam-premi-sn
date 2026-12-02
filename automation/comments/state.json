@@ -55,6 +55,20 @@
    "reply": "Baba Shyam ka aashirwad sada aapke saath rahe. Jai Shree Shyam 🙏",
    "source": "template",
    "replyId": "17945967429385667"
+  },
+  "yt:Ugz5bxqAFqEfYiUGqCZ4AaABAg": {
+   "at": "2026-12-02T03:44:03.698Z",
+   "action": "replied",
+   "reply": "Haare ka sahara, Baba Shyam hamara 🙏 Baba Shyam ki kripa aap aur aapke parivar par sada bani rahe.",
+   "source": "template",
+   "replyId": "Ugz5bxqAFqEfYiUGqCZ4AaABAg.Adu4Hbg06_GAdu7NeVThJH"
+  },
+  "ig:18003287469035638": {
+   "at": "2026-12-02T03:44:30.288Z",
+   "action": "replied",
+   "reply": "Aapka aabhaar 🙏",
+   "source": "template",
+   "replyId": "17994719477858873"
   }
  },
  "recent": [
@@ -85,6 +99,14 @@
   {
    "text": "Baba Shyam ka aashirwad sada aapke saath rahe. Jai Shree Shyam 🙏",
    "at": "2026-12-01T13:17:15.979Z"
+  },
+  {
+   "text": "Haare ka sahara, Baba Shyam hamara 🙏 Baba Shyam ki kripa aap aur aapke parivar par sada bani rahe.",
+   "at": "2026-12-02T03:44:03.698Z"
+  },
+  {
+   "text": "Aapka aabhaar 🙏",
+   "at": "2026-12-02T03:44:30.288Z"
   }
  ],
  "flags": [],
@@ -103,7 +125,12 @@
    "yt": 0,
    "fb": 0,
    "ig": 4
+  },
+  "2026-12-02": {
+   "yt": 1,
+   "fb": 0,
+   "ig": 1
   }
  },
- "lastRun": "2026-12-01T13:17:15.980Z"
+ "lastRun": "2026-12-02T03:44:30.289Z"
 }
