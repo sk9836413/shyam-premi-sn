@@ -23,7 +23,9 @@ const PLAYLISTS = ['Khatu Shyam ji ki Kathayein', 'Shiv ji ki Kathayein', 'Hanum
   'Vishnu ji aur Krishna ki Kathayein', 'Maa Durga aur Devi ki Kathayein', 'Shani Dev ki Kathayein', 'Surya Dev ki Kathayein', 'Tyohar aur Vrat Kathayein', 'Mandir Itihas',
   '12 Jyotirlinga', 'Char Dham', 'Shakti Peeth', 'Ashtavinayak', 'Panch Kedar', 'Sapta Puri', 'Pancha Bhoota Sthalam',
   'Krishna Leela Dham', 'Hanuman ji ke Prasiddh Mandir', 'Navagraha Mandir', 'Prasiddh Mandir',
-  'Ramayan Ke Rochak Tathya']; // the Ramayan series (owner, 24 Nov 2026; STORY.md section 11)
+  'Ramayan Ke Rochak Tathya', // the Ramayan series (owner, 24 Nov 2026; STORY.md section 11)
+  // deity / festival playlists for search (1 Dec 2026): the daily Dadi darshan series and the Khatu Phalgun mela
+  'Rani Sati Dadi ji ke Darshan', 'Dhandhan Dadi ji ke Darshan', 'Khatu Shyam Phalgun Mela'];
 
 // ---- Hook, title and cover formulas (STORY.md "Hook, title and cover formulas"; channel data of 6 Nov 2026) ---------
 // Winners name the deity, temple or festival in the first 2 seconds, in the title's first words and on the opening

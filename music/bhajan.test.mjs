@@ -377,3 +377,21 @@ test('festival days: a day song only on its own day; general songs on any day of
   assert.equal(pickBhajan([lib[0]], { deity: 'devi', festival: 'chhath', day: 'sandhya-arghya', date: '2026-11-15', slug: 's' }), null);
   assert.equal(pickBhajan(lib, { deity: 'devi', festival: 'chhath', day: 'nahay-khay', date: '2026-11-13', slug: 's' }).track.id, 'bhajan-nahay');
 });
+
+test('Khatu Phalgun mela 2027: festival songs requested weeks ahead (15 Feb - 1 Mar batches) and planned in the mela weeks; tagged with the festival', () => {
+  const festivals = JSON.parse(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'automation', 'festivals.json'), 'utf8')).festivals;
+  const requests = JSON.parse(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), 'lyrics', 'requests.json'), 'utf8'));
+  const mela = (from) => planWeek({ from, festivals, requests }).songs.filter((s) => s.festival === 'phalgunmela');
+  assert.equal(mela('2027-02-15').length >= 2, true); // batch bhajan-2027w07: the two requests
+  for (const from of ['2027-02-15', '2027-02-22', '2027-03-01', '2027-03-08']) {
+    const songs = mela(from);
+    assert.ok(songs.length >= 1, from);
+    for (const s of songs) assert.equal(s.deity, 'khatu');
+  }
+  const req = mela('2027-02-15').filter((s) => s.request);
+  assert.ok(req.every((s) => s.festival_date === '2027-03-18' && /SHEESH/.test(s.subject) && /ORIGINAL/.test(s.subject)));
+  // a festival song fits only its festival (never under an ordinary Khatu Short)
+  const lib = [{ id: 'bhajan-x', bhajan: { deity: 'khatu', festival: 'phalgunmela', mood: 'thaath' } }];
+  assert.equal(pickBhajan(lib, { deity: 'khatu', date: '2027-06-01', slug: 'a' }), null);
+  assert.equal(pickBhajan(lib, { deity: 'khatu', festival: 'phalgunmela', date: '2027-03-12', slug: 'b' })?.track.id, 'bhajan-x');
+});

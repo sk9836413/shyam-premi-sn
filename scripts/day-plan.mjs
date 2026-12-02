@@ -397,6 +397,12 @@ function longWhyNot(date, inputs) {
   return `no long video on ${date}: the plain long katha is stopped (owner, 16 Nov 2026: 18-22% retention, 38-57 views); the long slot is only the weekly mantra jaap or a festival bhajan jukebox (${j.why})`;
 }
 
+/** A festival's own long video on this date: { festival, long } or null (festivals.json `long`, offset from its date). */
+export function festivalLongFor(date, inputs = {}) {
+  for (const f of inputs.festivalList || []) for (const l of f.long || []) if (addDays(f.date, l.offset || 0) === date) return { festival: f, long: l };
+  return null;
+}
+
 /** The day's long video (outside the Shorts cap) or null: the weekly mantra jaap, else a date-scoped override's long
  *  video (automation/chhath-2026.json), else a festival bhajan jukebox (jukeboxFor), else none (owner, 16 Nov 2026: no
  *  plain katha any more). `what` describes it for the job that makes it. */
@@ -412,6 +418,10 @@ function longUpload(date, inputs, movie, ov) {
       what: ov.long.what || `long video of the date-scoped override (${OVERRIDE_FILE})${movie ? '; today is a mini-movie day, so not the story of the movie part' : ''}` };
     return u;
   }
+  // A festival's own long video (festivals.json `long`: [{ offset, topic, what }]; the Khatu Phalgun mela 2027 guide,
+  // automation/phalgun-mela-2027.md): the long job tells it with `what` (sourced facts only, STORY.md section 5).
+  const fl = festivalLongFor(date, inputs);
+  if (fl) return { slot: 'long', kind: 'long', topic: fl.long.topic, festival: fl.festival.key, what: fl.long.what };
   const j = jukeboxFor(date, inputs);
   if (j.songs) {
     return { slot: 'long', kind: 'jukebox', topic: j.key, jukebox: j.key,

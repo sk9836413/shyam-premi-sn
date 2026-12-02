@@ -1,5 +1,5 @@
 {
- "note": "One-off song requests per weekly batch (music/bhajan-batch.mjs planWeek): each replaces the last planned non-Khatu, non-festival song. Lyrics are always our own (Claude); never a trending song's hook line, melody or title; the QA gate is the same as for every song.",
+ "note": "One-off song requests per weekly batch (music/bhajan-batch.mjs planWeek): each replaces the last planned non-Khatu, non-festival song. Lyrics are always our own (Claude); never a trending song's hook line, melody or title; the QA gate is the same as for every song. A request may carry festival / festival_name / festival_date: it is then a festival song, used only for that festival (Khatu Phalgun mela 2027 songs in the batches of 15 Feb, 22 Feb and 1 Mar 2027, automation/phalgun-mela-2027.md).",
  "bhajan-2026w47": [
   {
    "id": "shakti-parvati-anthem",
@@ -12,6 +12,72 @@
    "deity": "shiv",
    "mood": "thaath",
    "subject": "Mahadev 'attitude' anthem: the swag and power of Bholenath (tandav, damru, Kailash, Neelkanth), bold and proud, a chant-like chorus with महादेव / भोलेनाथ; dhol and a modern devotional beat. ORIGINAL words only, no intoxication references (no bhang/chillum), no trending song's hook or melody."
+  }
+ ],
+ "bhajan-2027w07": [
+  {
+   "id": "phalgun-mela-chalo-khatu",
+   "deity": "khatu",
+   "mood": "thaath",
+   "festival": "phalgunmela",
+   "festival_name": {
+    "en": "Khatu Phalgun Mela",
+    "hi": "खाटू फाल्गुन मेला"
+   },
+   "festival_date": "2027-03-18",
+   "subject": "Khatu Shyam Phalgun mela 2027 (Phalgun Shukla Ekadashi, 18 Mar 2027): the joy of setting out for Khatu Dham for Baba Shyam's Phalgun mela, the nishan (flag) in hand, the walk from Ringas with fellow bhakts, 'chalo Khatu dham'. ORIGINAL words only (never a known Shyam bhajan's hook line, title or melody); name श्याम clearly (the ZWJ spelling of music/lyrics/spelling.json), not right after श्री; Khatu Shyam ji is the SHEESH (sheesh ke daani) only, never a body, flute or arms; devotional, no miracle or money promises."
+  },
+  {
+   "id": "phalgun-mela-haare-ka-sahara",
+   "deity": "khatu",
+   "mood": "bhaavuk",
+   "festival": "phalgunmela",
+   "festival_name": {
+    "en": "Khatu Phalgun Mela",
+    "hi": "खाटू फाल्गुन मेला"
+   },
+   "festival_date": "2027-03-18",
+   "subject": "Khatu Shyam Phalgun mela 2027, a tender song: a bhakt waiting all year for the Phalgun mela darshan of Baba Shyam, Haare ka Sahara, hoping for one glimpse of the sheesh. ORIGINAL words only (never a known Shyam bhajan's hook line, title or melody); name श्याम clearly (the ZWJ spelling of music/lyrics/spelling.json), not right after श्री; Khatu Shyam ji is the SHEESH (sheesh ke daani) only, never a body, flute or arms; devotional, no miracle or money promises."
+  }
+ ],
+ "bhajan-2027w08": [
+  {
+   "id": "phalgun-mela-nishan-yatra",
+   "deity": "khatu",
+   "mood": "thaath",
+   "festival": "phalgunmela",
+   "festival_name": {
+    "en": "Khatu Phalgun Mela",
+    "hi": "खाटू फाल्गुन मेला"
+   },
+   "festival_date": "2027-03-18",
+   "subject": "Khatu Shyam Phalgun mela 2027: the nishan yatra (devotees carrying saffron and blue nishan flags on foot to Khatu Dham), dhol and jaikare 'Jai Shree Shyam', the whole road a bhajan. ORIGINAL words only (never a known Shyam bhajan's hook line, title or melody); name श्याम clearly (the ZWJ spelling of music/lyrics/spelling.json), not right after श्री; Khatu Shyam ji is the SHEESH (sheesh ke daani) only, never a body, flute or arms; devotional, no miracle or money promises."
+  }
+ ],
+ "bhajan-2027w09": [
+  {
+   "id": "phalgun-ekadashi-shyam-darshan",
+   "deity": "khatu",
+   "mood": "thaath",
+   "festival": "phalgunmela",
+   "festival_name": {
+    "en": "Khatu Phalgun Mela",
+    "hi": "खाटू फाल्गुन मेला"
+   },
+   "festival_date": "2027-03-18",
+   "subject": "Phalgun Shukla Ekadashi (Phalgun mela main day, 18 Mar 2027) at Khatu Dham: shringar darshan of Baba Shyam, the mela's colours, 'Lakhdatar', 'Sheesh ke Daani'; manyata (tradition) that the sheesh appeared at Shyam Kund on Phalgun Sudi Ekadashi, said only as manyata. ORIGINAL words only (never a known Shyam bhajan's hook line, title or melody); name श्याम clearly (the ZWJ spelling of music/lyrics/spelling.json), not right after श्री; Khatu Shyam ji is the SHEESH (sheesh ke daani) only, never a body, flute or arms; devotional, no miracle or money promises."
+  },
+  {
+   "id": "phalgun-mela-bhaavuk-vidai",
+   "deity": "khatu",
+   "mood": "bhaavuk",
+   "festival": "phalgunmela",
+   "festival_name": {
+    "en": "Khatu Phalgun Mela",
+    "hi": "खाटू फाल्गुन मेला"
+   },
+   "festival_date": "2027-03-18",
+   "subject": "After the Phalgun mela darshan: a bhakt's gratitude to Baba Shyam and the wish to come again next Phalgun. ORIGINAL words only (never a known Shyam bhajan's hook line, title or melody); name श्याम clearly (the ZWJ spelling of music/lyrics/spelling.json), not right after श्री; Khatu Shyam ji is the SHEESH (sheesh ke daani) only, never a body, flute or arms; devotional, no miracle or money promises."
   }
  ]
 }

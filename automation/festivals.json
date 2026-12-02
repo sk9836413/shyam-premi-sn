@@ -1480,7 +1480,14 @@
         "P: hinducalendar.php?year=2027&mon=march&loc=1261481: Amalaki Ekadashi (Shukla Ekadashi) 18 Mar",
         "Khatu parampara: khatu.org (2026 mela: Phalgun Shukla Chaturthi to Dwadashi, 21-28 Feb 2026, main day Amalaki Ekadashi; the sheesh appeared at Shyam Kund on Phalgun Sudi Ekadashi, so the mela lasts till Dwadashi) + Dainik Jagran (thedailyjagran.com, Khatu Shyam Falgun Mela 2026); the 2027 mela dates are announced by the Shri Shyam Mandir Committee / Sikar administration, recheck in Feb 2027"
       ],
-      "season": true
+      "season": true,
+      "long": [
+        {
+          "offset": -10,
+          "topic": "khatu-phalgun-mela-guide-2027",
+          "what": "KHATU SHYAM PHALGUN MELA 2027 GUIDE (automation/phalgun-mela-2027.md; long video 16:9, 6-9 min, public 12:30 IST, playlist \"Khatu Shyam Phalgun Mela\"): title search-first, e.g. \"Khatu Shyam Phalgun Mela 2027 Kab Hai? Dates, Darshan, Nishan Yatra Guide | खाटू श्याम फाल्गुन मेला 2027\". Chapters: kab hai (Phalgun Shukla Ekadashi Thu 18 Mar 2027 by Drik Panchang; mela days around Phalgun Shukla Chaturthi to Dwadashi, 12-19 Mar 2027 by tradition; the official dates and arrangements are announced by the Shri Shyam Mandir Committee / Sikar district administration: say so and name them), Khatu kaise pahunche (Ringas junction and Jaipur distances: verify), nishan yatra (Ringas to Khatu on foot, the nishan as bhakti), darshan ki line aur dhairya, Shyam Kund (manyata: the sheesh appeared there on Phalgun Sudi Ekadashi, said as manyata), suraksha (pani, bheed, bachche, buzurg; a helpline only from the 2027 official notices), mela ki parampara. EVERY fact from 2 sources (STORY.md); times and rules only from the 2027 official notices, else left out; no invented helpline numbers, timings, VIP passes or miracle claims; no Amazon links. Khatu Shyam ji = SHEESH only; the owner's pandal stills are never called 'Khatu mandir'."
+        }
+      ]
     },
     {
       "date": "2027-03-19",

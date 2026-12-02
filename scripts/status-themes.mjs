@@ -332,7 +332,7 @@ export const THEMES = {
   // Kund on Phalgun Sudi Ekadashi and was offered on Dwadashi; 2026 mela: Phalgun Shukla Chaturthi-Dwadashi, 21-28 Feb).
   // Nishan yatra = devotees walking from Ringas to Khatu with flags. Khatu Shyam ji is the sheesh only.
   phalgunmela: T({
-    playlist: 'Khatu Shyam ji ki Kathayein', deity: 'Khatu Shyam ji', mantra: null, big: true,
+    playlist: 'Khatu Shyam Phalgun Mela', deity: 'Khatu Shyam ji', mantra: null, big: true,
     desc: 'Phalgun Shukla Ekadashi ko Khatu Dham mein Baba Shyam ka Phalgun (Lakkhi) mela bharta hai: lakhon bhakt Ringas se nishan lekar paidal yatra karte hain; manyata hai ki Phalgun Sudi Ekadashi ko Shyam Kund mein Baba ka sheesh prakat hua',
     hashtags: ['#KhatuShyam', '#JaiShreeShyam', '#PhalgunMela', '#KhatuShyamMela', '#HaareKaSahara'],
     tags: ['Khatu Shyam mela status', 'Khatu Shyam Phalgun mela 2027', 'खाटू श्याम मेला', 'खाटू श्याम मेला स्टेटस', 'Phalgun mela Khatu', 'फाल्गुन मेला', 'Lakkhi mela Khatu', 'निशान यात्रा', 'Jai Shree Shyam', 'हारे का सहारा'],
@@ -501,7 +501,7 @@ export const DAILY_THEMES = {
   // nath, in a silver-framed sanctum; white marble with floral wall paintings and mirror mosaic; a multi-storey
   // mint-green and cream Shekhawati facade; a big Shiva statue in the garden. The murals' story scenes are never shown.
   'daily-rani-sati-dadi': DT({
-    key: 'daily-rani-sati-dadi', slug: 'rani-sati-dadi-darshan', playlist: 'Maa Durga aur Devi ki Kathayein',
+    key: 'daily-rani-sati-dadi', slug: 'rani-sati-dadi-darshan', playlist: 'Rani Sati Dadi ji ke Darshan',
     deity: 'Rani Sati Dadi ji (Jhunjhunu, Narayani Devi)', temple: 'rani-sati-dadi', sati: true, face: false,
     canonical: { en: 'Rani Sati Dadi', hi: 'रानी सती दादी' },
     names: [{ en: 'Rani Sati Dadi', hi: 'रानी सती दादी' }, { en: 'Jai Dadi Maa Rani Sati', hi: 'जय दादी माँ रानी सती' },
@@ -553,7 +553,7 @@ export const DAILY_THEMES = {
   // exterior picture is a neutral Shekhawati village temple, not an exact likeness. Search spellings (owner, 30 Nov
   // 2026): Teda Gela / Tida Gela / Teda Gila Dadi, Dhandhanwali Dadi, Dhandhan Dham, Dhandhan Sati Dadi ji, WhatsApp Status.
   'daily-dhandhan-sati-dadi': DT({
-    key: 'daily-dhandhan-sati-dadi', slug: 'tida-gela-dadi-darshan', playlist: 'Maa Durga aur Devi ki Kathayein',
+    key: 'daily-dhandhan-sati-dadi', slug: 'tida-gela-dadi-darshan', playlist: 'Dhandhan Dadi ji ke Darshan',
     deity: 'Tida Gela Dadi ji, Dhandhan Dham (Dhandhanwali Dadi, kul devi)', temple: 'dhandhan-sati-dadi', sati: true,
     canonical: { en: 'Teda Gela Dadi', hi: 'टीडा गेला दादी' },
     names: [{ en: 'Teda Gela Dadi', hi: 'टीडा गेला दादी' }, { en: 'Dhandhanwali Dadi WhatsApp', hi: 'धांधनवाली दादी व्हाट्सएप' },

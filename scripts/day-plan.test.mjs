@@ -7,7 +7,7 @@
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { decide } from './upload-guard.mjs';
-import { AT, CAP, CAP_BEFORE, CAP_FROM, DAWN, DAWN_LONG_KINDS, FACTS_PER_WEEK, LONG_CAP, addDays, bhajanAt, capFor, dawnUploads, factsInWeek, factsState, festTokens, isPlanned, istToday, jukeboxFor, loadInputs, longSubject, minuteOf, planDay } from './day-plan.mjs';
+import { AT, CAP, CAP_BEFORE, CAP_FROM, DAWN, DAWN_LONG_KINDS, FACTS_PER_WEEK, LONG_CAP, addDays, bhajanAt, capFor, dawnUploads, factsInWeek, factsState, festTokens, festivalLongFor, isPlanned, istToday, jukeboxFor, loadInputs, longSubject, minuteOf, planDay } from './day-plan.mjs';
 import { DAILY_CAP, DAILY_CAP_BEFORE, DAILY_CAP_FROM } from './upload-guard.mjs';
 import { placements } from './status-engine.mjs';
 import { factsReview, factsReviewSection, median } from './growth-compare.mjs';
@@ -481,5 +481,24 @@ describe('dawn uploads (bhajan Short 05:45, bhajan / mantra long video 05:30)', 
     assert.equal(decide({ day: '2026-11-15', slot: 'eve', slug: '2026-11-15-eve-chhath-usha', run: '1.1', log }).go, true); // 15 Nov: 2nd Short
     const log15 = `${log}2026-11-15 | status | 2026-11-15-status-chhath | c | x\n2026-11-15 | eve | 2026-11-15-eve-chhath-usha | c | x\n`;
     assert.equal(decide({ day: '2026-11-15', slot: 'evening', slug: '2026-11-15-evening-y', run: '1.1', log: log15 }).cap, true); // 4th on 15 Nov
+  });
+});
+
+describe('Khatu Phalgun mela 2027 (automation/phalgun-mela-2027.md)', () => {
+  const inputs = loadInputs();
+  test('the mela guide long video on Mon 8 Mar 2027 (10 days before Phalgun Shukla Ekadashi, 18 Mar), sourced-facts brief', () => {
+    const fl = festivalLongFor('2027-03-08', inputs);
+    assert.equal(fl.festival.key, 'khatu-phalgun-ekadashi');
+    assert.equal(fl.festival.date, '2027-03-18');
+    const long = planDay('2027-03-08', inputs).uploads.find((u) => u.slot === 'long');
+    assert.equal(long.kind, 'long');
+    assert.equal(long.topic, 'khatu-phalgun-mela-guide-2027');
+    assert.match(long.what, /2 sources/);
+    assert.match(long.what, /SHEESH only/);
+    assert.match(long.what, /Khatu Shyam Phalgun Mela/);
+    assert.ok(isPlanned('2027-03-08', 'long', inputs).planned);
+    // only that day; a Sunday keeps its mantra jaap
+    assert.equal(festivalLongFor('2027-03-07', inputs), null);
+    assert.equal(festivalLongFor('2027-03-09', inputs), null);
   });
 });

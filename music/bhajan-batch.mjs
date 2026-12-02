@@ -234,7 +234,7 @@ export function checkLyrics(doc, plan = null, libraryFirstLines = []) {
 }
 
 // ---------------------------------------------------------------- the week's plan
-const FEST_DEITY = { janmotsav: 'khatu', ekadashi: 'khatu', gyaras: 'khatu', chhath: 'devi', tulsi: 'vishnu', pradosh: 'shiv', devdeepawali: 'shiv', shivratri: 'shiv', sankashti: 'ganesh', ganesh: 'ganesh', hanuman: 'hanuman', janmashtami: 'krishna', gopashtami: 'krishna', govardhan: 'krishna' };
+const FEST_DEITY = { janmotsav: 'khatu', phalgunmela: 'khatu', ekadashi: 'khatu', gyaras: 'khatu', chhath: 'devi', tulsi: 'vishnu', pradosh: 'shiv', devdeepawali: 'shiv', shivratri: 'shiv', sankashti: 'ganesh', ganesh: 'ganesh', hanuman: 'hanuman', janmashtami: 'krishna', gopashtami: 'krishna', govardhan: 'krishna' };
 const BASE = [['khatu', 'thaath'], ['khatu', 'bhaavuk'], ['shiv', 'thaath'], ['hanuman', 'thaath'], ['khatu', 'thaath'], ['krishna', 'bhaavuk'],
   ['ganesh', 'thaath'], ['khatu', 'bhaavuk'], ['shiv', 'bhaavuk'], ['hanuman', 'bhaavuk'], ['khatu', 'thaath'], ['krishna', 'thaath'], ['khatu', 'bhaavuk'], ['shiv', 'thaath']];
 // "krishna mantra channel" brings viewers to the channel (YouTube Studio search terms, 13 Nov 2026): the week's first
@@ -269,7 +269,9 @@ export function planWeek({ from, days = 7, count = 13, festivals = [], libraryFi
   for (const r of requests[`bhajan-${tag}`] || []) {
     const k = songs.map((s, i) => [s, i]).reverse().find(([s]) => !s.festival && s.deity !== 'khatu' && !s.request)?.[1];
     if (k === undefined) break;
-    songs[k] = { deity: r.deity, mood: r.mood, festival: null, subject: r.subject, request: r.id };
+    // a request may be a festival song (the Khatu Phalgun mela 2027 songs, made weeks before the mela for its countdown
+    // status Shorts): tagged with its festival, so it is only ever used for that festival (music/bhajan.mjs pickBhajan)
+    songs[k] = { deity: r.deity, mood: r.mood, festival: r.festival || null, ...(r.festival ? { festival_name: r.festival_name || null, festival_date: r.festival_date || null } : {}), subject: r.subject, request: r.id };
   }
   return {
     batch: `bhajan-${tag}`, from, to, count: songs.length,
