@@ -376,3 +376,4 @@
 - 2026-12-02-noon-shrinathji-nathdwara | instagram: https://www.instagram.com/reel/DgcZS4BS0Gy/
 - 2026-12-03-shyamdaily-khatu-shyam-darshan | claim: 2026-12-03 shyamdaily by run 46889781471.1 at 2026-12-02T13:19:07.819Z
 - 2026-12-03-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/epg1B_JqorE (public at 2026-12-03T01:00:00.000Z) | daily darshan Short (shyamdaily), made 02 Dec 18:49 IST | social: fb: https://www.facebook.com/reel/1851640806037523 (scheduled 2026-12-03T04:00:00.000Z) | ig: pending 2026-12-03T01:00:00.000Z
+- 2026-12-03-ranisati-rani-sati-dadi-darshan | claim: 2026-12-03 ranisati by run 46889781471.1 at 2026-12-02T13:20:49.525Z
