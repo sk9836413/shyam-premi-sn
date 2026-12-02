@@ -361,3 +361,5 @@
 - 2026-12-02-noon-shrinathji-nathdwara | claim: 2026-12-02 noon by run 46811925116.1 at 2026-12-02T04:48:38.269Z
 - 2026-12-02-noon-shrinathji-nathdwara | youtube: https://youtube.com/shorts/fBG1iNIVx-k (public at 2026-12-02T09:30:00.000Z) | social: fb: https://www.facebook.com/388779648425633/videos/3616293338527621 (scheduled 2026-12-02T09:30:00.000Z) | ig: pending 2026-12-02T09:30:00.000Z | dialogue stills, lip-synced 0/20, 97 s
 - 2026-12-02-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DgbwSJ8PUWX/
+- 2026-12-02-facts-ramayan-05-kevat-shart | withheld: no picture in any scene (Workers AI out of neurons 4006 + Kaggle FLUX QUEUED_TOO_LONG on 1 Dec, every scene the plain stand-in); YouTube GiOegRlEeBc kept private, publishAt removed, title prefixed [withheld]; Facebook scheduled post 388779648425633_1626135272862770 moved to 31 Dec 2026 and marked [WITHHELD] (owner: delete it); remade 2 Dec with the picture gate
+- 2026-12-02-facts-ramayan-05-kevat-shart | instagram: skipped (withheld: no pictures; the remake is queued instead)

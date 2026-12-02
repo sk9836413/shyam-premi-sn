@@ -69,8 +69,13 @@ const esc = (s) => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 /** Pure decision from the two files' text (unit-tested). */
 export function decide({ log = '', pub = '', day, slot, slug, run, now = Date.now(), ttl = CLAIM_TTL_MS, cap = dailyCap(day), longCap = LONG_CAP, ownerCap = OWNER_CAP, darshanCap = DARSHAN_CAP }) {
-  if (new RegExp(`^${esc(day)} \\| ${esc(slot)} \\|`, 'm').test(log)) return { go: false, reason: `log.md already has ${day} | ${slot}` };
-  if (new RegExp(`^- ${esc(slug)} \\| youtube: https?://`, 'm').test(pub)) return { go: false, reason: `published.md already has ${slug} on YouTube` };
+  // A REMAKE (2 Dec 2026: Ramayan Tathya 5 was uploaded with no pictures and taken back before it went public): an upload
+  // marked "- <slug> | withheld: ..." frees its slot and its slug, so the same Short can be made again (same slug and
+  // slot; the old video stays private and renamed). Any other upload still blocks them.
+  const held = withheld(pub);
+  const inLog = [...log.matchAll(new RegExp(`^${esc(day)} \\| ${esc(slot)} \\|(?: (\\S+))?`, 'gm'))].map((m) => m[1] || '');
+  if (inLog.some((s) => !held.has(s))) return { go: false, reason: `log.md already has ${day} | ${slot}` };
+  if (!held.has(slug) && new RegExp(`^- ${esc(slug)} \\| youtube: https?://`, 'm').test(pub)) return { go: false, reason: `published.md already has ${slug} on YouTube` };
   const claims = new Map(); // "<run>|<day> <slot>|<slug>" -> at
   for (const line of pub.split(/\r?\n/)) {
     const c = line.match(/^- (\S+) \| claim: (\S+) (\S+) by run (\S+) at (\S+)/);
@@ -112,7 +117,17 @@ export function dayUploads({ log = '', pub = '', day }) {
 
 /** Slugs marked "- <slug> | withheld: ..." in published.md: uploaded but taken back before going public (kept private;
  *  15 Nov 2026, a Short that should have failed the pronunciation gate). They never count against the cap. */
-export const withheld = (pub = '') => new Set([...String(pub).matchAll(/^- (\S+) \| withheld:/gm)].map((m) => m[1]));
+export const withheld = (pub = '') => {
+  // in file order: a YouTube line AFTER the withheld line is the remake, which counts again
+  const held = new Set();
+  for (const line of String(pub).split(/\r?\n/)) {
+    const w = line.match(/^- (\S+) \| withheld:/);
+    if (w) { held.add(w[1]); continue; }
+    const y = line.match(/^- (\S+) \| youtube: https?:\/\//);
+    if (y) held.delete(y[1]);
+  }
+  return held;
+};
 
 /** The Shorts cap of a date: dailyCap(day), +1 on the owner's one-day exception (repo variable EXTRA_UPLOAD_DAY=YYYY-MM-DD,
  *  e.g. a big festival). The long video has its own cap (LONG_CAP) and is never affected. */

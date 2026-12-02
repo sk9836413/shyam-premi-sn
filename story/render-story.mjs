@@ -316,6 +316,23 @@ if (process.argv.includes('--prepare')) {
   process.exit(0);
 }
 
+// PICTURE GATE (owner, 2 Dec 2026: "ramayan wala image h hi nahi"): Ramayan Tathya 5 "Kevat ki shart" was rendered on
+// 1 Dec with NO picture in any scene (Workers AI out of neurons, 4006, and the Kaggle FLUX session QUEUED_TOO_LONG, so
+// every scene fell back to the plain background) and was scheduled. A Short whose own pictures are mostly the plain
+// stand-in, or whose first picture is, is not rendered (exit 3): the job fails, nothing is uploaded, and a later run
+// retries with fresh neurons or a free GPU. Scenes with a clip, a real photo or the end card need no picture.
+// plainGate() is unit-tested (story/picture-gate.mjs); SPS_PLAIN_OK=1 skips the gate for a local test render.
+if (process.env.SPS_PLAIN_OK !== '1') {
+  const { plainGate } = await import('./picture-gate.mjs');
+  const need = spec.scenes.map((s, i) => i).filter((i) => !spec.scenes[i].endcard && !photoFor(i) && !videoFor(spec.scenes[i]));
+  for (const i of need) await image(spec.scenes[i], i);
+  const gate = plainGate(need, (i) => fellBack.get(i)?.source === 'plain');
+  if (!gate.ok) {
+    console.error(`::error::picture gate: ${gate.why}; not rendered (nothing is uploaded; a later run retries)`);
+    process.exit(3);
+  }
+}
+
 const overlays = STATUS ? (await import('./status-overlays.mjs')).makeOverlays(spec, work) : [];
 // Send card (loop status Shorts, scripts/status-engine.mjs spec.send; research 20 Nov 2026): over the LAST scene, its own
 // overlay fades out and the forwardable greeting fades in for the final spec.send.seconds (default 3 s, the last 0.5 s

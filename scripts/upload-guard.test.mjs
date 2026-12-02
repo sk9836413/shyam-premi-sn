@@ -1,7 +1,7 @@
 // scripts/upload-guard.mjs decisions (no git, no network). Run: node --test scripts/upload-guard.test.mjs
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
-import { DAILY_CAP, DAILY_CAP_BEFORE, DAILY_CAP_FROM, LONG_CAP, OWNER_CAP, UPLOAD_CALLS_PER_DAY, claimLine, dailyCap, decide, extraUploads, kindOf, shortsCap } from './upload-guard.mjs';
+import { DAILY_CAP, DAILY_CAP_BEFORE, DAILY_CAP_FROM, LONG_CAP, OWNER_CAP, UPLOAD_CALLS_PER_DAY, claimLine, dailyCap, dayUploads, decide, extraUploads, kindOf, shortsCap, withheld } from './upload-guard.mjs';
 
 const NOW = Date.parse('2026-11-07T13:17:05Z');
 const base = { day: '2026-11-08', slot: 'status', slug: '2026-11-08-status-diwali', run: '42376221296.1', now: NOW };
@@ -275,5 +275,27 @@ describe('daily darshan slots (own cap 1 each, outside the Shorts cap)', async (
     const most = shortsCap(day, day, `${day}:3`) + LONG_CAP + OWNER_CAP + DARSHAN_SLOTS.length * DARSHAN_CAP;
     assert.equal(most, 17);
     assert.ok(most * 2 < UPLOAD_CALLS_PER_DAY);
+  });
+});
+
+describe('remake of a withheld upload (2 Dec 2026: Ramayan Tathya 5 had no pictures and was taken back)', () => {
+  const d = '2026-12-02';
+  const slug = `${d}-facts-ramayan-05-kevat-shart`;
+  const log = `${d} | facts | ${slug} | Shri Ram / Kevat | Ramayan Tathya 5/60\n`;
+  const pub = `- ${slug} | claim: ${d} facts by run 1.1 at 2026-12-01T13:53:59.051Z\n- ${slug} | youtube: https://youtube.com/shorts/old (public at 2026-12-02T11:30:00.000Z)\n`;
+  const now = Date.parse('2026-12-02T05:30:00Z');
+  test('before it is withheld: the slot and the slug are taken', () => {
+    assert.equal(decide({ log, pub, day: d, slot: 'facts', slug, run: '2', now }).go, false);
+  });
+  test('withheld: the same slug may be made again in its own slot; another slug of that slot may not', () => {
+    const p2 = `${pub}- ${slug} | withheld: no pictures in any scene (plain stand-in), kept private\n`;
+    assert.deepEqual(withheld(p2), new Set([slug]));
+    assert.equal(decide({ log, pub: p2, day: d, slot: 'facts', slug, run: '2', now }).go, true);
+    assert.equal(decide({ log: `${log}${d} | facts | ${d}-facts-other | x\n`, pub: p2, day: d, slot: 'facts', slug, run: '2', now }).go, false);
+    // the remake is uploaded: it counts again (a YouTube line after the withheld one)
+    const p3 = `${p2}- ${slug} | youtube: https://youtube.com/shorts/new (public at 2026-12-02T11:30:00.000Z)\n`;
+    assert.equal(withheld(p3).has(slug), false);
+    assert.equal(dayUploads({ log, pub: p3, day: d }).get(slug), 'facts');
+    assert.equal(decide({ log, pub: p3, day: d, slot: 'facts', slug, run: '3', now }).go, false);
   });
 });
