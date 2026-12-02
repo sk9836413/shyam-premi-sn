@@ -370,3 +370,4 @@
 - 2026-12-03-morning-guruvar-vishnu | claim: 2026-12-03 morning by run 46815493787.1 at 2026-12-02T07:08:06.708Z
 - 2026-12-03-morning-guruvar-vishnu | youtube: https://youtube.com/shorts/tOB1pnuHrFY (public at 2026-12-03T00:30:00.000Z) | status variant, made 02 Dec 12:38 IST | social: fb: https://www.facebook.com/reel/1632416108004257 (scheduled 2026-12-03T00:30:00.000Z) | ig: pending 2026-12-03T00:30:00.000Z
 - 2026-12-03-facts-ramayan-06-saat-saal-vriksh | claim: 2026-12-03 facts by run 46815493787.1 at 2026-12-02T07:16:09.069Z
+- 2026-12-03-facts-ramayan-06-saat-saal-vriksh | youtube: https://youtube.com/shorts/yu030GQLvZE (public at 2026-12-03T11:30:00.000Z) | facts ramayan/illustrated, 33 s, made 02 Dec 12:46 IST | social: fb: https://www.facebook.com/reel/1484469736985257 (scheduled 2026-12-03T11:30:00.000Z) | ig: pending 2026-12-03T11:30:00.000Z

@@ -1,0 +1,95 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "illustrated",
+  "release": "2026-12-03",
+  "publish_at": "17:00",
+  "topic": "ramayan-06-saat-saal-vriksh",
+  "slug": "2026-12-03-facts-ramayan-06-saat-saal-vriksh",
+  "title": "Ek baan, saat ped",
+  "kicker": "Ramayan Tathya 6/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Ram",
+  "style": "warm hand-drawn illustration, clean outlines, soft sunset light, expressive faces, traditional Indian devotional art, no text, no letters, no writing",
+  "hook": "Shri Ram ka ek baan, saat ped!",
+  "cover": "एक बाण, सात पेड़",
+  "cover_lines": [
+    "एक बाण ने",
+    "सात पेड़",
+    "भेद दिए!"
+  ],
+  "source": "Valmiki Ramayan, Kishkindha Kand, Sarga 12",
+  "deity": "Shri Ram / Sugriv",
+  "summary": "Ramayan Tathya 6/60: Sugriv ka bharosa jeetne ke liye Shri Ram ka ek baan saal ke saat pedon ko bhed gaya (Valmiki Ramayan, Kishkindha Kand, Sarga 12)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of dark blue-complexioned Shri Ram in yellow pitambar and golden mukut drawing a great bow, calm focused eyes, forest of tall trees behind, soft sunset light, respectful framing, no text",
+      "tts": "क्या आप जानते हैं? श्री राम के एक बाण ने सात पेड़ भेद दिए थे!",
+      "sub": "Kya aap jaante hain? Shri Ram ke ek baan ne saat ped bhed diye the!",
+      "motion": "in",
+      "animate": "the leaves sway gently and the sunset light flickers on his face"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Sugriv, a traditional vanara king with a clean-shaven vanara face, no beard, standing with a doubtful, hopeful look beside dark blue-complexioned Shri Ram holding a bow in a Kishkindha forest, soft sunset light, no text",
+      "tts": "सुग्रीव को श्री राम के बल पर भरोसा दिलाना था। श्री राम ने एक ही बाण चलाया।",
+      "sub": "Sugriv ko Shri Ram ke bal par bharosa dilana tha. Shri Ram ne ek hi baan chalaya.",
+      "motion": "in"
+    },
+    {
+      "beat": "fact",
+      "prompt": "a golden-tipped arrow flying in a glowing line through a row of seven tall sal trees in a forest, dark blue-complexioned Shri Ram with bow in the foreground, light and drifting leaves, no gore, no text",
+      "tts": "वाल्मीकि रामायण के अनुसार, वह बाण साल के सात विशाल पेड़ों को भेद गया।",
+      "sub": "Valmiki Ramayan ke anusaar, woh baan saal ke saat vishaal pedon ko bhed gaya,",
+      "motion": "out",
+      "animate": "the golden arrow streaks through the trees as leaves swirl in its light"
+    },
+    {
+      "beat": "fact",
+      "prompt": "a golden arrow piercing a rocky mountain slope and sinking into the earth in a burst of golden light and dust, Sugriv watching in awe with folded hands, soft sunset light, no text",
+      "tts": "फिर पर्वत को चीरता हुआ धरती में समा गया।",
+      "sub": "phir parvat ko cheerta hua dharti mein sama gaya.",
+      "motion": "in"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Kishkindha Kand, Sarga 12",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand beside a forest stream, a small brass diya glowing, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के किष्किंधाकांड में है।",
+      "sub": "Valmiki Ramayan, Kishkindha Kand, Sarga 12",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "Sugriv bowing with folded hands before dark blue-complexioned Shri Ram in yellow pitambar and golden mukut, Hanuman ji with a clean-shaven vanara face, no beard, standing nearby, warm sunset glow, serene mood, no text",
+      "tts": "मित्र का विश्वास शब्दों से नहीं, कर्म से जीता जाता है।",
+      "sub": "Mitra ka vishwas shabdon se nahi, karm se jeeta jaata hai.",
+      "motion": "in",
+      "animate": "soft golden light shimmers and petals drift slowly"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री राम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Shree Ram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "To convince Sugriv of his strength, Rama shot a single arrow; per the Valmiki Ramayan it pierced seven sala trees, then split through the mountain and entered the earth.",
+      "source": "Valmiki Ramayan, Kishkindha Kand, Sarga 12",
+      "sources": [
+        "https://heritage.iitk.ac.in/VRAM/4.12.3",
+        "https://www.valmikiramayan.net/utf8/kish/sarga12/kishkindharoman12.htm"
+      ]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 6/60: Ek baan, saat ped | रामायण तथ्य 6: एक बाण, सात पेड़ #Shorts",
+  "youtube_description": "Ramayan Tathya 6/60: Sugriv ka bharosa jeetne ke liye Shri Ram ka ek baan saal ke saat pedon ko bhed gaya.\nवाल्मीकि रामायण के अनुसार श्री राम का एक बाण सात साल वृक्षों को भेद गया।\nSource: Valmiki Ramayan, Kishkindha Kand, Sarga 12\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Shree Ram 🙏\n#ramayan #facts #shriram #sugriv",
+  "youtube_tags": "Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, वाल्मीकि रामायण, Sugriv, सुग्रीव, Ramayan Tathya, Shri Ram, श्री राम",
+  "instagram_caption": "Shri Ram ke ek baan ne saat ped bhed diye the! Sugriv ka bharosa jeetne ke liye (Valmiki Ramayan, Kishkindha Kand). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiShreeRam #ShriRam #RamayanFacts",
+  "facebook_caption": "जय श्री राम 🙏 क्या आपने सुग्रीव और श्री राम का यह प्रसंग सुना था?\nएक ही बाण ने साल के सात पेड़ों को भेद दिया।\nValmiki Ramayan, Kishkindha Kand ka prasang.\n#ShreeRam #JaiShreeRam #Bhakti"
+}
