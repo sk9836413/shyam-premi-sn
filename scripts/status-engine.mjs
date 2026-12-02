@@ -8,6 +8,8 @@
 //                hour 08-10 h, competitor decode automation/competitor-decode-2026-11.md, A/B in automation/growth.md),
 //                each variant with its own 3 pictures; Janmotsav also 2 days before (festivals.json `variants`)
 //   small tithis (monthly Pradosh, Masik Shivratri, Sankashti, plain Amavasya / Purnima vrat): only the 00:30 variant
+//   LEAD TIME (owner, 1 Dec 2026): + a `statusday` 07:30 Short 2 days before (big: 3 and 2) for the early searches
+//                ("<Festival> Kab Hai Status" / "Happy <Festival> Advance Status"; LEAD_DAYS, leadVariants)
 //   SEASONS (festivals.json `season: true`: Khatu Phalgun mela, Mahashivratri, Holi; later Khatu Janmotsav, Diwali,
 //                Hanuman Janmotsav): COUNTDOWN status Shorts from 8-14 days before (a `status` variant with a negative
 //                offset; day-plan.mjs lets it replace that day's weekday day status)
@@ -110,20 +112,62 @@ export function loadFestivals(root = '.') {
   return (j.festivals || []).slice().sort((a, b) => a.date.localeCompare(b.date));
 }
 
-export const variantsOf = (f) => f.variants || DEFAULT_VARIANTS[f.tier] || [];
+// LEAD-TIME status Shorts (owner, 1 Dec 2026: festival and Ekadashi status 2-3 days early, "log status video khojenge";
+// Gopashtami 2026 got 95% of its views from SEARCH, and search starts days before the festival): every festival and
+// Ekadashi with the default variants (tier status: 2 days before; big: 3 and 2 days before) and every big festival with
+// its own variants (only where it has no variant on that day yet) also gets a `statusday` variant at LEAD_AT on those
+// days, titled for the early searches: "Advance Happy <Festival> Status <year> ✨" on a celebration, "<Festival> Kab Hai
+// Status <year> 🙏" on a vrat / solemn tithi (the description opens with the date), hook "परसों है <festival>" /
+// "<festival> की तैयारी". Small tithis (their own single variant) get none; festivals.json `lead: [..] | false` overrides.
+// They count against the daily Shorts cap like every status Short (scripts/day-plan.mjs; the upload guard); a lead never
+// takes another festival's own slot of that day and never replaces the day's weekday day status.
+export const LEAD_DAYS = { status: [2], big: [3, 2] };
+export const LEAD_AT = STATUSDAY_AT;
+export const LEAD_FROM = '2026-12-02'; // the first public day of a lead variant (past plans stay as they were)
+export function leadVariants(f, own = f.variants || DEFAULT_VARIANTS[f.tier] || []) {
+  if (f.lead === false) return [];
+  const days = Array.isArray(f.lead) ? f.lead : f.variants && f.tier !== 'big' ? [] : LEAD_DAYS[f.tier] || [];
+  return days.filter((d) => d > 0 && !own.some((v) => v.offset === -d) && addDays(f.date, -d) >= LEAD_FROM).sort((a, b) => b - a)
+    .map((d) => ({ slot: 'statusday', offset: -d, at: LEAD_AT, lead: true }));
+}
+export const variantsOf = (f) => { const own = f.variants || DEFAULT_VARIANTS[f.tier] || []; return [...own, ...leadVariants(f, own)]; };
 
 /** A countdown variant: a `status` / `statusday` variant before the festival day (a season's 8-14-day lead status). */
-export const isCountdown = (v) => v.slot !== 'eve' && v.offset < 0;
+export const isCountdown = (v) => v.slot !== 'eve' && v.offset < 0 && !v.lead;
+
+/** The searched name of a lead variant: "Advance Happy <Festival>" (celebration) or "<Festival> Kab Hai" (vrat), when
+ *  the title still fits the validator (Roman part <= 48, whole title <= 90); else the plain name. */
+export function leadName(name, { festive, year, alt = false }) {
+  const fits = (n) => statusTitle(n, year, { festive }).length <= 90 && `${n.en} Status ${year} ✨`.length <= 48;
+  const greet = /\b(happy|advance|shubh)\b/i.test(name.en);
+  // The festival's name stays in the first 3 words (validate.mjs: the searched name first), so "Happy <Festival> Advance"
+  // rather than "Advance Happy <Festival>". alt: the second lead of a festival with a single name (another searched
+  // form, so no two titles are the same).
+  const want = festive && !greet
+    ? (alt ? [{ en: `${name.en} Advance`, hi: `${name.hi} की शुभकामनाएं` }, { en: `${name.en} Advance`, hi: name.hi }] : [{ en: `Happy ${name.en} Advance`, hi: name.hi }, { en: `${name.en} Advance`, hi: name.hi }])
+    : (alt ? [{ en: `${name.en} Kab Hai ${year}`, hi: `${name.hi} कब है` }] : [{ en: `${name.en} Kab Hai`, hi: `${name.hi} कब है` }]);
+  return want.find(fits) || name;
+}
 
 /** Every status upload the calendar asks for: [{ date (public day), slot, at, k, festival, name, picks, tier, countdown }].
  *  A variant's own `name` ({ en, hi }) replaces names[k] (countdown variants: another searched form of the name). */
 export function placements(festivals) {
   const out = [];
   for (const f of festivals) {
+    let leads = 0;
     variantsOf(f).forEach((v, k) => {
       const names = f.names || [{ en: f.label, hi: f.label }];
-      out.push({ date: addDays(f.date, v.offset), slot: v.slot, at: v.at, offset: v.offset, k, festival: f, name: v.name || names[k % names.length], picks: v.picks, hook: v.hook, tier: f.tier,
-        ...(isCountdown(v) ? { countdown: true } : {}) });
+      const base = v.name || names[k % names.length];
+      const p = { date: addDays(f.date, v.offset), slot: v.slot, at: v.at, offset: v.offset, k, festival: f, name: base, picks: v.picks, hook: v.hook, tier: f.tier,
+        ...(isCountdown(v) ? { countdown: true } : {}) };
+      // a lead variant: the plain name in the hook, the early-search name in the title
+      // (an earlier lead of a big festival takes its second name, else another searched form: never two equal titles)
+      if (v.lead) {
+        const later = variantsOf(f).filter((x) => x.lead).length - 1 - leads++; // 0 = the last lead (2 days before)
+        const pick = later > 0 && names.length > 1 ? names[1] : names[0];
+        Object.assign(p, { lead: true, hook_name: names[0], name: v.name || leadName(pick, { festive: festiveOf({ ...p, name: pick }), year: f.date.slice(0, 4), alt: later > 0 && names.length < 2 }) });
+      }
+      out.push(p);
     });
   }
   return out.sort((a, b) => `${a.date}T${a.at}`.localeCompare(`${b.date}T${b.at}`));
@@ -133,7 +177,12 @@ export function placements(festivals) {
  *  `hook` {hi, say?, roman} (Gopashtami 2026: "गोपाष्टमी की शुभकामनाएं 🐄" instead of "आज है गोपाष्टमी 🙏"). */
 export function hookFor(p) {
   if (p.hook?.hi && p.hook?.roman) return { hi: p.hook.hi, say: p.hook.say || `${noEmoji(p.hook.hi)}!`, roman: p.hook.roman };
-  const { hi, en } = p.name;
+  const { hi, en } = p.hook_name || p.name;
+  // a lead variant (2-3 days before): "परसों है <festival>" two days before, "<festival> की तैयारी" earlier
+  if (p.lead) {
+    if (p.offset === -2) return { hi: `परसों है ${hi} 🙏`, say: `परसों है ${hi}!`, roman: `Parson hai ${en} 🙏` };
+    return { hi: `${hi} की तैयारी 🙏`, say: `${hi} की तैयारी!`, roman: `${en} ki taiyari 🙏` };
+  }
   if (p.slot === 'eve') {
     const [h, r] = p.offset <= -2 ? ['परसों है', 'Parson hai'] : ['कल है', 'Kal hai'];
     return { hi: `${h} ${hi} 🙏`, say: `${h} ${hi}!`, roman: `${r} ${en} 🙏` };

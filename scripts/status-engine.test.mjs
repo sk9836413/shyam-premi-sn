@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { addDays, loadInputs, planDay } from './day-plan.mjs';
-import { COUNTDOWN_DAYS, FACE_FIRST, IG_TAGS_MAX, SEND_PILL, SHARE_LINE, STATUSDAY_AT, STATUS_HOLD, TRIAL_AT, buildFamily, buildVariant, dayStatus, dayStatusDue, due, happyOf, hookFor, loadFestivals, placements, slugOf, statusTitle, titleOf, trialVariant, wishFor } from './status-engine.mjs';
+import { COUNTDOWN_DAYS, FACE_FIRST, IG_TAGS_MAX, LEAD_DAYS, LEAD_FROM, SEND_PILL, SHARE_LINE, STATUSDAY_AT, STATUS_HOLD, TRIAL_AT, buildFamily, buildVariant, dayStatus, dayStatusDue, due, happyOf, hookFor, leadVariants, loadFestivals, placements, slugOf, statusTitle, titleOf, trialVariant, wishFor } from './status-engine.mjs';
 import { withShareLine } from './youtube.mjs';
 import { capHashtags, checkFbCaption, fbVideoCaption } from './fb.mjs';
 import { igReelParams } from './meta.mjs';
@@ -46,8 +46,9 @@ describe('calendar', () => {
     const mela = placements(festivals.filter((f) => f.theme === 'phalgunmela'));
     // 25 Feb and 9 Mar: countdowns added 20 Nov 2026 (competitor decode: the biggest Phalgun status, 22 L, came ~3 weeks early)
     assert.deepEqual(mela.map((p) => `${p.date} ${p.slot}`), ['2027-02-25 status', '2027-03-01 status', '2027-03-09 status', '2027-03-12 status', '2027-03-14 status',
-      '2027-03-16 eve', '2027-03-17 eve', '2027-03-18 status', '2027-03-18 statusday', '2027-03-19 status']);
-    assert.equal(mela.find((p) => p.slot === 'statusday').at, '07:30');
+      '2027-03-15 statusday', '2027-03-16 eve', '2027-03-17 eve', '2027-03-18 status', '2027-03-18 statusday', '2027-03-19 status']);
+    assert.equal(mela.find((p) => p.slot === 'statusday' && !p.lead).at, '07:30');
+    assert.ok(mela.find((p) => p.date === '2027-03-15').lead); // 3 days before the Ekadashi (owner, 1 Dec 2026: status 2-3 days early)
     for (const p of mela) assert.ok(planDay(p.date, inputs).uploads.some((u) => u.slot === p.slot && u.festival === p.festival.key && u.k === p.k), `${p.date} ${p.slot}`);
     for (const f of festivals.filter((x) => x.theme === 'phalgunmela')) assert.ok(f.sources.some((x) => /khatu\.org/.test(x)), f.key);
   });
@@ -247,8 +248,11 @@ describe('specs pass scripts/validate.mjs', () => {
   test('big festivals: each variant opens on a different picture', () => {
     for (const key of ['dev-deepawali', 'makar-sankranti', 'basant-panchami', 'mahashivratri', 'holi']) {
       const f = festivals.find((x) => x.key === key);
-      const firsts = placements([f]).map((p) => buildVariant(buildFamily(f, '.'), p).scenes[0].prompt);
-      assert.equal(new Set(firsts).size, firsts.length, key);
+      // the variants of the festival's own days (eve / day) all differ; the lead-time ones (2-3 days earlier) among themselves
+      for (const lead of [false, true]) {
+        const firsts = placements([f]).filter((p) => Boolean(p.lead) === lead).map((p) => buildVariant(buildFamily(f, '.'), p).scenes[0].prompt);
+        assert.equal(new Set(firsts).size, firsts.length, `${key}${lead ? ' (lead)' : ''}`);
+      }
     }
   });
   test('Khatu Shyam ji is the sheesh only in every variant prompt', () => {
@@ -322,5 +326,68 @@ describe('first frame, send card, length, captions (research 20 Nov 2026)', () =
     assert.equal(params.media_type, 'REELS');
     assert.equal(igReelParams('x').trial_params, undefined);
     assert.throws(() => igReelParams('x', { trial: 'ALWAYS' }));
+  });
+});
+
+describe('lead time (owner, 1 Dec 2026: festival and Ekadashi status 2-3 days early, for the early searches)', () => {
+  const festivals = loadFestivals('.');
+  const inputs = loadInputs();
+  const ahead = festivals.filter((f) => f.date >= '2026-12-06' && f.tier !== 'info');
+  test('every festival / Ekadashi with the default variants gets a statusday lead 2 days before; big ones also 3; small tithis none', () => {
+    assert.deepEqual(LEAD_DAYS, { status: [2], big: [3, 2] });
+    for (const f of ahead) {
+      const leads = placements([f]).filter((p) => p.lead);
+      const own = f.variants || [];
+      if (f.lead === false || (f.variants && f.tier !== 'big')) { assert.equal(leads.length, 0, f.key); continue; }
+      const want = LEAD_DAYS[f.tier].filter((d) => !own.some((v) => v.offset === -d));
+      assert.deepEqual(leads.map((p) => -p.offset), want, f.key);
+      for (const p of leads) { assert.equal(p.slot, 'statusday'); assert.equal(p.at, STATUSDAY_AT); assert.ok(!p.countdown); }
+    }
+    // Ekadashis: all of them (Utpanna 4 Dec 2026 had its lead on 2 Dec)
+    for (const f of festivals.filter((x) => x.theme === 'ekadashi' && x.date >= '2026-12-04')) assert.ok(placements([f]).some((p) => p.lead && p.offset === -2), f.key);
+    // a small tithi with its own single variant: none
+    assert.equal(leadVariants(festivals.find((f) => f.key === 'masik-shivratri-dec')).length, 0);
+    // never before LEAD_FROM (past plans keep their uploads)
+    assert.ok(!placements(festivals).some((p) => p.lead && p.date < LEAD_FROM));
+  });
+  test('titles for the early searches, the festival name first; hooks "परसों है" / "की तैयारी"; no title twice', () => {
+    const leads = placements(festivals).filter((p) => p.lead);
+    assert.ok(leads.length > 20);
+    const ek = leads.find((p) => p.festival.key === 'saphala-ekadashi');
+    assert.equal(titleOf(ek), 'Saphala Ekadashi Kab Hai Status 2027 🙏 | सफला एकादशी कब है स्टेटस वीडियो #Shorts');
+    assert.deepEqual(hookFor(ek), { hi: 'परसों है सफला एकादशी 🙏', say: 'परसों है सफला एकादशी!', roman: 'Parson hai Saphala Ekadashi 🙏' });
+    const gita = leads.find((p) => p.festival.key === 'gita-jayanti');
+    assert.match(titleOf(gita), /^Happy Gita Jayanti Advance Status 2026 ✨ \| गीता जयंती स्टेटस वीडियो #Shorts$/);
+    const ms = leads.filter((p) => p.festival.key === 'makar-sankranti');
+    assert.deepEqual(ms.map((p) => p.offset), [-3, -2]);
+    assert.match(hookFor(ms[0]).hi, /की तैयारी/);
+    const all = placements(festivals).map((p) => titleOf(p));
+    for (const p of leads) assert.equal(all.filter((t) => t === titleOf(p)).length, 1, titleOf(p));
+  });
+  test('lead specs pass scripts/validate.mjs', () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'lead-'));
+    try {
+      for (const p of placements(festivals).filter((x) => x.lead)) {
+        const spec = buildVariant(buildFamily(p.festival, '.'), p);
+        const f = path.join(dir, `${spec.slug}.json`);
+        fs.writeFileSync(f, JSON.stringify(spec));
+        const r = spawnSync(process.execPath, ['scripts/validate.mjs', '--soft-topics', f], { encoding: 'utf8' });
+        assert.equal(r.status, 0, `${spec.slug}: ${r.stdout}${r.stderr}`);
+        assert.match(spec.slug, /^\d{4}-\d{2}-\d{2}-statusday-/);
+      }
+    } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+  });
+  test('the day plan: a lead is an extra early Short within the cap; the day keeps its own day status; never takes a festival\'s own slot', () => {
+    for (const p of placements(festivals).filter((x) => x.lead && x.date >= '2026-12-06')) {
+      const day = planDay(p.date, inputs);
+      const own = festivals.find((f) => f.date === p.date && f.tier !== 'info');
+      const planned = day.uploads.some((u) => u.slot === 'statusday' && u.festival === p.festival.key && u.k === p.k);
+      // a big festival of that day keeps its own statusday; else the lead is planned
+      const ownStatusday = placements(festivals).some((x) => x.date === p.date && x.slot === 'statusday' && !x.lead);
+      if (ownStatusday) assert.ok(!planned, `${p.date}: the festival's own statusday wins`);
+      else if (!planned) assert.ok(day.dropped?.length || placements(festivals).some((x) => x.lead && x.date === p.date && x !== p), `${p.date} ${p.festival.key}: planned`);
+      if (!own && !placements(festivals).some((x) => x.date === p.date && x.countdown)) assert.ok(day.uploads.some((u) => u.kind === 'daystatus'), `${p.date}: still the day status`);
+      assert.ok(day.uploads.filter((u) => u.slot !== 'long').length <= 8, `${p.date}: within the cap`);
+    }
   });
 });

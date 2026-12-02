@@ -354,7 +354,9 @@ describe('festival dates (automation/festivals.json)', () => {
     }
     assert.ok(has('2027-01-15', 'statusday', 'makar-sankranti'));
     assert.ok(has('2026-11-24', 'statusday', 'dev-deepawali'));
-    assert.ok(!on('2027-01-31').some((u) => u.kind === 'status'));
+    // 31 Jan 2027: no festival of its own; only the lead-time Short of Shattila Ekadashi (2 Feb), beside the day status
+    assert.deepEqual(on('2027-01-31').filter((u) => u.kind === 'status').map((u) => `${u.slot} ${u.festival} ${Boolean(u.lead)}`), ['statusday shattila-ekadashi true']);
+    assert.ok(on('2027-01-31').some((u) => u.kind === 'daystatus'));
   });
   test('Ekadashi mornings are the Gyaras Khatu Shyam status; other festival mornings a temple darshan', () => {
     const m = (d) => on(d).find((u) => u.slot === 'morning');

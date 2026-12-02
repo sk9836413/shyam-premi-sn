@@ -21,7 +21,9 @@
 //   1   status     festival status Shorts (scripts/status-engine.mjs, automation/festivals.json): `eve` 20:00 the evening
 //                  before, `status` 00:30 on the day, `statusday` 07:30 on big festivals (08:30 until 20 Nov 2026; A/B in
 //                  automation/growth.md "Upload time test"), Janmotsav also 2 days before; a SEASON's countdown status
-//                  (festivals.json `season`, 8-14 days before) at 00:30 replaces that day's weekday day status
+//                  (festivals.json `season`, 8-14 days before) at 00:30 replaces that day's weekday day status; LEAD TIME (owner, 1 Dec
+//                  2026): a festival / Ekadashi `statusday` Short 2 days before (big: 3 and 2), 07:30, an extra Short
+//                  beside the day status, after every festival's own variants of that day (status-engine LEAD_DAYS)
 //   2   morning    EVERY non-festival day (movie days too): the weekday "day status" Short (Somvar Mahadev, Mangalvar
 //                  Salasar Balaji, Budhvar Ganesh, Guruvar Vishnu, Shukravar Lakshmi, Shanivar Shani dev, Ravivar Surya;
 //                  Ekadashi: Gyaras Khatu Shyam), public 06:00 IST (DAWN.daystatus) for the morning WhatsApp status, with
@@ -302,15 +304,18 @@ export function planDay(date, inputs = {}) {
   if (movie) cands.push({ slot: 'movie', what: `movie ${movie} (the morning upload)` });
   // Status Shorts that go public today (one per slot: the bigger festival, then the nearer one).
   // (a festival's own day before another festival's countdown: a countdown never takes a tithi's own status slot)
+  // A lead-time variant (2-3 days early, status-engine LEAD_DAYS) comes after every festival's own variants of the day.
+  const early = (p) => (p.lead ? 2 : p.countdown ? 1 : 0);
   const mine = pl.filter((p) => p.date === date)
-    .sort((a, b) => Number(Boolean(a.countdown)) - Number(Boolean(b.countdown)) || (TIER[a.tier] ?? 9) - (TIER[b.tier] ?? 9) || a.festival.date.localeCompare(b.festival.date));
+    .sort((a, b) => early(a) - early(b) || (TIER[a.tier] ?? 9) - (TIER[b.tier] ?? 9) || a.festival.date.localeCompare(b.festival.date));
   for (const p of mine) {
     if (cands.some((c) => c.slot === p.slot)) continue;
     const when = p.slot === 'eve' ? `the evening before ${p.festival.date}` : p.slot === 'status' ? 'just after midnight on the day' : 'the festival morning';
-    cands.push({ slot: p.slot, at: p.at, festival: p.festival.key, k: p.k, kind: 'status', ...(p.countdown ? { countdown: true } : {}),
-      what: `"${p.name.en} Status" Short, variant ${p.k + 1} (${p.countdown ? `countdown, ${-p.offset} days before ${p.festival.date}` : when}; scripts/status-engine.mjs)` });
+    cands.push({ slot: p.slot, at: p.at, festival: p.festival.key, k: p.k, kind: 'status', ...(p.countdown ? { countdown: true } : {}), ...(p.lead ? { lead: true } : {}),
+      what: `"${p.name.en} Status" Short, variant ${p.k + 1} (${p.lead ? `lead time, ${-p.offset} days before ${p.festival.date}, for the early searches` : p.countdown ? `countdown, ${-p.offset} days before ${p.festival.date}` : when}; scripts/status-engine.mjs)` });
   }
-  const bigToday = cands.some((c) => c.slot === 'statusday');
+  // (a lead-time `statusday` is an extra early Short: the day keeps its own morning day status)
+  const bigToday = cands.some((c) => c.slot === 'statusday' && !c.lead);
   // a season's countdown status on a day without a festival of its own is that day's status Short (no day status too)
   const countdownToday = !fest && cands.some((c) => c.countdown);
   // Morning (owner, 16 Nov 2026): a status Short every day. Non-festival days (movie days too) and Ekadashi: the day
