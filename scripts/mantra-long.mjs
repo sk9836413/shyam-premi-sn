@@ -25,7 +25,8 @@ import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { assHeader } from './jukebox.mjs';
+import { YATRA_STYLES, assHeader } from './jukebox.mjs';
+import { assDev } from '../story/glyphs.mjs';
 import { creditLine, photosFor } from './real-photos.mjs';
 import { addDays, analyzeTake, chooseMalas, counterEvents, loadLedger, loadMantras, malaPlan, mantraDescription, mantraFor, mantraSlug, mantraTitle, pickPictures, pickTakes, saveLedger, usedIds } from './mantra.mjs';
 import { withTags } from './bhakti-seo.mjs';
@@ -63,7 +64,8 @@ const assTime = (t) => {
   const h = Math.floor(cs / 360000), m = Math.floor((cs % 360000) / 6000), s = Math.floor((cs % 6000) / 100), c = cs % 100;
   return `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}.${String(c).padStart(2, '0')}`;
 };
-const ev = (a, b, style, text, layer = 0) => `Dialogue: ${layer},${assTime(a)},${assTime(b)},${style},,0,0,0,,${String(text).replace(/[{}]/g, '').replace(/\n/g, '\\N')}`;
+const assText = (t) => String(t).replace(/[{}]/g, '').replace(/\n/g, '\\N');
+const ev = (a, b, style, text, layer = 0) => `Dialogue: ${layer},${assTime(a)},${assTime(b)},${style},,0,0,0,,${YATRA_STYLES.has(style) ? assDev(assText(text)) : assText(text)}`;
 const escPath = (p) => p.replace(/\\/g, '/').replace(/^([A-Za-z]):/, '$1\\:');
 const pcm = ['-ar', String(SR), '-ac', '2', '-c:a', 'pcm_s16le'];
 

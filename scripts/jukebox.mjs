@@ -18,6 +18,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { bhaktiTags, bhaktiTitle, withTags } from './bhakti-seo.mjs';
+import { assDev } from '../story/glyphs.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const FF = process.env.FFMPEG_PATH || 'ffmpeg';
@@ -83,7 +84,10 @@ export function assHeader(w = 1920, h = 1080) {
     '', '[Events]', 'Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text',
   ].join('\n');
 }
-const ev = (a, b, style, text) => `Dialogue: 0,${assTime(a)},${assTime(b)},${style},,0,0,0,,${assEsc(text)}`;
+// Yatra One styles: their Devanagari runs are drawn in Tiro Devanagari Hindi bold (Yatra's "जी" reads "जो", and libass
+// dropped its anusvara: story/glyphs.mjs). Roman text keeps Yatra One.
+export const YATRA_STYLES = new Set(['Title', 'Small', 'Big', 'Mid', 'Count', 'Mala']);
+const ev = (a, b, style, text) => `Dialogue: 0,${assTime(a)},${assTime(b)},${style},,0,0,0,,${YATRA_STYLES.has(style) ? assDev(assEsc(text)) : assEsc(text)}`;
 
 const run = (args, opts = {}) => {
   const r = spawnSync(FF, ['-hide_banner', '-loglevel', 'error', '-y', ...args], { encoding: 'utf8', maxBuffer: 1 << 26, ...opts });

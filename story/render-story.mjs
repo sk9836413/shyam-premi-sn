@@ -31,7 +31,8 @@ import { fileURLToPath } from 'node:url';
 import { creditLine, photosFor } from '../scripts/real-photos.mjs';
 import { focusCrop, realScenesFor, relStill } from '../scripts/shyam-darshan.mjs';
 import { framePrompt } from '../animate/kaggle.mjs';
-import { makeCover } from './cover.mjs';
+import { coverGate, coverTexts, makeCover } from './cover.mjs';
+import { drawLines, fitText, fontInfo, textGate } from './glyphs.mjs';
 import { fallbackImage, iconography } from '../animate/frames.mjs';
 import { workersAiHeld } from '../scripts/resource-budget.mjs';
 
@@ -41,6 +42,19 @@ const PYTHON = process.env.PYTHON || 'E:/tools/kokoro/venv/Scripts/python.exe';
 const KOKORO = process.env.KOKORO_DIR || 'E:/tools/kokoro';
 const ACCOUNT = process.env.CF_ACCOUNT_ID || 'cc7da560c73a0539ed32313476555d4a';
 const FONT = process.env.SUB_FONT || 'C\\:/Windows/Fonts/segoeuib.ttf';
+const FONT_INFO = fontInfo(FONT);
+// TEXT GATE (owner, 2 Dec 2026: Hindi text faults): every ffmpeg-drawn text goes through safe(): fitted to the font
+// (story/glyphs.mjs fitText: danda -> ".", emoji the font lacks dropped, no newline), then checked against the font's own
+// character map. A character it still cannot draw stops the render (exit 4) instead of showing a box "□" in the video.
+function safe(where, text) {
+  const t = fitText(text, FONT_INFO);
+  const bad = textGate([{ where, text: t }], FONT_INFO);
+  if (bad.length) {
+    console.error(`::error::text gate: ${bad.join('; ')} (the font ${FONT} has no glyph; not rendered, nothing is uploaded)`);
+    process.exit(4);
+  }
+  return t;
+}
 const W = 1080, H = 1920, FPS = 30, FADE = 0.4;
 // Title bar: shrink the font so "kicker | title" fits beside the logo (bold fonts are ~0.62 em per character).
 const titleSize = (text) => Math.max(26, Math.min(40, Math.floor(860 / (0.62 * text.length))));
@@ -333,6 +347,23 @@ if (process.env.SPS_PLAIN_OK !== '1') {
   }
 }
 
+// Text gate, before any scene is rendered: every ffmpeg text (safe() exits 4) and every Chrome text (the cover words and
+// the status overlays, drawn in the display stack of story/glyphs.mjs) must be drawable.
+safe('title', `${spec.kicker}  |  ${spec.title}`);
+if (spec.hook) safe('hook', spec.hook);
+safe('sign-off', spec.signoff || 'Jai Shree Shyam');
+spec.scenes.forEach((s, i) => {
+  if (!STATUS && s.sub) safe(`subtitle ${i + 1}`, s.sub);
+  if (typeof s.source_line === 'string' && s.source_line.trim()) safe(`source ${i + 1}`, s.source_line);
+});
+try {
+  if (STATUS) (await import('./status-overlays.mjs')).overlayGate(spec);
+  else coverGate(coverTexts(spec));
+} catch (e) {
+  console.error(`::error::${e.message} (not rendered, nothing is uploaded)`);
+  process.exit(4);
+}
+
 const overlays = STATUS ? (await import('./status-overlays.mjs')).makeOverlays(spec, work) : [];
 // Send card (loop status Shorts, scripts/status-engine.mjs spec.send; research 20 Nov 2026): over the LAST scene, its own
 // overlay fades out and the forwardable greeting fades in for the final spec.send.seconds (default 3 s, the last 0.5 s
@@ -392,27 +423,29 @@ for (const [i, scene] of spec.scenes.entries()) {
   const frames = Math.round(seconds * FPS);
   sendAt = Math.max(1.2, seconds - SEND_SECONDS);
   const titleFile = path.join(work, 'title.txt');
-  fs.writeFileSync(titleFile, `${spec.kicker}  |  ${spec.title}`);
+  fs.writeFileSync(titleFile, safe('title', `${spec.kicker}  |  ${spec.title}`));
   const esc = (p) => p.replace(/\\/g, '/').replace(/:/g, '\\:');
   const clip = path.join(work, `clip-${i}.mp4`);
   // Subtitles: a long line is split into 2-3 parts timed to the voice, so the on-screen text changes every ~2-3 s.
   const voiceAt = i === 0 ? VOICE_START : FADE + 0.15;
   const parts = subParts(scene.sub, durations[i]);
+  // Every wrapped block is drawn one line per drawtext (story/glyphs.mjs drawLines): the runner's ffmpeg drew each "\n"
+  // as a box "□" at the end of the line (Ramayan Tathya 4, 1 Dec 2026).
   const subtitle = STATUS ? 'null' : parts.map((p, k) => {
-    const file = path.join(work, `sub-${i}-${k}.txt`);
-    fs.writeFileSync(file, wrap(p.text, SUB_WRAP));
     const a = k === 0 ? (cover ? COVER_END : 0) : voiceAt + p.from * durations[i];
     const b = k === parts.length - 1 ? 999 : voiceAt + parts[k + 1].from * durations[i];
-    return `drawtext=fontfile='${FONT}':textfile='${esc(file)}':fontsize=${SUB_SIZE}:fontcolor=white:line_spacing=12:` +
-      `box=1:boxcolor=0x000000@0.55:boxborderw=22:x=(w-text_w)/2:y=1385:enable='between(t,${a.toFixed(2)},${b.toFixed(2)})'`;
+    return drawLines({ font: FONT, esc, lines: wrap(safe(`subtitle ${i + 1}`, p.text), SUB_WRAP).split('\n'),
+      files: (n) => path.join(work, `sub-${i}-${k}-${n}.txt`), size: SUB_SIZE, color: 'white', y: 1385,
+      box: '0x000000@0.55', pad: [10, 22], extra: `enable='between(t,${a.toFixed(2)},${b.toFixed(2)})'` }).filter;
   }).join(',');
   // Hook: big text over the first scene until 2.6 s (after the cover words), the moment viewers decide whether to keep
   // watching. It sits on the lower part of the picture so the deity's face stays clear.
-  const hookFile = path.join(work, 'hook.txt');
-  if (i === 0 && spec.hook) fs.writeFileSync(hookFile, wrap(spec.hook, 18));
   const hook = i === 0 && spec.hook && !STATUS
-    ? `,drawtext=fontfile='${FONT}':textfile='${esc(hookFile)}':fontsize=84:fontcolor=0xFFE27A:line_spacing=14:` +
-      `box=1:boxcolor=0x1a0b00@0.72:boxborderw=34:x=(w-text_w)/2:y=1075:enable='between(t,${cover ? COVER_END - 0.04 : 0},2.6)'`
+    ? `,${drawLines({ font: FONT, esc, lines: wrap(safe('hook', spec.hook), 18).split('\n'), files: (n) => path.join(work, `hook-${n}.txt`),
+      // anchored by its last line just above the subtitle box (y 1385 - 10): a 3-line hook from y 1075 used to cover
+      // the first subtitle line (Ramayan Tathya 4)
+      size: 84, color: '0xFFE27A', y: { bottom: 1345 }, box: '0x1a0b00@0.72', pad: [14, 34],
+      extra: `enable='between(t,${cover ? COVER_END - 0.04 : 0},2.6)'` }).filter}`
     : '';
   // Countdown Shorts (facts variant "list"): the item number as a big gold badge on the picture's top-left corner.
   const itemBadge = Number.isInteger(scene.item) && !scene.endcard
@@ -420,22 +453,21 @@ for (const [i, scene] of spec.scenes.entries()) {
     : '';
   // Ramayan Ke Rochak Tathya (STORY.md section 11): the scene's primary source line ("Valmiki Ramayan, Sundar Kand,
   // Sarga 49") on a gold-on-maroon band in the upper third for the whole scene. Drawn by ffmpeg, never by the image model.
-  const srcFile = path.join(work, `source-${i}.txt`);
   const hasSource = typeof scene.source_line === 'string' && scene.source_line.trim() && !scene.endcard;
-  if (hasSource) fs.writeFileSync(srcFile, wrap(scene.source_line.trim(), 24));
   const badge = (hasSource
-    ? `,drawtext=fontfile='${FONT}':textfile='${esc(srcFile)}':fontsize=58:fontcolor=0xFFE7A8:line_spacing=12:box=1:boxcolor=0x4a0d0d@0.86:boxborderw=26:x=(w-text_w)/2:y=330`
+    ? `,${drawLines({ font: FONT, esc, lines: wrap(safe(`source ${i + 1}`, scene.source_line), 24).split('\n'),
+      files: (n) => path.join(work, `source-${i}-${n}.txt`), size: 58, color: '0xFFE7A8', y: 330, box: '0x4a0d0d@0.86', pad: [12, 26] }).filter}`
     : '') + itemBadge;
   const encode =['-map', '[v]', '-frames:v', String(frames), '-r', String(FPS), '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '19', clip];
   if (scene.endcard && LOGO) {
     // End card: the channel logo on deep blue, fading in, with the sign-off line.
     const signFile = path.join(work, 'signoff.txt');
-    fs.writeFileSync(signFile, spec.signoff || 'Jai Shree Shyam');
+    fs.writeFileSync(signFile, safe('sign-off', spec.signoff || 'Jai Shree Shyam'));
     run(['-f', 'lavfi', '-i', `color=c=0x0b1430:s=${W}x${H}:r=${FPS}:d=${seconds.toFixed(2)}`,
       '-loop', '1', '-framerate', String(FPS), '-t', seconds.toFixed(2), '-i', LOGO, ...ovIn, '-filter_complex', [
       `[1:v]scale=820:820,format=rgba,fade=t=in:st=0:d=0.9:alpha=1[lg]`,
       `[0:v][lg]overlay=(W-w)/2:${STATUS ? 220 : 330},` +
-        `drawtext=fontfile='${FONT}':textfile='${esc(signFile)}':fontsize=76:fontcolor=0xFFD877:x=(w-text_w)/2:y=${STATUS ? 1090 : 1210},${subtitle}${withOverlay(2)}[v]`,
+        `drawtext=fontfile='${FONT}':textfile='${esc(signFile)}':expansion=none:fontsize=76:fontcolor=0xFFD877:x=(w-text_w)/2:y=${STATUS ? 1090 : 1210},${subtitle}${withOverlay(2)}[v]`,
     ].join(';'), ...encode]);
   } else {
     if (vid) {
@@ -452,7 +484,7 @@ for (const [i, scene] of spec.scenes.entries()) {
           `[b]scale=${W}:${W}:flags=lanczos,${big ? 'unsharp=3:3:0.3' : 'unsharp=5:5:0.6'}${LOOK}${GRAIN}[fg]`,
           ...(LOGO ? [`[1:v]scale=124:124[lg]`] : []),
           `[bgl][fg]overlay=0:250${LOGO ? '[base];[base][lg]overlay=36:110' : ''},` +
-            `drawtext=fontfile='${FONT}':textfile='${esc(titleFile)}':fontsize=${titleSize(`${spec.kicker}  |  ${spec.title}`)}:fontcolor=0xFFE7A8:x=${LOGO ? 180 : '(w-text_w)/2'}:y=152,${subtitle}${hook}${badge}${withOverlay(LOGO ? 2 : 1)}${withCover(coverAt)}[v]`,
+            `drawtext=fontfile='${FONT}':textfile='${esc(titleFile)}':expansion=none:fontsize=${titleSize(`${spec.kicker}  |  ${spec.title}`)}:fontcolor=0xFFE7A8:x=${LOGO ? 180 : '(w-text_w)/2'}:y=152,${subtitle}${hook}${badge}${withOverlay(LOGO ? 2 : 1)}${withCover(coverAt)}[v]`,
         ].join(';'), ...encode]);
         animated = true;
       } catch (e) {
@@ -481,8 +513,8 @@ for (const [i, scene] of spec.scenes.entries()) {
         if (!usedPhotos.includes(shot)) usedPhotos.push(shot);
         spec.scenes[i].real_image = relStill(shot); // scripts/ai-disclosure.mjs: a real picture is not an AI visual
         const cf = path.join(work, `photo-${i}.txt`);
-        fs.writeFileSync(cf, (shot.label || `Asli photo: ${shot.author}`).slice(0, 60));
-        credit = `,drawtext=fontfile='${FONT}':textfile='${esc(cf)}':fontsize=26:fontcolor=white@0.9:box=1:boxcolor=0x000000@0.45:boxborderw=8:x=w-text_w-24:y=1290`;
+        fs.writeFileSync(cf, safe('photo credit', (shot.label || `Asli photo: ${shot.author}`).slice(0, 60)));
+        credit = `,drawtext=fontfile='${FONT}':textfile='${esc(cf)}':expansion=none:fontsize=26:fontcolor=white@0.9:box=1:boxcolor=0x000000@0.45:boxborderw=8:x=w-text_w-24:y=1290`;
       }
       run(['-i', img, ...(LOGO ? ['-i', LOGO] : []), ...ovIn, ...sendIn, ...coverIn, '-filter_complex', [
         `[0:v]${cover(W, H)},boxblur=28:4,eq=brightness=-0.18[bg]`,
@@ -490,7 +522,7 @@ for (const [i, scene] of spec.scenes.entries()) {
         `[bg]loop=loop=${frames}:size=1,fps=${FPS}[bgl]`,
         ...(LOGO ? [`[1:v]scale=124:124[lg]`] : []),
         `[bgl][fg]overlay=0:250:shortest=1${LOGO ? '[base];[base][lg]overlay=36:110' : ''},` +
-          `drawtext=fontfile='${FONT}':textfile='${esc(titleFile)}':fontsize=${titleSize(`${spec.kicker}  |  ${spec.title}`)}:fontcolor=0xFFE7A8:x=${LOGO ? 180 : '(w-text_w)/2'}:y=152${credit},${subtitle}${hook}${badge}${withOverlay(LOGO ? 2 : 1)}${withCover(coverAt)}[v]`,
+          `drawtext=fontfile='${FONT}':textfile='${esc(titleFile)}':expansion=none:fontsize=${titleSize(`${spec.kicker}  |  ${spec.title}`)}:fontcolor=0xFFE7A8:x=${LOGO ? 180 : '(w-text_w)/2'}:y=152${credit},${subtitle}${hook}${badge}${withOverlay(LOGO ? 2 : 1)}${withCover(coverAt)}[v]`,
       ].join(';'), ...encode]);
     }
   }

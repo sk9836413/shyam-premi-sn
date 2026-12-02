@@ -10,6 +10,7 @@ import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { DISPLAY, displayFaces, fitInkScript } from './glyphs.mjs';
 import { chrome } from './status-overlays.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -18,29 +19,35 @@ const W = 1080, H = 1920, FPS = 30, X = 0.6;
 const LOGO = path.join(ROOT, 'brand/logo.png');
 const url = (f) => pathToFileURL(path.resolve(f)).href;
 const esc = (t) => String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-const font = `@font-face{font-family:'Yatra';src:url('${url(path.join(ROOT, 'brand/fonts/YatraOne-Regular.ttf'))}')}`;
+const font = displayFaces((f) => url(path.join(ROOT, 'brand/fonts', f))); // Devanagari: Tiro bold, Roman: Yatra (story/glyphs.mjs)
 
 function run(args) {
   const r = spawnSync(FF, ['-y', '-hide_banner', '-loglevel', 'error', ...args], { encoding: 'utf8', maxBuffer: 1 << 26 });
   if (r.status !== 0) throw new Error(r.stderr);
 }
 
+// The wrapping lyric block: line-height 1.5 holds the Devanagari matras and conjuncts inside each line (a 1.15 line box
+// with overflow:hidden cut their tops off, story/glyphs.mjs fitInk), and the size is fitted once the fonts have loaded.
+const LYRIC_FIT = `<script>(async () => {
+  const el = document.querySelector('.t');
+  await document.fonts.load('700 110px ' + getComputedStyle(el).fontFamily, el.textContent); await document.fonts.ready;
+  let s = 110; el.style.fontSize = s + 'px';
+  while (s > 48 && (el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > 340)) { s -= 4; el.style.fontSize = s + 'px'; }
+})();</script>`;
+
 /** A transparent 1080x1920 PNG with one text block drawn by Chrome. kind lyric (lower band) | jaikara (top, red). */
 export function textOverlay(text, png, kind) {
   const css = kind === 'jaikara'
     ? `.box{position:absolute;left:40px;width:1000px;top:110px;height:250px;display:flex;align-items:center;justify-content:center}
-       .t{font-family:'Yatra','Noto Color Emoji','Segoe UI Emoji',sans-serif;color:#E3121B;-webkit-text-stroke:9px #fff;paint-order:stroke fill;
-         text-shadow:0 0 28px rgba(255,60,0,.65),0 8px 20px #000;white-space:nowrap;line-height:1.1;width:1000px;height:240px;text-align:center;overflow:hidden}`
+       .t{font-weight:700;font-family:${DISPLAY},'Noto Color Emoji','Segoe UI Emoji',sans-serif;color:#E3121B;-webkit-text-stroke:9px #fff;paint-order:stroke fill;
+         text-shadow:0 0 28px rgba(255,60,0,.65),0 8px 20px #000;white-space:nowrap;line-height:1.1;width:1000px;height:240px;text-align:center}`
     : `.box{position:absolute;left:50px;width:980px;top:1350px;height:360px;display:flex;align-items:center;justify-content:center;
          background:radial-gradient(ellipse at 50% 50%,rgba(20,4,0,.78) 0%,rgba(20,4,0,.55) 55%,rgba(20,4,0,0) 75%)}
-       .t{font-family:'Yatra',sans-serif;color:#FFE27A;-webkit-text-stroke:8px #2a0900;paint-order:stroke fill;text-shadow:0 6px 18px #000;
-         line-height:1.15;width:940px;max-height:340px;text-align:center;overflow:hidden}`;
+       .t{font-weight:700;font-family:${DISPLAY},sans-serif;color:#FFE27A;-webkit-text-stroke:8px #2a0900;paint-order:stroke fill;text-shadow:0 6px 18px #000;
+         line-height:1.5;width:940px;max-height:340px;text-align:center}`;
   const html = `<!doctype html><html><head><meta charset="utf-8"><style>${font}
     html,body{margin:0;width:${W}px;height:${H}px;background:transparent;overflow:hidden}${css}</style></head>
-    <body><div class="box"><div class="t">${esc(text)}</div></div><script>
-    const el=document.querySelector('.t');let s=${kind === 'jaikara' ? 170 : 110};el.style.fontSize=s+'px';
-    const fits=()=>el.scrollWidth<=el.clientWidth+1&&el.scrollHeight<=${kind === 'jaikara' ? 240 : 340};
-    while(s>48&&!fits()){s-=4;el.style.fontSize=s+'px'}</script></body></html>`;
+    <body><div class="box"><div class="t">${esc(text)}</div></div>${kind === 'jaikara' ? fitInkScript('.t', 170, 48) : LYRIC_FIT}</body></html>`;
   const page = png.replace(/\.png$/, '.html');
   fs.writeFileSync(page, html);
   fs.rmSync(png, { force: true });

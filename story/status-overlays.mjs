@@ -1,7 +1,7 @@
 // Text overlays for the festival "WhatsApp status" Short (spec.format "status"): one transparent 1080x1920 PNG per
 // scene, laid over the frame by render-story.mjs. Headless Chrome draws them, because ffmpeg's drawtext cannot shape
 // Devanagari conjuncts and matras, and the end line carries an emoji.
-//   scene.big     big Hindi blessing (Devanagari, gold, Yatra One)
+//   scene.big     big Hindi blessing (Devanagari, gold; Devanagari in Tiro Devanagari Hindi bold, Roman in Yatra One: story/glyphs.mjs)
 //   scene.line    one smaller Hindi line under it
 //   scene.mantra  optional mantra / shloka line (Tiro Devanagari Hindi, saffron)
 //   spec.cta      (loop status Shorts, scripts/status-engine.mjs) a red pill at the bottom of every scene, e.g.
@@ -17,6 +17,7 @@ import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { DISPLAY, displayFaces, displayGate } from './glyphs.mjs';
 
 const FONTS = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../brand/fonts');
 export const END_LINE = 'Apne parivaar ko bhejein 🙏 | Subscribe: Shyam Premi SN';
@@ -33,36 +34,37 @@ export function chrome() {
 const esc = (t) => String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const font = (name, file) => `@font-face{font-family:'${name}';src:url('${pathToFileURL(path.join(FONTS, file)).href}')}`;
 
-function html(scene, spec) {
-  const css = `${font('Yatra', 'YatraOne-Regular.ttf')}${font('Tiro', 'TiroDevanagariHindi-Regular.ttf')}
+export function overlayHtml(scene, spec) {
+  const css = `${displayFaces((f) => pathToFileURL(path.join(FONTS, f)).href)}${font('Tiro', 'TiroDevanagariHindi-Regular.ttf')}
     html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
+    .nw{white-space:nowrap}
     .panel{position:absolute;left:0;right:0;bottom:0;height:640px;
       background:linear-gradient(to bottom,rgba(26,8,0,0) 0%,rgba(26,8,0,.78) 26%,rgba(26,8,0,.9) 100%)}
     .box{position:absolute;left:50px;right:50px;bottom:120px;text-align:center}
-    .big{font-family:'Yatra','Noto Color Emoji',sans-serif;font-size:118px;line-height:1.12;color:#FFD54A;
+    .big{font-weight:700;font-family:${DISPLAY},'Noto Color Emoji',sans-serif;font-size:118px;line-height:1.12;color:#FFD54A;
       text-shadow:0 0 18px rgba(255,140,0,.55),0 5px 0 #5a1f00,0 8px 22px rgba(0,0,0,.85)}
-    .pre{font-family:'Yatra',sans-serif;font-size:66px;line-height:1.1;color:#fff;margin-bottom:6px;
+    .pre{font-weight:700;font-family:${DISPLAY},sans-serif;font-size:66px;line-height:1.1;color:#fff;margin-bottom:6px;
       text-shadow:0 3px 12px rgba(0,0,0,.95)}
-    .line{font-family:'Yatra','Noto Color Emoji',sans-serif;font-size:62px;line-height:1.3;color:#fff;margin-top:18px;
+    .line{font-weight:700;font-family:${DISPLAY},'Noto Color Emoji',sans-serif;font-size:62px;line-height:1.3;color:#fff;margin-top:18px;
       text-shadow:0 3px 12px rgba(0,0,0,.95)}
     .mantra{font-family:'Tiro','Noto Color Emoji',serif;font-size:54px;line-height:1.35;color:#FFB74D;margin-top:22px;
       text-shadow:0 3px 10px rgba(0,0,0,.95)}
     .end{position:absolute;left:40px;right:40px;top:1210px;text-align:center}
-    .e1{font-family:'Yatra','Noto Color Emoji',sans-serif;font-size:86px;line-height:1.2;color:#FFD54A;
+    .e1{font-weight:700;font-family:${DISPLAY},'Noto Color Emoji',sans-serif;font-size:86px;line-height:1.2;color:#FFD54A;
       text-shadow:0 4px 0 #3b1500,0 6px 18px rgba(0,0,0,.9)}
     .e2{display:inline-block;margin-top:40px;padding:18px 44px;border-radius:60px;background:#c4161c;
-      font-family:'Yatra',sans-serif;font-size:60px;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.6)}
+      font-weight:700;font-family:${DISPLAY},sans-serif;font-size:60px;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.6)}
     .panel.send{height:820px;background:linear-gradient(to bottom,rgba(26,8,0,0) 0%,rgba(26,8,0,.82) 22%,rgba(26,8,0,.93) 100%)}
     .cta{position:absolute;left:0;right:0;bottom:26px;text-align:center}
     .cta span{display:inline-block;padding:10px 38px;border-radius:50px;background:#c4161c;border:3px solid #FFD54A;
-      font-family:'Yatra','Noto Color Emoji',sans-serif;font-size:46px;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.6)}`;
+      font-weight:700;font-family:${DISPLAY},'Noto Color Emoji',sans-serif;font-size:46px;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.6)}`;
   let body;
   if (scene.send) {
     const sd = scene.send;
     const len = [...String(sd.big || '')].length;
     const size = len <= 16 ? 108 : len <= 26 ? 94 : 80;
     body = `<div class="panel send"></div><div class="box" style="bottom:160px">${sd.pre ? `<div class="pre">${esc(sd.pre)}</div>` : ''}` +
-      `<div class="big" style="font-size:${size}px">${esc(sd.big).replace(/\s+(\S+)$/u, ' $1')}</div></div>` +
+      `<div class="big" style="font-size:${size}px">${esc(sd.big).replace(/(\S+)\s+(\S+)$/u, '<span class="nw">$1 $2</span>')}</div></div>` +
       `${sd.pill ? `<div class="cta"><span>${esc(sd.pill)}</span></div>` : ''}`;
   } else if (scene.endcard) {
     const [a, b] = String(spec.endline || END_LINE).split(' | ');
@@ -74,7 +76,7 @@ function html(scene, spec) {
     const [, pre = '', name = String(scene.big || '')] = String(scene.big || '').match(/^(आज है|कल है|परसों है)\s+(.+)$/) || [];
     const len = [...name].length;
     const size = len <= 14 ? 118 : len <= 22 ? 100 : 84; // a long hook still fits on two lines
-    body = `<div class="panel"></div><div class="box"${spec.cta ? ' style="bottom:150px"' : ''}>${pre ? `<div class="pre">${esc(pre)}</div>` : ''}${scene.big ? `<div class="big" style="font-size:${size}px">${esc(name).replace(/\s+(\S+)$/u, ' $1')}</div>` : ''}` +
+    body = `<div class="panel"></div><div class="box"${spec.cta ? ' style="bottom:150px"' : ''}>${pre ? `<div class="pre">${esc(pre)}</div>` : ''}${scene.big ? `<div class="big" style="font-size:${size}px">${esc(name).replace(/(\S+)\s+(\S+)$/u, '<span class="nw">$1 $2</span>')}</div>` : ''}` +
       `${scene.line ? `<div class="line">${esc(scene.line)}</div>` : ''}${scene.mantra ? `<div class="mantra">${esc(scene.mantra)}</div>` : ''}</div>` +
       `${spec.cta ? `<div class="cta"><span>${esc(spec.cta)}</span></div>` : ''}`;
   }
@@ -90,13 +92,33 @@ function shoot(exe, page, png, label) {
   return png;
 }
 
+/** Every text the overlays draw for this spec, as [{ where, text }] (for the text gate). */
+export function overlayTexts(spec) {
+  const out = [];
+  const add = (where, text) => { if (text) out.push({ where, text: String(text) }); };
+  (spec.scenes || []).forEach((s, i) => {
+    add(`scene ${i + 1} big`, s.big); add(`scene ${i + 1} line`, s.line); add(`scene ${i + 1} mantra`, s.mantra);
+    if (s.endcard) String(spec.endline || END_LINE).split(' | ').forEach((t, k) => add(`end card ${k + 1}`, t));
+  });
+  if (spec.send) { add('send pre', spec.send.pre); add('send big', spec.send.big); add('send pill', spec.send.pill); }
+  add('cta', spec.cta);
+  return out;
+}
+
+/** Throws when an overlay text has a character no font of the display stack can draw (it would show as a box). */
+export function overlayGate(spec) {
+  const bad = displayGate(overlayTexts(spec), FONTS);
+  if (bad.length) throw new Error(`text gate: ${bad.join('; ')}`);
+}
+
 /** Writes overlay-<i>.png into `work` for every scene; returns the paths (null where a scene has no text). */
 export function makeOverlays(spec, work) {
+  overlayGate(spec);
   const exe = chrome();
   return spec.scenes.map((scene, i) => {
     if (!scene.endcard && !scene.big && !scene.line && !scene.mantra) return null;
     const page = path.join(work, `overlay-${i}.html`);
-    fs.writeFileSync(page, html(scene, spec));
+    fs.writeFileSync(page, overlayHtml(scene, spec));
     return shoot(exe, page, path.join(work, `overlay-${i}.png`), i);
   });
 }
@@ -104,8 +126,9 @@ export function makeOverlays(spec, work) {
 /** The send card of a loop status Short (spec.send), or null: overlay-send.png in `work`. */
 export function makeSendOverlay(spec, work) {
   if (!spec.send?.big) return null;
+  overlayGate(spec);
   const page = path.join(work, 'overlay-send.html');
-  fs.writeFileSync(page, html({ send: spec.send }, spec));
+  fs.writeFileSync(page, overlayHtml({ send: spec.send }, spec));
   return shoot(chrome(), page, path.join(work, 'overlay-send.png'), 'send');
 }
 

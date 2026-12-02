@@ -20,6 +20,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { DISPLAY, displayFaces, fitInkScript, fitText, textGate } from '../story/glyphs.mjs';
 import { addDays, loadInputs, planDay, weekday } from './day-plan.mjs';
 
 export const MIN_SHORTS = 4;
@@ -115,7 +116,7 @@ export async function renderCompile(specFile, videosDir, outDir) {
   const work = path.join(outDir, 'work');
   fs.mkdirSync(work, { recursive: true });
   const { chrome } = await import('../story/status-overlays.mjs');
-  const font = `@font-face{font-family:'Yatra';src:url('${pathToFileURL(path.join(ROOT, 'brand/fonts/YatraOne-Regular.ttf')).href}')}`;
+  const font = displayFaces((f) => pathToFileURL(path.join(ROOT, 'brand/fonts', f)).href); // Devanagari: Tiro bold (story/glyphs.mjs)
   const shot = (html, png, w, h, transparent = false) => {
     const page = png.replace(/\.(png|jpg)$/, '.html');
     fs.writeFileSync(page, html);
@@ -128,12 +129,12 @@ export async function renderCompile(specFile, videosDir, outDir) {
   const bands = (lines, w, h, img) => `<!doctype html><html><head><meta charset="utf-8"><style>${font}
     html,body{margin:0;width:${w}px;height:${h}px;overflow:hidden;background:${img ? `url('${pathToFileURL(img).href}') center/cover` : 'transparent'}}
     .b{position:absolute;left:4%;width:92%;display:flex;align-items:center;justify-content:center;clip-path:polygon(1% 14%,6% 4%,22% 9%,41% 2%,63% 8%,82% 1%,97% 7%,100% 34%,98% 63%,100% 90%,84% 97%,61% 92%,40% 99%,19% 93%,3% 98%,0% 70%,2% 41%)}
-    .t{font-family:'Yatra',sans-serif;white-space:nowrap;text-align:center;width:94%;overflow:hidden;paint-order:stroke fill;line-height:1.1}
+    .t{font-weight:700;font-family:${DISPLAY},sans-serif;white-space:nowrap;text-align:center;width:94%;paint-order:stroke fill;line-height:1.1}
     .b1{top:${h * 0.06}px;height:${h * 0.2}px;background:rgba(0,0,0,.86)} .b1 .t{color:#fff;-webkit-text-stroke:5px #000;height:${h * 0.19}px}
     .b2{top:${h * 0.25}px;height:${h * 0.3}px;background:rgba(0,0,0,.9)} .b2 .t{color:#FFD23F;-webkit-text-stroke:8px #3a1000;height:${h * 0.29}px}
     .b3{top:${h * 0.54}px;height:${h * 0.2}px;background:#C8102E} .b3 .t{color:#fff;-webkit-text-stroke:5px #4a0008;height:${h * 0.19}px}
     </style></head><body>${lines.map((l, i) => `<div class="b b${i + 1}"><div class="t">${l.replace(/[<>&]/g, '')}</div></div>`).join('')}
-    <script>for(const el of document.querySelectorAll('.t')){let s=${Math.round(h * 0.27)};el.style.fontSize=s+'px';while(s>20&&(el.scrollWidth>el.clientWidth+1||el.scrollHeight>el.clientHeight+1)){s-=3;el.style.fontSize=s+'px'}}</script></body></html>`;
+    ${fitInkScript('.t', Math.round(h * 0.27), 20)}</body></html>`; // sized by the ink: the matras are never cut (story/glyphs.mjs)
   const vids = spec.compile.map((c) => path.join(videosDir, `${c.slug}.mp4`));
   for (const v of vids) if (!fs.existsSync(v)) throw new Error(`missing Short video ${v}`);
   // the first Short's cover frame (0.1 s) is the thumbnail / intro picture
@@ -165,8 +166,12 @@ export async function renderCompile(specFile, videosDir, outDir) {
   spec.compile.forEach((c, i) => {
     const d = probe(vids[i]);
     const tf = path.join(work, `title-${i}.txt`);
-    fs.writeFileSync(tf, `${c.n}. ${c.title}`.slice(0, 40));
     const fontFile = (process.env.SUB_FONT || 'C\\:/Windows/Fonts/segoeuib.ttf');
+    // story/glyphs.mjs: fitted to the font, and a character it cannot draw stops the compile (no box in the video).
+    const titleLine = fitText(`${c.n}. ${c.title}`.slice(0, 40), fontFile);
+    const bad = textGate([{ where: `compile title ${c.n}`, text: titleLine }], fontFile);
+    if (bad.length) throw new Error(`text gate: ${bad.join('; ')}`);
+    fs.writeFileSync(tf, titleLine);
     const esc = (p) => p.replace(/\\/g, '/').replace(/:/g, '\\:');
     const out = path.join(work, `seg-${i + 1}.mp4`);
     run(['-i', vids[i], '-filter_complex',

@@ -22,6 +22,7 @@ import { fileURLToPath } from 'node:url';
 import { creditLine, photosFor } from '../scripts/real-photos.mjs';
 import { focusCrop, longImagesFor, relStill } from '../scripts/shyam-darshan.mjs';
 import { coverWords, longThumbs } from './cover.mjs';
+import { drawLines, fitText, fontInfo, textGate } from './glyphs.mjs';
 import { fallbackImage, iconography } from '../animate/frames.mjs';
 import { workersAiHeld } from '../scripts/resource-budget.mjs';
 
@@ -31,6 +32,18 @@ const FFPROBE = FF.replace(/ffmpeg(\.exe)?$/, 'ffprobe$1');
 const PYTHON = process.env.PYTHON || 'E:/tools/kokoro/venv/Scripts/python.exe';
 const KOKORO = process.env.KOKORO_DIR || 'E:/tools/kokoro';
 const FONT = process.env.SUB_FONT || 'C\\:/Windows/Fonts/segoeuib.ttf';
+const FONT_INFO = fontInfo(FONT);
+// TEXT GATE (owner, 2 Dec 2026): every drawn text is fitted to the font (story/glyphs.mjs) and checked against its
+// character map; a character it cannot draw stops the render (exit 4) instead of showing a box in the video.
+function safe(where, text) {
+  const t = fitText(text, FONT_INFO);
+  const bad = textGate([{ where, text: t }], FONT_INFO);
+  if (bad.length) {
+    console.error(`::error::text gate: ${bad.join('; ')} (the font ${FONT} has no glyph; not rendered, nothing is uploaded)`);
+    process.exit(4);
+  }
+  return t;
+}
 const LOGO = process.env.LOGO || path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../brand/logo.png');
 const W = 1920, H = 1080, FPS = 30, FADE_FRAMES = 12, FADE = FADE_FRAMES / FPS;
 const NEURONS_PER_IMAGE = 4 * 4.8 + 8 * 9.6;
@@ -229,7 +242,7 @@ const motion = (kind, f) => ({
 
 const titleText = `${spec.kicker}  |  ${spec.title}`;
 const titleSize = Math.max(24, Math.min(36, Math.floor(1500 / (0.62 * titleText.length))));
-const titleFile = textFile('title.txt', titleText);
+const titleFile = textFile('title.txt', safe('title', titleText));
 
 async function clip(scene, i, img, voice) {
   // Voice starts as the crossfade ends; lines are ~0.9 s apart (longer, with a bell, between chapters).
@@ -239,11 +252,12 @@ async function clip(scene, i, img, voice) {
   const minimum = scene.endcard ? 6 : 3;
   const frames = Math.round(Math.max(minimum, lead + voice.seconds + tail + FADE) * FPS);
   const out = path.join(work, `clip-${i}.mp4`);
-  const subFile = textFile(`sub-${i}.txt`, wrap(scene.sub, 52));
-  const subtitle = draw(subFile, `fontsize=48:fontcolor=white:line_spacing=10:box=1:boxcolor=0x000000@0.58:boxborderw=18:x=(w-text_w)/2:y=h-text_h-58`);
+  // One drawtext per line (story/glyphs.mjs drawLines): the runner's ffmpeg drew each newline as a box at the line end.
+  const subtitle = drawLines({ font: FONT, esc, lines: wrap(safe(`subtitle ${i + 1}`, scene.sub), 52).split('\n'),
+    files: (n) => path.join(work, `sub-${i}-${n}.txt`), size: 48, color: 'white', y: { bottom: 'h-58' }, box: '0x000000@0.58', pad: [8, 18] }).filter;
   const encode = ['-map', '[v]', '-frames:v', String(frames), '-r', String(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-pix_fmt', 'yuv420p', out];
   if (scene.endcard) {
-    const sign = textFile('signoff.txt', spec.signoff || 'Jai Shree Shyam');
+    const sign = textFile('signoff.txt', safe('sign-off', spec.signoff || 'Jai Shree Shyam'));
     await ff(['-f', 'lavfi', '-i', `color=c=0x0b1430:s=${W}x${H}:r=${FPS}`, '-loop', '1', '-framerate', String(FPS), '-i', LOGO, '-filter_complex', [
       `[1:v]scale=560:560,format=rgba,fade=t=in:st=0:d=0.9:alpha=1[lg]`,
       `[0:v][lg]overlay=(W-w)/2:90:shortest=1,${draw(sign, 'fontsize=72:fontcolor=0xFFD877:x=(w-text_w)/2:y=680')},${subtitle}[v]`,
@@ -251,10 +265,10 @@ async function clip(scene, i, img, voice) {
   } else {
     const label = [];
     if (i === 0 && spec.hook) {
-      const hook = textFile('hook.txt', wrap(spec.hook, 22));
-      label.push(draw(hook, `fontsize=100:fontcolor=0xFFE27A:line_spacing=16:box=1:boxcolor=0x1a0b00@0.72:boxborderw=40:x=(w-text_w)/2:y=h-text_h-190:enable='lt(t,3.2)'`));
+      label.push(drawLines({ font: FONT, esc, lines: wrap(safe('hook', spec.hook), 22).split('\n'), files: (n) => path.join(work, `hook-${n}.txt`),
+        size: 100, color: '0xFFE27A', y: { bottom: 'h-190' }, box: '0x1a0b00@0.72', pad: [16, 40], extra: "enable='lt(t,3.2)'" }).filter);
     } else if (scene.firstInChapter) {
-      const ch = textFile(`chapter-${scene.chapter}.txt`, `Adhyay ${scene.chapter}  ·  ${spec.chapters[scene.chapter].title}`);
+      const ch = textFile(`chapter-${scene.chapter}.txt`, safe('chapter', `Adhyay ${scene.chapter}  ·  ${spec.chapters[scene.chapter].title}`));
       label.push(draw(ch, `fontsize=46:fontcolor=0xFFE27A:box=1:boxcolor=0x1a0b00@0.72:boxborderw=22:x=70:y=170:` +
         `alpha='if(lt(t,0.5),t/0.5,if(lt(t,3.6),1,max(0,(4.1-t)/0.5)))':enable='lt(t,4.1)'`));
     }
@@ -264,7 +278,7 @@ async function clip(scene, i, img, voice) {
     if (photo) {
       usedPhotos.add(photo);
       if (spec.images[scene.img]) spec.images[scene.img].real_image = relStill(photo);
-      label.push(draw(textFile(`photo-${i}.txt`, (photo.label || `Asli photo: ${photo.author}`).slice(0, 70)), 'fontsize=28:fontcolor=white@0.9:box=1:boxcolor=0x000000@0.45:boxborderw=8:x=w-text_w-30:y=30'));
+      label.push(draw(textFile(`photo-${i}.txt`, safe('photo credit', (photo.label || `Asli photo: ${photo.author}`).slice(0, 70))), 'fontsize=28:fontcolor=white@0.9:box=1:boxcolor=0x000000@0.45:boxborderw=8:x=w-text_w-30:y=30'));
     }
     // A real photo (any aspect) is cover-cropped to 16:9; a FLUX image is square and cropped at its focus band.
     const fc = photo?.focus && Array.isArray(photo.size) ? (() => { const k = Math.max(2880 / photo.size[0], 1620 / photo.size[1]); const c = focusCrop(photo, Math.round(photo.size[0] * k), Math.round(photo.size[1] * k), 2880, 1620); return `:${c.x}:${c.y}`; })() : '';
@@ -367,13 +381,14 @@ if (bh) {
   const enc = (frames, out) => ['-map', '[v]', '-frames:v', String(frames), '-r', String(FPS), '-c:v', 'libx264', '-preset', 'fast', '-crf', '21', '-g', '60', '-pix_fmt', 'yuv420p', '-an', out];
   const frameOf = (k) => (photoOf.has(k) || fbOf.has(k) ? 'scale=2880:1620:force_original_aspect_ratio=increase:flags=lanczos,crop=2880:1620,setsar=1'
     : `scale=2880:2880:flags=lanczos,crop=2880:1620:0:${FOCUS_Y.center}`);
-  const label = textFile('bhajan-label.txt', `Bhajan  ·  ${bhajan.meta.title}`.slice(0, 80));
+  const label = textFile('bhajan-label.txt', safe('bhajan label', `Bhajan  ·  ${bhajan.meta.title}`.slice(0, 80)));
   const labelDraw = draw(label, 'fontsize=40:fontcolor=0xFFE27A:box=1:boxcolor=0x1a0b00@0.7:boxborderw=18:x=70:y=h-text_h-70');
   const thumbIdx = spec.thumbnail?.image ?? 0;
   // Intro: the thumbnail picture, slow zoom, the hook for 3.2 s, the bhajan label; dips to black into chapter 1.
   const iFrames = Math.round(bh.intro * FPS);
   const intro = path.join(work, 'bhajan-intro.mp4');
-  const hook = spec.hook ? draw(textFile('bhajan-hook.txt', wrap(spec.hook, 22)), `fontsize=100:fontcolor=0xFFE27A:line_spacing=16:box=1:boxcolor=0x1a0b00@0.72:boxborderw=40:x=(w-text_w)/2:y=h-text_h-220:enable='lt(t,3.2)'`) + ',' : '';
+  const hook = spec.hook ? drawLines({ font: FONT, esc, lines: wrap(safe('hook', spec.hook), 22).split('\n'), files: (n) => path.join(work, `bhajan-hook-${n}.txt`),
+    size: 100, color: '0xFFE27A', y: { bottom: 'h-220' }, box: '0x1a0b00@0.72', pad: [16, 40], extra: "enable='lt(t,3.2)'" }).filter + ',' : '';
   await ff(['-i', imageFiles[thumbIdx], '-i', LOGO, '-filter_complex', [
     `[0:v]${frameOf(thumbIdx)},zoompan=${motion('in', iFrames)}:d=${iFrames}:s=${W}x${H}:fps=${FPS},setsar=1[bg]`, `[1:v]scale=96:96[lg]`,
     `[bg][lg]overlay=40:30,${hook}${labelDraw},fade=t=out:st=${(bh.intro - FADE).toFixed(4)}:d=${FADE.toFixed(4)}[v]`,
@@ -386,7 +401,7 @@ if (bh) {
   const sFrames = Math.round(seg * FPS) + 2;
   const oFrames = Math.round(oSecs * FPS);
   const outro = path.join(work, 'bhajan-outro.mp4');
-  const sign = textFile('bhajan-sign.txt', spec.signoff || 'Jai Shree Shyam');
+  const sign = textFile('bhajan-sign.txt', safe('sign-off', spec.signoff || 'Jai Shree Shyam'));
   const xf = pics.slice(1).map((_, k) => `[${k === 0 ? 'p0' : `x${k}`}][p${k + 1}]xfade=transition=fade:duration=1:offset=${((k + 1) * (seg - 1)).toFixed(3)}[x${k + 1}]`);
   await ff([...pics.flatMap((k) => ['-i', imageFiles[k]]), '-i', LOGO, '-filter_complex', [
     ...pics.map((k, j) => `[${j}:v]${frameOf(k)},zoompan=${motion(j % 2 ? 'out' : 'in', sFrames)}:d=${sFrames}:s=${W}x${H}:fps=${FPS},eq=brightness=-0.12,setsar=1[p${j}]`),
@@ -459,15 +474,14 @@ await ff(['-i', joined, '-i', narration, ...(music ? music.input : ['-f', 'lavfi
 const th = spec.thumbnail || {};
 const thumb = path.join(base, 'out', `${spec.slug}-thumb.jpg`);
 // Font size fits both the widest line (bold DejaVu is ~0.68 em per character) and ~300 px of height.
-const thLines = wrap(th.text || spec.hook || spec.title, 18).split('\n');
-const thText = textFile('thumb.txt', thLines.join('\n'));
+const thLines = wrap(safe('thumbnail', th.text || spec.hook || spec.title), 18).split('\n');
 const thSize = Math.max(56, Math.min(110, Math.floor(1180 / (0.68 * Math.max(...thLines.map((l) => l.length)))), Math.floor(300 / (1.18 * thLines.length))));
 const thY = Math.round((FOCUS_Y[th.focus] ?? FOCUS_Y.center) * 1280 / 2880);
 await ff(['-i', imageFiles[th.image ?? 0], '-i', LOGO, '-filter_complex', [
   `[0:v]${photoOf.has(th.image ?? 0) || fbOf.has(th.image ?? 0) ? 'scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720' : `scale=1280:1280:flags=lanczos,crop=1280:720:0:${thY}`},eq=saturation=1.15:contrast=1.05[bg]`,
   `[1:v]scale=150:150[lg]`,
-  `[bg][lg]overlay=28:24,${draw(thText, `fontsize=${thSize}:fontcolor=0xFFD54A:borderw=6:bordercolor=0x2a0f00:line_spacing=10:` +
-    `box=1:boxcolor=0x000000@0.45:boxborderw=24:x=(w-text_w)/2:y=h-text_h-44`)}[v]`,
+  `[bg][lg]overlay=28:24,${drawLines({ font: FONT, esc, lines: thLines, files: (n) => path.join(work, `thumb-${n}.txt`), size: thSize,
+    color: '0xFFD54A', y: { bottom: 'h-44' }, box: '0x000000@0.45', pad: [10, 24], extra: 'borderw=6:bordercolor=0x2a0f00' }).filter}[v]`,
 ].join(';'), '-map', '[v]', '-frames:v', '1', '-q:v', '2', thumb]);
 
 // Two Chrome-drawn variants (story/cover.mjs): 3-5 huge Hindi words (thumbnail.hi), saffron/gold, a clean border,

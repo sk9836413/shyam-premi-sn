@@ -47,6 +47,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { DISPLAY, displayFaces } from '../story/glyphs.mjs';
 import { metaAiParam } from './ai-disclosure.mjs';
 import { esc, renderCards } from './photo-cards.mjs';
 
@@ -233,12 +234,12 @@ const EMOJI = "'Noto Color Emoji','Segoe UI Emoji','Apple Color Emoji'";
 export function storyHtml({ image, head }) {
   const [line1, line2] = head;
   return `<!doctype html><html lang="hi"><head><meta charset="utf-8"><style>
-@font-face{font-family:'Yatra';src:url('${fileUrl(path.join(FONTS, 'YatraOne-Regular.ttf'))}')}
+${displayFaces((f) => fileUrl(path.join(FONTS, f)))}
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:${SW}px;height:${SH}px;overflow:hidden;background:#1a0800}
 .bg{position:absolute;inset:-60px;width:${SW + 120}px;height:${SH + 120}px;object-fit:cover;filter:blur(34px) brightness(.42) saturate(1.2)}
 .head{position:absolute;left:40px;right:40px;top:236px;text-align:center}
-.l1{font-family:'Yatra',${EMOJI},sans-serif;font-size:82px;line-height:1.15;color:#FFD54A;white-space:nowrap;
+.l1{font-weight:700;font-family:${DISPLAY},${EMOJI},sans-serif;font-size:82px;line-height:1.15;color:#FFD54A;white-space:nowrap;
   text-shadow:0 0 18px rgba(255,140,0,.5),0 4px 0 #5a1f00,0 8px 22px rgba(0,0,0,.8)}
 .l2{font-family:Arial,sans-serif;font-size:42px;letter-spacing:2px;color:#fff;margin-top:8px;text-shadow:0 2px 10px #000}
 .card{position:absolute;left:66px;top:452px;width:948px;height:1185px;border:5px solid #FFD54A;border-radius:28px;overflow:hidden;

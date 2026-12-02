@@ -1,0 +1,37 @@
+# One-off proof of the on-screen text fixes (owner, 2 Dec 2026: "□" at subtitle line ends, "जी" drawn like "जो",
+# "दादी जी कादरबार"). Renders still frames only (no video, nothing is published) with the same runner, ffmpeg, fonts
+# and Chrome as the daily renders, because the "□" only appeared with the runner's ffmpeg. Manual only.
+# Result: the run's artifact "text-proof" (old vs new PNGs, scripts/text-proof.mjs).
+name: Text proof (stills)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SUB_FONT: /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
+    steps:
+      - uses: actions/checkout@v4
+      - name: The code before the fix (for the "old" pictures)
+        run: git fetch -q --depth=1 origin 279b86c1b3500ccdb42e83cd344f1c7abf70faba
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-color-emoji > /dev/null
+          echo "CHROME=$(command -v google-chrome || command -v chromium || command -v chromium-browser)" >> "$GITHUB_ENV"
+          ffmpeg -hide_banner -version | head -1
+      - name: Stills
+        run: node scripts/text-proof.mjs proof
+      - uses: actions/upload-artifact@v4
+        with:
+          name: text-proof
+          path: proof/*.png
+          retention-days: 14

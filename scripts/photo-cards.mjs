@@ -12,6 +12,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { DISPLAY, displayFaces } from '../story/glyphs.mjs';
 
 export const W = 1080;
 export const H = 1350;
@@ -23,7 +24,7 @@ const url = (file) => pathToFileURL(path.resolve(file)).href;
 const font = (name, file) => `@font-face{font-family:'${name}';src:url('${url(path.join(FONTS, file))}')}`;
 const EMOJI = "'Noto Color Emoji','Segoe UI Emoji','Apple Color Emoji'";
 
-const BASE = `${font('Yatra', 'YatraOne-Regular.ttf')}${font('Tiro', 'TiroDevanagariHindi-Regular.ttf')}
+const BASE = `${displayFaces((f) => url(path.join(FONTS, f)))}${font('Tiro', 'TiroDevanagariHindi-Regular.ttf')}
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:${W}px;height:${H}px;overflow:hidden;background:#1a0800}
 body{position:relative;font-family:'Tiro',${EMOJI},serif;color:#fff}
@@ -31,11 +32,11 @@ body{position:relative;font-family:'Tiro',${EMOJI},serif;color:#fff}
 .top{position:absolute;left:0;right:0;top:0;height:480px;background:linear-gradient(to bottom,rgba(26,8,0,.82),rgba(26,8,0,.55) 55%,rgba(26,8,0,0))}
 .bottom{position:absolute;left:0;right:0;bottom:0;height:620px;background:linear-gradient(to top,rgba(26,8,0,.95),rgba(26,8,0,.8) 55%,rgba(26,8,0,0))}
 .head{position:absolute;left:50px;right:50px;top:54px;text-align:center}
-.big{font-family:'Yatra',${EMOJI},sans-serif;font-size:112px;line-height:1.1;color:#FFD54A;
+.big{font-weight:700;font-family:${DISPLAY},${EMOJI},sans-serif;font-size:112px;line-height:1.1;color:#FFD54A;
   text-shadow:0 0 18px rgba(255,140,0,.5),0 5px 0 #5a1f00,0 8px 22px rgba(0,0,0,.8)}
-.line{font-family:'Yatra',${EMOJI},sans-serif;font-size:56px;line-height:1.25;color:#fff;margin-top:10px;text-shadow:0 3px 12px rgba(0,0,0,.95)}
+.line{font-weight:700;font-family:${DISPLAY},${EMOJI},sans-serif;font-size:56px;line-height:1.25;color:#fff;margin-top:10px;text-shadow:0 3px 12px rgba(0,0,0,.95)}
 .foot{position:absolute;left:56px;right:56px;bottom:92px;text-align:center}
-.place{font-family:'Yatra',${EMOJI},sans-serif;font-size:58px;line-height:1.2;color:#FFD54A;text-shadow:0 3px 12px rgba(0,0,0,.9)}
+.place{font-weight:700;font-family:${DISPLAY},${EMOJI},sans-serif;font-size:58px;line-height:1.2;color:#FFD54A;text-shadow:0 3px 12px rgba(0,0,0,.9)}
 .text{font-size:46px;line-height:1.38;color:#fff;margin-top:16px;text-shadow:0 2px 10px rgba(0,0,0,.95)}
 .q{display:inline-block;margin-top:22px;padding:18px 30px;border:3px solid #FFD54A;border-radius:22px;background:rgba(90,31,0,.55);
   font-size:44px;line-height:1.35;color:#fff}
@@ -76,11 +77,11 @@ body{background:radial-gradient(circle at 50% 38%,#fff6df 0%,#ffe2a8 45%,#f6b45c
 .mandala{position:absolute;left:50%;top:50%;width:1500px;height:1500px;margin:-750px 0 0 -750px;border-radius:50%;opacity:.16;
   background:repeating-conic-gradient(from 0deg,#b34700 0 4deg,transparent 4deg 15deg),radial-gradient(circle,transparent 30%,#b34700 30.4%,transparent 31%,transparent 44%,#b34700 44.4%,transparent 45%)}
 .card{position:absolute;left:70px;right:70px;top:120px;bottom:150px;display:flex;flex-direction:column;justify-content:center;text-align:center}
-.title{font-family:'Yatra',${EMOJI},sans-serif;font-size:76px;color:#8a1c00;line-height:1.1}
+.title{font-weight:700;font-family:${DISPLAY},${EMOJI},sans-serif;font-size:76px;color:#8a1c00;line-height:1.1}
 .diya{font-size:60px;margin-top:6px}
 .quote{font-size:${size}px;line-height:1.42;color:#3d1000;margin-top:40px;font-weight:600}
 .ql{white-space:nowrap}
-.src{font-family:'Yatra',${EMOJI},sans-serif;font-size:44px;color:#9c3a00;margin-top:30px}
+.src{font-weight:700;font-family:${DISPLAY},${EMOJI},sans-serif;font-size:44px;color:#9c3a00;margin-top:30px}
 .mean{font-size:38px;line-height:1.4;color:#5a2300;margin-top:36px;padding-top:30px;border-top:3px solid rgba(138,28,0,.35)}
 .frame{border-color:rgba(138,28,0,.55)}
 .brand2{position:absolute;left:0;right:0;bottom:56px;text-align:center;font-family:Arial,'Tiro',sans-serif;font-size:28px;letter-spacing:2px;color:#7a2a00}`, `
@@ -94,8 +95,8 @@ ${card.meaning ? `<div class="mean">${esc(card.meaning)}</div>` : ''}</div>
 function factCover(card) {
   return page(`.photo{object-position:${card.focus || 'center'}}
 .ttl{position:absolute;left:56px;right:56px;bottom:120px;text-align:center}
-.kick{display:inline-block;padding:10px 26px;border-radius:40px;background:#FFD54A;color:#5a1f00;font-family:'Yatra',${EMOJI},sans-serif;font-size:40px}
-.name{font-family:'Yatra',${EMOJI},sans-serif;font-size:96px;line-height:1.12;color:#fff;margin-top:22px;text-shadow:0 4px 16px #000}
+.kick{display:inline-block;padding:10px 26px;border-radius:40px;background:#FFD54A;color:#5a1f00;font-weight:700;font-family:${DISPLAY},${EMOJI},sans-serif;font-size:40px}
+.name{font-weight:700;font-family:${DISPLAY},${EMOJI},sans-serif;font-size:96px;line-height:1.12;color:#fff;margin-top:22px;text-shadow:0 4px 16px #000}
 .sub{font-size:46px;line-height:1.3;color:#FFD54A;margin-top:14px;text-shadow:0 2px 10px #000}
 .swipe{position:absolute;right:40px;top:50%;font-family:Arial,'Tiro',sans-serif;font-size:30px;color:#fff;background:rgba(0,0,0,.45);padding:10px 18px;border-radius:30px}`, `
 <img class="photo" src="${url(card.image)}"><div class="bottom" style="height:760px"></div>
@@ -107,10 +108,10 @@ ${source(card)}<div class="brand">${BRAND}</div>`);
 function fact(card) {
   return page(`.photo{object-position:${card.focus || 'center'};filter:blur(3px) brightness(.42) saturate(1.1);transform:scale(1.04)}
 .box{position:absolute;left:70px;right:70px;top:150px;bottom:150px;display:flex;flex-direction:column;justify-content:center;text-align:center}
-.num{width:132px;height:132px;margin:0 auto;border-radius:50%;background:#FFD54A;color:#5a1f00;font-family:'Yatra',${EMOJI},sans-serif;font-size:76px;line-height:140px}
+.num{width:132px;height:132px;margin:0 auto;border-radius:50%;background:#FFD54A;color:#5a1f00;font-weight:700;font-family:${DISPLAY},${EMOJI},sans-serif;font-size:76px;line-height:140px}
 .dev{font-size:60px;line-height:1.42;margin-top:44px;text-shadow:0 2px 12px #000}
 .rom{font-family:Arial,'Tiro',sans-serif;font-size:34px;line-height:1.4;color:#FFE08A;margin-top:34px;text-shadow:0 2px 8px #000}
-.of{position:absolute;left:0;right:0;top:64px;text-align:center;font-family:'Yatra',${EMOJI},sans-serif;font-size:40px;color:#FFD54A}`, `
+.of{position:absolute;left:0;right:0;top:64px;text-align:center;font-weight:700;font-family:${DISPLAY},${EMOJI},sans-serif;font-size:40px;color:#FFD54A}`, `
 <img class="photo" src="${url(card.image)}">
 <div class="of">${esc(card.title || '')}</div>
 <div class="box fit" data-fixed><div class="num">${esc(card.n)}</div><div class="dev">${esc(card.dev)}</div>${card.roman ? `<div class="rom">${esc(card.roman)}</div>` : ''}</div>
