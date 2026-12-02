@@ -116,6 +116,186 @@
       "stills": [],
       "receipts": 2,
       "status": "done"
+    },
+    "1a231ffd4a3c8214": {
+      "subject": "Shyam photos",
+      "day": "2026-12-01",
+      "thread": "1a231ffd4a3c8214",
+      "first_seen": "2026-12-02",
+      "subj": {
+        "kind": "shyam",
+        "deity": "shyam",
+        "place": null,
+        "festival": null,
+        "temple": null,
+        "slug": "shyam-baba-darshan-own"
+      },
+      "files": {
+        "att:IMG_2669.jpeg:531229": {
+          "name": "IMG_2669.jpeg",
+          "status": "held",
+          "why": "is photo mein camera ki jaankari (EXIF) nahi hai: ye WhatsApp forward / internet / AI wali photo lagti hai, isliye \"asli darshan\" mein nahi lagegi. Apne phone camera se li hui original photo bhejein (attach karte waqt \"original / actual size\")"
+        },
+        "att:IMG_2670.jpeg:689148": {
+          "name": "IMG_2670.jpeg",
+          "status": "held",
+          "why": "is photo mein camera ki jaankari (EXIF) nahi hai: ye WhatsApp forward / internet / AI wali photo lagti hai, isliye \"asli darshan\" mein nahi lagegi. Apne phone camera se li hui original photo bhejein (attach karte waqt \"original / actual size\")"
+        },
+        "att:IMG_2671.jpeg:835406": {
+          "name": "IMG_2671.jpeg",
+          "status": "held",
+          "why": "is photo mein camera ki jaankari (EXIF) nahi hai: ye WhatsApp forward / internet / AI wali photo lagti hai, isliye \"asli darshan\" mein nahi lagegi. Apne phone camera se li hui original photo bhejein (attach karte waqt \"original / actual size\")"
+        }
+      },
+      "clips": [],
+      "stills": [],
+      "receipts": 1,
+      "status": "done"
+    },
+    "1a23278367ed713c": {
+      "subject": "Rani sati dadi",
+      "day": "2026-12-01",
+      "thread": "1a23278367ed713c",
+      "first_seen": "2026-12-02",
+      "subj": {
+        "kind": "dadi",
+        "deity": "devi",
+        "place": null,
+        "festival": null,
+        "temple": "rani-sati-dadi",
+        "slug": "rani-sati-dadi-own"
+      },
+      "files": {
+        "att:IMG_2677.jpeg:102985": {
+          "name": "IMG_2677.jpeg",
+          "status": "rejected",
+          "why": "photo bahut chhoti hai (480x640, kam se kam 600 px)"
+        },
+        "att:IMG_2678.jpeg:115639": {
+          "name": "IMG_2678.jpeg",
+          "status": "rejected",
+          "why": "photo bahut chhoti hai (477x643, kam se kam 600 px)"
+        },
+        "att:IMG_2676.jpeg:191685": {
+          "name": "IMG_2676.jpeg",
+          "status": "held",
+          "why": "is photo mein camera ki jaankari (EXIF) nahi hai: ye WhatsApp forward / internet / AI wali photo lagti hai, isliye \"asli darshan\" mein nahi lagegi. Apne phone camera se li hui original photo bhejein (attach karte waqt \"original / actual size\")"
+        }
+      },
+      "clips": [],
+      "stills": [],
+      "receipts": 1,
+      "status": "done"
+    },
+    "1a232d50cb04ab2b": {
+      "subject": "Shyam baba",
+      "day": "2026-12-01",
+      "thread": "1a232d50cb04ab2b",
+      "first_seen": "2026-12-02",
+      "subj": {
+        "kind": "shyam",
+        "deity": "shyam",
+        "place": null,
+        "festival": null,
+        "temple": null,
+        "slug": "shyam-baba-darshan-own"
+      },
+      "files": {
+        "att:IMG_2680.jpeg:405376": {
+          "name": "IMG_2680.jpeg",
+          "status": "held",
+          "why": "is photo mein camera ki jaankari (EXIF) nahi hai: ye WhatsApp forward / internet / AI wali photo lagti hai, isliye \"asli darshan\" mein nahi lagegi. Apne phone camera se li hui original photo bhejein (attach karte waqt \"original / actual size\")"
+        },
+        "att:IMG_2679.jpeg:374126": {
+          "name": "IMG_2679.jpeg",
+          "status": "held",
+          "why": "is photo mein camera ki jaankari (EXIF) nahi hai: ye WhatsApp forward / internet / AI wali photo lagti hai, isliye \"asli darshan\" mein nahi lagegi. Apne phone camera se li hui original photo bhejein (attach karte waqt \"original / actual size\")"
+        },
+        "att:IMG_2681.jpeg:406076": {
+          "name": "IMG_2681.jpeg",
+          "status": "held",
+          "why": "is photo mein camera ki jaankari (EXIF) nahi hai: ye WhatsApp forward / internet / AI wali photo lagti hai, isliye \"asli darshan\" mein nahi lagegi. Apne phone camera se li hui original photo bhejein (attach karte waqt \"original / actual size\")"
+        }
+      },
+      "clips": [],
+      "stills": [],
+      "receipts": 1,
+      "status": "done"
+    },
+    "1a232d79865ed66d": {
+      "subject": "Shyam baba",
+      "day": "2026-12-01",
+      "thread": "1a232d79865ed66d",
+      "first_seen": "2026-12-02",
+      "subj": {
+        "kind": "shyam",
+        "deity": "shyam",
+        "place": null,
+        "festival": null,
+        "temple": null,
+        "slug": "shyam-baba-darshan-own"
+      },
+      "files": {
+        "att:IMG_2684.jpeg:647293": {
+          "name": "IMG_2684.jpeg",
+          "status": "held",
+          "why": "is photo mein camera ki jaankari (EXIF) nahi hai: ye WhatsApp forward / internet / AI wali photo lagti hai, isliye \"asli darshan\" mein nahi lagegi. Apne phone camera se li hui original photo bhejein (attach karte waqt \"original / actual size\")"
+        }
+      },
+      "clips": [],
+      "stills": [],
+      "receipts": 1,
+      "status": "done"
+    },
+    "1a232d8b3274ce44": {
+      "subject": "Shyam baba",
+      "day": "2026-12-01",
+      "thread": "1a232d8b3274ce44",
+      "first_seen": "2026-12-02",
+      "subj": {
+        "kind": "shyam",
+        "deity": "shyam",
+        "place": null,
+        "festival": null,
+        "temple": null,
+        "slug": "shyam-baba-darshan-own"
+      },
+      "files": {
+        "att:1000010245.jpg:335825": {
+          "name": "1000010245.jpg",
+          "status": "held",
+          "why": "is photo mein camera ki jaankari (EXIF) nahi hai: ye WhatsApp forward / internet / AI wali photo lagti hai, isliye \"asli darshan\" mein nahi lagegi. Apne phone camera se li hui original photo bhejein (attach karte waqt \"original / actual size\")"
+        }
+      },
+      "clips": [],
+      "stills": [],
+      "receipts": 1,
+      "status": "done"
+    },
+    "1a232db6a906d321": {
+      "subject": "Dhadhan sati dadi",
+      "day": "2026-12-01",
+      "thread": "1a232db6a906d321",
+      "first_seen": "2026-12-02",
+      "subj": {
+        "kind": "dadi",
+        "deity": "devi",
+        "place": null,
+        "festival": null,
+        "temple": "rani-sati-dadi",
+        "slug": "rani-sati-dadi-own"
+      },
+      "files": {
+        "att:1000010247.jpg:510601": {
+          "name": "1000010247.jpg",
+          "status": "held",
+          "why": "is photo mein camera ki jaankari (EXIF) nahi hai: ye WhatsApp forward / internet / AI wali photo lagti hai, isliye \"asli darshan\" mein nahi lagegi. Apne phone camera se li hui original photo bhejein (attach karte waqt \"original / actual size\")"
+        }
+      },
+      "clips": [],
+      "stills": [],
+      "receipts": 1,
+      "status": "done"
     }
   }
 }
