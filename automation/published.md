@@ -373,3 +373,4 @@
 - 2026-12-03-facts-ramayan-06-saat-saal-vriksh | youtube: https://youtube.com/shorts/yu030GQLvZE (public at 2026-12-03T11:30:00.000Z) | facts ramayan/illustrated, 33 s, made 02 Dec 12:46 IST | social: fb: https://www.facebook.com/reel/1484469736985257 (scheduled 2026-12-03T11:30:00.000Z) | ig: pending 2026-12-03T11:30:00.000Z
 - 2026-12-03-kailash-nandi-ki-pratiksha | claim: 2026-12-03 kailash by run 46815493787.1 at 2026-12-02T08:10:51.117Z
 - 2026-12-03-kailash-nandi-ki-pratiksha | youtube: https://youtube.com/shorts/Fquk3mzfPYQ (public at 2026-12-03T02:30:00.000Z) | Kailash Parivar (mini, realistic, 42.29 s, clips 2, lip-sync 3/3, 61.2 GPU min), made 02 Dec 13:41 IST | social: fb: https://www.facebook.com/reel/1488816180014678 (scheduled 2026-12-03T02:30:00.000Z) | ig: pending 2026-12-03T02:30:00.000Z
+- 2026-12-02-noon-shrinathji-nathdwara | instagram: https://www.instagram.com/reel/DgcZS4BS0Gy/
