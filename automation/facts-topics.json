@@ -5882,6 +5882,66 @@
     "added": "2026-12-01"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-trishanku-latka",
+   "p": 2,
+   "deity": "ram",
+   "name": "Trishanku (Ramayan)",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Trishanku aasmaan mein latka kyun?",
+   "hook_hi": "त्रिशंकु आसमान में लटके क्यों?",
+   "angle": "Valmiki Bal Kand: Trishanku sashareer swarg jaana chahte the, Vishwamitra ne bheja; devtaon ne neeche dhakela, aur Vishwamitra ne beech mein ruk kar naye tare banaye. Granth ke shabd, bina modern vyakhya.",
+   "cite": {
+    "work": "TODO: verify (Valmiki Ramayan, Bal Kand, Trishanku prasang)",
+    "ref": "TODO: verify (Bal Kand, sarg ~57-59)"
+   },
+   "sources": [],
+   "keywords": [
+    "trishanku",
+    "vishwamitra"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-02",
+    "refs": [
+     "https://youtube.com/shorts/vShsVhRKg20"
+    ],
+    "added": "2026-12-02"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-yudhishthir-aadha-jhooth",
+   "p": 2,
+   "deity": "krishna",
+   "name": "Yudhishthir ka aadha jhooth",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Yudhishthir ne aadha jhooth kyun bola?",
+   "hook_hi": "युधिष्ठिर ने आधा झूठ क्यों बोला?",
+   "angle": "Drona Parv: Krishna ki salah par Yudhishthir ne 'Ashwatthama hato, naro va kunjaro va' kaha; aadha sach, aadha jhooth. Granth ke shabd aur unke parinaam, bina koi nishkarsh.",
+   "cite": {
+    "work": "TODO: verify (Mahabharat, Drona Parv, Ashwatthama-vadh prasang)",
+    "ref": "TODO: verify (Drona Parv, adhyay)"
+   },
+   "sources": [],
+   "keywords": [
+    "yudhishthir",
+    "ashwatthama"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-02",
+    "refs": [
+     "https://youtube.com/shorts/M8yENrLFtQA"
+    ],
+    "added": "2026-12-02"
+   },
+   "status": "idea"
   }
  ]
 }
