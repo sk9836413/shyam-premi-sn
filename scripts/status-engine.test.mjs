@@ -397,7 +397,7 @@ test('SEO / GEO (1 Dec 2026): answer-first description (the date), searched phra
   for (const p of placements(festivals).filter((x) => x.date >= '2026-12-02')) {
     const s = buildVariant(buildFamily(p.festival, '.'), p);
     const first = s.youtube_description.split('\n')[0];
-    assert.match(first, new RegExp(`^.+ ${p.festival.date.slice(0, 4)} kab hai\? \w+day, \d{1,2} \w+ \d{4} \(Drik Panchang aur Prokerala, New Delhi\)\.`), s.slug);
+    assert.ok(first.includes(` ${p.festival.date.slice(0, 4)} kab hai? `) && first.includes('(Drik Panchang aur Prokerala, New Delhi).') && /day, \d{1,2} [A-Z][a-z]+ \d{4}/.test(first), `${s.slug}: ${first}`);
     const ig = s.instagram_caption.split('\n');
     assert.equal(ig[0].split(' | ')[0], s.youtube_title.split(' | ')[0], s.slug);
     assert.ok(ig.length <= 4, s.slug);
