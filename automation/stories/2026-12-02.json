@@ -20,17 +20,18 @@
       "type": "video",
       "source": "2026-12-02-status-rani-sati-dadi-vivah-utsav",
       "fb": {
-        "claim": {
-          "run": "46811922368.1",
-          "at": "2026-12-02T04:57:55.350Z"
-        }
+        "id": "1699595128543684",
+        "at": "2026-12-02T04:58:19.672Z"
       },
       "ig": {
-        "claim": {
-          "run": "46811922368.1",
-          "at": "2026-12-02T04:57:55.350Z"
-        }
-      }
+        "id": "18149615206597073",
+        "at": "2026-12-02T04:59:04.906Z"
+      },
+      "seconds": {
+        "source": 19,
+        "story": 18.6
+      },
+      "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-02-video.mp4"
     }
   ]
 }
