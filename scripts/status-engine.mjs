@@ -242,6 +242,7 @@ const mantraSource = (scenes, fallback) => {
   return Object.values(MANTRA).find(([t]) => t === m)?.[1] || fallback || 'parampara';
 };
 const dateText = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const weekdayText = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-IN', { weekday: 'long', timeZone: 'UTC' });
 
 /** The 3 pictures (base scene indices) of variant k. */
 export function picksFor(content, p) {
@@ -264,7 +265,7 @@ function reuseAssets(scene, j, base, dir) {
 
 /** Shared by festival variants, day status Shorts and the daily darshan series (scripts/daily-darshan.mjs): hook on the
  *  first frame, the status ask (cta pill) on every scene, loop. */
-export function compose({ base, scenes, hook, slug, date, title, name, desc, hashtags, tags, festival, wish, extra = {} }) {
+export function compose({ base, scenes, hook, slug, date, title, name, desc, hashtags, tags, festival, wish, answerName, dateName, extra = {} }) {
   const s = scenes.map((x) => { const c = faceFirst(clone(x)); delete c.endcard; c.hold = Math.min(c.hold || STATUS_HOLD, STATUS_HOLD); return c; });
   // Frame 0 = the deity's face (research 20 Nov 2026), moving where possible (feed audit 17 Nov 2026: animated first
   // scenes held viewers): a deity scene with a clip, else a deity scene, else a scene with a clip, else the first pick.
@@ -276,11 +277,20 @@ export function compose({ base, scenes, hook, slug, date, title, name, desc, has
   first.big = hook.hi;
   first.tts = joinTts(hook.say, first.tts);
   first.sub = `${noEmoji(hook.roman)}! ${first.sub}`;
-  const greet = wishFor(wish ?? base.wish, name.hi);
+  // (a lead variant's title name says "... कब है": the greeting, kicker and first tags use the festival's own name)
+  const own = answerName || name;
+  const greet = wishFor(wish ?? base.wish, own.hi);
   const mantraSrc = mantraSource(s, base.mantra_source);
   const year = (date || '').slice(0, 4);
   const firstRoman = noEmoji(hook.roman);
+  // SEO / GEO (owner, 1 Dec 2026): a festival's description opens with the answer to "<festival> kab hai" (the date, two
+  // panchang sources), before the greeting; the title's searched phrase opens the Instagram caption (Roman: the caption's
+  // Hindi stays in the greeting and send lines, validate.mjs).
+  const fest = dateName || own;
+  const answer = festival ? `${fest.en} ${festival.slice(0, 4)} kab hai? ${weekdayText(festival)}, ${dateText(festival)} (Drik Panchang aur Prokerala, New Delhi). ${fest.hi}: ${dateText(festival)}.` : '';
+  const searched = String(title || '').split(' | ')[0].replace(/\s*#Shorts$/i, '').trim();
   const description = [
+    ...(answer ? [answer] : []),
     `${firstRoman}! ${desc}. WhatsApp status ke liye sundar video.`,
     `${hook.hi} ${noEmoji(s[0].line || '')}`.trim(),
     greet.line,
@@ -291,21 +301,21 @@ export function compose({ base, scenes, hook, slug, date, title, name, desc, has
     'Shyam Premi SN ki taraf se aapko aur aapke parivaar ko dher saari shubhkamnayein. Jai Shree Shyam 🙏',
     'Achha lage to Like karein, apno ko bhejein aur channel Subscribe karein.',
     hashtags.join(' '),
-    ...(festival ? [`Tithi: Drik Panchang aur Prokerala (New Delhi), ${dateText(festival)}.`] : []),
     'Chitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.',
   ].join('\n');
   // Search is the proven traffic of status Shorts (Gopashtami Status 2026: 95% of views from YouTube search), so the tags
   // carry the searched forms first: "<Festival> status (2026)", "whatsapp status", "status video" and the Hindi forms.
-  const allTags = [...new Set([`${name.en} status`, ...(festival ? [`${name.en} status ${year}`] : []), `${name.hi} स्टेटस`, `${name.en} whatsapp status`,
+  const allTags = [...new Set([...(own.en !== name.en ? [`${own.en} status ${year}`, `${name.en} ${year}`] : []), `${name.en} status`, ...(festival ? [`${name.en} status ${year}`] : []), `${name.hi} स्टेटस`, `${name.en} whatsapp status`,
     `${name.en} status video`, `${name.hi} स्टेटस वीडियो`, `${name.hi} व्हाट्सएप स्टेटस`, ...tags, 'Shyam Premi SN'])].slice(0, 15);
   const rest = s[0].sub.replace(/^[^!]*!\s*/, '');
   // Instagram: short and relevant (research 20 Nov 2026: 3-5 hashtags, no stuffing); the greeting and the send line in
   // Hindi, the same words as the video's last seconds. Facebook's text is composed by scripts/fb.mjs (greeting, no ask).
-  const igCaption = [greet.line, `${hook.roman} ${rest}`.trim(), SEND_PILL, [...new Set(hashtags)].slice(0, IG_TAGS_MAX).join(' ')].join('\n');
+  const roman = searched && !/[ऀ-ॿ]/.test(searched) ? `${searched} | ${noEmoji(hook.roman)}` : `${hook.roman} ${rest}`.trim();
+  const igCaption = [roman, greet.line, SEND_PILL, [...new Set(hashtags)].slice(0, IG_TAGS_MAX).join(' ')].join('\n');
   const fbCaption = [hook.roman, rest, hashtags.slice(0, 3).join(' ')].join('\n');
   return {
     slug, format: 'status', loop: true, date, ...(festival ? { festival_date: festival } : {}), festival: base.festival || name.en,
-    family: base.slug, title: 'Shyam Premi SN', kicker: kicker(name.en), playlist: base.playlist, voice: base.voice || 'hf_alpha',
+    family: base.slug, title: 'Shyam Premi SN', kicker: kicker(own.en), playlist: base.playlist, voice: base.voice || 'hf_alpha',
     signoff: base.signoff || 'Jai Shree Shyam', style: base.style || STYLE, cta: CTA, share_line: SHARE_LINE,
     send: { pre: greet.pre, big: greet.big, pill: SEND_PILL, seconds: SEND_SECONDS }, greeting: greet.line, status_name: { en: name.en, hi: name.hi },
     ...(mantraSrc ? { mantra_source: mantraSrc } : {}), ...extra,
@@ -327,7 +337,7 @@ export function buildVariant(base, p, { dir } = {}) {
   const tags = base.tags || t.tags || String(base.youtube_tags || '').split(',').map((x) => x.trim()).filter(Boolean);
   return compose({
     base, scenes, hook: hookFor(p), slug: slugOf(p), date: p.date, title: titleOf(p), name: p.name, desc, hashtags, tags,
-    festival: f.date, wish: base.wish || t.wish, extra: { publish_at: p.at, variant: p.k + 1, slot: p.slot },
+    festival: f.date, wish: base.wish || t.wish, answerName: p.hook_name, dateName: f.names?.[0] || p.name, extra: { publish_at: p.at, variant: p.k + 1, slot: p.slot },
   });
 }
 

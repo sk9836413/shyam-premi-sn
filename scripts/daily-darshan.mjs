@@ -285,7 +285,7 @@ export function buildSpecial(sp, { outDir = path.join(ROOT, 'story', 'daily-dars
   if (real.length) spec.youtube_description = spec.youtube_description.replace(/Chitra AI dwara banaye gaye hain \(sanketik\)\./, picsLine);
   const ig = spec.instagram_caption.split('\n');
   ig.splice(ig.length - 1, 0, picsLine);
-  spec.instagram_caption = [searched, ...ig].join('\n');
+  spec.instagram_caption = ig.join('\n'); // (status-engine compose already opens it with the searched phrase)
   // Facebook: the spec keeps a Roman caption (validate.mjs); scripts/fb.mjs composes the posted text (a Devanagari bhaav
   // line with a question, the Dadi's own 3 hashtags) and adds the picture line (pics_line).
   spec.facebook_caption = `${searched}\n${spec.facebook_caption}`;

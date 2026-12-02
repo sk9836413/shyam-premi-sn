@@ -391,3 +391,16 @@ describe('lead time (owner, 1 Dec 2026: festival and Ekadashi status 2-3 days ea
     }
   });
 });
+
+test('SEO / GEO (1 Dec 2026): answer-first description (the date), searched phrase first on Instagram, lead greeting uses the plain name', () => {
+  const festivals = loadFestivals('.');
+  for (const p of placements(festivals).filter((x) => x.date >= '2026-12-02')) {
+    const s = buildVariant(buildFamily(p.festival, '.'), p);
+    const first = s.youtube_description.split('\n')[0];
+    assert.match(first, new RegExp(`^.+ ${p.festival.date.slice(0, 4)} kab hai\? \w+day, \d{1,2} \w+ \d{4} \(Drik Panchang aur Prokerala, New Delhi\)\.`), s.slug);
+    const ig = s.instagram_caption.split('\n');
+    assert.equal(ig[0].split(' | ')[0], s.youtube_title.split(' | ')[0], s.slug);
+    assert.ok(ig.length <= 4, s.slug);
+    assert.doesNotMatch(s.send.big + (s.send.pre || ''), /कब है/, s.slug);
+  }
+});
