@@ -1,0 +1,192 @@
+{
+  "slug": "2026-12-02-noon-shrinathji-nathdwara",
+  "format": "dialogue",
+  "title": "Shrinath ji Nathdwara",
+  "kicker": "Dadi ki Kahani",
+  "playlist": "Mandir Itihas",
+  "temple": "shrinathji-nathdwara",
+  "next": "Pushkar Brahma Mandir",
+  "deity": "Shrinathji, Nathdwara (Mandir series, Krishna)",
+  "summary": "Shrinath ji Nathdwara: Govardhan se Mewar ki yatra (manyata), Raj Singh ka sanrakshan, Sihad ka pahiya (lok katha); agla: Pushkar Brahma Mandir",
+  "hook": "Shrinath ji Nathdwara kaise pahunche?",
+  "cover": "श्रीनाथ जी नाथद्वारा",
+  "style": "stylized 3D animated feature film look, soft warm cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "look": {
+    "setting": "on a lamplit flat rooftop terrace of a Mewar town house at blue dusk, Aravalli hills in the distance, a string of marigolds and a brass diya beside them",
+    "dadi": "a bottle-green silk saree with a gold zari border and a pale pink shawl",
+    "chhotu": "an orange Nehru-collar kurta with a navy vest and beige pyjama",
+    "light": "cool twilight blue light mixed with warm diya glow"
+  },
+  "visuals": {
+    "temple": {
+      "prompt": "Front view of the Shrinathji temple haveli at Nathdwara, Rajasthan: a large cream-coloured haveli-style temple with a golden kalash on top, devotees at the gate, warm golden light",
+      "real": true
+    },
+    "murti": {
+      "prompt": "Divine darshan of Shri Krishna as the child Shrinath ji, a dark-skinned boy with his left hand raised, a tall decorated crown, rich pichwai-style flower backdrop, marigold garlands and brass diyas, warm glow",
+      "real": false
+    },
+    "journey": {
+      "prompt": "A simple bullock cart carrying a covered sacred murti, with a few devotees walking beside it on a dusty road through Aravalli hills at sunrise, gentle respectful mood",
+      "real": false
+    },
+    "wheel": {
+      "prompt": "A bullock cart with its wheel sunk in soft mud beside a river in a quiet Rajasthan village, villagers and priests standing around with folded hands, soft golden light",
+      "real": false
+    },
+    "bhog": {
+      "prompt": "Brass plates of sweet prasad and a plate of laddoos in front of a flower-decorated temple doorway, devotees with folded hands, warm temple light",
+      "real": false
+    }
+  },
+  "lines": [
+    {
+      "who": "chhotu",
+      "tts": "नाथद्वारा के श्रीनाथ जी इतनी दूर से कैसे आए, दादी?",
+      "sub": "Nathdwara ke Shrinath ji itni door se kaise aaye, Dadi?",
+      "top": "temple"
+    },
+    {
+      "who": "dadi",
+      "tts": "सुनो बेटा, श्रीनाथ जी का मंदिर राजस्थान के नाथद्वारा में है। राजसमंद ज़िले में।",
+      "sub": "Suno beta, Shrinath ji ka mandir Rajasthan ke Nathdwara mein hai. Rajsamand zile mein.",
+      "top": "temple"
+    },
+    {
+      "who": "chhotu",
+      "tts": "श्रीनाथ जी हैं कौन से भगवान?",
+      "sub": "Shrinath ji hain kaun se Bhagwan?",
+      "top": "murti"
+    },
+    {
+      "who": "dadi",
+      "tts": "वे भगवान श्री कृष्ण का बाल रूप हैं। मान्यता है, वे गोवर्धन पर्वत के पास पूजे जाते थे।",
+      "sub": "Ve Bhagwan Shri Krishna ka baal roop hain. Manyata hai, ve Govardhan parvat ke paas puje jate the.",
+      "top": "murti"
+    },
+    {
+      "who": "chhotu",
+      "tts": "तो फिर वे राजस्थान कैसे पहुँचे?",
+      "sub": "To phir ve Rajasthan kaise pahunche?",
+      "top": "journey"
+    },
+    {
+      "who": "dadi",
+      "tts": "कहते हैं, मुग़ल काल में मूर्ति को सुरक्षित रखना ज़रूरी हो गया था। सेवक उसे लेकर निकले।",
+      "sub": "Kehte hain, Mughal kaal mein murti ko surakshit rakhna zaroori ho gaya tha. Sevak use lekar nikle.",
+      "top": "journey"
+    },
+    {
+      "who": "chhotu",
+      "tts": "सच में? फिर रास्ते में क्या हुआ?",
+      "sub": "Sach mein? Phir raaste mein kya hua?",
+      "top": "journey"
+    },
+    {
+      "who": "dadi",
+      "tts": "वे मेवाड़ पहुँचे। महाराणा राज सिंह ने उन्हें संरक्षण दिया।",
+      "sub": "Ve Mewar pahunche. Maharana Raj Singh ne unhein sanrakshan diya.",
+      "top": "journey"
+    },
+    {
+      "who": "chhotu",
+      "tts": "और नाथद्वारा नाम कैसे पड़ा?",
+      "sub": "Aur Nathdwara naam kaise pada?",
+      "top": "wheel"
+    },
+    {
+      "who": "dadi",
+      "tts": "लोक कथा है, सिहाड़ गाँव में रथ का पहिया मिट्टी में धँस गया। आगे नहीं बढ़ा।",
+      "sub": "Lok katha hai, Sihad gaon mein rath ka pahiya mitti mein dhans gaya. Aage nahin badha.",
+      "top": "wheel"
+    },
+    {
+      "who": "chhotu",
+      "tts": "अरे! फिर सब ने क्या किया?",
+      "sub": "Are! Phir sab ne kya kiya?",
+      "top": "wheel"
+    },
+    {
+      "who": "dadi",
+      "tts": "सबने इसे प्रभु की इच्छा माना। वहीं मंदिर बना, बनास नदी के किनारे।",
+      "sub": "Sabne ise Prabhu ki ichha mana. Wahin mandir bana, Banas nadi ke kinare.",
+      "top": "temple"
+    },
+    {
+      "who": "chhotu",
+      "tts": "तो नाथद्वारा का मतलब क्या हुआ?",
+      "sub": "To Nathdwara ka matlab kya hua?",
+      "top": "temple"
+    },
+    {
+      "who": "dadi",
+      "tts": "नाथ यानी प्रभु, और द्वार यानी दरवाज़ा। प्रभु का द्वार, बेटा।",
+      "sub": "Nath yani Prabhu, aur dwar yani darwaza. Prabhu ka dwar, beta.",
+      "top": "temple"
+    },
+    {
+      "who": "chhotu",
+      "tts": "वाह! वहाँ भक्त क्या करते हैं?",
+      "sub": "Wah! Wahan bhakt kya karte hain?",
+      "top": "bhog"
+    },
+    {
+      "who": "dadi",
+      "tts": "झाँकी के दर्शन करते हैं। श्रीनाथ जी को रोज़ भोग लगता है। भक्त प्रेम से प्रसाद लेते हैं।",
+      "sub": "Jhanki ke darshan karte hain. Shrinath ji ko roz bhog lagta hai. Bhakt prem se prasad lete hain.",
+      "top": "bhog"
+    },
+    {
+      "who": "chhotu",
+      "tts": "श्रीनाथ जी की झाँकी कितनी सुंदर होगी, है ना?",
+      "sub": "Shrinath ji ki jhanki kitni sundar hogi, hai na?",
+      "top": "murti"
+    },
+    {
+      "who": "dadi",
+      "tts": "हाँ बेटा। बहुत सुंदर शृंगार, और हर दर्शन का अपना भाव।",
+      "sub": "Haan beta. Bahut sundar shringar, aur har darshan ka apna bhav.",
+      "top": "murti"
+    },
+    {
+      "who": "chhotu",
+      "tts": "दादी, कल किस मंदिर की कहानी सुनाओगी?",
+      "sub": "Dadi, kal kis mandir ki kahani sunaogi?",
+      "top": "end"
+    },
+    {
+      "who": "dadi",
+      "tts": "कल सुनाऊँगी पुष्कर के ब्रह्मा मंदिर की। लाइक, शेयर, सब्सक्राइब करना! जय श्रीनाथ जी!",
+      "sub": "Kal sunaungi Pushkar ke Brahma Mandir ki. Like, Share, Subscribe karna! Jai Shrinath ji!",
+      "top": "end"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Shrinathji, a form of Shri Krishna worshipped at Govardhan hill, was installed in a new temple at Sihad village (now Nathdwara) on the banks of the Banas river",
+      "sources": [
+        "https://nathdwaratemple.org/history/shrinathjis-arrival-at-nathdwara",
+        "https://en.wikipedia.org/wiki/Shrinathji_Temple"
+      ]
+    },
+    {
+      "claim": "Maharana Raj Singh of Mewar gave the murti protection and land at Sihad; the move is placed in the 17th century during Aurangzeb's time (years differ between sources, so none is stated)",
+      "sources": [
+        "https://zeenews.india.com/hindi/india/rajasthan/photo-gallery-quiz-do-you-know-mughal-aurangzeb-lost-his-sight-for-demolition-in-shrinathji-mandir/1758011065722",
+        "https://theprint.in/pageturner/excerpt/power-centre-for-kings-melting-pot-for-art-how-nathdwara-in-rajasthan-rose-for-300-yrs/595317"
+      ]
+    },
+    {
+      "claim": "Folk tradition says the cart's wheels sank in mud at Sihad and this was taken as the Lord's wish; Nathdwara means door of the Lord",
+      "sources": [
+        "https://zeenews.india.com/hindi/india/rajasthan/photo-gallery-rajasthan-temple-udaipur-nathdwara-shrinathji-mandir-god-krishna-place-to-visit/1753683722984",
+        "https://bharatdiscovery.org/india/नाथद्वार"
+      ]
+    }
+  ],
+  "youtube_title": "Nathdwara Shrinath ji ki Kahani | श्रीनाथ जी नाथद्वारा की कहानी #Shorts",
+  "youtube_description": "Shrinath ji Nathdwara kaise pahunche? Dadi aur Chhotu ki baatcheet: Govardhan se Mewar ki yatra (manyata), Maharana Raj Singh ka sanrakshan aur Sihad ke rath ke pahiye ki lok katha.\nश्रीनाथ जी, नाथद्वारा मंदिर की कहानी।\nजय श्रीनाथ जी 🙏\nJai Shree Shyam 🙏\nChitra AI dwara banaye gaye hain (sanketik). Awaaz aur animation AI se.\nPasand aaye to Like, Share aur Subscribe karein.\n#Shrinathji #Nathdwara #Rajasthan #DadiChhotu",
+  "youtube_tags": "Shrinath ji Nathdwara, श्रीनाथ जी नाथद्वारा, Shrinathji temple, श्रीनाथजी मंदिर, Nathdwara temple history, नाथद्वारा मंदिर इतिहास, Shrinath ji ki kahani, श्रीनाथ जी की कहानी, Rajsamand temple, Dadi aur Chhotu, Mandir Itihas, Shyam Premi SN",
+  "instagram_caption": "Shrinath ji Nathdwara kaise pahunche? Chhotu ne Dadi se poochha!\nGovardhan se Mewar ki yatra aur Sihad ke pahiye ki lok katha (manyata).\nJai Shrinath ji 🙏\nLike, Share aur Subscribe karein.\n#Shrinathji #Nathdwara #Krishna #DadiChhotu #Rajasthan",
+  "facebook_caption": "जय श्रीनाथ जी 🙏 क्या आपने कभी नाथद्वारा में श्रीनाथ जी के दर्शन किए हैं?\nदादी और छोटू की बातचीत में नाथद्वारा मंदिर की यात्रा और सिहाड़ की लोक कथा (मान्यता)।\n#Shrinathji #Nathdwara #Krishna"
+}
