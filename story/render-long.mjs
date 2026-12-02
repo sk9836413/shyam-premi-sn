@@ -287,6 +287,18 @@ const imageFiles = await pool(spec.images, 3, image);
 console.log(`images: ${spec.images.length} (${generated} generated, ~${Math.round(generated * NEURONS_PER_IMAGE)} neurons, ${fbOf.size} stand-ins)`);
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `- Images (render-long): Workers AI ${generated} (~${generated * 326} neurons), stand-ins ${fbOf.size}
 `);
+// PICTURE GATE (same rule as story/render-story.mjs, owner 2 Dec 2026: "ramayan wala image h hi nahi"): a long video whose
+// own pictures are mostly the plain background, or whose first picture is, is not rendered (exit 3, nothing uploaded).
+// Real photos and ready image files need no check. SPS_PLAIN_OK=1 skips it for a local test render.
+if (process.env.SPS_PLAIN_OK !== '1') {
+  const { plainGate } = await import('./picture-gate.mjs');
+  const need = spec.images.map((im, i) => i).filter((i) => !photoOf.has(i) && !spec.images[i].file);
+  const gate = plainGate(need, (i) => fbOf.get(i)?.source === 'plain');
+  if (!gate.ok) {
+    console.error(`::error::picture gate: ${gate.why}; not rendered (nothing is uploaded; a later run retries)`);
+    process.exit(3);
+  }
+}
 let done = 0;
 const clips = await pool(scenes, JOBS, async (s, i) => {
   const c = await clip(s, i, s.endcard ? null : imageFiles[s.img], voices[i]);
