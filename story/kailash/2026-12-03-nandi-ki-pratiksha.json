@@ -1,0 +1,139 @@
+{
+  "format": "kailash",
+  "series": "kailash-parivar",
+  "series_title": "Kailash Parivar",
+  "episode_id": "nandi-ki-pratiksha",
+  "slug": "2026-12-03-kailash-nandi-ki-pratiksha",
+  "release": "2026-12-03",
+  "publish_at": "08:00",
+  "variant": "mini",
+  "style": "realistic",
+  "lead": "nandi",
+  "deity": "Mahadev Nandi Kartikeya",
+  "topic": "barfeele toofaan mein Nandi ki pratiksha",
+  "story_type": "parampara",
+  "summary": "Kailash Parivar mini: barfeele toofaan mein Nandi Mahadev ki pratiksha mein baithe rahe; dhyan se uthkar Mahadev sabse pehle Nandi ke paas aaye",
+  "moral": "Dhairya aur vafadari ka phal milta hai",
+  "title": "Nandi ki bhakti",
+  "title_dev": "नंदी की भक्ति",
+  "cover": "नंदी की भक्ति",
+  "source": "Parampara: Shiv mandiron mein Nandi sada Shivling ki or mukh karke baithte hain, bhakti aur pratiksha ke prateek. Toofaan aur Mahadev ka vastra odhana is episode ki kalpana hai.",
+  "facts": [
+    {
+      "claim": "Shiv mandiron mein baithe hue Nandi sanctum ki or, Shiv ki taraf mukh karke baithte hain; unki sthir drishti bhakt ki ananya bhakti ka prateek maani jaati hai",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nandi_(Hinduism)",
+        "https://www.indiaherald.com/Spirituality/Read/994872094/Why-Is-Nandi-Always-Facing-Lord-Shiva-in-Hindu-Temples-and-Why-Do-Devotees-Whisper-Prayers-in-His-Ears"
+      ]
+    },
+    {
+      "claim": "Lok-parampara mein Nandi Shiv ke sabse nikat sevak aur param bhakt maane jaate hain, jinke kaan mein bhakt apni manokamna kehte hain",
+      "sources": [
+        "https://kids.britannica.com/students/article/Nandi/330950",
+        "https://newsable.asianetnews.com/astrology/praying-to-nandi-in-shiva-temples-significance-and-benefits-iwh/articleshow-dhztx5w"
+      ]
+    }
+  ],
+  "music": "calm",
+  "cast": [
+    "nandi",
+    "kartikeya",
+    "mahadev"
+  ],
+  "names": [
+    "नंदी",
+    "महादेव"
+  ],
+  "scenes": [
+    {
+      "prompt": "A fierce snowstorm over snowy Mount Kailash, the large gentle white bull Nandi sits calmly in the swirling snow facing a distant glowing cave, the teenage prince Kartikeya with a peacock feather stands beside him with a worried face reaching out a hand, cold blue light with a warm glow from the cave, medium wide shot",
+      "cast": [
+        "nandi",
+        "kartikeya"
+      ],
+      "motion": "in",
+      "seed": 18,
+      "animate": "snow swirls in the wind and Nandi sits still facing the cave while Kartikeya's peacock feather flutters",
+      "lines": [
+        {
+          "who": "nandi",
+          "tts": "बर्फ़ीला तूफ़ान है, पर मैं यहीं बैठूँगा।",
+          "sub": "Barfeela toofaan hai, par main yahin baithunga.",
+          "mood": "serious"
+        },
+        {
+          "who": "kartikeya",
+          "tts": "नंदी, अंदर आ जाओ! बर्फ़ बहुत गिर रही है।",
+          "sub": "Nandi, andar aa jao! Barf bahut gir rahi hai.",
+          "mood": "emotional"
+        },
+        {
+          "who": "nandi",
+          "tts": "नहीं भैया। महादेव ध्यान में हैं… मैं उन्हीं की ओर देखता रहूँगा।",
+          "sub": "Nahi bhaiya. Mahadev dhyan mein hain... main unhi ki or dekhta rahunga.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "prompt": "Close view of the white bull Nandi sitting still with snow settled on his back and a calm devoted gaze toward the cave, the teenage prince Kartikeya beside him looking at him with wonder and respect, soft twilight snowfall, warm glow from the cave on their faces, medium shot",
+      "cast": [
+        "nandi",
+        "kartikeya"
+      ],
+      "motion": "in",
+      "seed": 29,
+      "lines": [
+        {
+          "who": "kartikeya",
+          "tts": "सच है, कहते हैं नंदी सदा महादेव की ओर मुख करके बैठते हैं।",
+          "sub": "Sach hai, kehte hain Nandi sada Mahadev ki or mukh karke baithte hain.",
+          "mood": "wonder"
+        }
+      ]
+    },
+    {
+      "prompt": "The storm has calmed at dawn on snowy Mount Kailash, serene Mahadev with ash-blue skin, jata with crescent moon and Ganga, rises from meditation and gently drapes his own tiger skin shawl over the snow-covered white bull Nandi, the teenage prince Kartikeya smiles nearby, golden sunrise light, wide shot",
+      "cast": [
+        "mahadev",
+        "nandi",
+        "kartikeya"
+      ],
+      "motion": "out",
+      "seed": 41,
+      "animate": "Mahadev slowly drapes a warm shawl over Nandi while golden sunrise light spreads over the snow",
+      "lines": [
+        {
+          "who": "mahadev",
+          "tts": "नंदी, तुम पूरी रात बर्फ़ में मेरी प्रतीक्षा करते रहे?",
+          "sub": "Nandi, tum poori raat barf mein meri pratiksha karte rahe?",
+          "mood": "emotional"
+        },
+        {
+          "who": "nandi",
+          "tts": "प्रभु, आप ध्यान में थे। मैं कैसे हिलता?",
+          "sub": "Prabhu, aap dhyan mein the. Main kaise hilta?",
+          "mood": "emotional"
+        },
+        {
+          "who": "mahadev",
+          "tts": "आओ नंदी, यह वस्त्र ओढ़ लो। तुम्हारी भक्ति मुझे सबसे प्रिय है।",
+          "sub": "Aao Nandi, ye vastra odh lo. Tumhari bhakti mujhe sabse priya hai.",
+          "mood": "calm"
+        }
+      ]
+    }
+  ],
+  "endcard": {
+    "who": "mahadev",
+    "tts": "धैर्य और वफ़ादारी का फल ज़रूर मिलता है। अच्छा लगे तो लाइक और सब्सक्राइब करें।",
+    "sub": "Dhairya aur vafadari ka phal zaroor milta hai. Achha lage to Like aur Subscribe karein.",
+    "mood": "calm"
+  },
+  "youtube_title": "😱 बर्फ़ीले तूफ़ान में भी नंदी नहीं हिले! फिर महादेव ने जो किया… 🔱❤️ | Mahadev Parvati",
+  "youtube_description": "Kailash Parivar (mini): Mahadev dhyan mein the aur barfeela toofaan aaya, par Nandi ji unki pratiksha mein baithe rahe. Phir Mahadev ne sabse pehle Nandi ke paas aakar unhe apna vastra odhaya.\nKatha ka strot: parampara; Shiv mandiron mein Nandi sada Shivling ki or mukh karke baithte hain, bhakti aur pratiksha ke prateek. Toofaan aur vastra odhana is episode ki kalpana hai.\nधैर्य और वफ़ादारी का फल मिलता है। हर हर महादेव 🔱\nChitra, awaaz aur animation AI se banaye gaye hain (sanketik).\nAchhi lage to Like, Share aur Subscribe karein · Shyam Premi SN\nKailash Parivar #KailashParivar #Nandi #Mahadev #Shorts",
+  "youtube_tags": "Mahadev Parvati, महादेव पार्वती, Kailash Parivar, कैलाश परिवार, Nandi Mahadev, नंदी महादेव, Nandi ki bhakti, नंदी की भक्ति, Shiv Parivar story, Nandi ki kahani, Kartikeya Nandi",
+  "instagram_caption": "Nandi ki pratiksha! Barfeele toofaan mein bhi Nandi ji Mahadev ki or dekhte baithe rahe, aur Mahadev ne sabse pehle unhe vastra odhaya 🔱❤️\nParampara: Shiv mandiron mein Nandi sada Shivling ki or mukh karke baithte hain.\nHar Har Mahadev!\nAchhi lage to Like, Share aur Follow karein\n#MahadevParvati #KailashParivar #HarHarMahadev #Nandi #Mahadev",
+  "facebook_caption": "धैर्य और वफ़ादारी का फल ज़रूर मिलता है 🙏 नंदी जी की भक्ति से आपने क्या सीखा?\nबर्फ़ीले तूफ़ान में नंदी जी की प्रतीक्षा: कैलाश परिवार की एक प्यारी कहानी, शिव मंदिरों की नंदी-परंपरा के साथ।\n#Mahadev #HarHarMahadev #Nandi",
+  "playlist": "Kailash Parivar"
+}
