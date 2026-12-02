@@ -369,3 +369,4 @@
 - 2026-12-02-evening-jeen-mata-sikar-darshan | youtube: https://youtube.com/shorts/50LQoypjJQE (public at 2026-12-02T13:30:00.000Z) | social: fb: https://www.facebook.com/reel/1463429992073118 (scheduled 2026-12-02T15:00:00.000Z) | ig: pending 2026-12-02T13:30:00.000Z | animated 4/4
 - 2026-12-03-morning-guruvar-vishnu | claim: 2026-12-03 morning by run 46815493787.1 at 2026-12-02T07:08:06.708Z
 - 2026-12-03-morning-guruvar-vishnu | youtube: https://youtube.com/shorts/tOB1pnuHrFY (public at 2026-12-03T00:30:00.000Z) | status variant, made 02 Dec 12:38 IST | social: fb: https://www.facebook.com/reel/1632416108004257 (scheduled 2026-12-03T00:30:00.000Z) | ig: pending 2026-12-03T00:30:00.000Z
+- 2026-12-03-facts-ramayan-06-saat-saal-vriksh | claim: 2026-12-03 facts by run 46815493787.1 at 2026-12-02T07:16:09.069Z
