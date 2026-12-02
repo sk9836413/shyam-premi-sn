@@ -14,6 +14,23 @@
         "at": "2026-12-02T03:44:24.216Z"
       },
       "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-02-morning.jpg"
+    },
+    {
+      "key": "video",
+      "type": "video",
+      "source": "2026-12-02-status-rani-sati-dadi-vivah-utsav",
+      "fb": {
+        "claim": {
+          "run": "46811922368.1",
+          "at": "2026-12-02T04:57:55.350Z"
+        }
+      },
+      "ig": {
+        "claim": {
+          "run": "46811922368.1",
+          "at": "2026-12-02T04:57:55.350Z"
+        }
+      }
     }
   ]
 }
