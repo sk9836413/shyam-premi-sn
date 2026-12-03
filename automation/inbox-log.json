@@ -133,24 +133,28 @@
       "files": {
         "att:IMG_2669.jpeg:531229": {
           "name": "IMG_2669.jpeg",
-          "status": "waiting",
-          "why": "trust mode (owner, 3 Dec 2026): dobara li ja rahi hai, bina jaanch ke"
+          "status": "sanketik",
+          "still": "brand/photo-bank/khatu/owner-20261201-3c8214-01.jpg"
         },
         "att:IMG_2670.jpeg:689148": {
           "name": "IMG_2670.jpeg",
-          "status": "waiting",
-          "why": "trust mode (owner, 3 Dec 2026): dobara li ja rahi hai, bina jaanch ke"
+          "status": "sanketik",
+          "still": "brand/photo-bank/khatu/owner-20261201-3c8214-02.jpg"
         },
         "att:IMG_2671.jpeg:835406": {
           "name": "IMG_2671.jpeg",
-          "status": "waiting",
-          "why": "trust mode (owner, 3 Dec 2026): dobara li ja rahi hai, bina jaanch ke"
+          "status": "sanketik",
+          "still": "brand/photo-bank/khatu/owner-20261201-3c8214-03.jpg"
         }
       },
       "clips": [],
-      "stills": [],
-      "receipts": 1,
-      "status": "waiting"
+      "stills": [
+        "brand/photo-bank/khatu/owner-20261201-3c8214-01.jpg",
+        "brand/photo-bank/khatu/owner-20261201-3c8214-02.jpg",
+        "brand/photo-bank/khatu/owner-20261201-3c8214-03.jpg"
+      ],
+      "receipts": 2,
+      "status": "done"
     },
     "1a23278367ed713c": {
       "subject": "Rani sati dadi",
@@ -173,8 +177,8 @@
         },
         "att:IMG_2678.jpeg:115639": {
           "name": "IMG_2678.jpeg",
-          "status": "waiting",
-          "why": "trust mode (owner, 3 Dec 2026): dobara li ja rahi hai, bina jaanch ke"
+          "status": "sanketik",
+          "still": "brand/photo-bank/rani-sati-dadi/owner-20261201-ed713c-01.jpg"
         },
         "att:IMG_2676.jpeg:191685": {
           "name": "IMG_2676.jpeg",
@@ -183,9 +187,11 @@
         }
       },
       "clips": [],
-      "stills": [],
-      "receipts": 1,
-      "status": "waiting"
+      "stills": [
+        "brand/photo-bank/rani-sati-dadi/owner-20261201-ed713c-01.jpg"
+      ],
+      "receipts": 2,
+      "status": "done"
     },
     "1a232d50cb04ab2b": {
       "subject": "Shyam baba",
@@ -203,24 +209,28 @@
       "files": {
         "att:IMG_2680.jpeg:405376": {
           "name": "IMG_2680.jpeg",
-          "status": "waiting",
-          "why": "trust mode (owner, 3 Dec 2026): dobara li ja rahi hai, bina jaanch ke"
+          "status": "sanketik",
+          "still": "brand/photo-bank/khatu/owner-20261201-04ab2b-01.jpg"
         },
         "att:IMG_2679.jpeg:374126": {
           "name": "IMG_2679.jpeg",
-          "status": "waiting",
-          "why": "trust mode (owner, 3 Dec 2026): dobara li ja rahi hai, bina jaanch ke"
+          "status": "sanketik",
+          "still": "brand/photo-bank/khatu/owner-20261201-04ab2b-02.jpg"
         },
         "att:IMG_2681.jpeg:406076": {
           "name": "IMG_2681.jpeg",
-          "status": "waiting",
-          "why": "trust mode (owner, 3 Dec 2026): dobara li ja rahi hai, bina jaanch ke"
+          "status": "sanketik",
+          "still": "brand/photo-bank/khatu/owner-20261201-04ab2b-03.jpg"
         }
       },
       "clips": [],
-      "stills": [],
-      "receipts": 1,
-      "status": "waiting"
+      "stills": [
+        "brand/photo-bank/khatu/owner-20261201-04ab2b-01.jpg",
+        "brand/photo-bank/khatu/owner-20261201-04ab2b-02.jpg",
+        "brand/photo-bank/khatu/owner-20261201-04ab2b-03.jpg"
+      ],
+      "receipts": 2,
+      "status": "done"
     },
     "1a232d79865ed66d": {
       "subject": "Shyam baba",
@@ -238,14 +248,16 @@
       "files": {
         "att:IMG_2684.jpeg:647293": {
           "name": "IMG_2684.jpeg",
-          "status": "waiting",
-          "why": "trust mode (owner, 3 Dec 2026): dobara li ja rahi hai, bina jaanch ke"
+          "status": "sanketik",
+          "still": "brand/photo-bank/khatu/owner-20261201-5ed66d-01.jpg"
         }
       },
       "clips": [],
-      "stills": [],
-      "receipts": 1,
-      "status": "waiting"
+      "stills": [
+        "brand/photo-bank/khatu/owner-20261201-5ed66d-01.jpg"
+      ],
+      "receipts": 2,
+      "status": "done"
     },
     "1a232d8b3274ce44": {
       "subject": "Shyam baba",
@@ -263,14 +275,16 @@
       "files": {
         "att:1000010245.jpg:335825": {
           "name": "1000010245.jpg",
-          "status": "waiting",
-          "why": "trust mode (owner, 3 Dec 2026): dobara li ja rahi hai, bina jaanch ke"
+          "status": "sanketik",
+          "still": "brand/photo-bank/khatu/owner-20261201-74ce44-01.jpg"
         }
       },
       "clips": [],
-      "stills": [],
-      "receipts": 1,
-      "status": "waiting"
+      "stills": [
+        "brand/photo-bank/khatu/owner-20261201-74ce44-01.jpg"
+      ],
+      "receipts": 2,
+      "status": "done"
     },
     "1a232db6a906d321": {
       "subject": "Dhadhan sati dadi",
@@ -288,14 +302,16 @@
       "files": {
         "att:1000010247.jpg:510601": {
           "name": "1000010247.jpg",
-          "status": "waiting",
-          "why": "trust mode (owner, 3 Dec 2026): dobara li ja rahi hai, bina jaanch ke"
+          "status": "sanketik",
+          "still": "brand/photo-bank/rani-sati-dadi/owner-20261201-06d321-01.jpg"
         }
       },
       "clips": [],
-      "stills": [],
-      "receipts": 1,
-      "status": "waiting"
+      "stills": [
+        "brand/photo-bank/rani-sati-dadi/owner-20261201-06d321-01.jpg"
+      ],
+      "receipts": 2,
+      "status": "done"
     }
   }
 }
