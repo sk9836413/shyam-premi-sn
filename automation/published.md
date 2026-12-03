@@ -411,3 +411,4 @@
 - 2026-12-04-facts-ramayan-07-hanuman-bhasha | claim: 2026-12-04 facts by run 47114023191.1 at 2026-12-03T13:52:50.204Z
 - 2026-12-04-facts-ramayan-07-hanuman-bhasha | youtube: https://youtube.com/shorts/fymslldcNVU (public at 2026-12-04T11:30:00.000Z) | facts ramayan/cinematic, 36 s, made 03 Dec 19:23 IST | social: fb: https://www.facebook.com/reel/2629941544149451 (scheduled 2026-12-04T11:30:00.000Z) | ig: pending 2026-12-04T11:30:00.000Z
 - 2026-12-03-eve-utpanna-ekadashi | instagram: error POST /17841461312171290/media_publish: An unexpected error has occurred. Please retry your request later. (code 2)
+- 2026-12-03-eve-utpanna-ekadashi | instagram: https://www.instagram.com/reel/DgfWPAgNKE3/ (already posted, not repeated)
