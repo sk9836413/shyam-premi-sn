@@ -388,3 +388,4 @@
 - 2026-12-03-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgeMecrI1wY/
 - 2026-12-03-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/DgeMqkagVWv/
 - 2026-12-03-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DgeVEqwhd6s/
+- 2026-12-03-evening-shakambhari-mata-sakrai-emotional | claim: 2026-12-03 evening by run 47040961446.1 at 2026-12-03T06:31:32.263Z
