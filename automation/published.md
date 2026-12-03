@@ -407,3 +407,4 @@
 - 2026-12-04-dhandhan-tida-gela-dadi-darshan | youtube: https://youtube.com/shorts/_Ui2twaPlj8 (public at 2026-12-04T05:00:00.000Z) | daily darshan Short (dhandhan), made 03 Dec 18:52 IST | social: fb: https://www.facebook.com/reel/1845683836568249 (scheduled 2026-12-04T07:00:00.000Z) | ig: pending 2026-12-04T05:00:00.000Z
 - 2026-12-03-evening-shakambhari-mata-sakrai-emotional | instagram: https://www.instagram.com/reel/DgfPb4thpSn/
 - 2026-12-04-morning-gyaras-khatu-shyam | claim: 2026-12-04 morning by run 47114023191.1 at 2026-12-03T13:41:59.389Z
+- 2026-12-04-morning-gyaras-khatu-shyam | youtube: https://youtube.com/shorts/Imhk7l6iS7k (public at 2026-12-04T00:30:00.000Z) | status variant, made 03 Dec 19:12 IST | social: fb: https://www.facebook.com/reel/1699002344943554 (scheduled 2026-12-04T00:30:00.000Z) | ig: pending 2026-12-04T00:30:00.000Z
