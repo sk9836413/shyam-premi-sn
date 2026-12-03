@@ -390,3 +390,4 @@
 - 2026-12-03-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DgeVEqwhd6s/
 - 2026-12-03-evening-shakambhari-mata-sakrai-emotional | claim: 2026-12-03 evening by run 47040961446.1 at 2026-12-03T06:31:32.263Z
 - 2026-12-03-evening-shakambhari-mata-sakrai-emotional | youtube: https://youtube.com/shorts/Lpf1qbhNRb4 (public at 2026-12-03T13:30:00.000Z) | social: fb: https://www.facebook.com/reel/2413280382816383 (scheduled 2026-12-03T13:00:00.000Z) | ig: pending 2026-12-03T13:30:00.000Z | animated 3/3
+- 2026-12-03-eve-utpanna-ekadashi | claim: 2026-12-03 eve by run 47040961446.1 at 2026-12-03T06:55:12.279Z
