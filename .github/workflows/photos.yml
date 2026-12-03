@@ -200,6 +200,62 @@ jobs:
           git commit -qm "Photo posts $(TZ=Asia/Kolkata date '+%F %H:%M') IST"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 10; done
 
+      # YouTube: the day's vichar as a 15 s Short (owner, 3 Dec 2026: "youtube me bhi dal sakte ho to dal do";
+      # scripts/vichar-short.mjs): the same picture and quote at 9:16, a calm CC0 instrumental, no voice; upload-guard slot
+      # `vichar` (its own cap of 1, outside the Shorts cap), public 09:00 IST. Tomorrow's from 17:00 IST; a missing one of
+      # today until 18:00 IST (published at once). After the commit above, so the tree is clean for its own commit.
+      - name: Vichar Short on YouTube
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 20
+        env:
+          DATES: ${{ steps.due.outputs.dates }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          FFMPEG_PATH: ffmpeg
+        run: |
+          j() { node -p "try{const j=JSON.parse(require('fs').readFileSync('$1','utf8'));$2}catch{''}"; }
+          if [ -n "$DRY" ]; then days=$(for x in $DATES; do echo "${x%%:*}"; done); else days=$(node scripts/vichar-short.mjs due); fi
+          [ -n "$days" ] || { echo "No vichar Short due"; exit 0; }
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null || true
+          git config user.name "shyam-premi-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for d in $days; do
+            if ! node scripts/vichar-short.mjs make --date "$d" > "$RUNNER_TEMP/vs.json"; then echo "::warning::$d: vichar Short not made: $(head -c 300 "$RUNNER_TEMP/vs.json")"; continue; fi
+            slug=$(j "$RUNNER_TEMP/vs.json" j.slug); video=$(j "$RUNNER_TEMP/vs.json" j.video); file=$(j "$RUNNER_TEMP/vs.json" j.spec); at=$(j "$RUNNER_TEMP/vs.json" j.at)
+            if [ -n "$DRY" ]; then
+              node scripts/youtube.mjs upload --video "$video" --scenes "$file" --publish-at "$at" --dry-run > "$RUNNER_TEMP/yt-dry.json" || true
+              echo "- [dry-run] vichar Short $slug: \"$(j "$RUNNER_TEMP/yt-dry.json" j.title)\", YouTube synthetic $(j "$RUNNER_TEMP/yt-dry.json" j.synthetic), publishAt $(j "$RUNNER_TEMP/yt-dry.json" "j.publishAt||'now'")" | tee -a "$GITHUB_STEP_SUMMARY"
+              continue
+            fi
+            node scripts/upload-guard.mjs claim --day "$d" --slot vichar --slug "$slug" > "$RUNNER_TEMP/claim.json"
+            grep -q '"go":true' "$RUNNER_TEMP/claim.json" || { echo "::notice::$slug not uploaded: $(head -c 300 "$RUNNER_TEMP/claim.json")"; continue; }
+            if ! node scripts/youtube.mjs upload --video "$video" --scenes "$file" --publish-at "$at" > "$RUNNER_TEMP/yt.json" || ! grep -q '"status":"ok"' "$RUNNER_TEMP/yt.json"; then
+              echo "::warning::$slug: YouTube upload failed: $(head -c 300 "$RUNNER_TEMP/yt.json")"
+              node scripts/upload-guard.mjs release --day "$d" --slot vichar --slug "$slug" --reason "YouTube upload failed" || true
+              continue
+            fi
+            yt=$(j "$RUNNER_TEMP/yt.json" "const y=j.youtube; y.url+(y.publishAt?' (public at '+y.publishAt+')':' (public now)')")
+            mkdir -p story/published && cp "$file" "story/published/$slug.json"
+            echo "$d | vichar | $slug | Aaj ka vichar ($(j "$file" "j.quote.source")) | vichar Short: photo post 2 card at 9:16 + $(j "$file" "j.music.id") (CC0/PD), no voice, YouTube synthetic $(j "$RUNNER_TEMP/yt.json" "j.youtube.synthetic"), public ${at#*T} IST" >> automation/log.md
+            echo "- $slug | youtube: $yt | vichar Short, made $(TZ=Asia/Kolkata date '+%d %b %H:%M') IST" >> automation/published.md
+            git add automation/log.md automation/published.md "story/published/$slug.json"
+            git commit -qm "Vichar Short $slug"
+            for i in 1 2 3 4 5; do git -c rebase.autoStash=true pull -q --rebase && git push -q && break; git rebase --abort 2>/dev/null || true; sleep $((i * 10)); done
+            echo "- Vichar Short: $yt" >> "$GITHUB_STEP_SUMMARY"
+          done
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vichar-short
+          path: |
+            story/photos/*/out/vichar-short.jpg
+            story/photos/*/out/*-vichar-*.mp4
+          retention-days: 5
+          if-no-files-found: ignore
+
   # Daily Facebook "share kit" (scripts/fb-daily.mjs share-kit) around 20:45 IST, after the evening Reel (20:30) is live:
   # only the run that starts 19:30-22:59 IST (the scheduler's 19:46 dispatch) waits for it, once a day. No new cron.
   share-kit:

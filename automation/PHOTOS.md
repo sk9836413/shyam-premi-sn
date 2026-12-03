@@ -4,7 +4,9 @@ The owner wants 3-4 photo posts a day for interaction on Instagram. **Facebook g
 IST, with its own Facebook text (`fb_caption`; owner, 11 Nov 2026, Facebook monetization challenge; scripts/fb.mjs), and
 from 3 Dec 2026 the vichar (post 2) at 09:00 IST with Shyam Baba's picture (owner: "facebook me daily shyam baba wala
 suvichar ke sath photo dalo"; its Facebook text is composed by fb.mjs, you write none). Posts 3-4 are Instagram only.
-Which posts are made at all: the repo variable `PHOTO_SLOTS` ("1,2" from 3 Dec 2026). `scripts/photos.mjs` chooses the pictures, temples, quote and
+Which posts are made at all: the repo variable `PHOTO_SLOTS` ("1,2" from 3 Dec 2026). The vichar also goes to YouTube
+as a 15 s Short at 09:00 IST (owner, 3 Dec 2026: "youtube me bhi dal sakte ho to dal do"; scripts/vichar-short.mjs: the
+same card at 9:16, a calm CC0 instrumental, no voice; upload-guard slot `vichar`, its own cap of 1). `scripts/photos.mjs` chooses the pictures, temples, quote and
 times; Claude only writes the texts into `story/photos/<date>/posts.json`. Then the script validates, renders the cards
 (headless Chrome, brand/fonts), hosts them on the media Worker, SCHEDULES Facebook and queues Instagram (`.github/workflows/photos.yml`).
 

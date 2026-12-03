@@ -8,6 +8,7 @@
 //     pictures (brand/photo-bank/khatu owner-*, from the inbox; labelled sanketik), else his real pandal stills, else
 //     the khatu AI bank (owner, 3 Dec 2026: "facebook me daily shyam baba wala suvichar ke sath photo dalo")
 //                                                                                              FB 09:00  IG 10:43 IST
+//     + YouTube: the same card at 9:16 as a 15 s Short, 09:00 IST (scripts/vichar-short.mjs; owner, 3 Dec 2026)
 //   3 Mandir carousel: real photos of one temple + 3 sourced fact slides (Claude)            IG 18:46 only
 //   4 Sandhya aarti: Shyam Baba darshan: the owner's REAL darshan stills (footage/shyam-baba-pandal-darshan, recorded
 //     at a Shyam Baba pandal, never called the Khatu mandir; scripts/shyam-darshan.mjs), else his Khatu mandir photos

@@ -59,11 +59,16 @@ export const OWNER_CAP = 1;
 // date, outside the daily Shorts cap exactly like `owner`, so they never take a planned Short's place (nor it theirs).
 export const DARSHAN_SLOTS = ['shyamdaily', 'ranisati', 'dhandhan'];
 export const DARSHAN_CAP = 1;
+// Aaj ka vichar (owner, 3 Dec 2026: "youtube me bhi dal sakte ho to dal do"; scripts/vichar-short.mjs, photos.yml): the
+// daily quote card with Shyam Baba's picture as ONE extra Short in slot `vichar`, its own cap of 1, outside the daily
+// Shorts cap like `owner`.
+export const VICHAR_SLOT = 'vichar';
+export const VICHAR_CAP = 1;
 
 /** Which cap a slot counts against: the 16:9 long video, the owner-footage Short, one daily darshan series (each its
  *  own kind = its slot), or a Short (every other vertical upload). */
-export const kindOf = (slot) => (slot === 'long' ? 'long' : slot === 'owner' ? 'owner' : DARSHAN_SLOTS.includes(slot) ? slot : 'short');
-const kindLabel = (kind) => (kind === 'long' ? 'long video' : kind === 'owner' ? 'owner-footage Short' : DARSHAN_SLOTS.includes(kind) ? `${kind} daily darshan Short` : 'Short');
+export const kindOf = (slot) => (slot === 'long' ? 'long' : slot === 'owner' ? 'owner' : slot === VICHAR_SLOT ? VICHAR_SLOT : DARSHAN_SLOTS.includes(slot) ? slot : 'short');
+const kindLabel = (kind) => (kind === 'long' ? 'long video' : kind === 'owner' ? 'owner-footage Short' : kind === VICHAR_SLOT ? 'vichar Short' : DARSHAN_SLOTS.includes(kind) ? `${kind} daily darshan Short` : 'Short');
 
 const esc = (s) => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
@@ -93,7 +98,7 @@ export function decide({ log = '', pub = '', day, slot, slug, run, now = Date.no
   }
   // Daily cap per kind (scripts/day-plan.mjs): at most `cap` Shorts and `longCap` long videos go public per IST date.
   const kind = kindOf(slot);
-  const max = kind === 'long' ? longCap : kind === 'owner' ? ownerCap : DARSHAN_SLOTS.includes(kind) ? darshanCap : cap;
+  const max = kind === 'long' ? longCap : kind === 'owner' ? ownerCap : kind === VICHAR_SLOT ? VICHAR_CAP : DARSHAN_SLOTS.includes(kind) ? darshanCap : cap;
   // (a Short's own slot never counts against it; a long video, owner Short or daily darshan Short already on YouTube
   // under another slug does: 1 a day)
   for (const [s, sl] of done) if (s === slug || kindOf(sl) !== kind || (sl === slot && kind === 'short')) done.delete(s);
@@ -216,7 +221,7 @@ function main() {
     if (r.go) return { go: true, claimed: `${day} ${slot}`, slug, run };
     // Over the daily cap: skip this upload and say so in published.md (once per slug and day).
     if (r.cap && !show('automation/published.md').includes(`- ${slug} | skipped: daily cap`)) {
-      try { pushLine(`- ${slug} | skipped: daily cap ${r.max} ${r.kind === 'long' ? 'long' : r.kind === 'owner' ? 'owner-footage' : DARSHAN_SLOTS.includes(r.kind) ? `${r.kind} daily darshan` : 'Shorts'} (${day} ${slot}; ${r.reason.replace(/^daily cap: /, '')}) by run ${run}`, `Skip ${day} ${slot}: daily cap`); } catch (e) { r.warning = `could not log the skip: ${e.message}`; }
+      try { pushLine(`- ${slug} | skipped: daily cap ${r.max} ${r.kind === 'long' ? 'long' : r.kind === 'owner' ? 'owner-footage' : r.kind === VICHAR_SLOT ? 'vichar' : DARSHAN_SLOTS.includes(r.kind) ? `${r.kind} daily darshan` : 'Shorts'} (${day} ${slot}; ${r.reason.replace(/^daily cap: /, '')}) by run ${run}`, `Skip ${day} ${slot}: daily cap`); } catch (e) { r.warning = `could not log the skip: ${e.message}`; }
     }
     return { ...r, slug };
   } catch (e) {
