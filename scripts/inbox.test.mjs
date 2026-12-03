@@ -9,6 +9,7 @@ import { fileURLToPath } from 'node:url';
 import {
   NOT_OWN, RETRACT, allowedSenders, appendClips, authenticated, classifyFile, driveLinks, finishClip, loadConfig, makeClip, marksVerdict,
   nextId, ownText, parseMessage, parseSubject, pickMusic, placeOf, planCuts, queuedBefore, receiptText, retract, retractText, senderAllowed, stillTarget,
+  ASLI, TRUST_MIN_CUT, bankKey, bankTarget, withWaiting,
 } from './inbox.mjs';
 import { KHATU_PLACE_CLAIM } from './shyam-darshan.mjs';
 import { buildSpec, loadPlan } from './owner-footage.mjs';
@@ -238,6 +239,55 @@ describe('cut planner', () => {
   test('max 4 reels a video', () => {
     const long = { duration: 300, samples: Array.from({ length: 1200 }, (_, i) => ({ t: i / 4, sharp: 500, shift: 2, scene: i % 80 === 0 ? 0.9 : 0.1, faces: 0 })) };
     assert.equal(planCuts(long, cfg.video).cuts.length, cfg.video.max_cuts_per_video);
+  });
+});
+
+describe('trust mode (owner, 3 Dec 2026: "me jo photo bhejunga usme kuch janch nahi karna")', () => {
+  test('on in automation/inbox.json', () => assert.equal(cfg.trust_owner, true));
+  test('"asli" / "real" / "original" / असली in the subject marks real photos; other words do not', () => {
+    assert.equal(parseSubject('Shyam asli darshan').asli, true);
+    assert.equal(parseSubject('Shyam baba photo').asli, false);
+    assert.equal(parseSubject('Shyam asli darshan').slug, parseSubject('Shyam darshan').slug, '"asli" is not a place');
+    for (const w of ['Rani Sati Dadi असली photo', 'Shyam real', 'Shyam ORIGINAL pics']) assert.ok(ASLI.test(w), w);
+    for (const w of ['Shyam realme phone', 'Shyam asliyat']) assert.ok(!ASLI.test(w), w);
+  });
+  test('videos: faces, blur and a short clip never hold or reject his video', () => {
+    const a = fx('video-samples.json');
+    const faces = planCuts({ ...a, samples: a.samples.map((x) => ({ ...x, faces: 1 })) }, cfg.video, { trust: true });
+    assert.equal(faces.held, false);
+    assert.ok(faces.cuts.length >= 1);
+    const blur = { duration: 40, samples: Array.from({ length: 160 }, (_, i) => ({ t: i / 4, sharp: 5, shift: 2, scene: 0.1, faces: 0 })) };
+    assert.ok(planCuts(blur, cfg.video, { trust: true }).cuts.length >= 1);
+    const short = { duration: 8, samples: Array.from({ length: 32 }, (_, i) => ({ t: i / 4, sharp: 500, shift: 2, scene: 0.1, faces: 0 })) };
+    assert.deepEqual(planCuts(short, cfg.video, { trust: true }).cuts.map((c) => c.seconds), [8]);
+    assert.equal(planCuts(short, cfg.video).cuts.length, 0, 'without trust: the old rules');
+    const tiny = { duration: 3, samples: Array.from({ length: 12 }, (_, i) => ({ t: i / 4, sharp: 500, shift: 2, scene: 0.1, faces: 0 })) };
+    assert.equal(planCuts(tiny, cfg.video, { trust: true }).cuts.length, 0, `under ${TRUST_MIN_CUT} s there is no reel`);
+  });
+  test('a picture without camera data goes to the bank of its deity, labelled AI (sanketik), never asli', () => {
+    assert.equal(bankKey(parseSubject('Use in Shyam reels')), 'khatu');
+    assert.equal(bankKey(parseSubject('Rani Sati Dadi')), 'rani-sati-dadi');
+    assert.equal(bankKey(parseSubject('Dhandhan Dadi photo')), 'dhandhan-sati-dadi');
+    assert.match(bankKey(parseSubject('Shyam Baidyanath dham deoghar')), /^owner-baidyanath/);
+    const b = bankTarget(parseSubject('Rani Sati Dadi'), { mail: '19adcf3c8214', day: '2026-12-01', k: 1, src: 'IMG_2669.jpg' });
+    assert.equal(b.base, 'owner-20261201-3c8214-01');
+    assert.equal(b.meta.ai, true);
+    assert.equal(b.meta.source, 'owner-sent');
+    assert.equal(b.meta.label, 'AI चित्र (सांकेतिक)');
+    assert.equal(b.meta.sati_rules, true);
+  });
+  test('held mails in the log are fetched again (they carry the done label)', () => {
+    assert.deepEqual(withWaiting([{ id: 'a' }], { mails: { a: { status: 'waiting' }, b: { status: 'waiting' }, c: { status: 'done' } } }).map((x) => x.id), ['a', 'b']);
+    assert.deepEqual(withWaiting([], {}), []);
+  });
+  test('receipt: taken without checks, the label explained, "asli" for real WhatsApp photos', () => {
+    const t = receiptText({ subject: 'Shyam baba photo', day: '2026-12-03', subj: parseSubject('Shyam baba photo'), planAt: '07:15', ahead: 9, firstDay: '2026-12-01', waitingDays: 10,
+      items: [{ name: 'IMG_2669.jpg', kind: 'photo', status: 'sanketik' }] });
+    assert.match(t, /✓ IMG_2669\.jpg: le li, bina kisi jaanch ke/);
+    assert.match(t, /Aaj ka vichar/);
+    assert.match(t, /"AI चित्र \(सांकेतिक\)" label/);
+    assert.match(t, /subject mein "asli" likh dein/);
+    assert.doesNotMatch(t, /✗/);
   });
 });
 

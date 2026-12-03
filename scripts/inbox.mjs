@@ -17,6 +17,14 @@
 //                             automation/owner-footage.json, so the owner-footage lane posts ONE a day (its time, skip
 //                             list automation/owner-footage-skip.txt, upload-guard cap `owner`). Real footage: no AI
 //                             label (scripts/ai-disclosure.mjs).
+// TRUST MODE (owner, 3 Dec 2026, automation/inbox.json `trust_owner`: "me jo photo bhejunga usme kuch janch nahi karna,
+// mere photo video me copyright wale nahi rahenge, me AI se generate karwake bhi bhejta hu"): his files are NOT checked
+// any more: no watermark OCR, no size / sharpness minimum, no visitor-face hold, no camera-EXIF hold; a video whose every
+// cut shows faces keeps its cuts, and one with no steady stretch is cut from the whole clip. Only the LABEL stays honest:
+// a photo with camera EXIF, or a subject saying "asli" / "real" / "original", is a real darshan photo (as before); any
+// other picture (AI-made, a WhatsApp forward) goes to the AI picture bank brand/photo-bank/<key>/owner-*.jpg and is shown
+// with "AI चित्र (सांकेतिक)" (Shyam Baba -> khatu: the daily vichar card; a Dadi -> her bank: the daily Dadi Shorts).
+// The sati-temple rule (no automatic Dadi video reels) is a legal rule, not a check of his files: it stays.
 // Then ONE Hinglish receipt per mail (what came, what it is used for, what was rejected and why) and the Gmail label
 // "shyam-ingested". Drive files that are still private wait (label-less) up to `waiting_days` and are picked up as soon as
 // they are shared; the receipt says how. A reply "NOT MINE" in the thread takes that mail's reels / photos out again.
@@ -157,7 +165,9 @@ export const RETRACT = /\bnot\s+mine\b|\bmera\s+nahi\b|\bmeri\s+nahi\b|\bkisi\s+
 
 // ============================================================ subject -> place / deity / slug
 
-const FILLER = new Set(['use', 'for', 'reel', 'reels', 'reeel', 'reeels', 'short', 'shorts', 'status', 'post', 'upload', 'insta', 'instagram', 'youtube', 'facebook', 'darshan', 'darshana', 'darsan', 'ke', 'ki', 'ka', 'se', 'me', 'mein', 'main', 'aaj', 'today', 'live', 'new', 'latest', 'video', 'videos', 'photo', 'photos', 'pic', 'pics', 'image', 'images', 'clip', 'clips', 'ai', 'the', 'of', 'and', 'at', 'in', 'from', 'hd', '4k']);
+const FILLER = new Set(['use', 'for', 'reel', 'reels', 'reeel', 'reeels', 'short', 'shorts', 'status', 'post', 'upload', 'insta', 'instagram', 'youtube', 'facebook', 'darshan', 'darshana', 'darsan', 'ke', 'ki', 'ka', 'se', 'me', 'mein', 'main', 'aaj', 'today', 'live', 'new', 'latest', 'video', 'videos', 'photo', 'photos', 'pic', 'pics', 'image', 'images', 'clip', 'clips', 'ai', 'the', 'of', 'and', 'at', 'in', 'from', 'hd', '4k', 'asli', 'asal', 'real', 'original', 'camera']);
+// "asli" in the subject: the owner says these are real camera photos (trust mode: real darshan even without EXIF)
+export const ASLI = /(?<![\p{L}\p{N}])(asli|asal|real|original|असली|असल)(?![\p{L}\p{N}])/iu;
 const SPELL = { chath: 'chhath', chhat: 'chhath', chat: 'chhath', chhatt: 'chhath', dhaam: 'dham', baidhyanath: 'baidyanath', vaidhyanath: 'vaidyanath', baijnath: 'baijnath', ladoo: 'laddu', laddoo: 'laddu', ladu: 'laddu', ganpati: 'ganpati', pooja: 'puja' };
 // words that name a deity / form, not a place
 const DEITY_WORDS = new Set(['shyam', 'baba', 'ji', 'shri', 'shree', 'sri', 'laddu', 'gopal', 'kanha', 'krishna', 'radha', 'bihari', 'thakur', 'shiv', 'shiva', 'mahadev', 'bholenath', 'bhole', 'hanuman', 'bajrang', 'bajrangbali', 'balaji', 'ganesh', 'ganpati', 'vinayak', 'mata', 'maa', 'maiya', 'durga', 'devi', 'rani', 'ram', 'sita', 'lakshmi', 'vishnu', 'narayan', 'surya', 'shani', 'bhairav', 'prabhu', 'bhagwan', 'shringar', 'sringar', 'aarti', 'arti', 'jyot', 'bhog', 'murti', 'sheesh']);
@@ -315,6 +325,7 @@ export function parseSubject(subject, { temples } = {}) {
     pandal: /\bpandal\b/.test(joined),
     // a Shyam Baba darshan picture (not a festival / other deity): joins the real-stills bank of scripts/shyam-darshan.mjs
     bank: deity === 'shyam' && !fest,
+    asli: ASLI.test(s0),
   };
 }
 
@@ -337,7 +348,7 @@ export function dadiSubject(subject, key) {
   return {
     ok: true, rest: subject, words, label: d.en, kind: 'dadi', dadi: key, deity: 'devi', temple: d.temple, festival: null,
     place: null, head: null, city: null, deity_only: true, place_named: false, en: d.en, hi: d.hi, head_hi: null, jai: d.jai,
-    deity_name: d.name, slug: `${d.temple}-own`, pandal: false, bank: false,
+    deity_name: d.name, slug: `${d.temple}-own`, pandal: false, bank: false, asli: ASLI.test(String(subject)),
   };
 }
 
@@ -399,15 +410,22 @@ const pct = (a, p) => { const s = [...a].sort((x, y) => x - y); return s.length 
  *  - longer stretches are split into min_cut..max_cut cuts at the strongest scene change in the allowed window
  *  - cuts where close-up visitor faces show in more than face_share of the samples are dropped when a face-free cut exists;
  *    when every cut has them the video is held (privacy)
+ * trust (the owner's own files, automation/inbox.json trust_owner): face cuts are kept like the others (never held), and
+ * a video without a steady 12 s stretch is cut from the whole clip (cuts of TRUST_MIN_CUT s and more) instead of rejected.
  * Returns { cuts: [{start, end, seconds, faces}], dropped: [{start, end, why}], held: bool, why }.
  */
-export function planCuts(a, v) {
+export const TRUST_MIN_CUT = 5;
+export function planCuts(a, v, { trust = false, all = false, first = true } = {}) {
   const S = a.samples || [];
   if (!S.length) return { cuts: [], dropped: [], held: false, why: 'video padh nahi paaye' };
+  if (trust && first) {
+    const p = planCuts(a, v, { trust: true, first: false });
+    return p.cuts.length ? p : planCuts(a, { ...v, min_cut: Math.min(v.min_cut, TRUST_MIN_CUT) }, { trust: true, all: true, first: false });
+  }
   const step = S.length > 1 ? (S.at(-1).t - S[0].t) / (S.length - 1) : 0.25;
   const thr = Math.max(v.blur_abs, v.blur_rel * pct(S.map((x) => x.sharp), 0.75));
   const half = Math.max(1, Math.round(1 / step)); // ~1 s each side: phase correlation is noisy on garlands, one spike is no shake
-  const good = S.map((x, i) => x.sharp >= thr && median(S.slice(Math.max(0, i - half), i + half + 1).map((y) => y.shift)) <= v.shake_px);
+  const good = S.map((x, i) => all || (x.sharp >= thr && median(S.slice(Math.max(0, i - half), i + half + 1).map((y) => y.shift)) <= v.shake_px));
   const gap = Math.round((v.bridge_s ?? 2) / step);
   // runs of usable samples, bridging short gaps (deshake and the cut's own fades smooth those)
   const runs = [];
@@ -440,8 +458,9 @@ export function planCuts(a, v) {
     const faceShare = inCut.length ? inCut.filter((x) => x.faces > 0).length / inCut.length : 0;
     return { start: +s.toFixed(2), end: +e.toFixed(2), seconds: +(e - s).toFixed(2), faces: faceShare > v.face_share };
   });
-  const clean = withFaces.filter((c) => !c.faces);
-  const faceCuts = withFaces.filter((c) => c.faces);
+  // trust: every cut counts as clean (his own footage; faces are his call)
+  const clean = trust ? withFaces : withFaces.filter((c) => !c.faces);
+  const faceCuts = trust ? [] : withFaces.filter((c) => c.faces);
   if (withFaces.length && !clean.length) return { cuts: [], dropped: [...dropped, ...faceCuts.map((c) => ({ ...c, why: 'logon ke chehre paas se' }))], held: true, why: 'har hisse mein logon ke chehre paas se dikh rahe hain' };
   for (const c of faceCuts) dropped.push({ start: c.start, end: c.end, why: 'logon ke chehre paas se' });
   const keep = clean.slice(0, v.max_cuts_per_video);
@@ -564,6 +583,33 @@ export function stillTarget(subj, { mail, day, k, src, size, faces }) {
   return { dir, base, licence };
 }
 
+/**
+ * Trust mode: where a picture WITHOUT camera EXIF (AI-made, a forward) goes: the AI picture bank, labelled "AI चित्र
+ * (सांकेतिक)" wherever it is shown. key: khatu (Shyam Baba: the daily vichar card, the aarti fallback), the Dadi's bank
+ * (rani-sati-dadi / dhandhan-sati-dadi: the daily Dadi Shorts), else owner-<slug> (kept for later). The sidecar is the
+ * bank's <name>.json ({ ai: true, ... }; brand/photo-bank/README.txt), source "owner-sent".
+ */
+export const BANK_DIR = path.join(ROOT, 'brand', 'photo-bank');
+export function bankKey(subj) {
+  if (subj.kind === 'dadi') return subj.temple;
+  if (subj.bank) return 'khatu';
+  return `owner-${String(subj.slug || 'other').replace(/-own$/, '')}`;
+}
+export function bankTarget(subj, { mail, day, k, src, size }) {
+  const key = bankKey(subj);
+  const base = `owner-${day.replace(/-/g, '')}-${mail.slice(-6)}-${String(k).padStart(2, '0')}`;
+  const meta = {
+    ai: true, source: 'owner-sent', made: day,
+    from: `owner mail ${day}, file ${src}`,
+    label: 'AI चित्र (सांकेतिक)',
+    note: 'Sent by the channel owner (trust mode, 3 Dec 2026: no checks). No camera EXIF, so it is shown as a sanketik / AI picture, never as asli darshan.',
+    deity: subj.deity_name, ...(size ? { size } : {}),
+    ...(subj.kind === 'dadi' ? { sati_rules: true } : {}),
+    inbox: { mail: mail.slice(-6) },
+  };
+  return { key, dir: path.join(BANK_DIR, key), base, meta };
+}
+
 // ============================================================ receipt (Hinglish)
 
 const fmtDay = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
@@ -589,7 +635,7 @@ export function receiptText(r) {
     else if (s.place) L.push(`Samjha: ${s.place}, ${DEITIES[s.deity].en} ke darshan (jagah aapke subject se).`);
     else L.push(`Samjha: ${s.label && s.deity_only ? s.label : DEITIES[s.deity].en} ke darshan. Jagah subject mein nahi thi, isliye "${placeOf(s).place_label}" likha jayega (naam chahiye to subject mein likhein, jaise "Shyam darshan Salasar").`);
   }
-  const ok = r.items.filter((i) => i.status === 'queued' || i.status === 'bank' || i.status === 'stored');
+  const ok = r.items.filter((i) => i.status === 'queued' || i.status === 'bank' || i.status === 'stored' || i.status === 'sanketik');
   const bad = r.items.filter((i) => i.status === 'rejected' || i.status === 'held');
   const wait = r.items.filter((i) => i.status === 'waiting');
   L.push('', 'Kya hua:');
@@ -597,6 +643,7 @@ export function receiptText(r) {
     if (i.status === 'queued') L.push(`✓ ${i.name}: ${i.reels.length} reel${i.reels.length > 1 ? 's' : ''} bani (${i.reels.map((x) => `${Math.round(x.seconds)} s`).join(', ')}), queue no. ${i.reels.map((x) => x.id).join(', ')}${i.faces ? '; jin hisson mein logon ke chehre paas se the, wo chhod diye' : ''}${i.dropped ? `; hilta / dhundhla hissa kaat diya` : ''}`);
     if (i.status === 'bank') L.push(`✓ ${i.name}: Shyam Baba ke asli darshan photo bank mein (Shorts aur photo posts mein asli photo, AI nahi)`);
     if (i.status === 'stored') L.push(`✓ ${i.name}: asli photo ke roop mein save (${s.kind === 'dadi' ? `roz ke ${s.en} darshan Shorts mein, "asli darshan" label ke saath` : s.temple ? `${s.en} wale videos/posts mein` : 'aage ke posts ke liye'})`);
+    if (i.status === 'sanketik') L.push(`✓ ${i.name}: le li, bina kisi jaanch ke (${s.kind === 'dadi' ? `roz ke ${s.en} darshan Shorts mein` : s.bank ? 'roz ke "Aaj ka vichar" post mein, Facebook + Instagram' : 'aage ke posts ke liye'}). Isme camera ki jaankari nahi thi, isliye "AI चित्र (सांकेतिक)" label ke saath lagegi`);
   }
   for (const i of bad) L.push(`✗ ${i.name || 'file'}: ${i.why}`);
   for (const i of wait) L.push(`⏳ ${i.name || 'Drive file'}: ${i.why}`);
@@ -608,11 +655,11 @@ export function receiptText(r) {
       L.push(`- Reels: YouTube Shorts + Facebook + Instagram, roz ek (${r.planAt} IST). Aapki reels se pehle queue mein ${r.ahead} reel${r.ahead === 1 ? '' : 's'} hain, to lagbhag ${fmtDay(r.firstDay)} se shuru.`);
       L.push('- Video ki asli awaaz hata di (bheed / bajte gaane ka copyright); hamari apni CC0 instrumental dhun lagti hai. Asli recording hai, isliye AI label nahi lagega.');
     }
-    if (ok.some((i) => i.status === 'bank' || i.status === 'stored')) L.push('- Photos: halka sa colour/contrast, 1080 px; GPS/EXIF hata diya; murti par koi AI badlav nahi.');
+    if (ok.some((i) => i.status === 'bank' || i.status === 'stored' || i.status === 'sanketik')) L.push('- Photos: halka sa colour/contrast, 1080 px; GPS/EXIF hata diya; murti par koi AI badlav nahi.');
   }
   if (wait.some((i) => /private|Anyone/i.test(i.why || ''))) L.push('', `Private Drive files: Drive mein file kholein -> Share -> General access -> "Anyone with the link" (Viewer). Dobara mail ki zarurat nahi: agle ${r.waitingDays} din tak har shaam (5:30-11 baje IST) check hoga aur file milte hi utha lenge.`);
   L.push('', 'Zaroori: ye photo/video aapne khud record kiye hain na? Agar koi file kisi aur ki hai, isi mail ke reply mein sirf NOT MINE likh dein, hum is mail ki sab reels/photos hata denge.');
-  L.push('', 'Bhejne ka tareeka: subject mein bhagwan ka naam likhein: "Shyam ..." (jaise "Shyam Baidyanath dham deoghar"), "Rani Sati Dadi ..." ya "Dhandhan Dadi ..."; baaki subject mein jagah / tyohar. Sirf apne camera ki original photo / video (forward, internet ya AI wali nahi). Photo: jpg/png/heic. Video: mp4/mov. Attachment 25 MB tak; bada video Google Drive link se ("Anyone with the link", 1.5 GB tak) ya video ko 2-3 hisson mein kaat kar alag mail.');
+  L.push('', 'Bhejne ka tareeka: subject mein bhagwan ka naam likhein: "Shyam ..." (jaise "Shyam Baidyanath dham deoghar"), "Rani Sati Dadi ..." ya "Dhandhan Dadi ..."; baaki subject mein jagah / tyohar. Aapki bheji har photo / video bina jaanch ke li jaati hai. Camera ki original photo "asli darshan" kehlati hai; AI se bani ya WhatsApp wali photo (jisme camera ki jaankari nahi hoti) "AI चित्र (सांकेतिक)" label ke saath lagti hai. Asli photo WhatsApp se bhej rahe hain to subject mein "asli" likh dein. Photo: jpg/png/heic. Video: mp4/mov. Attachment 25 MB tak; bada video Google Drive link se ("Anyone with the link", 1.5 GB tak) ya video ko 2-3 hisson mein kaat kar alag mail.');
   return L.join('\n');
 }
 
@@ -723,10 +770,11 @@ const music = () => import('../music/engine.mjs').then((m) => m.loadLibrary().fi
  * Processes the files of one mail into `work`. `files` = [{ key, name, path, kind }]. Writes stills into footage/,
  * returns { items, clips (not yet appended), assets (files to upload) }.
  */
-export async function processFiles({ subj, mail, day, files, work, plan, cfg, musicIds, dryRun = false, writeStills = true, requireOcr = true, analyzeOnly = false }) {
+export async function processFiles({ subj, mail, day, files, work, plan, cfg, musicIds, dryRun = false, writeStills = true, requireOcr = true, analyzeOnly = false, trust = false }) {
   const items = []; const clips = []; const assets = [];
-  // other people's marks (an "@handle" / a platform watermark): never their footage
+  // other people's marks (an "@handle" / a platform watermark): never their footage. Trust mode: not checked at all.
   const foreign = (file, f, kind) => {
+    if (trust) return null;
     const v = marksVerdict(py(['marks', file]));
     if (!v.checked && requireOcr) throw new Error('OCR (tesseract) missing: the watermark check cannot run');
     if (!v.foreign) return v.checked ? null : 'unchecked';
@@ -746,13 +794,25 @@ export async function processFiles({ subj, mail, day, files, work, plan, cfg, mu
         const res = py(['still', f.path, out]);
         const fm = foreign(out, f, 'photo');
         if (fm === 'foreign') continue;
-        if (Math.min(res.src_w, res.src_h) < cfg.photo.min_side) { items.push({ key: f.key, name: f.name, kind: 'photo', status: 'rejected', why: `photo bahut chhoti hai (${res.src_w}x${res.src_h}, kam se kam ${cfg.photo.min_side} px)` }); continue; }
-        if (res.sharp < cfg.photo.min_sharp) { items.push({ key: f.key, name: f.name, kind: 'photo', status: 'rejected', why: 'photo dhundhli hai (focus / hilne se), use nahi hogi' }); continue; }
-        if (res.faces > 0) { items.push({ key: f.key, name: f.name, kind: 'photo', status: 'held', why: 'photo mein logon ke chehre paas se dikh rahe hain (privacy), isliye use nahi ki' }); continue; }
+        if (trust && res.camera === false && !subj.asli) {
+          // his picture without camera EXIF (AI-made / a forward): taken as it is, into the AI picture bank (labelled)
+          const b = bankTarget(subj, { mail, day, k, src: f.name, size: [res.w, res.h] });
+          if (writeStills && !dryRun) {
+            fs.mkdirSync(b.dir, { recursive: true });
+            fs.copyFileSync(out, path.join(b.dir, `${b.base}.jpg`));
+            fs.writeFileSync(path.join(b.dir, `${b.base}.json`), `${JSON.stringify(b.meta, null, 2)}\n`);
+          }
+          items.push({ key: f.key, name: f.name, kind: 'photo', status: 'sanketik', bankKey: b.key, still: path.relative(ROOT, path.join(b.dir, `${b.base}.jpg`)).split(path.sep).join('/') });
+          continue;
+        }
+        if (!trust && Math.min(res.src_w, res.src_h) < cfg.photo.min_side) { items.push({ key: f.key, name: f.name, kind: 'photo', status: 'rejected', why: `photo bahut chhoti hai (${res.src_w}x${res.src_h}, kam se kam ${cfg.photo.min_side} px)` }); continue; }
+        if (!trust && res.sharp < cfg.photo.min_sharp) { items.push({ key: f.key, name: f.name, kind: 'photo', status: 'rejected', why: 'photo dhundhli hai (focus / hilne se), use nahi hogi' }); continue; }
+        if (!trust && res.faces > 0) { items.push({ key: f.key, name: f.name, kind: 'photo', status: 'held', why: 'photo mein logon ke chehre paas se dikh rahe hain (privacy), isliye use nahi ki' }); continue; }
         // only a camera original is called "asli darshan" (owner mail of 1 Dec 2026: three AI-made Shyam pictures and
         // web-sized Dadi pictures, none with EXIF): a forward / download / screenshot / AI picture is held
-        if (cfg.photo.require_camera !== false && res.camera === false) { items.push({ key: f.key, name: f.name, kind: 'photo', status: 'held', why: NO_CAMERA }); continue; }
-        const lic = stillTarget(subj, { mail, day, k, src: f.name, size: [res.w, res.h], faces: false }).licence;
+        if (!trust && cfg.photo.require_camera !== false && res.camera === false) { items.push({ key: f.key, name: f.name, kind: 'photo', status: 'held', why: NO_CAMERA }); continue; }
+        const lic = stillTarget(subj, { mail, day, k, src: f.name, size: [res.w, res.h], faces: res.faces > 0 }).licence;
+        if (res.camera === false) Object.assign(lic, { note: 'No camera EXIF; the owner wrote "asli" in the subject (trust mode, 3 Dec 2026).' });
         if (writeStills && !dryRun) {
           fs.mkdirSync(dir, { recursive: true });
           fs.copyFileSync(out, path.join(dir, `${t.base}.jpg`));
@@ -769,7 +829,7 @@ export async function processFiles({ subj, mail, day, files, work, plan, cfg, mu
       const fm = foreign(mezz, f, 'video');
       if (fm === 'foreign') continue;
       const a = py(['video', mezz]);
-      const p = planCuts(a, cfg.video);
+      const p = planCuts(a, cfg.video, { trust });
       if (!p.cuts.length) { items.push({ key: f.key, name: f.name, kind: 'video', status: p.held ? 'held' : 'rejected', why: p.why }); continue; }
       if (analyzeOnly) { items.push({ key: f.key, name: f.name, kind: 'video', status: 'would queue', cuts: p.cuts, dropped: p.dropped, hdr: info.hdr, size: [info.width, info.height], seconds: info.duration, ...(fm === 'unchecked' ? { note: 'watermark check not run (no OCR here)' } : {}) }); continue; }
       const reels = [];
@@ -800,6 +860,12 @@ export async function processFiles({ subj, mail, day, files, work, plan, cfg, mu
 
 async function gmailApi() { return import('./inbox-gmail.mjs'); }
 
+/** The listed mails plus the log's mails with status "waiting" that the query did not list ([{ id }], no duplicates). */
+export function withWaiting(listed, log) {
+  const have = new Set(listed.map((x) => x.id));
+  return [...listed, ...Object.entries(log.mails || {}).filter(([id, e]) => e.status === 'waiting' && !have.has(id)).map(([id]) => ({ id }))];
+}
+
 export async function runInbox({ dryRun = false, deep = false, pendingFile = null, work = path.join(os.tmpdir(), 'shyam-inbox'), now = Date.now() } = {}) {
   const cfg = loadConfig();
   const g = await gmailApi();
@@ -813,11 +879,18 @@ export async function runInbox({ dryRun = false, deep = false, pendingFile = nul
   const assets = [];
   const today = istDate(now);
   const musicIds = dryRun && !deep ? [] : await music();
-  if ((!dryRun || deep) && process.env.INBOX_REQUIRE_OCR !== '0' && !py(['ocr-check']).ocr) return { status: 'error', error: 'OCR (tesseract) missing: the watermark check cannot run, nothing processed' };
-  const listed = await g.listMessages(cfg.query, 50);
+  const trust = cfg.trust_owner === true;
+  // trust mode checks no watermark, so it needs no OCR
+  const requireOcr = !trust && process.env.INBOX_REQUIRE_OCR !== '0';
+  if ((!dryRun || deep) && requireOcr && !py(['ocr-check']).ocr) return { status: 'error', error: 'OCR (tesseract) missing: the watermark check cannot run, nothing processed' };
+  // + mails of the log that still have files waiting but carry a label already (the query skips them): held photos set back
+  // to "waiting" when the rules changed (trust mode, 3 Dec 2026) are read again by id
+  const listed = withWaiting(await g.listMessages(cfg.query, 50), log);
   // oldest first, so the queue follows the order he sent them
   const msgs = [];
-  for (const { id } of listed) msgs.push(parseMessage(await g.getMessage(id)));
+  for (const { id } of listed) {
+    try { msgs.push(parseMessage(await g.getMessage(id))); } catch (e) { report.push({ mail: id.slice(-6), action: 'skip', why: `could not read the mail (${String(e.message).slice(0, 80)})` }); }
+  }
   msgs.sort((x, y) => x.date.localeCompare(y.date));
   let handled = 0;
   for (const m of msgs) {
@@ -894,13 +967,12 @@ export async function runInbox({ dryRun = false, deep = false, pendingFile = nul
         ready.push({ key: w.key, name: w.name || dl.name, path: dl.file, kind: cls.kind });
       }
     }
-    const requireOcr = process.env.INBOX_REQUIRE_OCR !== '0';
     if (dryRun) { // deep dry run: downloaded and checked (marks, cut plan), nothing encoded or written
-      const res = await processFiles({ subj, mail: m.id, day: m.day, files: ready, work: mwork, plan, cfg, musicIds, dryRun: true, analyzeOnly: true, writeStills: false, requireOcr });
+      const res = await processFiles({ subj, mail: m.id, day: m.day, files: ready, work: mwork, plan, cfg, musicIds, dryRun: true, analyzeOnly: true, writeStills: false, requireOcr, trust });
       report.push({ ...short, action: 'process', notOwn, subject: { kind: subj.kind, deity: subj.deity, place: subj.place, festival: subj.festival, slug: subj.slug, bank: subj.bank }, files: [...items, ...res.items].map(({ name, status, why, cuts, dropped, note }) => ({ name, status, ...(why ? { why } : {}), ...(cuts ? { cuts } : {}), ...(dropped?.length ? { dropped } : {}), ...(note ? { note } : {}) })) });
       continue;
     }
-    const res = await processFiles({ subj, mail: m.id, day: m.day, files: ready, work: mwork, plan, cfg, musicIds, requireOcr });
+    const res = await processFiles({ subj, mail: m.id, day: m.day, files: ready, work: mwork, plan, cfg, musicIds, requireOcr, trust });
     for (const c of res.clips) {
       const problems = finishClip(plan, c, { otherPlaylist: cfg.other_playlist });
       if (problems.length) throw new Error(`clip ${c.id} texts: ${problems.join('; ')}`);
@@ -952,7 +1024,8 @@ export function retract(entry, plan, { skipFile = SKIP_FILE, root = ROOT } = {})
   let stills = 0;
   for (const s of entry.stills || []) {
     const f = path.join(root, s);
-    if (fs.existsSync(f)) { fs.rmSync(f); fs.rmSync(f.replace(/\.jpg$/, '.licence.json'), { force: true }); stills++; }
+    // (a real still's sidecar is <name>.licence.json, an AI-bank picture's <name>.json)
+    if (fs.existsSync(f)) { fs.rmSync(f); fs.rmSync(f.replace(/\.jpg$/, '.licence.json'), { force: true }); fs.rmSync(f.replace(/\.jpg$/, '.json'), { force: true }); stills++; }
   }
   return { clips, stills, published };
 }
@@ -976,7 +1049,7 @@ export async function tryLocal({ subject, files, out }) {
   const plan = loadPlan();
   fs.mkdirSync(out, { recursive: true });
   const ready = files.map((f) => ({ key: f, name: path.basename(f), path: f, kind: classifyFile({ name: f, size: fs.statSync(f).size }, cfg, { drive: true }).kind })).filter((f) => f.kind);
-  const res = await processFiles({ subj, mail: 'local0', day: istDate(), files: ready, work: out, plan, cfg, musicIds: await music(), writeStills: false, requireOcr: false });
+  const res = await processFiles({ subj, mail: 'local0', day: istDate(), files: ready, work: out, plan, cfg, musicIds: await music(), writeStills: false, requireOcr: false, trust: cfg.trust_owner === true });
   const problems = res.clips.map((c) => [c.id, finishClip(plan, c, { otherPlaylist: cfg.other_playlist })]).filter(([, p]) => p.length);
   return { subject: subj, items: res.items, clips: res.clips.map((c) => ({ id: c.id, title: c.title, music: c.music, seconds: c.seconds })), assets: res.assets, problems, receipt: receiptText({ subject, day: istDate(), subj, items: res.items, planAt: plan.at, ahead: 0, firstDay: addDays(istDate(), 1), waitingDays: cfg.waiting_days }) };
 }
@@ -989,7 +1062,7 @@ async function main() {
   if (args[0] === 'count') { // cheap: are there mails to look at? (the workflow installs ffmpeg / OCR only then)
     const g = await gmailApi();
     if (!g.hasCredentials()) return { status: 'skipped', count: 0, reason: 'inbox Gmail secrets are not set' };
-    return { status: 'ok', count: (await g.listMessages(loadConfig().query, 50)).length };
+    return { status: 'ok', count: withWaiting(await g.listMessages(loadConfig().query, 50), loadLog()).length };
   }
   if (args[0] === 'try') return tryLocal({ subject: opt('--subject'), files: String(opt('--files') || '').split(',').filter(Boolean), out: opt('--out') || path.join(os.tmpdir(), 'shyam-inbox-try') });
   throw new Error('Usage: inbox.mjs run [--dry-run] [--pending f] | notify --pending f | try --subject "Shyam ..." --files a,b [--out dir]');

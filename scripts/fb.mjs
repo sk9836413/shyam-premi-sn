@@ -6,8 +6,9 @@
 // a day) are NOT changed here, and neither is Instagram's timing. With up to 8 Shorts the Reels still fit: 07:00-23:00
 // holds 11 Reels 90 min apart, plus the 00:30 status and the 06:00 dawn Reel (test: the real calendar, KALYUG on).
 //
-//   Photo   06:30 IST  the morning darshan photo (photos.mjs post 1; the festival greeting on festival days). Posts 2-4
-//                      (vichar, temple carousel, Khatu sandhya aarti) stay on Instagram only.
+//   Photo   06:30 IST  the morning darshan photo (photos.mjs post 1; the festival greeting on festival days).
+//           09:00 IST  "Aaj ka vichar" with Shyam Baba's picture (post 2; owner, 3 Dec 2026). Posts 3-4 (temple carousel,
+//                      Khatu sandhya aarti) stay on Instagram only.
 //   Reels   every Short of the day (day-plan.mjs uploads: status / eve / statusday, morning, evening, bhajan, movie,
 //           kalyug, noon), each at its own Facebook time (REEL_AT) and at least GAP_MIN = 90 minutes from every other
 //           Facebook Reel: status 00:30, movie 07:30, statusday 07:30 (08:30 until 20 Nov 2026; placed before the
@@ -320,6 +321,7 @@ const QUESTIONS = {
   movie: ['इस कथा का कौन सा पल आपके मन को सबसे ज़्यादा छू गया?', 'क्या आपने यह कथा पहले सुनी थी?'],
   photo: ['क्या आपने कभी {name} के दर्शन किए हैं?', '{name} से जुड़ी आपकी कोई याद है?'],
   festival: ['आपके घर में {name} पर क्या ख़ास होता है?', '{name} की आपकी सबसे प्यारी याद कौन सी है?'],
+  vichar: ['इस विचार की कौन सी बात आज आपके मन को छू गई?', 'आज आप इस विचार को अपने जीवन में कैसे उतारेंगे?', 'यह विचार आपको किस अनुभव की याद दिलाता है?'],
 };
 const hash = (s) => [...String(s)].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
 const cut = (t, n) => { const a = [...String(t).trim()]; if (a.length <= n) return a.join(''); const s = a.slice(0, n).join(''); return `${s.slice(0, Math.max(s.lastIndexOf(' '), n * 0.6)).replace(/[,;:\s]+$/, '')}…`; };
@@ -611,9 +613,18 @@ export const photoSubject = (p) => ({ festival: p.festival ? { key: p.festival.k
 /**
  * The Facebook text of photo post 1 (darshan / festival): Claude's `fb_caption` if it passes, else composed.
  * p = { kind, date, temple, templeName, festival: { big, line, blessing } | null, fbCaption, place, blessing, hashtags }
+ * The vichar (post 2, p.quote = { dev, source, meaning } from automation/vichar.json) is always composed: the question,
+ * the quote with its source, its meaning, then #KhatuShyam #JaiShreeShyam #AajKaVichar (Shyam Baba's picture is on it).
  */
 export function fbPhotoCaption(p, { links = [], credits = [], ai = false } = {}) {
   const aiLine = 'Chitra AI dwara banaya gaya hai (sanketik).';
+  if (p.kind === 'vichar' && p.quote?.dev) {
+    const q = p.quote;
+    const quote = String(q.dev).split(/\s*\n\s*/).filter(Boolean).join(' ');
+    const lines = [`आज का विचार 🪔 ${QUESTIONS.vichar[hash(`${p.date}vichar`) % QUESTIONS.vichar.length]}`,
+      `“${quote}” — ${String(q.source || '').trim()}`, ...(q.meaning ? [cut(noTags(q.meaning), 220)] : [])];
+    return { text: assemble({ lines, tags: fbSubject({ templeName: 'Shyam Baba', hashtags: ['#AajKaVichar'] }).tags, links, credits, ai, aiLine }), source: 'composed' };
+  }
   const own = splitCaption(p.fbCaption);
   const subject = photoSubject(p);
   if (p.fbCaption && !checkFbCaption(p.fbCaption, { draft: true, subject }).length) {

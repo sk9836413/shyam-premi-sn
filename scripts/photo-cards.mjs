@@ -5,6 +5,7 @@
 // "AI चित्र (सांकेतिक)" tag, so an AI picture is never mistaken for a photo of a real temple.
 //
 //   cardHtml(card)              -> HTML string; card.kind: darshan | aarti | festival | vichar | fact-cover | fact
+//                                  (vichar with card.image: the Shyam Baba picture framed on top, the quote below)
 //   renderCards([{html, file}]) -> writes JPEGs (quality 90) through the Chrome DevTools protocol; returns [{file, overflow}]
 // CHROME = path to Chrome/Edge if it is not found automatically. Node 22+ (built-in WebSocket), no npm packages.
 import { spawn } from 'node:child_process';
@@ -69,7 +70,47 @@ function photoCard(card) {
 ${source(card)}<div class="brand">${BRAND}</div>`);
 }
 
+// The vichar card WITH a Shyam Baba picture (owner, 3 Dec 2026: "facebook me daily shyam baba wala suvichar ke sath photo
+// dalo"): the picture in a gold frame on top, whole (crown and face never cropped: a 9:16 picture sits over a blurred copy
+// of itself), the quote panel below. The AI tag or the real photo's credit sits on the picture.
+export const VICHAR_PIC_H = 690;
+function vicharPic(card) {
+  const n = String(card.quote).length;
+  const size = n > 110 ? 50 : n > 70 ? 56 : 62;
+  const [w, h] = card.size || [9, 16];
+  const tall = h / w > 1.3; // portrait pictures are shown whole; wider ones fill the band
+  const fh = VICHAR_PIC_H - 40;
+  const fw = tall ? Math.round(Math.min(1000, fh * (w / h))) : 1000;
+  const left = Math.round((W - fw) / 2);
+  return page(`
+body{background:linear-gradient(180deg,#fff1d0 0,#fff1d0 ${VICHAR_PIC_H + 20}px,#ffe2a8 80%,#f6b45c 100%);color:#4a1500}
+.bgw{position:absolute;left:0;top:0;width:${W}px;height:${VICHAR_PIC_H + 30}px;overflow:hidden}
+.bg{position:absolute;left:-40px;top:-40px;width:${W + 80}px;height:${VICHAR_PIC_H + 80}px;object-fit:cover;filter:blur(26px) brightness(.5) saturate(1.2)}
+.fadebg{position:absolute;left:0;right:0;top:${VICHAR_PIC_H - 150}px;height:${150 + 42}px;background:linear-gradient(rgba(255,241,208,0),#fff1d0 88%)}
+.pf{position:absolute;top:26px;left:${left}px;width:${fw}px;height:${fh}px;border:6px solid #FFD54A;border-radius:26px;overflow:hidden;
+  box-shadow:0 0 36px rgba(255,170,0,.45),0 10px 34px rgba(0,0,0,.6)}
+.pf img{width:100%;height:100%;object-fit:cover;object-position:${card.focus || '50% 35%'};display:block}
+.pf .ai{left:12px;top:12px;font-size:22px}
+.pcredit{position:absolute;left:0;right:0;bottom:0;padding:6px 10px;background:rgba(0,0,0,.55);font-family:Arial,'Tiro',sans-serif;font-size:17px;line-height:1.25;color:rgba(255,255,255,.9);text-align:center}
+.card{position:absolute;left:60px;right:60px;top:${VICHAR_PIC_H}px;bottom:84px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.title{font-weight:700;font-family:${DISPLAY},${EMOJI},sans-serif;font-size:58px;color:#8a1c00;line-height:1.1}
+.quote{font-size:${size}px;line-height:1.36;color:#3d1000;margin-top:18px;font-weight:600}
+.ql{white-space:nowrap}
+.src{font-weight:700;font-family:${DISPLAY},${EMOJI},sans-serif;font-size:38px;color:#9c3a00;margin-top:14px}
+.mean{font-size:32px;line-height:1.35;color:#5a2300;margin-top:16px;padding-top:14px;border-top:3px solid rgba(138,28,0,.3)}
+.frame{border-color:rgba(138,28,0,.55)}
+.brand{right:34px;top:30px;font-size:22px}
+.brand2{position:absolute;left:0;right:0;bottom:36px;text-align:center;font-family:Arial,'Tiro',sans-serif;font-size:26px;letter-spacing:2px;color:#7a2a00}`, `
+<div class="bgw"><img class="bg" src="${url(card.image)}"></div><div class="fadebg"></div>
+<div class="pf"><img src="${url(card.image)}">${card.ai ? '<div class="ai">AI चित्र (सांकेतिक)</div>' : card.credit ? `<div class="pcredit">${esc(card.credit)}</div>` : ''}</div>
+<div class="card fit" data-fixed><div class="title">${esc(card.big || 'आज का विचार')} 🪔</div>
+<div class="quote" data-lines>${String(card.quote).split('\n').map((l) => `<div class="ql">${esc(l)}</div>`).join('')}</div>${card.source ? `<div class="src">— ${esc(card.source)}</div>` : ''}
+${card.meaning ? `<div class="mean">${esc(card.meaning)}</div>` : ''}</div>
+<div class="brand2">${BRAND} 🙏 जय श्री श्याम</div>`);
+}
+
 function vichar(card) {
+  if (card.image) return vicharPic(card);
   const n = String(card.quote).length;
   const size = n > 110 ? 64 : 76;
   return page(`

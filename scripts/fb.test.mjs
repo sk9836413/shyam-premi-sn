@@ -8,7 +8,8 @@ import { GAP_MIN, assemble, checkFbCaption, fbDay, fbDecision, fbHashtags, fbLon
 import { addDays, loadInputs, planDay } from './day-plan.mjs';
 import { placements } from './status-engine.mjs';
 import { fbAtOption, planShort } from './meta.mjs';
-import { SLOTS, checkFbPost, slotsToBuild } from './photos.mjs';
+import { SLOTS, checkFbPost, plan as photoPlan, slotsToBuild } from './photos.mjs';
+import { cardHtml } from './photo-cards.mjs';
 import { bestVideos, groupsFor, metaDay, progress, todaysVideos, fbSlugs, shareLine } from './fb-daily.mjs';
 
 const fest = (date, key, tier = 'status', theme = 'ekadashi') => ({
@@ -304,9 +305,48 @@ describe('meta.mjs: Facebook time separate from YouTube/Instagram', () => {
   });
 });
 
-describe('photos.mjs: one Facebook photo a day', () => {
-  test('only post 1 has a Facebook time (06:30); Instagram times unchanged', () => {
-    assert.deepEqual(SLOTS.map((s) => [s.n, s.fb, s.ig]), [[1, '06:30', '09:13'], [2, null, '10:43'], [3, null, '18:46'], [4, null, '19:46']]);
+describe('photos.mjs: Facebook photos (post 1, and the vichar from 3 Dec 2026)', () => {
+  test('post 1 at 06:30 and the vichar (post 2) at 09:00 go to Facebook; Instagram times unchanged', () => {
+    assert.deepEqual(SLOTS.map((s) => [s.n, s.fb, s.ig]), [[1, '06:30', '09:13'], [2, '09:00', '10:43'], [3, null, '18:46'], [4, null, '19:46']]);
+  });
+  test('the vichar carries a Shyam Baba picture, never the one another post of the day shows', () => {
+    const p = photoPlan('2026-12-04', [1, 2, 4]).posts;
+    const v = p.find((x) => x.kind === 'vichar');
+    assert.ok(v.fbAt);
+    assert.ok(v.bank || v.photos?.length, 'a picture');
+    if (v.photos?.length) assert.equal(v.pandal, true, 'a real still is marked pandal (honesty checks)');
+    const pics = p.flatMap((x) => [...(x.photos || []).map((y) => y.file), ...(x.bank ? [x.bank] : [])]);
+    assert.equal(new Set(pics).size, pics.length, pics.join(' '));
+  });
+  test('vichar card: the picture framed on top, the AI tag on an AI picture, the credit on a real one', () => {
+    const q = { quote: 'कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।', source: 'श्रीमद्भगवद्गीता 2.47', meaning: 'Hamara adhikaar sirf karm par hai.' };
+    const ai = cardHtml({ kind: 'vichar', big: 'आज का विचार', ...q, image: '/x/a.jpg', ai: true, size: [576, 1024] });
+    assert.match(ai, /class="pf"/);
+    assert.match(ai, /AI चित्र \(सांकेतिक\)/);
+    const real = cardHtml({ kind: 'vichar', big: 'आज का विचार', ...q, image: '/x/b.jpg', ai: false, credit: 'Photo: Shyam Premi SN, own', size: [1080, 1920], focus: '50% 30%' });
+    assert.match(real, /class="pcredit">Photo: Shyam Premi SN, own/);
+    assert.doesNotMatch(real, /AI चित्र/);
+    assert.doesNotMatch(cardHtml({ kind: 'vichar', big: 'आज का विचार', ...q }), /class="pf"/, 'no picture: the quote card alone');
+  });
+  test('the vichar needs no fb_caption from Claude (composed)', () => {
+    assert.deepEqual(checkFbPost({}, { n: 2, kind: 'vichar', fbAt: 'x' }), []);
+  });
+  test('vichar Facebook text: every quote passes the template, Khatu tags + #AajKaVichar, the quote exact, AI line / credits', () => {
+    const quotes = JSON.parse(fs.readFileSync(new URL('../automation/vichar.json', import.meta.url), 'utf8')).quotes;
+    quotes.forEach((q, i) => {
+      for (const [ai, credits] of [[true, []], [false, ['📷 Photo: Shyam Premi SN, own']]]) {
+        const p = { kind: 'vichar', date: `2026-12-${String((i % 28) + 1).padStart(2, '0')}`, templeName: 'Shyam Baba', quote: q };
+        const { text, source } = fbPhotoCaption(p, { ai, credits });
+        assert.equal(source, 'composed');
+        assert.deepEqual(checkFbCaption(text, { subject: { templeName: 'Shyam Baba' } }), [], `${q.source}: ${text}`);
+        assert.match(text, /^आज का विचार 🪔 .+\?\n/);
+        assert.ok(text.includes(q.dev.split('\n')[0].trim()), 'the quote as given');
+        assert.ok(text.includes(q.source));
+        assert.match(text, /#KhatuShyam #JaiShreeShyam #AajKaVichar$/);
+        assert.equal(/sanketik/.test(text), ai);
+        if (!ai) assert.match(text, /📷 Photo: Shyam Premi SN/);
+      }
+    });
   });
   test('slotsToBuild still builds every Instagram slot ahead', () => {
     assert.deepEqual(slotsToBuild('2026-12-11', Date.parse('2026-12-10T13:16:00Z')), [1, 2, 3, 4]);

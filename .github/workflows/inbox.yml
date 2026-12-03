@@ -100,7 +100,7 @@ jobs:
         run: |
           git config user.name "shyam-premi-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add automation/owner-footage.json automation/inbox-log.json automation/owner-footage-skip.txt footage
+          git add automation/owner-footage.json automation/inbox-log.json automation/owner-footage-skip.txt footage brand/photo-bank
           if git diff --cached --quiet; then echo "nothing to commit"; else
             git commit -qm "Darshan inbox: $(node -p "const r=require('$RUNNER_TEMP/run.json');(r.assets||[]).length+' reels, '+(r.mails||[]).filter(m=>m.action==='process').length+' mails'")"
             ok=false

@@ -1,15 +1,17 @@
 # Daily photo posts (Instagram feed + Facebook Page)
 
-The owner wants 3-4 photo posts a day for interaction on Instagram. **Facebook gets ONE photo a day** (owner, 11 Nov
-2026, Facebook monetization challenge; scripts/fb.mjs): post 1 at 06:30 IST, with its own Facebook text (`fb_caption`).
-Posts 2-4 are Instagram only. `scripts/photos.mjs` chooses the pictures, temples, quote and
+The owner wants 3-4 photo posts a day for interaction on Instagram. **Facebook gets two photos a day**: post 1 at 06:30
+IST, with its own Facebook text (`fb_caption`; owner, 11 Nov 2026, Facebook monetization challenge; scripts/fb.mjs), and
+from 3 Dec 2026 the vichar (post 2) at 09:00 IST with Shyam Baba's picture (owner: "facebook me daily shyam baba wala
+suvichar ke sath photo dalo"; its Facebook text is composed by fb.mjs, you write none). Posts 3-4 are Instagram only.
+Which posts are made at all: the repo variable `PHOTO_SLOTS` ("1,2" from 3 Dec 2026). `scripts/photos.mjs` chooses the pictures, temples, quote and
 times; Claude only writes the texts into `story/photos/<date>/posts.json`. Then the script validates, renders the cards
 (headless Chrome, brand/fonts), hosts them on the media Worker, SCHEDULES Facebook and queues Instagram (`.github/workflows/photos.yml`).
 
 | # | Post | Facebook | Instagram |
 |---|---|---|---|
 | 1 | Suprabhat darshan (real temple photo, rotated by weekday deity) or the festival greeting on festival days | 06:30 IST | 09:13 IST |
-| 2 | Aaj ka vichar (quote card from automation/vichar.json) | - | 10:43 |
+| 2 | Aaj ka vichar: Shyam Baba's picture on top (the owner's mailed pictures and his real pandal stills in turn, labelled; else the Khatu AI bank), the quote from automation/vichar.json below | 09:00 IST | 10:43 IST |
 | 3 | Mandir carousel: real photos + "3 baatein" fact slides | - | 18:46 |
 | 4 | Sandhya aarti darshan of Khatu Shyam ji + a genuine question | - | 19:46 |
 
@@ -43,7 +45,10 @@ Write only the posts listed in plan.json. Fields (all strings unless shown):
   `जय श्री श्याम 🙏`), `place` (temple name in Devanagari, max 34, e.g. `सोमनाथ ज्योतिर्लिंग, गुजरात`; festival: a short
   festival line), `text` (a short Devanagari blessing, max 70).
 - vichar (post 2): only `caption` and `hashtags`. The quote, its source and meaning are fixed by plan.json: quote them
-  exactly as given, never change or add a quote.
+  exactly as given, never change or add a quote. Its picture (plan.json `bank` = AI / the owner's mailed picture,
+  labelled sanketik; `photos` + `pandal` = his real pandal stills) is never called "asli darshan" or a live/real photo
+  when it is a `bank` picture, and a pandal still is never called the Khatu mandir. No `fb_caption`: Facebook gets
+  `आज का विचार 🪔 <question>`, the quote with its source, its meaning, `#KhatuShyam #JaiShreeShyam #AajKaVichar`.
 - facts (post 3): `title` (Devanagari temple name, max 24), `line` (e.g. `3 बातें जो शायद आप नहीं जानते`, max 34),
   `facts`: exactly 3 objects `{ "dev": "...", "roman": "..." }` (Devanagari max 110 characters, the same fact in Hinglish
   max 130), and `sources`: at least 2 URLs on different sites that you actually opened and that confirm the facts.

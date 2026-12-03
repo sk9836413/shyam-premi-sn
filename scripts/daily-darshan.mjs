@@ -154,7 +154,23 @@ export function realPhotosFor(temple, root = ROOT) {
   });
 }
 
-export function picturesFor(t, n, { stills, real = [] } = {}) {
+/**
+ * The pictures the owner mailed for a Dadi series without camera EXIF (scripts/inbox.mjs trust mode, owner 3 Dec 2026:
+ * "me jo photo bhejunga usme kuch janch nahi karna"): brand/photo-bank/<bank>/owner-*.jpg with source "owner-sent".
+ * They join the darshan (lead) rotation and keep the AI label (sanketik). [{ file, owner: true }], sorted by name.
+ */
+export function ownerBankFor(bank, root = ROOT) {
+  const dir = path.join(root, 'brand', 'photo-bank', String(bank || ''));
+  if (!bank || !fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir).filter((f) => /^owner-.*\.jpe?g$/i.test(f)).sort().flatMap((f) => {
+    try {
+      const m = JSON.parse(fs.readFileSync(path.join(dir, f.replace(/\.jpe?g$/i, '.json')), 'utf8'));
+      return m.source === 'owner-sent' && !m.withdrawn ? [{ file: f.replace(/\.jpe?g$/i, ''), owner: true }] : [];
+    } catch { return []; }
+  });
+}
+
+export function picturesFor(t, n, { stills, real = [], own = [] } = {}) {
   if (t.real === 'shyam') {
     const list = stills || shyamStills({ face: false });
     // face stills interleaved by shringar (safed / gulab / ...), so a day mostly gets one of each; the rest = darbar / jyot
@@ -166,7 +182,8 @@ export function picturesFor(t, n, { stills, real = [] } = {}) {
     if (face.length < 4 || other.length < 2) throw new Error(`Khatu stills: need 4 face and 2 other real stills (have ${face.length} + ${other.length})`);
     return [face[(2 * n) % face.length], other[n % other.length], face[(2 * n + 1) % face.length]].map((s) => ({ kind: 'still', still: s }));
   }
-  const { lead, rest } = t.pictures;
+  const { rest } = t.pictures;
+  const lead = [...t.pictures.lead, ...own];
   const out = [lead[n % lead.length], rest[(2 * n) % rest.length], rest[(2 * n + 1) % rest.length]].map((p) => ({ kind: 'bank', ...p }));
   // frame 0 = a real photo when the temple has them (two or more: every day, rotating; one: every other day, so two
   // consecutive days never open on the same picture); the other two stay the AI bank's (labelled by number)
@@ -178,7 +195,7 @@ export function picturesFor(t, n, { stills, real = [] } = {}) {
  * The status-loop spec of one series on one day. outDir = the folder the spec is written to (bank picture paths are
  * relative to it, as story/render-story.mjs resolves scene.image). stills = the real Khatu stills (tests).
  */
-export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily-darshan', 'work'), stills, real, root = ROOT } = {}) {
+export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily-darshan', 'work'), stills, real, own, root = ROOT } = {}) {
   const sp = specialFor(slot, date);
   if (sp) return buildSpecial(sp, { outDir, root });
   const t = DAILY_THEMES[SERIES[slot]];
@@ -188,7 +205,7 @@ export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily
   const h = t.hooks[n % t.hooks.length];
   const hook = { hi: h.hi, say: noEmoji(h.hi).replace(/:/g, ',').replace(/!?$/, '!'), roman: h.roman };
   const texts = [t.lead[n % t.lead.length], t.lines[(2 * n) % t.lines.length], t.lines[(2 * n + 1) % t.lines.length]];
-  const pics = picturesFor(t, n, { stills, real: t.real ? [] : real ?? realPhotosFor(t.temple, root) });
+  const pics = picturesFor(t, n, { stills, real: t.real ? [] : real ?? realPhotosFor(t.temple, root), own: t.real ? [] : own ?? ownerBankFor(t.bank, root) });
   const motions = ['in', 'pan', 'out'];
   const scenes = pics.map((p, i) => {
     const sc = { ...texts[i], motion: motions[i], hold: STATUS_HOLD };
@@ -202,7 +219,7 @@ export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily
       sc.image = posix(path.relative(outDir, p.file));
       sc.real_photo = p.name;
     } else {
-      sc.prompt = p.prompt;
+      sc.prompt = p.prompt || t.pictures.lead[0].prompt; // (the owner's mailed pictures have no prompt)
       sc.image = posix(path.relative(outDir, path.join(root, 'brand', 'photo-bank', t.bank, `${p.file}.jpg`)));
     }
     return sc;

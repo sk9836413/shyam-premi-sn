@@ -4,13 +4,18 @@
 //
 //   1 Suprabhat darshan: a REAL temple photo (footage/<temple>/, licence-checked, credited), rotated by the weekday
 //     deity; on a festival day (automation/calendar.md) the festival greeting card instead   FB 06:30  IG 09:13 IST
-//   2 Aaj ka vichar: a quote card (automation/vichar.json, rotated; no picture)               IG 10:43 only
+//   2 Aaj ka vichar: a quote card (automation/vichar.json, rotated) with a Shyam Baba picture on top: the owner's own
+//     pictures (brand/photo-bank/khatu owner-*, from the inbox; labelled sanketik), else his real pandal stills, else
+//     the khatu AI bank (owner, 3 Dec 2026: "facebook me daily shyam baba wala suvichar ke sath photo dalo")
+//                                                                                              FB 09:00  IG 10:43 IST
 //   3 Mandir carousel: real photos of one temple + 3 sourced fact slides (Claude)            IG 18:46 only
 //   4 Sandhya aarti: Shyam Baba darshan: the owner's REAL darshan stills (footage/shyam-baba-pandal-darshan, recorded
 //     at a Shyam Baba pandal, never called the Khatu mandir; scripts/shyam-darshan.mjs), else his Khatu mandir photos
 //     (footage/khatu-shyam-mandir), else an AI picture (labelled) + a genuine question         IG 19:46 only
 // Facebook (owner, 11 Nov 2026, monetization challenge): ONE photo a day, post 1 at 06:30 IST, in the Facebook caption
-// template of scripts/fb.mjs (Claude's `fb_caption`, else composed); Instagram is unchanged.
+// template of scripts/fb.mjs (Claude's `fb_caption`, else composed); Instagram is unchanged. From 3 Dec 2026 also post 2,
+// the vichar card with Shyam Baba's picture, at 09:00 IST (fb.mjs composes its text: the quote, its source, 3 hashtags).
+// Which posts are made at all: repo variable PHOTO_SLOTS ("1,2" from 3 Dec 2026).
 // Facebook is SCHEDULED (scheduled_publish_time). Instagram has no scheduled publishing, so its times are the existing
 // triggers of the scheduler Worker (E:\epifive\scheduler), which dispatches .github/workflows/photos.yml on every
 // cron; `flush` publishes the Instagram post whose time has come. Build happens the evening before (18:46 IST, retry
@@ -65,7 +70,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 export const SLOTS = [
   { n: 1, fb: '06:30', ig: '09:13' },
-  { n: 2, fb: null, ig: '10:43' },
+  { n: 2, fb: '09:00', ig: '10:43' },
   { n: 3, fb: null, ig: '18:46' },
   { n: 4, fb: null, ig: '19:46' },
 ];
@@ -212,12 +217,27 @@ export const bankFiles = (key) => {
   const dir = path.join(BANK, key);
   return fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => /\.jpe?g$/i.test(f)).sort().map((f) => rel(path.join(dir, f))) : [];
 };
-function pickBank(keys, h) {
+function pickBank(keys, h, from = bankFiles) {
   for (const key of keys) {
-    const files = bankFiles(key);
+    const files = from(key);
     if (files.length) return files.sort((a, b) => (h.photo[a] || 0) - (h.photo[b] || 0) || a.localeCompare(b))[0];
   }
   return null;
+}
+/** The pictures the owner mailed himself (scripts/inbox.mjs trust mode: no camera EXIF, so labelled "AI चित्र (सांकेतिक)"). */
+export const ownerBankFiles = (key) => bankFiles(key).filter((f) => {
+  try { return JSON.parse(fs.readFileSync(path.join(ROOT, f.replace(/\.jpe?g$/i, '.json')), 'utf8')).source === 'owner-sent'; } catch { return false; }
+});
+/** The Shyam Baba picture of the vichar card (post 2): the owner's own mailed pictures and his real pandal stills take
+ *  turns (least used first, his mailed one on a tie), else the Khatu AI bank, else none (the quote card alone). */
+export function vicharPicture(h, date) {
+  const own = pickBank(['khatu'], h, ownerBankFiles);
+  const real = shyamStills().length ? pandalPost(h, `${date}-2`) : null;
+  const used = (f) => h.photo[f] || 0;
+  if (own && (!real?.photos.length || used(own) <= used(real.photos[0].file))) return { templeName: 'Shyam Baba', bank: own };
+  if (real?.photos.length) return real;
+  const bank = pickBank(['khatu'], h);
+  return bank ? { templeName: 'Shyam Baba', bank } : {};
 }
 
 /** Adds AI pictures to the bank on the morning runs: a festival in the next 1-4 days without one, then Khatu (up to 24). */
@@ -303,7 +323,11 @@ export function plan(date, slots = [1, 2, 3, 4]) {
   const inCats = list.filter((t) => cats.includes(t.category));
   const posts = [];
   const used = [];
+  let counted = 0;
   for (const n of slots) {
+    // the pictures today's earlier posts took count as used, so two posts of one day do not show the same one
+    for (const p of posts.slice(counted)) for (const f of [...(p.photos || []).map((x) => x.file), ...(p.bank ? [p.bank] : [])]) h.photo[f] = (h.photo[f] || 0) + 1;
+    counted = posts.length;
     const s = SLOTS.find((x) => x.n === n);
     const base = { n, fbAt: s.fb ? new Date(istAt(date, s.fb)).toISOString() : null, igAt: new Date(istAt(date, s.ig)).toISOString() };
     if (ch && ch[`p${n}`] && !ch[`p${n}`].temple) {
@@ -332,7 +356,7 @@ export function plan(date, slots = [1, 2, 3, 4]) {
     } else if (n === 2) {
       const qs = QUOTES();
       const i = quoteIndex(date, qs.length);
-      posts.push({ ...base, kind: 'vichar', quote: i, quoteText: qs[i], write: ['caption', 'hashtags'] });
+      posts.push({ ...base, kind: 'vichar', quote: i, quoteText: qs[i], ...vicharPicture(h, date), write: ['caption', 'hashtags'] });
     } else if (n === 3) {
       const t = recentVideoTemple(date, list.filter((x) => !used.includes(x.slug) && (h.temple[x.slug] || '0') < addDays(date, -21)))
         || pickTemple(inCats.length > 1 ? inCats : list, h, date, used, 3) || pickTemple(list, h, date, used, 2);
@@ -382,7 +406,7 @@ export function checkPost(p, entry) {
     const all = JSON.stringify(p);
     need(!BAIT.test(all) && !BAIT2.test(all), 'remove engagement bait (share/tag/like/comment-YES/type requests, threats, money/miracle promises)');
     need(!/(sati)/i.test(entry.temple || '') || !/(mela|yatra|juloos|procession|amavasya)|मेला|यात्रा|अमावस्या/i.test(all), 'sati temple: no mela/yatra/procession');
-    if (entry.flux) need(!AI_FALSE.test(all), 'AI picture: never call it asli/live darshan or a real photo');
+    if (entry.flux || entry.bank) need(!AI_FALSE.test(all), 'AI picture: never call it asli/live darshan or a real photo');
     // The owner's real darshan stills are from a Shyam Baba PANDAL: never say they are the Khatu mandir / Khatu Dham / Sikar.
     if (entry.pandal) {
       need(!KHATU_PLACE_CLAIM.test(all), 'real pandal darshan: never say it is from the Khatu mandir / Khatu Dham / Sikar (say "asli darshan", a Shyam Baba pandal)');
@@ -411,7 +435,7 @@ export function checkPost(p, entry) {
 /** Post 1 also goes to Facebook (06:30 IST): its `fb_caption` follows the Facebook template (scripts/fb.mjs). Checked on
  *  its own, so a weak Facebook text never replaces the Instagram texts (build composes a Facebook text instead). */
 export function checkFbPost(p, entry) {
-  if (!entry.fbAt) return [];
+  if (!entry.fbAt || entry.kind === 'vichar') return []; // the vichar's Facebook text is composed (fb.mjs), never Claude's
   if (!p?.fb_caption) return ['fb_caption: missing (the Facebook text of this post; PHOTOS.md "Facebook caption")'];
   return checkFbCaption(p.fb_caption, { draft: true, subject: entrySubject(entry, p.hashtags) }).map((m) => `fb_caption: ${m}`);
 }
@@ -517,7 +541,8 @@ export async function build(date, { noFlux = false, log = console.log } = {}) {
         if (entry.kind === 'festival') greetingOnly = true; // the greeting card needs no picture
       }
     }
-    if ((entry.bank || entry.flux) && !image && !greetingOnly) {
+    // (a vichar whose picture is missing is the quote card alone: never another temple's photo under Shyam Baba's quote)
+    if ((entry.bank || entry.flux) && !image && !greetingOnly && entry.kind !== 'vichar') {
       {
         // No AI picture: a real temple photo, and texts that name that temple (never "Khatu darshan" over another temple).
         log(`post ${entry.n}: using a real temple photo instead`);
@@ -536,7 +561,9 @@ export async function build(date, { noFlux = false, log = console.log } = {}) {
     const t = text;
     if (entry.kind === 'vichar') {
       const q = entry.quoteText;
-      cards.push({ kind: 'vichar', big: 'आज का विचार', quote: q.dev, source: q.source, meaning: q.meaning });
+      const img = image || ph[0]?.abs;
+      cards.push({ kind: 'vichar', big: 'आज का विचार', quote: q.dev, source: q.source, meaning: q.meaning,
+        ...(img && fs.existsSync(img) ? { image: img, ai, size: imageSize(img), credit: ai ? '' : ph[0]?.credit, focus: ai ? null : focusCss(ph[0]) } : {}) });
     } else if (entry.kind === 'facts' && !t.photosOnly) {
       cards.push({ kind: 'fact-cover', image: ph[0].abs, credit: ph[0].credit, big: t.title, line: t.line, kicker: 'मंदिर दर्शन' });
       t.facts.forEach((f, i) => { const x = ph[(i + 1) % ph.length]; cards.push({ kind: 'fact', image: x.abs, credit: x.credit, title: t.title, n: String(i + 1), dev: f.dev, roman: f.roman }); });
@@ -563,7 +590,8 @@ export async function build(date, { noFlux = false, log = console.log } = {}) {
     if (rendered.some((r) => r.overflow)) log(`::warning::post ${entry.n}: text still overflows on ${rendered.filter((r) => r.overflow).length} card(s)`);
     const fbOk = source === 'claude' && t.fb_caption && !checkFbPost(t, entry).length;
     const fbInfo = entry.fbAt ? { kind: entry.kind, date, temple: entry.temple || null, templeName: entry.templeName || '', festival: entry.festival ? { key: entry.festival.key, big: t.big || entry.festival.big, line: t.line || entry.festival.line, blessing: entry.festival.blessing } : null,
-      fbCaption: fbOk ? t.fb_caption : null, place: t.place || '', blessing: t.text || '', hashtags: t.hashtags || [] } : null;
+      fbCaption: fbOk ? t.fb_caption : null, place: t.place || '', blessing: t.text || '', hashtags: t.hashtags || [],
+      ...(entry.kind === 'vichar' ? { quote: { dev: entry.quoteText.dev, source: entry.quoteText.source, meaning: entry.quoteText.meaning } } : {}) } : null;
     result.push({ n: entry.n, kind: entry.kind, fbAt: entry.fbAt, igAt: entry.igAt, temple: entry.temple || null, quote: entry.quote, ai, greeting: greetingOnly, fbInfo,
       bank: ai && image && entry.bank ? entry.bank : null, photos: ai || greetingOnly ? [] : ph.map((x) => x.file), credits: ai ? [] : uniq(ph.map((x) => `${x.credit}${/BY/.test(x.licence || '') ? ', cropped' : ''}${x.url ? `: ${x.url}` : ''}`)),
       text: { caption: t.caption, hashtags: t.hashtags }, source, festival: entry.festival?.key || null, files: files.map(rel) });
@@ -664,7 +692,8 @@ export async function publish(date, { dryRun = false, log = console.log } = {}) 
     // a dry run shows every post's texts, also of a day already published (to check the Instagram and Facebook texts)
     if (st.posts.some((x) => x.n === post.n) && !dryRun) { log(`post ${post.n}: already published`); continue; }
     const igText = caption(post, await linkLines(date, 'instagram', post));
-    // Facebook: post 1 only (fbAt), in the Facebook template; the photo credits and the AI line stay (licence, honesty).
+    // Facebook: the posts with an fbAt (1 at 06:30, the vichar 2 at 09:00), in the Facebook template; the photo credits
+    // and the AI line stay (licence, honesty).
     const fb = post.fbAt && post.fbInfo ? fbPhotoCaption(post.fbInfo, { links: await linkLines(date, 'facebook', post), credits: (post.credits || []).map((c) => `📷 ${c}`), ai: post.ai }) : null;
     const text = fb?.text || null;
     if (dryRun) { log(`[dry-run] post ${post.n} (${post.kind}, ${post.files.length} image(s)) ${text ? `FB ${post.fbAt} [${fb.source}]` : 'FB -'} IG ${post.igAt}\n${igText}\n${text ? `--- Facebook ---\n${text}\n` : ''}`); continue; }
@@ -676,7 +705,7 @@ export async function publish(date, { dryRun = false, log = console.log } = {}) 
     rec.caption = igText; // what Instagram posts (flush reads igCaption || caption)
     if (text) { rec.fbCaption = text; rec.fbSource = fb.source; }
     // (a post built by the old 4-a-day plan has an fbAt but no fbInfo: Instagram only too)
-    if (!post.fbAt || !text) rec.fb = { skipped: 'Instagram only (Facebook gets 1 photo a day: post 1, 06:30 IST)' };
+    if (!post.fbAt || !text) rec.fb = { skipped: 'Instagram only (Facebook gets post 1 at 06:30 IST and the vichar at 09:00 IST)' };
     else if (configured()) {
       try { rec.fb = await facebook(rec.images, text, Date.parse(post.fbAt)); } catch (e) { rec.fb = { error: redact(e.message).slice(0, 200) }; log(`::warning::post ${post.n}: Facebook: ${rec.fb.error}`); }
     } else rec.fb = { error: 'META_* not configured' };
