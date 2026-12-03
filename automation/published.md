@@ -383,3 +383,7 @@
 - 2026-12-02-facts-ramayan-05-kevat-shart | facebook: withheld post 388779648425633_1626135272862770 deleted 2026-12-02 (owner OK), the remake reel 1896216108222669 stays
 - 2026-12-02-facts-ramayan-05-kevat-shart | instagram: https://www.instagram.com/reel/DgcpF2Fxg-l/
 - 2026-12-02-evening-jeen-mata-sikar-darshan | instagram: https://www.instagram.com/reel/Dgcqk-4IF6c/
+- 2026-12-03-morning-guruvar-vishnu | instagram: https://www.instagram.com/reel/DgeMTHNBpeJ/
+- 2026-12-03-kailash-nandi-ki-pratiksha | instagram: https://www.instagram.com/reel/DgeMYZ1OzH1/
+- 2026-12-03-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgeMecrI1wY/
+- 2026-12-03-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/DgeMqkagVWv/
