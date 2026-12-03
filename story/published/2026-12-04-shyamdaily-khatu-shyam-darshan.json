@@ -1,0 +1,84 @@
+{
+  "slug": "2026-12-04-shyamdaily-khatu-shyam-darshan",
+  "format": "status",
+  "loop": true,
+  "date": "2026-12-04",
+  "festival": "Khatu Shyam",
+  "family": "daily-daily-khatu-shyam",
+  "title": "Shyam Premi SN",
+  "kicker": "Khatu Shyam",
+  "playlist": "Khatu Shyam ji ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm festive colours, glowing diyas, vertical friendly centred composition, no text, no letters, no writing",
+  "cta": "स्टेटस पर लगाएं 📲",
+  "share_line": "📲 अपने WhatsApp स्टेटस पर लगाएं और परिवार में शेयर करें 🙏",
+  "send": {
+    "pre": "आपका दिन शुभ हो",
+    "big": "जय श्री श्याम, बाबा की कृपा बनी रहे 🙏",
+    "pill": "इसे अपने परिवार को भेजें 🙏",
+    "seconds": 3
+  },
+  "greeting": "आपका दिन शुभ हो, जय श्री श्याम, बाबा की कृपा बनी रहे 🙏",
+  "status_name": {
+    "en": "Khatu Shyam",
+    "hi": "खाटू श्याम"
+  },
+  "deity": "Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani)",
+  "day_status": "daily-khatu-shyam",
+  "daily_darshan": "shyamdaily",
+  "slot": "shyamdaily",
+  "publish_at": "06:30",
+  "no_bhajan": true,
+  "title_name": "Sheesh ke Dani Shyam Baba",
+  "scenes": [
+    {
+      "big": "हारे का सहारा, बाबा श्याम 🙏",
+      "line": "बाबा श्याम हमारा",
+      "tts": "हारे का सहारा, बाबा श्याम! हारे का सहारा, बाबा श्याम हमारा!",
+      "sub": "Haare ka Sahara, Baba Shyam! Haare ka sahara, Baba Shyam hamara!",
+      "motion": "in",
+      "hold": 6,
+      "deity": true,
+      "prompt": "Divine darshan of the divine Sheesh (head only, no body, no neck, no arms, no hands, no flute) of Shri Khatu Shyam ji as a temple murti: a dark, almost black sheesh face with large wide-open eyes, a curled black moustache and a red tilak on the forehead, golden ear ornaments on both sides of the face, a tall golden jewelled mukut with a crest and peacock-feather motifs and a round golden halo set with red and green stones behind it; the face is framed by heavy garlands of red roses, orange marigold and white flowers flowing down in wide layered arcs, a pink silk patka and a gold necklace below the face; behind it a carved silver and gold darbar backdrop with an arched canopy, small brass diyas and an akhand jyot glowing in front; front-facing, symmetrical, not Shri Krishna, no blue skin, no modern objects, with a white flower shringar of mogra and white roses, diyas glowing in front, the deity's face large, sharp and clearly visible in the upper half of the picture",
+      "real_still": "footage/shyam-baba-pandal-darshan/safed-shringar-01.jpg",
+      "real_image": "footage/shyam-baba-pandal-darshan/safed-shringar-01.jpg"
+    },
+    {
+      "big": "श्याम दरबार",
+      "line": "श्रद्धा से शीश झुकाएं",
+      "tts": "श्याम दरबार में श्रद्धा से शीश झुकाइए।",
+      "sub": "Shyam darbar mein shraddha se sheesh jhukaiye.",
+      "motion": "pan",
+      "hold": 6,
+      "prompt": "Darshan of the divine Sheesh (head only, no body, no neck, no arms, no hands, no flute) of Shri Khatu Shyam ji as a temple murti: a dark, almost black sheesh face with large wide-open eyes, a curled black moustache and a red tilak on the forehead, golden ear ornaments on both sides of the face, a tall golden jewelled mukut with a crest and peacock-feather motifs and a round golden halo set with red and green stones behind it; the face is framed by heavy garlands of red roses, orange marigold and white flowers flowing down in wide layered arcs, a pink silk patka and a gold necklace below the face; behind it a carved silver and gold darbar backdrop with an arched canopy, small brass diyas and an akhand jyot glowing in front; front-facing, symmetrical, not Shri Krishna, no blue skin, no modern objects, the akhand jyot glowing in front of the darbar",
+      "real_still": "footage/shyam-baba-pandal-darshan/akhand-jyot-02.jpg",
+      "real_image": "footage/shyam-baba-pandal-darshan/akhand-jyot-02.jpg"
+    },
+    {
+      "big": "जय श्री श्याम",
+      "line": "बाबा सबका भला करें",
+      "tts": "जय श्री श्याम! बाबा सबका भला करें।",
+      "sub": "Jai Shree Shyam! Baba sabka bhala karein.",
+      "motion": "out",
+      "hold": 6,
+      "prompt": "Divine darshan of the divine Sheesh (head only, no body, no neck, no arms, no hands, no flute) of Shri Khatu Shyam ji as a temple murti: a dark, almost black sheesh face with large wide-open eyes, a curled black moustache and a red tilak on the forehead, golden ear ornaments on both sides of the face, a tall golden jewelled mukut with a crest and peacock-feather motifs and a round golden halo set with red and green stones behind it; the face is framed by heavy garlands of red roses, orange marigold and white flowers flowing down in wide layered arcs, a pink silk patka and a gold necklace below the face; behind it a carved silver and gold darbar backdrop with an arched canopy, small brass diyas and an akhand jyot glowing in front; front-facing, symmetrical, not Shri Krishna, no blue skin, no modern objects, with a red rose shringar, diyas glowing in front",
+      "real_still": "footage/shyam-baba-pandal-darshan/gulab-shringar-03.jpg",
+      "real_image": "footage/shyam-baba-pandal-darshan/gulab-shringar-03.jpg"
+    }
+  ],
+  "youtube_title": "Sheesh ke Dani Shyam Baba Status | शीश के दानी श्याम बाबा स्टेटस वीडियो #Shorts",
+  "youtube_description": "Haare ka Sahara, Baba Shyam! Shyam Baba (Khatu Shyam ji) ke roz ke darshan: Haare ka Sahara, Sheesh ke Dani, Lakhdatar. WhatsApp status ke liye sundar video.\nहारे का सहारा, बाबा श्याम 🙏 बाबा श्याम हमारा\nआपका दिन शुभ हो, जय श्री श्याम, बाबा की कृपा बनी रहे 🙏\n\nStatus video download karein (7 din tak, free): https://shyam-premi-media.sk9836413.workers.dev/m/2026-12-04-shyamdaily-khatu-shyam-darshan.mp4\n\nIs status video ko download karke apne WhatsApp / Instagram status par lagayein.\n\nShyam Premi SN ki taraf se aapko aur aapke parivaar ko dher saari shubhkamnayein. Jai Shree Shyam 🙏\nAchha lage to Like karein, apno ko bhejein aur channel Subscribe karein.\n#KhatuShyam #JaiShreeShyam #ShyamBaba #HaareKaSahara #KhatuShyamStatus\nChitra: asli darshan, koi AI chitra nahi. Awaaz AI se.\n\nAsli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi",
+  "youtube_tags": "Khatu Shyam status, खाटू श्याम स्टेटस, Khatu Shyam whatsapp status, Khatu Shyam status video, खाटू श्याम स्टेटस वीडियो, खाटू श्याम व्हाट्सएप स्टेटस, Shyam Baba status, Haare ka Sahara, Jai Shree Shyam, Khatu Shyam ji, श्याम बाबा स्टेटस, हारे का सहारा, Baba Shyam darshan, Sheesh ke Dani, Shyam Premi SN",
+  "instagram_caption": "Sheesh ke Dani Shyam Baba Status | Haare ka Sahara, Baba Shyam\nआपका दिन शुभ हो, जय श्री श्याम, बाबा की कृपा बनी रहे 🙏\nइसे अपने परिवार को भेजें 🙏\n#KhatuShyam #JaiShreeShyam #ShyamBaba #HaareKaSahara #KhatuShyamStatus\n\nStatus video download karein (7 din tak, free): https://shyam-premi-media.sk9836413.workers.dev/m/2026-12-04-shyamdaily-khatu-shyam-darshan.mp4\n\nAsli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi",
+  "facebook_caption": "Haare ka Sahara, Baba Shyam 🙏\nHaare ka sahara, Baba Shyam hamara!\n#KhatuShyam #JaiShreeShyam #ShyamBaba\n\nStatus video download karein (7 din tak, free): https://shyam-premi-media.sk9836413.workers.dev/m/2026-12-04-shyamdaily-khatu-shyam-darshan.mp4\n\nAsli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi",
+  "music": {
+    "id": "cc-guitar-raga-impro",
+    "mood": "calm",
+    "title": "Indian-style guitar improvisation",
+    "licence": "CC0 1.0 (excerpt, loudness-normalised; Freesound)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": false
+  }
+}

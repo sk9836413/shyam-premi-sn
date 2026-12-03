@@ -163,3 +163,4 @@
 2026-12-03 | eve | 2026-12-03-eve-utpanna-ekadashi | Utpanna Ekadashi | status Short variant 1 "Utpanna Ekadashi Status 2026 🙏" (12-20 s loop, download link), public 20:00 IST
 2026-12-04 | status | 2026-12-04-status-utpanna-ekadashi-vrat | Utpanna Ekadashi | status Short variant 2 "Utpanna Ekadashi Vrat Status 2026 🙏" (12-20 s loop, download link), public 00:30 IST
 2026-12-04 | vichar | 2026-12-04-vichar-patram-pushpam-phalam-toyam-yo-me-bhaktya | Aaj ka vichar (श्रीमद्भगवद्गीता 9.26) | vichar Short: photo post 2 card at 9:16 + cc-veena-kiravani-alapana-2 (CC0/PD), no voice, YouTube synthetic false, public 09:00 IST
+2026-12-04 | shyamdaily | 2026-12-04-shyamdaily-khatu-shyam-darshan | Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani) | Daily darshan status Short "Sheesh ke Dani Shyam Baba Status" (12-20 s loop, real pandal stills, download link), public 06:30 IST2026-12-04T06:30
