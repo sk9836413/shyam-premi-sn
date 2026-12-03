@@ -1,0 +1,43 @@
+# Publishes the queued Instagram Reels that are due (scripts/meta.mjs flush): the same step as daily.yml's `instagram`
+# job, under the same lock (concurrency group shyam-instagram-queue), so the two never post side by side.
+# Started by ig-timer.yml a few minutes before each Reel's time (flush waits up to 20 minutes for it). Owner, 3 Dec 2026.
+name: Instagram flush
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shyam-instagram-queue
+  cancel-in-progress: false
+
+jobs:
+  flush:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      MEDIA_URL: https://shyam-premi-media.sk9836413.workers.dev
+      META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Publish queued Instagram Reels
+        run: |
+          [ -n "$META_PAGE_TOKEN" ] || { echo "::notice::META_* secrets not set"; exit 0; }
+          node scripts/meta.mjs flush | tee "$RUNNER_TEMP/flush.json" | tee -a "$GITHUB_STEP_SUMMARY" || echo "::warning::An Instagram Reel failed; see the result (retried once on the next run)."
+          git diff --quiet -- automation/published.md && exit 0
+          git config user.name "shyam-premi-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add automation/published.md
+          git commit -qm "Instagram queue"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 10; done

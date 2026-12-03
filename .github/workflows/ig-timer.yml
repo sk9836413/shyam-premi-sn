@@ -1,0 +1,75 @@
+# Instagram timer (owner, 3 Dec 2026: "aaj instagram me post nahi gya"). Instagram has no scheduled publishing, so a Reel
+# queued as "ig: pending <time>" used to wait for the next trigger of daily.yml / photos.yml: nothing runs between ~03:10
+# and 09:13 IST, so the 06:00-08:30 IST Reels went out together at ~09:14 IST (2-4 h late, 30 Nov-3 Dec) and two night
+# festival statuses were skipped (over 6 h late). GitHub's own schedule is not reliable enough for exact times here.
+#
+# This run waits until 10 minutes before the next queued Reel (scripts/ig-next.mjs; it re-reads the queue every 15
+# minutes), dispatches ig-flush.yml (meta.mjs flush, which waits for the exact time, under daily.yml's Instagram lock),
+# and repeats. A run lasts at most ~5.5 h;
+# if a Reel is still ahead it starts the next run itself (workflow_dispatch with the job token is allowed to start
+# runs). With nothing queued it ends, and runs only while Reels are queued: daily.yml's instagram job and every
+# photos.yml run (the scheduler's 09:13, 10:13, 10:43, 18:46, 19:46 IST crons) start it through scripts/ig-timer-start.sh
+# when something is queued and no timer is already running or waiting.
+name: Instagram timer
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: shyam-ig-timer
+  cancel-in-progress: false
+
+jobs:
+  timer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Dispatch ig-flush.yml at each queued Reel's time
+        run: |
+          start=$(date +%s)
+          budget_end=$((start + 330 * 60))
+          last=0
+          chain=0
+          while :; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            out=$(node scripts/ig-next.mjs --after "$last")
+            next=$(echo "$out" | jq -r '.next')
+            now=$(date +%s)
+            if [ "$next" = "null" ]; then echo "$(date -u +%H:%M) Nothing more queued; daily.yml and photos.yml start the timer again."; break; fi
+            if [ $((next - now)) -gt $((26 * 3600)) ]; then echo "Next Reel over 26 h away ($out); a later run starts the timer."; break; fi
+            fire=$((next - 600))
+            if [ "$fire" -gt "$now" ]; then
+              if [ "$now" -ge "$budget_end" ]; then chain=1; break; fi
+              # nap at most 15 minutes, then re-read the queue: a Reel queued meanwhile for an earlier time is not missed
+              nap=$((fire - now))
+              [ "$nap" -gt 900 ] && nap=900
+              [ $((budget_end - now)) -lt "$nap" ] && nap=$((budget_end - now))
+              echo "$(date -u +%H:%M) $out; next look in $((nap / 60)) min"
+              sleep "$nap"
+              continue
+            fi
+            at=$(echo "$out" | jq -r '.at')
+            echo "$(date -u +%H:%M) dispatch ig-flush.yml for the Reel due $at"
+            gh workflow run ig-flush.yml --ref main -R "$GITHUB_REPOSITORY" || echo "::warning::Could not start ig-flush.yml"
+            echo "- $(date -u +%H:%M) UTC: dispatched ig-flush.yml for the Reel due $at" >> "$GITHUB_STEP_SUMMARY"
+            last=$next
+            sleep 60
+          done
+          if [ "$chain" = 1 ]; then
+            echo "Run budget used and a Reel is still ahead: starting the next timer run."
+            gh workflow run ig-timer.yml --ref main -R "$GITHUB_REPOSITORY"
+          fi

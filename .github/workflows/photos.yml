@@ -37,7 +37,7 @@ on:
 
 permissions:
   contents: write
-  actions: write # the dawn retry dispatches daily.yml slot=dawn
+  actions: write # the dawn retry dispatches daily.yml slot=dawn; the Instagram timer start dispatches ig-timer.yml
 
 concurrency:
   group: shyam-photos
@@ -70,6 +70,13 @@ jobs:
         if: ${{ !inputs.dry_run }}
         continue-on-error: true
         run: node scripts/photos.mjs flush | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Start the Instagram timer while Reels are queued (ig-timer.yml posts each Reel at its time)
+        if: ${{ !inputs.dry_run }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/ig-timer-start.sh
 
       - name: Retry tomorrow's dawn render (19:00-22:59 IST runs)
         if: ${{ !inputs.dry_run }}
