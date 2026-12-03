@@ -410,3 +410,4 @@
 - 2026-12-04-morning-gyaras-khatu-shyam | youtube: https://youtube.com/shorts/Imhk7l6iS7k (public at 2026-12-04T00:30:00.000Z) | status variant, made 03 Dec 19:12 IST | social: fb: https://www.facebook.com/reel/1699002344943554 (scheduled 2026-12-04T00:30:00.000Z) | ig: pending 2026-12-04T00:30:00.000Z
 - 2026-12-04-facts-ramayan-07-hanuman-bhasha | claim: 2026-12-04 facts by run 47114023191.1 at 2026-12-03T13:52:50.204Z
 - 2026-12-04-facts-ramayan-07-hanuman-bhasha | youtube: https://youtube.com/shorts/fymslldcNVU (public at 2026-12-04T11:30:00.000Z) | facts ramayan/cinematic, 36 s, made 03 Dec 19:23 IST | social: fb: https://www.facebook.com/reel/2629941544149451 (scheduled 2026-12-04T11:30:00.000Z) | ig: pending 2026-12-04T11:30:00.000Z
+- 2026-12-03-eve-utpanna-ekadashi | instagram: error POST /17841461312171290/media_publish: An unexpected error has occurred. Please retry your request later. (code 2)
