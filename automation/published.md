@@ -402,3 +402,4 @@
 - 2026-12-04-shyamdaily-khatu-shyam-darshan | claim: 2026-12-04 shyamdaily by run 47114023191.1 at 2026-12-03T13:19:16.213Z
 - 2026-12-04-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/ecGXpxTpt50 (public at 2026-12-04T01:00:00.000Z) | daily darshan Short (shyamdaily), made 03 Dec 18:49 IST | social: fb: https://www.facebook.com/reel/1814737129642829 (scheduled 2026-12-04T04:00:00.000Z) | ig: pending 2026-12-04T01:00:00.000Z
 - 2026-12-04-ranisati-rani-sati-dadi-darshan | claim: 2026-12-04 ranisati by run 47114023191.1 at 2026-12-03T13:20:41.945Z
+- 2026-12-04-ranisati-rani-sati-dadi-darshan | youtube: https://youtube.com/shorts/yyU73bC4zjo (public at 2026-12-04T03:00:00.000Z) | daily darshan Short (ranisati), made 03 Dec 18:51 IST | social: fb: https://www.facebook.com/reel/2254449145283195 (scheduled 2026-12-04T05:30:00.000Z) | ig: pending 2026-12-04T03:00:00.000Z
