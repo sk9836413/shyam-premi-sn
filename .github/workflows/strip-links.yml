@@ -1,0 +1,45 @@
+# One-off cleanup (owner, 3 Dec 2026): removes the lines that link to a domain from already published YouTube videos
+# and Facebook posts (scripts/strip-links.mjs). Instagram captions cannot be edited through the API; the run lists them.
+# Manual only. Run with dry_run first; the result is in the run summary.
+name: Strip links from published posts
+
+on:
+  workflow_dispatch:
+    inputs:
+      domain:
+        description: Domain whose lines are removed
+        required: true
+      dry_run:
+        description: Read and report only, change nothing
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  strip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Strip the lines
+        env:
+          DOMAIN: ${{ inputs.domain }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          SHYAM_YT_CLIENT_ID: ${{ secrets.SHYAM_YT_CLIENT_ID }}
+          SHYAM_YT_CLIENT_SECRET: ${{ secrets.SHYAM_YT_CLIENT_SECRET }}
+          SHYAM_YT_REFRESH_TOKEN: ${{ secrets.SHYAM_YT_REFRESH_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: |
+          node scripts/strip-links.mjs --domain "$DOMAIN" $DRY | tee "$RUNNER_TEMP/out.json"
+          { echo '```json'; cat "$RUNNER_TEMP/out.json"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
