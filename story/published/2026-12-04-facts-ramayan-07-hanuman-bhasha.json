@@ -1,0 +1,95 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "cinematic",
+  "release": "2026-12-04",
+  "publish_at": "17:00",
+  "topic": "ramayan-07-hanuman-bhasha",
+  "slug": "2026-12-04-facts-ramayan-07-hanuman-bhasha",
+  "title": "Hanuman ji ki bhasha",
+  "kicker": "Ramayan Tathya 7/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Bajrangbali",
+  "style": "hyper-real cinematic epic devotional film still, golden divine light, deep blue dramatic sky, rich saturated colours, no text, no letters, no writing",
+  "hook": "Hanuman ji ki bhasha kaun si thi?",
+  "cover": "हनुमान जी की भाषा",
+  "cover_lines": [
+    "हनुमान जी ने",
+    "सीता जी से",
+    "कौन सी भाषा?"
+  ],
+  "source": "Valmiki Ramayan, Sundar Kand, Sarga 30",
+  "deity": "Hanuman ji / Mata Sita",
+  "summary": "Ramayan Tathya 7/60: Hanuman ji ne Sita ji se saadharan manushyon ki bhasha mein baat karne ka nishchay kiya (Valmiki Ramayan, Sundar Kand, Sarga 30)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Hanuman ji in traditional vanara form, orange-vermilion body, golden mukut, clean-shaven vanara face, no beard, thoughtful eyes, perched in a blossoming tree in a moonlit Ashok Vatika, respectful framing, no text",
+      "tts": "हनुमान जी ने माता सीता से किस भाषा में बात की थी?",
+      "sub": "Hanuman ji ne Mata Sita se kis bhasha mein baat ki thi?",
+      "motion": "in",
+      "animate": "moonlit leaves sway gently and a soft golden glow flickers on his face"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Hanuman ji with a clean-shaven vanara face, no beard, hidden among the leaves of a Shimshupa tree in Ashok Vatika at dusk, deep in thought with a hand near his chin, golden divine light, no text",
+      "tts": "अशोक वाटिका में हनुमान जी ने एक बात सोची।",
+      "sub": "Ashok Vatika mein Hanuman ji ne ek baat sochi.",
+      "motion": "in"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Mata Sita in simple traditional dress sitting under a tree in Ashok Vatika, looking up with a worried, wary expression, soft golden light, dignified and modest framing, no text",
+      "tts": "अगर मैं ब्राह्मण की तरह संस्कृत बोलूँ, तो सीता जी मुझे रावण समझकर डर जाएँगी।",
+      "sub": "agar main brahman ki tarah Sanskrit bolun, to Sita ji mujhe Ravan samajhkar dar jaayengi.",
+      "motion": "out",
+      "animate": "her veil stirs in the breeze as soft light shimmers"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Hanuman ji with a clean-shaven vanara face, no beard, folding his hands humbly on a branch, calm and resolved expression, Ashok Vatika glowing in warm golden dawn light, no text",
+      "tts": "इसलिए उन्होंने साधारण मनुष्यों की भाषा में बात करने का निश्चय किया।",
+      "sub": "Isliye unhone saadharan manushyon ki bhasha mein baat karne ka nishchay kiya.",
+      "motion": "in"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Sundar Kand, Sarga 30",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand in a garden, a small brass diya glowing, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के सुंदरकांड में है।",
+      "sub": "Valmiki Ramayan, Sundar Kand, Sarga 30",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "Hanuman ji with a clean-shaven vanara face, no beard, bowing with folded hands before Mata Sita in Ashok Vatika, gentle golden light and drifting petals, serene mood, no text",
+      "tts": "बात वही पहुँचती है, जो सुनने वाले की भाषा में कही जाए।",
+      "sub": "Baat wahi pahunchti hai jo sunne wale ki bhasha mein kahi jaaye.",
+      "motion": "in",
+      "animate": "petals drift slowly in warm golden light"
+    },
+    {
+      "endcard": true,
+      "tts": "जय बजरंगबली! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Bajrangbali! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In Ashok Vatika Hanuman reasons that if he speaks Sanskrit like a brahmin (dvijati), Sita will take him for Ravana and be frightened; he resolves to speak in human (manusha) speech so that she can be consoled.",
+      "source": "Valmiki Ramayan, Sundar Kand, Sarga 30",
+      "sources": [
+        "https://heritage.iitk.ac.in/VRAM/5.30.18",
+        "https://www.valmikiramayan.net/utf8/sundara/sarga30/sundararoman30.htm"
+      ]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 7/60: Hanuman ji ki bhasha | रामायण तथ्य 7: हनुमान जी की भाषा #Shorts",
+  "youtube_description": "Ramayan Tathya 7/60: Ashok Vatika mein Hanuman ji ne socha ki brahman ki tarah Sanskrit bolne se Sita ji unhe Ravan samajhkar dar jaayengi.\nवाल्मीकि रामायण के अनुसार हनुमान जी ने साधारण मनुष्यों की भाषा में बात करने का निश्चय किया।\nSource: Valmiki Ramayan, Sundar Kand, Sarga 30\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Bajrangbali 🙏\n#ramayan #facts #hanuman #sita",
+  "youtube_tags": "Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, वाल्मीकि रामायण, Hanuman, हनुमान, Sundar Kand, Ramayan Tathya, Mata Sita, सीता",
+  "instagram_caption": "Hanuman ji ne Mata Sita se kis bhasha mein baat ki thi? Ashok Vatika ka prasang (Valmiki Ramayan, Sundar Kand). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiBajrangbali #Hanuman #RamayanFacts",
+  "facebook_caption": "जय बजरंगबली 🙏 क्या आपने अशोक वाटिका में हनुमान जी और माता सीता का यह प्रसंग सुना था?\nहनुमान जी ने सोचा कि ब्राह्मण की तरह संस्कृत बोलने से सीता जी डर जाएँगी।\nValmiki Ramayan, Sundar Kand ka prasang.\n#Hanuman #JaiBajrangbali #Bhakti"
+}
