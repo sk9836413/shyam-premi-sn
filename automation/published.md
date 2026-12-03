@@ -405,3 +405,4 @@
 - 2026-12-04-ranisati-rani-sati-dadi-darshan | youtube: https://youtube.com/shorts/yyU73bC4zjo (public at 2026-12-04T03:00:00.000Z) | daily darshan Short (ranisati), made 03 Dec 18:51 IST | social: fb: https://www.facebook.com/reel/2254449145283195 (scheduled 2026-12-04T05:30:00.000Z) | ig: pending 2026-12-04T03:00:00.000Z
 - 2026-12-04-dhandhan-tida-gela-dadi-darshan | claim: 2026-12-04 dhandhan by run 47114023191.1 at 2026-12-03T13:22:09.503Z
 - 2026-12-04-dhandhan-tida-gela-dadi-darshan | youtube: https://youtube.com/shorts/_Ui2twaPlj8 (public at 2026-12-04T05:00:00.000Z) | daily darshan Short (dhandhan), made 03 Dec 18:52 IST | social: fb: https://www.facebook.com/reel/1845683836568249 (scheduled 2026-12-04T07:00:00.000Z) | ig: pending 2026-12-04T05:00:00.000Z
+- 2026-12-03-evening-shakambhari-mata-sakrai-emotional | instagram: https://www.instagram.com/reel/DgfPb4thpSn/
