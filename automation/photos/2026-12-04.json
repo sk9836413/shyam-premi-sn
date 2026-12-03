@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-04",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "festival",
+      "temple": "shyam-baba-pandal-darshan",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/shyam-baba-pandal-darshan/safed-shringar-01.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-04T01:00:00.000Z",
+      "igAt": "2026-12-04T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-04-1-1.jpg"
+      ],
+      "caption": "Shubh Ekadashi 🙏 Aaj Utpanna Ekadashi ka pavitra din hai.\nश्याम बाबा के असली दर्शन, पंडाल की सजावट।\nBhagwan Shri Hari ki kripa aap par aur aapke parivar par sadaa bani rahe.\nAap Ekadashi par vrat ya hari naam jaap kaise karte hain?\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#Ekadashi #UtpannaEkadashi #JaiShreeHari #JaiShreeShyam #KhatuShyam",
+      "fbCaption": "शुभ एकादशी 🙏 उत्पन्ना एकादशी पर आप भगवान श्री हरि का स्मरण कैसे करते हैं?\nश्याम बाबा के असली दर्शन, पंडाल की सजावट। भगवान श्री हरि की कृपा सदा बनी रहे।\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#KhatuShyam #JaiShreeShyam #Ekadashi",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1628490412627256",
+        "scheduled": "2026-12-04T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-04T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": "shyam-baba-pandal-darshan",
+      "quote": 4,
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/shyam-baba-pandal-darshan/safed-shringar-02.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-04T03:30:00.000Z",
+      "igAt": "2026-12-04T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-04-2-1.jpg"
+      ],
+      "caption": "Aaj ka vichar 🪔\nपत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति।\n(Shrimad Bhagavad Gita 9.26)\nMatlab: prem se arpit ek patta, phool, phal ya jal bhi Bhagwan sweekar karte hain. Bhaav sabse bada hai.\nShyam Baba ke asli darshan, pandal ki sajavat (sanketik nahi, pandal se).\nAap Bhagwan ko sabse pehle kya arpit karte hain?\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#AajKaVichar #JaiShreeShyam #KhatuShyam #BhagavadGita #Suvichar",
+      "fbCaption": "आज का विचार 🪔 इस विचार की कौन सी बात आज आपके मन को छू गई?\n“पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति।” — श्रीमद्भगवद्गीता 9.26\nPrem se arpit ek patta, phool, phal ya jal bhi Bhagwan sweekar karte hain. Bhaav sabse bada hai.\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1628490449293919",
+        "scheduled": "2026-12-04T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-04T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}

@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-04",
+  "weekday": "Shukravar",
+  "festival": "भगवान श्री हरि की कृपा सदा बनी रहे",
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-12-04T01:00:00.000Z",
+      "igAt": "2026-12-04T03:43:00.000Z",
+      "kind": "festival",
+      "festival": {
+        "key": "ekadashi",
+        "name": "Utpanna Ekadashi; Utpanna Ekadashi Vrat (status Shorts: statusday 12-02 07:30, eve 12-03 20:00, status 12-04 00:30).",
+        "big": "शुभ एकादशी",
+        "line": "जय श्री श्याम 🙏",
+        "blessing": "भगवान श्री हरि की कृपा सदा बनी रहे",
+        "tags": [
+          "#Ekadashi",
+          "#JaiShreeHari"
+        ]
+      },
+      "temple": "shyam-baba-pandal-darshan",
+      "templeName": "Shyam Baba asli darshan (pandal)",
+      "pandal": true,
+      "photos": [
+        {
+          "file": "footage/shyam-baba-pandal-darshan/safed-shringar-01.jpg",
+          "credit": "Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi",
+          "url": "",
+          "licence": "own",
+          "author": "Shyam Premi SN",
+          "title": "",
+          "focus": {
+            "x": 0.5,
+            "y": 0.45
+          },
+          "size": [
+            1080,
+            1920
+          ]
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    },
+    {
+      "n": 2,
+      "fbAt": "2026-12-04T03:30:00.000Z",
+      "igAt": "2026-12-04T05:13:00.000Z",
+      "kind": "vichar",
+      "quote": 4,
+      "quoteText": {
+        "dev": "पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति।",
+        "source": "श्रीमद्भगवद्गीता 9.26",
+        "roman": "Patram pushpam phalam toyam yo me bhaktya prayachchhati",
+        "meaning": "Prem se arpit ek patta, phool, phal ya jal bhi Bhagwan sweekar karte hain. Bhaav sabse bada hai."
+      },
+      "temple": "shyam-baba-pandal-darshan",
+      "templeName": "Shyam Baba asli darshan (pandal)",
+      "pandal": true,
+      "photos": [
+        {
+          "file": "footage/shyam-baba-pandal-darshan/safed-shringar-02.jpg",
+          "credit": "Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi",
+          "url": "",
+          "licence": "own",
+          "author": "Shyam Premi SN",
+          "title": "",
+          "focus": {
+            "x": 0.5,
+            "y": 0.45
+          },
+          "size": [
+            1080,
+            1920
+          ]
+        }
+      ],
+      "write": [
+        "caption",
+        "hashtags"
+      ]
+    }
+  ]
+}
