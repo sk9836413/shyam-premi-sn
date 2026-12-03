@@ -393,3 +393,4 @@
 - 2026-12-03-eve-utpanna-ekadashi | claim: 2026-12-03 eve by run 47040961446.1 at 2026-12-03T06:55:12.279Z
 - 2026-12-03-eve-utpanna-ekadashi | youtube: https://youtube.com/shorts/IApYfVDEUO4 (public at 2026-12-03T14:30:00.000Z) | status variant, made 03 Dec 12:25 IST | social: fb: https://www.facebook.com/reel/1785231595873599 (scheduled 2026-12-03T14:30:00.000Z) | ig: pending 2026-12-03T14:30:00.000Z
 - 2026-12-04-status-utpanna-ekadashi-vrat | claim: 2026-12-04 status by run 47040961446.1 at 2026-12-03T06:56:49.346Z
+- 2026-12-04-status-utpanna-ekadashi-vrat | youtube: https://youtube.com/shorts/0PTTl6sPj4k (public at 2026-12-03T19:00:00.000Z) | status variant, made 03 Dec 12:27 IST | social: fb: https://www.facebook.com/reel/40494617633517348 (scheduled 2026-12-03T19:00:00.000Z) | ig: pending 2026-12-03T19:00:00.000Z
