@@ -1,0 +1,87 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "illustrated",
+  "release": "2026-12-05",
+  "publish_at": "17:00",
+  "topic": "ramayan-08-lakshman-rekha-manas",
+  "slug": "2026-12-05-facts-ramayan-08-lakshman-rekha-manas",
+  "title": "Lakshman Rekha ki pankti",
+  "kicker": "Ramayan Tathya 8/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Ram",
+  "style": "warm hand-drawn illustration, clean outlines, soft sunset light, expressive faces, traditional Indian devotional art, no text, no letters, no writing",
+  "hook": "Lakshman Rekha kisne kahi?",
+  "cover": "लक्ष्मण रेखा की पंक्ति",
+  "cover_lines": ["लक्ष्मण रेखा", "की बात", "किसने कही?"],
+  "source": "Shri Ramcharitmanas, Lanka Kand, Doha 36",
+  "deity": "Lakshman ji / Mandodari (Ramcharitmanas)",
+  "summary": "Ramayan Tathya 8/60: Ramcharitmanas ke Lanka Kand mein Mandodari Ravan ko Ramanuj ki khinchi rekha yaad dilati hain (Lanka Kand, Doha 36)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "close-up portrait of Lakshman ji, a young noble prince in traditional dress with a golden mukut and ornaments, calm determined eyes, holding a bow, warm forest light behind him, no text",
+      "tts": "क्या आप जानते हैं? लक्ष्मण रेखा की बात रामचरितमानस में किसने कही?",
+      "sub": "Kya aap jaante hain? Lakshman Rekha ki baat Ramcharitmanas mein kisne kahi?",
+      "motion": "in",
+      "animate": "the soft forest light shifts gently over his face and his mukut glimmers"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Queen Mandodari in regal traditional dress and ornaments, in a royal palace hall of Lanka at dusk, speaking gently and earnestly to King Ravan seated on his throne, respectful modest framing, soft lamp light, no text",
+      "tts": "रामचरितमानस के लंकाकांड में मंदोदरी रावण को समझाती हैं।",
+      "sub": "Ramcharitmanas ke Lanka Kand mein Mandodari Ravan ko samjhaati hain.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "a thin line drawn in the earth around a leaf hut in a green forest, with Lakshman ji standing guard at a distance with his bow, golden evening light, no people crossing it, no text",
+      "tts": "वे कहती हैं, रामानुज की खींची एक छोटी सी रेखा भी तुम लाँघ नहीं सके।",
+      "sub": "Woh kehti hain, Ramanuj ki kheenchi ek chhoti si rekha bhi tum laangh nahi sake.",
+      "motion": "in"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Lakshman ji with folded hands and a serene look, standing before a simple leaf hut in a quiet forest, a faint line on the ground before him, soft golden light, no text",
+      "tts": "यह पंक्ति लक्ष्मण जी की रेखा की ओर संकेत करती है।",
+      "sub": "Yeh pankti Lakshman ji ki rekha ki or sanket karti hai.",
+      "motion": "out"
+    },
+    {
+      "beat": "source",
+      "source_line": "Shri Ramcharitmanas, Lanka Kand, Doha 36",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग रामचरितमानस के लंकाकांड में है।",
+      "sub": "Shri Ramcharitmanas, Lanka Kand, Doha 36",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "dark blue-complexioned Shri Ram with a bow, yellow pitambar and golden mukut, standing calmly beside Lakshman ji in a peaceful forest at golden hour, hopeful mood, no text",
+      "tts": "मर्यादा की एक छोटी रेखा भी बड़े अहंकार से बड़ी होती है।",
+      "sub": "Maryada ki ek chhoti rekha bhi bade ahankaar se badi hoti hai.",
+      "motion": "in",
+      "animate": "golden light drifts through the forest leaves and the pitambar sways gently"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री राम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Shree Ram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In Ramcharitmanas, Lanka Kand, Mandodari tells Ravan that he could not cross even the small line drawn by Ramanuj (Lakshman); the line alludes to the Lakshman rekha. The Manas has it here, not in the Aranya Kand.",
+      "source": "Shri Ramcharitmanas, Lanka Kand, Doha 36",
+      "sources": ["https://heritage.iitk.ac.in/RCM/6.36", "https://en.wikipedia.org/wiki/Lakshmana_rekha"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 8/60: Lakshman Rekha kisne kahi? | रामायण तथ्य 8: लक्ष्मण रेखा #Shorts",
+  "youtube_description": "Ramayan Tathya 8/60: Ramcharitmanas ke Lanka Kand mein Mandodari Ravan ko Ramanuj ki khinchi rekha yaad dilati hain.\nरामचरितमानस, लंकाकांड: मंदोदरी और लक्ष्मण रेखा की पंक्ति।\nSource: Shri Ramcharitmanas, Lanka Kand, Doha 36\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Shree Ram 🙏\n#ramayan #facts #lakshman #jaishreeram",
+  "youtube_tags": "Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Ramcharitmanas, रामचरितमानस, Lakshman Rekha, लक्ष्मण रेखा, Mandodari, मंदोदरी, Ramayan Tathya, Lakshman ji, लक्ष्मण जी",
+  "instagram_caption": "Lakshman Rekha ki baat Ramcharitmanas mein kisne kahi? Lanka Kand mein Mandodari Ravan ko samjhaati hain (Shri Ramcharitmanas, Lanka Kand, Doha 36). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiShreeRam #Lakshman #RamayanFacts",
+  "facebook_caption": "जय श्री राम 🙏 क्या आप जानते थे कि लक्ष्मण रेखा की बात रामचरितमानस में मंदोदरी कहती हैं?\nलंकाकांड में वे रावण को समझाती हैं।\nShri Ramcharitmanas, Lanka Kand ka prasang.\n#JaiShreeRam #Ramayan #Bhakti"
+}
