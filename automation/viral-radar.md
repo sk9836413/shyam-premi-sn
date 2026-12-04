@@ -10,6 +10,45 @@ Which devotional Shorts are TRULY viral in India each week, and why (scripts/vir
 - Ideas go into the banks as "status": "idea" with a citation to verify (`node scripts/topic-banks.mjs promote`).
   Our own words only: titles and scripts of other channels are never copied.
 
+## Week of 2026-12-04
+
+Runs: 2026-11-28 daily, 2026-11-29 daily, 2026-11-30 sweep, 2026-12-01 daily, 2026-12-02 daily, 2026-12-03 daily, 2026-12-04 daily; quota used 2373 units (cap 900/day).
+
+### Top 10 truly viral references
+
+| # | Title | Channel | Views | x median | Age | Length | Hook | Format | Deity | Art / cover |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | [जब वृद्ध के प्राण लेने पहुँचे यमराज, तो महादेव को झाड़ू लगाते देख रह ग](https://youtube.com/shorts/nLHh7tRWfLE) | दिव्य रहस्य | 10.8 L | 7878.1 | 6.8 d | 178 s | जब… | katha | shiv | illustrated: painted Yamraj and Shiv, old man on a bed, 3 Hi |
+| 2 | [😍Jab Zid Pe Aa Gayi Parvati 🙏 shiv shankar 🔱 #hanuman #mahadev #sho](https://youtube.com/shorts/D448X7_5vlo) | bhajan devotional bhajan | 1.16 Cr | 6818 | 5 d | 20 s | जब… | loop | shiv | cinematic: Shiv and Parvati asleep on a bed under a starry a |
+| 3 | [Jab Zid Pe Aa Gayi Parvati / Parvati Full Song / Hanuman Ansh / Shiv P](https://youtube.com/shorts/yTFb5o_raks) | Shyamukanojia | 97.8 L | 2802.5 | 6.1 d | 11 s | जब… | loop | shiv | cinematic: Woman at a clay chulha with fire, a pot and smoke |
+| 4 | [🧺 महादेव ने वासुकी को छुट्टी देने से किया मना 😂 फिर गौरा ने जो किया!](https://youtube.com/shorts/waUxpNWsxnY) | BHAKT SATYAM VLOGGER | 14.8 L | 1139.2 | 7 d | 61 s | फिर … ने जो किया… | kailash | shiv | cinematic: woman in a basket with a cobra, 1 Hindi text band |
+| 5 | [हनुमान चालीसा सम्पूर्ण / Hanuman Chalisa Lyrics Complete #explore #han](https://youtube.com/shorts/Oif2wqf4BoY) | Aradhya Sahu | 29.9 L | 1033.3 | 2.7 d | 31 s | name / plain | loop | hanuman | murti-darshan: golden Hanuman murti with two monkeys and off |
+| 6 | [साधु का पेट है या समुद्र । @BhaktiPath #ramayan #ramkatha #sitaram #in](https://youtube.com/shorts/vShsVhRKg20) | anmol sanatan talks | 13.8 L | 1031.4 | 4.8 d | 175 s | strange visual ("X क्या कर रहे हैं? 😱") | katha | ram | cartoon-3d: rishi eating large puris, a sea inset in his bel |
+| 7 | [जोडी हों तो ऐसी हो राधा श्याम जैसी हो #खुबसूरत #पल🦚🙏🏻🌹 #राधा कृष्ण](https://youtube.com/shorts/QRk1_OFp4U4) | pastel dreams  | 11.0 L | 1016.5 | 3.5 d | 11 s | emotional-motivational line | other | krishna | cinematic: wide cinematic frame: woman pours water by a fire |
+| 8 | [राम भक्त हनुमान, भक्तों के रखवाले 🙏#Bajrangbali #JaiShreeRam #JaiHanu](https://youtube.com/shorts/erRL-2Cj2mk) | littlemagic | 16.8 L | 968.3 | 6.9 d | 21 s | name / plain | other | hanuman | real-photo: Monkey mother with baby at a Hanuman murti, mari |
+| 9 | [🌼🙏यही चमत्कार है खाटूश्याम बाबा का कृपा देखे श्यामबाबा की🙏 #shyam #](https://youtube.com/shorts/NLXNCrcIGF0) | Manish Kirar | 12.6 L | 919.6 | 2.5 d | 12 s | संत / लोक देवता चमत्कार | loop | khatu | real-photo: top: road CCTV clip with a red circle, bottom: K |
+| 10 | [Raghunandana 🙏🙏🚩🚩Hanuman  Chalisa / Jai Hanuman 🚩 Jai Bajrangbali](https://youtube.com/shorts/YmswsXczbm8) | MiRay Divine | 11.5 L | 769.8 | 3.1 d | 18 s | name / plain | loop | hanuman | cinematic: Hanuman swimming underwater, golden gada on the s |
+
+### What's working
+
+- 183 truly viral devotional Shorts in 7 days (>= 100k or 30k in 3 days, >= 5x their channel's median).
+- Hooks: name / plain 103, other question 17, जब… 16, emotional-motivational line 9.
+- Formats: other 73, katha 26, facts 26, loop 23; deities: krishna 54, shiv 52, hanuman 35, ram 30.
+- Art: cinematic 35, illustrated 16, real-photo 15, cartoon-3d 5; length: <=30 s 118, 121-180 s 29, 31-60 s 22, 61-120 s 14.
+- Best: "जब वृद्ध के प्राण लेने पहुँचे यमराज, तो महादेव को झाड़ू लगात" 10.8 L (7878.1x, जब…); "😍Jab Zid Pe Aa Gayi Parvati 🙏 shiv shankar 🔱 #hanuman #ma" 1.16 Cr (6818x, जब…); "Jab Zid Pe Aa Gayi Parvati / Parvati Full Song / Hanuman Ans" 97.8 L (2802.5x, जब…).
+- New ideas in the banks (status "idea", citation to verify): facts:radar-nagpash-ram-lakshman, facts:radar-gita-3-35-svadharma, facts:radar-leta-hanuman-prayagraj, kailash:radar-nandi-ghanti-kho-gayi, pov:radar-bachchon-ko-kahani, facts:radar-radha-naam-granth, facts:radar-ram-behen-shanta, facts:radar-draupadi-laaj-kisne, kailash:radar-chhat-tapki, pov:radar-bheetar-dekho, facts:radar-ahiravan-patal, facts:radar-durga-vahan-sher, facts:radar-ganesh-durva, kailash:radar-ruthna-parvati, pov:radar-sankat-sabse-pehle, facts:radar-nidhivan-raat-kyun, facts:radar-mahakal-shayan-aarti, facts:radar-bahuchar-murga-kyun, kailash:radar-mushak-bil-baadh, pov:radar-patthar-mein-paani, facts:radar-trishanku-latka, facts:radar-yudhishthir-aadha-jhooth, kailash:radar-sabki-sunte-ganesh, pov:radar-vishwaroop-pehchan, facts:radar-ganesh-bade-kaan, facts:radar-durga-das-haath, kailash:radar-chaar-baje-alarm, pov:radar-naam-jap-man-kahin, facts:radar-garud-kaliya-kyun, facts:radar-champa-shiv-varjit, kailash:radar-chheenk-dhyaan-bhang, pov:radar-dhyaan-se-suno.
+
+### Consistently strong channels (median >= 40k: style to learn from, not outliers)
+
+- Divy Aradhna Bhakti: "हनुमान चालीसा पाठ 🚩 Superfast 3 Minute Hanuman Chalisa | Po" 8.6 L (channel median 2.4 L)
+- Suman clay art : "Bajrangbali 🙏 Handmade Clay Hanuman Ji Idol Making ✨ #short" 4.5 L (channel median 99k)
+- Factorial xyz: "केवट का अनोखा प्रेम देखकर भावुक हो गए प्रभु श्री राम 🙏❤️ | " 26.4 L (channel median 6.7 L)
+- khatu shyam manona dham: "Mere Pyare Baba Ka Jannam Din Aa Gaya l 🙏🚩 #shyam #birthda" 66.5 L (channel median 15.2 L)
+- Kush Divine stories : "😱 औरत के अंदर थी भयानक काली शक्ति! हनुमान जी को भी घर में न" 10.9 L (channel median 2.7 L)
+- @itsakshaya: "Krishna Got Caught! 😂 Radha Rani's Funny Reaction! 💙 | Rad" 3.4 L (channel median 77k)
+- Vrindavan Aditya: "देखिए भगवान श्री कृष्ण जी ने अपनी बंशी से बनाया था ये कुआ💖�" 2.9 L (channel median 83k)
+- Nilkamal Mahto : "DANGEROUS है गरुड़ पुराण पढ़ना?👁️।#shorts" 1.3 L (channel median 96k)
+
 ## Week of 2026-12-03
 
 Runs: 2026-11-27 daily, 2026-11-28 daily, 2026-11-29 daily, 2026-11-30 sweep, 2026-12-01 daily, 2026-12-02 daily, 2026-12-03 daily; quota used 2373 units (cap 900/day).

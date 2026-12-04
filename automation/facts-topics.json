@@ -6002,6 +6002,65 @@
     "added": "2026-12-03"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-garud-kaliya-kyun",
+   "p": 2,
+   "deity": "krishna",
+   "name": "Garuda aur Kaliya naag",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "variant_only": "kyun",
+   "hook": "Garud Kaliya naag ko kyun nahi khate?",
+   "hook_hi": "गरुड़ कालिय नाग को क्यों नहीं खाते थे?",
+   "angle": "Why Kaliya lived in one Yamuna pool: the story of Garuda and the banned fish pool, set by a sage's curse. Check the Garuda-fish episode in the Mahabharata Adi Parva and the Kaliya-damana chapter of Bhagavata Purana Dashama Skandha for the exact link. Tell it as a curiosity, end on Krishna dancing on the hoods, and say 'katha aati hai' wherever the text is not exact.",
+   "cite": {
+    "work": "TODO: verify (likely Mahabharata Adi Parva; Bhagavata Purana, Dashama Skandha, Kaliya-damana)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "garud kaliya",
+    "krishna kaliya naag"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-04",
+    "refs": [
+     "https://youtube.com/shorts/fuBajrytt-E"
+    ],
+    "added": "2026-12-04"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-champa-shiv-varjit",
+   "p": 2,
+   "deity": "shiv",
+   "name": "Champa phool aur Shiv ji",
+   "playlist": "Shiv ji ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Shiv ji ko champa kyun nahi chadhta?",
+   "hook_hi": "शिव जी को चंपा क्यों नहीं चढ़ता?",
+   "angle": "The Shiva Purana story of the champak flower that gave a false witness in Brahma's claim, and Shiva's curse that champa is not used in his worship. Check the Rudra Samhita episode and the exact wording of the curse. Keep it separate from the ketaki story already in the bank; do not retell it, only mention that ketaki has its own story.",
+   "cite": {
+    "work": "TODO: verify (likely Shiva Purana, Rudra Samhita)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "champa shiv",
+    "shiv puja phool"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-04",
+    "refs": [
+     "https://youtube.com/shorts/SFPJCjXZqrs"
+    ],
+    "added": "2026-12-04"
+   },
+   "status": "idea"
   }
  ]
 }
