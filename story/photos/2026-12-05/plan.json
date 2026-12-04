@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-05",
+  "weekday": "Shanivar",
+  "festival": null,
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-12-05T01:00:00.000Z",
+      "igAt": "2026-12-05T03:43:00.000Z",
+      "kind": "darshan",
+      "temple": "navagraha-thirunageswaram",
+      "templeName": "Thirunageswaram Naganathaswamy (Rahu)",
+      "category": "shani",
+      "photos": [
+        {
+          "file": "footage/navagraha-thirunageswaram/commons-thirunageswaram-tamil-nadu-612204-india-2c1f6c.jpg",
+          "credit": "Photo: Shankaran Murugan, CC BY 3.0, via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Thirunageswaram,_Tamil_Nadu_612204,_India_-_panoramio_(1).jpg",
+          "licence": "CC BY 3.0",
+          "author": "Shankaran Murugan",
+          "title": "File:Thirunageswaram, Tamil Nadu 612204, India - panoramio (1).jpg"
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    },
+    {
+      "n": 2,
+      "fbAt": "2026-12-05T03:30:00.000Z",
+      "igAt": "2026-12-05T05:13:00.000Z",
+      "kind": "vichar",
+      "quote": 5,
+      "quoteText": {
+        "dev": "तुलसी मीठे बचन ते, सुख उपजत चहुँ ओर।\nबसीकरन इक मंत्र है, परिहरु बचन कठोर॥",
+        "source": "गोस्वामी तुलसीदास",
+        "roman": "Tulsi meethe bachan te, sukh upjat chahun or",
+        "meaning": "Meethi vaani se chaaron taraf sukh failta hai. Kathor shabd chhod dein."
+      },
+      "templeName": "Shyam Baba",
+      "bank": "brand/photo-bank/khatu/owner-20261201-04ab2b-01.jpg",
+      "write": [
+        "caption",
+        "hashtags"
+      ]
+    }
+  ]
+}

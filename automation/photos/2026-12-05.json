@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-05",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "navagraha-thirunageswaram",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/navagraha-thirunageswaram/commons-thirunageswaram-tamil-nadu-612204-india-2c1f6c.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-05T01:00:00.000Z",
+      "igAt": "2026-12-05T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-05-1-1.jpg"
+      ],
+      "caption": "सुप्रभात 🙏 Shanivar ki shubh subah.\nAaj ka darshan: Thirunageswaram ka Naganathaswamy mandir, Tamil Nadu.\nYeh Navagraha mandiron mein se ek hai, jahan Rahu ki upasana hoti hai.\nआपका दिन शांति और शुभता से भरा रहे।\nAapne Navagraha mandiron mein se kisi ke darshan kiye hain?\n\n📷 Photo: Shankaran Murugan, CC BY 3.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Thirunageswaram,_Tamil_Nadu_612204,_India_-_panoramio_(1).jpg\n\n#JaiShreeShyam #ShaniDev #Navagraha #Thirunageswaram #Rahu",
+      "fbCaption": "सुप्रभात 🙏 शनिवार की शुभ सुबह। क्या आपने कभी नवग्रह मंदिरों के दर्शन किए हैं?\nआज के दर्शन: तमिलनाडु का थिरुनागेश्वरम नागनाथस्वामी मंदिर, नवग्रह मंदिरों में से एक।\nआपका दिन शांति और शुभता से भरा रहे।\n\n📷 Photo: Shankaran Murugan, CC BY 3.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Thirunageswaram,_Tamil_Nadu_612204,_India_-_panoramio_(1).jpg\n\n#ShaniDev #JaiShaniDev #Bhakti",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1629642585845372",
+        "scheduled": "2026-12-05T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-05T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": null,
+      "quote": 5,
+      "ai": true,
+      "bank": "brand/photo-bank/khatu/owner-20261201-04ab2b-01.jpg",
+      "photos": [],
+      "source": "claude",
+      "fbAt": "2026-12-05T03:30:00.000Z",
+      "igAt": "2026-12-05T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-05-2-1.jpg"
+      ],
+      "caption": "आज का विचार 🪔\nतुलसी मीठे बचन ते, सुख उपजत चहुँ ओर।\nबसीकरन इक मंत्र है, परिहरु बचन कठोर॥\n- गोस्वामी तुलसीदास\nMatlab: meethi vaani se chaaron taraf sukh failta hai, isliye kathor shabd chhod dein.\nAaj kis se meethe shabdon mein baat karke aapko achha laga?\n\nChitra AI dwara banaya gaya hai (sanketik).\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar #Tulsidas #Suvichar",
+      "fbCaption": "आज का विचार 🪔 आज आप इस विचार को अपने जीवन में कैसे उतारेंगे?\n“तुलसी मीठे बचन ते, सुख उपजत चहुँ ओर। बसीकरन इक मंत्र है, परिहरु बचन कठोर॥” — गोस्वामी तुलसीदास\nMeethi vaani se chaaron taraf sukh failta hai. Kathor shabd chhod dein.\n\nChitra AI dwara banaya gaya hai (sanketik).\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1629642642512033",
+        "scheduled": "2026-12-05T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-05T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
