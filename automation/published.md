@@ -414,3 +414,4 @@
 - 2026-12-03-eve-utpanna-ekadashi | instagram: https://www.instagram.com/reel/DgfWPAgNKE3/ (already posted, not repeated)
 - 2026-12-04-status-utpanna-ekadashi-vrat | instagram: https://www.instagram.com/reel/Dgf1IzwhY_a/
 - 2026-12-04-morning-gyaras-khatu-shyam | instagram: https://www.instagram.com/reel/Dgga5wVg8bV/
+- 2026-12-04-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DggeYBIB52Y/
