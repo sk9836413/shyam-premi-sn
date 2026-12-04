@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { captions, fbVideoResumable, igQueue, istAt, longPost, planShort, sameText, summarize } from './meta.mjs';
+import { captions, fbVideoResumable, igQuestion, igQueue, istAt, longPost, planShort, sameText, summarize, withQuestion } from './meta.mjs';
 
 // 2026-11-05 10:43 IST
 const NOW = Date.UTC(2026, 10, 5, 5, 13);
@@ -71,8 +71,23 @@ describe('longPost', () => {
 });
 
 test('captions fall back to the YouTube description', () => {
-  assert.deepEqual(captions({ facebook_caption: 'fb', instagram_caption: 'ig' }), { facebook: 'fb', instagram: 'ig' });
-  assert.equal(captions({ youtube_description: 'yt' }).instagram, 'yt');
+  const c = captions({ facebook_caption: 'fb', instagram_caption: 'ig' });
+  assert.equal(c.facebook, 'fb');
+  assert.match(c.instagram, /^ig\n[^\n]+[?]$/u, 'Instagram gets the Facebook question (owner, 4 Dec 2026)');
+  assert.match(captions({ youtube_description: 'yt' }).instagram, /^yt\n/);
+});
+
+test('Instagram: the Facebook question goes in when the caption has none, before the share line and hashtags', () => {
+  const q = 'आपके घर में ग्यारस पर क्या ख़ास होता है?';
+  const ig = ['Gyaras Khatu Shyam Status | Gyaras', 'आपको ग्यारस की शुभकामनाएं 🙏', 'इसे अपने परिवार को भेजें 🙏', '#KhatuShyam #Gyaras'].join('\n');
+  assert.equal(withQuestion(ig, q), ['Gyaras Khatu Shyam Status | Gyaras', 'आपको ग्यारस की शुभकामनाएं 🙏', q, 'इसे अपने परिवार को भेजें 🙏', '#KhatuShyam #Gyaras'].join('\n'));
+  assert.equal(withQuestion(['Line one', 'Jai 🙏', 'Apne parivaar ko bhejein, status par lagayein.'].join('\n'), q).split('\n')[2], q);
+  assert.equal(withQuestion('Hanuman ji ne kis bhasha mein baat ki? Sundar Kand', q), 'Hanuman ji ne kis bhasha mein baat ki? Sundar Kand', 'one question only');
+  assert.equal(withQuestion('x', ''), 'x');
+  const s = { format: 'status', slug: '2026-12-04-status-gyaras', festival: 'Gyaras', title: 'Gyaras Khatu Shyam Status', instagram_caption: ig };
+  assert.match(igQuestion(s), /[?]$/);
+  assert.equal((captions(s).instagram.match(/[?]/g) || []).length, 1);
+  assert.doesNotMatch(captions(s).instagram, /comment|कमेंट/i, 'a plain question, never comment bait');
 });
 
 describe('igQueue', () => {

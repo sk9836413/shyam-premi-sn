@@ -147,13 +147,39 @@ export function fbShortText(spec, { env: e = process.env } = {}) {
   return { ...c, text: withSamagri(c.text, spec, { env: e, max: FB_MAX }) };
 }
 
+/**
+ * The one genuine question of a Short's Facebook text (fb.mjs template, line 1: bhaav + question), e.g.
+ * "आपके घर में ग्यारस पर क्या ख़ास होता है?". Empty when there is none.
+ */
+export function igQuestion(spec) {
+  let first = '';
+  try { first = String(fbVideoCaption(spec).text || '').split('\n')[0]; } catch { return ''; }
+  const m = first.match(/([^🙏।!?]*\?)\s*$/u);
+  return m ? m[1].trim() : '';
+}
+
+/**
+ * Instagram captions without a question get the Facebook one (owner, 4 Dec 2026: comments are the weakest number on
+ * Instagram and YouTube, about 1 comment per 40-55 likes). It goes after the opening lines (title, greeting), before
+ * the forwardable line / AI line / hashtags. A plain question only, never "comment X" (Meta demotes comment bait).
+ */
+export function withQuestion(text, q) {
+  const t = String(text || '');
+  if (!q || t.includes('?')) return t;
+  const lines = t.split('\n');
+  const tail = /^#|भेजें|लगाएं|\bbhej(e|ei)n\b|\blagay?ein\b|\b(share|follow|like|subscribe)\b|^Chitra|^Awaaz|^Sangeet|\bAI\b|https?:/i;
+  const at = lines.findIndex((l, i) => i > 0 && tail.test(l.trim()));
+  lines.splice(at > 0 ? at : lines.length, 0, q);
+  return lines.join('\n');
+}
+
 export function captions(spec) {
   const fallback = String(spec.youtube_description || spec.title || '').trim();
   return {
     facebook: String(spec.facebook_caption || fallback).trim(),
     // the Khatu Shyam tags only on Khatu Shyam content (fb.mjs igHashtags; owner, 13 Nov 2026)
     // at most 5 hashtags (fb.mjs capHashtags; research 20 Nov 2026: short, relevant captions)
-    instagram: capHashtags(igHashtags(String(spec.instagram_caption || fallback).trim(), spec)).slice(0, 2200),
+    instagram: capHashtags(igHashtags(withQuestion(String(spec.instagram_caption || fallback).trim(), igQuestion(spec)), spec)).slice(0, 2200),
   };
 }
 
