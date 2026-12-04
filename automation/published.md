@@ -425,3 +425,4 @@
 - 2026-12-05-facts-ramayan-08-lakshman-rekha-manas | claim: 2026-12-05 facts by run 47272229763.1 at 2026-12-04T07:22:05.231Z
 - 2026-12-05-facts-ramayan-08-lakshman-rekha-manas | youtube: https://youtube.com/shorts/tNzXqwUZ0bA (public at 2026-12-05T11:30:00.000Z) | facts ramayan/illustrated, 33 s, made 04 Dec 12:52 IST | social: fb: https://www.facebook.com/reel/1436205475163722 (scheduled 2026-12-05T11:30:00.000Z) | ig: pending 2026-12-05T11:30:00.000Z
 - 2026-12-04-facts-ramayan-07-hanuman-bhasha | instagram: https://www.instagram.com/reel/Dghmbi-JhC-/
+- 2026-12-05-shyamdaily-khatu-shyam-darshan | claim: 2026-12-05 shyamdaily by run 47335625769.1 at 2026-12-04T12:37:21.559Z
