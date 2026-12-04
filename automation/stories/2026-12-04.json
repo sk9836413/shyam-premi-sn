@@ -21,17 +21,18 @@
       "type": "video",
       "source": "2026-12-04-status-utpanna-ekadashi-vrat",
       "fb": {
-        "claim": {
-          "run": "47268675330.1",
-          "at": "2026-12-04T04:44:25.322Z"
-        }
+        "id": "1193597753343445",
+        "at": "2026-12-04T04:44:47.112Z"
       },
       "ig": {
-        "claim": {
-          "run": "47268675330.1",
-          "at": "2026-12-04T04:44:25.322Z"
-        }
-      }
+        "id": "18135201577691637",
+        "at": "2026-12-04T04:45:58.447Z"
+      },
+      "seconds": {
+        "source": 19,
+        "story": 19.4
+      },
+      "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-04-video.mp4"
     }
   ]
 }
