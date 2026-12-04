@@ -413,3 +413,4 @@
 - 2026-12-03-eve-utpanna-ekadashi | instagram: error POST /17841461312171290/media_publish: An unexpected error has occurred. Please retry your request later. (code 2)
 - 2026-12-03-eve-utpanna-ekadashi | instagram: https://www.instagram.com/reel/DgfWPAgNKE3/ (already posted, not repeated)
 - 2026-12-04-status-utpanna-ekadashi-vrat | instagram: https://www.instagram.com/reel/Dgf1IzwhY_a/
+- 2026-12-04-morning-gyaras-khatu-shyam | instagram: https://www.instagram.com/reel/Dgga5wVg8bV/
