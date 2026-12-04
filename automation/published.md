@@ -415,3 +415,4 @@
 - 2026-12-04-status-utpanna-ekadashi-vrat | instagram: https://www.instagram.com/reel/Dgf1IzwhY_a/
 - 2026-12-04-morning-gyaras-khatu-shyam | instagram: https://www.instagram.com/reel/Dgga5wVg8bV/
 - 2026-12-04-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DggeYBIB52Y/
+- 2026-12-04-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/DggsEXdJn34/
