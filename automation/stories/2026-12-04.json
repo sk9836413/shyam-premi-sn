@@ -15,6 +15,23 @@
         "recovered": true,
         "at": "2026-12-04T03:44:28.603Z"
       }
+    },
+    {
+      "key": "video",
+      "type": "video",
+      "source": "2026-12-04-status-utpanna-ekadashi-vrat",
+      "fb": {
+        "claim": {
+          "run": "47268675330.1",
+          "at": "2026-12-04T04:44:25.322Z"
+        }
+      },
+      "ig": {
+        "claim": {
+          "run": "47268675330.1",
+          "at": "2026-12-04T04:44:25.322Z"
+        }
+      }
     }
   ]
 }
