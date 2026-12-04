@@ -1223,6 +1223,8 @@ Short fails the pronunciation gate twice is left alone (the same item goes out t
 **When the job's prompt says "KAHANI SERIES"**, follow this section, not the facts variants. First re-check the item:
 search its story and source (2 URLs, at least one not Wikipedia, a blog or a video site). If the sources tell the story
 differently, tell the version the sources support; if they do not support the item at all, write nothing and say why.
+The job checks this (`scripts/writer-tools.mjs`, 4 Dec 2026): a kahani Short written without one WebSearch / WebFetch
+call is not made (the next run writes it again). The sample is a shape, not a source.
 
 **Beats (pinned, in this order; `"beat"` on every scene), 8-12 scenes with the end card, 50-88 s (a Reel stays under 90 s):**
 1. `hook` (one scene): the item's `hook_hi` as tts and its `hook` as sub, **word for word**, over a warm close-up of

@@ -251,7 +251,10 @@ async function ensurePlaylist(api, title, description) {
   }), 'Playlist create')).id;
   return { id, created: true };
 }
-// A playlist created a moment ago answers playlistNotFound for a few seconds (seen 13 Nov 2026): retry then.
+// A playlist created a moment ago answers playlistNotFound for a few seconds (seen 13 Nov 2026), and YouTube sometimes
+// answers a passing "The operation was aborted. (HTTP 409, SERVICE_UNAVAILABLE)" (4 Dec 2026, the first kahani Short)
+// or a 5xx / backendError: retry those (8, 16, 24 s).
+export const PLAYLIST_RETRY = /playlistNotFound|SERVICE_UNAVAILABLE|backendError|aborted|HTTP 5\d\d/;
 async function insertItem(api, playlistId, videoId) {
   for (let k = 0; ; k++) {
     try {
@@ -259,16 +262,51 @@ async function insertItem(api, playlistId, videoId) {
         method: 'POST', body: JSON.stringify({ snippet: { playlistId, resourceId: { kind: 'youtube#video', videoId } } }),
       }), 'Playlist add');
     } catch (e) {
-      if (k >= 3 || !/playlistNotFound/.test(e.message)) throw e;
-      await new Promise((r) => setTimeout(r, 8000));
+      if (k >= 3 || !PLAYLIST_RETRY.test(e.message)) throw e;
+      await new Promise((r) => setTimeout(r, 8000 * (k + 1)));
     }
   }
 }
-async function addToPlaylist(env, videoId, title, description) {
+// The YouTube ids of the latest uploads (newest first, at most n) whose spec (story/published/<slug>.json) has this
+// playlist, from automation/published.md. A Short whose playlist add failed for good is put in when the next Short of
+// its playlist uploads (4 Dec 2026).
+export function earlierInPlaylist(title, { root = '.', n = 6, except } = {}) {
+  let log;
+  try { log = fs.readFileSync(path.join(root, 'automation/published.md'), 'utf8'); } catch { return []; }
+  const out = [];
+  for (const line of log.split(/\r?\n/).reverse()) {
+    const m = line.match(/^- (\S+) \| youtube: https:\/\/(?:youtube\.com\/shorts\/|youtu\.be\/)([\w-]{11})\b/);
+    if (!m || m[2] === except || out.includes(m[2])) continue;
+    let spec;
+    try { spec = JSON.parse(fs.readFileSync(path.join(root, 'story/published', `${m[1]}.json`), 'utf8')); } catch { continue; }
+    if (spec.playlist !== title) continue;
+    out.push(m[2]);
+    if (out.length >= n) break;
+  }
+  return out;
+}
+// Adds videoId, then up to 2 of `earlier` the playlist does not have yet (100 units at most, so a backlog never eats the
+// shared quota; the next uploads catch up). A failure there is reported, not thrown.
+// { title, backfilled, backfillErrors, units }
+async function addToPlaylist(env, videoId, title, description, earlier = []) {
   const api = playlistApi(await accessToken(env));
-  const { id } = await ensurePlaylist(api, title, description);
+  const { id, created } = await ensurePlaylist(api, title, description);
   await insertItem(api, id, videoId);
-  return title;
+  const res = { title, backfilled: [], backfillErrors: [], units: 0 };
+  if (!earlier.length || created) return res;
+  const have = new Set([videoId]);
+  let page = '';
+  do {
+    const r = await json(await api(`playlistItems?part=contentDetails&maxResults=50&playlistId=${id}${page ? `&pageToken=${page}` : ''}`), 'Playlist items');
+    (r.items || []).forEach((i) => have.add(i.contentDetails.videoId));
+    res.units += 1;
+    page = r.nextPageToken || '';
+  } while (page);
+  for (const v of earlier.filter((x) => !have.has(x)).slice(0, 2)) {
+    res.units += 50;
+    try { await insertItem(api, id, v); res.backfilled.push(v); } catch (e) { res.backfillErrors.push(`${v}: ${e.message}`); }
+  }
+  return res;
 }
 // `playlist-ensure`: the Bhakti Geet playlist exists (created once), plus the --add ids that are not in it yet.
 async function bhaktiPlaylist(env, add = []) {
@@ -374,12 +412,18 @@ async function main() {
     }
     const spec = JSON.parse(fs.readFileSync(scenes, 'utf8'));
     if (spec.playlist) {
-      try { youtube.playlist = await addToPlaylist(env, youtube.id, spec.playlist); } catch (e) { youtube.playlistError = e.message; }
+      try {
+        const r = await addToPlaylist(env, youtube.id, spec.playlist, undefined, earlierInPlaylist(spec.playlist, { except: youtube.id }));
+        youtube.playlist = r.title;
+        units += r.units;
+        if (r.backfilled.length) youtube.playlistBackfilled = r.backfilled;
+        if (r.backfillErrors.length) youtube.playlistBackfillError = r.backfillErrors.join('; ');
+      } catch (e) { youtube.playlistError = e.message; }
     }
     // Bhajan videos (bhajan Shorts, the jukebox) also go into the Bhakti Geet playlist (scripts/bhakti-seo.mjs).
     if (isBhajanVideo(spec)) {
       units += 51;
-      try { youtube.bhaktiPlaylist = await addToPlaylist(env, youtube.id, BHAKTI_PLAYLIST, BHAKTI_PLAYLIST_DESCRIPTION); } catch (e) { youtube.bhaktiPlaylistError = e.message; }
+      try { youtube.bhaktiPlaylist = (await addToPlaylist(env, youtube.id, BHAKTI_PLAYLIST, BHAKTI_PLAYLIST_DESCRIPTION)).title; } catch (e) { youtube.bhaktiPlaylistError = e.message; }
     }
     return { status: 'ok', youtube, units };
   }

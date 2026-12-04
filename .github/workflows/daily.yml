@@ -2515,6 +2515,15 @@ jobs:
           [ -n "$f" ] || f=$(ls story/facts/${{ steps.d.outputs.release }}-*.json 2>/dev/null | head -1)
           [ -n "$f" ] && [ -f "$f" ] || { echo "::error::No facts Short file for ${{ steps.d.outputs.release }}"; exit 1; }
           node scripts/validate.mjs --soft-topics "$f"
+          # the writer's tool calls (scripts/writer-tools.mjs, counts only, 4 Dec 2026): a kahani Short needs at least one
+          # WebSearch / WebFetch (STORY.md section 13: re-check the story and source), else no Short from this run (the next
+          # evening run writes it again)
+          if [ "${{ steps.d.outputs.mode }}" = write ]; then
+            ef="${{ steps.write.outputs.execution_file }}"; [ -n "$ef" ] || ef="$RUNNER_TEMP/claude-execution-output.json"
+            need=""; [ "$(node -p "require('./$f').series || ''")" = kahani ] && need=--need-web
+            wt=$(node scripts/writer-tools.mjs "$ef" $need) || { echo "::error::The kahani Short was written without one WebSearch/WebFetch (STORY.md section 13): $wt"; exit 1; }
+            echo "- Writer tools: $wt" >> "$GITHUB_STEP_SUMMARY"
+          fi
           mkdir -p "$W" && cp "$f" "$W/scenes.json"
           for k in slug release publish_at variant art; do echo "$k=$(node -p "require('./$f').$k || ''")" >> "$GITHUB_OUTPUT"; done
           # one-off extra facts Shorts (Chhath 15-16 Nov 2026): their own guard/log slot (facts2..facts9) and no Kaggle GPU
