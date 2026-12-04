@@ -422,3 +422,4 @@
 - 2026-12-04-evening-jagannath-puri-darshan | youtube: https://youtube.com/shorts/ykqO2jWfe5g (public at 2026-12-04T13:30:00.000Z) | social: fb: https://www.facebook.com/reel/1903376107679373 (scheduled 2026-12-04T15:00:00.000Z) | ig: pending 2026-12-04T13:30:00.000Z | animated 2/4
 - 2026-12-05-morning-shanivar-shani-dev | claim: 2026-12-05 morning by run 47272229763.1 at 2026-12-04T06:42:28.132Z
 - 2026-12-05-morning-shanivar-shani-dev | youtube: https://youtube.com/shorts/vOdhnWCpBNM (public at 2026-12-05T00:30:00.000Z) | status variant, made 04 Dec 12:12 IST | social: fb: https://www.facebook.com/reel/1779111019864831 (scheduled 2026-12-05T00:30:00.000Z) | ig: pending 2026-12-05T00:30:00.000Z
+- 2026-12-05-facts-ramayan-08-lakshman-rekha-manas | claim: 2026-12-05 facts by run 47272229763.1 at 2026-12-04T07:22:05.231Z
