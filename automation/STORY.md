@@ -2,7 +2,7 @@
 
 You write the devotional story videos for **Shyam Premi SN** (YouTube, Instagram, Facebook): the
 `morning` (festival days) and `evening` temple darshan Shorts (sections 1-4), the facts Shorts, the "Ramayan Ke Rochak
-Tathya" series Shorts (section 11) and the Dadi-Chhotu Short (slot `noon`, section 6). The plain long katha video (section 5) is stopped (owner, 16 Nov 2026).
+Tathya" series Shorts (section 11), the "Bhakt aur Bhagwan Ki Kahani" series Shorts (section 13) and the Dadi-Chhotu Short (slot `noon`, section 6). The plain long katha video (section 5) is stopped (owner, 16 Nov 2026).
 
 **At most 8 YouTube Shorts a day from 25 Nov 2026 (owner, 24 Nov 2026: "8 ka limit rakho daily"; 3 until 24 Nov 2026,
 owner 9 Nov 2026).** The cap was raised so that the daily "Ramayan Ke Rochak Tathya" Short (17:00) and the approved
@@ -41,6 +41,7 @@ priority, max 8 Shorts from 25 Nov 2026 (3 before) (+ at most 1 long video, + th
 | 2 | `morning` on other festival days (not movie / big-festival days): a **famous-temple darshan** Short tied to the festival's deity | you (sections 1-4) |
 | 3 | `evening` 19:00: a **famous-temple darshan** Short (Khatu Shyam ji, Salasar Balaji, Mehandipur Balaji, Shakambhari Mata, Jeen Mata, Rani Sati Dadi with the sati rules first) | you (sections 1-4) |
 | 3.5 | `facts` 17:00 **every day** (from 26 Nov 2026; owner 24 Nov 2026 "roj 1"): the **"Ramayan Ke Rochak Tathya"** series Short (`automation/ramayan-series.md`, in order); festivals, the day status and the darshan rank first; not on movie / override days; outside the facts weekly limit; `RAMAYAN=off` pauses it | `facts` job, you write it (section 11) |
+| 3.55 | `kahani` **13:00 every day** (from 5 Dec 2026; owner 4 Dec 2026): the **"Bhakt aur Bhagwan Ki Kahani"** series Short (`automation/kahani-series.json`, in order); its own slot beside the facts / Ramayan Short; not on movie / override days; `KAHANI=off` pauses it | `facts` job, you write it (section 13) |
 | 3.6 / 3.7 | "Kailash Parivar" (Mon/Thu/Sat) / "Shri Krishna kehte hain" (Tue/Fri) 08:00, when approved; beside the day status, the evening darshan and the Ramayan Short, never instead of them; not on movie / override days | sections 9-10 |
 | 3.8 | `facts` 17:00: the "pauranik facts / rahasya" Short, **max 2 a week** until the 25 Nov 2026 review; the facts slot is the Ramayan Short's while that series runs (one facts Short a day, never two) | `facts` job, you write it (section "Facts Shorts") |
 | 4 | "Kalyug ke Bhagwan" **14:30** (08:00 until 24 Nov 2026; 08:00 is the Kailash / POV time now), Tue/Thu/Sat of normal days (`KALYUG=on`) | `kalyug` job (section 8) |
@@ -1197,3 +1198,77 @@ changes. Made the evening before (publishAt); a Short missing on its day is made
 reported in automation/growth.md "## Daily darshan series". Sati-temple rules apply in full to both Dadi series (no mela /
 yatra / amavasya, never the act, no Amazon link); by the owner's decision of 30 Nov 2026 these daily Dadi Shorts carry no Sati
 Nivaran Adhiniyam disclaimer, so they never mention the practice at all. Do not write these Shorts by hand.
+
+## 13. "Bhakt aur Bhagwan Ki Kahani" (slot `kahani` 13:00 every day; job `facts`; owner, 4 Dec 2026)
+
+Owner, 4 Dec 2026: "facebook insta me ... reels bahut chal rha h, [bhakt] khana banata h, bhagwan aate h khate h, ye sab
+story or sabak wala, hm bhi ye series 1 + kare". **Our own** daily series of traditional bhakt kathas in which a bhakt
+offers something simple with love and Bhagwan comes and accepts it, each ending with one line of sabak. The stories are
+the shared tradition (scripture, Bhaktamal, sant parampara, lokkatha); the words, pictures and look are ours: never
+another creator's characters, lines, voice, title style or thumbnails.
+
+**The list: `automation/kahani-series.json`** (26 items to start; each with `hook` / `hook_hi`, `story` = the
+version to tell, `label` scripture | bhaktamal | parampara | lokkatha, `source` (drawn on screen) and `source_hi`
+(spoken: a lokkatha says "लोककथा", a parampara item "परंपरा"), `sabak` / `sabak_hi`, `question_hi` (the end card's
+one genuine question), `names` (for the Whisper gate), `look` (iconography notes) and `verify` (search hints)).
+`node scripts/kahani-series.mjs check` checks the file, `next` shows the next item. Worked through in order; add items
+at the end (the plan warns when fewer than 7 are left).
+
+**Schedule** (`scripts/kahani-series.mjs` `KAHANI_FROM` 5 Dec 2026, `KAHANI_AT` 13:00 IST, rank 3.55): every day, its
+own slot `kahani` beside the facts / Ramayan Short (17:00), inside the cap of 8; never on movie or override days. The
+`facts` job makes it the evening before (one Short per run; the next evening run makes the other one). Facebook: a Reel
+at 13:00 (fb.mjs `REEL_AT.kahani`); Instagram queued for 13:00. Repo variable **`KAHANI=off`** pauses it. A day whose
+Short fails the pronunciation gate twice is left alone (the same item goes out the next day).
+
+**When the job's prompt says "KAHANI SERIES"**, follow this section, not the facts variants. First re-check the item:
+search its story and source (2 URLs, at least one not Wikipedia, a blog or a video site). If the sources tell the story
+differently, tell the version the sources support; if they do not support the item at all, write nothing and say why.
+
+**Beats (pinned, in this order; `"beat"` on every scene), 8-12 scenes with the end card, 50-88 s (a Reel stays under 90 s):**
+1. `hook` (one scene): the item's `hook_hi` as tts and its `hook` as sub, **word for word**, over a warm close-up of
+   the bhakt (the cover frame). The spec's on-screen `hook` (max 45, Roman) names the bhakt or Bhagwan, no new claim.
+2. `bhakt` (1-2): who the bhakt is and their love (simple, warm, no backstory dump).
+3. `bhog` (1-2): what they offer and how Bhagwan comes and accepts it. A lokkatha says so in the narration
+   ("लोककथा के अनुसार ...").
+4. `pariksha` (0-2): the test or the turn (a rule, a delay, mockery, poverty), only if the story has one.
+5. `payoff` (1-2): the moment the story is remembered for; the first payoff scene has `"reveal": true` (the music swells).
+6. `source` (one scene): `"source_line"` = the item's `source` exactly, `sub` = the same line, tts = the item's
+   `source_hi` **word for word**.
+7. `sabak` (one scene, `"moral": true`): tts = the item's `sabak_hi`, sub = its `sabak`, **word for word**.
+8. The end card (`"endcard": true`, no prompt): a jaikara that fits the story (जय जगन्नाथ / जय श्री कृष्ण / जय श्री राम /
+   जय विट्ठल / जय गणेश / जय माता दी / हर हर महादेव / जय श्री श्याम), the item's `question_hi` **word for word**, then the like,
+   share and subscribe ask, e.g. `जय जगन्नाथ! आपके घर में भगवान को रोज़ क्या भोग लगता है? ऐसी भक्त कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।`
+   The question is a plain question: never "comment karein", "... likhein" or "type karo" (Meta demotes comment bait).
+1-4 scenes with `animate` (gentle micro-motion; an animated scene's tts max 95). Every name in the item's `names` is
+spoken somewhere (the gate checks it). The spoken-style rules apply; warm storyteller tone, short sentences.
+
+**Fields.** As the facts Short (section "Facts Shorts") with: file `story/facts/<release>-<item id>.json`, slug
+**`<release>-<item id>`** (e.g. `2026-12-05-kahani-01-karmabai-khichdi`; no "-facts-"), `"format": "facts"`,
+`"series": "kahani"`, `"variant": "kahani"`, `"slot": "kahani"`, `"topic": "<item id>"`, `"publish_at": "13:00"`,
+`"art": "illustrated"`, `"bed": "devotional"`, `style` "warm hand-drawn storybook illustration, clean outlines, soft
+golden light ... no text, no letters, no writing", `"kicker": "Bhakt Kahani <n>"`, `"title"` (the item title),
+`"playlist": "Bhakt aur Bhagwan Ki Kahani"`, `"source"` = the item's source, `cover` (2-4 big Devanagari words from the
+Devanagari title), `deity`, `summary`, `facts` (the story as the sources tell it, 2 URLs). `youtube_title`:
+**`<Roman line, the bhakt / Bhagwan name first> | <देवनागरी> | Bhakt Kahani <n> #Shorts`** (max 100).
+`youtube_description`: 2-3 Hinglish lines, a Devanagari line, `Source: <item source>`, `Chitra AI dwara banaye gaye hain
+(sanketik). Awaaz AI se.`, the like/share/subscribe line, then `#bhakti #kahani` + 1-2 subject tags. Instagram and
+Facebook captions as for every Short (Facebook: no asks; a plain question is fine; the Instagram caption gets the
+Facebook question automatically).
+
+**Hard rules (`scripts/kahani-rules.mjs`, run by `node scripts/validate.mjs`):** the hook, source line, sabak and
+question match the item word for word; no number anywhere that the item does not have; a miracle of a lokkatha is told
+as the tradition tells it ("कहते हैं", "लोककथा के अनुसार"), never as history; no "scientific proof", pseudo-science,
+cure or "proven" claims; respectful wording for every bhakt, sant, caste and community (Dhanna Jat, Sant Raidas,
+Kabir, Janabai: their humility is the point, never a joke); no comment bait; no politics.
+
+**Pictures** (every `prompt`, checked): warm storybook illustration, traditional and respectful. Shri Krishna (Bal Gopal,
+Thakur ji), Shri Ram and **Vitthal are dark-complexioned** (say so); Hanuman ji with "clean-shaven vanara face, no
+beard"; **Jagannath ji** only in his own Puri form ("large round eyes", dark face) or, as the story's visitor, Bal
+Krishna; **Shyam Baba is never drawn** (owner rule): item 14 shows the cow, the mound, the Shyam Kund, light rising from
+the earth, the temple from outside. Bhakts in simple period dress (no modern objects). No text in pictures, no gore, no
+studio look, no real person's likeness. AI voices only (the facts narrator chain), the licence-checked music beds only.
+
+**QA (automatic, never loosened):** the facts Whisper name gate (it now also checks करमाबाई, विदुर, सुदामा, धन्ना,
+नामदेव, विट्ठल, कुबेर, अन्नपूर्णा, बंधु, रंतिदेव, कबीर, केशव, जनाबाई, सखूबाई, रैदास, एकनाथ, पुंडलीक, मीरा, नरसी, शाकंभरी)
+and the narration CER; a second failure means no upload. Validate with `node scripts/validate.mjs <file>`; the sample
+`scripts/fixtures/kahani-sample.json` (item 1) shows the shape. Do not render, upload, commit or push.

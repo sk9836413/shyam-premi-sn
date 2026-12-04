@@ -61,8 +61,9 @@ describe('the Facebook day plan: every Short is a Facebook Reel, 90 min apart (o
     assert.deepEqual(vids(fbDay('2026-11-27', inputs)), ['status 00:30', 'pov 08:00', 'morning 10:30', 'facts 17:00', 'evening 20:30']);
     assert.deepEqual(vids(fbDay('2026-11-30', inputs)), ['morning 06:00', 'kailash 08:00', 'facts 17:00', 'evening 18:30', 'eve 20:00']);
     // Lohri (a Kailash Thursday) with the Makar Sankranti eve status: 6 Reels, and Makar Sankranti day itself
-    assert.deepEqual(vids(fbDay('2027-01-14', inputs)), ['status 00:30', 'kailash 08:00', 'morning 10:30', 'facts 17:00', 'evening 18:30', 'eve 20:00']);
-    assert.deepEqual(vids(fbDay('2027-01-15', inputs)), ['status 00:30', 'statusday 07:30', 'pov 09:00', 'facts 17:00', 'evening 20:30']);
+    // + the 13:00 "Bhakt aur Bhagwan Ki Kahani" Reel from 5 Dec 2026 (owner, 4 Dec 2026)
+    assert.deepEqual(vids(fbDay('2027-01-14', inputs)), ['status 00:30', 'kailash 08:00', 'morning 10:30', 'kahani 13:00', 'facts 17:00', 'evening 18:30', 'eve 20:00']);
+    assert.deepEqual(vids(fbDay('2027-01-15', inputs)), ['status 00:30', 'statusday 07:30', 'pov 09:00', 'kahani 13:00', 'facts 17:00', 'evening 20:30']);
     // a crowded synthetic override day (7 Reels: status 00:30, dawn bhajan 06:00, Kalyug, facts, darshan, eve, extra bhajan)
     // still keeps 90 min and ends before 23:00
     const many = fbDay('2026-12-15', synth([fest('2026-12-15', 'x', 'status', 'pradosh'), fest('2026-12-16', 'y')], {

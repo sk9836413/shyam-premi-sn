@@ -1,0 +1,666 @@
+{
+  "series": "kahani",
+  "series_title": "Bhakt aur Bhagwan Ki Kahani",
+  "series_title_hi": "भक्त और भगवान की कहानी",
+  "about": "Owner, 4 Dec 2026: \"facebook insta me adhaiya wala reels bahut chal rha h, adhaiya khana banata h bhagwan aate h khate h, ye sab story or sabak wala, hm bhi ye series 1 + kare\". Our OWN series in that genre (a bhakt cooks or offers something simple with love, Bhagwan comes and accepts it, a one-line sabak): traditional, sourced bhakt kathas told in our own words, never another creator's characters, scripts, voice or look. Daily, public 13:00 IST (scripts/kahani.mjs, STORY.md section 13). Items run in order; the job's writer re-checks every item with WebSearch/WebFetch and writes nothing if the sources do not support it.",
+  "labels": {
+    "scripture": "the event is in the named text (Bhagavat, Ramcharitmanas, Mahabharat, Durga Saptashati); folk details on top are said as lok parampara in source_hi",
+    "bhaktamal": "Nabhadas ji's Bhaktamal / its Priyadas tika or the bhakt's own padas",
+    "parampara": "a temple or sant parampara (Puri, Pandharpur Varkari, Khatu)",
+    "lokkatha": "a folk story; the narration says lokkatha / manyata"
+  },
+  "items": [
+    {
+      "n": 1,
+      "id": "kahani-01-karmabai-khichdi",
+      "title": "Karmabai ki Khichdi",
+      "bhakt": "Karmabai",
+      "deity": "krishna",
+      "label": "lokkatha",
+      "hook": "Jagannath ji roz Karmabai ki khichdi khane aate the!",
+      "hook_hi": "जगन्नाथ जी रोज़ करमाबाई की खिचड़ी खाने आते थे!",
+      "story": "Karmabai, an elderly devotee, loved Bhagwan like her own child: every morning, before anything else, she cooked khichdi and fed Him first, and in the lokkatha He came as a child and ate it. A sadhu told her to cook only after bathing and the full puja; the next morning the delay made Bhagwan leave in a hurry, and the pujari saw khichdi on His mukh. The sadhu understood that bhaav matters more than rules; the tradition links Jagannath ji's morning khichdi bhog to her.",
+      "source": "Lokkatha: Jagannath Puri parampara",
+      "source_hi": "यह लोककथा जगन्नाथ पुरी की परंपरा में सुनाई जाती है।",
+      "sabak": "Sabak: Bhagwan bhog ke nahi, bhaav ke bhookhe hain.",
+      "sabak_hi": "सीख: भगवान भोग के नहीं, भाव के भूखे हैं।",
+      "question_hi": "आपके घर में भगवान को रोज़ क्या भोग लगता है?",
+      "names": [
+        "करमाबाई",
+        "जगन्नाथ"
+      ],
+      "look": "Karmabai: elderly village woman, simple cotton saree, small hut kitchen, clay chulha, brass pot of khichdi. Bhagwan in the story = a dark-complexioned child Krishna (Bal Gopal: yellow dhoti, peacock feather); never the temple murti eating.",
+      "verify": [
+        "Karmabai khichdi Jagannath bhog katha",
+        "करमाबाई की खिचड़ी जगन्नाथ"
+      ]
+    },
+    {
+      "n": 2,
+      "id": "kahani-02-shabari-ber",
+      "title": "Shabari ke Ber",
+      "bhakt": "Shabari",
+      "deity": "ram",
+      "label": "scripture",
+      "hook": "Shri Ram ne Shabari ke diye ber prem se khaye!",
+      "hook_hi": "श्री राम ने शबरी के दिए बेर प्रेम से खाए!",
+      "story": "Shabari, an old devotee at Matang rishi's ashram, waited for Shri Ram for years and swept the path every day. When Ram and Lakshman came she welcomed them and offered fruits with love; the Manas says Prabhu ate them with love and praised them again and again. The folk tradition adds that she tasted each ber first so that only sweet ones reached Ram.",
+      "source": "Shri Ramcharitmanas, Aranya Kand, Doha 34",
+      "source_hi": "फल की बात रामचरितमानस में है, चखे हुए बेर की बात लोक परंपरा की है।",
+      "sabak": "Sabak: sachche prem se diya chhota sa bhog bhi Bhagwan ko sabse priya hai.",
+      "sabak_hi": "सीख: सच्चे प्रेम से दिया छोटा सा भोग भी भगवान को सबसे प्रिय है।",
+      "question_hi": "शबरी की कथा का कौन सा पल आपको सबसे प्यारा लगता है?",
+      "names": [
+        "राम",
+        "शबरी"
+      ],
+      "look": "Shri Ram dark blue-complexioned, yellow pitambar, bow; Lakshman ji; Shabari elderly in simple white, a leaf bowl of ber; forest ashram, flowers on the path.",
+      "verify": [
+        "Ramcharitmanas Aranya Kand doha 34 Shabari kand mool phal",
+        "शबरी कंद मूल फल सुरस अति दिए राम कहुँ आनि"
+      ]
+    },
+    {
+      "n": 3,
+      "id": "kahani-03-vidur-saag",
+      "title": "Vidur ke Ghar ka Saag",
+      "bhakt": "Vidur",
+      "deity": "krishna",
+      "label": "scripture",
+      "hook": "Shri Krishna ne Duryodhan ke pakwan chhod Vidur ke ghar bhojan kiya!",
+      "hook_hi": "श्री कृष्ण ने दुर्योधन के पकवान छोड़ विदुर के घर भोजन किया!",
+      "story": "Before the war Shri Krishna came to Hastinapur as a peace envoy. Duryodhan had a grand feast made, but Krishna declined it and went to eat at Vidur's simple home. In the folk telling, Vidur's wife, lost in love, fed Him banana peels and threw away the fruit, and Krishna ate them happily until Vidur came home and was shocked.",
+      "source": "Mahabharat, Udyog Parva",
+      "source_hi": "विदुर के घर भोजन की बात महाभारत में है, साग और छिलकों की बात लोककथा की है।",
+      "sabak": "Sabak: Bhagwan ahankar ke pakwan nahi, prem ka saag sweekar karte hain.",
+      "sabak_hi": "सीख: भगवान अहंकार के पकवान नहीं, प्रेम का साग स्वीकार करते हैं।",
+      "question_hi": "भगवान की कौन सी कथा आपको सबसे ज़्यादा भावुक करती है?",
+      "names": [
+        "कृष्ण",
+        "विदुर",
+        "दुर्योधन"
+      ],
+      "look": "Shri Krishna dark-complexioned, peacock feather, yellow pitambar; Vidur elderly in simple white; Vidur's wife in a simple saree; small home; Duryodhan's palace feast regal, never comic.",
+      "verify": [
+        "Mahabharata Udyoga Parva Krishna eats at Vidura house refuses Duryodhana",
+        "विदुर के घर कृष्ण भोजन साग"
+      ]
+    },
+    {
+      "n": 4,
+      "id": "kahani-04-sudama-chawal",
+      "title": "Sudama ke Chawal",
+      "bhakt": "Sudama",
+      "deity": "krishna",
+      "label": "scripture",
+      "hook": "Jab Shri Krishna ne Sudama ke mutthi bhar chawal prem se khaye!",
+      "hook_hi": "जब श्री कृष्ण ने सुदामा के मुट्ठी भर चावल प्रेम से खाए!",
+      "story": "Sudama, Krishna's poor childhood friend, went to Dwarka at his wife's request with a small bundle of flattened rice. Ashamed of the humble gift he hid it, but Krishna pulled it out and ate a handful with joy. Sudama asked for nothing, yet back home he found his hut turned into a palace.",
+      "source": "Shrimad Bhagavat Mahapuran, Skandh 10, Adhyay 80-81",
+      "source_hi": "यह कथा श्रीमद्भागवत महापुराण के दशम स्कंध में है।",
+      "sabak": "Sabak: sachchi dosti mein diya chhota uphaar bhi anmol hota hai.",
+      "sabak_hi": "सीख: सच्ची दोस्ती में दिया छोटा उपहार भी अनमोल होता है।",
+      "question_hi": "आपके जीवन में सुदामा जैसा सच्चा दोस्त कौन है?",
+      "names": [
+        "कृष्ण",
+        "सुदामा"
+      ],
+      "look": "Sudama thin poor Brahmin, worn dhoti, cloth bundle of flattened rice; Shri Krishna dark-complexioned in Dwarka palace robes embracing him; golden palace.",
+      "verify": [
+        "Bhagavatam 10.81 Sudama flat rice Krishna",
+        "सुदामा चरित्र भागवत दशम स्कंध"
+      ]
+    },
+    {
+      "n": 5,
+      "id": "kahani-05-dhanna-roti",
+      "title": "Dhanna Bhagat ki Roti",
+      "bhakt": "Dhanna",
+      "deity": "krishna",
+      "label": "bhaktamal",
+      "hook": "Dhanna Jat ki zid par Thakur ji ne prakat hokar roti khayi!",
+      "hook_hi": "धन्ना जाट की ज़िद पर ठाकुर जी ने प्रकट होकर रोटी खाई!",
+      "story": "Dhanna, a simple farmer boy, saw a pandit worship a Thakur ji shila and asked for one too. He offered it his roti and would not eat until Thakur ji ate; after days of waiting with full faith, Bhagwan appeared, ate his roti and even helped in his fields.",
+      "source": "Bhaktamal (Nabhadas ji), Dhanna Bhagat",
+      "source_hi": "यह कथा नाभादास जी के भक्तमाल में धन्ना भगत की कथा के रूप में आती है।",
+      "sabak": "Sabak: bhole mann ka atoot vishwas Bhagwan ko bhi prakat kar deta hai.",
+      "sabak_hi": "सीख: भोले मन का अटूट विश्वास भगवान को भी प्रकट कर देता है।",
+      "question_hi": "क्या आपने कभी भगवान पर ऐसा अटूट विश्वास महसूस किया है?",
+      "names": [
+        "धन्ना",
+        "ठाकुर"
+      ],
+      "look": "Dhanna: young Rajasthani farmer, turban, dhoti, field and well, bajra roti with butter on a cloth; Thakur ji appears as dark-complexioned Krishna with flute, gentle.",
+      "verify": [
+        "Dhanna Bhagat Bhaktamal Thakur ji roti katha",
+        "धन्ना भगत की कथा भक्तमाल"
+      ]
+    },
+    {
+      "n": 6,
+      "id": "kahani-06-namdev-doodh",
+      "title": "Namdev ka Doodh",
+      "bhakt": "Namdev",
+      "deity": "vitthal",
+      "label": "parampara",
+      "hook": "Nanhe Namdev ki zid par Vitthal ne doodh piya!",
+      "hook_hi": "नन्हे नामदेव की ज़िद पर विट्ठल ने दूध पिया!",
+      "story": "Namdev's father offered milk to Vitthal every day. One day the child Namdev was sent instead; he offered the milk and waited, crying that Vitthal would not drink it, until the Lord appeared and drank. When the family doubted him, Bhagwan showed it again (Varkari parampara).",
+      "source": "Varkari sant parampara (Sant Namdev)",
+      "source_hi": "यह कथा पंढरपुर की वारकरी संत परंपरा में सुनाई जाती है।",
+      "sabak": "Sabak: bachche jaisa nishchhal prem Bhagwan tak sabse jaldi pahunchta hai.",
+      "sabak_hi": "सीख: बच्चे जैसा निश्छल प्रेम भगवान तक सबसे जल्दी पहुँचता है।",
+      "question_hi": "बचपन में आपने पहली बार भगवान को भोग कब लगाया था?",
+      "names": [
+        "नामदेव",
+        "विट्ठल"
+      ],
+      "look": "Vitthal (Vithoba): dark-complexioned, standing on a brick with hands on hips, tall conical crown; child Namdev in a Maharashtrian dhoti and cap with a small brass bowl of milk; Pandharpur temple feel.",
+      "verify": [
+        "Namdev child offered milk Vitthal drank",
+        "नामदेव विट्ठल दूध कथा"
+      ]
+    },
+    {
+      "n": 7,
+      "id": "kahani-07-ganesh-kuber-bhoj",
+      "title": "Kuber ka Bhoj aur Bal Ganesh",
+      "bhakt": "Kuber",
+      "deity": "ganesh",
+      "label": "lokkatha",
+      "hook": "Kuber ke mahabhoj ka saara khana Bal Ganesh akele kha gaye!",
+      "hook_hi": "कुबेर के महाभोज का सारा खाना बाल गणेश अकेले खा गए!",
+      "story": "Kuber, proud of his wealth, invited Shiv ji to a grand feast to show it off. Shiv ji sent Bal Ganesh, who ate everything and was still hungry. Kuber ran to Shiv ji for help; a handful of roasted rice given with humility finally satisfied Ganesh ji, and Kuber's pride was gone (lokkatha).",
+      "source": "Lokkatha: Kuber ka ahankar aur Bal Ganesh",
+      "source_hi": "यह लोककथा कुबेर के अहंकार की कथा के रूप में सुनाई जाती है।",
+      "sabak": "Sabak: Bhagwan dikhawe se nahi, vinamrata se diye daane se tript hote hain.",
+      "sabak_hi": "सीख: भगवान दिखावे से नहीं, विनम्रता से दिए दाने से तृप्त होते हैं।",
+      "question_hi": "आप गणपति बप्पा को कौन सा भोग सबसे ज़्यादा लगाते हैं?",
+      "names": [
+        "कुबेर",
+        "गणेश"
+      ],
+      "look": "Bal Ganesh adorable, elephant head, small crown, red dhoti, modak; Kuber regal in gold, humbled but never humiliated; Shiv ji serene; golden palace feast.",
+      "verify": [
+        "Kubera feast Ganesha ate everything Shiva puffed rice story",
+        "कुबेर का अहंकार गणेश भोजन कथा"
+      ]
+    },
+    {
+      "n": 8,
+      "id": "kahani-08-budhiya-kheer",
+      "title": "Budhiya ki Kheer",
+      "bhakt": "Budhiya Maa",
+      "deity": "ganesh",
+      "label": "lokkatha",
+      "hook": "Bal Ganesh ke chutki bhar chawal se budhiya ki kheer kabhi khatm na hui!",
+      "hook_hi": "बाल गणेश के चुटकी भर चावल से बुढ़िया की खीर कभी ख़त्म न हुई!",
+      "story": "Ganesh ji came to a village as a little boy with a pinch of rice and a spoon of milk, asking someone to make kheer. Everyone laughed; only a poor old woman agreed. Her small pot kept filling until it was overflowing, the whole village ate, and Ganesh ji accepted the kheer she made with love (Ganesh vrat katha parampara).",
+      "source": "Lokkatha: Ganesh vrat katha parampara",
+      "source_hi": "यह लोककथा गणेश जी की व्रत कथा की परंपरा में सुनाई जाती है।",
+      "sabak": "Sabak: jo prem se thoda bhi baantta hai, Bhagwan uska bhandaar bhar dete hain.",
+      "sabak_hi": "सीख: जो प्रेम से थोड़ा भी बाँटता है, भगवान उसका भंडार भर देते हैं।",
+      "question_hi": "क्या आपके घर में भी गणेश जी की कोई ऐसी कथा सुनाई जाती है?",
+      "names": [
+        "गणेश"
+      ],
+      "look": "Ganesh ji as a small boy-god with elephant head, a pinch of rice and a tiny cup of milk; a kind old village woman; a clay pot overflowing with kheer; village children.",
+      "verify": [
+        "Ganesh ji budhiya kheer katha chutki chawal",
+        "गणेश जी और बुढ़िया की खीर कथा"
+      ]
+    },
+    {
+      "n": 9,
+      "id": "kahani-09-draupadi-patta",
+      "title": "Draupadi ka Akshay Patra",
+      "bhakt": "Draupadi",
+      "deity": "krishna",
+      "label": "scripture",
+      "hook": "Draupadi ke patra ke bache patte se Krishna ne Durvasa ko tript kiya!",
+      "hook_hi": "द्रौपदी के पात्र में बचे पत्ते से कृष्ण ने दुर्वासा ऋषि को तृप्त किया!",
+      "story": "In the forest, the akshay patra gave food only until Draupadi had eaten. Durvasa rishi arrived with his disciples after that and went to bathe, expecting a meal. Draupadi prayed to Krishna; He came, asked her for food, ate the single leaf of saag stuck in the vessel, and the rishis at the river felt so full that they quietly left.",
+      "source": "Mahabharat, Van Parva (Durvasa prasang)",
+      "source_hi": "यह प्रसंग महाभारत के वन पर्व के कई पाठों में आता है।",
+      "sabak": "Sabak: sankat mein sachchi pukaar ho to Bhagwan chhote se daane se bhi laaj rakh lete hain.",
+      "sabak_hi": "सीख: संकट में सच्ची पुकार हो तो भगवान छोटे से दाने से भी लाज रख लेते हैं।",
+      "question_hi": "मुश्किल समय में आप भगवान का कौन सा नाम लेते हैं?",
+      "names": [
+        "द्रौपदी",
+        "कृष्ण",
+        "दुर्वासा"
+      ],
+      "look": "Draupadi in a simple forest-exile saree with a copper akshay patra holding a single green leaf; Shri Krishna dark-complexioned; Durvasa rishi and disciples at a river, dignified.",
+      "verify": [
+        "Mahabharata Vana Parva Durvasa Draupadi akshaya patra Krishna leaf",
+        "द्रौपदी अक्षय पात्र दुर्वासा कृष्ण"
+      ]
+    },
+    {
+      "n": 10,
+      "id": "kahani-10-phal-wali",
+      "title": "Phal Wali aur Bal Krishna",
+      "bhakt": "Phal wali",
+      "deity": "krishna",
+      "label": "scripture",
+      "hook": "Bal Krishna ne phal wali ki tokri heere-moti se bhar di!",
+      "hook_hi": "बाल कृष्ण ने फल वाली की टोकरी हीरे-मोतियों से भर दी!",
+      "story": "A fruit seller called out in Gokul. Little Krishna ran with grain in His tiny hands to buy fruit, most of it spilling on the way. The seller lovingly filled His hands with fruit anyway, and her basket filled with jewels.",
+      "source": "Shrimad Bhagavat Mahapuran, Skandh 10, Adhyay 11",
+      "source_hi": "यह प्रसंग श्रीमद्भागवत महापुराण के दशम स्कंध में है।",
+      "sabak": "Sabak: Bhagwan ko prem se diya kuch bhi kabhi khali nahi jaata.",
+      "sabak_hi": "सीख: भगवान को प्रेम से दिया कुछ भी कभी खाली नहीं जाता।",
+      "question_hi": "आपको बाल कृष्ण की कौन सी लीला सबसे प्यारी लगती है?",
+      "names": [
+        "कृष्ण"
+      ],
+      "look": "Bal Krishna as a toddler, dark-complexioned, peacock feather, tiny hands holding grain; an elderly fruit seller with a basket of fruits in a Gokul lane; the basket glowing with jewels.",
+      "verify": [
+        "Bhagavatam 10.11.10 fruit vendor Krishna jewels",
+        "फल बेचने वाली कृष्ण रत्न भागवत"
+      ]
+    },
+    {
+      "n": 11,
+      "id": "kahani-11-hanuman-tulsi",
+      "title": "Hanuman ji ki Bhookh aur Tulsi",
+      "bhakt": "Hanuman ji",
+      "deity": "hanuman",
+      "label": "lokkatha",
+      "hook": "Hanuman ji ki bhookh ko Sita Mata ne tulsi ke patte se shant kiya!",
+      "hook_hi": "हनुमान जी की भूख को सीता माता ने तुलसी के पत्ते से शांत किया!",
+      "story": "In Ayodhya, Mata Sita lovingly served Hanuman ji a meal, but however much was served his hunger did not end. Then a tulsi leaf offered with Ram naam was placed before him, and Hanuman ji was fully satisfied (lokkatha).",
+      "source": "Lokkatha: Hanuman ji aur tulsi patra",
+      "source_hi": "यह लोककथा हनुमान जी के भोग की परंपरा में सुनाई जाती है।",
+      "sabak": "Sabak: shraddha se diya tulsi ka patta bhi Bhagwan ke liye poora bhojan hai.",
+      "sabak_hi": "सीख: श्रद्धा से दिया तुलसी का पत्ता भी भगवान के लिए पूरा भोजन है।",
+      "question_hi": "क्या आपके घर में भोग में तुलसी डाली जाती है?",
+      "names": [
+        "हनुमान",
+        "सीता",
+        "राम"
+      ],
+      "look": "Hanuman ji in his traditional vanara form, orange-vermilion, mukut, gada beside him, clean-shaven vanara face, no beard, seated on the floor with a banana-leaf meal; Mata Sita in traditional dress serving; Ayodhya palace kitchen.",
+      "verify": [
+        "Hanuman hunger Sita tulsi leaf story",
+        "हनुमान जी की भूख तुलसी पत्ता सीता माता"
+      ]
+    },
+    {
+      "n": 12,
+      "id": "kahani-12-annapurna-bhiksha",
+      "title": "Mahadev aur Maa Annapurna",
+      "bhakt": "Mahadev",
+      "deity": "shiv",
+      "label": "parampara",
+      "hook": "Jab Mahadev ko khud Maa Annapurna se bhiksha mangni padi!",
+      "hook_hi": "जब महादेव को ख़ुद माँ अन्नपूर्णा से भिक्षा माँगनी पड़ी!",
+      "story": "Once Mahadev said that food too is only maya. Mata Parvati vanished, and hunger spread everywhere. Then she appeared in Kashi as Maa Annapurna, feeding everyone, and Mahadev himself came with a bowl to ask her for bhiksha (Kashi parampara).",
+      "source": "Parampara: Kashi ki Maa Annapurna katha",
+      "source_hi": "यह कथा काशी की माँ अन्नपूर्णा की परंपरा में सुनाई जाती है।",
+      "sabak": "Sabak: ann ka kabhi apmaan na karein, ann bhi Devi ka roop hai.",
+      "sabak_hi": "सीख: अन्न का कभी अपमान न करें, अन्न भी देवी का रूप है।",
+      "question_hi": "क्या आपके घर में खाने से पहले भगवान को भोग लगाया जाता है?",
+      "names": [
+        "महादेव",
+        "अन्नपूर्णा",
+        "पार्वती"
+      ],
+      "look": "Mahadev as an ascetic with jata, crescent moon and trishul, holding a simple bowl; Maa Annapurna radiant with a golden ladle and vessel; Kashi ghats.",
+      "verify": [
+        "Annapurna Shiva begging bowl Kashi story maya",
+        "अन्नपूर्णा माता शिव भिक्षा कथा काशी"
+      ]
+    },
+    {
+      "n": 13,
+      "id": "kahani-13-bandhu-mohanty",
+      "title": "Bandhu Mohanty ki Thali",
+      "bhakt": "Bandhu Mohanty",
+      "deity": "krishna",
+      "label": "parampara",
+      "hook": "Bhookhe bhakt ke liye Jagannath ji khud sone ki thali mein bhog le aaye!",
+      "hook_hi": "भूखे भक्त के लिए जगन्नाथ जी ख़ुद सोने की थाली में भोग ले आए!",
+      "story": "Bandhu Mohanty, a poor devotee, reached Puri with his hungry family and stayed outside at night, trusting Jagannath ji. At night a kind stranger brought them food on a golden thali from the temple. In the morning the missing thali caused a stir until the king learnt in a dream that Bhagwan had fed His bhakt (Odisha parampara).",
+      "source": "Odisha ki Jagannath bhakt parampara",
+      "source_hi": "यह कथा ओडिशा की जगन्नाथ भक्त परंपरा में सुनाई जाती है।",
+      "sabak": "Sabak: jo Bhagwan ke bharose rehta hai, uski chinta Bhagwan khud karte hain.",
+      "sabak_hi": "सीख: जो भगवान के भरोसे रहता है, उसकी चिंता भगवान ख़ुद करते हैं।",
+      "question_hi": "क्या आपने कभी जगन्नाथ पुरी का महाप्रसाद पाया है?",
+      "names": [
+        "जगन्नाथ",
+        "बंधु"
+      ],
+      "look": "A poor Odia man with his wife and children under a tree near the Puri temple at night; Bhagwan as a kind dark-complexioned young man carrying a golden thali; never the temple murti walking.",
+      "verify": [
+        "Bandhu Mohanty Jagannath golden plate story",
+        "बंधु महांति जगन्नाथ कथा"
+      ]
+    },
+    {
+      "n": 14,
+      "id": "kahani-14-khatu-gaay-doodh",
+      "title": "Gaay ka Doodh aur Shyam Baba",
+      "bhakt": "Gaay",
+      "deity": "khatu",
+      "label": "parampara",
+      "hook": "Gaay ne apne aap doodh bahaya aur prakat hua Shyam Baba ka sheesh!",
+      "hook_hi": "गाय ने अपने आप दूध बहाया और प्रकट हुआ श्याम बाबा का शीश!",
+      "story": "Khatu tradition says Barbarik's sheesh, given in daan, rested in the earth at Khatu. A cow began to pour milk on its own at one spot; when the villagers dug there, the sheesh appeared, and a temple was built for it at the ruler's dream-command (Khatu parampara, Shyam Kund).",
+      "source": "Khatu Shyam ji mandir parampara (Shyam Kund)",
+      "source_hi": "यह कथा खाटू धाम की परंपरा में श्याम कुंड से जुड़ी मानी जाती है।",
+      "sabak": "Sabak: sachcha daan kabhi mitta nahi, samay aane par pooja jaata hai.",
+      "sabak_hi": "सीख: सच्चा दान कभी मिटता नहीं, समय आने पर पूजा जाता है।",
+      "question_hi": "क्या आप कभी खाटू धाम या श्याम कुंड गए हैं?",
+      "names": [
+        "खाटू",
+        "बर्बरीक"
+      ],
+      "look": "Never draw Shyam Baba's face with AI: show a Rajasthani village, a cow pouring milk on a mound, villagers digging, divine light and flowers at the spot; the darshan scene uses the real stills rule of section 2 (pandal sajavat, never called Khatu mandir).",
+      "verify": [
+        "Khatu Shyam sheesh found cow milk Shyam Kund",
+        "खाटू श्याम शीश गाय दूध श्याम कुंड"
+      ]
+    },
+    {
+      "n": 15,
+      "id": "kahani-15-namdev-kutta-ghee",
+      "title": "Namdev aur Roti",
+      "bhakt": "Namdev",
+      "deity": "vitthal",
+      "label": "parampara",
+      "hook": "Roti lekar bhaage kutte ke peeche Namdev ghee lekar daude!",
+      "hook_hi": "रोटी लेकर भागे कुत्ते के पीछे नामदेव घी लेकर दौड़े!",
+      "story": "Sant Namdev was about to eat when a dog ran off with his rotis. Namdev ran after it with the bowl of ghee, calling: Prabhu, don't eat them dry, take the ghee too. He saw his Vitthal in that dog, and the tradition says the Lord gave him darshan.",
+      "source": "Varkari sant parampara (Sant Namdev)",
+      "source_hi": "यह कथा वारकरी संत परंपरा में संत नामदेव के नाम से सुनाई जाती है।",
+      "sabak": "Sabak: jo har jeev mein Bhagwan dekhe, wahi sachcha bhakt hai.",
+      "sabak_hi": "सीख: जो हर जीव में भगवान देखे, वही सच्चा भक्त है।",
+      "question_hi": "क्या आप भी रोज़ किसी जीव को रोटी खिलाते हैं?",
+      "names": [
+        "नामदेव",
+        "विट्ठल"
+      ],
+      "look": "Sant Namdev in a simple white dhoti with tilak, a street dog with rotis, a small ghee bowl; Vitthal appears dark-complexioned with a conical crown, standing on a brick.",
+      "verify": [
+        "Namdev dog roti ghee story",
+        "नामदेव कुत्ता रोटी घी कथा"
+      ]
+    },
+    {
+      "n": 16,
+      "id": "kahani-16-rantidev-bhojan",
+      "title": "Raja Rantidev ka Bhojan",
+      "bhakt": "Rantidev",
+      "deity": "vishnu",
+      "label": "scripture",
+      "hook": "Bhookhe Raja Rantidev ne apna aakhri bhojan bhi atithi ko de diya!",
+      "hook_hi": "भूखे राजा रंतिदेव ने अपना आख़िरी भोजन भी अतिथि को दे दिया!",
+      "story": "King Rantidev gave away everything he had and went without food for a long time. When at last food and water came, guest after guest arrived hungry and thirsty, and he gave each his share until nothing was left. Then the Lord revealed Himself, pleased with his compassion.",
+      "source": "Shrimad Bhagavat Mahapuran, Skandh 9, Adhyay 21",
+      "source_hi": "यह कथा श्रीमद्भागवत महापुराण के नवम स्कंध में है।",
+      "sabak": "Sabak: apne hisse ka ann bhookhe ko dena hi sabse bada bhog hai.",
+      "sabak_hi": "सीख: अपने हिस्से का अन्न भूखे को देना ही सबसे बड़ा भोग है।",
+      "question_hi": "आपके घर में अतिथि को भोजन कराने की कौन सी परंपरा है?",
+      "names": [
+        "रंतिदेव",
+        "विष्णु"
+      ],
+      "look": "Raja Rantidev thin after fasting, in humble royal dress, offering his plate to guests (an old Brahmin, a traveller with dogs); divine light as Bhagwan Vishnu appears, four-armed with shankh and chakra.",
+      "verify": [
+        "Bhagavatam 9.21 Rantideva gives food water guests",
+        "रंतिदेव की कथा भागवत नवम स्कंध"
+      ]
+    },
+    {
+      "n": 17,
+      "id": "kahani-17-kabir-keshav-banjara",
+      "title": "Kabir aur Keshav Banjara",
+      "bhakt": "Kabir",
+      "deity": "vishnu",
+      "label": "bhaktamal",
+      "hook": "Kabir ke ghar sadhuon ke liye Bhagwan banjara bankar anaaj le aaye!",
+      "hook_hi": "कबीर के घर साधुओं के लिए भगवान बंजारा बनकर अनाज ले आए!",
+      "story": "Many sadhus arrived at Sant Kabir's door, and there was nothing in his house to feed them. While Kabir was away worrying, a banjara named Keshav came with bullocks loaded with grain and fed every sadhu; the tradition says it was Bhagwan Himself.",
+      "source": "Bhaktamal ki Priyadas tika aur Kabir parampara",
+      "source_hi": "यह कथा भक्तमाल की टीका और कबीर परंपरा में सुनाई जाती है।",
+      "sabak": "Sabak: atithi ki seva mein jo sachcha mann lagata hai, Bhagwan uski laaj rakhte hain.",
+      "sabak_hi": "सीख: अतिथि की सेवा में जो सच्चा मन लगाता है, भगवान उसकी लाज रखते हैं।",
+      "question_hi": "आपके घर में अतिथि सत्कार की कौन सी परंपरा है?",
+      "names": [
+        "कबीर",
+        "केशव"
+      ],
+      "look": "Sant Kabir as a weaver saint in simple white at his loom; sadhus at his door; a kind banjara with a colourful turban and grain-laden bullocks (Bhagwan in disguise, dark-complexioned).",
+      "verify": [
+        "Kabir Keshav Banjara sadhus grain story",
+        "कबीर केशव बंजारा कथा"
+      ]
+    },
+    {
+      "n": 18,
+      "id": "kahani-18-govardhan-annakut",
+      "title": "Govardhan ka Annakut",
+      "bhakt": "Brajwasi",
+      "deity": "krishna",
+      "label": "scripture",
+      "hook": "Govardhan ke roop mein khud Krishna ne Brajwasiyon ka annakut khaya!",
+      "hook_hi": "गोवर्धन के रूप में ख़ुद कृष्ण ने ब्रजवासियों का अन्नकूट खाया!",
+      "story": "Krishna asked the people of Braj to worship Govardhan, the hill that fed their cows, instead of Indra. They brought heaps of dishes; Krishna took a vast form, saying He was the mountain, and lovingly ate the offerings while the Brajwasis bowed with joy.",
+      "source": "Shrimad Bhagavat Mahapuran, Skandh 10, Adhyay 24",
+      "source_hi": "यह प्रसंग श्रीमद्भागवत महापुराण के दशम स्कंध में है।",
+      "sabak": "Sabak: jo prakriti humein ann deti hai, uska aadar hi sachchi pooja hai.",
+      "sabak_hi": "सीख: जो प्रकृति हमें अन्न देती है, उसका आदर ही सच्ची पूजा है।",
+      "question_hi": "आपके घर में अन्नकूट पर कौन से पकवान बनते हैं?",
+      "names": [
+        "गोवर्धन",
+        "कृष्ण"
+      ],
+      "look": "Brajwasis with heaps of dishes around Govardhan hill; a vast gentle divine form of dark-complexioned Krishna on the hill; cows; Braj village.",
+      "verify": [
+        "Bhagavatam 10.24 Krishna assumed form I am the mountain ate offerings",
+        "गोवर्धन पूजा अन्नकूट भागवत"
+      ]
+    },
+    {
+      "n": 19,
+      "id": "kahani-19-janabai-chakki",
+      "title": "Janabai ki Chakki",
+      "bhakt": "Janabai",
+      "deity": "vitthal",
+      "label": "parampara",
+      "hook": "Janabai ke saath khud Vitthal ne chakki chalayi!",
+      "hook_hi": "जनाबाई के साथ ख़ुद विट्ठल ने चक्की चलाई!",
+      "story": "Janabai served in Sant Namdev's house and worked late into the night. Tired, she kept grinding grain while singing Vitthal's name, and the Lord came and turned the chakki with her; her own abhangs speak of His help.",
+      "source": "Sant Janabai ke abhang, Varkari parampara",
+      "source_hi": "यह कथा संत जनाबाई के अभंगों और वारकरी परंपरा में आती है।",
+      "sabak": "Sabak: naam japte hue kiya har kaam Bhagwan ki seva ban jaata hai.",
+      "sabak_hi": "सीख: नाम जपते हुए किया हर काम भगवान की सेवा बन जाता है।",
+      "question_hi": "घर का काम करते हुए आप कौन सा भजन गुनगुनाते हैं?",
+      "names": [
+        "जनाबाई",
+        "विट्ठल"
+      ],
+      "look": "Janabai, a simple Maharashtrian woman in a nauvari saree, at a stone hand-mill by lamp light; Vitthal dark-complexioned helping turn the mill.",
+      "verify": [
+        "Janabai Vitthal grinding stone abhang",
+        "जनाबाई विट्ठल चक्की"
+      ]
+    },
+    {
+      "n": 20,
+      "id": "kahani-20-sakhubai",
+      "title": "Sakhubai aur Vitthal",
+      "bhakt": "Sakhubai",
+      "deity": "vitthal",
+      "label": "parampara",
+      "hook": "Sakhubai ki jagah khud Vitthal ne ghar ka saara kaam kiya!",
+      "hook_hi": "सखूबाई की जगह ख़ुद विट्ठल ने घर का सारा काम किया!",
+      "story": "Sakhubai longed to join the wari to Pandharpur, but her in-laws would not let her go. The tradition says Vitthal took her form and did all the housework so that she could reach Pandharpur, and no one at home noticed.",
+      "source": "Bhaktavijay (Mahipati), Varkari parampara",
+      "source_hi": "यह कथा महीपति के भक्तविजय और वारकरी परंपरा में आती है।",
+      "sabak": "Sabak: jiska mann Bhagwan mein laga hai, uska bojh Bhagwan khud uthate hain.",
+      "sabak_hi": "सीख: जिसका मन भगवान में लगा है, उसका बोझ भगवान ख़ुद उठाते हैं।",
+      "question_hi": "क्या आपने कभी पंढरपुर की वारी के बारे में सुना है?",
+      "names": [
+        "सखूबाई",
+        "विट्ठल"
+      ],
+      "look": "Sakhubai, a young Maharashtrian woman; a village home kitchen with a chulha; a divine glow as Vitthal works in the kitchen; the wari crowd with flags; no harsh scenes.",
+      "verify": [
+        "Sakhubai Vitthal took her form Bhaktavijaya",
+        "सखूबाई विट्ठल कथा"
+      ]
+    },
+    {
+      "n": 21,
+      "id": "kahani-21-raidas-kathauti",
+      "title": "Raidas ki Kathauti",
+      "bhakt": "Raidas",
+      "deity": "devi",
+      "label": "lokkatha",
+      "hook": "Sant Raidas ki kathauti mein khud Maa Ganga prakat ho gayin!",
+      "hook_hi": "संत रैदास की कठौती में ख़ुद माँ गंगा प्रकट हो गईं!",
+      "story": "Sant Raidas, busy in his honest work, could not go to the Ganga snan. When asked, he said: mann changa to kathauti mein Ganga. The lokkatha says Maa Ganga appeared in the water of his work basin.",
+      "source": "Lokkatha: Sant Raidas, mann changa to kathauti mein Ganga",
+      "source_hi": "यह लोककथा संत रैदास की कहावत, मन चंगा तो कठौती में गंगा, से जुड़ी है।",
+      "sabak": "Sabak: mann changa to kathauti mein Ganga, pavitra mann hi sabse bada teerth hai.",
+      "sabak_hi": "सीख: मन चंगा तो कठौती में गंगा, पवित्र मन ही सबसे बड़ा तीर्थ है।",
+      "question_hi": "क्या आपने यह कहावत पहले सुनी थी?",
+      "names": [
+        "रैदास",
+        "गंगा"
+      ],
+      "look": "Sant Raidas, a humble saint with tilak at his work with a stone water basin (kathauti); Maa Ganga radiant rising from the water; Varanasi ghats in the background.",
+      "verify": [
+        "Raidas man changa to kathauti mein Ganga story",
+        "मन चंगा तो कठौती में गंगा कथा"
+      ]
+    },
+    {
+      "n": 22,
+      "id": "kahani-22-eknath-gadha",
+      "title": "Eknath aur Pyasa Gadha",
+      "bhakt": "Eknath",
+      "deity": "shiv",
+      "label": "parampara",
+      "hook": "Sant Eknath ne Rameshwaram ka Ganga jal pyaase gadhe ko pila diya!",
+      "hook_hi": "संत एकनाथ ने रामेश्वरम का गंगाजल प्यासे गधे को पिला दिया!",
+      "story": "Sant Eknath was carrying Ganga jal to offer at Rameshwaram. On a hot, dry road he saw a donkey dying of thirst and poured the holy water into its mouth. The tradition says Bhagwan appeared and told him the jal had reached Him.",
+      "source": "Varkari sant parampara (Sant Eknath)",
+      "source_hi": "यह कथा वारकरी संत परंपरा में संत एकनाथ के नाम से सुनाई जाती है।",
+      "sabak": "Sabak: har pyaase jeev ki seva hi Bhagwan ki sachchi pooja hai.",
+      "sabak_hi": "सीख: हर प्यासे जीव की सेवा ही भगवान की सच्ची पूजा है।",
+      "question_hi": "जीवों की सेवा का कौन सा पल आपको हमेशा याद रहता है?",
+      "names": [
+        "एकनाथ",
+        "गंगा"
+      ],
+      "look": "Sant Eknath with a kanwar of Ganga jal pots on a sunny dry road; a thirsty donkey lying in the sun; divine light as Mahadev appears serene with jata and crescent moon.",
+      "verify": [
+        "Eknath donkey Ganga water Rameshwaram story",
+        "एकनाथ गधा गंगाजल कथा"
+      ]
+    },
+    {
+      "n": 23,
+      "id": "kahani-23-pundalik-eent",
+      "title": "Pundalik ki Eent",
+      "bhakt": "Pundalik",
+      "deity": "vitthal",
+      "label": "parampara",
+      "hook": "Mata-pita ki seva karte Pundalik ke liye Vitthal aaj bhi eent par khade hain!",
+      "hook_hi": "माता-पिता की सेवा करते पुंडलीक के लिए विट्ठल आज भी ईंट पर खड़े हैं!",
+      "story": "Pundalik was serving his old parents when Vitthal came to his door. Not wanting to stop the seva, Pundalik pushed a brick outside and asked the Lord to stand on it and wait. Pleased, Vitthal stood there, and the tradition says He still stands on that brick at Pandharpur.",
+      "source": "Pandharpur ki Varkari parampara",
+      "source_hi": "यह कथा पंढरपुर की वारकरी परंपरा में सुनाई जाती है।",
+      "sabak": "Sabak: mata-pita ki seva hi sabse badi bhakti hai.",
+      "sabak_hi": "सीख: माता-पिता की सेवा ही सबसे बड़ी भक्ति है।",
+      "question_hi": "आप अपने माता-पिता के लिए रोज़ क्या करते हैं?",
+      "names": [
+        "पुंडलीक",
+        "विट्ठल"
+      ],
+      "look": "Pundalik, a young man pressing his old parents' feet in a humble home; at the door Vitthal dark-complexioned standing on a brick with hands on hips, smiling.",
+      "verify": [
+        "Pundalik brick Vitthal Pandharpur story",
+        "पुंडलीक ईंट विट्ठल कथा"
+      ]
+    },
+    {
+      "n": 24,
+      "id": "kahani-24-meera-vish",
+      "title": "Meera ka Pyala",
+      "bhakt": "Meera",
+      "deity": "krishna",
+      "label": "bhaktamal",
+      "hook": "Meera ko bheja gaya vish ka pyala amrit ban gaya!",
+      "hook_hi": "मीरा को भेजा गया विष का प्याला अमृत बन गया!",
+      "story": "Meerabai sang and danced for her Giridhar Gopal, and the royal family disapproved. A cup of poison was sent to her as charanamrit; she offered it to Krishna and drank it with a smile, and it did her no harm; her own padas sing of it.",
+      "source": "Meerabai ke pad aur Bhaktamal (Nabhadas ji)",
+      "source_hi": "यह प्रसंग मीराबाई के अपने पदों और भक्तमाल में आता है।",
+      "sabak": "Sabak: jise Bhagwan par poora bharosa hai, uska koi bura nahi kar sakta.",
+      "sabak_hi": "सीख: जिसे भगवान पर पूरा भरोसा है, उसका कोई बुरा नहीं कर सकता।",
+      "question_hi": "मीराबाई का कौन सा भजन आपको सबसे प्रिय है?",
+      "names": [
+        "मीरा",
+        "कृष्ण"
+      ],
+      "look": "Meerabai in simple white with an ektara before a murti of Giridhar Gopal (dark-complexioned Krishna), serene, holding a small cup; a palace courtyard; nobody shown as a villain.",
+      "verify": [
+        "Meera poison cup became nectar pad vish ka pyala",
+        "मीरा विष का प्याला राणा जी भेज्या"
+      ]
+    },
+    {
+      "n": 25,
+      "id": "kahani-25-narsi-mayra",
+      "title": "Narsi ka Mayra",
+      "bhakt": "Narsi Mehta",
+      "deity": "krishna",
+      "label": "parampara",
+      "hook": "Garib Narsi ki laaj rakhne Krishna seth bankar mayra bharne aaye!",
+      "hook_hi": "ग़रीब नरसी की लाज रखने कृष्ण सेठ बनकर मायरा भरने आए!",
+      "story": "Narsi Mehta, a poor Vaishnav bhakt, had to bring the mayra (gifts) for his daughter's family, and the in-laws expected a grand one. He had nothing but bhajan; a rich seth named Shamlo Shah arrived with carts of gifts and filled the mayra; the tradition says it was Shri Krishna.",
+      "source": "Narsi Mehta ke pad, Nani Bai ro Mayro parampara",
+      "source_hi": "यह कथा नरसी मेहता के पदों और नानी बाई रो मायरो की परंपरा में आती है।",
+      "sabak": "Sabak: Bhagwan apne bhakt ki laaj kabhi jaane nahi dete.",
+      "sabak_hi": "सीख: भगवान अपने भक्त की लाज कभी जाने नहीं देते।",
+      "question_hi": "क्या आपने नानी बाई रो मायरो की कथा सुनी है?",
+      "names": [
+        "नरसी",
+        "कृष्ण"
+      ],
+      "look": "Narsi Mehta, a poor Vaishnav with kartal and tilak; a radiant seth (Krishna in disguise, dark-complexioned) with carts of gifts; a Rajasthani-Gujarati courtyard.",
+      "verify": [
+        "Nani Bai ro Mayro Narsi Mehta Krishna Shamlo Shah",
+        "नानी बाई रो मायरो नरसी मेहता"
+      ]
+    },
+    {
+      "n": 26,
+      "id": "kahani-26-shakambhari-ann",
+      "title": "Maa Shakambhari ka Ann",
+      "bhakt": "Sansar",
+      "deity": "devi",
+      "label": "scripture",
+      "hook": "Akaal mein Maa Shakambhari ne shaak se sansar ka pet bhara!",
+      "hook_hi": "अकाल में माँ शाकंभरी ने शाक से संसार का पेट भरा!",
+      "story": "When a long drought left the world hungry, the Devi appeared as Shakambhari and nourished all beings with greens and vegetables that grew from her own body until the rains returned (Durga Saptashati 11).",
+      "source": "Shri Durga Saptashati, Adhyay 11",
+      "source_hi": "यह प्रसंग दुर्गा सप्तशती के ग्यारहवें अध्याय में आता है।",
+      "sabak": "Sabak: Maa apne bachchon ko kabhi bhookha nahi rehne deti.",
+      "sabak_hi": "सीख: माँ अपने बच्चों को कभी भूखा नहीं रहने देती।",
+      "question_hi": "क्या आप कभी शाकंभरी माता के मंदिर गए हैं?",
+      "names": [
+        "शाकंभरी",
+        "दुर्गा"
+      ],
+      "look": "Maa Shakambhari radiant, surrounded by fruits, vegetables and green leaves, feeding hungry people after a drought; dignified, traditional.",
+      "verify": [
+        "Durga Saptashati 11 Shakambhari verse",
+        "शाकंभरी दुर्गा सप्तशती ग्यारहवां अध्याय"
+      ]
+    }
+  ]
+}

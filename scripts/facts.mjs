@@ -22,7 +22,9 @@
 //
 //   node scripts/facts.mjs bank                                   check automation/facts-topics.json (exit 1 on problems)
 //   node scripts/facts.mjs pick --date D                          the topic + variant + art the date's Short should use
-//   node scripts/facts.mjs due [--spec F] [--today D] [--now ISO] what the `facts` job makes now (GITHUB_OUTPUT keys)
+//   node scripts/facts.mjs due [--spec F] [--today D] [--now ISO] what the `facts` job makes now (GITHUB_OUTPUT keys):
+//                                                                 the facts / Ramayan Short (17:00) or the "Bhakt aur
+//                                                                 Bhagwan Ki Kahani" Short (13:00, scripts/kahani-series.mjs)
 //   node scripts/facts.mjs check <spec.json>                      the facts rules only (validate.mjs runs them too)
 //   node scripts/facts.mjs qa --spec F --asr asr.json [--shloka]  the Whisper deity-name gate (exit 1 = do not publish)
 //   node scripts/facts.mjs plan [--days 14] [--from D]            the facts dates of the next days (dry run)
@@ -32,6 +34,7 @@ import { pathToFileURL } from 'node:url';
 import { addDays, istToday, loadInputs, planDay, weekday } from './day-plan.mjs';
 import { align, cer, nameOccurrences, norm, RULES } from '../music/bhajan-batch.mjs';
 import { seriesState } from './ramayan-series.mjs';
+import { fileFor as kahaniFile, kahaniBrief, KAHANI_AT, KAHANI_SLOT, PLAYLIST as KAHANI_PLAYLIST, seriesState as kahaniState, slugFor as kahaniSlug } from './kahani-series.mjs';
 
 export const TOPICS_FILE = 'automation/facts-topics.json';
 export const SPEC_DIR = 'story/facts';
@@ -163,6 +166,7 @@ export function factsHistory(root = '.') {
     if (!/^\d{4}-\d{2}-\d{2}-.+\.json$/.test(f)) continue;
     try {
       const s = JSON.parse(read(path.join(dir, f)));
+      if (s.series === 'kahani') continue; // Bhakt aur Bhagwan Ki Kahani: its own slot and series, not a facts Short
       const i = out.findIndex((x) => x.slug === s.slug);
       const row = { date: s.release, slug: s.slug, topic: s.topic, variant: s.variant, art: s.art };
       if (i >= 0) out[i] = { ...out[i], ...row }; else out.push(row);
@@ -255,43 +259,84 @@ const istHM = (ms) => new Date(ms + IST).toISOString().slice(11, 16);
 export const KAGGLE_WINDOWS = [['09:00', '11:30'], ['18:30', '21:00']];
 export const inKaggleWindow = (hm) => KAGGLE_WINDOWS.some(([a, b]) => hm >= a && hm < b);
 
+/** The slots the facts job makes, in the order it makes them (one Short per run; the evening runs repeat every 30 min,
+ *  so the second Short of a day is made by the next run): `at` = public time, `cutoff` = the latest IST time a Short of
+ *  TODAY is still started (a missed evening-before run; it takes 1-3 h). Bhakt aur Bhagwan Ki Kahani: owner, 4 Dec 2026. */
+export const JOB_SLOTS = { facts: { at: PUBLISH_AT, cutoff: '14:00' }, [KAHANI_SLOT]: { at: KAHANI_AT, cutoff: '10:00' } };
+export const KAHANI_SKIPS = 2; // pronunciation-gate skips of a day's kahani Short before the job leaves that day alone
+
 /**
- * What the `facts` job makes now: today's Short when it is planned, not made yet and still ahead of its 17:00 time
+ * What the `facts` job makes now: today's Short when it is planned, not made yet and still ahead of its slot's cutoff
  * (a missed evening-before run), else tomorrow's (the normal case: made the evening before, like the Kalyug episode).
- * { mode: produce | write | none, release, file?, slug?, publish_at, why?, topic?, variant?, art?, gpu }
+ * Slots: `facts` (the pauranik facts or the Ramayan series Short, 17:00) and `kahani` (13:00, scripts/kahani-series.mjs).
+ * { mode: produce | write | none, slot?, release, file?, slug?, publish_at, why?, topic?, variant?, art?, task?, brief?, gpu }
  */
 export function factsDue({ root = '.', today = istToday(), now = Date.now(), inputs = loadInputs(root), spec } = {}) {
   const info = (file) => {
     const s = JSON.parse(read(path.join(root, file)));
-    return { mode: 'produce', file, slug: s.slug, release: s.release, publish_at: s.publish_at || PUBLISH_AT, topic: s.topic, variant: s.variant, art: s.art, series: s.series || '' };
+    return { mode: 'produce', slot: s.slot || 'facts', file, slug: s.slug, release: s.release, publish_at: s.publish_at || PUBLISH_AT, topic: s.topic, variant: s.variant, art: s.art, series: s.series || '' };
   };
   const gpu = !inKaggleWindow(istHM(now));
   if (spec) return { ...info(spec), gpu };
-  // FACTS=off (loadInputs: inputs.facts) and RAMAYAN=off (inputs.ramayan.on) are applied by the plan itself: FACTS=off
-  // stops the pauranik facts Shorts, RAMAYAN=off the Ramayan series (owner, 24 Nov 2026); each keeps the other running.
+  // FACTS=off (loadInputs: inputs.facts), RAMAYAN=off (inputs.ramayan.on) and KAHANI=off (inputs.kahani.on) are applied by
+  // the plan itself: each stops its own Shorts and keeps the others running (owner, 24 Nov and 4 Dec 2026).
   const log = read(path.join(root, 'automation/log.md'));
-  const days = istHM(now) < '14:00' ? [today, addDays(today, 1)] : [addDays(today, 1)];
+  const pub = read(path.join(root, 'automation/published.md'));
+  const dir = path.join(root, SPEC_DIR);
+  const files = (fs.existsSync(dir) ? fs.readdirSync(dir) : []).filter((x) => x.endsWith('.json')).sort();
+  const hm = istHM(now);
   const why = [];
-  for (const day of days) {
-    const up = planDay(day, inputs).uploads.find((u) => u.slot === 'facts');
-    if (!up) { why.push(`${day}: no facts slot (cap)`); continue; }
-    if (new RegExp(`^${day} \\| facts \\|`, 'm').test(log)) { why.push(`${day}: already scheduled`); continue; }
-    const dir = path.join(root, SPEC_DIR);
-    const f = (fs.existsSync(dir) ? fs.readdirSync(dir) : []).filter((x) => x.startsWith(`${day}-`) && x.endsWith('.json')).sort()[0];
-    if (f) return { ...info(path.posix.join(SPEC_DIR, f)), gpu };
-    if (up.kind === 'ramayan') {
-      // Ramayan Ke Rochak Tathya (STORY.md section 11): the next item of automation/ramayan-series.md, in order
-      const st = seriesState(root);
-      if (!st.next) { why.push(`${day}: the Ramayan series is complete`); continue; }
-      return { mode: 'write', release: day, publish_at: PUBLISH_AT, topic: st.next.id, variant: 'ramayan', art: artFor(day, factsHistory(root)), series: 'ramayan',
-        item: st.next.n, total: st.total, brief: ramayanBrief(st.next, st.total), gpu };
+  for (const day of [today, addDays(today, 1)]) {
+    const plan = planDay(day, inputs).uploads;
+    for (const [slot, js] of Object.entries(JOB_SLOTS)) {
+      if (day === today && hm >= js.cutoff) continue;
+      const up = plan.find((u) => u.slot === slot);
+      if (!up) { why.push(`${day}: no ${slot} slot`); continue; }
+      if (new RegExp(`^${day} \\| ${slot} \\|`, 'm').test(log)) { why.push(`${day}: ${slot} already scheduled`); continue; }
+      const kah = slot === KAHANI_SLOT;
+      const f = files.find((x) => x.startsWith(`${day}-`) && x.startsWith(`${day}-kahani-`) === kah);
+      if (f) return { ...info(path.posix.join(SPEC_DIR, f)), gpu };
+      if (kah) {
+        // Bhakt aur Bhagwan Ki Kahani: the next item of automation/kahani-series.json, in order. A day whose Short failed
+        // the pronunciation gate KAHANI_SKIPS times is left alone (the item goes out the next day; the gate never loosens).
+        const skips = (pub.match(new RegExp(`^- ${day}-kahani-\\S+ \\| skipped: `, 'gm')) || []).length;
+        if (skips >= KAHANI_SKIPS) { why.push(`${day}: the kahani Short failed the pronunciation gate ${skips} times`); continue; }
+        const st = kahaniState(root);
+        if (!st.next) { why.push(`${day}: the kahani series is complete`); continue; }
+        return withTask({ mode: 'write', slot, release: day, publish_at: KAHANI_AT, topic: st.next.id, variant: 'kahani', art: 'illustrated', series: 'kahani',
+          item: st.next.n, total: st.total, file: kahaniFile(day, st.next), slug: kahaniSlug(day, st.next), brief: kahaniBrief(st.next, st.total, day), gpu });
+      }
+      if (up.kind === 'ramayan') {
+        // Ramayan Ke Rochak Tathya (STORY.md section 11): the next item of automation/ramayan-series.md, in order
+        const st = seriesState(root);
+        if (!st.next) { why.push(`${day}: the Ramayan series is complete`); continue; }
+        return withTask({ mode: 'write', slot, release: day, publish_at: PUBLISH_AT, topic: st.next.id, variant: 'ramayan', art: artFor(day, factsHistory(root)), series: 'ramayan',
+          item: st.next.n, total: st.total, brief: ramayanBrief(st.next, st.total), gpu });
+      }
+      const topics = loadTopics(root);
+      const p = pickTopic(day, { topics, history: factsHistory(root), log, festivals: inputs.festivalList || [] });
+      if (!p.topic) { why.push(`${day}: no topic left in the bank`); continue; }
+      return withTask({ mode: 'write', slot, release: day, publish_at: PUBLISH_AT, topic: p.topic.id, variant: p.variant, art: p.art, gpu });
     }
-    const topics = loadTopics(root);
-    const p = pickTopic(day, { topics, history: factsHistory(root), log, festivals: inputs.festivalList || [] });
-    if (!p.topic) { why.push(`${day}: no topic left in the bank`); continue; }
-    return { mode: 'write', release: day, publish_at: PUBLISH_AT, topic: p.topic.id, variant: p.variant, art: p.art, gpu };
   }
   return { mode: 'none', why: why.join('; ') || 'nothing due', gpu };
+}
+
+/** Adds the file, slug and the prompt's task line (daily.yml "Write the facts Short") to a write decision. */
+export function withTask(d) {
+  const file = d.file || `${SPEC_DIR}/${d.release}-${d.topic}.json`;
+  const slug = d.slug || `${d.release}-facts-${d.topic}`;
+  const task = d.series === 'kahani'
+    ? `Write the next "Bhakt aur Bhagwan Ki Kahani" series Short of Shyam Premi SN (made by the facts engine). Its release day (IST) is ${d.release}, public at ${d.publish_at}. ` +
+      `Item ${d.item}/${d.total} of automation/kahani-series.json (id "${d.topic}"): read the whole item (hook, story, source, sabak, question, names, look, verify), art "${d.art}". ` +
+      `Follow automation/STORY.md section 13 "Bhakt aur Bhagwan Ki Kahani" exactly (and section 2 for accuracy, "Spoken style" for every tts): verify the story and its source with WebSearch/WebFetch ` +
+      `(2 URLs, at least one not Wikipedia or a blog), say a folk story is a folk story, never invent numbers, names or events. Write ${file} with slug ${slug}, playlist "${KAHANI_PLAYLIST}", ` +
+      'make `node scripts/validate.mjs <that file>` pass, and change nothing else.'
+    : `Write the next "pauranik facts / rahasya" Short of Shyam Premi SN. Its release day (IST) is ${d.release}, public at ${d.publish_at}. Topic: "${d.topic}" in automation/facts-topics.json ` +
+      `(read its angle, citation, sources and notes), variant "${d.variant}", art "${d.art}". Follow automation/STORY.md section "Facts Shorts" exactly (and section 2 for accuracy, "Spoken style" ` +
+      `for every tts): verify every fact with WebSearch/WebFetch (2 URLs per fact, at least one not Wikipedia or a blog), label folk versions in the narration, never invent numbers or events. ` +
+      `Write ${file} with slug ${slug}, make \`node scripts/validate.mjs <that file>\` pass, and change nothing else.`;
+  return { ...d, file, slug, task };
 }
 
 /** One-line instructions for the facts job's prompt when the day's Short is a Ramayan series item. */
@@ -513,6 +558,27 @@ export const FACTS_NAMES = {
   दशरथ: { deity: 'ram', ok: '^द[शस]' },
   अंगद: { deity: 'ram', ok: '^अं?ग' },
   शबरी: { deity: 'ram', ok: '^[शस]ब' },
+  // Bhakt aur Bhagwan Ki Kahani (4 Dec 2026): the bhakts and forms its Shorts name, so the gate checks them too
+  करमाबाई: { deity: 'krishna', ok: '^क[रऱ]?्?म' },
+  विदुर: { deity: 'krishna', ok: '^[वब]ि?द' },
+  सुदामा: { deity: 'krishna', ok: '^सु?द' },
+  धन्ना: { deity: 'krishna', ok: '^ध' },
+  नामदेव: { deity: 'vitthal', ok: '^ना?म' },
+  विट्ठल: { deity: 'vitthal', ok: '^[वब]ि?[टठ]' },
+  कुबेर: { deity: 'ganesh', ok: '^कु?ब' },
+  अन्नपूर्णा: { deity: 'shiv', ok: '^अ?न्?न' },
+  बंधु: { deity: 'krishna', ok: '^बं?ध' },
+  रंतिदेव: { deity: 'vishnu', ok: '^र[ंन]्?त' },
+  कबीर: { deity: 'krishna', ok: '^क?ब' },
+  केशव: { deity: 'krishna', ok: '^के?[शस]' },
+  जनाबाई: { deity: 'vitthal', ok: '^ज[नण]' },
+  सखूबाई: { deity: 'vitthal', ok: '^स[खक]' },
+  रैदास: { deity: 'krishna', ok: '^र[ैए]?[दड]' },
+  एकनाथ: { deity: 'krishna', ok: '^ए?क' },
+  पुंडलीक: { deity: 'vitthal', ok: '^पु?[ंन]?्?[डड़]' },
+  मीरा: { deity: 'krishna', ok: '^मी?र' },
+  नरसी: { deity: 'krishna', ok: '^न[र]' },
+  शाकंभरी: { deity: 'devi', ok: '^[शस]ा?क' },
 };
 export const FACTS_RULES = { names: FACTS_NAMES };
 export const QA_CER_MAX = 0.25; // whole narration (edge-tts Madhur measured 4-5 % CER on 10 Nov 2026)
@@ -603,6 +669,10 @@ function main() {
     // a Ramayan series spec has its own rules (scripts/ramayan-rules.mjs imports this module, hence the late import)
     if (spec.series === 'ramayan') {
       import('./ramayan-rules.mjs').then(async ({ checkRamayanSpec }) => done(checkRamayanSpec(spec, (await import('./ramayan-series.mjs')).loadSeries('.'))));
+      return;
+    }
+    if (spec.series === 'kahani') { // Bhakt aur Bhagwan Ki Kahani (scripts/kahani-rules.mjs)
+      import('./kahani-rules.mjs').then(async ({ checkKahaniSpec }) => done(checkKahaniSpec(spec, (await import('./kahani-series.mjs')).loadSeries('.'))));
       return;
     }
     done(checkFactsSpec(spec));

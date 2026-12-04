@@ -24,6 +24,7 @@ const PLAYLISTS = ['Khatu Shyam ji ki Kathayein', 'Shiv ji ki Kathayein', 'Hanum
   '12 Jyotirlinga', 'Char Dham', 'Shakti Peeth', 'Ashtavinayak', 'Panch Kedar', 'Sapta Puri', 'Pancha Bhoota Sthalam',
   'Krishna Leela Dham', 'Hanuman ji ke Prasiddh Mandir', 'Navagraha Mandir', 'Prasiddh Mandir',
   'Ramayan Ke Rochak Tathya', // the Ramayan series (owner, 24 Nov 2026; STORY.md section 11)
+  'Bhakt aur Bhagwan Ki Kahani', // the bhakt katha series (owner, 4 Dec 2026; STORY.md section 13)
   // deity / festival playlists for search (1 Dec 2026): the daily Dadi darshan series and the Khatu Phalgun mela
   'Rani Sati Dadi ji ke Darshan', 'Dhandhan Dadi ji ke Darshan', 'Khatu Shyam Phalgun Mela'];
 
@@ -58,6 +59,9 @@ const NAMES = new RegExp('\\b(' + [
   'rameshwaram', 'siya',
   // the daily darshan series (scripts/daily-darshan.mjs; owner, 30 Nov 2026): the Dadi temples' searched names
   'dhandhan', 'dhandhanwali', 'tida', 'teda', 'gela', 'gila', 'narayani', 'jhunjhunu',
+  // Bhakt aur Bhagwan Ki Kahani (4 Dec 2026; automation/kahani-series.json): the bhakts its Shorts are named after
+  'karmabai', 'vidur', 'dhanna', 'namdev', 'annapurna', 'rantidev', 'kabir', 'keshav', 'janabai', 'sakhubai', 'raidas', 'ravidas',
+  'eknath', 'pundalik', 'meera', 'meerabai', 'mirabai', 'narsi', 'draupadi', 'vithoba', 'panduranga', 'thakur',
 ].join('|') + ')', 'i');
 const GENERIC = new Set(['ki', 'ka', 'ke', 'aur', 'mein', 'me', 'se', 'ko', 'hai', 'ji', 'jai', 'shree', 'shri', 'katha', 'kahani',
   'darshan', 'status', 'video', 'shorts', 'sampoorn', 'mandir', 'dham', 'temple', 'kyun', 'kya', 'kaise', 'baba', 'part', 'the']);
@@ -238,7 +242,13 @@ if (s.format === 'loop') {
 // in scripts/facts.mjs (unit-tested); the channel's hook, opening, cover and title formulas apply as for every Short.
 if (s.format === 'facts') {
   const { checkFactsSpec } = await import('./facts.mjs');
-  if (s.series === 'ramayan') {
+  if (s.series === 'kahani') {
+    // Bhakt aur Bhagwan Ki Kahani (STORY.md section 13; scripts/kahani-rules.mjs): the item's hook, source line and sabak
+    // word for word, the beats, the question on the end card, no comment bait, no invented numbers, the visual rules.
+    const { checkKahaniSpec } = await import('./kahani-rules.mjs');
+    const { loadSeries } = await import('./kahani-series.mjs');
+    for (const p of checkKahaniSpec(s, loadSeries('.'))) problems.push(p);
+  } else if (s.series === 'ramayan') {
     // Ramayan Ke Rochak Tathya (STORY.md section 11; scripts/ramayan-rules.mjs): the item's hook and fact word for word, its
     // source line on screen, no science-proof / NASA / era claims, no numbers the item does not have, the visual rules.
     const { checkRamayanSpec } = await import('./ramayan-rules.mjs');

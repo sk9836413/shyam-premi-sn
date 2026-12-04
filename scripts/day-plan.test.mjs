@@ -186,16 +186,17 @@ describe('the 8-Shorts cap (from 25 Nov 2026)', () => {
     assert.deepEqual(at(fri27), ['status 00:30', 'pov 08:00', 'morning on render, ~10:30', 'facts 17:00', 'evening 19:00']);
     assert.deepEqual(kinds(fri27), ['status:status', 'pov:-', 'morning:temple', 'facts:ramayan', 'evening:temple']);
     assert.ok(!fri27.uploads.some((u) => u.replaces), 'nobody replaced: there is room');
-    assert.deepEqual(at(planDay('2026-12-11', inputs)), ['morning 06:00', 'pov 08:00', 'facts 17:00', 'evening 19:00']);
-    assert.deepEqual(at(planDay('2026-12-15', inputs)), ['morning 06:00', 'pov 08:00', 'kalyug 14:30', 'facts 17:00', 'evening 19:00']);
+    // from 5 Dec 2026 the "Bhakt aur Bhagwan Ki Kahani" Short (13:00) is there every day too (owner, 4 Dec 2026)
+    assert.deepEqual(at(planDay('2026-12-11', inputs)), ['morning 06:00', 'pov 08:00', 'kahani 13:00', 'facts 17:00', 'evening 19:00']);
+    assert.deepEqual(at(planDay('2026-12-15', inputs)), ['morning 06:00', 'pov 08:00', 'kahani 13:00', 'kalyug 14:30', 'facts 17:00', 'evening 19:00']);
   });
   test('big festival (Makar Sankranti, Fri 15 Jan 2027): 00:30 + 07:30 status, POV 08:00, Ramayan 17:00, darshan 19:00; no morning Short', () => {
     const p = planDay('2027-01-15', realInputs());
-    assert.deepEqual(at(p), ['status 00:30', 'statusday 07:30', 'pov 08:00', 'facts 17:00', 'evening 19:00']);
+    assert.deepEqual(at(p), ['status 00:30', 'statusday 07:30', 'pov 08:00', 'kahani 13:00', 'facts 17:00', 'evening 19:00']);
     assert.ok(p.uploads.filter((u) => u.kind === 'status').every((u) => u.festival === 'makar-sankranti'));
     assert.ok(!slots(p).includes('morning'));
     // and the evening before (14 Jan, Lohri, a Kailash Thursday): Lohri status + Kailash + festival-morning darshan + Ramayan + darshan + Makar eve
-    assert.deepEqual(slots(planDay('2027-01-14', realInputs())), ['status', 'kailash', 'morning', 'facts', 'evening', 'eve']);
+    assert.deepEqual(slots(planDay('2027-01-14', realInputs())), ['status', 'kailash', 'morning', 'kahani', 'facts', 'evening', 'eve']);
   });
   test('a Chhath-like override day (a Kailash Thursday): only the override bhajan Shorts, the festival status and nothing off-theme', () => {
     const ov = { days: { '2026-12-10': { slots: { morning: { kind: 'bhajan', title: 'Geet A', day: 'kharna' }, evening: { kind: 'bhajan', title: 'Geet B', day: 'sandhya', at: '19:00' } } } } };

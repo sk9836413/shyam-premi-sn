@@ -1,0 +1,176 @@
+// "Bhakt aur Bhagwan Ki Kahani" (owner, 4 Dec 2026; STORY.md section 13): the series file, the spec rules, the day plan
+// and the facts job's choice of what to make (scripts/kahani-series.mjs, scripts/kahani-rules.mjs, scripts/facts.mjs).
+//   node --test scripts/kahani-series.test.mjs
+import { describe, test } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { checkSeries, doneNumbers, KAHANI_AT, KAHANI_FROM, kahaniCandidate, kahaniLogDates, loadSeries, nextItem, SERIES_FILE } from './kahani-series.mjs';
+import { BAIT_ASK, checkKahaniSpec, kahaniVisualProblems } from './kahani-rules.mjs';
+import { loadInputs, planDay } from './day-plan.mjs';
+import { factsDue, withTask } from './facts.mjs';
+
+const items = loadSeries('.');
+const sample = () => JSON.parse(fs.readFileSync('scripts/fixtures/kahani-sample.json', 'utf8'));
+const has = (e, re) => e.some((x) => re.test(x));
+const tmpRoot = () => {
+  const d = fs.mkdtempSync(path.join(os.tmpdir(), 'kahani-'));
+  fs.mkdirSync(path.join(d, 'automation'), { recursive: true });
+  fs.mkdirSync(path.join(d, 'story/facts'), { recursive: true });
+  fs.copyFileSync(SERIES_FILE, path.join(d, SERIES_FILE));
+  fs.writeFileSync(path.join(d, 'automation/log.md'), '');
+  fs.writeFileSync(path.join(d, 'automation/published.md'), '');
+  return d;
+};
+
+describe('the series file', () => {
+  test('automation/kahani-series.json passes its own rules', () => {
+    assert.deepEqual(checkSeries(items), []);
+    assert.ok(items.length >= 20, `${items.length} items`);
+  });
+  test('every hook names the bhakt or Bhagwan; every lokkatha says so when spoken', () => {
+    for (const it of items) {
+      if (it.label === 'lokkatha') assert.match(it.source_hi, /लोककथा|मान्यता/, it.id);
+      assert.ok(!BAIT_ASK.test(it.question_hi), it.id);
+    }
+  });
+  test('the checker catches bad items', () => {
+    const bad = structuredClone(items.slice(0, 2));
+    bad[0].question_hi = 'कमेंट में जय श्री कृष्ण लिखें?';
+    bad[1].id = 'kahani-07-wrong';
+    bad[1].label = 'lokkatha';
+    bad[1].source_hi = 'यह कथा रामचरितमानस में है।';
+    const e = checkSeries(bad);
+    assert.ok(has(e, /item 1: question_hi/));
+    assert.ok(has(e, /item 2: id/));
+    assert.ok(has(e, /item 2: a lokkatha/));
+  });
+  test('in order, never skips back: the next item is above the highest made (log lines and written spec files)', () => {
+    assert.equal(nextItem(items, new Set()).n, 1);
+    assert.equal(nextItem(items, new Set([1, 2, 4])).n, 5);
+    assert.equal(nextItem(items, new Set(items.map((x) => x.n))), null);
+    const d = tmpRoot();
+    fs.writeFileSync(path.join(d, 'automation/log.md'), '2026-12-05 | kahani | 2026-12-05-kahani-01-karmabai-khichdi | Jagannath ji | x\n2026-12-05 | facts | 2026-12-05-facts-ramayan-08-x | y | z\n');
+    fs.writeFileSync(path.join(d, 'story/facts/2026-12-06-kahani-02-shabari-ber.json'), '{}');
+    assert.deepEqual([...doneNumbers(d)].sort(), [1, 2]);
+    assert.deepEqual([...kahaniLogDates(fs.readFileSync(path.join(d, 'automation/log.md'), 'utf8'))], ['2026-12-05']);
+  });
+});
+
+describe('the spec rules (scripts/kahani-rules.mjs)', () => {
+  test('the sample spec of item 1 passes', () => assert.deepEqual(checkKahaniSpec(sample(), items), []));
+  test('hook, source line and sabak are spoken word for word', () => {
+    const s = sample();
+    s.scenes[0].tts = 'जगन्नाथ जी हर दिन करमाबाई की खिचड़ी खाने आते थे!';
+    s.scenes[8].tts = 'सीख: भगवान भाव के भूखे हैं।';
+    s.scenes[7].tts = 'यह सच्ची घटना पुरी की है।';
+    const e = checkKahaniSpec(s, items);
+    assert.ok(has(e, /hook scene: tts/));
+    assert.ok(has(e, /sabak scene: tts/));
+    assert.ok(has(e, /source scene: tts/));
+  });
+  test('the end card asks the item question, never comment bait', () => {
+    const s = sample();
+    s.scenes.at(-1).tts = 'जय जगन्नाथ! कमेंट में जय जगन्नाथ लिखें। लाइक, शेयर और सब्सक्राइब करें।';
+    s.facebook_caption += '\nComment mein Jai Jagannath likhein';
+    const e = checkKahaniSpec(s, items);
+    assert.ok(has(e, /end card: tts asks the item's question/));
+    assert.ok(has(e, /no comment bait/));
+  });
+  test('beats in order with the reveal on the first payoff', () => {
+    const s = sample();
+    [s.scenes[1], s.scenes[2]] = [s.scenes[2], s.scenes[1]];
+    delete s.scenes[5].reveal;
+    const e = checkKahaniSpec(s, items);
+    assert.ok(has(e, /beats in order/));
+    assert.ok(has(e, /"reveal": true/));
+  });
+  test('no numbers the item does not have, no proof / cure claims', () => {
+    const s = sample();
+    s.scenes[1].tts = 'करमाबाई अस्सी साल की थीं और हर सुबह भगवान के लिए खिचड़ी बनातीं।';
+    s.scenes[4].sub = 'Scientists confirm the khichdi heals every disease.';
+    const e = checkKahaniSpec(s, items);
+    assert.ok(has(e, /numbers not in the item.*अस्सी/));
+    assert.ok(has(e, /pseudo-science, "proven" or cure/));
+  });
+  test('the slug, slot, time, kicker, playlist and title follow the series', () => {
+    const s = sample();
+    Object.assign(s, { slug: '2026-12-05-facts-kahani-01-karmabai-khichdi', slot: 'facts', publish_at: '17:00', kicker: 'Bhakt Kahani 2', playlist: 'Shiv ji ki Kathayein', youtube_title: 'Bhakt Kahani 1: Karmabai | करमाबाई #Shorts' });
+    const e = checkKahaniSpec(s, items);
+    for (const re of [/slug/, /series "kahani".*slot "kahani"/, /publish_at/, /kicker/, /playlist/, /youtube_title/]) assert.ok(has(e, re), String(re));
+  });
+  test('pictures: Shyam Baba never drawn, Shri Krishna and Vitthal dark, Jagannath ji in his own form, no text', () => {
+    assert.ok(has(kahaniVisualProblems('a glowing divine face of Khatu Shyam Baba rising from the earth, golden mukut, garlands'), /never AI-drawn/));
+    assert.ok(has(kahaniVisualProblems('Vitthal standing on a brick with hands on his hips, smiling at Namdev with a cup of milk'), /Vitthal is dark/));
+    assert.deepEqual(kahaniVisualProblems('dark-complexioned Vitthal standing on a brick with hands on his hips, smiling at young Namdev who offers a cup of milk, no text'), []);
+    assert.ok(has(kahaniVisualProblems('a fair-skinned child Krishna eating khichdi from a leaf plate in a hut'), /dark blue-complexioned/));
+    assert.ok(has(kahaniVisualProblems('the face of the Jagannath murti in the sanctum with khichdi on it, warm light'), /Puri form/));
+    assert.ok(has(kahaniVisualProblems('Karmabai holding a sign with her name written on it in a village kitchen'), /never ask for text/));
+  });
+});
+
+describe('the day plan and the facts job', () => {
+  const on = (extra = {}) => {
+    const i = loadInputs('.');
+    i.kahani = { on: true, total: items.length, done: 0, left: items.length, next: items[0], logged: new Set(), ...extra };
+    return i;
+  };
+  test(`every day from ${KAHANI_FROM} at ${KAHANI_AT}, its own slot beside the facts / Ramayan Short`, () => {
+    const i = on();
+    for (const d of ['2026-12-05', '2026-12-09', '2026-12-12']) {
+      const p = planDay(d, i);
+      const k = p.uploads.find((u) => u.slot === 'kahani');
+      assert.ok(k && k.at === KAHANI_AT, d);
+      assert.ok(p.uploads.some((u) => u.slot === 'facts'), `${d}: the facts slot stays`);
+    }
+    assert.ok(!planDay('2026-12-04', i).uploads.some((u) => u.slot === 'kahani'), 'not before KAHANI_FROM');
+  });
+  test('KAHANI=off, a finished series, a movie or override day: no kahani Short; a logged one still counts', () => {
+    assert.equal(kahaniCandidate('2026-12-10', { kahani: { on: false, left: 5 } }), null);
+    assert.equal(kahaniCandidate('2026-12-10', { kahani: { on: true, left: 0 } }), null);
+    assert.equal(kahaniCandidate('2026-12-10', { kahani: { on: true, left: 5 } }, { movie: 'x' }), null);
+    assert.equal(kahaniCandidate('2026-12-10', { kahani: { on: true, left: 5 } }, { override: {} }), null);
+    assert.equal(kahaniCandidate('2026-12-10', { kahani: { on: false, left: 0, logged: new Set(['2026-12-10']) } }).logged, true);
+  });
+  test('facts.mjs due: tomorrow\'s kahani item with its file, slug and task line; nothing twice', () => {
+    const d = tmpRoot();
+    const inputs = on();
+    const now = Date.parse('2026-12-10T12:00:00Z'); // 17:30 IST: tomorrow's Shorts
+    const r = factsDue({ root: d, today: '2026-12-10', now, inputs });
+    assert.equal(r.mode, 'write');
+    assert.equal(r.slot, 'kahani');
+    assert.equal(r.release, '2026-12-11');
+    assert.equal(r.publish_at, KAHANI_AT);
+    assert.equal(r.file, 'story/facts/2026-12-11-kahani-01-karmabai-khichdi.json');
+    assert.equal(r.slug, '2026-12-11-kahani-01-karmabai-khichdi');
+    assert.match(r.task, /Bhakt aur Bhagwan Ki Kahani/);
+    assert.match(r.task, /section 13/);
+    assert.match(r.brief, /^KAHANI SERIES/);
+    // a written spec file is produced as it is
+    fs.writeFileSync(path.join(d, r.file), JSON.stringify({ ...sample(), release: '2026-12-11', slug: r.slug }));
+    const p = factsDue({ root: d, today: '2026-12-10', now, inputs });
+    assert.equal(p.mode, 'produce');
+    assert.equal(p.slot, 'kahani');
+    // logged: not again
+    fs.appendFileSync(path.join(d, 'automation/log.md'), `2026-12-11 | kahani | ${r.slug} | Jagannath ji | x\n`);
+    fs.rmSync(path.join(d, r.file));
+    const n = factsDue({ root: d, today: '2026-12-10', now, inputs });
+    assert.notEqual(n.slot, 'kahani');
+    assert.match(n.why || '', /kahani already scheduled/);
+  });
+  test('facts.mjs due: two pronunciation-gate skips leave the day alone (the gate never loosens)', () => {
+    const d = tmpRoot();
+    fs.writeFileSync(path.join(d, 'automation/published.md'), ['a', 'b'].map((x) => `- 2026-12-11-kahani-01-karmabai-khichdi | skipped: pronunciation gate (${x})\n`).join(''));
+    const r = factsDue({ root: d, today: '2026-12-10', now: Date.parse('2026-12-10T12:00:00Z'), inputs: on() });
+    assert.notEqual(r.slot, 'kahani');
+    assert.match(r.why || '', /failed the pronunciation gate 2 times/);
+  });
+  test('the facts / Ramayan task line keeps its old file and slug', () => {
+    const t = withTask({ mode: 'write', slot: 'facts', release: '2026-12-11', publish_at: '17:00', topic: 'ramayan-09-x', variant: 'ramayan', art: 'cinematic', series: 'ramayan' });
+    assert.equal(t.file, 'story/facts/2026-12-11-ramayan-09-x.json');
+    assert.equal(t.slug, '2026-12-11-facts-ramayan-09-x');
+    assert.match(t.task, /pauranik facts \/ rahasya/);
+    assert.match(t.task, /Write story\/facts\/2026-12-11-ramayan-09-x\.json with slug 2026-12-11-facts-ramayan-09-x, make `node scripts\/validate\.mjs <that file>` pass/);
+  });
+});

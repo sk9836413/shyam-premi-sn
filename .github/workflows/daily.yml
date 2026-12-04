@@ -2446,6 +2446,11 @@ jobs:
   # (scripts/facts.mjs qa); on a failure the plain voice chain is tried once (gita: the Hindi meaning instead of the
   # Sanskrit), then the Short is NOT published (owner rule: never loosen the gate). FB: a Page video (over 90 s) or a
   # Reel, at fb.mjs's facts time; IG queued for 17:00.
+  # BHAKT AUR BHAGWAN KI KAHANI (owner, 4 Dec 2026; scripts/kahani-series.mjs, STORY.md section 13): the same job also
+  # makes the 13:00 kahani Short (slot kahani, the next item of automation/kahani-series.json), one Short per run: the
+  # evening runs repeat every 30 min, so the facts / Ramayan Short and the kahani Short of tomorrow come from two runs.
+  # facts.mjs due gives the task line, file and slug; the spec's own `slot` drives the guard, the log line and Facebook.
+  # Repo variable KAHANI=off pauses the series.
   facts:
     needs: story
     if: always() && needs.story.outputs.facts == 'true'
@@ -2463,6 +2468,7 @@ jobs:
       MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
       FACTS: ${{ vars.FACTS }}
       RAMAYAN: ${{ vars.RAMAYAN }}  # Ramayan Ke Rochak Tathya series (STORY.md section 11); off = paused
+      KAHANI: ${{ vars.KAHANI }}  # Bhakt aur Bhagwan Ki Kahani series (STORY.md section 13); off = paused
       KALYUG: ${{ vars.KALYUG }}
       W: story/facts/work
     steps:
@@ -2494,16 +2500,11 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           claude_args: |
             --max-turns 100
-            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(node scripts/validate.mjs:*),Bash(node scripts/facts.mjs:*),Bash(ls:*)"
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(node scripts/validate.mjs:*),Bash(node scripts/facts.mjs:*),Bash(node scripts/kahani-series.mjs:*),Bash(ls:*)"
+          # the task line (facts.mjs withTask): the pauranik facts / Ramayan Short (story/facts/<release>-<topic>.json, slug
+          # <release>-facts-<topic>) or the kahani Short (story/facts/<release>-<item id>.json, slug <release>-<item id>)
           prompt: |
-            Write the next "pauranik facts / rahasya" Short of Shyam Premi SN. Its release day (IST) is ${{ steps.d.outputs.release }}, public at
-            ${{ steps.d.outputs.publish_at }}. Topic: "${{ steps.d.outputs.topic }}" in automation/facts-topics.json (read its angle, citation,
-            sources and notes), variant "${{ steps.d.outputs.variant }}", art "${{ steps.d.outputs.art }}".
-            Follow automation/STORY.md section "Facts Shorts" exactly (and section 2 for accuracy, "Spoken style" for every tts): verify every
-            fact with WebSearch/WebFetch (2 URLs per fact, at least one not Wikipedia or a blog), label folk versions in the narration,
-            never invent numbers or events. Write story/facts/${{ steps.d.outputs.release }}-${{ steps.d.outputs.topic }}.json with slug
-            ${{ steps.d.outputs.release }}-facts-${{ steps.d.outputs.topic }}, make `node scripts/validate.mjs <that file>` pass, and change
-            nothing else.
+            ${{ steps.d.outputs.task }}
             ${{ steps.d.outputs.brief }}
 
       - name: Spec
