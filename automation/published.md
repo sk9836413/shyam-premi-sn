@@ -433,3 +433,4 @@
 - 2026-12-05-dhandhan-tida-gela-dadi-darshan | youtube: https://youtube.com/shorts/wTGFIXsQNYY (public at 2026-12-05T05:00:00.000Z) | daily darshan Short (dhandhan), made 04 Dec 18:10 IST | social: fb: https://www.facebook.com/reel/4637766846503082 (scheduled 2026-12-05T09:00:00.000Z) | ig: pending 2026-12-05T05:00:00.000Z
 - 2026-12-05-vichar-tulsi-meethe-bachan-te-sukh-upjat-chahun-or | claim: 2026-12-05 vichar by run 47342187378.1 at 2026-12-04T13:20:01.369Z
 - 2026-12-05-vichar-tulsi-meethe-bachan-te-sukh-upjat-chahun-or | youtube: https://youtube.com/shorts/2hIwhm1ELf0 (public at 2026-12-05T03:30:00.000Z) | vichar Short, made 04 Dec 18:50 IST
+- 2026-12-04-evening-jagannath-puri-darshan | instagram: https://www.instagram.com/reel/Dgh0K10yeuN/
