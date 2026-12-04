@@ -434,3 +434,4 @@
 - 2026-12-05-vichar-tulsi-meethe-bachan-te-sukh-upjat-chahun-or | claim: 2026-12-05 vichar by run 47342187378.1 at 2026-12-04T13:20:01.369Z
 - 2026-12-05-vichar-tulsi-meethe-bachan-te-sukh-upjat-chahun-or | youtube: https://youtube.com/shorts/2hIwhm1ELf0 (public at 2026-12-05T03:30:00.000Z) | vichar Short, made 04 Dec 18:50 IST
 - 2026-12-04-evening-jagannath-puri-darshan | instagram: https://www.instagram.com/reel/Dgh0K10yeuN/
+- 2026-12-05-kahani-01-karmabai-khichdi | claim: 2026-12-05 kahani by run 47335625769.1 at 2026-12-04T13:56:50.014Z
