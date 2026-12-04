@@ -431,3 +431,4 @@
 - 2026-12-05-ranisati-rani-sati-dadi-darshan | youtube: https://youtube.com/shorts/yTTGsO0CwZM (public at 2026-12-05T03:00:00.000Z) | daily darshan Short (ranisati), made 04 Dec 18:09 IST | social: fb: https://www.facebook.com/reel/1142386305253963 (scheduled 2026-12-05T05:30:00.000Z) | ig: pending 2026-12-05T03:00:00.000Z
 - 2026-12-05-dhandhan-tida-gela-dadi-darshan | claim: 2026-12-05 dhandhan by run 47335625769.1 at 2026-12-04T12:40:18.833Z
 - 2026-12-05-dhandhan-tida-gela-dadi-darshan | youtube: https://youtube.com/shorts/wTGFIXsQNYY (public at 2026-12-05T05:00:00.000Z) | daily darshan Short (dhandhan), made 04 Dec 18:10 IST | social: fb: https://www.facebook.com/reel/4637766846503082 (scheduled 2026-12-05T09:00:00.000Z) | ig: pending 2026-12-05T05:00:00.000Z
+- 2026-12-05-vichar-tulsi-meethe-bachan-te-sukh-upjat-chahun-or | claim: 2026-12-05 vichar by run 47342187378.1 at 2026-12-04T13:20:01.369Z
