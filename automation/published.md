@@ -419,3 +419,4 @@
 - 2026-12-04-status-utpanna-ekadashi-vrat-trial | instagram: https://www.instagram.com/reel/DggvgMWhO09/ (trial reel, SS_PERFORMANCE)
 - 2026-12-04-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/Dgg50RFtgjy/
 - 2026-12-04-evening-jagannath-puri-darshan | claim: 2026-12-04 evening by run 47272229763.1 at 2026-12-04T06:18:41.748Z
+- 2026-12-04-evening-jagannath-puri-darshan | youtube: https://youtube.com/shorts/ykqO2jWfe5g (public at 2026-12-04T13:30:00.000Z) | social: fb: https://www.facebook.com/reel/1903376107679373 (scheduled 2026-12-04T15:00:00.000Z) | ig: pending 2026-12-04T13:30:00.000Z | animated 2/4

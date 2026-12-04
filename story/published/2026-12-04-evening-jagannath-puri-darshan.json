@@ -1,0 +1,68 @@
+{
+  "slug": "2026-12-04-evening-jagannath-puri-darshan",
+  "title": "Puri Jagannath Dham Darshan",
+  "kicker": "Utpanna Ekadashi",
+  "playlist": "Vishnu ji aur Krishna ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "temple": "jagannath-puri",
+  "hook": "Puri Jagannath ji: teen murtiyan kyun?",
+  "cover": "पुरी जगन्नाथ धाम",
+  "scenes": [
+    {
+      "prompt": "Close-up darshan of the Jagannath murti at a Puri temple: a dark wooden deity with a round black face, very large round eyes, a bright smile, red and gold ornaments and fresh flower garlands, diya glow behind, front-facing, symmetrical",
+      "tts": "पुरी जगन्नाथ जी के दर्शन। तीन मूर्तियाँ क्यों हैं?",
+      "sub": "Puri Jagannath ji ke darshan. Teen murtiyan kyun hain?",
+      "motion": "in",
+      "deity": true,
+      "hero": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the diya glow softly pulses, a few marigold petals drift in the foreground",
+      "video": "clips/0.mp4"
+    },
+    {
+      "prompt": "Wide view of the ancient Jagannath temple at Puri, Odisha: a tall Kalinga-style sandstone shikhara with a wheel and a saffron flag on top, golden morning light, a few devotees in the courtyard, no text",
+      "tts": "ओडिशा का पुरी धाम। चार धामों में से एक, मान्यता है।",
+      "sub": "Odisha ka Puri Dham. Char Dhamon mein se ek, manyata hai.",
+      "motion": "out",
+      "real": true,
+      "animate": "soft morning clouds drift slowly, the saffron flag gently flutters, light shifts warmly on the stone",
+      "real_image": "footage/jagannath-puri/commons-baisi-pahacha-622bd8.jpg"
+    },
+    {
+      "prompt": "Three wooden temple deities side by side on a decorated altar in warm lamplight: Jagannath with dark face, elder brother Balabhadra with a fair white face, and sister Subhadra with a golden yellow face, all with large round eyes, flower garlands, brass diyas in front, front-facing",
+      "tts": "भाई बलभद्र और बहन सुभद्रा, जगन्नाथ जी के साथ विराजते हैं।",
+      "sub": "Bhai Balabhadra aur behen Subhadra, Jagannath ji ke saath virajte hain.",
+      "motion": "pan",
+      "deity": true,
+      "animate": "a very slow gentle camera push-in, the faces stay still and serene, brass diya flames flicker softly, incense smoke rises slowly",
+      "video": "clips/2.mp4"
+    },
+    {
+      "prompt": "Utpanna Ekadashi evening at a Vishnu temple: a devotee lights a brass diya with a tulsi plant beside it, soft golden glow, calm devotion, no text",
+      "tts": "आज उत्पन्ना एकादशी है। विष्णु भक्ति का दिन, मान्यता से।",
+      "sub": "Aaj Utpanna Ekadashi hai. Vishnu bhakti ka din, manyata se.",
+      "motion": "in",
+      "animate": "the diya flame flickers softly, a thin line of incense smoke rises, tulsi leaves sway gently"
+    },
+    {
+      "endcard": true,
+      "tts": "जय जगन्नाथ! दर्शन अच्छे लगें तो लाइक, शेयर और सब्सक्राइब करें। जय पुरी जगन्नाथ!",
+      "sub": "Jai Jagannath! Darshan achhe lagein to Like, Share aur Subscribe karein. Jai Puri Jagannath!"
+    }
+  ],
+  "youtube_title": "Puri Jagannath Dham Darshan | पुरी जगन्नाथ धाम दर्शन #Shorts",
+  "youtube_description": "Puri Jagannath Dham ke darshan: Odisha ka Jagannath Mandir, Bhai Balabhadra aur behen Subhadra ke saath (manyata). Utpanna Ekadashi par Shri Vishnu ka smaran.\nपुरी जगन्नाथ धाम दर्शन, उड़ीसा।\nजय जगन्नाथ 🙏\nChitra AI dwara banaye gaye hain (sanketik).\nJai Shree Shyam 🙏\nVideo achha laga ho to Like, Share aur Subscribe karein.\n#JagannathPuri #PuriDham #JaiJagannath #Ekadashi\n\nPhoto: Abha S Pradhan, Public Domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Baisi_pahacha.jpeg)",
+  "youtube_tags": "Puri Jagannath darshan, पुरी जगन्नाथ दर्शन, Jagannath Mandir Puri, जगन्नाथ मंदिर, Puri Dham, पुरी धाम, Jai Jagannath, जय जगन्नाथ, Utpanna Ekadashi, उत्पन्ना एकादशी, Char Dham, चार धाम, Jagannath Balabhadra Subhadra",
+  "instagram_caption": "Puri Jagannath Dham ke darshan 🙏 Bhai Balabhadra aur behen Subhadra ke saath (manyata). Jai Jagannath!\n#JagannathPuri #PuriDham #JaiJagannath #Ekadashi #Odisha\nVideo achha laga ho to Like, Share aur Follow karein.\n\nPhoto: Abha S Pradhan, Public Domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Baisi_pahacha.jpeg)",
+  "facebook_caption": "जय जगन्नाथ 🙏 क्या आपने कभी पुरी धाम के दर्शन किए हैं?\nओडिशा के पुरी में जगन्नाथ जी, भाई बलभद्र और बहन सुभद्रा के साथ विराजते हैं (मान्यता)।\n#JagannathPuri #JaiJagannath #Ekadashi\n\nPhoto: Abha S Pradhan, Public Domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Baisi_pahacha.jpeg)",
+  "music": {
+    "id": "cc-veena-bhairavi-varnam-1",
+    "mood": "emotional",
+    "title": "Bhairavi varnam on veena (Pushpa Srivatsan), part 1",
+    "licence": "CC0 1.0 (excerpt, loudness-normalised; Internet Archive)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": false
+  }
+}
