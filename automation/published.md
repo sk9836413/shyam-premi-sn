@@ -446,3 +446,4 @@
 - 2026-12-06-status-ravi-pradosh-vrat | youtube: https://youtube.com/shorts/LQlDE0MqRKw (public at 2026-12-05T19:00:00.000Z) | status variant, made 05 Dec 11:13 IST | social: fb: https://www.facebook.com/reel/1530744303445580 (scheduled 2026-12-05T19:00:00.000Z) | ig: pending 2026-12-05T19:00:00.000Z
 - 2026-12-06-status-ravi-pradosh-vrat-trial | instagram trial reel (SS_PERFORMANCE) of 2026-12-06-status-ravi-pradosh-vrat, made 05 Dec 11:14 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-06T03:30:00.000Z
 - 2026-12-05-kahani-01-karmabai-khichdi | instagram: https://www.instagram.com/reel/Dgjvwrvp1g2/
+- 2026-12-05-facts-ramayan-08-lakshman-rekha-manas | instagram: https://www.instagram.com/reel/DgkLOnFi_2i/
