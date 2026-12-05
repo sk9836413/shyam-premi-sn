@@ -6061,6 +6061,94 @@
     "added": "2026-12-04"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-parijat-satyabhama",
+   "p": 2,
+   "deity": "krishna",
+   "name": "Parijat ka ped aur Satyabhama",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Parijat swarg se kyun laye Krishna?",
+   "hook_hi": "कृष्ण स्वर्ग से पारिजात क्यों लाए?",
+   "angle": "Satyabhama ki ichha par Krishna ka Indra ke swarg se parijat ka ped dharti par laana, aur Rukmini ke saath is prasang ka tark. Check the Harivamsha (Vishnu Parva) and the Bhagavata Purana (Dashama Skanda) telling; the two texts differ in details, so tell only what the text says.",
+   "cite": {
+    "work": "TODO: verify (likely Harivamsha, Vishnu Parva; Bhagavata Purana, Dashama Skandha)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "parijat krishna",
+    "satyabhama"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-05",
+    "refs": [
+     "https://youtube.com/shorts/heCuzgjEhSY"
+    ],
+    "added": "2026-12-05"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-ravan-shiv-stuti",
+   "p": 2,
+   "deity": "shiv",
+   "name": "Ravan ka Shiv stuti",
+   "playlist": "Shiv ji ki Kathayein",
+   "label": "tradition",
+   "hook": "Ravan ne Shiv ko gaakar manaya!",
+   "hook_hi": "रावण ने शिव जी को गाकर मनाया!",
+   "angle": "After Ravan shook Kailash, he sang a stuti to win Shiv's favour; tradition links the Shiva Tandava Stotram to him. Tell it as the tradition's attribution ('parampara mein maana jaata hai'), not as a settled fact; check the Uttara Kanda or Shiva Purana telling and the stotra's own text before saying what it says.",
+   "cite": {
+    "work": "TODO: verify (likely Uttara Kanda, Valmiki Ramayana; Shiva Purana)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "ravan shiv",
+    "shiv tandav"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-05",
+    "refs": [
+     "https://youtube.com/shorts/huoUeCZx1sU"
+    ],
+    "added": "2026-12-05"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-kamdhenu-vishwamitra",
+   "p": 2,
+   "deity": "ram",
+   "name": "Kamdhenu ki maang",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Vishwamitra ne Kamdhenu kyun maangi?",
+   "hook_hi": "विश्वामित्र ने कामधेनु क्यों माँगी?",
+   "angle": "Rishi Vashishtha ke ashram ki Kamdhenu ke liye Vishwamitra ki ichha aur us se shuru hua vivaad, phir tapasya se mile astra ka prasang. Check the Valmiki Ramayana Bala Kanda (the Vashishtha and Vishwamitra sarga) for the exact order of events before telling it.",
+   "cite": {
+    "work": "TODO: verify (likely Valmiki Ramayana, Bala Kanda)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "kamdhenu vishwamitra",
+    "vashishtha"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-05",
+    "refs": [
+     "https://youtube.com/shorts/huoUeCZx1sU"
+    ],
+    "added": "2026-12-05"
+   },
+   "status": "idea"
   }
  ]
 }
