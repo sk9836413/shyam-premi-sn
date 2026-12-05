@@ -451,3 +451,4 @@
 - 2026-12-06-vichar-aisi-vaani-boliye-man-ka-aapa-khoy | claim: 2026-12-06 vichar by run 47524126312.1 at 2026-12-05T13:18:46.214Z
 - 2026-12-06-vichar-aisi-vaani-boliye-man-ka-aapa-khoy | youtube: https://youtube.com/shorts/B3jxWAF_6TY (public at 2026-12-06T03:30:00.000Z) | vichar Short, made 05 Dec 18:48 IST
 - 2026-12-06-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/3wGl1l0lfnA (public at 2026-12-06T01:00:00.000Z) | daily darshan Short (shyamdaily), made 05 Dec 18:49 IST | social: fb: https://www.facebook.com/reel/1657660995848684 (scheduled 2026-12-06T01:00:00.000Z) | ig: pending 2026-12-06T01:00:00.000Z
+- 2026-12-06-ranisati-rani-sati-dadi-darshan | claim: 2026-12-06 ranisati by run 47524124050.1 at 2026-12-05T13:20:11.709Z
