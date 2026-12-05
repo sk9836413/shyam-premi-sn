@@ -346,8 +346,10 @@ const fbVideoLabelled = async (file, opts, ai) => {
 // metaAiParam(spec) from scripts/ai-disclosure.mjs, {} = no label.
 export const TRIAL_STRATEGIES = ['MANUAL', 'SS_PERFORMANCE'];
 /** The Reels container parameters (trial: a graduation strategy of TRIAL_STRATEGIES = a Trial Reel). */
-export function igReelParams(caption, { ai = { is_ai_generated: 'true' }, trial = null } = {}) {
+export function igReelParams(caption, { ai = { is_ai_generated: 'true' }, trial = null, coverUrl = null } = {}) {
   const params = { media_type: 'REELS', share_to_feed: 'true', caption, ...ai };
+  // the Reel cover = the Short's custom thumbnail (story/short-thumb.mjs, owner 5 Dec 2026), else Instagram's first frame
+  if (coverUrl) params.cover_url = coverUrl;
   if (trial) {
     if (!TRIAL_STRATEGIES.includes(trial)) throw new Error(`ig_trial must be one of ${TRIAL_STRATEGIES.join(', ')} (got ${trial})`);
     params.trial_params = JSON.stringify({ graduation_strategy: trial });
@@ -355,10 +357,33 @@ export function igReelParams(caption, { ai = { is_ai_generated: 'true' }, trial 
   }
   return params;
 }
-async function igReel(caption, { file, videoUrl, ai = { is_ai_generated: 'true' }, trial = null }) {
+// The Short's thumbnail (<video>-cover.jpg, story/short-thumb.mjs) hosted on the media Worker for the Reel's cover_url;
+// null when there is none or hosting fails (the Reel then keeps its first frame). queued: the flush of a hosted Reel
+// (its cover was hosted with the video: only checked).
+export const coverName = (slug) => `${slug}-cover.jpg`;
+async function reelCover({ video, slug, queued = false }) {
+  try {
+    const url = `${env.MEDIA_URL}/m/${coverName(slug)}`;
+    if (queued) return (await fetch(url, { method: 'HEAD', signal: AbortSignal.timeout(20e3) })).ok ? url : null;
+    const file = video && video.replace(/.mp4$/i, '-cover.jpg');
+    if (!file || !fs.existsSync(file) || !process.env.MEDIA_TOKEN) return null;
+    const r = await fetch(url, { method: 'PUT', headers: { Authorization: `Bearer ${process.env.MEDIA_TOKEN}`, 'Content-Type': 'image/jpeg' }, body: fs.readFileSync(file), signal: AbortSignal.timeout(60e3) });
+    return r.ok ? url : null;
+  } catch { return null; }
+}
+
+// With a cover: if that container fails, the Reel is posted again without the cover (a cover never costs the post).
+async function igReel(caption, opts) {
+  if (!opts.coverUrl) return igReelOnce(caption, opts);
+  try { return await igReelOnce(caption, opts); } catch (e) {
+    console.error(`instagram: the Reel with cover_url failed (${redact(e.message)}), posting it without the cover`);
+    return igReelOnce(caption, { ...opts, coverUrl: null });
+  }
+}
+async function igReelOnce(caption, { file, videoUrl, ai = { is_ai_generated: 'true' }, trial = null, coverUrl = null }) {
   if (!env.IG_USER_ID) throw new Error('IG_USER_ID not set');
   if (trial && !videoUrl) throw new Error('a Trial Reel needs a hosted video_url (standard upload)');
-  const params = igReelParams(caption, { ai, trial });
+  const params = igReelParams(caption, { ai, trial, coverUrl });
   const resumable = file && !trial;
   const container = await graph('POST', `${env.IG_USER_ID}/media`, resumable ? { ...params, upload_type: 'resumable' } : { ...params, video_url: videoUrl });
   if (resumable) await rupload(container.uri, file);
@@ -448,8 +473,11 @@ async function shortUnsafe({ video, spec, videoUrl, publishAt, fbAt, igAt, noFb 
   else if (plan.ig === 'reel' && env.IG_USER_ID) {
     if (plan.igAt) {
       if (!videoUrl) r.instagram = { error: 'no hosted video_url to publish from later' };
-      else r.instagram = { pending: plan.igAt };
-    } else await attempt('instagram', () => igReel(text.instagram, spec.ig_trial ? { videoUrl, ai, trial: spec.ig_trial } : { file: video, ai }));
+      else { await reelCover({ video, slug: spec.slug }); r.instagram = { pending: plan.igAt }; } // the cover is hosted now for the flush
+    } else {
+      const coverUrl = await reelCover({ video, slug: spec.slug });
+      await attempt('instagram', () => igReel(text.instagram, spec.ig_trial ? { videoUrl, ai, trial: spec.ig_trial, coverUrl } : { file: video, ai, coverUrl }));
+    }
   }
   if (errors.length) r.status = 'partial-failure';
   if (errors.length && errors.length === [r.facebook, r.instagram].filter((x) => x && !x.pending && !x.skipped).length && errors.some((e) => isAuthError(e.code))) r.authFailed = true;
@@ -498,7 +526,8 @@ async function flush({ log, dryRun }) {
         const qspec = JSON.parse(fs.readFileSync(specFile, 'utf8'));
         const caption = captions(qspec).instagram;
         const dup = await orNull(igExisting(caption));
-        const reel = dup ? null : await igReel(caption, { videoUrl: `${env.MEDIA_URL}/m/${q.slug}.mp4`, ai: metaAiParam(qspec), trial: qspec.ig_trial || null });
+        const coverUrl = dup ? null : await reelCover({ slug: q.slug, queued: true });
+        const reel = dup ? null : await igReel(caption, { videoUrl: `${env.MEDIA_URL}/m/${q.slug}.mp4`, ai: metaAiParam(qspec), trial: qspec.ig_trial || null, coverUrl });
         cell = dup ? `${dup.url} (already posted, not repeated)` : `${reel.url}${qspec.ig_trial ? ` (trial reel, ${qspec.ig_trial})` : ''}`;
       } catch (e) {
         cell = `error ${redact(e.message).slice(0, 160)}`;

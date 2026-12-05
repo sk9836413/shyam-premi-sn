@@ -275,11 +275,43 @@ function subParts(sub, seconds) {
   return bounds.slice(0, -1).map((k, j) => ({ text: words.slice(k, bounds[j + 1]).join(' '), from: k ? (at(k) + 1) / total : 0 }));
 }
 
+// Punch-in cadence (owner, 5 Dec 2026: "har 2-3 second me screen change ya kuch animation honi chahiye minimum"): every
+// PUNCH_S the picture jumps 7% closer, then back (a two-camera cut on one picture), so no shot sits still longer than
+// 2.5 s; scenes of 3.2 s or less already change at their cut. The text and overlays stay where they are.
+const PUNCH_S = 2.5;
+const PUNCH = Math.round(PUNCH_S * FPS);
+const punch = (frames) => (frames > 3.2 * FPS ? `*(1+0.07*mod(floor(on/${PUNCH}),2))` : '');
+const punchFilter = (frames, w, h, amount = 0.07) => (frames > 3.2 * FPS
+  ? `,zoompan=z='1+${amount}*mod(floor(on/${PUNCH}),2)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=${w}x${h}:fps=${FPS}` : '');
+// Dynamic captions (owner, 5 Dec 2026: "dynamic caption honi chahiye"): the subtitle is shown 1-3 words at a time
+// (max ~18 characters), each chunk timed by its share of the line's characters across the voice (the humanised voice
+// has no word timestamps), popping in over 0.1 s and alternating white / gold, instead of one static block per ~2.6 s.
+function capChunks(sub, seconds) {
+  const words = String(sub || '').split(' ').filter(Boolean);
+  if (!words.length) return [];
+  const chunks = [];
+  for (const w of words) {
+    const last = chunks.at(-1);
+    if (last && last.length < 3 && [...`${last.join(' ')} ${w}`].length <= 18 && !/[,.!?;:।]$/.test(last.at(-1))) last.push(w);
+    else chunks.push([w]);
+  }
+  const total = words.join(' ').length;
+  let before = 0;
+  return chunks.map((c) => {
+    const text = c.join(' ');
+    const out = { text, from: before / total };
+    before += text.length + 1;
+    return out;
+  }).map((c) => ({ ...c, from: Math.min(c.from, 1) * seconds }));
+}
+const CAP_SIZE = Math.min(80, Math.round(SUB_SIZE * 1.3));
+const CAP_WRAP = Math.round((30 * 50) / CAP_SIZE);
+
 const motion = (kind, frames) => ({
-  in: `z='1+0.14*on/${frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'`,
-  out: `z='1.14-0.14*on/${frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'`,
-  pan: `z='1.14':x='(iw-iw/zoom)*on/${frames}':y='ih/2-(ih/zoom/2)'`,
-})[kind] || '';
+  in: `z='(1+0.14*on/${frames})${punch(frames)}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'`,
+  out: `z='(1.14-0.14*on/${frames})${punch(frames)}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'`,
+  pan: `z='1.14${punch(frames)}':x='(iw-iw/zoom)*on/${frames}':y='ih/2-(ih/zoom/2)'`,
+})[kind] || `z='1${punch(frames)}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'`;
 
 function run(args) {
   const r = spawnSync(FF, ['-y', '-hide_banner', '-loglevel', 'error', ...args], { encoding: 'utf8' });
@@ -398,6 +430,8 @@ if (bhajan) {
   }
 }
 const clips = [];
+// The scene-1 picture (and its face focus) for the Short's custom thumbnail (story/short-thumb.mjs).
+let thumbSrc = null, thumbFocus = null;
 for (const [i, scene] of spec.scenes.entries()) {
   const photo = scene.endcard ? null : photoFor(i);
   const vid = scene.endcard || photo ? null : videoFor(scene);
@@ -431,7 +465,16 @@ for (const [i, scene] of spec.scenes.entries()) {
   const parts = subParts(scene.sub, durations[i]);
   // Every wrapped block is drawn one line per drawtext (story/glyphs.mjs drawLines): the runner's ffmpeg drew each "\n"
   // as a box "□" at the end of the line (Ramayan Tathya 4, 1 Dec 2026).
-  const subtitle = STATUS ? 'null' : parts.map((p, k) => {
+  // (a scene without voice spreads its chunks over the scene; DYNAMIC_CAPTIONS=0 brings back the 2-3 part blocks)
+  const capSecs = durations[i] > 1 ? durations[i] : Math.max(1, seconds - voiceAt - 0.4);
+  const chunks = process.env.DYNAMIC_CAPTIONS === '0' ? null : capChunks(scene.sub, capSecs);
+  const subtitle = STATUS ? 'null' : chunks?.length ? chunks.map((p, k) => {
+    const a = k === 0 ? (cover ? COVER_END : 0) : voiceAt + p.from;
+    const b = k === chunks.length - 1 ? 999 : voiceAt + chunks[k + 1].from;
+    return drawLines({ font: FONT, esc, lines: wrap(safe(`subtitle ${i + 1}`, p.text), CAP_WRAP).split('\n'),
+      files: (n) => path.join(work, `sub-${i}-${k}-${n}.txt`), size: CAP_SIZE, color: k % 2 ? '0xFFE27A' : 'white', y: 1385,
+      box: '0x000000@0.62', pad: [12, 26], extra: `alpha='min(1,(t-${a.toFixed(2)})/0.1)':enable='between(t,${a.toFixed(2)},${b.toFixed(2)})'` }).filter;
+  }).join(',') : parts.map((p, k) => {
     const a = k === 0 ? (cover ? COVER_END : 0) : voiceAt + p.from * durations[i];
     const b = k === parts.length - 1 ? 999 : voiceAt + parts[k + 1].from * durations[i];
     return drawLines({ font: FONT, esc, lines: wrap(safe(`subtitle ${i + 1}`, p.text), SUB_WRAP).split('\n'),
@@ -466,7 +509,7 @@ for (const [i, scene] of spec.scenes.entries()) {
     run(['-f', 'lavfi', '-i', `color=c=0x0b1430:s=${W}x${H}:r=${FPS}:d=${seconds.toFixed(2)}`,
       '-loop', '1', '-framerate', String(FPS), '-t', seconds.toFixed(2), '-i', LOGO, ...ovIn, '-filter_complex', [
       `[1:v]scale=820:820,format=rgba,fade=t=in:st=0:d=0.9:alpha=1[lg]`,
-      `[0:v][lg]overlay=(W-w)/2:${STATUS ? 220 : 330},` +
+      `[0:v][lg]overlay=(W-w)/2:${STATUS ? 220 : 330}${punchFilter(frames, W, H, 0.05)},` +
         `drawtext=fontfile='${FONT}':textfile='${esc(signFile)}':expansion=none:fontsize=76:fontcolor=0xFFD877:x=(w-text_w)/2:y=${STATUS ? 1090 : 1210},${subtitle}${withOverlay(2)}[v]`,
     ].join(';'), ...encode]);
   } else {
@@ -481,12 +524,13 @@ for (const [i, scene] of spec.scenes.entries()) {
           `[0:v]setpts=${slow.toFixed(3)}*PTS,fps=${FPS},tpad=stop_mode=clone:stop_duration=${seconds.toFixed(2)},` +
             `trim=duration=${seconds.toFixed(2)},setpts=PTS-STARTPTS,format=yuv420p,split[a][b]`,
           `[a]scale=${H}:${H},crop=${W}:${H},boxblur=28:4,eq=brightness=-0.18[bgl]`,
-          `[b]scale=${W}:${W}:flags=lanczos,${big ? 'unsharp=3:3:0.3' : 'unsharp=5:5:0.6'}${LOOK}${GRAIN}[fg]`,
+          `[b]scale=${W}:${W}:flags=lanczos,${big ? 'unsharp=3:3:0.3' : 'unsharp=5:5:0.6'}${LOOK}${GRAIN}${punchFilter(frames, W, W)}[fg]`,
           ...(LOGO ? [`[1:v]scale=124:124[lg]`] : []),
           `[bgl][fg]overlay=0:250${LOGO ? '[base];[base][lg]overlay=36:110' : ''},` +
             `drawtext=fontfile='${FONT}':textfile='${esc(titleFile)}':expansion=none:fontsize=${titleSize(`${spec.kicker}  |  ${spec.title}`)}:fontcolor=0xFFE7A8:x=${LOGO ? 180 : '(w-text_w)/2'}:y=152,${subtitle}${hook}${badge}${withOverlay(LOGO ? 2 : 1)}${withCover(coverAt)}[v]`,
         ].join(';'), ...encode]);
         animated = true;
+        if (i === 0) { thumbSrc = path.join(work, 'thumb-src.png'); try { run(['-i', vid, '-frames:v', '1', thumbSrc]); } catch { thumbSrc = null; } }
       } catch (e) {
         console.log(`animated scene ${i + 1} failed, using zoompan: ${e.message.split('\n')[0]}`);
       }
@@ -499,6 +543,7 @@ for (const [i, scene] of spec.scenes.entries()) {
       const img = photo ? photo.file : await image(scene, i);
       const fb = photo ? null : fellBack.get(i);
       const shot = photo || fb?.photo || null;
+      if (i === 0) { thumbSrc = img; thumbFocus = shot?.focus || null; }
       const anyAspect = Boolean(photo || fb);
       // A picture with a focus point (Shyam Baba's real stills: the face and mukut) is cropped around it, not the centre.
       const at = (w, h) => {
@@ -612,7 +657,10 @@ f.push(`${bedIns.join('')}amix=inputs=${bedIns.length}:duration=first:normalize=
 f.push('[bed][key]sidechaincompress=threshold=0.02:ratio=5:attack=25:release=450:makeup=1[duck]');
 // A loop status Short only dips for 0.25 s at the end (feed audit 17 Nov 2026: a longer fade-out is an audible gap at the
 // replay point; the song is back at full level on frame 0 of the replay), then replays.
-const OUTFADE = STATUS && spec.loop ? 0.25 : 2;
+// Every other Short loops too since 5 Dec 2026 (owner: "seamless loop ye sab viral hote h"): its end card fades into
+// frame 0 the same way and the sound only dips for 0.8 s. LOOP_ALL=0 brings back the 2 s fade and no loop.
+const LOOP = Boolean(STATUS && spec.loop) || (!STATUS && process.env.LOOP_ALL !== '0');
+const OUTFADE = STATUS && spec.loop ? 0.25 : LOOP ? 0.8 : 2;
 const BH = A0 + layers.length + bellAt.length; // bhajan input (after the bells)
 if (bhajan) {
   const ms = Math.round(bhPlan.start * 1000);
@@ -631,7 +679,7 @@ run([
 ]);
 // Loop status Shorts (scripts/status-engine.mjs, spec.loop): the last 0.5 s cross-fades into the video's own first frame
 // (the hook), so YouTube's automatic replay continues seamlessly instead of jumping from an end card to the start.
-if (STATUS && spec.loop) {
+if (LOOP) {
   const first = path.join(work, 'loop-first.png');
   run(['-i', clips[0].file, '-frames:v', '1', first]);
   const X = 0.5;
@@ -641,6 +689,13 @@ if (STATUS && spec.loop) {
     '-map', '[v]', '-map', '0:a', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-r', String(FPS), '-crf', '23', '-c:a', 'copy', '-movflags', '+faststart', tmp]);
   fs.renameSync(tmp, out);
   console.log('loop: the last 0.5 s fades into the first frame');
+}
+// The Short's custom thumbnail (owner 5 Dec 2026): out/<slug>-cover.jpg, which scripts/youtube.mjs uploads instead of the
+// frame at 0.1 s. SHORT_THUMB=0 turns it off; any failure leaves the old frame.
+if (process.env.SHORT_THUMB !== '0' && !spec.scenes[0]?.endcard) {
+  const { makeShortThumb } = await import('./short-thumb.mjs');
+  const t = makeShortThumb(spec, thumbSrc, out.replace(/.mp4$/i, '-cover.jpg'), { focus: thumbFocus || undefined, ffmpeg: FF });
+  console.log(t ? `thumbnail: ${path.basename(t)}` : 'thumbnail: none (the frame at 0.1 s is used)');
 }
 if (bhajan) {
   const { discloseBhajan } = await import('../music/bhajan.mjs');

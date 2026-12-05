@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { addDays, loadInputs, planDay } from './day-plan.mjs';
-import { COUNTDOWN_DAYS, FACE_FIRST, IG_TAGS_MAX, LEAD_DAYS, LEAD_FROM, SEND_PILL, SHARE_LINE, STATUSDAY_AT, STATUS_HOLD, SUB_PILL, TRIAL_AT, buildFamily, buildVariant, dayStatus, dayStatusDue, due, happyOf, hookFor, leadVariants, loadFestivals, placements, slugOf, statusTitle, titleOf, trialVariant, wishFor } from './status-engine.mjs';
+import { COMMENT_PILL, COUNTDOWN_DAYS, FACE_FIRST, IG_TAGS_MAX, LEAD_DAYS, LEAD_FROM, SEND_PILL, SHARE_LINE, STATUSDAY_AT, STATUS_HOLD, SUB_PILL, TRIAL_AT, buildFamily, buildVariant, dayStatus, dayStatusDue, due, happyOf, hookFor, leadVariants, loadFestivals, placements, slugOf, statusTitle, titleOf, trialVariant, wishFor } from './status-engine.mjs';
 import { withShareLine } from './youtube.mjs';
 import { overlayHtml, overlayTexts } from '../story/status-overlays.mjs';
 import { capHashtags, checkFbCaption, fbVideoCaption } from './fb.mjs';
@@ -289,7 +289,8 @@ describe('first frame, send card, length, captions (research 20 Nov 2026)', () =
   });
   test('subscribe pill (owner 5 Dec 2026): middle scene only, drawn not spoken, the loop ends keep the status ask', () => {
     for (const s of specs) {
-      assert.deepEqual(s.scenes.map((x) => x.cta), [undefined, SUB_PILL, undefined], s.slug);
+      assert.deepEqual(s.scenes.map((x) => x.cta), [undefined, SUB_PILL, COMMENT_PILL], s.slug);
+      assert.doesNotMatch(s.scenes.map((x) => x.tts).join(' '), /कमेंट/, s.slug);
       assert.equal(s.cta, 'स्टेटस पर लगाएं 📲', s.slug);
       assert.doesNotMatch(s.scenes.map((x) => x.tts).join(' '), /सब्सक्राइब/, s.slug);
       assert.match(s.youtube_description, /roz subah naye status ke liye channel Subscribe karein/, s.slug);
@@ -342,6 +343,14 @@ describe('first frame, send card, length, captions (research 20 Nov 2026)', () =
     assert.equal(params.media_type, 'REELS');
     assert.equal(igReelParams('x').trial_params, undefined);
     assert.throws(() => igReelParams('x', { trial: 'ALWAYS' }));
+  });
+  test('Reel cover (owner 5 Dec 2026): cover_url only when a hosted thumbnail exists; short thumbnail words', async () => {
+    assert.equal(igReelParams('x', { coverUrl: 'https://m.example/m/a-cover.jpg' }).cover_url, 'https://m.example/m/a-cover.jpg');
+    assert.equal(igReelParams('x').cover_url, undefined);
+    const { thumbWords } = await import('../story/short-thumb.mjs');
+    assert.equal(thumbWords({ format: 'status', scenes: [{ big: 'शीश के दानी की जय 🙏' }] }), 'शीश के दानी की जय');
+    assert.equal(thumbWords({ format: 'status', scenes: [{ big: 'कल है खाटू श्याम जन्मोत्सव और महा आरती 🙏' }] }), 'खाटू श्याम जन्मोत्सव');
+    assert.ok([...thumbWords({ format: 'status', scenes: [{ big: 'आज है देवउठनी एकादशी तुलसी विवाह शुभ मुहूर्त 🙏' }] })].length <= 26);
   });
 });
 

@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { AI_PICS_LINE, DARSHAN_SUB_PILL, subPillFor, DAILY_DARSHAN_AT, DAILY_DARSHAN_FROM, LEAD_MIN, NOTICE_HEADING, REAL_PICS_LINE, SERIES, SPECIALS, addNotice, buildSpec, dueSeries, itemsTsv, mixedPicsLine, realPhotosFor, specialFor } from './daily-darshan.mjs';
+import { AI_PICS_LINE, DARSHAN_SUB_PILL, commentPillFor, subPillFor, DAILY_DARSHAN_AT, DAILY_DARSHAN_FROM, LEAD_MIN, NOTICE_HEADING, REAL_PICS_LINE, SERIES, SPECIALS, addNotice, buildSpec, dueSeries, itemsTsv, mixedPicsLine, realPhotosFor, specialFor } from './daily-darshan.mjs';
 import { fbSubject, fbVideoCaption } from './fb.mjs';
 import { kindOf } from './upload-guard.mjs';
 import { DARSHAN_SLOTS } from './upload-guard.mjs';
@@ -25,15 +25,18 @@ const text = (s) => JSON.stringify(s);
 describe('specs', () => {
   test('subscribe pill (owner 5 Dec 2026): Khatu Shyam ji middle scene only, none on the Sati Dadi series', () => {
     const k = buildSpec('shyamdaily', '2026-12-06');
-    assert.deepEqual(k.scenes.map((x) => x.cta), [undefined, DARSHAN_SUB_PILL, undefined]);
+    assert.deepEqual(k.scenes.map((x) => x.cta), [undefined, DARSHAN_SUB_PILL, commentPillFor('shyamdaily')]);
+    assert.match(k.youtube_description, /Comment mein "Jai Shree Shyam" likhein/);
     assert.match(k.youtube_description, /roz naye darshan ke liye channel Subscribe karein/);
     for (const slot of ['ranisati', 'dhandhan']) {
       const s = buildSpec(slot, '2026-12-06');
       assert.ok(s.scenes.every((x) => x.cta === undefined), slot);
-      assert.doesNotMatch(s.youtube_description, /🔔/, slot);
+      assert.doesNotMatch(s.youtube_description, /🔔|subscribe|comment mein/i, slot);
     }
     assert.equal(subPillFor('shyamdaily'), DARSHAN_SUB_PILL);
     assert.equal(subPillFor('ranisati'), null);
+    assert.match(commentPillFor('shyamdaily'), /^कमेंट में लिखें/);
+    assert.equal(commentPillFor('dhandhan'), null);
   });
   test('three series, one slot each, own times', () => {
     assert.deepEqual(Object.keys(SERIES), DARSHAN_SLOTS);

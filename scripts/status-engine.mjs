@@ -65,6 +65,10 @@ export const STATUS_HOLD = 6;
 // scenes 1 and 3 keep CTA and the last seconds keep the send card, so the video still ends on its own picture and loops
 // (feed audit 17 Nov 2026: no end card, no spoken ask). Drawn only, never spoken. Daily darshan: scripts/daily-darshan.mjs.
 export const SUB_PILL = 'रोज़ सुबह नया स्टेटस 🔔 सब्सक्राइब करें';
+// Comment ask (owner, 5 Dec 2026: "comment-bait and rewatch value me kaam karo"): the LAST scene's pill (~12-15 s, before
+// the send card) asks for the jaikara in the comments, a devotional reply that costs one word and tells YouTube the
+// viewer engaged. Drawn only, never spoken, no promise attached. Never on the Sati Dadi series (daily-darshan.mjs).
+export const COMMENT_PILL = 'कमेंट में लिखें: जय श्री श्याम 🙏';
 export const SEND_PILL = 'इसे अपने परिवार को भेजें 🙏';
 export const SEND_SECONDS = 3;
 export const IG_TAGS_MAX = 5;
@@ -271,7 +275,7 @@ function reuseAssets(scene, j, base, dir) {
 
 /** Shared by festival variants, day status Shorts and the daily darshan series (scripts/daily-darshan.mjs): hook on the
  *  first frame, the status ask (cta pill) on every scene, loop. */
-export function compose({ base, scenes, hook, slug, date, title, name, desc, hashtags, tags, festival, wish, answerName, dateName, subPill = SUB_PILL, extra = {} }) {
+export function compose({ base, scenes, hook, slug, date, title, name, desc, hashtags, tags, festival, wish, answerName, dateName, subPill = SUB_PILL, commentPill = COMMENT_PILL, extra = {} }) {
   const s = scenes.map((x) => { const c = faceFirst(clone(x)); delete c.endcard; delete c.cta; c.hold = Math.min(c.hold || STATUS_HOLD, STATUS_HOLD); return c; });
   // Frame 0 = the deity's face (research 20 Nov 2026), moving where possible (feed audit 17 Nov 2026: animated first
   // scenes held viewers): a deity scene with a clip, else a deity scene, else a scene with a clip, else the first pick.
@@ -279,6 +283,8 @@ export function compose({ base, scenes, hook, slug, date, title, name, desc, has
   if (lead > 0) s.unshift(...s.splice(lead, 1));
   // the middle scene's pill asks for the subscribe (SUB_PILL; subPill null = none); the others keep spec.cta
   if (subPill && s.length >= 3) s[1].cta = subPill;
+  // the last scene's pill asks for the jaikara in the comments (COMMENT_PILL; null = none); the send card still closes it
+  if (commentPill && s.length >= 3) s[2].cta = commentPill;
   const first = s[0];
   // the blessing moves under the hook (unless the hook already says it: "आज है कार्तिक पूर्णिमा" over "कार्तिक पूर्णिमा")
   if (first.big && first.big.length <= 48 && !noEmoji(hook.hi).includes(noEmoji(first.big))) first.line = first.big;
@@ -308,8 +314,10 @@ export function compose({ base, scenes, hook, slug, date, title, name, desc, has
     '',
     'Shyam Premi SN ki taraf se aapko aur aapke parivaar ko dher saari shubhkamnayein. Jai Shree Shyam 🙏',
     // the same reason as the on-screen pill
+    // (no pill = the Sati Dadi series: no subscribe ask in the description either, sati-temple rules)
     subPill ? `Achha lage to Like karein, apno ko bhejein aur 🔔 ${subPill.includes('दर्शन') ? 'roz naye darshan' : 'roz subah naye status'} ke liye channel Subscribe karein.`
-      : 'Achha lage to Like karein, apno ko bhejein aur channel Subscribe karein.',
+      : 'Achha lage to apno ko bhejein 🙏',
+    ...(commentPill ? ['Comment mein "Jai Shree Shyam" likhein 🙏'] : []),
     hashtags.join(' '),
     'Chitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.',
   ].join('\n');
