@@ -453,3 +453,4 @@
 - 2026-12-06-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/3wGl1l0lfnA (public at 2026-12-06T01:00:00.000Z) | daily darshan Short (shyamdaily), made 05 Dec 18:49 IST | social: fb: https://www.facebook.com/reel/1657660995848684 (scheduled 2026-12-06T01:00:00.000Z) | ig: pending 2026-12-06T01:00:00.000Z
 - 2026-12-06-ranisati-rani-sati-dadi-darshan | claim: 2026-12-06 ranisati by run 47524124050.1 at 2026-12-05T13:20:11.709Z
 - 2026-12-06-ranisati-rani-sati-dadi-darshan | youtube: https://youtube.com/shorts/jZLDUzMjzsQ (public at 2026-12-06T03:00:00.000Z) | daily darshan Short (ranisati), made 05 Dec 18:50 IST | social: fb: https://www.facebook.com/reel/1209481611507397 (scheduled 2026-12-06T03:00:00.000Z) | ig: pending 2026-12-06T03:00:00.000Z
+- 2026-12-06-dhandhan-tida-gela-dadi-darshan | claim: 2026-12-06 dhandhan by run 47524124050.1 at 2026-12-05T13:21:45.732Z
