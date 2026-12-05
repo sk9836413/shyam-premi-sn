@@ -440,3 +440,4 @@
 - 2026-12-05-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgjDIp-B6R7/
 - 2026-12-05-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/DgjQ4q4BnQT/
 - 2026-12-05-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DgjepSmio7z/
+- 2026-12-05-evening-khatu-shyam-moravinandan-emotional | claim: 2026-12-05 evening by run 47482683851.1 at 2026-12-05T05:19:10.550Z
