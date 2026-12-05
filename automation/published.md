@@ -457,3 +457,4 @@
 - 2026-12-06-dhandhan-tida-gela-dadi-darshan | youtube: https://youtube.com/shorts/k-bVr1prVLU (public at 2026-12-06T05:00:00.000Z) | daily darshan Short (dhandhan), made 05 Dec 18:52 IST | social: fb: https://www.facebook.com/reel/29843903075245074 (scheduled 2026-12-06T09:00:00.000Z) | ig: pending 2026-12-06T05:00:00.000Z
 - 2026-12-05-evening-khatu-shyam-moravinandan-emotional | instagram: https://www.instagram.com/reel/DgkY9XrB2Cp/
 - 2026-12-06-facts-ramayan-09-aushadhi-parvat-do-baar | skipped: pronunciation gate (names not heard right: scene 7 श्याम->शाम) 05 Dec 19:23 IST
+- 2026-12-06-status-ravi-pradosh-vrat | instagram: https://www.instagram.com/reel/Dgk-ueAS7Sd/
