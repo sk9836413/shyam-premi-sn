@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-06",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "banke-bihari",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/banke-bihari/commons-holi-at-banke-bihari-temple-d398cb.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-06T01:00:00.000Z",
+      "igAt": "2026-12-06T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-06-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Radhe Radhe!\nवृंदावन के बांके बिहारी जी के दर्शन के साथ रविवार की शुरुआत।\nBihari ji ki kripa aapke poore parivar par bani rahe.\nAaj ka din shanti aur khushi se bhara ho.\nAapne Vrindavan mein Banke Bihari ji ke darshan pehli baar kab kiye the?\n\n📷 Photo: J.S. Jaimohan from Delhi, India, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Holi_at_Banke_Bihari_Temple.jpg\n\n#BankeBihari #Vrindavan #RadheRadhe #Suprabhat #KrishnaBhakti",
+      "fbCaption": "सुप्रभात 🙏 राधे राधे। क्या आपने कभी वृंदावन में बांके बिहारी जी के दर्शन किए हैं?\nरविवार की शुरुआत बांके बिहारी जी के स्मरण के साथ।\nबिहारी जी की कृपा आप और आपके परिवार पर बनी रहे।\n\n📷 Photo: J.S. Jaimohan from Delhi, India, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Holi_at_Banke_Bihari_Temple.jpg\n\n#BankeBihari #Vrindavan #RadheRadhe",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1630814455728185",
+        "scheduled": "2026-12-06T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-06T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": null,
+      "quote": 6,
+      "ai": true,
+      "bank": "brand/photo-bank/khatu/owner-20261201-04ab2b-02.jpg",
+      "photos": [],
+      "source": "claude",
+      "fbAt": "2026-12-06T03:30:00.000Z",
+      "igAt": "2026-12-06T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-06-2-1.jpg"
+      ],
+      "caption": "Aaj ka vichar 🪔\nऐसी वाणी बोलिए, मन का आपा खोय।\nऔरन को शीतल करे, आपहुं शीतल होय॥ - संत कबीर\nMatlab: aisa bolein jisse doosron ko shanti mile, aur hamara mann bhi shant rahe.\nAapne kabhi kisi ke ek meethe shabd se apna din badalte dekha hai?\n\nChitra AI dwara banaya gaya hai (sanketik).\n\n#AajKaVichar #KhatuShyam #JaiShreeShyam #Kabir #KabirKeDohe",
+      "fbCaption": "आज का विचार 🪔 यह विचार आपको किस अनुभव की याद दिलाता है?\n“ऐसी वाणी बोलिए, मन का आपा खोय। औरन को शीतल करे, आपहुं शीतल होय॥” — संत कबीर\nAisa bolein jisse doosron ko shanti mile, aur hamara mann bhi shant rahe.\n\nChitra AI dwara banaya gaya hai (sanketik).\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1630814509061513",
+        "scheduled": "2026-12-06T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-06T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-06",
+  "weekday": "Ravivar",
+  "festival": null,
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-12-06T01:00:00.000Z",
+      "igAt": "2026-12-06T03:43:00.000Z",
+      "kind": "darshan",
+      "temple": "banke-bihari",
+      "templeName": "Banke Bihari, Vrindavan",
+      "category": "vishnu",
+      "photos": [
+        {
+          "file": "footage/banke-bihari/commons-holi-at-banke-bihari-temple-d398cb.jpg",
+          "credit": "Photo: J.S. Jaimohan from Delhi, India, CC BY 2.0, via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Holi_at_Banke_Bihari_Temple.jpg",
+          "licence": "CC BY 2.0",
+          "author": "J.S. Jaimohan from Delhi, India",
+          "title": "File:Holi at Banke Bihari Temple.jpg"
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    },
+    {
+      "n": 2,
+      "fbAt": "2026-12-06T03:30:00.000Z",
+      "igAt": "2026-12-06T05:13:00.000Z",
+      "kind": "vichar",
+      "quote": 6,
+      "quoteText": {
+        "dev": "ऐसी वाणी बोलिए, मन का आपा खोय।\nऔरन को शीतल करे, आपहुं शीतल होय॥",
+        "source": "संत कबीर",
+        "roman": "Aisi vaani boliye, man ka aapa khoy",
+        "meaning": "Aisa bolein jisse doosron ko shanti mile, aur hamara mann bhi shant rahe."
+      },
+      "templeName": "Shyam Baba",
+      "bank": "brand/photo-bank/khatu/owner-20261201-04ab2b-02.jpg",
+      "write": [
+        "caption",
+        "hashtags"
+      ]
+    }
+  ]
+}
