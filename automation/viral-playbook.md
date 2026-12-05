@@ -40,6 +40,10 @@ pandal footage.
 - **Status = search, darshan = feed.** Status Shorts: 72% of views from search, 14% from the Shorts feed, 67% kept at 3 s
   (a 42-point drop), 35% viewed, 5-16% reach the end. Darshan Shorts: 77% from the feed, 120% kept at 3 s, 57% viewed.
 - Status loops are now 12-20 s, end on their own picture (no subscribe line), and show the festival name big on frame 0.
+- Subscribe pill (owner, 5 Dec 2026; lifetime 15,000 views gave 57 subscribers = 0.38%): the MIDDLE scene of every
+  status loop shows "रोज़ सुबह नया स्टेटस 🔔 सब्सक्राइब करें" (Khatu daily darshan: "रोज़ बाबा के दर्शन 🔔 ..."; none on
+  the Sati Dadi series), drawn above the text at 1380-1460 px, clear of the Shorts player's bottom fifth. Never spoken,
+  never on the first frame or the loop end. Judge it by subscribersGained per 1,000 status views from 7 Dec on.
 - Darshan hooks need the temple name AND a reason to keep watching ("Neele ghode ka asvar kaun?" 94% feed views;
   name-only hooks after 9 Nov got almost no feed views); validate.mjs enforces it.
 - Returning (subscribed) viewers come from Khatu Shyam ji / Rajasthan temple Shorts, never from status Shorts.

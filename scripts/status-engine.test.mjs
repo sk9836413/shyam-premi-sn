@@ -7,8 +7,9 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { addDays, loadInputs, planDay } from './day-plan.mjs';
-import { COUNTDOWN_DAYS, FACE_FIRST, IG_TAGS_MAX, LEAD_DAYS, LEAD_FROM, SEND_PILL, SHARE_LINE, STATUSDAY_AT, STATUS_HOLD, TRIAL_AT, buildFamily, buildVariant, dayStatus, dayStatusDue, due, happyOf, hookFor, leadVariants, loadFestivals, placements, slugOf, statusTitle, titleOf, trialVariant, wishFor } from './status-engine.mjs';
+import { COUNTDOWN_DAYS, FACE_FIRST, IG_TAGS_MAX, LEAD_DAYS, LEAD_FROM, SEND_PILL, SHARE_LINE, STATUSDAY_AT, STATUS_HOLD, SUB_PILL, TRIAL_AT, buildFamily, buildVariant, dayStatus, dayStatusDue, due, happyOf, hookFor, leadVariants, loadFestivals, placements, slugOf, statusTitle, titleOf, trialVariant, wishFor } from './status-engine.mjs';
 import { withShareLine } from './youtube.mjs';
+import { overlayHtml, overlayTexts } from '../story/status-overlays.mjs';
 import { capHashtags, checkFbCaption, fbVideoCaption } from './fb.mjs';
 import { igReelParams } from './meta.mjs';
 
@@ -285,6 +286,21 @@ describe('first frame, send card, length, captions (research 20 Nov 2026)', () =
       assert.equal(s.scenes[0].deity, true, s.slug);
       if (!/shivling/i.test(s.scenes[0].prompt)) assert.ok(s.scenes[0].prompt.endsWith(FACE_FIRST), s.slug);
     }
+  });
+  test('subscribe pill (owner 5 Dec 2026): middle scene only, drawn not spoken, the loop ends keep the status ask', () => {
+    for (const s of specs) {
+      assert.deepEqual(s.scenes.map((x) => x.cta), [undefined, SUB_PILL, undefined], s.slug);
+      assert.equal(s.cta, 'स्टेटस पर लगाएं 📲', s.slug);
+      assert.doesNotMatch(s.scenes.map((x) => x.tts).join(' '), /सब्सक्राइब/, s.slug);
+      assert.match(s.youtube_description, /roz subah naye status ke liye channel Subscribe karein/, s.slug);
+    }
+    assert.ok([...SUB_PILL].length <= 40);
+    // drawn above the text (clear of the Shorts player's bottom fifth), checked by the text gate
+    const s = specs[0];
+    const mid = overlayHtml(s.scenes[1], s);
+    assert.ok(mid.includes(SUB_PILL) && !mid.includes(s.cta) && /class="cta" style="bottom:(460|560)px"/.test(mid));
+    assert.ok(overlayHtml(s.scenes[0], s).includes(s.cta));
+    assert.ok(overlayTexts(s).some((t) => t.where === 'scene 2 cta' && t.text === SUB_PILL));
   });
   test('every status Short ends on a forwardable greeting: the send card, and the same line on Instagram and Facebook', () => {
     for (const s of specs) {

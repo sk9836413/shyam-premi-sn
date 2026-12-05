@@ -48,6 +48,10 @@ export const SERIES = { shyamdaily: 'daily-khatu-shyam', ranisati: 'daily-rani-s
 export const EVENING_FROM_H = 17; // from 17:00 IST a run makes TOMORROW's three
 export const LEAD_MIN = 20; // scheduled only while its time is this far ahead (render + upload ~5-10 min); else made now
 export const AI_PICS_LINE = 'Chitra AI dwara banaye gaye hain (sanketik).';
+// Subscribe pill of the middle scene (status-engine SUB_PILL, owner 5 Dec 2026): Khatu Shyam ji's daily darshan only.
+// The two Sati Dadi series carry no channel ask (sati-temple rules: darshan and bhakti only, nothing that promotes).
+export const DARSHAN_SUB_PILL = 'रोज़ बाबा के दर्शन 🔔 सब्सक्राइब करें';
+export const subPillFor = (series) => (series === 'shyamdaily' ? DARSHAN_SUB_PILL : null);
 // Festival SPECIALS (owner, 1 Dec 2026: "kal Rani Sati Dadi ka shaadi ka din hai, utsav hoga, log status bhajan video
 // khojenge" and "rani sati wala aaj post hoga tab kal views aayenge"): extra status loops of a series for one utsav,
 // public BEFORE and on the day so search finds them (status-themes.mjs SPECIAL_THEMES, variant k). They use the
@@ -228,7 +232,7 @@ export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily
   const base = { slug: `daily-${t.key}`, festival: t.canonical.en, playlist: t.playlist, voice: t.voice, signoff: 'Jai Shree Shyam' };
   const spec = compose({
     base, scenes, hook, slug: `${date}-${slot}-${t.slug}`, date, title: dayTitle(name), name: t.canonical, desc: t.desc,
-    hashtags: t.hashtags, tags: t.tags, wish: t.wish,
+    hashtags: t.hashtags, tags: t.tags, wish: t.wish, subPill: subPillFor(slot),
     extra: { deity: t.deity, ...(t.temple ? { temple: t.temple } : {}), day_status: t.key, daily_darshan: slot, slot, publish_at: DAILY_DARSHAN_AT[slot], no_bhajan: true, title_name: name.en },
   });
   // The picture line: all real (Khatu: the owner's pandal stills, credited, never "Khatu mandir") or AI (sanketik).
@@ -291,7 +295,7 @@ export function buildSpecial(sp, { outDir = path.join(ROOT, 'story', 'daily-dars
   const base = { slug: `daily-${t.key}`, festival: st.canonical.en, playlist: t.playlist, voice: t.voice, signoff: 'Jai Shree Shyam' };
   const spec = compose({
     base, scenes, hook, slug: `${sp.day}-${sp.slot}-${st.slug}`, date: sp.day, title: v.title, name: st.canonical, desc: st.desc,
-    hashtags: st.hashtags, tags: st.tags, wish: st.wish,
+    hashtags: st.hashtags, tags: st.tags, wish: st.wish, subPill: subPillFor(sp.series),
     extra: { deity: t.deity, ...(t.temple ? { temple: t.temple } : {}), daily_darshan: sp.series, special: sp.theme, utsav_date: sp.festival, slot: sp.slot, publish_at: sp.at, no_bhajan: true, title_name: st.canonical.en },
   });
   // Search first: the searched phrase (the title's Roman part) opens the Instagram and Facebook captions; the AI

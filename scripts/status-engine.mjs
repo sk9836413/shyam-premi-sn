@@ -59,6 +59,12 @@ export const SHARE_LINE = '📲 अपने WhatsApp स्टेटस पर 
 //   - 15-30 s: 3 scenes of STATUS_HOLD = 6 s (~17-20 s with the bar-rounded song);
 //   - Instagram caption: the greeting, one Roman line, SEND_PILL and at most IG_TAGS_MAX hashtags.
 export const STATUS_HOLD = 6;
+// Subscribe ask (owner, 5 Dec 2026, "YouTube subscribe CTA"): lifetime 15,000 views gave 57 subscribers (0.38%), with
+// under 1% of views from subscribers, and the status Shorts that bring most of the views carried no on-screen ask. The
+// MIDDLE scene's pill (scene 2, ~6-12 s: only viewers who stayed past the first scene) gives a reason to subscribe;
+// scenes 1 and 3 keep CTA and the last seconds keep the send card, so the video still ends on its own picture and loops
+// (feed audit 17 Nov 2026: no end card, no spoken ask). Drawn only, never spoken. Daily darshan: scripts/daily-darshan.mjs.
+export const SUB_PILL = 'रोज़ सुबह नया स्टेटस 🔔 सब्सक्राइब करें';
 export const SEND_PILL = 'इसे अपने परिवार को भेजें 🙏';
 export const SEND_SECONDS = 3;
 export const IG_TAGS_MAX = 5;
@@ -265,12 +271,14 @@ function reuseAssets(scene, j, base, dir) {
 
 /** Shared by festival variants, day status Shorts and the daily darshan series (scripts/daily-darshan.mjs): hook on the
  *  first frame, the status ask (cta pill) on every scene, loop. */
-export function compose({ base, scenes, hook, slug, date, title, name, desc, hashtags, tags, festival, wish, answerName, dateName, extra = {} }) {
-  const s = scenes.map((x) => { const c = faceFirst(clone(x)); delete c.endcard; c.hold = Math.min(c.hold || STATUS_HOLD, STATUS_HOLD); return c; });
+export function compose({ base, scenes, hook, slug, date, title, name, desc, hashtags, tags, festival, wish, answerName, dateName, subPill = SUB_PILL, extra = {} }) {
+  const s = scenes.map((x) => { const c = faceFirst(clone(x)); delete c.endcard; delete c.cta; c.hold = Math.min(c.hold || STATUS_HOLD, STATUS_HOLD); return c; });
   // Frame 0 = the deity's face (research 20 Nov 2026), moving where possible (feed audit 17 Nov 2026: animated first
   // scenes held viewers): a deity scene with a clip, else a deity scene, else a scene with a clip, else the first pick.
   const lead = [(x) => x.deity && x.video, (x) => x.deity, (x) => x.video].map((f) => s.findIndex(f)).find((i) => i >= 0) ?? 0;
   if (lead > 0) s.unshift(...s.splice(lead, 1));
+  // the middle scene's pill asks for the subscribe (SUB_PILL; subPill null = none); the others keep spec.cta
+  if (subPill && s.length >= 3) s[1].cta = subPill;
   const first = s[0];
   // the blessing moves under the hook (unless the hook already says it: "आज है कार्तिक पूर्णिमा" over "कार्तिक पूर्णिमा")
   if (first.big && first.big.length <= 48 && !noEmoji(hook.hi).includes(noEmoji(first.big))) first.line = first.big;
@@ -299,7 +307,9 @@ export function compose({ base, scenes, hook, slug, date, title, name, desc, has
     'Is status video ko download karke apne WhatsApp / Instagram status par lagayein.',
     '',
     'Shyam Premi SN ki taraf se aapko aur aapke parivaar ko dher saari shubhkamnayein. Jai Shree Shyam 🙏',
-    'Achha lage to Like karein, apno ko bhejein aur channel Subscribe karein.',
+    // the same reason as the on-screen pill
+    subPill ? `Achha lage to Like karein, apno ko bhejein aur 🔔 ${subPill.includes('दर्शन') ? 'roz naye darshan' : 'roz subah naye status'} ke liye channel Subscribe karein.`
+      : 'Achha lage to Like karein, apno ko bhejein aur channel Subscribe karein.',
     hashtags.join(' '),
     'Chitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.',
   ].join('\n');

@@ -461,6 +461,10 @@ if (s.format === 'status') {
   if (loop) {
     need(scenes.length === 3 && !hasEnd, `a loop status Short has exactly 3 scenes and no end card (it ends on its own first frame; has ${scenes.length})`);
     need(/स्टेटस/.test(`${s.cta || ''} ${scenes.map((sc) => sc.line || '').join(' ')}`), 'tell the viewer to put it on their status: cta "स्टेटस पर लगाएं 📲" or a line with "स्टेटस पर लगाएं"');
+    // The subscribe pill (status-engine SUB_PILL, owner 5 Dec 2026): drawn on the middle scene only, so the first frame
+    // and the loop point keep the status ask; never on the Sati Dadi series (sati-temple rules).
+    need(scenes.every((sc, i) => sc.cta === undefined || (i === 1 && DEVANAGARI.test(sc.cta) && [...sc.cta].length <= 40)), 'scene cta (the subscribe pill): scene 2 only, Devanagari, max 40 characters');
+    need(!['ranisati', 'dhandhan'].includes(s.daily_darshan) || scenes.every((sc) => sc.cta === undefined), 'the Sati Dadi darshan series carry no subscribe pill');
     need(scenes[0] && DEVANAGARI.test(scenes[0].big || '') && (scenes[0].big || '').length >= 6, 'scene 1: big must be the bold Hindi hook of the first frame, e.g. "कल है खाटू श्याम जन्मोत्सव 🙏"');
     // Frame 0 = the deity's face (research 20 Nov 2026: the first 1-2 s decide viewed vs swiped away).
     need(!scenes.some((sc) => sc.deity) || scenes[0]?.deity === true, 'scene 1: a deity scene opens the video (deity: true first; status-engine compose orders it)');

@@ -6,6 +6,7 @@
 //   scene.mantra  optional mantra / shloka line (Tiro Devanagari Hindi, saffron)
 //   spec.cta      (loop status Shorts, scripts/status-engine.mjs) a red pill at the bottom of every scene, e.g.
 //                 "स्टेटस पर लगाएं 📲"; scene 1's big is then the bold hook ("कल है खाटू श्याम जन्मोत्सव 🙏"), sized to fit
+//   scene.cta     this scene's own pill instead of spec.cta (status-engine SUB_PILL on the middle scene: the subscribe ask)
 //   end card      spec.endline (default "Apne parivaar ko bhejein 🙏 | Subscribe: Shyam Premi SN"), split at " | "
 //   send card     spec.send { pre, big, pill } (loop status Shorts, research 20 Nov 2026: Instagram ranks sends per reach
 //                 highest): the forwardable greeting of the last seconds ("आपको और आपके परिवार को" small, "<festival> की
@@ -76,9 +77,14 @@ export function overlayHtml(scene, spec) {
     const [, pre = '', name = String(scene.big || '')] = String(scene.big || '').match(/^(आज है|कल है|परसों है)\s+(.+)$/) || [];
     const len = [...name].length;
     const size = len <= 14 ? 118 : len <= 22 ? 100 : 84; // a long hook still fits on two lines
-    body = `<div class="panel"></div><div class="box"${spec.cta ? ' style="bottom:150px"' : ''}>${pre ? `<div class="pre">${esc(pre)}</div>` : ''}${scene.big ? `<div class="big" style="font-size:${size}px">${esc(name).replace(/(\S+)\s+(\S+)$/u, '<span class="nw">$1 $2</span>')}</div>` : ''}` +
+    // A scene's own pill (the subscribe ask) is drawn ABOVE the text, at 1380-1460 px: the YouTube Shorts player covers
+    // roughly the bottom fifth of the frame with the channel row (its own Subscribe button), title and sound line, so a
+    // pill at the very bottom would sit behind them. spec.cta keeps its place at the bottom (unchanged since 11 Nov).
+    const own = Boolean(scene.cta);
+    const cta = scene.cta || spec.cta;
+    body = `<div class="panel"></div><div class="box"${cta && !own ? ' style="bottom:150px"' : ''}>${pre ? `<div class="pre">${esc(pre)}</div>` : ''}${scene.big ? `<div class="big" style="font-size:${size}px">${esc(name).replace(/(\S+)\s+(\S+)$/u, '<span class="nw">$1 $2</span>')}</div>` : ''}` +
       `${scene.line ? `<div class="line">${esc(scene.line)}</div>` : ''}${scene.mantra ? `<div class="mantra">${esc(scene.mantra)}</div>` : ''}</div>` +
-      `${spec.cta ? `<div class="cta"><span>${esc(spec.cta)}</span></div>` : ''}`;
+      `${cta ? `<div class="cta"${own ? ` style="bottom:${scene.mantra ? 560 : 460}px"` : ''}><span class="nw">${esc(cta)}</span></div>` : ''}`;
   }
   return `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>${body}</body></html>`;
 }
@@ -97,7 +103,7 @@ export function overlayTexts(spec) {
   const out = [];
   const add = (where, text) => { if (text) out.push({ where, text: String(text) }); };
   (spec.scenes || []).forEach((s, i) => {
-    add(`scene ${i + 1} big`, s.big); add(`scene ${i + 1} line`, s.line); add(`scene ${i + 1} mantra`, s.mantra);
+    add(`scene ${i + 1} big`, s.big); add(`scene ${i + 1} line`, s.line); add(`scene ${i + 1} mantra`, s.mantra); add(`scene ${i + 1} cta`, s.cta);
     if (s.endcard) String(spec.endline || END_LINE).split(' | ').forEach((t, k) => add(`end card ${k + 1}`, t));
   });
   if (spec.send) { add('send pre', spec.send.pre); add('send big', spec.send.big); add('send pill', spec.send.pill); }
