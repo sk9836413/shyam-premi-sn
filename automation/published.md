@@ -444,3 +444,4 @@
 - 2026-12-05-evening-khatu-shyam-moravinandan-emotional | youtube: https://youtube.com/shorts/HKn5WFw0Q80 (public at 2026-12-05T13:30:00.000Z) | social: fb: https://www.facebook.com/reel/1467984378855151 (scheduled 2026-12-05T15:00:00.000Z) | ig: pending 2026-12-05T13:30:00.000Z
 - 2026-12-06-status-ravi-pradosh-vrat | claim: 2026-12-06 status by run 47482683851.1 at 2026-12-05T05:42:54.192Z
 - 2026-12-06-status-ravi-pradosh-vrat | youtube: https://youtube.com/shorts/LQlDE0MqRKw (public at 2026-12-05T19:00:00.000Z) | status variant, made 05 Dec 11:13 IST | social: fb: https://www.facebook.com/reel/1530744303445580 (scheduled 2026-12-05T19:00:00.000Z) | ig: pending 2026-12-05T19:00:00.000Z
+- 2026-12-06-status-ravi-pradosh-vrat-trial | instagram trial reel (SS_PERFORMANCE) of 2026-12-06-status-ravi-pradosh-vrat, made 05 Dec 11:14 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-06T03:30:00.000Z
