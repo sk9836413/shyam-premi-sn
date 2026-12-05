@@ -14,6 +14,23 @@
         "at": "2026-12-05T03:44:35.875Z"
       },
       "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-05-morning.jpg"
+    },
+    {
+      "key": "video",
+      "type": "video",
+      "source": "2026-12-05-morning-shanivar-shani-dev",
+      "fb": {
+        "claim": {
+          "run": "47480167974.1",
+          "at": "2026-12-05T04:44:10.352Z"
+        }
+      },
+      "ig": {
+        "claim": {
+          "run": "47480167974.1",
+          "at": "2026-12-05T04:44:10.352Z"
+        }
+      }
     }
   ]
 }
