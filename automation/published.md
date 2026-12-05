@@ -437,3 +437,4 @@
 - 2026-12-05-kahani-01-karmabai-khichdi | claim: 2026-12-05 kahani by run 47335625769.1 at 2026-12-04T13:56:50.014Z
 - 2026-12-05-kahani-01-karmabai-khichdi | youtube: https://youtube.com/shorts/bvCppXSlUAY (public at 2026-12-05T07:30:00.000Z) | facts kahani/illustrated, 55 s, made 04 Dec 19:27 IST | social: fb: https://www.facebook.com/reel/1414563907170924 (scheduled 2026-12-05T07:30:00.000Z) | ig: pending 2026-12-05T07:30:00.000Z
 - 2026-12-05-morning-shanivar-shani-dev | instagram: https://www.instagram.com/reel/Dgi_xV0BEl0/
+- 2026-12-05-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgjDIp-B6R7/
