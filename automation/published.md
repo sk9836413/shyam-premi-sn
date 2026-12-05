@@ -439,3 +439,4 @@
 - 2026-12-05-morning-shanivar-shani-dev | instagram: https://www.instagram.com/reel/Dgi_xV0BEl0/
 - 2026-12-05-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgjDIp-B6R7/
 - 2026-12-05-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/DgjQ4q4BnQT/
+- 2026-12-05-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DgjepSmio7z/
