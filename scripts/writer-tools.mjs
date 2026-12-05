@@ -3,8 +3,9 @@
 // any of its text (the action hides the transcript; this keeps it hidden).
 //   node scripts/writer-tools.mjs <execution.json> [--need-web]
 // prints {"tools":{"Read":3,"WebSearch":2,...},"calls":9,"web":2}. --need-web exits 1 when the file shows tool calls but
-// not one WebSearch / WebFetch: the kahani Short must re-check its item's story and source (STORY.md section 13). Added
-// 4 Dec 2026, when the first kahani Short was written in 7 turns and the log could not say whether it searched.
+// not one WebSearch / WebFetch: the kahani and jab Shorts must re-check their item's story and source (STORY.md sections
+// 13 and 14). Added 4 Dec 2026, when the first kahani Short was written in 7 turns and the log could not say whether it
+// searched; the jab series (5 Dec 2026) uses it too.
 // A missing or unreadable file prints {"note": ...} and exits 0 (never blocks on the action's own format).
 import fs from 'node:fs';
 import path from 'node:path';

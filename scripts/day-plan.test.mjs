@@ -186,17 +186,18 @@ describe('the 8-Shorts cap (from 25 Nov 2026)', () => {
     assert.deepEqual(at(fri27), ['status 00:30', 'pov 08:00', 'morning on render, ~10:30', 'facts 17:00', 'evening 19:00']);
     assert.deepEqual(kinds(fri27), ['status:status', 'pov:-', 'morning:temple', 'facts:ramayan', 'evening:temple']);
     assert.ok(!fri27.uploads.some((u) => u.replaces), 'nobody replaced: there is room');
-    // from 5 Dec 2026 the "Bhakt aur Bhagwan Ki Kahani" Short (13:00) is there every day too (owner, 4 Dec 2026)
-    assert.deepEqual(at(planDay('2026-12-11', inputs)), ['morning 06:00', 'pov 08:00', 'kahani 13:00', 'facts 17:00', 'evening 19:00']);
-    assert.deepEqual(at(planDay('2026-12-15', inputs)), ['morning 06:00', 'pov 08:00', 'kahani 13:00', 'kalyug 14:30', 'facts 17:00', 'evening 19:00']);
+    // from 5 Dec 2026 the "Bhakt aur Bhagwan Ki Kahani" Short (13:00) is there every day too (owner, 4 Dec 2026), and from
+    // 7 Dec 2026 the "Jab... Pauranik Katha" Short takes 08:00 every day (Kailash / POV retired; owner, 5 Dec 2026)
+    assert.deepEqual(at(planDay('2026-12-11', inputs)), ['morning 06:00', 'jab 08:00', 'kahani 13:00', 'facts 17:00', 'evening 19:00']);
+    assert.deepEqual(at(planDay('2026-12-15', inputs)), ['morning 06:00', 'jab 08:00', 'kahani 13:00', 'kalyug 14:30', 'facts 17:00', 'evening 19:00']);
   });
-  test('big festival (Makar Sankranti, Fri 15 Jan 2027): 00:30 + 07:30 status, POV 08:00, Ramayan 17:00, darshan 19:00; no morning Short', () => {
+  test('big festival (Makar Sankranti, Fri 15 Jan 2027): 00:30 + 07:30 status, jab 08:00, Ramayan 17:00, darshan 19:00; no morning Short', () => {
     const p = planDay('2027-01-15', realInputs());
-    assert.deepEqual(at(p), ['status 00:30', 'statusday 07:30', 'pov 08:00', 'kahani 13:00', 'facts 17:00', 'evening 19:00']);
+    assert.deepEqual(at(p), ['status 00:30', 'statusday 07:30', 'jab 08:00', 'kahani 13:00', 'facts 17:00', 'evening 19:00']);
     assert.ok(p.uploads.filter((u) => u.kind === 'status').every((u) => u.festival === 'makar-sankranti'));
     assert.ok(!slots(p).includes('morning'));
-    // and the evening before (14 Jan, Lohri, a Kailash Thursday): Lohri status + Kailash + festival-morning darshan + Ramayan + darshan + Makar eve
-    assert.deepEqual(slots(planDay('2027-01-14', realInputs())), ['status', 'kailash', 'morning', 'kahani', 'facts', 'evening', 'eve']);
+    // and the evening before (14 Jan, Lohri, a Thursday): Lohri status + jab + festival-morning darshan + Ramayan + darshan + Makar eve
+    assert.deepEqual(slots(planDay('2027-01-14', realInputs())), ['status', 'jab', 'morning', 'kahani', 'facts', 'evening', 'eve']);
   });
   test('a Chhath-like override day (a Kailash Thursday): only the override bhajan Shorts, the festival status and nothing off-theme', () => {
     const ov = { days: { '2026-12-10': { slots: { morning: { kind: 'bhajan', title: 'Geet A', day: 'kharna' }, evening: { kind: 'bhajan', title: 'Geet B', day: 'sandhya', at: '19:00' } } } } };
@@ -206,8 +207,8 @@ describe('the 8-Shorts cap (from 25 Nov 2026)', () => {
     assert.deepEqual(at(p), ['status 00:30', 'morning 05:45', 'evening 19:00', 'eve 20:00']);
     assert.deepEqual(kinds(p), ['status:status', 'morning:bhajan', 'evening:bhajan', 'eve:status']);
     assert.deepEqual(p.dropped, []); // no Kailash, Ramayan, Kalyug, facts or noon on an override day: not left out, not there
-    // the day after (no override): Ramayan back, POV on its Friday
-    assert.deepEqual(slots(planDay('2026-12-11', i)), ['status', 'pov', 'morning', 'facts', 'evening']);
+    // the day after (no override): Ramayan back (no POV: retired after 6 Dec 2026)
+    assert.deepEqual(slots(planDay('2026-12-11', i)), ['status', 'morning', 'facts', 'evening']);
   });
   test('a movie day: the movie part 07:00 beside the day status and the darshan; no series, Ramayan, facts or Kalyug', () => {
     const i = synth([], { movies: new Map([['2026-12-12', 'kp part 1']]), series: seriesOn(), ramayan: ramayanOn(), facts: true, kalyug: true });
@@ -224,9 +225,11 @@ describe('the 8-Shorts cap (from 25 Nov 2026)', () => {
       assert.ok(p.uploads.filter((u) => u.slot === 'facts').length <= 1, d);
       if (slots(p).includes('noon')) assert.equal(wd, 3, d);
       if (slots(p).includes('kalyug')) assert.ok([2, 4, 6].includes(wd), d);
-      if (slots(p).includes('kailash')) assert.ok([1, 4, 6].includes(wd) || inputs.series.kailash.tieIns.has(d), d);
-      if (slots(p).includes('pov')) assert.ok([2, 5].includes(wd) || inputs.series.pov.tieIns.has(d), d);
-      assert.ok(shorts(p).length < CAP, `${d}: ${slots(p)} (room left: the cap is not a target)`);
+      if (slots(p).includes('kailash')) assert.ok(d <= '2026-12-06' && ([1, 4, 6].includes(wd) || inputs.series.kailash.tieIns.has(d)), d);
+      if (slots(p).includes('pov')) assert.ok(d <= '2026-12-06' && ([2, 5].includes(wd) || inputs.series.pov.tieIns.has(d)), d);
+      // the cap is not a target: most days keep room; from 7 Dec 2026 the daily jab Short can fill it on a crowded
+      // festival day (Wed 13 Jan 2027: 8), never more and nothing dropped (owner, 5 Dec 2026: "QUANTITY KAM MAT KARO")
+      assert.ok(shorts(p).length <= CAP, `${d}: ${slots(p)} (over the cap)`);
       assert.deepEqual(p.dropped, [], d);
     }
   });

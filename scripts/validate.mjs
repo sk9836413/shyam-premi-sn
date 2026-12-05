@@ -25,6 +25,7 @@ const PLAYLISTS = ['Khatu Shyam ji ki Kathayein', 'Shiv ji ki Kathayein', 'Hanum
   'Krishna Leela Dham', 'Hanuman ji ke Prasiddh Mandir', 'Navagraha Mandir', 'Prasiddh Mandir',
   'Ramayan Ke Rochak Tathya', // the Ramayan series (owner, 24 Nov 2026; STORY.md section 11)
   'Bhakt aur Bhagwan Ki Kahani', // the bhakt katha series (owner, 4 Dec 2026; STORY.md section 13)
+  'Jab... | Pauranik Katha ke Bade Pal', // the "जब…" moment series (owner, 5 Dec 2026; STORY.md section 14)
   // deity / festival playlists for search (1 Dec 2026): the daily Dadi darshan series and the Khatu Phalgun mela
   'Rani Sati Dadi ji ke Darshan', 'Dhandhan Dadi ji ke Darshan', 'Khatu Shyam Phalgun Mela'];
 
@@ -62,6 +63,9 @@ const NAMES = new RegExp('\\b(' + [
   // Bhakt aur Bhagwan Ki Kahani (4 Dec 2026; automation/kahani-series.json): the bhakts its Shorts are named after
   'karmabai', 'vidur', 'dhanna', 'namdev', 'annapurna', 'rantidev', 'kabir', 'keshav', 'janabai', 'sakhubai', 'raidas', 'ravidas',
   'eknath', 'pundalik', 'meera', 'meerabai', 'mirabai', 'narsi', 'draupadi', 'vithoba', 'panduranga', 'thakur',
+  // Jab... Pauranik Katha (5 Dec 2026; automation/jab-series.json): the Mahabharat / Purana people its titles start with
+  'bhim', 'bheem', 'arjun', 'karn', 'karna', 'bhishma', 'yudhishthir', 'duryodhan', 'gandhari', 'kunti', 'indra', 'yaksh', 'yaksha',
+  'yashoda', 'kaliya', 'kartikeya', 'hiranyakashipu', 'dharmraj', 'satyavan', 'janak', 'mahabharat', 'kurukshetra', 'pandav', 'pandavon',
 ].join('|') + ')', 'i');
 const GENERIC = new Set(['ki', 'ka', 'ke', 'aur', 'mein', 'me', 'se', 'ko', 'hai', 'ji', 'jai', 'shree', 'shri', 'katha', 'kahani',
   'darshan', 'status', 'video', 'shorts', 'sampoorn', 'mandir', 'dham', 'temple', 'kyun', 'kya', 'kaise', 'baba', 'part', 'the']);
@@ -242,7 +246,13 @@ if (s.format === 'loop') {
 // in scripts/facts.mjs (unit-tested); the channel's hook, opening, cover and title formulas apply as for every Short.
 if (s.format === 'facts') {
   const { checkFactsSpec } = await import('./facts.mjs');
-  if (s.series === 'kahani') {
+  if (s.series === 'jab') {
+    // Jab... Pauranik Katha (STORY.md section 14; scripts/jab-rules.mjs): the item's hook and source line word for word,
+    // the beats, the question on the end card, no comment bait, no invented numbers, the visual rules.
+    const { checkJabSpec } = await import('./jab-rules.mjs');
+    const { loadSeries } = await import('./jab-series.mjs');
+    for (const p of checkJabSpec(s, loadSeries('.'))) problems.push(p);
+  } else if (s.series === 'kahani') {
     // Bhakt aur Bhagwan Ki Kahani (STORY.md section 13; scripts/kahani-rules.mjs): the item's hook, source line and sabak
     // word for word, the beats, the question on the end card, no comment bait, no invented numbers, the visual rules.
     const { checkKahaniSpec } = await import('./kahani-rules.mjs');

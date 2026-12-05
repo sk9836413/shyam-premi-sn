@@ -16,13 +16,17 @@
 // else of that day's facts Short. It never displaces the day status Short (incl. the Khatu Gyaras status), a festival
 // status Short, the evening temple darshan or a movie part. If its episode is not in log.md by the morning run (QA gate
 // failed), the morning Short runs after all (morningFallback; only when it replaced a morning Short).
+// RETIRED after `until` (6 Dec 2026; owner, 5 Dec 2026: "QUANTITY KAM MAT KARO QUALITY BADHAO"): 25 Nov-3 Dec medians
+// were Kailash Parivar 2 views and Shri Krishna POV 10, the channel's lowest; their 08:00 slot goes to the daily
+// "Jab... Pauranik Katha" series (scripts/jab-series.mjs). A logged episode still counts. To bring one back: remove its
+// `until` (and set JAB=off if the 08:00 slot should be theirs alone again).
 import fs from 'node:fs';
 import path from 'node:path';
 
 // priority 3.6 / 3.7: after the evening darshan (3), before facts (3.8; scripts/day-plan.mjs PRIORITY)
 export const SERIES = [
-  { slot: 'kailash', name: 'Kailash Parivar', days: [1, 4, 6], at: '08:00', priority: 3.6, order: 2.5, bank: 'automation/kailash-episodes.json', items: 'episodes', env: 'KAILASH' },
-  { slot: 'pov', name: 'Shri Krishna kehte hain (Shyam POV)', days: [2, 5], at: '08:00', priority: 3.7, order: 2.6, bank: 'automation/krishna-pov-topics.json', items: 'topics', env: 'KRISHNA_POV' },
+  { slot: 'kailash', name: 'Kailash Parivar', days: [1, 4, 6], until: '2026-12-06', at: '08:00', priority: 3.6, order: 2.5, bank: 'automation/kailash-episodes.json', items: 'episodes', env: 'KAILASH' },
+  { slot: 'pov', name: 'Shri Krishna kehte hain (Shyam POV)', days: [2, 5], until: '2026-12-06', at: '08:00', priority: 3.7, order: 2.6, bank: 'automation/krishna-pov-topics.json', items: 'topics', env: 'KRISHNA_POV' },
 ];
 export const seriesOf = (slot) => SERIES.find((x) => x.slot === slot);
 
@@ -73,6 +77,7 @@ export function allSeriesInputs(root = '.', festivalsList = [], log = '', env = 
 export function candidate(cfg, date, si = {}, ctx = {}) {
   if (si.logged?.has(date)) return { slot: cfg.slot, logged: true, what: `${cfg.name} episode (${cfg.at}, made the evening before)` };
   if (!si.on || ctx.movie || ctx.override) return null;
+  if (cfg.until && date > cfg.until) return null; // retired (see the header)
   const tie = si.tieIns?.get(date);
   if (!cfg.days.includes(ctx.wd) && !tie) return null;
   return { slot: cfg.slot, ...(tie ? { tieIn: tie } : { ownDay: true }), what: `${cfg.name} episode (${cfg.at}, made the evening before${tie ? `; festival tie-in ${tie}` : ''})` };

@@ -2469,6 +2469,7 @@ jobs:
       FACTS: ${{ vars.FACTS }}
       RAMAYAN: ${{ vars.RAMAYAN }}  # Ramayan Ke Rochak Tathya series (STORY.md section 11); off = paused
       KAHANI: ${{ vars.KAHANI }}  # Bhakt aur Bhagwan Ki Kahani series (STORY.md section 13); off = paused
+      JAB: ${{ vars.JAB }}  # Jab... Pauranik Katha series, 08:00 (STORY.md section 14; owner 5 Dec 2026); off = paused
       KALYUG: ${{ vars.KALYUG }}
       W: story/facts/work
     steps:
@@ -2500,9 +2501,9 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           claude_args: |
             --max-turns 100
-            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(node scripts/validate.mjs:*),Bash(node scripts/facts.mjs:*),Bash(node scripts/kahani-series.mjs:*),Bash(ls:*)"
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(node scripts/validate.mjs:*),Bash(node scripts/facts.mjs:*),Bash(node scripts/kahani-series.mjs:*),Bash(node scripts/jab-series.mjs:*),Bash(ls:*)"
           # the task line (facts.mjs withTask): the pauranik facts / Ramayan Short (story/facts/<release>-<topic>.json, slug
-          # <release>-facts-<topic>) or the kahani Short (story/facts/<release>-<item id>.json, slug <release>-<item id>)
+          # <release>-facts-<topic>), the kahani or the jab Short (story/facts/<release>-<item id>.json, slug <release>-<item id>)
           prompt: |
             ${{ steps.d.outputs.task }}
             ${{ steps.d.outputs.brief }}
@@ -2515,13 +2516,13 @@ jobs:
           [ -n "$f" ] || f=$(ls story/facts/${{ steps.d.outputs.release }}-*.json 2>/dev/null | head -1)
           [ -n "$f" ] && [ -f "$f" ] || { echo "::error::No facts Short file for ${{ steps.d.outputs.release }}"; exit 1; }
           node scripts/validate.mjs --soft-topics "$f"
-          # the writer's tool calls (scripts/writer-tools.mjs, counts only, 4 Dec 2026): a kahani Short needs at least one
-          # WebSearch / WebFetch (STORY.md section 13: re-check the story and source), else no Short from this run (the next
-          # evening run writes it again)
+          # the writer's tool calls (scripts/writer-tools.mjs, counts only, 4 Dec 2026): a kahani or jab Short needs at least
+          # one WebSearch / WebFetch (STORY.md sections 13 and 14: re-check the story and source), else no Short from this
+          # run (the next evening run writes it again)
           if [ "${{ steps.d.outputs.mode }}" = write ]; then
             ef="${{ steps.write.outputs.execution_file }}"; [ -n "$ef" ] || ef="$RUNNER_TEMP/claude-execution-output.json"
-            need=""; [ "$(node -p "require('./$f').series || ''")" = kahani ] && need=--need-web
-            wt=$(node scripts/writer-tools.mjs "$ef" $need) || { echo "::error::The kahani Short was written without one WebSearch/WebFetch (STORY.md section 13): $wt"; exit 1; }
+            need=""; case "$(node -p "require('./$f').series || ''")" in kahani|jab) need=--need-web ;; esac
+            wt=$(node scripts/writer-tools.mjs "$ef" $need) || { echo "::error::The series Short was written without one WebSearch/WebFetch (STORY.md sections 13/14): $wt"; exit 1; }
             echo "- Writer tools: $wt" >> "$GITHUB_STEP_SUMMARY"
           fi
           mkdir -p "$W" && cp "$f" "$W/scenes.json"

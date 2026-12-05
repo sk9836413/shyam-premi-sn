@@ -1274,3 +1274,84 @@ studio look, no real person's likeness. AI voices only (the facts narrator chain
 नामदेव, विट्ठल, कुबेर, अन्नपूर्णा, बंधु, रंतिदेव, कबीर, केशव, जनाबाई, सखूबाई, रैदास, एकनाथ, पुंडलीक, मीरा, नरसी, शाकंभरी)
 and the narration CER; a second failure means no upload. Validate with `node scripts/validate.mjs <file>`; the sample
 `scripts/fixtures/kahani-sample.json` (item 1) shows the shape. Do not render, upload, commit or push.
+
+## 14. "Jab... Pauranik Katha" (slot `jab` 08:00 every day from 7 Dec 2026; job `facts`; owner, 5 Dec 2026)
+
+Owner, 5 Dec 2026: "QUANTITY KAM MAT KARO QUALITY BADHAO". The 08:00 character series sat at the bottom (25 Nov-3 Dec
+medians: Kailash Parivar 2 views, Shri Krishna POV 10), while young devotional channels reach lakhs with ONE famous,
+dramatic scripture moment told from a "जब…" hook ("जब श्रीकृष्ण ने बर्बरीक से माँगा शीश दान" 11 lakh, "जब बाली ने
+खींची हनुमान जी की आधी शक्ति" 9 lakh; viral radar). So Kailash / POV retire after 6 Dec 2026
+(`scripts/series-plan.mjs` `until`) and this **own** daily series takes 08:00: the moments are the shared scripture,
+the words, pictures and look are ours: never another creator's lines, voice, title style or thumbnails.
+
+**The list: `automation/jab-series.json`** (30 items to start: Mahabharat, Ramayan, Shiv Puran, Bhagavat, Upanishad;
+each with `title` (Roman, "Jab ...", max 45), `hook` / `hook_hi` (the first 3 s), `story` = the version to tell,
+`label` scripture | parampara | lokkatha, `source` (drawn on screen) and `source_hi` (spoken: a parampara item says
+"परंपरा", a lokkatha "लोककथा"), `question_hi` (the end card's one genuine question), `names` (for the Whisper gate),
+`look` (iconography notes) and `verify` (search hints)). `node scripts/jab-series.mjs check` checks the file, `next`
+shows the next item. Worked through in order; add items at the end (the plan warns when fewer than 7 are left).
+
+**Schedule** (`scripts/jab-series.mjs` `JAB_FROM` 7 Dec 2026, `JAB_AT` 08:00 IST, rank 3.6): every day, its own slot
+`jab`, inside the cap of 8; never on movie or override days. The `facts` job makes it the evening before (it is the
+job's first slot; one Short per run, the next evening runs make the facts and kahani Shorts). Facebook: a Reel at 08:00
+(fb.mjs `REEL_AT.jab`); Instagram queued for 08:00. Repo variable **`JAB=off`** pauses it (Kailash / POV stay retired
+unless their `until` is removed). A day whose Short fails the pronunciation gate twice is left alone (the same item goes
+out the next day).
+
+**When the job's prompt says "JAB SERIES"**, follow this section, not the facts variants. First re-check the item:
+search the moment and its source (2 URLs, at least one not Wikipedia, a blog or a video site). If the sources tell it
+differently, tell the version the sources support; if they do not support the item at all, write nothing and say why.
+A Short written without one WebSearch / WebFetch call is not made (`scripts/writer-tools.mjs`). The sample is a shape,
+not a source.
+
+**Beats (pinned, in this order; `"beat"` on every scene), 7-11 scenes with the end card, 40-62 s:**
+1. `hook` (one scene): the item's `hook_hi` as tts and its `hook` as sub, **word for word**, over a dramatic
+   **close-up** (the prompt says "close-up"; it is the cover frame).
+2. `setup` (1-2): where and when, who wants what (one line of context, no backstory dump).
+3. `tension` (1-3): the clash, the test, the impossible moment; build it, short sentences.
+4. `payoff` (1-2): the moment the story is remembered for; the first payoff scene has `"reveal": true` (the music swells).
+5. `source` (one scene): `"source_line"` = the item's `source` exactly, `sub` = the same line, tts = the item's
+   `source_hi` **word for word**.
+6. The end card (`"endcard": true`, no prompt): a jaikara that fits (जय श्री कृष्ण / जय श्री राम / जय बजरंगबली / हर हर
+   महादेव / जय गणेश / जय माता दी / जय श्री श्याम), the item's `question_hi` **word for word**, then the like, share and
+   subscribe ask, e.g. `जय बजरंगबली! क्या आप जानते थे कि भीम और हनुमान जी दोनों पवन देव के पुत्र हैं? ऐसी कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।`
+   A plain question only: never "comment karein", "... likhein" or "type karo".
+1-4 scenes with `animate` (gentle micro-motion only; an animated scene's tts max 95 characters). Every name in the
+item's `names` is spoken somewhere (the gate checks it). Spoken-style rules apply: sentences of 18 words or fewer, a
+storyteller's build-up, no filler.
+
+**Fields.** As the facts Short (section "Facts Shorts") with: file `story/facts/<release>-<item id>.json`, slug
+**`<release>-<item id>`** (e.g. `2026-12-07-jab-01-bhim-hanuman-poonch`; no "-facts-"), `"format": "facts"`,
+`"series": "jab"`, `"variant": "jab"`, `"slot": "jab"`, `"topic": "<item id>"`, `"publish_at": "08:00"`,
+`"art": "cinematic"`, `"bed": "devotional"`, `style` "hyper-real cinematic epic, golden hour light, rich colours,
+dramatic depth, traditional Indian setting, no text, no letters, no writing", `"kicker": "Pauranik Katha <n>"`,
+`"title"` (the item title, Roman, max 45), `"playlist": "Jab... | Pauranik Katha ke Bade Pal"`, `"source"` = the
+item's source, `hook` (on screen, Roman, a name in the first words), `cover` (2-4 big Devanagari words that share a word
+with the Devanagari title), `deity`, `summary`, `facts` (the moment as the sources tell it, 2 URLs, one not Wikipedia
+or a blog). `youtube_title`: **`Jab <Roman line> | जब <देवनागरी> | Pauranik Katha <n> #Shorts`** (max 100; one 😱
+allowed after the Roman line). `youtube_description`: 2-3 Hinglish lines, a Devanagari line, `Source: <item source>`,
+`Chitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.`, the like/share/subscribe line, then `#bhakti #katha` + 1-2
+subject tags. Instagram (Roman only) and Facebook captions as for every Short.
+
+**Hard rules (`scripts/jab-rules.mjs`, run by `node scripts/validate.mjs`):** the hook, source line and question match
+the item word for word; **no number anywhere that the item does not have** (the check reads Hindi number words too:
+"दो" as a verb counts, so write "हटा लो", not "हटा दो"; "Pauranik Katha <n>" is exempt); no BCE years or "N saal pehle";
+no "scientific proof", NASA, archaeology, pseudo-science, cure or "proven" claims; a parampara item is told as the
+tradition ("परंपरा के अनुसार", "कहते हैं"), never as history; respectful wording for every character (a villain's deed is
+told, never mocked or made gory); no comment bait; no politics; no real photos.
+
+**Pictures** (every `prompt`, checked): hyper-real cinematic epic, traditional and respectful. Shri Krishna and Shri Ram
+are **dark-complexioned** (say so); Hanuman ji with "clean-shaven vanara face, no beard"; **Shyam Baba / Barbarik is
+never drawn** (owner rule; item 2 shows Shri Krishna, the battlefield at dawn, the hilltop, light, never Barbarik's
+face or body, and says "खाटू श्याम" at most once); no blood, wounds or weapons striking flesh; armies as distant
+silhouettes; no text in pictures, no studio look, no real actor's likeness. AI voices only (the facts narrator chain),
+the licence-checked music beds only.
+
+**QA (automatic, never loosened):** the facts Whisper name gate (it now also checks इंद्र, गंगा, यक्ष, धर्मराज, दुर्योधन,
+गांधारी, लंका, संजीवनी, जनक, नीलकंठ, भगीरथ, कार्तिकेय, हिरण्यकशिपु, प्रह्लाद, नरसिंह, ध्रुव, नारद, गोवर्धन, यशोदा,
+कालिया, यमुना, सावित्री, यमराज, सत्यवान, नचिकेता) and the narration CER; a second failure means no upload. Validate
+with `node scripts/validate.mjs <file>`; the sample `scripts/fixtures/jab-sample.json` (item 1) shows the shape. Do not
+render, upload, commit or push.
+
+**Judge it** against the slot it replaced: Kailash / POV medians 2 / 10 views (25 Nov-3 Dec 2026), over its first
+7 days (7-13 Dec 2026).

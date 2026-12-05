@@ -1,0 +1,99 @@
+{
+  "format": "facts",
+  "series": "jab",
+  "variant": "jab",
+  "slot": "jab",
+  "art": "cinematic",
+  "release": "2026-12-07",
+  "publish_at": "08:00",
+  "topic": "jab-01-bhim-hanuman-poonch",
+  "slug": "2026-12-07-jab-01-bhim-hanuman-poonch",
+  "title": "Jab Bhim Hanuman ji ki poonch na hila paaye",
+  "kicker": "Pauranik Katha 1",
+  "playlist": "Jab... | Pauranik Katha ke Bade Pal",
+  "voice": "hm_omega",
+  "signoff": "Jai Bajrangbali",
+  "bed": "devotional",
+  "style": "hyper-real cinematic epic, golden hour light, rich colours, dramatic depth, traditional Indian setting, no text, no letters, no writing",
+  "hook": "Bhim aur Hanuman ji ki poonch",
+  "cover": "भीम और हनुमान",
+  "source": "Mahabharat, Vana Parva (Bhim aur Hanuman ji ka milan)",
+  "deity": "Hanuman ji / Bhim",
+  "summary": "Pauranik Katha 1: Bhim ek boodhe vanar ki poonch na hila paaye; vanar Hanuman ji the (Mahabharat, Vana Parva)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Bhim, a broad-shouldered Pandava prince with a heavy gada, straining with all his strength to lift the tail of an old vanara lying across a mountain path, sweat on his brow, misty Himalayan forest, no text",
+      "tts": "जब भीम से एक बूढ़े वानर की पूँछ तक नहीं हिली!",
+      "sub": "Jab Bhim se ek boodhe vanar ki poonch tak nahi hili!",
+      "motion": "in",
+      "animate": "mist drifts slowly across the forest path and the leaves sway gently"
+    },
+    {
+      "beat": "setup",
+      "prompt": "Bhim walking up a steep misty mountain path through a banana grove, holding his gada, searching for a golden lotus flower, morning light through the clouds, no text",
+      "tts": "वनवास के दिनों में भीम द्रौपदी के लिए सौगंधिक फूल लेने गंधमादन पर्वत पर चढ़े।",
+      "sub": "Vanvaas ke dinon mein Bhim Draupadi ke liye Saugandhik phool lene Gandhamadan parvat par chadhe.",
+      "motion": "pan"
+    },
+    {
+      "beat": "tension",
+      "prompt": "an old vanara with a clean-shaven vanara face, no beard, golden-brown fur and a sacred thread, resting calmly under a tree with his long tail lying across the narrow path, Bhim standing over him with a proud face, no text",
+      "tts": "रास्ते में एक बूढ़ा वानर लेटा था। भीम ने घमंड से कहा, अपनी पूँछ हटाओ।",
+      "sub": "Raaste mein ek boodha vanar leta tha. Bhim ne ghamand se kaha, apni poonch hatao.",
+      "motion": "in",
+      "animate": "the old vanara's tail lies still on the path while the leaves above him sway gently"
+    },
+    {
+      "beat": "tension",
+      "prompt": "Bhim gripping the old vanara's tail with both hands, muscles straining, his gada lying on the ground, the tail not moving at all, the old vanara smiling calmly with a clean-shaven vanara face, no beard, no text",
+      "tts": "वानर मुस्कुराए, बोले, मैं बूढ़ा हूँ, तुम ही हटा लो। भीम ने पूरी ताकत लगा दी, पर पूँछ ज़रा भी नहीं हिली।",
+      "sub": "Vanar muskuraye, bole, main boodha hoon, tum hi hata lo. Bhim ne poori taakat laga di, par poonch zara bhi nahi hili.",
+      "motion": "in"
+    },
+    {
+      "beat": "payoff",
+      "reveal": true,
+      "prompt": "Hanuman ji revealed in a huge radiant form towering against snowy Himalayan peaks, clean-shaven vanara face, no beard, golden fur, saffron and red clothes, divine golden light, Bhim tiny below with folded hands, no text",
+      "tts": "भीम ने हाथ जोड़ लिए। तब वानर ने अपना असली रूप दिखाया। वो स्वयं हनुमान जी थे, भीम के बड़े भाई।",
+      "sub": "Bhim ne haath jod liye. Tab vanar ne apna asli roop dikhaya. Wo swayam Hanuman ji the, Bhim ke bade bhai.",
+      "motion": "out",
+      "animate": "golden light pulses softly around the giant form and clouds drift slowly past the peaks"
+    },
+    {
+      "beat": "payoff",
+      "prompt": "Hanuman ji with a clean-shaven vanara face, no beard, gently placing his hand on the bowed head of Bhim in blessing, a warm golden glow, Himalayan forest at sunset, no text",
+      "tts": "हनुमान जी ने भीम को आशीर्वाद दिया। और वचन दिया कि युद्ध में वे अर्जुन के ध्वज पर रहेंगे।",
+      "sub": "Hanuman ji ne Bhim ko aashirwad diya. Aur vachan diya ki yuddh mein ve Arjun ke dhwaj par rahenge.",
+      "motion": "in"
+    },
+    {
+      "beat": "source",
+      "source_line": "Mahabharat, Vana Parva (Bhim aur Hanuman ji ka milan)",
+      "prompt": "a calm Himalayan valley at dawn with a winding mountain path, golden lotus flowers by a clear lake, soft mist and warm light, devotional and peaceful, no text, no letters, no writing",
+      "tts": "यह प्रसंग महाभारत के वन पर्व में आता है।",
+      "sub": "Mahabharat, Vana Parva (Bhim aur Hanuman ji ka milan)",
+      "motion": "out"
+    },
+    {
+      "endcard": true,
+      "tts": "जय बजरंगबली! क्या आप जानते थे कि भीम और हनुमान जी दोनों पवन देव के पुत्र हैं? ऐसी कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Bajrangbali! Kya aap jaante the ki Bhim aur Hanuman ji dono Pavan dev ke putra hain? Like, Share aur Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Vana Parva, Bhim goes to Gandhamadan for the Saugandhika flower, cannot move the tail of an old vanara lying on the path, and the vanara reveals himself as Hanuman, his brother through Vayu, blesses him and promises to be on Arjun's flag.",
+      "source": "Mahabharat, Vana Parva (Bhim aur Hanuman ji ka milan)",
+      "sources": [
+        "https://www.sacred-texts.com/hin/m03/m03146.htm",
+        "https://en.wikipedia.org/wiki/Bhima"
+      ]
+    }
+  ],
+  "youtube_title": "Jab Bhim Hanuman ji ki poonch na hila paaye 😱 | जब भीम से पूँछ नहीं हिली | Pauranik Katha 1 #Shorts",
+  "youtube_description": "Bhim ko apni taakat par ghamand tha, phir ek boodhe vanar ki poonch tak nahi hili. Wo vanar kaun the?\nजब भीम से पूँछ नहीं हिली: भीम और हनुमान जी के मिलन की कथा।\nSource: Mahabharat, Vana Parva (Bhim aur Hanuman ji ka milan)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi pauranik kathaon ke liye Like, Share aur Subscribe karein. Jai Bajrangbali 🙏\n#bhakti #katha #hanuman #mahabharat",
+  "youtube_tags": "Bhim aur Hanuman ki katha, भीम और हनुमान की कथा, Hanuman ji ki poonch, हनुमान जी की पूँछ, Mahabharat katha, महाभारत कथा, Vana Parva, वन पर्व, pauranik katha, पौराणिक कथा, Bhim Hanuman milan, भीम हनुमान मिलन",
+  "instagram_caption": "Jab Bhim se ek boodhe vanar ki poonch tak nahi hili! Wo vanar the Hanuman ji, Bhim ke bade bhai (Mahabharat, Vana Parva).\nJai Bajrangbali 🙏\n#Hanuman #Mahabharat #PauranikKatha #Bhakti",
+  "facebook_caption": "जय बजरंगबली 🙏 क्या आप जानते थे कि भीम और हनुमान जी दोनों पवन देव के पुत्र हैं?\nमहाभारत के वन पर्व की कथा: भीम एक बूढ़े वानर की पूँछ तक नहीं हिला पाए, और वो वानर स्वयं हनुमान जी थे।\n#Hanuman #Bhakti #Mahabharat"
+}

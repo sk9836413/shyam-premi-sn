@@ -35,7 +35,12 @@
 //                  (Khatu Shyam ji, Salasar Balaji, Mehandipur Balaji, Shakambhari Mata, Jeen Mata, Rani Sati Dadi with
 //                  the sati rules)
 //   3.6 kailash / 3.7 pov   the character series (scripts/series-plan.mjs), 08:00 on their days; never instead of the
-//                  day status or the evening darshan (on a festival tie-in day they take the festival-morning darshan)
+//                  day status or the evening darshan (on a festival tie-in day they take the festival-morning darshan);
+//                  retired after 6 Dec 2026 (series-plan.mjs `until`; medians 2 / 10 views): the jab series takes 08:00
+//   3.6 jab        "Jab... Pauranik Katha" (owner, 5 Dec 2026: "QUANTITY KAM MAT KARO QUALITY BADHAO"): every day from
+//                  JAB_FROM (7 Dec 2026), 08:00, the next item of automation/jab-series.json (one famous scripture moment
+//                  told from a "जब…" hook), made the evening before by the facts job (scripts/jab-series.mjs, STORY.md
+//                  section 14); repo var JAB=off pauses it
 //   3.5 facts      on RAMAYAN_DAYS (EVERY day since the owner asked "roj 1" on 24 Nov 2026, from RAMAYAN_FROM): the "Ramayan Ke Rochak Tathya" series Short instead (owner,
 //                  24 Nov 2026: "Ramayan se related facts video bahut viral ho rhe h"; automation/ramayan-series.md, STORY.md
 //                  section 11), 17:00, made the evening before by the facts job; outside the facts weekly limit and the
@@ -84,6 +89,7 @@ import { loadMantras, mantraFor } from './mantra.mjs';
 import { addSeries, allSeriesInputs, morningFallback, seriesTables } from './series-plan.mjs';
 import { ramayanLogDates, seriesState } from './ramayan-series.mjs';
 import { KAHANI_AT, KAHANI_RANK, kahaniCandidate, kahaniLogDates, seriesState as kahaniState } from './kahani-series.mjs';
+import { JAB_AT, JAB_RANK, jabCandidate, jabLogDates, seriesState as jabState } from './jab-series.mjs';
 
 const WEEKDAY = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 // Shorts: every vertical upload (status, morning, evening, noon, kalyug, kailash, pov, facts, movie parts).
@@ -119,9 +125,9 @@ export const RAMAYAN_RANK = 3.5;
 export const JUKEBOXES = { chhath: { festival: 'chhath', bank: 'chhath' } };
 export const JUKEBOX_MIN_SONGS = 4;
 export const JUKEBOX_MIN_SECONDS = 100;
-export const AT = { status: '00:30', movie: '07:00', kahani: KAHANI_AT, kalyug: '14:30', statusday: STATUSDAY_AT, morning: 'on render, ~10:30', long: '12:30', noon: '15:00', facts: '17:00', evening: '19:00', bhajan: '19:45', eve: '20:00' };
+export const AT = { status: '00:30', movie: '07:00', jab: JAB_AT, kahani: KAHANI_AT, kalyug: '14:30', statusday: STATUSDAY_AT, morning: 'on render, ~10:30', long: '12:30', noon: '15:00', facts: '17:00', evening: '19:00', bhajan: '19:45', eve: '20:00' };
 // owner, 16 Nov 2026: movie > festival status > day status > darshan > Kailash / POV (series-plan.mjs 3.6 / 3.7) > facts
-export const PRIORITY = { movie: 0, status: 1, eve: 1, statusday: 1, morning: 2, evening: 3, kahani: KAHANI_RANK, facts: 3.8, kalyug: 4, noon: 5, bhajan: 6 };
+export const PRIORITY = { movie: 0, status: 1, eve: 1, statusday: 1, morning: 2, evening: 3, kahani: KAHANI_RANK, jab: JAB_RANK, facts: 3.8, kalyug: 4, noon: 5, bhajan: 6 };
 // Dawn uploads (see the header): times and the long-video kinds that go out at dawn instead of 12:30. The day status
 // Short: 06:00, early for the morning WhatsApp status and inside the 05:30-06:30 bhajan window (owner, 16 Nov 2026).
 export const DAWN = { bhajan: '05:45', daystatus: '06:00', long: '05:30' };
@@ -137,7 +143,7 @@ export function bhajanAt(slot, o = {}) {
   return { at, dawn: isDawnAt(at) };
 }
 // Time order of the slots (a tie-breaker: the plan is sorted by publish time, an "on render" morning counts as ~10:30)
-const ORDER = { status: 0, movie: 1, statusday: 3, morning: 4, long: 5, kahani: 5.5, noon: 6, kalyug: 5.8, facts: 6.5, evening: 7, bhajan: 7.5, eve: 8 };
+const ORDER = { status: 0, movie: 1, jab: 2.4, statusday: 3, morning: 4, long: 5, kahani: 5.5, noon: 6, kalyug: 5.8, facts: 6.5, evening: 7, bhajan: 7.5, eve: 8 };
 // Date-scoped override (automation/chhath-2026.json, owner 13 Nov 2026: Chhath bhajan Shorts 13-16 Nov and every upload
 // of those dates Chhath themed): `slots.<slot>` turns that slot into a bhajan Short (kind "bhajan", scripts/bhajan-short.mjs;
 // the extra `bhajan` slot only fits on EXTRA_UPLOAD_DAY), `long` replaces the long video's subject. Other dates: untouched.
@@ -189,6 +195,7 @@ export function loadInputs(root = '.') {
     override, extraDay: (process.env.EXTRA_UPLOAD_DAY || '').trim(), mantras: loadMantras(root), facts: process.env.FACTS !== 'off', factsLogged, factsReview,
     ramayan: { ...seriesState(root), logged: ramayanLogged },
     kahani: { ...kahaniState(root), logged: kahaniLogDates(log) }, // Bhakt aur Bhagwan Ki Kahani (KAHANI=off pauses it)
+    jab: { ...jabState(root), logged: jabLogDates(log) }, // Jab... Pauranik Katha (JAB=off pauses it)
     library: bhajanLibrary(root) };
 }
 
@@ -360,6 +367,10 @@ export function planDay(date, inputs = {}) {
   // KAHANI_FROM, beside the facts / Ramayan Short; never on a movie or override day; a logged one counts first.
   const kah = kahaniCandidate(date, inputs, { wd, movie, override: ov });
   if (kah) cands.push(kah);
+  // Jab... Pauranik Katha (owner, 5 Dec 2026; scripts/jab-series.mjs): 08:00 every day from JAB_FROM, in place of the
+  // retired Kailash Parivar / Shri Krishna POV slot; never on a movie or override day; a logged one counts first.
+  const jab = jabCandidate(date, inputs, { wd, movie, override: ov });
+  if (jab) cands.push(jab);
   if (ram) cands.push(ram);
   else if (inputs.factsLogged?.has(date) || factsOn) {
     cands.push({ slot: 'facts', kind: 'facts', logged: Boolean(inputs.factsLogged?.has(date)), what: 'pauranik facts / rahasya Short (17:00, made the evening before; scripts/facts.mjs, STORY.md "Facts Shorts")' });
