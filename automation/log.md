@@ -180,3 +180,4 @@
 2026-12-06 | status | 2026-12-06-status-ravi-pradosh-vrat | Ravi Pradosh Vrat | status Short variant 1 "Ravi Pradosh Vrat Status 2026 🙏" (12-20 s loop, download link), public 00:30 IST
 2026-12-06 | vichar | 2026-12-06-vichar-aisi-vaani-boliye-man-ka-aapa-khoy | Aaj ka vichar (संत कबीर) | vichar Short: photo post 2 card at 9:16 + cc-veena-bhairavi-varnam-2 (CC0/PD), no voice, YouTube synthetic true, public 09:00 IST
 2026-12-06 | shyamdaily | 2026-12-06-shyamdaily-khatu-shyam-darshan | Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani) | Daily darshan status Short "Shyam Baba Status" (12-20 s loop, real pandal stills, download link), public 06:30 IST2026-12-06T06:30
+2026-12-06 | ranisati | 2026-12-06-ranisati-rani-sati-dadi-darshan | Rani Sati Dadi ji (Jhunjhunu, Narayani Devi) | Daily darshan status Short "Jai Dadi Maa Rani Sati Status" (12-20 s loop, real photo + AI picture bank, labelled by number, download link), public 08:30 IST2026-12-06T08:30
