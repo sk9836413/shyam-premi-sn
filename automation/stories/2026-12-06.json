@@ -14,6 +14,23 @@
         "at": "2026-12-06T03:44:21.652Z"
       },
       "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-06-morning.jpg"
+    },
+    {
+      "key": "video",
+      "type": "video",
+      "source": "2026-12-06-status-ravi-pradosh-vrat",
+      "fb": {
+        "claim": {
+          "run": "47609608596.1",
+          "at": "2026-12-06T04:44:03.375Z"
+        }
+      },
+      "ig": {
+        "claim": {
+          "run": "47609608596.1",
+          "at": "2026-12-06T04:44:03.375Z"
+        }
+      }
     }
   ]
 }
