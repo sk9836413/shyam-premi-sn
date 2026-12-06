@@ -482,3 +482,4 @@
 - 2026-12-07-dhandhan-tida-gela-dadi-darshan | youtube: https://youtube.com/shorts/O_ijQdFGqmQ (public at 2026-12-07T05:00:00.000Z) | daily darshan Short (dhandhan), made 06 Dec 18:51 IST | social: fb: https://www.facebook.com/reel/1152789547643940 (scheduled 2026-12-07T13:00:00.000Z) | ig: pending 2026-12-07T05:00:00.000Z
 - 2026-12-06-evening-rameshwaram-jyotirlinga-darshan | instagram: https://www.instagram.com/reel/Dgm9wbZhApc/
 - 2026-12-07-jab-01-bhim-hanuman-poonch | claim: 2026-12-07 jab by run 47654035176.1 at 2026-12-06T13:54:50.378Z
+- 2026-12-07-jab-01-bhim-hanuman-poonch | youtube: https://youtube.com/shorts/RyypRA6Tk3Y (public at 2026-12-07T02:30:00.000Z) | facts jab/cinematic, 42 s, made 06 Dec 19:25 IST | social: fb: https://www.facebook.com/reel/2183086019234758 (scheduled 2026-12-07T02:30:00.000Z) | ig: pending 2026-12-07T02:30:00.000Z
