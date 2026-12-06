@@ -465,3 +465,4 @@
 - 2026-12-06-morning-kedarnath-jyotirlinga-darshan | youtube: https://youtube.com/shorts/M02JpVYn1ow | social: fb: https://www.facebook.com/reel/1849249952871564 (scheduled 2026-12-06T05:00:00.000Z) | ig: https://www.instagram.com/reel/Dgl9obVqRQS/
 - 2026-12-06-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DgmDY-HJ0BC/
 - 2026-12-06-evening-rameshwaram-jyotirlinga-darshan | claim: 2026-12-06 evening by run 47611993163.1 at 2026-12-06T06:02:41.341Z
+- 2026-12-06-evening-rameshwaram-jyotirlinga-darshan | youtube: https://youtube.com/shorts/J4cXNm9iZUk (public at 2026-12-06T13:30:00.000Z) | social: fb: https://www.facebook.com/reel/1855059025534444 (scheduled 2026-12-06T15:00:00.000Z) | ig: pending 2026-12-06T13:30:00.000Z

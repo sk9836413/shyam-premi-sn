@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-06-evening-rameshwaram-jyotirlinga-darshan",
+  "title": "Rameshwaram Dham Darshan",
+  "kicker": "Char Dham · Shiv ji",
+  "playlist": "Shiv ji ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "temple": "rameshwaram",
+  "hook": "Rameshwaram: Ram ne Shiv pooja kyun?",
+  "cover": "रामेश्वरम धाम",
+  "scenes": [
+    {
+      "prompt": "Close-up darshan of a dark stone Shivlinga on a brass yoni base in a South Indian temple sanctum, white vibhuti lines, bilva leaves and fresh flower garlands, brass diyas glowing behind, front-facing, symmetrical",
+      "tts": "रामेश्वरम धाम के दर्शन। श्री राम ने शिव जी को क्यों पूजा?",
+      "sub": "Rameshwaram Dham ke darshan. Shri Ram ne Shiv ji ko kyun pooja?",
+      "motion": "in",
+      "deity": true,
+      "hero": true,
+      "animate": "a very slow gentle camera push-in, the Shivlinga stays still and serene, the diya glow softly pulses, a few bilva leaves lie still in the foreground"
+    },
+    {
+      "prompt": "Long pillared corridor of the Ramanathaswamy temple at Rameswaram, Tamil Nadu, carved stone pillars, warm light, no text",
+      "tts": "तमिलनाडु का रामेश्वरम। चार धाम और ज्योतिर्लिंग, दोनों।",
+      "sub": "Tamil Nadu ka Rameshwaram. Char Dham aur Jyotirlinga, dono.",
+      "motion": "out",
+      "animate": "soft warm light shifts slowly on the stone pillars, a few devotees walk far away",
+      "real": true,
+      "real_image": "footage/rameshwaram/commons-grand-corridor-rameshwaram-temple-tamiln-b377ff.jpg"
+    },
+    {
+      "prompt": "Lord Rama, blue-skinned, in simple ascetic clothes with a bow on his shoulder, kneeling in prayer before a small Shivlinga on a sea shore at sunset, calm waves, Lakshmana standing respectfully behind, soft golden glow",
+      "tts": "मान्यता है, लंका जाने से पहले, श्री राम ने शिव पूजा की।",
+      "sub": "Manyata hai, Lanka jaane se pehle, Shri Ram ne Shiv pooja ki.",
+      "motion": "pan",
+      "animate": "gentle sea waves roll in slowly, the sunset light glows softly, the cloth of the clothes sways slightly in the breeze"
+    },
+    {
+      "prompt": "Evening aarti at a Shiv temple: a devotee holds a brass aarti thali with a lit diya, bilva leaves and flowers beside, soft golden glow, calm devotion, no text",
+      "tts": "बेटा, मन से एक दीया जलाओ। हर हर महादेव।",
+      "sub": "Beta, man se ek diya jalao. Har Har Mahadev.",
+      "motion": "in",
+      "animate": "the diya flame flickers softly, a thin line of incense smoke rises, flower petals rest gently on the thali"
+    },
+    {
+      "endcard": true,
+      "tts": "हर हर महादेव! दर्शन अच्छे लगें तो लाइक, शेयर और सब्सक्राइब करें। जय रामेश्वरम!",
+      "sub": "Har Har Mahadev! Darshan achhe lagein to Like, Share aur Subscribe karein. Jai Rameshwaram!"
+    }
+  ],
+  "youtube_title": "Rameshwaram Dham Darshan | रामेश्वरम धाम दर्शन #Shorts",
+  "youtube_description": "Rameshwaram Dham ke darshan: Tamil Nadu ka Ramanathaswamy Mandir, Char Dham aur barah Jyotirlingon mein ginti. Manyata hai ki Lanka jaane se pehle Shri Ram ne yahan Shiv ji ki pooja ki.\nरामेश्वरम धाम दर्शन, तमिलनाडु।\nहर हर महादेव 🙏\nChitra AI dwara banaye gaye hain (sanketik).\nJai Shree Shyam 🙏\nVideo achha laga ho to Like, Share aur Subscribe karein.\n#Rameshwaram #Jyotirlinga #HarHarMahadev #CharDham\n\nPhoto: rajaraman sundaram, CC BY 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Grand_corridor,rameshwaram_temple,tamilnadu_-_panoramio.jpg)",
+  "youtube_tags": "Rameshwaram darshan, रामेश्वरम दर्शन, Rameshwaram mandir, रामेश्वरम मंदिर, Rameshwaram dham, रामेश्वरम धाम, Ramanathaswamy temple, Rameshwaram Jyotirlinga, रामेश्वरम ज्योतिर्लिंग, Char Dham, चार धाम, Har Har Mahadev, हर हर महादेव",
+  "instagram_caption": "Rameshwaram Dham ke darshan 🙏 Char Dham aur Jyotirlinga, jahan Shri Ram ne Shiv ji ki pooja ki (manyata). Har Har Mahadev!\n#Rameshwaram #Jyotirlinga #HarHarMahadev #CharDham #TamilNadu\nVideo achha laga ho to Like, Share aur Follow karein.\n\nPhoto: rajaraman sundaram, CC BY 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Grand_corridor,rameshwaram_temple,tamilnadu_-_panoramio.jpg)",
+  "facebook_caption": "हर हर महादेव 🙏 क्या आपने कभी रामेश्वरम धाम के दर्शन किए हैं?\nतमिलनाडु के रामेश्वरम में चार धाम और बारह ज्योतिर्लिंग, दोनों की गिनती होती है (मान्यता)।\n#ShreeRam #JaiShreeRam #Rameshwaram\n\nPhoto: rajaraman sundaram, CC BY 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Grand_corridor,rameshwaram_temple,tamilnadu_-_panoramio.jpg)",
+  "music": {
+    "id": "cc-tambura-eb-temple-bells",
+    "mood": "calm",
+    "title": "Tambura in Eb with temple bells",
+    "licence": "original arrangement of CC0 / public-domain-dedicated recordings (Shyam Premi SN, music/build-library.mjs)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": true
+  }
+}
