@@ -471,3 +471,4 @@
 - 2026-12-07-status-masik-shivratri | claim: 2026-12-07 status by run 47611993163.1 at 2026-12-06T07:34:34.659Z
 - 2026-12-07-status-masik-shivratri | youtube: https://youtube.com/shorts/7utcg2vRvUg (public at 2026-12-06T19:00:00.000Z) | status variant, made 06 Dec 13:04 IST | social: fb: https://www.facebook.com/reel/1149548227881995 (scheduled 2026-12-06T19:00:00.000Z) | ig: pending 2026-12-06T19:00:00.000Z
 - 2026-12-07-status-masik-shivratri-trial | instagram trial reel (SS_PERFORMANCE) of 2026-12-07-status-masik-shivratri, made 06 Dec 13:06 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-07T03:30:00.000Z
+- 2026-12-06-facts-ramayan-09-aushadhi-parvat-do-baar | instagram: https://www.instagram.com/reel/DgmwBn8J4fG/
