@@ -1,0 +1,107 @@
+{
+  "format": "facts",
+  "series": "kahani",
+  "variant": "kahani",
+  "slot": "kahani",
+  "art": "illustrated",
+  "release": "2026-12-07",
+  "publish_at": "13:00",
+  "topic": "kahani-02-shabari-ber",
+  "slug": "2026-12-07-kahani-02-shabari-ber",
+  "title": "Shabari ke Ber",
+  "kicker": "Bhakt Kahani 2",
+  "playlist": "Bhakt aur Bhagwan Ki Kahani",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Ram",
+  "bed": "devotional",
+  "style": "warm hand-drawn storybook illustration, clean outlines, soft golden morning light, gentle expressive faces, traditional Indian forest ashram setting, no text, no letters, no writing",
+  "hook": "Shri Ram aur Shabari ke ber",
+  "cover": "शबरी के बेर",
+  "source": "Shri Ramcharitmanas, Aranya Kand, Doha 34",
+  "deity": "Shri Ram / Shabari",
+  "summary": "Bhakt Kahani 2: Shabari ne Ram ko prem se phal khilaye; chakhe ber lok parampara ke; sabak: prem (Ramcharitmanas, Doha 34)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "animate": "Shabari smiles softly and a gentle breeze moves the leaves behind her",
+      "prompt": "warm close-up portrait of Shabari, an elderly devotee in simple white cotton saree, her kind wrinkled face glowing with joy, holding a leaf bowl of ber, forest ashram behind her, no text",
+      "tts": "श्री राम ने शबरी के दिए बेर प्रेम से खाए!",
+      "sub": "Shri Ram ne Shabari ke diye ber prem se khaye!",
+      "motion": "in"
+    },
+    {
+      "beat": "bhakt",
+      "prompt": "elderly Shabari sweeping a forest path with a broom of twigs at dawn, flowers scattered along the path, a simple ashram of Matang rishi among tall trees, no text",
+      "tts": "शबरी मतंग ऋषि के आश्रम में रहती थीं। कहते हैं, वो बरसों से श्री राम की राह देखती थीं।",
+      "sub": "Shabari Matang rishi ke ashram mein rehti thin. Kehte hain, wo barson se Shri Ram ki raah dekhti thin.",
+      "motion": "pan"
+    },
+    {
+      "beat": "bhakt",
+      "prompt": "elderly Shabari with joyful tears and folded hands on the forest path, seeing in the distance the dark blue-complexioned Shri Ram in yellow pitambar with a bow, and Lakshman ji beside him, no text",
+      "tts": "जब राम और लक्ष्मण आए, तो शबरी ने उनके चरण धोए और प्रेम से बिठाया।",
+      "sub": "Jab Ram aur Lakshman aaye, to Shabari ne unke charan dhoye aur prem se bithaya.",
+      "motion": "in"
+    },
+    {
+      "beat": "bhog",
+      "animate": "Shri Ram gently lifts a fruit from the leaf bowl and Shabari watches with a joyful smile",
+      "prompt": "Shabari offering a leaf bowl of fruits, roots and ber to dark blue-complexioned Shri Ram in yellow pitambar seated on a simple mat, Lakshman ji beside him, warm light, no text",
+      "tts": "फिर शबरी ने कंद, मूल और फल श्री राम को दिए। रामचरितमानस में लिखा है, प्रभु ने प्रेम से खाए।",
+      "sub": "Phir Shabari ne kand, mool aur phal Shri Ram ko diye. Ramcharitmanas mein likha hai, Prabhu ne prem se khaye.",
+      "motion": "in"
+    },
+    {
+      "beat": "pariksha",
+      "prompt": "a close view of Shabari's hands holding a ber and a leaf bowl of ber, soft forest light, tender devotional mood, no text",
+      "tts": "लोक परंपरा कहती है कि शबरी हर बेर पहले चखती थीं, ताकि राम तक सिर्फ़ मीठे बेर पहुँचें।",
+      "sub": "Lok parampara kehti hai ki Shabari har ber pehle chakhti thin, taaki Ram tak sirf meethe ber pahunche.",
+      "motion": "pan"
+    },
+    {
+      "beat": "payoff",
+      "reveal": true,
+      "animate": "golden light glows softly around Shri Ram and Shabari as the leaves sway",
+      "prompt": "dark blue-complexioned Shri Ram in yellow pitambar smiling lovingly and praising the fruit as he eats from Shabari's leaf bowl, Shabari with folded hands and tears of joy, golden light, no text",
+      "tts": "श्री राम ने बार बार उन फलों की तारीफ़ की। शबरी का प्रेम उन्हें सबसे प्यारा लगा।",
+      "sub": "Shri Ram ne baar baar un phalon ki taareef ki. Shabari ka prem unhein sabse pyaara laga.",
+      "motion": "in"
+    },
+    {
+      "beat": "source",
+      "source_line": "Shri Ramcharitmanas, Aranya Kand, Doha 34",
+      "prompt": "an old palm-leaf manuscript of the Ramcharitmanas resting on a wooden stand beside a brass diya, soft warm light, calm devotional still life, no text, no letters, no writing",
+      "tts": "फल की बात रामचरितमानस में है, चखे हुए बेर की बात लोक परंपरा की है।",
+      "sub": "Shri Ramcharitmanas, Aranya Kand, Doha 34",
+      "motion": "out"
+    },
+    {
+      "beat": "sabak",
+      "moral": true,
+      "prompt": "a leaf bowl of ber with a single marigold beside a glowing diya on a simple mat, soft warm light, peaceful devotional still life, no text",
+      "tts": "सीख: सच्चे प्रेम से दिया छोटा सा भोग भी भगवान को सबसे प्रिय है।",
+      "sub": "Sabak: sachche prem se diya chhota sa bhog bhi Bhagwan ko sabse priya hai.",
+      "motion": "in"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री राम! शबरी की कथा का कौन सा पल आपको सबसे प्यारा लगता है? ऐसी भक्त कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Shri Ram! Shabari ki katha ka kaun sa pal aapko sabse pyaara lagta hai? Like, Share aur Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Ramcharitmanas (Aranya Kand, Doha 34), Shabari recalls Matang rishi's words when Ram and Lakshman arrive, washes their feet, seats them and offers kand, mool and phal; Prabhu eats them with love, praising them again and again. The tasted ber is from the folk tradition, not the Manas.",
+      "source": "Shri Ramcharitmanas, Aranya Kand, Doha 34",
+      "sources": [
+        "https://www.ramcharit.in/ramcharitmanas-aranya-kand-with-english-meaning-romanised-edition-with-english-translation-transliteration/",
+        "https://www.aajtak.in/religion/spirituality/story/ramcharitmanas-heart-warming-tale-of-lord-rama-and-shabri-half-eaten-ber-tlifdu-1882333-2024-02-19"
+      ]
+    }
+  ],
+  "youtube_title": "Shri Ram aur Shabari ke Ber | शबरी के बेर | Bhakt Kahani 2 #Shorts",
+  "youtube_description": "Shabari ne Shri Ram ko prem se phal khilaye. Ramcharitmanas mein Prabhu ne unhein prem se khaya.\nChakhe hue ber ki baat lok parampara ki hai.\nशबरी के बेर: सच्चे प्रेम से दिया छोटा सा भोग भी भगवान को सबसे प्रिय है।\nSource: Shri Ramcharitmanas, Aranya Kand, Doha 34\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi bhakt kathaon ke liye Like, Share aur Subscribe karein. Jai Shri Ram 🙏\n#bhakti #kahani #shriram #shabari",
+  "youtube_tags": "Shabari ke ber, शबरी के बेर, Shri Ram Shabari katha, राम शबरी कथा, Ramcharitmanas Aranya Kand, रामचरितमानस अरण्यकांड, bhakt aur bhagwan ki kahani, भक्त और भगवान की कहानी, bhakti kahani, भक्ति कहानी, Shabari, शबरी",
+  "instagram_caption": "Shri Ram ne Shabari ke diye ber prem se khaye! Manas mein phal ki baat hai, chakhe ber ki baat lok parampara ki. Sabak: sachche prem se diya chhota sa bhog bhi Bhagwan ko sabse priya hai.\nJai Shri Ram 🙏\n#ShreeRam #Bhakti #BhaktKahani #Shabari",
+  "facebook_caption": "जय श्री राम 🙏 शबरी की कथा का कौन सा पल आपको सबसे प्यारा लगता है?\nरामचरितमानस में लिखा है कि प्रभु ने प्रेम से फल खाए; चखे हुए बेर की बात लोक परंपरा की है।\nSabak: sachche prem se diya chhota sa bhog bhi Bhagwan ko sabse priya hai.\n#JaiShreeRam #Bhakti #BhaktKahani"
+}
