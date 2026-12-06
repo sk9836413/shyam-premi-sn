@@ -1,0 +1,88 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "cinematic",
+  "release": "2026-12-06",
+  "publish_at": "17:00",
+  "topic": "ramayan-09-aushadhi-parvat-do-baar",
+  "slug": "2026-12-06-facts-ramayan-09-aushadhi-parvat-do-baar",
+  "title": "Parvat do baar aaya",
+  "kicker": "Ramayan Tathya 9/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Ram",
+  "style": "hyper-real cinematic epic devotional film still, golden divine light, deep blue dramatic sky, rich saturated colours, traditional iconography, no text, no letters, no writing",
+  "hook": "Hanuman ji aushadhi parvat do baar laaye",
+  "cover": "औषधि पर्वत दो बार",
+  "cover_lines": ["औषधि पर्वत", "एक नहीं,", "दो बार!"],
+  "source": "Valmiki Ramayan, Yuddha Kand, Sarga 74 aur 102",
+  "deity": "Hanuman ji / Lakshman ji",
+  "summary": "Ramayan Tathya 9/60: Valmiki Ramayan mein Hanuman ji aushadhiyon ka parvat do baar laaye (Yuddha Kand, Sarga 74 aur 102)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Hanuman ji in his traditional vanara form, orange-vermilion body, golden mukut, clean-shaven vanara face, no beard, fierce devoted eyes, glowing herb-lit mountain far behind him in a deep blue twilight sky, no text",
+      "tts": "क्या आप जानते हैं? हनुमान जी औषधि पर्वत एक नहीं, दो बार लाए!",
+      "sub": "Kya aap jaante hain? Hanuman ji aushadhi parvat ek nahi, do baar laaye!",
+      "motion": "in",
+      "animate": "glowing herbs on the distant mountain shimmer and the golden mukut gleams"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Hanuman ji in traditional vanara form, clean-shaven vanara face, no beard, flying through a deep blue sky over the ocean carrying a glowing mountain of herbs on his raised palm, golden divine light, epic cinematic, no text",
+      "tts": "वाल्मीकि रामायण में हनुमान जी औषधियों का पर्वत दो बार लाए।",
+      "sub": "Valmiki Ramayan mein Hanuman ji aushadhiyon ka parvat do baar laaye.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "dark blue-complexioned Shri Ram and Lakshman ji lying peacefully still on a battlefield at dusk among resting vanara warriors, soft divine light, petals and dust in the air, respectful framing, no text",
+      "tts": "पहली बार इंद्रजीत के ब्रह्मास्त्र के बाद, जब राम-लक्ष्मण और सेना मूर्छित थी।",
+      "sub": "Pehli baar Indrajit ke Brahmastra ke baad, jab Ram-Lakshman aur sena moorchhit thi.",
+      "motion": "in"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Lakshman ji, a young noble prince with golden mukut, resting weak and calm on a bed of leaves in the vanara camp, Sushena the vaidya and Hanuman ji (traditional vanara form, clean-shaven vanara face, no beard) with folded hands beside him, dark blue-complexioned Shri Ram watching with love, warm lamp light, soft petals and light around him, no text",
+      "tts": "दूसरी बार जब रावण की शक्ति से लक्ष्मण जी घायल हुए।",
+      "sub": "Doosri baar jab Ravan ki shakti se Lakshman ji ghayal hue.",
+      "motion": "out",
+      "animate": "lamp light flickers softly across the faces and the leaves stir gently"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Yuddha Kand, Sarga 74 aur 102",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के युद्धकांड में है।",
+      "sub": "Valmiki Ramayan, Yuddha Kand, Sarga 74 aur 102",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "Hanuman ji with folded hands in front of dark blue-complexioned Shri Ram in a peaceful golden-hour forest, clean-shaven vanara face, no beard, hopeful devotional mood, cinematic divine light, no text",
+      "tts": "सेवा एक बार करके रुक नहीं जाती; ज़रूरत पड़े तो बार बार हाज़िर रहती है।",
+      "sub": "Seva ek baar karke ruk nahi jaati; zaroorat pade to baar baar haazir rehti hai.",
+      "motion": "in",
+      "animate": "golden light drifts through the leaves and Hanuman ji's gada glints softly"
+    },
+    {
+      "endcard": true,
+      "tts": "जय बजरंगबली! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Bajrangbali! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In Valmiki Ramayan, Hanuman brings the mountain of herbs twice: first after Indrajit's Brahmastra leaves Rama, Lakshmana and the army senseless (Yuddha Kand, Sarga 74, Jambavan sends him to the Himalayas; the herbs revive them), and again when Lakshmana is struck by Ravana's shakti (Sarga 102, Hanuman uproots the mountain of herbs, 6.102.30).",
+      "source": "Valmiki Ramayan, Yuddha Kand, Sarga 74 aur 102",
+      "sources": ["https://heritage.iitk.ac.in/VRAM/6.102.30", "https://www.sanskritdocuments.org/sites/valmikiramayan/yuddha/sarga74/yuddha_74_prose.htm"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 9/60: Parvat do baar aaya | रामायण तथ्य 9: औषधि पर्वत #Shorts",
+  "youtube_description": "Ramayan Tathya 9/60: Valmiki Ramayan mein Hanuman ji aushadhiyon ka parvat do baar laaye.\nPehli baar Indrajit ke Brahmastra ke baad, doosri baar jab Ravan ki shakti se Lakshman ji ghayal hue.\nवाल्मीकि रामायण, युद्धकांड: हनुमान जी और औषधि पर्वत।\nSource: Valmiki Ramayan, Yuddha Kand, Sarga 74 aur 102\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Bajrangbali 🙏\n#ramayan #facts #hanuman #jaibajrangbali",
+  "youtube_tags": "Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, वाल्मीकि रामायण, Hanuman ji, हनुमान जी, Sanjeevani, औषधि पर्वत, Lakshman ji, Ramayan Tathya",
+  "instagram_caption": "Hanuman ji aushadhi parvat ek nahi, do baar laaye! Pehli baar Indrajit ke Brahmastra ke baad, doosri baar jab Lakshman ji ghayal hue (Valmiki Ramayan, Yuddha Kand, Sarga 74 aur 102). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiBajrangbali #Hanuman #RamayanFacts",
+  "facebook_caption": "जय बजरंगबली 🙏 क्या आप जानते थे कि हनुमान जी औषधि पर्वत एक नहीं, दो बार लाए?\nवाल्मीकि रामायण, युद्धकांड का प्रसंग।\nValmiki Ramayan, Yuddha Kand, Sarga 74 aur 102.\n#HanumanJi #JaiHanuman #Bhakti"
+}
