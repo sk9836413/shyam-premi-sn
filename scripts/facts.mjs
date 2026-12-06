@@ -261,15 +261,24 @@ const istHM = (ms) => new Date(ms + IST).toISOString().slice(11, 16);
 export const KAGGLE_WINDOWS = [['09:00', '11:30'], ['18:30', '21:00']];
 export const inKaggleWindow = (hm) => KAGGLE_WINDOWS.some(([a, b]) => hm >= a && hm < b);
 
-/** The slots the facts job makes, in the order it makes them (one Short per run; the evening runs repeat every 30 min,
- *  so the second Short of a day is made by the next run): `at` = public time, `cutoff` = the latest IST time a Short of
+/** The slots the facts job makes (one Short per run): `at` = public time, `cutoff` = the latest IST time a Short of
  *  TODAY is still started (a missed evening-before run; it takes 1-3 h). Bhakt aur Bhagwan Ki Kahani: owner, 4 Dec 2026.
- *  Jab... Pauranik Katha (owner, 5 Dec 2026) goes first: it is public earliest (08:00). */
+ *  Jab... Pauranik Katha: owner, 5 Dec 2026. Order of making (factsDue, fix of 6 Dec 2026): a slot whose Short failed
+ *  the pronunciation gate waits behind the fresh ones, then the earliest public time first (jab 08:00, kahani 13:00,
+ *  facts 17:00). Before, the fixed order jab -> facts -> kahani with only ~2 facts-job runs a day (the GitHub schedule
+ *  rarely fires; the 10:43 and 18:46 IST dispatches do) let a failed Ramayan Short starve the kahani slot (6 Dec 2026
+ *  had no kahani Short). The facts job now also chains itself (daily.yml "Next facts Short") while a fresh slot is due. */
 export const JOB_SLOTS = { [JAB_SLOT]: { at: JAB_AT, cutoff: '05:00' }, facts: { at: PUBLISH_AT, cutoff: '14:00' }, [KAHANI_SLOT]: { at: KAHANI_AT, cutoff: '10:00' } };
 export const KAHANI_SKIPS = 2; // pronunciation-gate skips of a day's kahani Short before the job leaves that day alone
 export const JAB_SKIPS = 2; // the same for a day's jab Short
 /** The job slot a spec file of a day belongs to: `<day>-kahani-*` kahani, `<day>-jab-*` jab, every other file facts. */
 export const fileSlot = (file, day) => (file.startsWith(`${day}-kahani-`) ? KAHANI_SLOT : file.startsWith(`${day}-jab-`) ? JAB_SLOT : 'facts');
+/** How often the Short of `day`'s `slot` failed the pronunciation gate (published.md "- <slug> | skipped: " lines; the
+ *  slugs are <day>-jab-*, <day>-kahani-* and <day>-facts-*). */
+export const slotSkips = (pub, day, slot) => {
+  const pre = slot === JAB_SLOT ? 'jab' : slot === KAHANI_SLOT ? 'kahani' : 'facts';
+  return (pub.match(new RegExp(`^- ${day}-${pre}-\\S+ \\| skipped: `, 'gm')) || []).length;
+};
 
 /**
  * What the `facts` job makes now: today's Short when it is planned, not made yet and still ahead of its slot's cutoff
@@ -295,45 +304,49 @@ export function factsDue({ root = '.', today = istToday(), now = Date.now(), inp
   const why = [];
   for (const day of [today, addDays(today, 1)]) {
     const plan = planDay(day, inputs).uploads;
+    const cands = [];
     for (const [slot, js] of Object.entries(JOB_SLOTS)) {
       if (day === today && hm >= js.cutoff) continue;
       const up = plan.find((u) => u.slot === slot);
       if (!up) { why.push(`${day}: no ${slot} slot`); continue; }
       if (new RegExp(`^${day} \\| ${slot} \\|`, 'm').test(log)) { why.push(`${day}: ${slot} already scheduled`); continue; }
+      cands.push({ slot, js, up, skips: slotSkips(pub, day, slot) });
+    }
+    // a slot that failed the gate never blocks the others; then the earliest public time (the tightest cutoff) first
+    cands.sort((a, b) => a.skips - b.skips || a.js.at.localeCompare(b.js.at));
+    for (const { slot, up, skips } of cands) {
       const kah = slot === KAHANI_SLOT;
       const f = files.find((x) => x.startsWith(`${day}-`) && fileSlot(x, day) === slot);
-      if (f) return { ...info(path.posix.join(SPEC_DIR, f)), gpu };
+      if (f) return { ...info(path.posix.join(SPEC_DIR, f)), skips, gpu };
       if (slot === JAB_SLOT) {
         // Jab... Pauranik Katha: the next item of automation/jab-series.json, in order. A day whose Short failed the
         // pronunciation gate JAB_SKIPS times is left alone (the item goes out the next day; the gate never loosens).
-        const skips = (pub.match(new RegExp(`^- ${day}-jab-\\S+ \\| skipped: `, 'gm')) || []).length;
         if (skips >= JAB_SKIPS) { why.push(`${day}: the jab Short failed the pronunciation gate ${skips} times`); continue; }
         const st = jabState(root);
         if (!st.next) { why.push(`${day}: the jab series is complete`); continue; }
         return withTask({ mode: 'write', slot, release: day, publish_at: JAB_AT, topic: st.next.id, variant: 'jab', art: 'cinematic', series: 'jab',
-          item: st.next.n, total: st.total, file: jabFile(day, st.next), slug: jabSlug(day, st.next), brief: jabBrief(st.next, st.total, day), gpu });
+          item: st.next.n, total: st.total, file: jabFile(day, st.next), slug: jabSlug(day, st.next), brief: jabBrief(st.next, st.total, day), skips, gpu });
       }
       if (kah) {
         // Bhakt aur Bhagwan Ki Kahani: the next item of automation/kahani-series.json, in order. A day whose Short failed
         // the pronunciation gate KAHANI_SKIPS times is left alone (the item goes out the next day; the gate never loosens).
-        const skips = (pub.match(new RegExp(`^- ${day}-kahani-\\S+ \\| skipped: `, 'gm')) || []).length;
         if (skips >= KAHANI_SKIPS) { why.push(`${day}: the kahani Short failed the pronunciation gate ${skips} times`); continue; }
         const st = kahaniState(root);
         if (!st.next) { why.push(`${day}: the kahani series is complete`); continue; }
         return withTask({ mode: 'write', slot, release: day, publish_at: KAHANI_AT, topic: st.next.id, variant: 'kahani', art: 'illustrated', series: 'kahani',
-          item: st.next.n, total: st.total, file: kahaniFile(day, st.next), slug: kahaniSlug(day, st.next), brief: kahaniBrief(st.next, st.total, day), gpu });
+          item: st.next.n, total: st.total, file: kahaniFile(day, st.next), slug: kahaniSlug(day, st.next), brief: kahaniBrief(st.next, st.total, day), skips, gpu });
       }
       if (up.kind === 'ramayan') {
         // Ramayan Ke Rochak Tathya (STORY.md section 11): the next item of automation/ramayan-series.md, in order
         const st = seriesState(root);
         if (!st.next) { why.push(`${day}: the Ramayan series is complete`); continue; }
         return withTask({ mode: 'write', slot, release: day, publish_at: PUBLISH_AT, topic: st.next.id, variant: 'ramayan', art: artFor(day, factsHistory(root)), series: 'ramayan',
-          item: st.next.n, total: st.total, brief: ramayanBrief(st.next, st.total), gpu });
+          item: st.next.n, total: st.total, brief: ramayanBrief(st.next, st.total), skips, gpu });
       }
       const topics = loadTopics(root);
       const p = pickTopic(day, { topics, history: factsHistory(root), log, festivals: inputs.festivalList || [] });
       if (!p.topic) { why.push(`${day}: no topic left in the bank`); continue; }
-      return withTask({ mode: 'write', slot, release: day, publish_at: PUBLISH_AT, topic: p.topic.id, variant: p.variant, art: p.art, gpu });
+      return withTask({ mode: 'write', slot, release: day, publish_at: PUBLISH_AT, topic: p.topic.id, variant: p.variant, art: p.art, skips, gpu });
     }
   }
   return { mode: 'none', why: why.join('; ') || 'nothing due', gpu };

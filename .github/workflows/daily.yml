@@ -2456,6 +2456,9 @@ jobs:
     if: always() && needs.story.outputs.facts == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 240
+    permissions:
+      contents: write
+      actions: write # "Next facts Short": starts the next run while a fresh slot is still due (fix of 6 Dec 2026)
     concurrency:
       group: shyam-facts
       cancel-in-progress: false
@@ -2755,6 +2758,24 @@ jobs:
           git add automation/log.md automation/published.md "story/published/$SLUG.json" "$F"
           git commit -qm "Facts Short $SLUG scheduled for $rel ${{ steps.spec.outputs.publish_at }}"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 10; done
+
+      # The facts job makes ONE Short per run, but only ~2 runs a day reach it (the GitHub schedule rarely fires; the
+      # 10:43 and 18:46 IST dispatches do) for 3 slots (jab 08:00, kahani 13:00, facts 17:00): on 6 Dec 2026 no kahani
+      # Short was made. So when another FRESH slot (no pronunciation-gate skip yet) is still due, start the next run
+      # (slot=facts = the facts job only). Bounded: a slot this run just tried again (no progress) or one that failed the
+      # gate already is never chained; it waits for the next natural run.
+      - name: Next facts Short
+        if: '!cancelled() && !inputs.dry_run && inputs.facts_spec == '''' && (steps.d.outputs.mode == ''write'' || steps.d.outputs.mode == ''produce'')'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TRIED: ${{ steps.d.outputs.slug }}
+        run: |
+          git fetch -q origin main && git checkout -q origin/main -- automation/log.md automation/published.md
+          node scripts/facts.mjs due > "$RUNNER_TEMP/next.json" || { echo "::warning::facts.mjs due failed"; exit 0; }
+          read -r mode slug skips < <(node -p "const d=require(process.env.RUNNER_TEMP+'/next.json'); [d.mode, d.slug || '-', d.skips ?? 0].join(' ')")
+          echo "- Next facts Short: $mode $slug (gate skips $skips)" >> "$GITHUB_STEP_SUMMARY"
+          if [ "$mode" = none ] || [ "$slug" = "$TRIED" ] || [ "$skips" != 0 ]; then echo "- No chained run" >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          gh workflow run daily.yml -R "$GITHUB_REPOSITORY" --ref main -f slot=facts             && echo "- Chained run started for $slug" >> "$GITHUB_STEP_SUMMARY"             || echo "::warning::Could not start the next facts run"
 
   # Weekly measurement of the "max 3 uploads a day" change (scripts/growth-compare.mjs -> automation/growth.md): on Monday
   # (IST) morning runs, the average views per Short of 2-8 Nov (before) vs 10-16 Nov and the last 7 days, plus the
