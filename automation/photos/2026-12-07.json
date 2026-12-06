@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-07",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "rudranath",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/rudranath/commons-aerial-view-of-the-rudranath-temple-panc-e46533.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-07T01:00:00.000Z",
+      "igAt": "2026-12-07T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-07-1-1.jpg"
+      ],
+      "caption": "सुप्रभात 🙏 सोमवार का दिन महादेव के नाम।\nउत्तराखंड के पंच केदार में से एक, रुद्रनाथ मंदिर का ऊपर से दिखता दृश्य।\nहिमालय की गोद में बसा यह मंदिर शांति और भक्ति का स्थान माना जाता है।\nहर हर महादेव।\nAapne Panch Kedar mein se kaunse Kedar ke darshan kiye hain?\n\n📷 Photo: Ms Sarah Welch, CC0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Rudranath_temple,_Panch_Kedar,_Uttarakhand.jpg\n\n#JaiShreeShyam #Rudranath #PanchKedar #Uttarakhand #HarHarMahadev",
+      "fbCaption": "सुप्रभात 🙏 हर हर महादेव। क्या आपने कभी पंच केदार में से किसी केदार के दर्शन किए हैं?\nउत्तराखंड का रुद्रनाथ मंदिर हिमालय की गोद में बसा है।\nसोमवार का दिन महादेव को समर्पित है।\n\n📷 Photo: Ms Sarah Welch, CC0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Rudranath_temple,_Panch_Kedar,_Uttarakhand.jpg\n\n#Mahadev #HarHarMahadev #Rudranath",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1632024705607160",
+        "scheduled": "2026-12-07T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-07T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": null,
+      "quote": 7,
+      "ai": true,
+      "bank": "brand/photo-bank/khatu/owner-20261201-04ab2b-03.jpg",
+      "photos": [],
+      "source": "claude",
+      "fbAt": "2026-12-07T03:30:00.000Z",
+      "igAt": "2026-12-07T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-07-2-1.jpg"
+      ],
+      "caption": "आज का विचार 🪔\nयदा यदा हि धर्मस्य ग्लानिर्भवति भारत।\nअभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥\n(श्रीमद्भगवद्गीता 4.7)\nMatlab: Jab-jab dharm kamzor hota hai, tab-tab Bhagwan dharm ki raksha ke liye aate hain.\nShyam Baba ki yeh sanketik tasveer aaj ke vichar ke saath.\nAapko Gita ka kaunsa shlok kathin samay mein sabse zyada sahara deta hai?\n\nChitra AI dwara banaya gaya hai (sanketik).\n\n#AajKaVichar #JaiShreeShyam #KhatuShyam #BhagavadGita #GitaGyan",
+      "fbCaption": "आज का विचार 🪔 इस विचार की कौन सी बात आज आपके मन को छू गई?\n“यदा यदा हि धर्मस्य ग्लानिर्भवति भारत। अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥” — श्रीमद्भगवद्गीता 4.7\nJab-jab dharm kamzor hota hai, tab-tab Bhagwan dharm ki raksha ke liye aate hain.\n\nChitra AI dwara banaya gaya hai (sanketik).\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1632024755607155",
+        "scheduled": "2026-12-07T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-07T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}

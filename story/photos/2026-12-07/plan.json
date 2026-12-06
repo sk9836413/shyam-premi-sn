@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-07",
+  "weekday": "Somvar",
+  "festival": null,
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-12-07T01:00:00.000Z",
+      "igAt": "2026-12-07T03:43:00.000Z",
+      "kind": "darshan",
+      "temple": "rudranath",
+      "templeName": "Rudranath, Uttarakhand",
+      "category": "shiv",
+      "photos": [
+        {
+          "file": "footage/rudranath/commons-aerial-view-of-the-rudranath-temple-panc-e46533.jpg",
+          "credit": "Photo: Ms Sarah Welch, CC0, via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Rudranath_temple,_Panch_Kedar,_Uttarakhand.jpg",
+          "licence": "CC0",
+          "author": "Ms Sarah Welch",
+          "title": "File:Aerial view of the Rudranath temple, Panch Kedar, Uttarakhand.jpg"
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    },
+    {
+      "n": 2,
+      "fbAt": "2026-12-07T03:30:00.000Z",
+      "igAt": "2026-12-07T05:13:00.000Z",
+      "kind": "vichar",
+      "quote": 7,
+      "quoteText": {
+        "dev": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत।\nअभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥",
+        "source": "श्रीमद्भगवद्गीता 4.7",
+        "roman": "Yada yada hi dharmasya glanir bhavati Bharata",
+        "meaning": "Jab-jab dharm kamzor hota hai, tab-tab Bhagwan dharm ki raksha ke liye aate hain."
+      },
+      "templeName": "Shyam Baba",
+      "bank": "brand/photo-bank/khatu/owner-20261201-04ab2b-03.jpg",
+      "write": [
+        "caption",
+        "hashtags"
+      ]
+    }
+  ]
+}
