@@ -461,3 +461,4 @@
 - 2026-12-06-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgloCUws3yY/
 - 2026-12-06-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/Dgl1tPlhdUN/
 - 2026-12-06-status-ravi-pradosh-vrat-trial | instagram: https://www.instagram.com/reel/Dgl5F3VBnQO/ (trial reel, SS_PERFORMANCE)
+- 2026-12-06-morning-kedarnath-jyotirlinga-darshan | claim: 2026-12-06 morning by run 47604714782.1 at 2026-12-06T04:09:18.528Z
