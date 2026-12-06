@@ -187,3 +187,4 @@
 2026-12-06 | facts | 2026-12-06-facts-ramayan-09-aushadhi-parvat-do-baar | Hanuman ji / Lakshman ji | Ramayan Tathya 9/60: Valmiki Ramayan mein Hanuman ji aushadhiyon ka parvat do baar laaye (Yuddha Kand, Sarga 74 aur 102) (variant ramayan, art cinematic, 37 s)
 2026-12-07 | status | 2026-12-07-status-masik-shivratri | Masik Shivratri | status Short variant 1 "Masik Shivratri Status 2026 🙏" (12-20 s loop, download link), public 00:30 IST
 2026-12-07 | shyamdaily | 2026-12-07-shyamdaily-khatu-shyam-darshan | Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani) | Daily darshan status Short "Jai Shree Shyam Status" (12-20 s loop, real pandal stills, download link), public 06:30 IST2026-12-07T06:30
+2026-12-07 | vichar | 2026-12-07-vichar-yada-yada-hi-dharmasya-glanir-bhavati | Aaj ka vichar (श्रीमद्भगवद्गीता 4.7) | vichar Short: photo post 2 card at 9:16 + cc-veena-kiravani-alapana-1 (CC0/PD), no voice, YouTube synthetic true, public 09:00 IST
