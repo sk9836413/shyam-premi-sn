@@ -476,3 +476,4 @@
 - 2026-12-07-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/n5DFmVJ1kek (public at 2026-12-07T01:00:00.000Z) | daily darshan Short (shyamdaily), made 06 Dec 18:48 IST | social: fb: https://www.facebook.com/reel/1632588574749445 (scheduled 2026-12-07T01:00:00.000Z) | ig: pending 2026-12-07T01:00:00.000Z
 - 2026-12-07-vichar-yada-yada-hi-dharmasya-glanir-bhavati | claim: 2026-12-07 vichar by run 47654037684.1 at 2026-12-06T13:19:15.605Z
 - 2026-12-07-vichar-yada-yada-hi-dharmasya-glanir-bhavati | youtube: https://youtube.com/shorts/kPjc1X4_hoA (public at 2026-12-07T03:30:00.000Z) | vichar Short, made 06 Dec 18:49 IST
+- 2026-12-07-ranisati-rani-sati-dadi-darshan | claim: 2026-12-07 ranisati by run 47654035176.1 at 2026-12-06T13:20:00.940Z
