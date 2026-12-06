@@ -45,6 +45,9 @@ export function topic({ slug, title, day, slot }) {
   return { slug, day: day || p.day, slot: slot || p.slot, title: romanTitle(title), titleWords: t, subject: [...new Set([...t, ...words(p.rest)])] };
 }
 
+// The weekly Bhakt aur Bhagwan Ki Kahani episode (owner, 6 Dec 2026; STORY.md section 13) is the full story of one of
+// that week's kahani Shorts, linked from it by design: the two never clash.
+const kahaniId = (slug) => String(slug || '').match(/(kahani-\d{2}-[a-z0-9-]+)$/)?.[1];
 /** Clashes of `video` with `others` (topic() objects): [{ other, why }] (unit-tested). */
 export function clashes(video, others) {
   const out = [];
@@ -58,6 +61,7 @@ export function clashes(video, others) {
     // The daily darshan series (scripts/daily-darshan.mjs; owner, 30 Nov 2026) repeat their subject every day by design:
     // they never block another upload's subject (the evening Khatu / Rani Sati darshan stays free).
     if (DARSHAN_SLOTS.includes(o.slot)) continue;
+    if (kahaniId(v.slug) && kahaniId(v.slug) === kahaniId(o.slug) && (v.slot === 'long' || o.slot === 'long')) continue;
     const sameWords = v.titleWords.length > 0 && v.titleWords.length === o.titleWords.length && v.titleWords.every((w) => o.titleWords.includes(w));
     const formatted = (x) => (x.status || ['status', 'eve', 'statusday', 'movie'].includes(x.slot)); // festival status variants share words by design
     let why = '';

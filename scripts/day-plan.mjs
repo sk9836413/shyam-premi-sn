@@ -88,7 +88,7 @@ import { DAY_THEMES } from './status-themes.mjs';
 import { loadMantras, mantraFor } from './mantra.mjs';
 import { addSeries, allSeriesInputs, morningFallback, seriesTables } from './series-plan.mjs';
 import { ramayanLogDates, seriesState } from './ramayan-series.mjs';
-import { KAHANI_AT, KAHANI_RANK, kahaniCandidate, kahaniLogDates, seriesState as kahaniState } from './kahani-series.mjs';
+import { KAHANI_AT, KAHANI_RANK, kahaniCandidate, kahaniLogDates, kahaniLongFor, kahaniShortsOf, seriesState as kahaniState } from './kahani-series.mjs';
 import { JAB_AT, JAB_RANK, jabCandidate, jabLogDates, seriesState as jabState } from './jab-series.mjs';
 
 const WEEKDAY = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
@@ -194,7 +194,7 @@ export function loadInputs(root = '.') {
   return { ...seriesIn, festivals, festivalList: list, placements: placements(list), movies, kalyug: process.env.KALYUG === 'on', kalyugLogged, longs: longsOf(log), today: istToday(),
     override, extraDay: (process.env.EXTRA_UPLOAD_DAY || '').trim(), mantras: loadMantras(root), facts: process.env.FACTS !== 'off', factsLogged, factsReview,
     ramayan: { ...seriesState(root), logged: ramayanLogged },
-    kahani: { ...kahaniState(root), logged: kahaniLogDates(log) }, // Bhakt aur Bhagwan Ki Kahani (KAHANI=off pauses it)
+    kahani: { ...kahaniState(root), logged: kahaniLogDates(log), shorts: kahaniShortsOf(log) }, // Bhakt aur Bhagwan Ki Kahani (KAHANI=off pauses it)
     jab: { ...jabState(root), logged: jabLogDates(log) }, // Jab... Pauranik Katha (JAB=off pauses it)
     library: bhajanLibrary(root) };
 }
@@ -447,6 +447,13 @@ function longUpload(date, inputs, movie, ov) {
   if (j.songs) {
     return { slot: 'long', kind: 'jukebox', topic: j.key, jukebox: j.key,
       what: `${j.key} bhajan jukebox long video: ${j.songs} full-length QA-passed ${j.key} bhajans back to back, chapters + lyric captions, bank pictures brand/photo-bank/${j.bank} (made the evening before by daily.yml job jukebox, scripts/jukebox.mjs; public ${DAWN.long} IST)` };
+  }
+  // Bhakt aur Bhagwan Ki Kahani weekly long episode (owner, 6 Dec 2026): Saturdays, the full story of the week's newest
+  // kahani Short (scripts/kahani-series.mjs kahaniLongFor), written by the long job (STORY.md section 13).
+  const kl = movie ? null : kahaniLongFor(date, inputs);
+  if (kl) {
+    return { slot: 'long', kind: 'long', topic: `kahani-long:${kl.id}`, series: 'kahani', item: kl.id,
+      what: `KAHANI WEEKLY LONG EPISODE: the full story of item "${kl.id}" of automation/kahani-series.json (its Short went out ${kl.short}) as a 9-15 min 16:9 3D animated play with dialogue. Follow automation/STORY.md section 13 "Weekly long episode" (not the section 5 subject order): slug ${date}-long-${kl.id}, "series": "kahani", "topic": "${kl.id}", playlist "Bhakt aur Bhagwan Ki Kahani"; re-check the story and source with WebSearch/WebFetch first` };
   }
   return null;
 }

@@ -184,3 +184,84 @@ export function checkKahaniSpec(s, items = []) {
   need(!extra.length, `numbers not in the item (no invented numbers, ages or amounts): ${extra.join(', ')}`);
   return e;
 }
+
+// ---- Weekly long episode (owner, 6 Dec 2026; STORY.md section 13 "Weekly long episode") ------------------------------
+// The full story of one series item as a 9-15 min 16:9 3D animated play (story/long/scenes.json, "series": "kahani",
+// rendered by story/render-long.mjs). validate.mjs keeps every long-video rule and changes only the sizes below.
+export const LONG = { seconds: [540, 900], scenes: [50, 110], images: [12, 18], chapters: [5, 10], uses: 7 };
+export const LONG_DIALOGUE_MIN = { bhakt: 6, bhagwan: 3 };
+
+/** The kahani rules of a weekly long episode; items = loadSeries(). Problems (empty = OK). */
+export function checkKahaniLong(s, items = []) {
+  const e = [];
+  const need = (ok, msg) => { if (!ok) e.push(msg); };
+  const it = items.find((x) => x.id === s.topic);
+  need(it, `topic: the item id of automation/kahani-series.json the plan named (is "${s.topic}")`);
+  if (!it) return e;
+  need(new RegExp(`^\\d{4}-\\d{2}-\\d{2}-long-${it.id}$`).test(s.slug || ''), `slug: <date>-long-${it.id}`);
+  need(s.playlist === PLAYLIST, `playlist: "${PLAYLIST}"`);
+  need(s.art === ART, 'art: "3d"');
+  need(/no text/i.test(s.style || '') && STYLE_3D.test(s.style || '') && /animat/i.test(s.style || '') && !STUDIO.test(s.style || '') && !/realistic|photo/i.test(s.style || ''),
+    'style: "soft 3D animated family-film look, rounded friendly characters, big expressive eyes, warm cinematic light ... no text", never a studio name or "realistic"');
+  const chars = s.characters && typeof s.characters === 'object' ? s.characters : {};
+  const shyam = it.deity === 'khatu';
+  need(typeof chars.bhakt === 'string' && (shyam || typeof chars.bhagwan === 'string'), 'characters: {"bhakt": "<fixed look>", "bhagwan": "<fixed look>"} (+ "saathi")');
+  if (shyam) need(chars.bhagwan === undefined, 'characters: no "bhagwan" look in a Khatu Shyam kahani (Shyam Baba is never AI-drawn)');
+  const fit = BHAGWAN_FOR[it.deity];
+  if (fit) need(fit.includes(s.cast?.bhagwan), `cast.bhagwan: ${fit.join(' or ')} for ${it.deity}`);
+  for (const [k, look] of Object.entries(chars)) {
+    need(CHARACTER_KEYS.includes(k), `characters.${k}: only ${CHARACTER_KEYS.join(', ')}`);
+    need(typeof look === 'string' && look.length >= 30 && look.length <= 300, `characters.${k}: one look of 30-300 characters (face, age, hair, clothes, colours)`);
+    for (const p of kahaniVisualProblems(look, `characters.${k}`)) e.push(p);
+  }
+  need(s.source === it.source, `source: exactly the item's source line "${it.source}"`);
+  const desc = s.youtube_description || '';
+  need(desc.includes(`Source: ${it.source}`), `youtube_description: the line "Source: ${it.source}"`);
+  need(/sanketik/i.test(desc) && /AI/.test(desc), 'youtube_description: "Chitra AI dwara banaye gaye hain (sanketik). Awaaz AI se."');
+  need(/#bhakti\b/i.test(desc) && /#kahani\b/i.test(desc), 'youtube_description hashtags: #bhakti #kahani + 1-2 subject tags');
+  need((s.youtube_title || '').includes(`Bhakt Kahani ${it.n}`), `youtube_title: "<Roman, the name first> | <देवनागरी> | Bhakt Kahani ${it.n} (Poori Kahani)"`);
+  const facts = Array.isArray(s.facts) ? s.facts : [];
+  need(facts.length >= 2, 'facts: at least 2 {claim, sources: [2+ URLs]} (the longer story as the sources tell it)');
+  facts.forEach((f, i) => {
+    need(f?.claim && urls(f.sources).length >= 2, `fact ${i + 1}: a claim and 2 source URLs`);
+    need(urls(f?.sources).some((u) => !WEAK.test(u)), `fact ${i + 1}: one URL not Wikipedia, a blog or a video site`);
+  });
+
+  const images = Array.isArray(s.images) ? s.images : [];
+  const scenes = (Array.isArray(s.chapters) ? s.chapters : []).flatMap((c) => (Array.isArray(c.scenes) ? c.scenes : []));
+  const body = scenes.filter((sc) => !sc.endcard);
+  images.forEach((im, i) => {
+    need(!im?.real, `image ${i}: no real photos in a kahani episode`);
+    for (const p of kahaniVisualProblems(im?.prompt, `image ${i}`)) e.push(p);
+    for (const c of Array.isArray(im?.chars) ? im.chars : []) need(typeof chars[c] === 'string', `image ${i}: chars "${c}" has no look in characters`);
+  });
+  for (const p of castProblems(s, scenes, ROLES)) e.push(p);
+  const said = (t) => body.find((sc) => normText(sc.tts) === normText(t));
+  const first = s.chapters?.[0]?.scenes || [];
+  need(first.some((sc) => normText(sc.tts) === normText(it.hook_hi) && sc.speaker === 'narrator'), `chapter 1: the narrator says the item's hook_hi word for word ("${it.hook_hi}")`);
+  need(said(it.source_hi)?.speaker === 'narrator', `a narrator scene says the item's source_hi word for word ("${it.source_hi}")`);
+  const sabak = said(it.sabak_hi);
+  need(sabak?.speaker === 'narrator' && sabak?.moral === true, `a narrator scene with "moral": true says the item's sabak_hi word for word ("${it.sabak_hi}")`);
+  const end = scenes.at(-1) || {};
+  need(end.speaker === 'narrator' && normText(end.tts).includes(normText(it.question_hi)), `end card: speaker "narrator", asks the item's question word for word ("${it.question_hi}")`);
+  for (const [sp, n] of Object.entries(LONG_DIALOGUE_MIN)) {
+    if (sp === 'bhagwan' && shyam) continue;
+    const has = body.filter((sc) => sc.speaker === sp).length;
+    need(has >= n, `dialogue: at least ${n} ${sp} lines (has ${has}); the episode plays as a dialogue`);
+  }
+  need(!scenes.some((sc) => PROMISE.test(sc.tts || '') || PROMISE.test(sc.sub || '')), 'no line promises the viewer a boon ("jo bhi ... karega uski ... poori"): the story only');
+  body.forEach((sc, i) => {
+    if (!sc.speaker || sc.speaker === 'narrator' || (shyam && sc.speaker === 'bhagwan')) return;
+    const im = images[sc.img];
+    need(Array.isArray(im?.chars) && im.chars.includes(sc.speaker), `scene ${i + 1}: the ${sc.speaker} speaks, so its picture (image ${sc.img}) shows them (chars includes "${sc.speaker}")`);
+  });
+  const spoken = scenes.map((sc) => sc.tts || '').join(' ');
+  for (const n of it.names || []) need(spoken.includes(n), `the narration says "${n}" (every name of the item is spoken)`);
+  const all = [s.title, s.hook, s.youtube_title, desc, s.youtube_tags, s.summary, ...images.map((im) => im?.prompt), ...scenes.flatMap((sc) => [sc.tts, sc.sub])].map((x) => String(x || '')).join(' \n ');
+  need(!SCI.test(all), 'no "scientific proof", NASA or archaeology claims: tell the katha as the tradition tells it');
+  need(!ERA.test(all) || ERA.test(itemText(it)), 'no BCE years / "N saal pehle" / "years ago" claims (not in the item)');
+  need(!PSEUDO.test(all) && !PROVEN.test(all) && !CURE.test(all), 'no pseudo-science, "proven" or cure claims');
+  need(!DEMEAN.test(all), 'respect rule: nobody humiliated, hit or mocked; nothing vulgar');
+  need(![end.tts, end.sub, desc].some((t) => BAIT_ASK.test(String(t || ''))), 'no comment bait ("comment karein", "... likhein", "type karo"): the plain question only');
+  return e;
+}

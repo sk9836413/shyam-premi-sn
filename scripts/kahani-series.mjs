@@ -52,6 +52,28 @@ export function doneNumbers(root = '.') {
 }
 
 /** Dates with a logged kahani upload. */
+// WEEKLY LONG EPISODE (owner, 6 Dec 2026, "Haan, banao": the viral reference is a long 16:9 3D bhakt kahani): every
+// Saturday 12:30 IST (Sunday 12:30 is the mantra jaap) the full story of the newest kahani Short of the 6 days before
+// that has no long episode yet, 9-15 min, 16:9, as a 3D animated play with dialogue (STORY.md section 13 "Weekly long
+// episode"; the long job writes and renders it, YouTube + Facebook Page video). Mantra / override / festival / jukebox
+// long videos of that date come first. Repo variable KAHANI_LONG=off stops it.
+export const KAHANI_LONG_FROM = '2026-12-12';
+export const KAHANI_LONG_DAY = 6; // Saturday (UTC weekday of the IST date)
+/** The kahani Shorts in log.md, newest last: [{ date, id }]. */
+export const kahaniShortsOf = (log = '') => [...String(log).matchAll(/^(\d{4}-\d{2}-\d{2}) \| kahani \| \d{4}-\d{2}-\d{2}-(kahani-\d{2}-[a-z0-9-]+) \|/gm)].map((m) => ({ date: m[1], id: m[2] }));
+/** The item of `date`'s weekly long episode: { id, short } (the newest kahani Short of the 6 days before with no long
+ *  video yet), or null (not a Saturday, before KAHANI_LONG_FROM, KAHANI / KAHANI_LONG off, nothing to tell).
+ *  inputs.kahani.shorts = kahaniShortsOf(log); inputs.longs = day-plan longsOf(log). */
+export function kahaniLongFor(date, inputs = {}, env = process.env) {
+  if (date < KAHANI_LONG_FROM || new Date(`${date}T00:00:00Z`).getUTCDay() !== KAHANI_LONG_DAY) return null;
+  if (env.KAHANI_LONG === 'off' || !inputs.kahani?.on) return null;
+  const from = new Date(Date.parse(`${date}T00:00:00Z`) - 6 * 864e5).toISOString().slice(0, 10);
+  const told = (id) => (inputs.longs || []).some((l) => l.text.includes(id));
+  const week = (inputs.kahani.shorts || []).filter((x) => x.date >= from && x.date < date).sort((a, b) => b.date.localeCompare(a.date));
+  const pick = week.find((x) => !told(x.id));
+  return pick ? { id: pick.id, short: pick.date } : null;
+}
+
 export const kahaniLogDates = (log = '') => new Set([...String(log).matchAll(/^(\d{4}-\d{2}-\d{2}) \| kahani \| /gm)].map((m) => m[1]));
 
 /** The next item: the first one numbered above the highest made (the series runs in order; never skips back). */

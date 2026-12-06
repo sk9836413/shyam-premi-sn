@@ -207,7 +207,7 @@ async function ytToken() {
   if (!r.access_token) throw new Error(`token: ${r.error || 'none'}`);
   return r.access_token;
 }
-export async function linkShorts(spec, longUrl) {
+export async function linkShorts(spec, longUrl, label = 'Poori series (long video)') {
   const token = await ytToken();
   const api = (u, o = {}) => fetch(`https://www.googleapis.com/youtube/v3/${u}`, { ...o, headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' } }).then((x) => x.json());
   const done = [];
@@ -216,7 +216,7 @@ export async function linkShorts(spec, longUrl) {
     if (!id) continue;
     const v = (await api(`videos?part=snippet&id=${id}`)).items?.[0];
     if (!v || v.snippet.description.includes(longUrl)) continue;
-    const snippet = { title: v.snippet.title, categoryId: v.snippet.categoryId, description: `${v.snippet.description}\n\nPoori series (long video): ${longUrl}`.slice(0, 4900), tags: v.snippet.tags, defaultLanguage: v.snippet.defaultLanguage, defaultAudioLanguage: v.snippet.defaultAudioLanguage };
+    const snippet = { title: v.snippet.title, categoryId: v.snippet.categoryId, description: `${v.snippet.description}\n\n${label}: ${longUrl}`.slice(0, 4900), tags: v.snippet.tags, defaultLanguage: v.snippet.defaultLanguage, defaultAudioLanguage: v.snippet.defaultAudioLanguage };
     const r = await api('videos?part=snippet', { method: 'PUT', body: JSON.stringify({ id, snippet }) });
     done.push({ id, ok: !r.error, error: r.error?.message });
   }
@@ -243,7 +243,7 @@ async function main() {
     return out({ status: 'ok', slug: s.slug, shorts: s.compile.length });
   }
   if (args[0] === 'render') return out(await renderCompile(opt('--spec'), opt('--videos'), opt('--out')));
-  if (args[0] === 'link') return out({ linked: await linkShorts(JSON.parse(read(opt('--spec'))), opt('--url')) });
+  if (args[0] === 'link') return out({ linked: await linkShorts(JSON.parse(read(opt('--spec'))), opt('--url'), opt('--label')) });
   console.log('usage: node scripts/facts-compile.mjs due --date D | spec --date D --out F | render --spec F --videos DIR --out DIR | link --spec F --url U');
   process.exit(2);
 }

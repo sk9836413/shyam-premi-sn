@@ -298,6 +298,15 @@ if (s.format === 'facts') {
 const CHARS_PER_SECOND = 12;
 const sceneSeconds = (sc) => (sc.endcard ? Math.max(6, (sc.tts || '').length / CHARS_PER_SECOND + 1) : (sc.tts || '').length / CHARS_PER_SECOND + 0.8);
 if (longMode || s.format === 'long' || /^\d{4}-\d{2}-\d{2}-long-/.test(s.slug || '')) {
+  // the weekly Bhakt aur Bhagwan Ki Kahani episode (owner, 6 Dec 2026; scripts/kahani-rules.mjs checkKahaniLong): 9-15 min,
+  // more scenes (dialogue lines are short), its own rules; every other long-video rule below still applies
+  const kahani = s.series === 'kahani';
+  const K = kahani ? (await import('./kahani-rules.mjs')).LONG : { seconds: [300, 600], scenes: [30, 60], images: [10, 14], chapters: [4, 8], uses: 4 };
+  if (kahani) {
+    const { checkKahaniLong } = await import('./kahani-rules.mjs');
+    const { loadSeries } = await import('./kahani-series.mjs');
+    for (const p of checkKahaniLong(s, loadSeries('.'))) problems.push(p);
+  }
   need(/^\d{4}-\d{2}-\d{2}-long-[a-z0-9-]+$/.test(s.slug || ''), 'slug must be <yyyy-mm-dd>-long-<lowercase-english-slug>');
   need(s.format === 'long', 'format must be "long"');
   need(s.title && s.title.length <= 60 && !DEVANAGARI.test(s.title), `title: Roman Hinglish, 1-60 characters (is ${s.title?.length ?? 0})`);
@@ -311,7 +320,7 @@ if (longMode || s.format === 'long' || /^\d{4}-\d{2}-\d{2}-long-/.test(s.slug ||
   need(s.summary && s.summary.length <= 160 && !/[|\n]/.test(s.summary), 'summary: the story in a few words, max 160 characters, no "|"');
 
   const images = Array.isArray(s.images) ? s.images : [];
-  need(images.length >= 10 && images.length <= 14, `images: 10-14 entries (has ${images.length}); each costs ~170 of the 10,000 free neurons a day, shared with the Shorts`);
+  need(images.length >= K.images[0] && images.length <= K.images[1], `images: ${K.images[0]}-${K.images[1]} entries (has ${images.length}); each costs ~170 of the 10,000 free neurons a day, shared with the Shorts`);
   images.forEach((im, i) => {
     need(im && typeof im.prompt === 'string' && im.prompt.length >= 40, `image ${i}: prompt missing or too short`);
     need(!/\b(text|letters|writing|sign|caption|words|logo|title)\b/i.test((im?.prompt || '').replace(/no (text|letters|writing)/gi, '')), `image ${i}: prompt must not ask for text, signs or letters`);
@@ -321,9 +330,9 @@ if (longMode || s.format === 'long' || /^\d{4}-\d{2}-\d{2}-long-/.test(s.slug ||
   need(!images.some((im) => im?.real) || s.temple, '"real" images need the "temple" slug');
 
   const chapters = Array.isArray(s.chapters) ? s.chapters : [];
-  need(chapters.length >= 4 && chapters.length <= 8, `chapters: 4-8 including the opening hook chapter (has ${chapters.length})`);
+  need(chapters.length >= K.chapters[0] && chapters.length <= K.chapters[1], `chapters: ${K.chapters[0]}-${K.chapters[1]} including the opening hook chapter (has ${chapters.length})`);
   const scenes = chapters.flatMap((c) => (Array.isArray(c.scenes) ? c.scenes : []));
-  need(scenes.length >= 30 && scenes.length <= 60, `30-60 scenes needed (has ${scenes.length})`);
+  need(scenes.length >= K.scenes[0] && scenes.length <= K.scenes[1], `${K.scenes[0]}-${K.scenes[1]} scenes needed (has ${scenes.length})`);
   chapters.forEach((c, k) => {
     const n = (c.scenes || []).length;
     need(c.title && c.title.length >= 3 && c.title.length <= 40 && !DEVANAGARI.test(c.title), `chapter ${k + 1}: title Roman, 3-40 characters`);
@@ -360,7 +369,7 @@ if (longMode || s.format === 'long' || /^\d{4}-\d{2}-\d{2}-long-/.test(s.slug ||
   });
   uses.forEach((u, i) => {
     need(u >= 1, `image ${i} is never used; remove it (it would waste neurons)`);
-    need(u <= 4, `image ${i} is used ${u} times; max 4`);
+    need(u <= K.uses, `image ${i} is used ${u} times; max ${K.uses}`);
   });
   need(!/^(aaj suniye|namaste|namaskar|jai shree shyam|swagat)/i.test(scenes[0]?.sub || ''), 'scene 1 must open with the dramatic moment or a question, not a greeting');
   checkHook(s.hook);
@@ -369,7 +378,7 @@ if (longMode || s.format === 'long' || /^\d{4}-\d{2}-\d{2}-long-/.test(s.slug ||
 
   // Duration 5-10 min, and a teaser scene ("Aage dekhiye...") at least every ~2.5 min until the last stretch.
   const total = scenes.reduce((t, sc) => t + sceneSeconds(sc), 0) + chapters.length;
-  need(total >= 300 && total <= 600, `estimated length ${Math.round(total)} s; must be 300-600 s (5-10 min): adjust the narration (~12 characters a second)`);
+  need(total >= K.seconds[0] && total <= K.seconds[1], `estimated length ${Math.round(total)} s; must be ${K.seconds[0]}-${K.seconds[1]} s (${K.seconds[0] / 60}-${K.seconds[1] / 60} min): adjust the narration (~12 characters a second)`);
   let t = 0, lastTeaser = 0;
   scenes.forEach((sc, i) => {
     if (sc.teaser) lastTeaser = t;

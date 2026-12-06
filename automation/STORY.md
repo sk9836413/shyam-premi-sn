@@ -1207,8 +1207,9 @@ offers something simple with love and Bhagwan comes and accepts it, each ending 
 the shared tradition (scripture, Bhaktamal, sant parampara, lokkatha); the words, pictures and look are ours: never
 another creator's characters, lines, voice, title style or thumbnails.
 
-**3D + DIALOGUE (owner, 6 Dec 2026, "Haan, banao", after a viral 3D animated bhakt kahani reel):** from 7 Dec 2026 every
-kahani is a short **3D animated play** of OUR OWN design, not a narrated storybook:
+**3D + DIALOGUE (owner, 6 Dec 2026, "Haan, banao", after a viral 3D animated bhakt kahani reel):** from the 8 Dec 2026
+episode (`KAHANI_3D_FROM`; the 7 Dec one may still be the storybook) every kahani is a short **3D animated play** of OUR
+OWN design, not a narrated storybook:
 - `"art": "3d"`, `style` e.g. "soft 3D animated family-film look of our own design, rounded friendly characters with big
   expressive eyes and gentle smiles, warm cinematic golden light, cozy traditional Indian village and temple setting, no
   text, no letters, no writing" (never a studio name, never "realistic" / "photo"). Bhakts and villagers are rounded and
@@ -1296,6 +1297,41 @@ studio look, no real person's likeness. AI voices only (the facts narrator chain
 नामदेव, विट्ठल, कुबेर, अन्नपूर्णा, बंधु, रंतिदेव, कबीर, केशव, जनाबाई, सखूबाई, रैदास, एकनाथ, पुंडलीक, मीरा, नरसी, शाकंभरी)
 and the narration CER; a second failure means no upload. Validate with `node scripts/validate.mjs <file>`; the sample
 `scripts/fixtures/kahani-sample.json` (item 1) shows the shape. Do not render, upload, commit or push.
+
+### Weekly long episode (Saturdays 12:30 IST from 12 Dec 2026; job `long`; owner, 6 Dec 2026)
+
+Every **Saturday** (Sunday 12:30 is the mantra jaap) the long slot is the **full story** of the newest kahani Short of
+the 6 days before that has no long episode yet (`scripts/kahani-series.mjs` `kahaniLongFor`): a 16:9 **3D animated play
+with dialogue**, YouTube (public 12:30 IST) + a Facebook Page feed video. A mantra / override / festival / jukebox long
+video of that date comes first. Repo variable **`KAHANI_LONG=off`** stops only this (`KAHANI=off` the whole series).
+
+**When the long job's plan says "KAHANI WEEKLY LONG EPISODE"**, this decides the subject and the play; section 5 still
+gives the long-video format (chapters, teasers every ~2.5 min, thumbnail, YouTube fields).
+- **Research first** (WebSearch / WebFetch): the episode tells MORE of the story than the Short (who the bhakt was, the
+  place, the people around them, the turn, what the tradition says happened after), only what the sources support:
+  `facts` = at least 2 claims with 2 URLs each (one not Wikipedia, a blog or a video site). Nothing invented: no new
+  miracles, no numbers, ages or dates the sources do not give; a lokkatha stays a lokkatha ("कहते हैं", "लोककथा के अनुसार").
+- **Fields** (section 5 with these changes): `"series": "kahani"`, `"topic": "<item id>"`, slug **`<date>-long-<item id>`**,
+  `"art": "3d"` and the 3D `style` of this section, `characters` and `cast` (the Short's looks when it had them),
+  `"kicker": "Bhakt Kahani <n>"`, `"playlist": "Bhakt aur Bhagwan Ki Kahani"`, `"source"` = the item's source.
+  **9-15 min** (540-900 s), **50-110 scenes** in **5-10 chapters**, **12-18 images**, each used at most 7 times (a
+  dialogue may stay on one picture: change the focus or motion each line).
+- **The play:** every image lists the characters it shows in `"chars"`; every scene has a `"speaker"` (narrator | bhakt
+  | bhagwan | saathi) and a speaking character is in its scene's picture. At least **6 bhakt lines** and **3 Bhagwan
+  lines** (not for Khatu Shyam: Shyam Baba is never drawn and need not speak), short and natural, in their own words;
+  the narrator carries the story between them. Nobody promises the viewer anything.
+- **Word for word, by the narrator:** chapter 1 says the item's `hook_hi`; one scene says `source_hi`; one scene with
+  `"moral": true` says `sabak_hi`; the end card asks `question_hi` with a jaikara and the like/share/subscribe ask (no
+  comment bait). Every name in the item's `names` is spoken.
+- `youtube_title`: **`<Roman, the bhakt name first> | <देवनागरी> | Bhakt Kahani <n> (Poori Kahani)`** (no #Shorts).
+  `youtube_description` as for the Short: `Source: <item source>`, `Chitra AI dwara banaye gaye hain (sanketik). Awaaz AI
+  se.`, `#bhakti #kahani` (the upload adds chapters and the Amazon section of every long video).
+- The pictures and hard rules of this section apply to every image prompt and look (`scripts/kahani-rules.mjs`
+  `checkKahaniLong`, run by `node scripts/validate.mjs story/long/scenes.json`).
+
+The job then puts a "Poori kahani (long video): <link>" line in the week's Short's description. Voices: each speaker's
+own fixed edge-tts voice (`scripts/speakers.mjs`; the engine of every long katha, so no Gemini quota and no Gemini
+name risk; never one Chatterbox voice for a dialogue).
 
 ## 14. "Jab... Pauranik Katha" (slot `jab` 08:00 every day from 7 Dec 2026; job `facts`; owner, 5 Dec 2026)
 
