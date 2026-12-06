@@ -478,3 +478,4 @@
 - 2026-12-07-vichar-yada-yada-hi-dharmasya-glanir-bhavati | youtube: https://youtube.com/shorts/kPjc1X4_hoA (public at 2026-12-07T03:30:00.000Z) | vichar Short, made 06 Dec 18:49 IST
 - 2026-12-07-ranisati-rani-sati-dadi-darshan | claim: 2026-12-07 ranisati by run 47654035176.1 at 2026-12-06T13:20:00.940Z
 - 2026-12-07-ranisati-rani-sati-dadi-darshan | youtube: https://youtube.com/shorts/2C_meftqqXg (public at 2026-12-07T03:00:00.000Z) | daily darshan Short (ranisati), made 06 Dec 18:50 IST | social: fb: https://www.facebook.com/reel/1933117274539552 (scheduled 2026-12-07T09:00:00.000Z) | ig: pending 2026-12-07T03:00:00.000Z
+- 2026-12-07-dhandhan-tida-gela-dadi-darshan | claim: 2026-12-07 dhandhan by run 47654035176.1 at 2026-12-06T13:21:14.797Z
