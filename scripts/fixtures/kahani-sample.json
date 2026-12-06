@@ -3,7 +3,7 @@
   "series": "kahani",
   "variant": "kahani",
   "slot": "kahani",
-  "art": "illustrated",
+  "art": "3d",
   "release": "2026-12-05",
   "publish_at": "13:00",
   "topic": "kahani-01-karmabai-khichdi",
@@ -14,7 +14,7 @@
   "voice": "hm_omega",
   "signoff": "Jai Jagannath",
   "bed": "devotional",
-  "style": "warm hand-drawn storybook illustration, clean outlines, soft golden morning light, gentle expressive faces, traditional Indian village and temple setting, no text, no letters, no writing",
+  "style": "soft 3D animated family-film look of our own design, rounded friendly characters with big expressive eyes and gentle smiles, warm cinematic golden light, cozy traditional Indian village and temple setting, no text, no letters, no writing",
   "hook": "Jagannath ji aur Karmabai ki khichdi",
   "cover": "करमाबाई की खिचड़ी",
   "source": "Lokkatha: Jagannath Puri parampara",
@@ -23,18 +23,37 @@
   "scenes": [
     {
       "beat": "hook",
-      "prompt": "warm close-up portrait of Karmabai, a kind elderly village woman in a simple cotton saree, smiling with love as she stirs a brass pot of khichdi on a clay chulha at dawn, steam rising, no text",
+      "prompt": "warm close-up portrait of elderly Karmabai, smiling with love as she stirs a brass pot of khichdi on a clay chulha at dawn, steam rising, no text",
       "tts": "जगन्नाथ जी रोज़ करमाबाई की खिचड़ी खाने आते थे!",
       "sub": "Jagannath ji roz Karmabai ki khichdi khane aate the!",
       "motion": "in",
-      "animate": "the steam curls up slowly from the brass pot and the chulha fire flickers softly"
+      "animate": "the steam curls up slowly from the brass pot and the chulha fire flickers softly",
+      "speaker": "narrator",
+      "chars": [
+        "bhakt"
+      ]
     },
     {
       "beat": "bhakt",
       "prompt": "a small mud hut kitchen at sunrise, elderly Karmabai with folded hands before a tiny home shrine with a dark-complexioned Bal Gopal picture, marigold flowers and a brass diya, no text",
-      "tts": "करमाबाई भगवान को अपने बच्चे जैसा प्यार करती थीं। हर सुबह सबसे पहले वो उनके लिए खिचड़ी बनातीं।",
-      "sub": "Karmabai Bhagwan ko apne bachche jaisa pyaar karti thin. Har subah sabse pehle wo unke liye khichdi banatin.",
-      "motion": "pan"
+      "tts": "करमाबाई भगवान को अपने बच्चे जैसा प्यार करती थीं।",
+      "sub": "Karmabai Bhagwan ko apne bachche jaisa pyaar karti thin.",
+      "motion": "pan",
+      "speaker": "narrator",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "beat": "bhakt",
+      "speaker": "bhakt",
+      "chars": [
+        "bhakt"
+      ],
+      "prompt": "elderly Karmabai at the door of her mud hut at sunrise, calling out lovingly with one hand raised, a steaming brass pot of khichdi beside her, no text",
+      "tts": "आ जाओ मेरे लाला, तुम्हारी खिचड़ी तैयार है!",
+      "sub": "Aa jao mere Lala, tumhari khichdi taiyaar hai!",
+      "motion": "in"
     },
     {
       "beat": "bhog",
@@ -42,21 +61,47 @@
       "tts": "लोककथा के अनुसार, भगवान बाल रूप में आते और बड़े प्रेम से खिचड़ी खाते।",
       "sub": "Lokkatha ke anusaar, Bhagwan baal roop mein aate aur bade prem se khichdi khaate.",
       "motion": "in",
-      "animate": "the child gently lifts a bite of khichdi and the old woman smiles softly"
+      "animate": "the child gently lifts a bite of khichdi and the old woman smiles softly",
+      "speaker": "narrator",
+      "chars": [
+        "bhagwan",
+        "bhakt"
+      ]
+    },
+    {
+      "beat": "bhog",
+      "speaker": "bhagwan",
+      "chars": [
+        "bhagwan",
+        "bhakt"
+      ],
+      "prompt": "the little dark-complexioned child sitting on a mat with a leaf plate of khichdi, smiling up at elderly Karmabai, warm morning light, no text",
+      "tts": "माँ, तुम्हारी खिचड़ी सबसे मीठी है!",
+      "sub": "Maa, tumhari khichdi sabse meethi hai!",
+      "motion": "in"
     },
     {
       "beat": "pariksha",
       "prompt": "a stern but kind sadhu in saffron robes with a kamandal, speaking to elderly Karmabai at the door of her hut, she listens with folded hands, soft daylight, no text",
-      "tts": "एक दिन एक साधु ने कहा, पहले स्नान और पूरी पूजा करो, फिर भोग बनाओ।",
-      "sub": "Ek din ek sadhu ne kaha, pehle snan aur poori pooja karo, phir bhog banao.",
-      "motion": "pan"
+      "tts": "पहले स्नान और पूरी पूजा करो, फिर भोग बनाओ।",
+      "sub": "Pehle snan aur poori pooja karo, phir bhog banao.",
+      "motion": "pan",
+      "speaker": "saathi",
+      "chars": [
+        "saathi",
+        "bhakt"
+      ]
     },
     {
       "beat": "pariksha",
       "prompt": "elderly Karmabai busy with a long puja, a brass bell and lamp in her hands, the sun already high outside the window, her khichdi pot still on the cold chulha, worried face, no text",
-      "tts": "अगली सुबह पूजा में देर हो गई। भगवान जल्दी में खिचड़ी खाकर लौट गए।",
-      "sub": "Agli subah pooja mein der ho gayi. Bhagwan jaldi mein khichdi khaakar laut gaye.",
-      "motion": "out"
+      "tts": "हाय, पूजा में देर हो गई! मेरा लाला भूखा रह गया होगा।",
+      "sub": "Haay, pooja mein der ho gayi! Mera Lala bhookha reh gaya hoga.",
+      "motion": "out",
+      "speaker": "bhakt",
+      "chars": [
+        "bhakt"
+      ]
     },
     {
       "beat": "payoff",
@@ -65,14 +110,16 @@
       "tts": "मंदिर में पुजारी ने देखा, भगवान के मुख पर खिचड़ी लगी थी!",
       "sub": "Mandir mein pujari ne dekha, Bhagwan ke mukh par khichdi lagi thi!",
       "motion": "in",
-      "animate": "the diya flame flickers and soft golden light spreads slowly across the sanctum"
+      "animate": "the diya flame flickers and soft golden light spreads slowly across the sanctum",
+      "speaker": "narrator"
     },
     {
       "beat": "payoff",
       "prompt": "the sadhu bowing with folded hands before elderly Karmabai outside her hut, both smiling, a warm golden glow around a small pot of khichdi, peaceful village morning, no text",
-      "tts": "साधु समझ गए, भगवान को नियम से ज़्यादा भक्त का भाव प्यारा है।",
-      "sub": "Sadhu samajh gaye, Bhagwan ko niyam se zyada bhakt ka bhaav pyaara hai.",
-      "motion": "in"
+      "tts": "भगवान जल्दी में खिचड़ी खाकर आए थे। साधु समझ गए, भगवान को भक्त का भाव प्यारा है।",
+      "sub": "Bhagwan jaldi mein khichdi khaakar aaye the. Sadhu samajh gaye, Bhagwan ko bhakt ka bhaav pyaara hai.",
+      "motion": "in",
+      "speaker": "narrator"
     },
     {
       "beat": "source",
@@ -80,7 +127,8 @@
       "prompt": "the great temple of Puri seen from afar at sunrise, its tall spire against a soft pink sky, devotees walking on the road with offerings, calm and devotional, no text, no letters, no writing",
       "tts": "यह लोककथा जगन्नाथ पुरी की परंपरा में सुनाई जाती है।",
       "sub": "Lokkatha: Jagannath Puri parampara",
-      "motion": "out"
+      "motion": "out",
+      "speaker": "narrator"
     },
     {
       "beat": "sabak",
@@ -88,24 +136,39 @@
       "prompt": "a simple brass pot of khichdi and a single marigold on a banana leaf beside a glowing diya, soft warm light, peaceful devotional still life, no text",
       "tts": "सीख: भगवान भोग के नहीं, भाव के भूखे हैं।",
       "sub": "Sabak: Bhagwan bhog ke nahi, bhaav ke bhookhe hain.",
-      "motion": "in"
+      "motion": "in",
+      "speaker": "narrator"
     },
     {
       "endcard": true,
       "tts": "जय जगन्नाथ! आपके घर में भगवान को रोज़ क्या भोग लगता है? ऐसी भक्त कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
-      "sub": "Jai Jagannath! Aapke ghar mein Bhagwan ko roz kya bhog lagta hai? Aisi bhakt kathaon ke liye Like, Share aur Subscribe karein."
+      "sub": "Jai Jagannath! Aapke ghar mein Bhagwan ko roz kya bhog lagta hai? Aisi bhakt kathaon ke liye Like, Share aur Subscribe karein.",
+      "speaker": "narrator"
     }
   ],
   "facts": [
     {
       "claim": "In the devotional tradition, Karmabai fed Bhagwan khichdi first thing every morning; a sadhu asked her to bathe and do the full puja first, the delay made Bhagwan leave in a hurry, and the tradition links Jagannath ji's morning khichdi bhog to her.",
       "source": "Lokkatha: Jagannath Puri parampara",
-      "sources": ["https://www.freepressjournal.in/lifestyle/who-was-karma-bai-the-story-of-her-devotion-and-khichdi-offering-to-jagannath", "https://en.wikipedia.org/wiki/Karmabai"]
+      "sources": [
+        "https://www.freepressjournal.in/lifestyle/who-was-karma-bai-the-story-of-her-devotion-and-khichdi-offering-to-jagannath",
+        "https://en.wikipedia.org/wiki/Karmabai"
+      ]
     }
   ],
   "youtube_title": "Karmabai ki Khichdi aur Jagannath ji | करमाबाई की खिचड़ी | Bhakt Kahani 1 #Shorts",
   "youtube_description": "Karmabai roz sabse pehle Bhagwan ko khichdi khilati thin. Ek din ek sadhu ke niyam se der hui, aur phir kya hua?\nकरमाबाई की खिचड़ी: भगवान भोग के नहीं, भाव के भूखे हैं।\nSource: Lokkatha: Jagannath Puri parampara\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi bhakt kathaon ke liye Like, Share aur Subscribe karein. Jai Jagannath 🙏\n#bhakti #kahani #jagannath #karmabai",
   "youtube_tags": "Karmabai ki khichdi, करमाबाई की खिचड़ी, Jagannath khichdi bhog, जगन्नाथ जी का खिचड़ी भोग, bhakt aur bhagwan ki kahani, भक्त और भगवान की कहानी, bhakti kahani, भक्ति कहानी, Jagannath Puri katha, जगन्नाथ पुरी कथा, Karmabai, करमाबाई",
   "instagram_caption": "Jagannath ji roz Karmabai ki khichdi khane aate the! Ek lokkatha jo sikhati hai: Bhagwan bhog ke nahi, bhaav ke bhookhe hain.\nJai Jagannath 🙏\n#Jagannath #Bhakti #BhaktKahani #Karmabai",
-  "facebook_caption": "जय जगन्नाथ 🙏 करमाबाई की खिचड़ी की यह लोककथा आपने पहले सुनी थी?\nहर सुबह सबसे पहले भगवान को खिचड़ी, और एक दिन साधु के नियम से देर हो गई।\nSabak: Bhagwan bhog ke nahi, bhaav ke bhookhe hain.\n#JaiJagannath #Bhakti #BhaktKahani"
+  "facebook_caption": "जय जगन्नाथ 🙏 करमाबाई की खिचड़ी की यह लोककथा आपने पहले सुनी थी?\nहर सुबह सबसे पहले भगवान को खिचड़ी, और एक दिन साधु के नियम से देर हो गई।\nSabak: Bhagwan bhog ke nahi, bhaav ke bhookhe hain.\n#JaiJagannath #Bhakti #BhaktKahani",
+  "characters": {
+    "bhakt": "Karmabai, a small round-faced elderly village woman with big kind eyes, silver hair in a neat bun, simple orange cotton saree, small red bindi",
+    "bhagwan": "Bal Gopal, a chubby dark-complexioned little child with big shining eyes, a peacock feather in his hair, yellow dhoti, soft golden divine glow",
+    "saathi": "a tall thin sadhu with a grey beard, saffron robes, a rudraksha mala and a brass kamandal"
+  },
+  "cast": {
+    "bhakt": "old-female",
+    "bhagwan": "bal-bhagwan",
+    "saathi": "old-male"
+  }
 }

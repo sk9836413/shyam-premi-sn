@@ -43,6 +43,34 @@
     "jaikara": {
       "voice": "Alnilam",
       "style": "Call out in Hindi with full devotional power, like the leader of a temple crowd's jaikara: loud, proud and stirring, stretching the last word"
+    },
+    "bhakt-female": {
+      "voice": "Sulafat",
+      "style": "Say in Hindi in a warm, simple, loving village woman's voice: humble and heartfelt, gentle pace"
+    },
+    "bhakt-old-female": {
+      "voice": "Despina",
+      "style": "Say in Hindi in the voice of a gentle elderly village grandmother: slow, soft, loving and a little shaky with feeling"
+    },
+    "bhakt-male": {
+      "voice": "Achird",
+      "style": "Say in Hindi in a humble, sincere, devoted village man's voice: warm and simple, with feeling"
+    },
+    "bhakt-old-male": {
+      "voice": "Sadaltager",
+      "style": "Say in Hindi in the voice of a soft-spoken, humble elderly man: slow, gentle and full of feeling"
+    },
+    "bhakt-child": {
+      "voice": "Achernar",
+      "style": "Say in Hindi in the voice of an innocent, sweet little child of about seven: clear, curious and full of love"
+    },
+    "bal-bhagwan": {
+      "voice": "Achernar",
+      "style": "Say in Hindi in the voice of a sweet, playful little boy of about six: bright, loving and gently mischievous"
+    },
+    "bhagwan": {
+      "voice": "Algieba",
+      "style": "Say in Hindi in a calm, gentle, deeply loving and reassuring male voice: unhurried, warm, with a soft smile"
     }
   },
   "ab_2026_11_15": {

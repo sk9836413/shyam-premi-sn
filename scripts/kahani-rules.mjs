@@ -7,19 +7,39 @@
 // -> an end card with one genuine question. The item's hook, source line and sabak are spoken WORD FOR WORD, a folk
 // story says it is one (the item's source_hi), and nothing the item does not have is added (numbers, miracles as
 // history, health claims). Our own words and pictures: never another creator's characters, lines or look.
+//
+// 3D + DIALOGUE (owner, 6 Dec 2026, a viral 3D bhakt kahani as the reference: "Haan, banao"): art "3d" (a soft 3D animated
+// family-film look of OUR OWN design: rounded friendly village characters, big kind eyes; Bhagwan graceful and divine),
+// `characters` = the fixed look of each character pasted into every picture that shows it (scene `chars`), and the
+// story told as a short play: every scene has a `speaker` (narrator / bhakt / bhagwan / saathi, scripts/speakers.mjs)
+// with its own voice from `cast`. The hook, source, sabak and end card stay the narrator's (word for word lines).
+import fs from 'node:fs';
 import { CURE, DEMEAN, estimateSeconds, PROVEN, PSEUDO, STUDIO, WEAK } from './facts.mjs';
 import { ERA, normText, NUM, SCI, visualProblems } from './ramayan-rules.mjs';
-import { KAHANI_AT, KICKER, PLAYLIST, slugFor } from './kahani-series.mjs';
+import { KAHANI_3D_FROM, KAHANI_AT, KICKER, PLAYLIST, slugFor } from './kahani-series.mjs';
+import { castProblems } from './speakers.mjs';
 
 export const DEVANAGARI = /[ऀ-ॿ]/;
 export const LENGTH = [50, 88]; // seconds: a Facebook / Instagram Reel stays under 90 s
-export const SCENES = [8, 12]; // including the end card
+export const SCENES = [8, 14]; // including the end card (dialogue lines are short)
 export const BEAT_ORDER = /^hook( bhakt){1,2}( bhog){1,2}( pariksha){0,2}( payoff){1,2} source sabak$/;
 // Comment bait (Meta demotes it; owner rule for captions): a plain question is fine, "comment / likhein / type karo" is not.
 export const BAIT_ASK = /\bcomment\b|kament|कमेंट|कॉमेंट|लिखें|लिखिए|लिखो|\blikh(ein|iye|o)\b|type\s*kar/i;
 const SHYAM_DRAWN = /khatu\s*shyam|shyam\s*baba|shyam\s*ji|barbarik|\bsheesh\b/i; // never AI-drawn (owner rule): the place, the cow, light
 const DARK = /\b(blue|bluish|dark|dusky|shyam|syam|deep[- ]blue|cloud[- ]colou?red)\b/i;
 const nums = (t) => (String(t || '').match(NUM) || []).map((x) => x.toLowerCase());
+export const ART = '3d';
+export { KAHANI_3D_FROM };
+export const STYLE_3D = /\b3d\b|three[- ]dimensional/i;
+export const CHARACTER_KEYS = ['bhakt', 'bhagwan', 'saathi'];
+export const DIALOGUE_MIN = { bhakt: 2, bhagwan: 1 }; // lines each, so it plays as a dialogue, not a narration
+// a line that promises the VIEWER something (a boon for whoever does X): never, in anyone's mouth
+// the item's deity -> the cast.bhagwan voices that fit (Vitthal / Jagannath / Thakur ji are Shri Krishna's forms; Bal
+// forms may use the child voice). Khatu Shyam (item 14): never drawn, Bhagwan need not speak.
+export const BHAGWAN_FOR = { krishna: ['krishna', 'bal-bhagwan'], vitthal: ['krishna', 'bal-bhagwan'], ram: ['bhagwan'], vishnu: ['bhagwan'],
+  hanuman: ['bhagwan'], ganesh: ['ganesh', 'bal-bhagwan'], shiv: ['mahadev'], devi: ['devi'], khatu: ['krishna', 'bhagwan'] };
+const PROMISE = /जो\s+(भी|कोई)[^।!?]*(करेगा|करेगी|करेंगे)[^।!?]*(पूरी|पूरा|मिलेगा|मिलेगी|मिलेंगे)|मनोकामना\s+पूरी\s+होगी|guarantee/i;
+const ROLES = (() => { try { return JSON.parse(fs.readFileSync(new URL('../voice/gemini-voices.json', import.meta.url), 'utf8')).roles || {}; } catch { return {}; } })();
 const urls = (a) => (Array.isArray(a) ? a : []).filter((u) => /^https?:\/\/\S+$/.test(u));
 const itemText = (it) => [it.title, it.hook, it.hook_hi, it.story, it.source, it.source_hi, it.sabak, it.sabak_hi, it.question_hi].join(' ');
 
@@ -43,14 +63,32 @@ export function checkKahaniSpec(s, items = []) {
   need(it, `topic: an item id of automation/kahani-series.json (is "${s.topic}")`);
   if (!it) return e;
   need(s.format === 'facts' && s.series === 'kahani' && s.variant === 'kahani' && s.slot === 'kahani', 'format "facts", series "kahani", variant "kahani", slot "kahani"');
-  need(s.art === 'illustrated', 'art: "illustrated" (the series is a warm storybook)');
+  // an episode released before KAHANI_3D_FROM and written as the old storybook keeps the old picture rules, no dialogue
+  const legacy = String(s.release || '') < KAHANI_3D_FROM && s.art === 'illustrated';
+  if (legacy) need(/no text/i.test(s.style || '') && /hand[- ]drawn|illustrat/i.test(s.style || '') && !STUDIO.test(s.style || ''), 'style: "warm hand-drawn storybook illustration ... no text", never a studio name');
+  else need(s.art === ART, 'art: "3d" (a soft 3D animated family-film look of our own design, 6 Dec 2026)');
   need(/^\d{4}-\d{2}-\d{2}$/.test(s.release || '') && s.slug === slugFor(s.release, it), `slug: exactly "${s.release}-${it.id}"`);
   need(s.publish_at === KAHANI_AT, `publish_at: "${KAHANI_AT}"`);
   need(s.kicker === KICKER(it.n), `kicker: exactly "${KICKER(it.n)}"`);
   need(s.title && s.title.length <= 45 && !DEVANAGARI.test(s.title), 'title: Roman, max 45 characters (the title bar; e.g. the item title)');
   need(s.playlist === PLAYLIST, `playlist: "${PLAYLIST}"`);
   need(s.deity && !/[|\n]/.test(s.deity) && s.summary && s.summary.length <= 160 && !/[|\n]/.test(s.summary), 'deity and summary (max 160, no "|") for the log line');
-  need(/no text/i.test(s.style || '') && /hand[- ]drawn|illustrat/i.test(s.style || '') && !STUDIO.test(s.style || ''), 'style: "warm hand-drawn storybook illustration ... no text", never a studio name');
+  if (!legacy) need(/no text/i.test(s.style || '') && STYLE_3D.test(s.style || '') && /animat/i.test(s.style || '') && !STUDIO.test(s.style || '') && !/realistic|photo/i.test(s.style || ''),
+    'style: "soft 3D animated family-film look, rounded friendly characters, big expressive eyes, warm cinematic light ... no text", never a studio name or "realistic"');
+  // the fixed look of each character (pasted into every picture that shows it: scene `chars`)
+  const chars = s.characters && typeof s.characters === 'object' ? s.characters : {};
+  const shyam = it.deity === 'khatu';
+  if (!legacy) { // Shyam Baba is never AI-drawn: no bhagwan look, no bhagwan in a picture
+  need(typeof chars.bhakt === 'string' && (shyam || typeof chars.bhagwan === 'string'), 'characters: {"bhakt": "<fixed look>", "bhagwan": "<fixed look>"} (+ "saathi" when someone else matters)');
+  if (shyam) need(chars.bhagwan === undefined, 'characters: no "bhagwan" look in a Khatu Shyam kahani (Shyam Baba is never AI-drawn)');
+  const fit = BHAGWAN_FOR[it.deity];
+  if (fit) need(fit.includes(s.cast?.bhagwan), `cast.bhagwan: ${fit.join(' or ')} for ${it.deity}`);
+  }
+  for (const [k, look] of Object.entries(chars)) {
+    need(CHARACTER_KEYS.includes(k), `characters.${k}: only ${CHARACTER_KEYS.join(', ')}`);
+    need(typeof look === 'string' && look.length >= 30 && look.length <= 300, `characters.${k}: one look of 30-300 characters (face, age, hair, clothes, colours)`);
+    for (const p of kahaniVisualProblems(look, `characters.${k}`)) e.push(p);
+  }
   need(s.source === it.source, `source: exactly the item's source line "${it.source}"`);
   const desc = s.youtube_description || '';
   need(desc.includes(`Source: ${it.source}`), `youtube_description: the line "Source: ${it.source}"`);
@@ -94,6 +132,21 @@ export function checkKahaniSpec(s, items = []) {
   const end = scenes.at(-1) || {};
   need(normText(end.tts).includes(normText(it.question_hi)), `end card: tts asks the item's question word for word ("${it.question_hi}")`);
   need(/जय/.test(end.tts || '') && /subscribe/i.test(end.sub || '') && /like/i.test(end.sub || '') && /share/i.test(end.sub || ''), 'end card: a jaikara, the question and the like, share and subscribe ask');
+  // the play: who speaks each line (scripts/speakers.mjs); the word-for-word lines stay the narrator's
+  if (!legacy) {
+  for (const p of castProblems(s, scenes, ROLES)) e.push(p);
+  for (const [b, sc] of [['hook', hook], ['source', sb], ['sabak', sabak], ['end card', end]]) need(sc.speaker === 'narrator', `${b} scene: speaker "narrator" (its words are the item's, word for word)`);
+  for (const [sp, n] of Object.entries(DIALOGUE_MIN)) {
+    if (sp === 'bhagwan' && shyam) continue;
+    const has = body.filter((sc) => sc.speaker === sp).length;
+    need(has >= n, `dialogue: at least ${n} ${sp} line${n > 1 ? 's' : ''} in the ${sp}'s own words (has ${has}); the story plays as a dialogue`);
+  }
+  need(!scenes.some((sc) => PROMISE.test(sc.tts || '') || PROMISE.test(sc.sub || '')), 'no line promises the viewer a boon ("jo bhi ... karega uski ... poori"): the story only');
+  body.forEach((sc, i) => {
+    for (const c of Array.isArray(sc.chars) ? sc.chars : []) need(typeof chars[c] === 'string', `scene ${i + 1}: chars "${c}" has no look in characters`);
+    if (sc.speaker && sc.speaker !== 'narrator' && !(shyam && sc.speaker === 'bhagwan')) need(Array.isArray(sc.chars) && sc.chars.includes(sc.speaker), `scene ${i + 1}: the ${sc.speaker} speaks, so the picture shows them (chars includes "${sc.speaker}")`);
+  });
+  }
   const spoken = scenes.map((sc) => sc.tts || '').join(' ');
   for (const n of it.names || []) need(spoken.includes(n), `the narration says "${n}" (the Whisper name gate checks it)`);
 

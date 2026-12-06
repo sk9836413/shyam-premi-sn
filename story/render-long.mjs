@@ -25,6 +25,7 @@ import { coverWords, longThumbs } from './cover.mjs';
 import { drawLines, fitText, fontInfo, textGate } from './glyphs.mjs';
 import { fallbackImage, iconography } from '../animate/frames.mjs';
 import { workersAiHeld } from '../scripts/resource-budget.mjs';
+import { lookLine, speakerVoice } from '../scripts/speakers.mjs';
 
 const started = Date.now();
 const FF = process.env.FFMPEG_PATH || 'E:/tools/ffmpeg/bin/ffmpeg.exe';
@@ -131,7 +132,7 @@ async function image(img, i) {
       const res = await fetch(`${process.env.MEDIA_URL}/ai/flux`, {
         method: 'POST',
         headers: { Authorization: `Bearer ${process.env.MEDIA_TOKEN}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ prompt: `${iconography(img.prompt)}. Wide cinematic composition with the main subject in the middle band. ${spec.style}`, steps: 4 }),
+        body: JSON.stringify({ prompt: `${iconography(img.prompt)}.${lookLine(img, spec)} Wide cinematic composition with the main subject in the middle band. ${spec.style}`, steps: 4 }),
       });
       const j = await res.json();
       if (!j.success) throw new Error(JSON.stringify(j.errors));
@@ -202,9 +203,13 @@ function ttsPremade() {
 // SPS_HUMAN_VOICE=0 = the old single-request chain.
 const HUMAN_LEAD = 0.3;
 function ttsHuman() {
-  const items = scenes.map((s, i) => ({
-    text: s.tts, voice: s.voice || spec.voice || 'hm_omega', mood: s.mood, out: path.join(work, `line-${i}.wav`), lead: i === 0 ? 0 : HUMAN_LEAD,
-  }));
+  // Dialogue (the weekly kahani long episode, 6 Dec 2026; scripts/speakers.mjs): a scene's `speaker` under the spec's
+  // `cast` gets its own fixed edge voice (the long job sets no GEMINI_API_KEY, so no Gemini quota is used here).
+  const items = scenes.map((s, i) => {
+    const sp = speakerVoice(spec, s);
+    return { text: s.tts, voice: sp.voice || s.voice || spec.voice || 'hm_omega', mood: s.mood, out: path.join(work, `line-${i}.wav`), lead: i === 0 ? 0 : HUMAN_LEAD,
+      ...(sp.gemini ? { gemini: sp.gemini } : {}) };
+  });
   const job = path.join(work, 'voice-job.json');
   fs.writeFileSync(job, JSON.stringify({ items, concurrency: 6 }));
   const r = spawnSync(PYTHON, ['-I', path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../voice/humanize.py'), job],

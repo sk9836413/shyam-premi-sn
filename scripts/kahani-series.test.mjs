@@ -63,8 +63,8 @@ describe('the spec rules (scripts/kahani-rules.mjs)', () => {
   test('hook, source line and sabak are spoken word for word', () => {
     const s = sample();
     s.scenes[0].tts = 'जगन्नाथ जी हर दिन करमाबाई की खिचड़ी खाने आते थे!';
-    s.scenes[8].tts = 'सीख: भगवान भाव के भूखे हैं।';
-    s.scenes[7].tts = 'यह सच्ची घटना पुरी की है।';
+    s.scenes.find((sc) => sc.beat === 'sabak').tts = 'सीख: भगवान भाव के भूखे हैं।';
+    s.scenes.find((sc) => sc.beat === 'source').tts = 'यह सच्ची घटना पुरी की है।';
     const e = checkKahaniSpec(s, items);
     assert.ok(has(e, /hook scene: tts/));
     assert.ok(has(e, /sabak scene: tts/));
@@ -80,11 +80,38 @@ describe('the spec rules (scripts/kahani-rules.mjs)', () => {
   });
   test('beats in order with the reveal on the first payoff', () => {
     const s = sample();
-    [s.scenes[1], s.scenes[2]] = [s.scenes[2], s.scenes[1]];
-    delete s.scenes[5].reveal;
+    [s.scenes[1], s.scenes[3]] = [s.scenes[3], s.scenes[1]];
+    delete s.scenes.find((sc) => sc.beat === 'payoff').reveal;
     const e = checkKahaniSpec(s, items);
     assert.ok(has(e, /beats in order/));
     assert.ok(has(e, /"reveal": true/));
+  });
+  test('3D play (6 Dec 2026): art 3d, fixed character looks, cast voices, narrator lines, 2 bhakt + 1 Bhagwan lines', () => {
+    const s = sample();
+    assert.deepEqual(checkKahaniSpec(s, items), []);
+    const t = sample();
+    t.art = 'cinematic';
+    t.style = 'warm hand-drawn storybook illustration, no text';
+    delete t.characters.bhagwan;
+    t.cast.bhagwan = 'mahadev';
+    t.scenes[0].speaker = 'bhakt';
+    for (const sc of t.scenes) if (sc.speaker === 'bhagwan') sc.speaker = 'narrator';
+    const e = checkKahaniSpec(t, items);
+    assert.ok(has(e, /art: "3d"/));
+    assert.ok(has(e, /style: "soft 3D animated/));
+    assert.ok(has(e, /characters: \{"bhakt"/));
+    assert.ok(has(e, /cast\.bhagwan: krishna or bal-bhagwan for krishna/));
+    assert.ok(has(e, /hook scene: speaker "narrator"/));
+    assert.ok(has(e, /at least 1 bhagwan line/));
+    const u = sample();
+    u.cast.bhakt = 'child'; // the child bhakt and Bal Gopal would share a Gemini voice
+    const sp = u.scenes.find((sc) => sc.speaker === 'bhakt');
+    sp.chars = ['saathi'];
+    sp.tts = 'जो भी यह खिचड़ी खिलाएगा, उसकी हर मनोकामना पूरी होगी।';
+    const f = checkKahaniSpec(u, items);
+    assert.ok(has(f, /share the Gemini voice/));
+    assert.ok(has(f, /the bhakt speaks, so the picture shows them/));
+    assert.ok(has(f, /promises the viewer a boon/));
   });
   test('no numbers the item does not have, no proof / cure claims', () => {
     const s = sample();
@@ -172,5 +199,21 @@ describe('the day plan and the facts job', () => {
     assert.equal(t.slug, '2026-12-11-facts-ramayan-09-x');
     assert.match(t.task, /pauranik facts \/ rahasya/);
     assert.match(t.task, /Write story\/facts\/2026-12-11-ramayan-09-x\.json with slug 2026-12-11-facts-ramayan-09-x, make `node scripts\/validate\.mjs <that file>` pass/);
+  });
+});
+
+describe('3D from 8 Dec 2026', () => {
+  test('an illustrated episode released before KAHANI_3D_FROM keeps the old rules; from then on 3D only', async () => {
+    const { checkKahaniSpec, KAHANI_3D_FROM } = await import('./kahani-rules.mjs');
+    const items = loadSeries('.');
+    const old = JSON.parse(fs.readFileSync('scripts/fixtures/kahani-sample.json', 'utf8'));
+    old.art = 'illustrated';
+    old.style = 'warm hand-drawn storybook illustration, clean outlines, soft golden light, no text, no letters, no writing';
+    for (const k of ['characters', 'cast']) delete old[k];
+    for (const sc of old.scenes) { delete sc.speaker; delete sc.chars; }
+    assert.ok(old.release < KAHANI_3D_FROM);
+    assert.deepEqual(checkKahaniSpec(old, items).filter((x) => /art|style|characters|cast|speaker|dialogue/.test(x)), []);
+    const late = { ...old, release: KAHANI_3D_FROM };
+    assert.ok(checkKahaniSpec(late, items).some((x) => /art: "3d"/.test(x)));
   });
 });

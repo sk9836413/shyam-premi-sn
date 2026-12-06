@@ -31,6 +31,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { photosFor } from '../scripts/real-photos.mjs';
 import { NEURONS_PER_IMAGE, workersAiAllowance, writeWorkersAiMarker } from '../scripts/resource-budget.mjs';
 import { KHATU_NEGATIVE, SHEESH_LOOK, longImagesFor, pickStill, realScenesFor, realShyamOn, shyamStills, showsShyamDarshan } from '../scripts/shyam-darshan.mjs';
+import { lookLine } from '../scripts/speakers.mjs';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(DIR, '..');
@@ -96,7 +97,7 @@ function wanted(specFile, mode, visualsDir) {
     (spec.images || []).forEach((im, i) => {
       if (im.file || (photos.length && real.includes(i)) || shyam.has(i) || !im.prompt) return;
       list.push({ id: `img${i}`, out: path.join(base, 'images', `${spec.slug}-img${i}.jpg`),
-        prompt: `${iconography(im.prompt)}. Wide cinematic composition with the main subject in the middle band. ${spec.style || ''}`, seed: im.seed || 42 + i });
+        prompt: `${iconography(im.prompt)}.${lookLine(im, spec)} Wide cinematic composition with the main subject in the middle band. ${spec.style || ''}`, seed: im.seed || 42 + i });
     });
   } else if (mode === 'visuals') {
     for (const [key, v] of Object.entries(spec.visuals || {})) {

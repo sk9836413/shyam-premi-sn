@@ -20,6 +20,7 @@ export const SERIES_FILE = 'automation/kahani-series.json';
 export const PLAYLIST = 'Bhakt aur Bhagwan Ki Kahani';
 export const KICKER = (n) => `Bhakt Kahani ${n}`;
 export const KAHANI_SLOT = 'kahani';
+export const KAHANI_3D_FROM = '2026-12-08'; // 3D animated play from this release (owner, 6 Dec 2026); earlier ones may stay the illustrated storybook
 export const KAHANI_AT = '13:00'; // IST: lunch / bhog time; 14-16 h uploads did 1.09x the channel median (competitor decode)
 export const KAHANI_FROM = '2026-12-05';
 // Rank in the day plan: after the festival status Shorts, the day status, the evening darshan and the Ramayan Short
@@ -85,7 +86,9 @@ export function kahaniBrief(it, total, release) {
     `automation/facts-topics.json and NOT a facts variant. Follow automation/STORY.md section 13 "Bhakt aur Bhagwan Ki Kahani" ` +
     `instead of the facts sections: re-check the item's story and source with WebSearch/WebFetch (2 URLs, one not Wikipedia or a blog; ` +
     `if the sources do not support the item, write nothing and say why), then tell it in the pinned beats (hook word for word, bhakt, ` +
-    `bhog, pariksha, payoff, source word for word, sabak word for word, end card with the item's question). Write ${fileFor(release, it)} ` +
+    `bhog, pariksha, payoff, source word for word, sabak word for word, end card with the item's question) as a short 3D animated ` +
+    `PLAY (6 Dec 2026): "art": "3d", the fixed "characters" looks, "cast" voice types, a "speaker" on every scene (narrator for hook, ` +
+    `source, sabak and end card; at least 2 bhakt lines and 1 Bhagwan line in their own words) and "chars" on every picture. Write ${fileFor(release, it)} ` +
     `with slug ${slugFor(release, it)}, "format": "facts", "series": "kahani", "variant": "kahani", "slot": "kahani", "topic": "${it.id}", ` +
     `"publish_at": "${KAHANI_AT}", playlist "${PLAYLIST}"; make \`node scripts/validate.mjs <that file>\` pass. ` +
     `The sample scripts/fixtures/kahani-sample.json (item 1) shows the shape.`;

@@ -35,6 +35,7 @@ import { coverGate, coverTexts, makeCover } from './cover.mjs';
 import { drawLines, fitText, fontInfo, textGate } from './glyphs.mjs';
 import { fallbackImage, iconography } from '../animate/frames.mjs';
 import { workersAiHeld } from '../scripts/resource-budget.mjs';
+import { speakerVoice } from '../scripts/speakers.mjs';
 
 const FF = process.env.FFMPEG_PATH || 'E:/tools/ffmpeg/bin/ffmpeg.exe';
 const FFPROBE = FF.replace(/ffmpeg(\.exe)?$/, 'ffprobe$1');
@@ -166,10 +167,14 @@ const bhajanHold = spec.scenes.map(() => 0); // seconds the bhajan timeline adds
 function ttsHuman() {
   // Gemini voice (voice/gemini_tts.py, 15 Nov 2026): the facts narrator role; any problem -> edge-tts (humanize.py).
   const gemini = spec.gemini_voice || (spec.format === 'facts' ? 'facts' : undefined);
-  const items = spec.scenes.map((s, i) => ({
-    text: s.tts, voice: s.voice || spec.voice || 'hm_omega', mood: s.mood, out: path.join(work, `voice-${i}.wav`), lead: i === 0 ? 0 : HUMAN_LEAD,
-    ...(gemini ? { gemini } : {}),
-  }));
+  // Dialogue (kahani, 6 Dec 2026; scripts/speakers.mjs): a scene's `speaker` under the spec's `cast` picks its own
+  // Gemini role and edge voice (narrator / bhakt / Bhagwan / saathi); other scenes keep the spec's narrator.
+  const items = spec.scenes.map((s, i) => {
+    const sp = speakerVoice(spec, s);
+    const g = sp.gemini || gemini;
+    return { text: s.tts, voice: sp.voice || s.voice || spec.voice || 'hm_omega', mood: s.mood, out: path.join(work, `voice-${i}.wav`), lead: i === 0 ? 0 : HUMAN_LEAD,
+      ...(g ? { gemini: g } : {}) };
+  });
   const job = path.join(work, 'voice-job.json');
   fs.writeFileSync(job, JSON.stringify({ items, concurrency: 5 }));
   const r = spawnSync(PYTHON, ['-I', path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../voice/humanize.py'), job],

@@ -35,7 +35,7 @@ import { pathToFileURL } from 'node:url';
 import { addDays, istToday, loadInputs, planDay, weekday } from './day-plan.mjs';
 import { align, cer, nameOccurrences, norm, RULES } from '../music/bhajan-batch.mjs';
 import { seriesState } from './ramayan-series.mjs';
-import { fileFor as kahaniFile, kahaniBrief, KAHANI_AT, KAHANI_SLOT, PLAYLIST as KAHANI_PLAYLIST, seriesState as kahaniState, slugFor as kahaniSlug } from './kahani-series.mjs';
+import { fileFor as kahaniFile, kahaniBrief, KAHANI_3D_FROM, KAHANI_AT, KAHANI_SLOT, PLAYLIST as KAHANI_PLAYLIST, seriesState as kahaniState, slugFor as kahaniSlug } from './kahani-series.mjs';
 import { fileFor as jabFile, jabBrief, JAB_AT, JAB_SLOT, PLAYLIST as JAB_PLAYLIST, seriesState as jabState, slugFor as jabSlug } from './jab-series.mjs';
 
 export const TOPICS_FILE = 'automation/facts-topics.json';
@@ -333,7 +333,7 @@ export function factsDue({ root = '.', today = istToday(), now = Date.now(), inp
         if (skips >= KAHANI_SKIPS) { why.push(`${day}: the kahani Short failed the pronunciation gate ${skips} times`); continue; }
         const st = kahaniState(root);
         if (!st.next) { why.push(`${day}: the kahani series is complete`); continue; }
-        return withTask({ mode: 'write', slot, release: day, publish_at: KAHANI_AT, topic: st.next.id, variant: 'kahani', art: 'illustrated', series: 'kahani',
+        return withTask({ mode: 'write', slot, release: day, publish_at: KAHANI_AT, topic: st.next.id, variant: 'kahani', art: day < KAHANI_3D_FROM ? 'illustrated' : '3d', series: 'kahani',
           item: st.next.n, total: st.total, file: kahaniFile(day, st.next), slug: kahaniSlug(day, st.next), brief: kahaniBrief(st.next, st.total, day), skips, gpu });
       }
       if (up.kind === 'ramayan') {

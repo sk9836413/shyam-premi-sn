@@ -1207,6 +1207,28 @@ offers something simple with love and Bhagwan comes and accepts it, each ending 
 the shared tradition (scripture, Bhaktamal, sant parampara, lokkatha); the words, pictures and look are ours: never
 another creator's characters, lines, voice, title style or thumbnails.
 
+**3D + DIALOGUE (owner, 6 Dec 2026, "Haan, banao", after a viral 3D animated bhakt kahani reel):** from 7 Dec 2026 every
+kahani is a short **3D animated play** of OUR OWN design, not a narrated storybook:
+- `"art": "3d"`, `style` e.g. "soft 3D animated family-film look of our own design, rounded friendly characters with big
+  expressive eyes and gentle smiles, warm cinematic golden light, cozy traditional Indian village and temple setting, no
+  text, no letters, no writing" (never a studio name, never "realistic" / "photo"). Bhakts and villagers are rounded and
+  friendly; Bhagwan is graceful and divine with a soft glow (Bal forms may be playful and cute, adult forms never comic).
+  Do not copy any other channel's character (no recurring bald chubby boy with a choti like the reference reel).
+- `"characters"`: the FIXED look of each character, 30-300 characters, `{"bhakt": "...", "bhagwan": "...", "saathi": "..."}`
+  (saathi = one more person who matters: a sadhu, a pandit, Kuber, a seth). Every picture that shows a character lists
+  it in the scene's `"chars"` (e.g. `["bhakt", "bhagwan"]`); the engine pastes the look into the FLUX prompt so the faces
+  and clothes stay the same in every scene. A Khatu Shyam item has no `bhagwan` look (Shyam Baba is never drawn).
+- `"cast"`: the voice type of each speaker (`scripts/speakers.mjs`): `bhakt` / `saathi` = female | old-female | male |
+  old-male | child; `bhagwan` = krishna (also Vitthal, Jagannath, Thakur ji) | bal-bhagwan (Bal Gopal, Bal Ganesh as a
+  child) | bhagwan (Shri Ram, Vishnu, Hanuman ji) | devi | mahadev | ganesh. Two speakers never share a Gemini voice.
+- Every scene has `"speaker"`: narrator | bhakt | bhagwan | saathi. The hook, source, sabak and end card are always the
+  **narrator's** (word-for-word lines). At least **2 bhakt lines** and **1 Bhagwan line** (not for Khatu Shyam), in
+  their own first-person words, short and natural (e.g. bhakt: "आ जाओ मेरे लाला, तुम्हारी खिचड़ी तैयार है!"; Bal Gopal: "माँ,
+  तुम्हारी खिचड़ी सबसे मीठी है!"). A speaking character is in its own picture (`chars` includes the speaker). Bhagwan's
+  lines stay gentle and within the story; nobody promises the viewer anything ("जो भी ... करेगा ... पूरी होगी" never).
+- Every line is still checked by the Whisper name gate (never loosened); a speaker's Gemini voice that misses a name
+  falls back to its own fixed edge-tts voice.
+
 **The list: `automation/kahani-series.json`** (26 items to start; each with `hook` / `hook_hi`, `story` = the
 version to tell, `label` scripture | bhaktamal | parampara | lokkatha, `source` (drawn on screen) and `source_hi`
 (spoken: a lokkatha says "लोककथा", a parampara item "परंपरा"), `sabak` / `sabak_hi`, `question_hi` (the end card's
@@ -1226,7 +1248,7 @@ differently, tell the version the sources support; if they do not support the it
 The job checks this (`scripts/writer-tools.mjs`, 4 Dec 2026): a kahani Short written without one WebSearch / WebFetch
 call is not made (the next run writes it again). The sample is a shape, not a source.
 
-**Beats (pinned, in this order; `"beat"` on every scene), 8-12 scenes with the end card, 50-88 s (a Reel stays under 90 s):**
+**Beats (pinned, in this order; `"beat"` on every scene), 8-14 scenes with the end card, 50-88 s (a Reel stays under 90 s):**
 1. `hook` (one scene): the item's `hook_hi` as tts and its `hook` as sub, **word for word**, over a warm close-up of
    the bhakt (the cover frame). The spec's on-screen `hook` (max 45, Roman) names the bhakt or Bhagwan, no new claim.
 2. `bhakt` (1-2): who the bhakt is and their love (simple, warm, no backstory dump).
@@ -1247,8 +1269,8 @@ spoken somewhere (the gate checks it). The spoken-style rules apply; warm storyt
 **Fields.** As the facts Short (section "Facts Shorts") with: file `story/facts/<release>-<item id>.json`, slug
 **`<release>-<item id>`** (e.g. `2026-12-05-kahani-01-karmabai-khichdi`; no "-facts-"), `"format": "facts"`,
 `"series": "kahani"`, `"variant": "kahani"`, `"slot": "kahani"`, `"topic": "<item id>"`, `"publish_at": "13:00"`,
-`"art": "illustrated"`, `"bed": "devotional"`, `style` "warm hand-drawn storybook illustration, clean outlines, soft
-golden light ... no text, no letters, no writing", `"kicker": "Bhakt Kahani <n>"`, `"title"` (the item title),
+`"art": "3d"`, `"bed": "devotional"`, `style` (the 3D look above), `characters`, `cast`, a `speaker` on every scene and
+`chars` on every picture that shows a character, `"kicker": "Bhakt Kahani <n>"`, `"title"` (the item title),
 `"playlist": "Bhakt aur Bhagwan Ki Kahani"`, `"source"` = the item's source, `cover` (2-4 big Devanagari words from the
 Devanagari title), `deity`, `summary`, `facts` (the story as the sources tell it, 2 URLs). `youtube_title`:
 **`<Roman line, the bhakt / Bhagwan name first> | <देवनागरी> | Bhakt Kahani <n> #Shorts`** (max 100).
@@ -1263,7 +1285,7 @@ as the tradition tells it ("कहते हैं", "लोककथा के 
 cure or "proven" claims; respectful wording for every bhakt, sant, caste and community (Dhanna Jat, Sant Raidas,
 Kabir, Janabai: their humility is the point, never a joke); no comment bait; no politics.
 
-**Pictures** (every `prompt`, checked): warm storybook illustration, traditional and respectful. Shri Krishna (Bal Gopal,
+**Pictures** (every `prompt` and every `characters` look, checked): soft 3D animated look, traditional and respectful. Shri Krishna (Bal Gopal,
 Thakur ji), Shri Ram and **Vitthal are dark-complexioned** (say so); Hanuman ji with "clean-shaven vanara face, no
 beard"; **Jagannath ji** only in his own Puri form ("large round eyes", dark face) or, as the story's visitor, Bal
 Krishna; **Shyam Baba is never drawn** (owner rule): item 14 shows the cow, the mound, the Shyam Kund, light rising from
