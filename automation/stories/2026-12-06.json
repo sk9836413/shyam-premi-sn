@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-06",
+  "stories": [
+    {
+      "key": "morning",
+      "type": "image",
+      "source": "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-06-1-1.jpg",
+      "fb": {
+        "claim": {
+          "run": "47604714782.1",
+          "at": "2026-12-06T03:44:02.443Z"
+        }
+      },
+      "ig": {
+        "claim": {
+          "run": "47604714782.1",
+          "at": "2026-12-06T03:44:02.443Z"
+        }
+      }
+    }
+  ]
+}
