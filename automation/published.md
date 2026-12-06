@@ -459,3 +459,4 @@
 - 2026-12-06-facts-ramayan-09-aushadhi-parvat-do-baar | skipped: pronunciation gate (names not heard right: scene 7 श्याम->शाम) 05 Dec 19:23 IST
 - 2026-12-06-status-ravi-pradosh-vrat | instagram: https://www.instagram.com/reel/Dgk-ueAS7Sd/
 - 2026-12-06-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgloCUws3yY/
+- 2026-12-06-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/Dgl1tPlhdUN/
