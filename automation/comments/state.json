@@ -104,13 +104,16 @@
    "reply": "हारे का सहारा, बाबा श्याम हमारा 🙏 बाबा श्याम की कृपा आप और आपके परिवार पर सदा बनी रहे।",
    "source": "template",
    "replyId": "18111098216358768"
+  },
+  "yt:Ugxpg5q7QpwtqYNUeRl4AaABAg": {
+   "at": "2026-12-06T04:44:22.017Z",
+   "action": "replied",
+   "reply": "Jai Shree Shyam 🙏 Hare ka Sahara, Baba Shyam hamara. Baba ki kripa aap par bani rahe.",
+   "source": "claude",
+   "replyId": "Ugxpg5q7QpwtqYNUeRl4AaABAg.Ae3RY8FqzMcAe3XSqKFGPF"
   }
  },
  "recent": [
-  {
-   "text": "जय श्री श्याम 🙏 बाबा श्याम आपके घर में सुख-शांति बनाए रखें।",
-   "at": "2026-11-28T03:43:55.970Z"
-  },
   {
    "text": "Bajrangbali ki kripa aap aur aapke parivar par sada bani rahe. Jai Bajrangbali 🙏",
    "at": "2026-11-29T14:16:55.948Z"
@@ -162,15 +165,14 @@
   {
    "text": "हारे का सहारा, बाबा श्याम हमारा 🙏 बाबा श्याम की कृपा आप और आपके परिवार पर सदा बनी रहे।",
    "at": "2026-12-05T13:17:15.883Z"
+  },
+  {
+   "text": "Jai Shree Shyam 🙏 Hare ka Sahara, Baba Shyam hamara. Baba ki kripa aap par bani rahe.",
+   "at": "2026-12-06T04:44:22.017Z"
   }
  ],
  "flags": [],
  "daily": {
-  "2026-11-28": {
-   "yt": 0,
-   "fb": 0,
-   "ig": 1
-  },
   "2026-11-29": {
    "yt": 0,
    "fb": 0,
@@ -200,7 +202,12 @@
    "yt": 0,
    "fb": 0,
    "ig": 1
+  },
+  "2026-12-06": {
+   "yt": 1,
+   "fb": 0,
+   "ig": 0
   }
  },
- "lastRun": "2026-12-05T13:17:15.884Z"
+ "lastRun": "2026-12-06T04:44:22.018Z"
 }
