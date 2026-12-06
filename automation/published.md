@@ -473,3 +473,4 @@
 - 2026-12-07-status-masik-shivratri-trial | instagram trial reel (SS_PERFORMANCE) of 2026-12-07-status-masik-shivratri, made 06 Dec 13:06 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-07T03:30:00.000Z
 - 2026-12-06-facts-ramayan-09-aushadhi-parvat-do-baar | instagram: https://www.instagram.com/reel/DgmwBn8J4fG/
 - 2026-12-07-shyamdaily-khatu-shyam-darshan | claim: 2026-12-07 shyamdaily by run 47654035176.1 at 2026-12-06T13:18:37.712Z
+- 2026-12-07-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/n5DFmVJ1kek (public at 2026-12-07T01:00:00.000Z) | daily darshan Short (shyamdaily), made 06 Dec 18:48 IST | social: fb: https://www.facebook.com/reel/1632588574749445 (scheduled 2026-12-07T01:00:00.000Z) | ig: pending 2026-12-07T01:00:00.000Z
