@@ -111,6 +111,12 @@
    "reply": "Jai Shree Shyam 🙏 Hare ka Sahara, Baba Shyam hamara. Baba ki kripa aap par bani rahe.",
    "source": "claude",
    "replyId": "Ugxpg5q7QpwtqYNUeRl4AaABAg.Ae3RY8FqzMcAe3XSqKFGPF"
+  },
+  "yt:UgykPGNBcF_Nyt7USWd4AaABAg": {
+   "at": "2026-12-06T14:17:03.924Z",
+   "action": "error",
+   "error": "YouTube POST comments: The API server failed to successfully process the request. While this can be a transient error, it usually indicates that the request's input is invalid. Check the structure of the <code>comment</code> resource in the request body to ensure that it is valid. (HTTP 400, processingFailure)",
+   "tries": 1
   }
  },
  "recent": [
@@ -209,5 +215,5 @@
    "ig": 0
   }
  },
- "lastRun": "2026-12-06T04:44:22.018Z"
+ "lastRun": "2026-12-06T14:17:03.924Z"
 }
