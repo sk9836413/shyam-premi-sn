@@ -1,0 +1,72 @@
+{
+  "slug": "2026-12-06-morning-kedarnath-jyotirlinga-darshan",
+  "title": "Kedarnath Jyotirlinga Darshan",
+  "kicker": "Ravi Pradosh Vrat",
+  "playlist": "Shiv ji ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "temple": "kedarnath",
+  "hook": "Kedarnath: Pradosh par Mahadev dham",
+  "cover": "केदारनाथ दर्शन",
+  "scenes": [
+    {
+      "prompt": "Close-up darshan of the Kedarnath Jyotirlinga: a natural conical dark stone Shivling covered with fresh ghee, white and orange marigold garlands and bel leaves, small brass diyas glowing in front, warm golden light in a quiet sanctum, the Shivling in the middle of the frame, no people",
+      "tts": "केदारनाथ! प्रदोष की शाम, महादेव का धाम।",
+      "sub": "Kedarnath! Pradosh ki shaam, Mahadev ka dham.",
+      "motion": "in",
+      "deity": true,
+      "animate": "a very slow gentle camera push-in, the Shivling stays still and serene, the diya flames flicker softly, the golden glow gently pulses"
+    },
+    {
+      "prompt": "Kedarnath temple, an old grey stone temple in the high Himalayas with snow-covered peaks behind it, soft morning light, a few small figures of pilgrims far away on the stone path",
+      "tts": "केदारनाथ, उत्तराखंड। बारह ज्योतिर्लिंगों में से एक।",
+      "sub": "Kedarnath, Uttarakhand. Barah Jyotirlingon mein se ek.",
+      "motion": "out",
+      "real": true,
+      "real_image": "footage/kedarnath/commons-kedarnath-temple-e62eb3.jpg"
+    },
+    {
+      "prompt": "The Himalayan valley of Kedarnath with the Mandakini river flowing past, snow peaks glowing in golden dawn light, pine trees and drifting mist, a stone temple small in the distance, serene and wide",
+      "tts": "मंदाकिनी के किनारे, हिमालय की गोद में बसा है यह धाम।",
+      "sub": "Mandakini ke kinare, Himalaya ki god mein basa hai yeh dham.",
+      "motion": "pan",
+      "animate": "thin mist drifts slowly over the river, the water flows gently, soft light moves across the snow peaks"
+    },
+    {
+      "prompt": "A brass diya and bel leaves with white flowers resting before a dark stone Shivling in a quiet Himalayan temple at dusk, thin incense smoke rising, warm golden glow, calm and devotional mood, no people",
+      "tts": "सर्दियों में कपाट बंद होते हैं। तब बाबा की पूजा ऊखीमठ में होती है।",
+      "sub": "Sardiyon mein kapaat band hote hain. Tab Baba ki pooja Ukhimath mein hoti hai.",
+      "motion": "in",
+      "mood": "calm",
+      "animate": "the diya flame flickers softly, a thin wisp of incense smoke rises slowly, flower petals rest still"
+    },
+    {
+      "prompt": "Close-up of a Shivling in a Himalayan temple at evening, white sandal tilak lines, bel leaves, marigold flowers and a glowing diya, soft golden light, the Shivling in the middle of the frame, no people",
+      "tts": "रवि प्रदोष पर महादेव को याद करें। ॐ नमः शिवाय।",
+      "sub": "Ravi Pradosh par Mahadev ko yaad karein. Om Namah Shivaya.",
+      "motion": "in",
+      "deity": true,
+      "animate": "a very slow gentle camera push-in, the Shivling stays still and serene, the diya flames flicker softly, a few petals drift in the background"
+    },
+    {
+      "endcard": true,
+      "tts": "हर हर महादेव! अच्छा लगे तो लाइक, शेयर और सब्सक्राइब करें। जय केदारनाथ!",
+      "sub": "Har Har Mahadev! Achha lage to Like, Share aur Subscribe karein. Jai Kedarnath!"
+    }
+  ],
+  "youtube_title": "Kedarnath Jyotirlinga Darshan | केदारनाथ ज्योतिर्लिंग दर्शन #Shorts",
+  "youtube_description": "Ravi Pradosh Vrat par Kedarnath Jyotirlinga (Uttarakhand) ke darshan. Barah Jyotirlingon mein se ek, Mandakini ke kinare Himalaya mein.\nकेदारनाथ ज्योतिर्लिंग, उत्तराखंड: महादेव के दर्शन 🔱\nॐ नमः शिवाय\nChitra AI dwara banaye gaye hain (sanketik); mandir ki tasveer asli photo hai jahan dikhayi gayi hai (credit neeche).\nJai Shree Shyam 🙏\nVideo achha lage to Like, Share aur Subscribe karein.\n#Kedarnath #HarHarMahadev #Jyotirlinga #Pradosh\n\nPhoto: Shaq774 at en.wikipedia, Public Domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kedarnath_Temple.jpg)",
+  "youtube_tags": "Kedarnath darshan, केदारनाथ दर्शन, Kedarnath Jyotirlinga, केदारनाथ ज्योतिर्लिंग, Ravi Pradosh Vrat, रवि प्रदोष व्रत, Pradosh Vrat darshan, Mahadev, महादेव, Har Har Mahadev, हर हर महादेव, Jyotirlinga, ज्योतिर्लिंग, Om Namah Shivaya",
+  "instagram_caption": "Kedarnath: Ravi Pradosh par Mahadev ka dham 🔱\nBarah Jyotirlingon mein se ek, Himalaya mein Mandakini ke kinare.\nOm Namah Shivaya\nChitra AI dwara banaye gaye hain (sanketik).\nVideo achha lage to Like, Share aur Follow karein.\n#Kedarnath #HarHarMahadev #Mahadev #Jyotirlinga #Pradosh\n\nPhoto: Shaq774 at en.wikipedia, Public Domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kedarnath_Temple.jpg)",
+  "facebook_caption": "हर हर महादेव 🙏 क्या आपने कभी केदारनाथ धाम के दर्शन किए हैं?\nरवि प्रदोष पर उत्तराखंड के केदारनाथ ज्योतिर्लिंग के दर्शन।\nChitra AI dwara banaye gaye hain (sanketik).\n#Mahadev #HarHarMahadev #Kedarnath\n\nPhoto: Shaq774 at en.wikipedia, Public Domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kedarnath_Temple.jpg)",
+  "music": {
+    "id": "cc-sitar-tune-tambura",
+    "mood": "calm",
+    "title": "Sitar tune with tambura",
+    "licence": "original arrangement of CC0 / public-domain-dedicated recordings (Shyam Premi SN, music/build-library.mjs)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": true
+  }
+}
