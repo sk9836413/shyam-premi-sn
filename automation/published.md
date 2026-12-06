@@ -483,3 +483,4 @@
 - 2026-12-06-evening-rameshwaram-jyotirlinga-darshan | instagram: https://www.instagram.com/reel/Dgm9wbZhApc/
 - 2026-12-07-jab-01-bhim-hanuman-poonch | claim: 2026-12-07 jab by run 47654035176.1 at 2026-12-06T13:54:50.378Z
 - 2026-12-07-jab-01-bhim-hanuman-poonch | youtube: https://youtube.com/shorts/RyypRA6Tk3Y (public at 2026-12-07T02:30:00.000Z) | facts jab/cinematic, 42 s, made 06 Dec 19:25 IST | social: fb: https://www.facebook.com/reel/2183086019234758 (scheduled 2026-12-07T02:30:00.000Z) | ig: pending 2026-12-07T02:30:00.000Z
+- 2026-12-07-kahani-02-shabari-ber | claim: 2026-12-07 kahani by run 47674541775.1 at 2026-12-06T17:56:46.426Z
