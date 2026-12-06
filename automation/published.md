@@ -468,3 +468,4 @@
 - 2026-12-06-evening-rameshwaram-jyotirlinga-darshan | youtube: https://youtube.com/shorts/J4cXNm9iZUk (public at 2026-12-06T13:30:00.000Z) | social: fb: https://www.facebook.com/reel/1855059025534444 (scheduled 2026-12-06T15:00:00.000Z) | ig: pending 2026-12-06T13:30:00.000Z
 - 2026-12-06-facts-ramayan-09-aushadhi-parvat-do-baar | claim: 2026-12-06 facts by run 47611993163.1 at 2026-12-06T07:31:23.857Z
 - 2026-12-06-facts-ramayan-09-aushadhi-parvat-do-baar | youtube: https://youtube.com/shorts/_GzfZQOuaOs (public at 2026-12-06T11:30:00.000Z) | facts ramayan/cinematic, 37 s, made 06 Dec 13:01 IST | social: fb: https://www.facebook.com/reel/1682958603295238 (scheduled 2026-12-06T11:30:00.000Z) | ig: pending 2026-12-06T11:30:00.000Z
+- 2026-12-07-status-masik-shivratri | claim: 2026-12-07 status by run 47611993163.1 at 2026-12-06T07:34:34.659Z
