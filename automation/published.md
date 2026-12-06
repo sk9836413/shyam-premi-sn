@@ -463,3 +463,4 @@
 - 2026-12-06-status-ravi-pradosh-vrat-trial | instagram: https://www.instagram.com/reel/Dgl5F3VBnQO/ (trial reel, SS_PERFORMANCE)
 - 2026-12-06-morning-kedarnath-jyotirlinga-darshan | claim: 2026-12-06 morning by run 47604714782.1 at 2026-12-06T04:09:18.528Z
 - 2026-12-06-morning-kedarnath-jyotirlinga-darshan | youtube: https://youtube.com/shorts/M02JpVYn1ow | social: fb: https://www.facebook.com/reel/1849249952871564 (scheduled 2026-12-06T05:00:00.000Z) | ig: https://www.instagram.com/reel/Dgl9obVqRQS/
+- 2026-12-06-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DgmDY-HJ0BC/
