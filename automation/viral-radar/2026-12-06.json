@@ -1,0 +1,1321 @@
+{
+ "date": "2026-12-06",
+ "mode": "daily",
+ "queries": [
+  "माता रानी|दुर्गा",
+  "पौराणिक कथा"
+ ],
+ "thresholds": {
+  "views": 100000,
+  "fastViews": 30000,
+  "fastDays": 3,
+  "multiple": 5,
+  "minShorts": 3,
+  "strongMedian": 40000,
+  "maxSeconds": 180
+ },
+ "quota": {
+  "searches": 2,
+  "list_calls": 54,
+  "units": 254,
+  "cap": 900
+ },
+ "counts": {
+  "found": 100,
+  "shorts": 94,
+  "over_threshold": 60,
+  "viral": 22,
+  "strong": 1,
+  "likely_reuploads": 9
+ },
+ "viral": [
+  {
+   "id": "gebCjbWDbqo",
+   "url": "https://youtube.com/shorts/gebCjbWDbqo",
+   "title": "जय दुर्गा मैया 🙏😭🥺 #sorts #jaimatadi #viralvideo #maadurga",
+   "channel": "Manish bhakti shorts ",
+   "channelId": "UCBeMrty7eOSm2Btd7yCnJnA",
+   "published": "2026-11-29T04:03:33Z",
+   "ageDays": 7,
+   "seconds": 11,
+   "views": 495225,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/gebCjbWDbqo/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 20800,
+   "median": 473,
+   "n_shorts": 29,
+   "multiple": 1047,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "topic": "Jai Durga Maiya bhavuk jaap",
+    "cover_style": "two crowned goddess figures underwater, bubbles, no text",
+    "art_style": "cinematic",
+    "why": "11-second chant clip with crying emoji; 1047x a tiny channel's median, so a one-off lottery hit rather than a repeatable format",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "-_Nga9DZio4",
+   "url": "https://youtube.com/shorts/-_Nga9DZio4",
+   "title": "जानिए देवी उत्पन्ना एकादशी की अद्भुत और रहस्यमयी कथा🙏#UtpannaEkadashi #shorts #youtubeshorts #viral",
+   "channel": "Shinerlight",
+   "channelId": "UCH84s_3MbSPGNr7n9kmKpmg",
+   "published": "2026-12-03T11:30:04Z",
+   "ageDays": 2.7,
+   "seconds": 180,
+   "views": 338058,
+   "likes": 13163,
+   "thumb": "https://i.ytimg.com/vi/-_Nga9DZio4/hqdefault.jpg",
+   "query": "पौराणिक कथा",
+   "subs": 6100,
+   "median": 737,
+   "n_shorts": 29,
+   "multiple": 458.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "devi",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "katha",
+    "deity": "vishnu",
+    "topic": "Utpanna Ekadashi katha (Ekadashi Devi)",
+    "cover_style": "blue Vishnu figure with Devi in red saree, gold glow, red title band",
+    "art_style": "illustrated",
+    "why": "rahasya + katha promise on a 3-minute Short; 459x a small channel's median; two sacred figures on the cover work",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "qResV0RUWZg",
+   "url": "https://youtube.com/shorts/qResV0RUWZg",
+   "title": "भावुक विसर्जन 😭माता रानी के🙏#shorts #viral #trending #devotional #bhakti",
+   "channel": "Anant Shakti Durga",
+   "channelId": "UC3pY3tdUAR_I8sztNz6R6pA",
+   "published": "2026-11-29T17:21:28Z",
+   "ageDays": 6.4,
+   "seconds": 21,
+   "views": 385129,
+   "likes": 6064,
+   "thumb": "https://i.ytimg.com/vi/qResV0RUWZg/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 4220,
+   "median": 1147,
+   "n_shorts": 29,
+   "multiple": 335.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "emotional",
+    "hooks": [
+     "emotional"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "topic": "bhavuk visarjan of Maa Durga",
+    "cover_style": "close-up cracked Durga murti face with a tear, underwater, no text",
+    "art_style": "cinematic",
+    "why": "emotional visarjan close-up at 336x median; one face and one tear carry the cover with no text",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "u56YnYeEF4I",
+   "url": "https://youtube.com/shorts/u56YnYeEF4I",
+   "title": "सच्ची भक्ति क्या है? महादेव ने बताया रहस्य! 🙏🔱 #hindumythology #sanatankahaniai #hinduwisdom",
+   "channel": "SK 2.0 Short club",
+   "channelId": "UCoH3OKJyskkUp0Rj85WgvGQ",
+   "published": "2026-11-29T03:45:12Z",
+   "ageDays": 7,
+   "seconds": 179,
+   "views": 1377970,
+   "likes": 74814,
+   "thumb": "https://i.ytimg.com/vi/u56YnYeEF4I/hqdefault.jpg",
+   "query": "पौराणिक कथा",
+   "subs": 33900,
+   "median": 4708,
+   "n_shorts": 29,
+   "multiple": 292.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "shiv",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "topic": "sachcha bhakt kaun, Mahadev ka rahasya",
+    "cover_style": "Shiv and Krishna faces over Himalaya, sadhu at a fire, two text bands with a question",
+    "art_style": "cinematic",
+    "why": "question + rahasya promise at 293x (1.4M views); clean question card with two deities and one sadhu",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "KCM-SMFQ8T0",
+   "url": "https://youtube.com/shorts/KCM-SMFQ8T0",
+   "title": "महाकालेश्वर ज्योतिर्लिंग की रहस्यमयी कथा 🔱 | उज्जैन महाकाल का अद्भुत इतिहास | 12 Jyotirlinga",
+   "channel": "भोले के सरकारी भक्त ",
+   "channelId": "UC-i06NQmB0V1WA2PdcpY4Zw",
+   "published": "2026-12-01T11:29:51Z",
+   "ageDays": 4.7,
+   "seconds": 179,
+   "views": 952135,
+   "likes": 26569,
+   "thumb": "https://i.ytimg.com/vi/KCM-SMFQ8T0/hqdefault.jpg",
+   "query": "पौराणिक कथा",
+   "subs": 34500,
+   "median": 10140,
+   "n_shorts": 29,
+   "multiple": 93.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "shiv",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "listicle"
+    ],
+    "format": "katha",
+    "deity": "shiv",
+    "topic": "Mahakal Jyotirlinga katha, Ujjain",
+    "cover_style": "giant blue Shiv over a child under a tree, name band, handle strip at bottom",
+    "art_style": "cinematic",
+    "why": "rahasya title with a 12-Jyotirlinga series frame at 94x; the cover is one emotional scene (child and Mahadev), not a question",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "jPymcbIcRTk",
+   "url": "https://youtube.com/shorts/jPymcbIcRTk",
+   "title": "जब भगवान स्त्री का सृजन कर रहे थे.! नारदजी का यह सवाल और ब्रह्माजी का जवाब आँखें खोल देगा!",
+   "channel": "𝐃𝐊𝐌 | दिव्य कथा मंदिर",
+   "channelId": "UCVA6VhZptnIACLEUErPgxjA",
+   "published": "2026-11-29T21:05:31Z",
+   "ageDays": 6.3,
+   "seconds": 16,
+   "views": 255191,
+   "likes": 1699,
+   "thumb": "https://i.ytimg.com/vi/jPymcbIcRTk/hqdefault.jpg",
+   "query": "पौराणिक कथा",
+   "subs": 2430,
+   "median": 3471,
+   "n_shorts": 21,
+   "multiple": 73.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "jab"
+    ],
+    "hook": "jab",
+    "format": "other",
+    "deity": "other",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "jab",
+    "hooks": [
+     "jab"
+    ],
+    "format": "katha",
+    "deity": "other",
+    "topic": "Brahma aur Narad: srishti ka prashn",
+    "cover_style": "text card: illustrated sage on gold, long Hindi paragraph, 'जब' headline",
+    "art_style": "text-card",
+    "why": "'जब' opening at 73x, but the cover is a dense paragraph that cannot be read at thumbnail size; copy the hook shape, not the card",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "q2uG7s2s3Ks",
+   "url": "https://youtube.com/shorts/q2uG7s2s3Ks",
+   "title": "Mata Rani ki Mahima 🚩🙏 #shorts #shortvideo #status #viralshorts #viralvideo",
+   "channel": "Riyanshi ki bhakti",
+   "channelId": "UCKL79oSp-FvfU6zdsr6I_xg",
+   "published": "2026-11-30T07:00:09Z",
+   "ageDays": 5.9,
+   "seconds": 57,
+   "views": 1793747,
+   "likes": 14088,
+   "thumb": "https://i.ytimg.com/vi/q2uG7s2s3Ks/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 34600,
+   "median": 51457,
+   "n_shorts": 29,
+   "multiple": 34.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "strange-visual",
+    "hooks": [
+     "strange-visual"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "topic": "Mata Rani ki mahima (costume clip)",
+    "cover_style": "woman with snake-scale face paint, red sauce from mouth, pani-puri plate, no text",
+    "art_style": "real-photo",
+    "why": "1.8M views, but the cover is a food/prank look with no devotional cue; off-topic for us, not a format to copy",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "jrwbl198LFY",
+   "url": "https://youtube.com/shorts/jrwbl198LFY",
+   "title": "मेरी मायी का अधूरा मंदिर..😓💔 | mata rani special shorts 🙏  | #viral #maa",
+   "channel": "3d Art by Krish",
+   "channelId": "UCzVNZlYibbHMAQPm-lcErqQ",
+   "published": "2026-12-01T12:45:20Z",
+   "ageDays": 4.6,
+   "seconds": 119,
+   "views": 2956636,
+   "likes": 81453,
+   "thumb": "https://i.ytimg.com/vi/jrwbl198LFY/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 263000,
+   "median": 88989,
+   "n_shorts": 29,
+   "multiple": 33.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "emotional",
+    "hooks": [
+     "emotional"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "topic": "adhura Mata mandir, tuti shrine",
+    "cover_style": "broken brick niche shrine with fallen statue and litter, no text",
+    "art_style": "cinematic",
+    "why": "unfinished-shrine sadness at 33x and 2.9M views; a single emotional image, but the scene is a neglected shrine, so check the story before any use",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "dNLcjCpIUks",
+   "url": "https://youtube.com/shorts/dNLcjCpIUks",
+   "title": "😢🙏 बिखरी पड़ी थीं माँ दुर्गा की मूर्तियाँ, लड़के ने पूरे सम्मान से किया विसर्जन! #shorts #bhakti",
+   "channel": "AI BHAKTI SHORT ",
+   "channelId": "UCQbuZ80Jdx1vzCTju9gzsww",
+   "published": "2026-12-04T00:32:05Z",
+   "ageDays": 2.1,
+   "seconds": 63,
+   "views": 432487,
+   "likes": 20531,
+   "thumb": "https://i.ytimg.com/vi/dNLcjCpIUks/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 14800,
+   "median": 17643,
+   "n_shorts": 24,
+   "multiple": 24.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "emotional",
+    "hooks": [
+     "emotional"
+    ],
+    "format": "katha",
+    "deity": "devi",
+    "topic": "visarjan ki murtiyan, ek ladke ka samman",
+    "cover_style": "men beside a truck of Durga murtis, one man pointing, no text",
+    "art_style": "real-photo",
+    "why": "24.5x; a real-scene cover with people rather than a text hook; the emotion comes from the visarjan act itself",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "Y2YF6xa53nE",
+   "url": "https://youtube.com/shorts/Y2YF6xa53nE",
+   "title": "😨 माँ दुर्गा को लेकर निकला मुन्ना, रास्ते में हुआ बड़ा कांड! 🚛🙏 #Shorts",
+   "channel": "AS Road Stories",
+   "channelId": "UCpKED3SglXBI47qljOoA0dQ",
+   "published": "2026-12-04T12:29:29Z",
+   "ageDays": 1.6,
+   "seconds": 56,
+   "views": 467453,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/Y2YF6xa53nE/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 14200,
+   "median": 24003,
+   "n_shorts": 29,
+   "multiple": 19.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "strange-visual",
+    "hooks": [
+     "strange-visual",
+     "question"
+    ],
+    "format": "katha",
+    "deity": "devi",
+    "topic": "Durga murti pickup stuck in mud",
+    "cover_style": "question text 'क्या माँ दुर्गा पहुँच पाएगी?', murti on a pickup, men pushing it out of mud",
+    "art_style": "cinematic",
+    "why": "19.5x; one odd scene (goddess on a pickup in mud) with a question on the cover: the clearest cover pattern this week",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "lArqzwQJAxU",
+   "url": "https://youtube.com/shorts/lArqzwQJAxU",
+   "title": "Vishwamitra, menka aur rambha ki katha [Pauranik katha] #shorts",
+   "channel": "Epic Tales India",
+   "channelId": "UC_tru5Z2ONoKAAfcUcSjhRQ",
+   "published": "2026-12-02T13:30:06Z",
+   "ageDays": 3.6,
+   "seconds": 139,
+   "views": 324998,
+   "likes": 7857,
+   "thumb": "https://i.ytimg.com/vi/lArqzwQJAxU/hqdefault.jpg",
+   "query": "पौराणिक कथा",
+   "subs": 16800,
+   "median": 17398,
+   "n_shorts": 29,
+   "multiple": 18.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "other",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "other",
+    "topic": "Vishwamitra, Menka aur Rambha katha",
+    "cover_style": "woman collapsed by a waterfall, gold jewellery, aura, 'तपस्या भंग' band",
+    "art_style": "cinematic",
+    "why": "18.7x on a 2-3 minute katha; the one-word band 'तपस्या भंग' is a useful text pattern, but the English title and plain hook are weak",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "2bsG18RTiS8",
+   "url": "https://youtube.com/shorts/2bsG18RTiS8",
+   "title": "😱 इतनी सुंदर रानी बनीं माता शबरी! #viral #shorts #krishna #ramayan #indreshji #katha #ram #kumbh",
+   "channel": "Krishna Leela",
+   "channelId": "UCqNnB26MInac5foEy69mtIQ",
+   "published": "2026-11-29T06:29:06Z",
+   "ageDays": 6.9,
+   "seconds": 179,
+   "views": 686103,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/2bsG18RTiS8/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 64800,
+   "median": 43103,
+   "n_shorts": 29,
+   "multiple": 15.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "ram",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "format": "katha",
+    "deity": "ram",
+    "topic": "Shabari: sundar rani ne kurup janm kyun maanga",
+    "cover_style": "split: young queen vs old woman, Ram figure at bottom, two Hindi text bands, Mahakumbh badge",
+    "art_style": "cinematic",
+    "why": "15.9x at 686k views; the 'क्यों…?' question on a before-after split is the strongest cover read this week",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "p-3i9SOO_qo",
+   "url": "https://youtube.com/shorts/p-3i9SOO_qo",
+   "title": "Maa Tu Mujhe Darshan De #maa #mata #durgapuja #durga #maadurga #shorts #shortsfeed",
+   "channel": "Devotional Route ",
+   "channelId": "UCpQo8MQAwRBpvpq82J4_9Zg",
+   "published": "2026-12-02T01:49:24Z",
+   "ageDays": 4.1,
+   "seconds": 25,
+   "views": 436517,
+   "likes": 3358,
+   "thumb": "https://i.ytimg.com/vi/p-3i9SOO_qo/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 342000,
+   "median": 33172,
+   "n_shorts": 29,
+   "multiple": 13.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "darshan",
+    "deity": "devi",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "darshan",
+    "deity": "devi",
+    "topic": "Maa Durga darshan, river ghat",
+    "cover_style": "live person in Durga costume on a riverbank, gold headdress, no text",
+    "art_style": "real-photo",
+    "why": "13.2x on a darshan-style title; the cover is a costume look with no text, so the title carries the hook",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "bhS50F9kgqQ",
+   "url": "https://youtube.com/shorts/bhS50F9kgqQ",
+   "title": "Mata Rani ki Mahima 🚩🙏 #shorts #shortvideo #status #viralshorts #viralvideo",
+   "channel": "Riyanshi ki bhakti",
+   "channelId": "UCKL79oSp-FvfU6zdsr6I_xg",
+   "published": "2026-12-03T07:00:15Z",
+   "ageDays": 2.9,
+   "seconds": 52,
+   "views": 634778,
+   "likes": 5697,
+   "thumb": "https://i.ytimg.com/vi/bhS50F9kgqQ/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 34600,
+   "median": 51457,
+   "n_shorts": 29,
+   "multiple": 12.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "topic": "Mata Rani ki mahima (unrelated clip)",
+    "cover_style": "woman in magenta saree cutting a fish on a steel plate, bindi, no text",
+    "art_style": "real-photo",
+    "why": "12.3x and 635k views, but the cover is a fish-cutting clip under a devotional title: off-topic, do not copy",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "TNNSEnXRPik",
+   "url": "https://youtube.com/shorts/TNNSEnXRPik",
+   "title": "भावुक कर देने वाला माँ दुर्गा का विसर्जन 😢🙏 #DurgaMata #Visarjan #Bhakti",
+   "channel": "Radhe Radhe 9923",
+   "channelId": "UCTo6Q9tXH5J7cF_SnrVCsHA",
+   "published": "2026-11-29T01:20:30Z",
+   "ageDays": 7.1,
+   "seconds": 11,
+   "views": 323041,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/TNNSEnXRPik/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 15900,
+   "median": 26210,
+   "n_shorts": 29,
+   "multiple": 12.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "8AOnIq99YU8",
+   "url": "https://youtube.com/shorts/8AOnIq99YU8",
+   "title": "कांच के वस्त्र पहने माँ दुर्गा की अद्भुत मूर्ति 🙏✨ #maac#maadurga #youtubeshorts #shortvideo #viral",
+   "channel": "singhaniya BhaktiBeast ",
+   "channelId": "UC6QOsAp2T3c9ukakCstsIqw",
+   "published": "2026-11-29T05:02:15Z",
+   "ageDays": 6.9,
+   "seconds": 21,
+   "views": 286200,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/8AOnIq99YU8/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 79100,
+   "median": 23332,
+   "n_shorts": 29,
+   "multiple": 12.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "sSQKZ0m95DU",
+   "url": "https://youtube.com/shorts/sSQKZ0m95DU",
+   "title": "😱 देखो दुर्गा माँ और महादेव का अद्भुत योगासन 🔱🔥 | Divine Yoga Pose 🙏 #shorts",
+   "channel": "FIT AURA",
+   "channelId": "UCLTob756wV-K18S0O0skjxA",
+   "published": "2026-11-30T01:30:11Z",
+   "ageDays": 6.1,
+   "seconds": 18,
+   "views": 390121,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/sSQKZ0m95DU/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 6770,
+   "median": 34769,
+   "n_shorts": 29,
+   "multiple": 11.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "shiv",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "YXagENV_zys",
+   "url": "https://youtube.com/shorts/YXagENV_zys",
+   "title": "🔱लड़की जलेबी को चुराकर माता दुर्गा को खिलाया😱 #trendingshorts #bhakti #shortvideo #viral #story",
+   "channel": "Jayhanuman2a",
+   "channelId": "UCAiZIaEqLogmfINnHm30-vQ",
+   "published": "2026-12-04T12:00:38Z",
+   "ageDays": 1.7,
+   "seconds": 70,
+   "views": 261637,
+   "likes": 5035,
+   "thumb": "https://i.ytimg.com/vi/YXagENV_zys/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 263000,
+   "median": 25864,
+   "n_shorts": 29,
+   "multiple": 10.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "devi",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "f-E_DNE6MV4",
+   "url": "https://youtube.com/shorts/f-E_DNE6MV4",
+   "title": "माता रानी जी की मदद किया 🙏🏻 #trending  #trendingvideo  #trendingnow #virel  #virelvideo",
+   "channel": "Atul kewat",
+   "channelId": "UCe2cp72RA5D3CClnYDg2LZQ",
+   "published": "2026-11-29T12:27:45Z",
+   "ageDays": 6.6,
+   "seconds": 169,
+   "views": 636184,
+   "likes": 16184,
+   "thumb": "https://i.ytimg.com/vi/f-E_DNE6MV4/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 108000,
+   "median": 65983,
+   "n_shorts": 29,
+   "multiple": 9.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "WHOSlKBkbxI",
+   "url": "https://youtube.com/shorts/WHOSlKBkbxI",
+   "title": "माँ दुर्गा का ये आखिरी सफर देखकर दिल रो पड़ेगा 😭💔 | Mata Rani #maastatus",
+   "channel": "bhakti p",
+   "channelId": "UCgkeHvDQgqpGr-LPZre3Usw",
+   "published": "2026-11-29T10:01:27Z",
+   "ageDays": 6.7,
+   "seconds": 21,
+   "views": 310658,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/WHOSlKBkbxI/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 28400,
+   "median": 36288.5,
+   "n_shorts": 30,
+   "multiple": 8.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "emotional"
+    ],
+    "hook": "emotional",
+    "format": "other",
+    "deity": "devi",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "emotional",
+    "hooks": [
+     "emotional"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "Z3XZnSI4OGs",
+   "url": "https://youtube.com/shorts/Z3XZnSI4OGs",
+   "title": "दुर्गा माँ और काली लड़की || माता रानी और भक्त ||सांप ने किया पीछा 😱",
+   "channel": "Pihu ki bhakti",
+   "channelId": "UCGzw2dzW4S0UDYD5om_9CLw",
+   "published": "2026-12-04T02:00:17Z",
+   "ageDays": 2.1,
+   "seconds": 41,
+   "views": 454890,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/Z3XZnSI4OGs/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 1970000,
+   "median": 70866,
+   "n_shorts": 29,
+   "multiple": 6.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "u2jYBF41QLM",
+   "url": "https://youtube.com/shorts/u2jYBF41QLM",
+   "title": "दुर्गा माँ और काली लड़की || माता रानी और भक्त ||पेड़ काटने पर लड़की को क्या हुआ 😱||",
+   "channel": "Pihu ki bhakti",
+   "channelId": "UCGzw2dzW4S0UDYD5om_9CLw",
+   "published": "2026-11-30T02:00:38Z",
+   "ageDays": 6.1,
+   "seconds": 61,
+   "views": 399399,
+   "likes": 5388,
+   "thumb": "https://i.ytimg.com/vi/u2jYBF41QLM/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 1970000,
+   "median": 70866,
+   "n_shorts": 29,
+   "multiple": 5.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "by": "rules"
+   }
+  }
+ ],
+ "strong": [
+  {
+   "id": "3WlP3k3teaU",
+   "url": "https://youtube.com/shorts/3WlP3k3teaU",
+   "title": "जब भगवान वराह और महादेव के बीच हुआ प्रलयंकारी युद्ध! 😱 #facts",
+   "channel": "Priyansh Shukla",
+   "channelId": "UCdefYfRohqSQt6EI4DVC_9w",
+   "published": "2026-11-30T12:58:58Z",
+   "ageDays": 5.6,
+   "seconds": 160,
+   "views": 1790843,
+   "likes": 63956,
+   "thumb": "https://i.ytimg.com/vi/3WlP3k3teaU/hqdefault.jpg",
+   "query": "पौराणिक कथा",
+   "subs": 2780000,
+   "median": 729693,
+   "n_shorts": 29,
+   "multiple": 2.5,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "2.5x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "jab"
+    ],
+    "hook": "jab",
+    "format": "facts",
+    "deity": "shiv",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "jab",
+    "hooks": [
+     "jab"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "topic": "Varaha aur Mahadev ka yuddh (lore)",
+    "cover_style": "two deity figures face-off in a temple hall, glow, no text",
+    "art_style": "cinematic",
+    "why": "'जब' opening with a stakes word; 2.5x on a strong channel (median 40k+), so a style to learn from rather than an outlier",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  }
+ ],
+ "near": [
+  {
+   "id": "wNDG9B0hWGM",
+   "url": "https://youtube.com/shorts/wNDG9B0hWGM",
+   "title": "भूखे बच्चे की पुकार सुन दौड़ीं माता रानी 🙏❤️ #jaimatadi #matranivideo #durgamaa #bhakti #shorts",
+   "channel": "Jaksh Vlogs",
+   "views": 266277,
+   "multiple": 719.7,
+   "why_not": []
+  },
+  {
+   "id": "NSgmGJNt5uE",
+   "url": "https://youtube.com/shorts/NSgmGJNt5uE",
+   "title": "😭 माँ दुर्गा की विदाई का भावुक पल 🙏 | Durga Maa Visarjan 2026 | जय माता दी 🚩",
+   "channel": "Mithilesh bhakti sagar",
+   "views": 241428,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "RtF85LKnoKs",
+   "url": "https://youtube.com/shorts/RtF85LKnoKs",
+   "title": "माता रानी की महिमा 👣🙏🚩 जय माता रानी #vishal #shorts #viralvideo #shortvideo",
+   "channel": "Vishal Bind",
+   "views": 230760,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "1KUAvTDbyVY",
+   "url": "https://youtube.com/shorts/1KUAvTDbyVY",
+   "title": "मिसरी पर आई माता रानी, अब खुलेगा अनु का सबसे बड़ा राज!😱 | Sindoor Ki Kimat | Dangal TV #shorts",
+   "channel": "AARU EXPLAIN 3.0",
+   "views": 226616,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "8U8H9BHVFR0",
+   "url": "https://youtube.com/shorts/8U8H9BHVFR0",
+   "title": "#Jay Mata Rani ki#",
+   "channel": "Archana Tiwari",
+   "views": 221319,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "rIj-hoi_abE",
+   "url": "https://youtube.com/shorts/rIj-hoi_abE",
+   "title": "Kuwari Mata Rani #ytshorts #shorts #kuwarimatabilaspur #kuwarimata2026 #viral #cg #navratri2026",
+   "channel": "CG All Festival ",
+   "views": 208996,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "XlH4rUciu00",
+   "url": "https://youtube.com/shorts/XlH4rUciu00",
+   "title": "माता रानी का श्रृंगार #youtubeshorts #diy #craft #makeover #viralvideo #matarani #shorts",
+   "channel": "creative vandana",
+   "views": 194076,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "tqev5O0dWOk",
+   "url": "https://youtube.com/shorts/tqev5O0dWOk",
+   "title": "24 घंटे में 8 फीट की माँ दुर्गा की मूर्ति! चोरी के बाद कमाल हो गया 😱🙏 #JaiMataDi",
+   "channel": "भक्ति भाव आर्ट्स:🚩",
+   "views": 192048,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  }
+ ],
+ "reuploads": [
+  {
+   "id": "nu7qWL8JT-A",
+   "url": "https://youtube.com/shorts/nu7qWL8JT-A",
+   "title": "🌺 Mata Rani Beauty | Divine Blessings 🙏❤#Short video #trending short # #thefamilyfunnyteams",
+   "channel": "The family funny teams",
+   "views": 712399,
+   "signals": [
+    "random topics",
+    "spammy title",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "EPO9Wgi632w",
+   "url": "https://youtube.com/shorts/EPO9Wgi632w",
+   "title": "पहाड़ की चट्टान में बना प्राचीन माता रानी का मंदिर 🙏",
+   "channel": "Beyond History ",
+   "views": 569754,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "C_FfjOrJHD0",
+   "url": "https://youtube.com/shorts/C_FfjOrJHD0",
+   "title": "माता रानी की नयी मूर्ति बनायी #bhakti #viralshorts",
+   "channel": "Zomto NM",
+   "views": 568381,
+   "signals": [
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "1ZZ7YbGOxQw",
+   "url": "https://youtube.com/shorts/1ZZ7YbGOxQw",
+   "title": "में बापू पर सांप का हमला! 😱🐍 माता रानी का चमत्कार 🙏 #MahaShakti #Chunmun",
+   "channel": "Dhiraj Gond 05",
+   "views": 254722,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "hl6wGRT6mio",
+   "url": "https://youtube.com/shorts/hl6wGRT6mio",
+   "title": "ब्रह्मा ने महादेव को ये क्या कह दिया? 😱 #Shorts",
+   "channel": "Chhupi Kathayen",
+   "views": 223700,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "2M9aeXzTU1k",
+   "url": "https://youtube.com/shorts/2M9aeXzTU1k",
+   "title": "Durga ji and kali mata🔱🌼#new #shorts#viral#youtubeshorts #durgamaa #kalimata @SatendraShah-w2d  ",
+   "channel": "Satendra Shah",
+   "views": 185927,
+   "signals": [
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "e6vdgM65UcE",
+   "url": "https://youtube.com/shorts/e6vdgM65UcE",
+   "title": "जय माता रानी 🙏 जय मां काली #durgapuja #durgamaa #makali #shorts #bhakti #bhajan #live #bhutiya",
+   "channel": "Green Screen",
+   "views": 178995,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "KPYeh3javCM",
+   "url": "https://youtube.com/shorts/KPYeh3javCM",
+   "title": "माता रानी ने 7 सालों बाद हमें आशीर्वाद दिया है 🧿🙏🏻",
+   "channel": "Sachman Vlogs",
+   "views": 157448,
+   "signals": [
+    "new channel",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "X1irCw9A-vk",
+   "url": "https://youtube.com/shorts/X1irCw9A-vk",
+   "title": "माता का सच्चा भक्त 🦁🙏 | Mata Rani Ki Mahima jai mata Di",
+   "channel": "Arandom vlogs",
+   "views": 149000,
+   "signals": [
+    "tiny channel",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "lmpIsXNzwuY",
+   "url": "https://youtube.com/shorts/lmpIsXNzwuY",
+   "title": "मुन्ना की गोद में आया माँ दुर्गा का अवतार! 😱🙏 | Munna Ki Kahani #shorts",
+   "channel": "AS Road Stories",
+   "views": 483101,
+   "signals": [
+    "new channel",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  }
+ ],
+ "ideas_added": [
+  "facts:radar-ekadashi-devi-janm",
+  "facts:radar-mahakal-ujjain-raja",
+  "facts:radar-bojh-uthate-bhagwan",
+  "kailash:radar-ganesh-murti-jal",
+  "pov:radar-roop-nahi-bhaav"
+ ],
+ "analysis_problems": []
+}
