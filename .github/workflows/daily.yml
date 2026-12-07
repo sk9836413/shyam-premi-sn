@@ -2525,6 +2525,10 @@ jobs:
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
+          # The "Next facts Short" step starts the next run with GITHUB_TOKEN (actor github-actions[bot]); the action
+          # refuses bot-started runs unless allowed (run 47682215050, 6 Dec 2026). This workflow has only schedule and
+          # workflow_dispatch triggers (repo write access needed), as in the EpiFive automation workflows.
+          allowed_bots: "*"
           claude_args: |
             --max-turns 100
             --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(node scripts/validate.mjs:*),Bash(node scripts/facts.mjs:*),Bash(node scripts/kahani-series.mjs:*),Bash(node scripts/jab-series.mjs:*),Bash(ls:*)"
