@@ -486,3 +486,4 @@
 - 2026-12-07-kahani-02-shabari-ber | claim: 2026-12-07 kahani by run 47674541775.1 at 2026-12-06T17:56:46.426Z
 - 2026-12-07-kahani-02-shabari-ber | youtube: https://youtube.com/shorts/sD_zE8rb3wY (public at 2026-12-07T07:30:00.000Z) | facts kahani/illustrated, 58 s, made 06 Dec 23:27 IST | social: fb: https://www.facebook.com/reel/1593252932559088 (scheduled 2026-12-07T07:30:00.000Z) | ig: pending 2026-12-07T07:30:00.000Z
 - 2026-12-07-status-masik-shivratri | instagram: https://www.instagram.com/reel/DgnjhTMxrsB/
+- 2026-12-07-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgoMuaMAf0V/
