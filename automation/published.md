@@ -488,3 +488,4 @@
 - 2026-12-07-status-masik-shivratri | instagram: https://www.instagram.com/reel/DgnjhTMxrsB/
 - 2026-12-07-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgoMuaMAf0V/
 - 2026-12-07-jab-01-bhim-hanuman-poonch | instagram: https://www.instagram.com/reel/DgoXBTjSNtZ/
+- 2026-12-07-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/Dgoaeg5Q4ny/
