@@ -490,3 +490,4 @@
 - 2026-12-07-jab-01-bhim-hanuman-poonch | instagram: https://www.instagram.com/reel/DgoXBTjSNtZ/
 - 2026-12-07-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/Dgoaeg5Q4ny/
 - 2026-12-07-status-masik-shivratri-trial | instagram: https://www.instagram.com/reel/Dgod-Jsx3-e/ (trial reel, SS_PERFORMANCE)
+- 2026-12-07-morning-trimbakeshwar-jyotirlinga-darshan | claim: 2026-12-07 morning by run 47744374880.1 at 2026-12-07T04:05:19.940Z
