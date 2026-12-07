@@ -504,3 +504,4 @@
 - 2026-12-08-vichar-pothi-padhi-padhi-jag-mua-pandit-bhaya-na | claim: 2026-12-08 vichar by run 47828818864.1 at 2026-12-07T13:19:09.199Z
 - 2026-12-08-vichar-pothi-padhi-padhi-jag-mua-pandit-bhaya-na | youtube: https://youtube.com/shorts/gRUAEllEHa4 (public at 2026-12-08T03:30:00.000Z) | vichar Short, made 07 Dec 18:49 IST
 - 2026-12-08-ranisati-rani-sati-dadi-darshan | claim: 2026-12-08 ranisati by run 47828815356.1 at 2026-12-07T13:20:08.300Z
+- 2026-12-08-ranisati-rani-sati-dadi-darshan | youtube: https://youtube.com/shorts/g6X_jMfJfEQ (public at 2026-12-08T03:00:00.000Z) | daily darshan Short (ranisati), made 07 Dec 18:50 IST | social: fb: https://www.facebook.com/reel/2932440167134703 (scheduled 2026-12-08T09:00:00.000Z) | ig: pending 2026-12-08T03:00:00.000Z
