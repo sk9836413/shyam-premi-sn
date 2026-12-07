@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-08",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "jakhu",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/jakhu/commons-hanuman-statue-jakhoo-shimla-2014-05-07-6bdd4c.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-08T01:00:00.000Z",
+      "igAt": "2026-12-08T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-08-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏\nMangalvar ki subah Jakhu Hanuman, Shimla ke darshan.\nजय बजरंगबली, संकटमोचन हनुमान की जय।\nMangalvar Hanuman ji ka din maana jata hai, aaj mann mein unka naam lekar din shuru karein.\nAapke ghar mein Mangalvar ko Hanuman ji ki puja kaise hoti hai?\n\n📷 Photo: Biswarup Ganguly, CC BY 3.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Hanuman_Statue_-_Jakhoo_-_Shimla_2014-05-07_1272.JPG\n\n#JaiHanuman #Bajrangbali #Hanuman #JakhuTemple #Shimla",
+      "fbCaption": "सुप्रभात 🙏 जय बजरंगबली। क्या आपने कभी शिमला के जाखू हनुमान मंदिर के दर्शन किए हैं?\nमंगलवार हनुमान जी का दिन माना जाता है।\nजाखू हनुमान मंदिर, शिमला के दर्शन।\n\n📷 Photo: Biswarup Ganguly, CC BY 3.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Hanuman_Statue_-_Jakhoo_-_Shimla_2014-05-07_1272.JPG\n\n#Hanuman #JaiHanuman #Bajrangbali",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1633215155488115",
+        "scheduled": "2026-12-08T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-08T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": null,
+      "quote": 8,
+      "ai": true,
+      "bank": "brand/photo-bank/khatu/owner-20261201-3c8214-01.jpg",
+      "photos": [],
+      "source": "claude",
+      "fbAt": "2026-12-08T03:30:00.000Z",
+      "igAt": "2026-12-08T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-08-2-1.jpg"
+      ],
+      "caption": "आज का विचार 🪔\n\"पोथी पढ़ि पढ़ि जग मुआ, पंडित भया न कोय।\nढाई आखर प्रेम का, पढ़े सो पंडित होय॥\" - संत कबीर\nMatlab: Sirf kitaabein padhne se koi gyani nahi banta. Prem ko samajhne wala hi sachcha gyani hai.\nShyam Baba ki yeh tasveer sanketik hai.\nAapke jeevan mein prem ki sabse badi seekh aapko kisne di?\n\nChitra AI dwara banaya gaya hai (sanketik).\n\n#JaiShreeShyam #KhatuShyam #AajKaVichar #Kabir #KabirKeDohe",
+      "fbCaption": "आज का विचार 🪔 इस विचार की कौन सी बात आज आपके मन को छू गई?\n“पोथी पढ़ि पढ़ि जग मुआ, पंडित भया न कोय। ढाई आखर प्रेम का, पढ़े सो पंडित होय॥” — संत कबीर\nSirf kitaabein padhne se koi gyani nahi banta. Prem ko samajhne wala hi sachcha gyani hai.\n\nChitra AI dwara banaya gaya hai (sanketik).\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1633215218821442",
+        "scheduled": "2026-12-08T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-08T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}

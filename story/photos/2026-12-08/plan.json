@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-08",
+  "weekday": "Mangalvar",
+  "festival": null,
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-12-08T01:00:00.000Z",
+      "igAt": "2026-12-08T03:43:00.000Z",
+      "kind": "darshan",
+      "temple": "jakhu",
+      "templeName": "Jakhu Hanuman, Shimla",
+      "category": "hanuman",
+      "photos": [
+        {
+          "file": "footage/jakhu/commons-hanuman-statue-jakhoo-shimla-2014-05-07-6bdd4c.jpg",
+          "credit": "Photo: Biswarup Ganguly, CC BY 3.0, via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Hanuman_Statue_-_Jakhoo_-_Shimla_2014-05-07_1272.JPG",
+          "licence": "CC BY 3.0",
+          "author": "Biswarup Ganguly",
+          "title": "File:Hanuman Statue - Jakhoo - Shimla 2014-05-07 1272.JPG"
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    },
+    {
+      "n": 2,
+      "fbAt": "2026-12-08T03:30:00.000Z",
+      "igAt": "2026-12-08T05:13:00.000Z",
+      "kind": "vichar",
+      "quote": 8,
+      "quoteText": {
+        "dev": "पोथी पढ़ि पढ़ि जग मुआ, पंडित भया न कोय।\nढाई आखर प्रेम का, पढ़े सो पंडित होय॥",
+        "source": "संत कबीर",
+        "roman": "Pothi padhi padhi jag mua, pandit bhaya na koy",
+        "meaning": "Sirf kitaabein padhne se koi gyani nahi banta. Prem ko samajhne wala hi sachcha gyani hai."
+      },
+      "templeName": "Shyam Baba",
+      "bank": "brand/photo-bank/khatu/owner-20261201-3c8214-01.jpg",
+      "write": [
+        "caption",
+        "hashtags"
+      ]
+    }
+  ]
+}
