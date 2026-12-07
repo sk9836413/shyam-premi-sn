@@ -502,3 +502,4 @@
 - 2026-12-08-shyamdaily-khatu-shyam-darshan | claim: 2026-12-08 shyamdaily by run 47828815356.1 at 2026-12-07T13:18:41.906Z
 - 2026-12-08-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/rZCWoivQd-Y (public at 2026-12-08T01:00:00.000Z) | daily darshan Short (shyamdaily), made 07 Dec 18:49 IST | social: fb: https://www.facebook.com/reel/1146789821471548 (scheduled 2026-12-08T01:00:00.000Z) | ig: pending 2026-12-08T01:00:00.000Z
 - 2026-12-08-vichar-pothi-padhi-padhi-jag-mua-pandit-bhaya-na | claim: 2026-12-08 vichar by run 47828818864.1 at 2026-12-07T13:19:09.199Z
+- 2026-12-08-vichar-pothi-padhi-padhi-jag-mua-pandit-bhaya-na | youtube: https://youtube.com/shorts/gRUAEllEHa4 (public at 2026-12-08T03:30:00.000Z) | vichar Short, made 07 Dec 18:49 IST
