@@ -500,3 +500,4 @@
 - 2026-12-08-status-margashirsha-amavasya-trial | instagram trial reel (SS_PERFORMANCE) of 2026-12-08-status-margashirsha-amavasya, made 07 Dec 12:38 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-08T03:30:00.000Z
 - 2026-12-07-kahani-02-shabari-ber | instagram: https://www.instagram.com/reel/Dgo5WfEs5Em/
 - 2026-12-08-shyamdaily-khatu-shyam-darshan | claim: 2026-12-08 shyamdaily by run 47828815356.1 at 2026-12-07T13:18:41.906Z
+- 2026-12-08-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/rZCWoivQd-Y (public at 2026-12-08T01:00:00.000Z) | daily darshan Short (shyamdaily), made 07 Dec 18:49 IST | social: fb: https://www.facebook.com/reel/1146789821471548 (scheduled 2026-12-08T01:00:00.000Z) | ig: pending 2026-12-08T01:00:00.000Z
