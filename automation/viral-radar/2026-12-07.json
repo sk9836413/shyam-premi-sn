@@ -1,0 +1,2486 @@
+{
+ "date": "2026-12-07",
+ "mode": "sweep",
+ "queries": [
+  "मासिक शिवरात्रि",
+  "मार्गशीर्ष अमावस्या",
+  "माता रानी|दुर्गा",
+  "पौराणिक कथा",
+  "रहस्य मंदिर",
+  "गरुड़ पुराण",
+  "महाभारत",
+  "खाटू श्याम"
+ ],
+ "thresholds": {
+  "views": 100000,
+  "fastViews": 30000,
+  "fastDays": 3,
+  "multiple": 5,
+  "minShorts": 3,
+  "strongMedian": 40000,
+  "maxSeconds": 180
+ },
+ "quota": {
+  "searches": 8,
+  "list_calls": 65,
+  "units": 865,
+  "cap": 900
+ },
+ "counts": {
+  "found": 399,
+  "shorts": 374,
+  "over_threshold": 188,
+  "viral": 39,
+  "strong": 7,
+  "likely_reuploads": 20
+ },
+ "viral": [
+  {
+   "id": "NLXNCrcIGF0",
+   "url": "https://youtube.com/shorts/NLXNCrcIGF0",
+   "title": "🌼🙏यही चमत्कार है खाटूश्याम बाबा का कृपा देखे श्यामबाबा की🙏 #shyam #khatuwalashyam  #shreekhatushyam",
+   "channel": "Manish Kirar",
+   "channelId": "UC4W2hWglZgMx2a7-MnfXePw",
+   "published": "2026-11-30T10:57:13Z",
+   "ageDays": 6.7,
+   "seconds": 12,
+   "views": 1493344,
+   "likes": 3809,
+   "thumb": "https://i.ytimg.com/vi/NLXNCrcIGF0/hqdefault.jpg",
+   "query": "खाटू श्याम",
+   "subs": 2290,
+   "median": 1368,
+   "n_shorts": 29,
+   "multiple": 1091.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "chamatkar"
+    ],
+    "hook": "chamatkar",
+    "format": "other",
+    "deity": "khatu",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "chamatkar",
+    "hooks": [
+     "chamatkar"
+    ],
+    "format": "other",
+    "deity": "khatu",
+    "topic": "Khatu Shyam ji ki kripa, sadak durghatna",
+    "cover_style": "CCTV-style road still, red circle on a man, murti at bottom, 2 Hindi text bands",
+    "art_style": "real-photo",
+    "why": "miracle-story format on a real clip with Hindi text bands; 12 s",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "Zrc1_OZyMhI",
+   "url": "https://youtube.com/shorts/Zrc1_OZyMhI",
+   "title": "Mahabharat ke in prernadayak dohon mein chhipa he Dharm karm Satya aur jivan ka gehra gyan🙏",
+   "channel": "Tasty Bites...😋",
+   "channelId": "UCEwtn1RIGvGIFnwUff6YHEw",
+   "published": "2026-12-01T12:55:40Z",
+   "ageDays": 5.6,
+   "seconds": 35,
+   "views": 934787,
+   "likes": 20984,
+   "thumb": "https://i.ytimg.com/vi/Zrc1_OZyMhI/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 11800,
+   "median": 1671,
+   "n_shorts": 29,
+   "multiple": 559.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "mahabharat",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "emotional",
+    "hooks": [
+     "emotional",
+     "name"
+    ],
+    "format": "other",
+    "deity": "vishnu",
+    "topic": "Mahabharat ki prerna: dharm, satya, jeevan",
+    "cover_style": "blue deity centre with avatar heads behind, golden glow, no text",
+    "art_style": "cinematic",
+    "why": "AI cinematic deity with a motivational wisdom title; 35 s",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "-_Nga9DZio4",
+   "url": "https://youtube.com/shorts/-_Nga9DZio4",
+   "title": "जानिए देवी उत्पन्ना एकादशी की अद्भुत और रहस्यमयी कथा🙏#UtpannaEkadashi #shorts #youtubeshorts #viral",
+   "channel": "Shinerlight",
+   "channelId": "UCH84s_3MbSPGNr7n9kmKpmg",
+   "published": "2026-12-03T11:30:04Z",
+   "ageDays": 3.7,
+   "seconds": 180,
+   "views": 391347,
+   "likes": 14790,
+   "thumb": "https://i.ytimg.com/vi/-_Nga9DZio4/hqdefault.jpg",
+   "query": "पौराणिक कथा",
+   "subs": 6100,
+   "median": 737,
+   "n_shorts": 29,
+   "multiple": 531,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "devi",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "katha",
+    "deity": "devi",
+    "topic": "Utpanna Ekadashi katha (Ekadashi Devi)",
+    "cover_style": "Vishnu with a woman in red sari, glowing sky, one Hindi title line",
+    "art_style": "cinematic",
+    "why": "rahasyamayi katha in a 3-minute Ekadashi story with cinematic art",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "B3yZ1xQbEeM",
+   "url": "https://youtube.com/shorts/B3yZ1xQbEeM",
+   "title": "घर में बहू आपके पसंद से नहीं ..तो फिर कैसे आती है?😱 गरुड़ पुराण का रहस्य #shorts #garudpuran",
+   "channel": "FILM KA TUKDA",
+   "channelId": "UCt_G2-TlKiMXF_Qb_EWFn_g",
+   "published": "2026-11-30T13:27:31Z",
+   "ageDays": 6.6,
+   "seconds": 112,
+   "views": 362917,
+   "likes": 10438,
+   "thumb": "https://i.ytimg.com/vi/B3yZ1xQbEeM/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 617,
+   "median": 1146.5,
+   "n_shorts": 10,
+   "multiple": 316.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "tiny channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "vishnu",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "vishnu",
+    "topic": "Garud Puran: bahu ka ghar aana (sanskar kahani)",
+    "cover_style": "2D cartoon: house balcony, bride and elders, bold question text bands, red tag",
+    "art_style": "illustrated",
+    "why": "question + 'रहस्य' hook on a cartoon explainer; the claim is not checkable in the text",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "6zHmp_ZKrBA",
+   "url": "https://youtube.com/shorts/6zHmp_ZKrBA",
+   "title": "दुर्योधन की तरफ़ से लड़े ये राजा आज पाकिस्तान और असम में हैं | Mahabharata Map",
+   "channel": "Curio",
+   "channelId": "UCXxaw4i4_UG2C-kS_irzURg",
+   "published": "2026-12-03T02:00:24Z",
+   "ageDays": 4.1,
+   "seconds": 176,
+   "views": 467474,
+   "likes": 15224,
+   "thumb": "https://i.ytimg.com/vi/6zHmp_ZKrBA/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 10200,
+   "median": 2909,
+   "n_shorts": 29,
+   "multiple": 160.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "mahabharat",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "modern-question",
+    "hooks": [
+     "modern-question",
+     "name"
+    ],
+    "format": "facts",
+    "deity": "mahabharat",
+    "topic": "Mahabharat ke kshetra aaj kahan",
+    "cover_style": "flat antique map, red pins with connector lines, title band, bottom 'aaj kahan?' question",
+    "art_style": "infographic-2d",
+    "why": "map plus a modern 'aaj kahan?' question: a clear 2D explainer format",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "zBQ7c5K86JM",
+   "url": "https://youtube.com/shorts/zBQ7c5K86JM",
+   "title": "Khatu shyam bhajan l 😍💓#shorts #viral #birthday",
+   "channel": "𝐌𝐚𝐧𝐚𝐮𝐧𝐚 𝐃𝐡𝐚𝐦 33",
+   "channelId": "UCSbvWeqZ5guhfZcwF82nkBw",
+   "published": "2026-11-30T01:52:14Z",
+   "ageDays": 7.1,
+   "seconds": 7,
+   "views": 4920279,
+   "likes": 24621,
+   "thumb": "https://i.ytimg.com/vi/zBQ7c5K86JM/hqdefault.jpg",
+   "query": "खाटू श्याम",
+   "subs": 556000,
+   "median": 31231,
+   "n_shorts": 29,
+   "multiple": 157.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "loop",
+    "deity": "khatu",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "loop",
+    "deity": "khatu",
+    "topic": "Khatu Shyam ji birthday bhajan",
+    "cover_style": "event crowd photo, blue-turbaned man holding a flower plate, caption band",
+    "art_style": "real-photo",
+    "why": "fan bhajan clip of 7 s with a plain birthday caption; loop-friendly",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "DLwjz8h4fU4",
+   "url": "https://youtube.com/shorts/DLwjz8h4fU4",
+   "title": "🚩 श्रीकृष्ण ने गांधारी को बताया कठोर सत्य 😔 | 100 पुत्रों के विनाश का असली कारण | महाभारत की सीख 🙏..",
+   "channel": "T2Z AYUSH ",
+   "channelId": "UCVr9nZptC3hXtjT7fOfcqVg",
+   "published": "2026-12-01T02:20:53Z",
+   "ageDays": 6.1,
+   "seconds": 11,
+   "views": 1167068,
+   "likes": 4934,
+   "thumb": "https://i.ytimg.com/vi/DLwjz8h4fU4/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 3550,
+   "median": 7489,
+   "n_shorts": 29,
+   "multiple": 155.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle"
+    ],
+    "hook": "listicle",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "emotional",
+    "hooks": [
+     "emotional"
+    ],
+    "format": "katha",
+    "deity": "krishna",
+    "topic": "Gandhari ko Krishna ka kathor satya",
+    "cover_style": "parchment text card, Hindi quote heading, quote lines, 'radhe radhe' band",
+    "art_style": "text-card",
+    "why": "quote card with a hard-truth line; 11 s",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "qMU0O2J1ETc",
+   "url": "https://youtube.com/shorts/qMU0O2J1ETc",
+   "title": "👉 ऐसे ही चमत्कार करते है अपने भक्तों पर खाटू श्याम🙏जय श्रीश्याम🙏#khatushyamji#khatuwalashyam#लखदातार",
+   "channel": "Manish Kirar",
+   "channelId": "UC4W2hWglZgMx2a7-MnfXePw",
+   "published": "2026-12-03T04:03:45Z",
+   "ageDays": 4,
+   "seconds": 8,
+   "views": 187450,
+   "likes": 1211,
+   "thumb": "https://i.ytimg.com/vi/qMU0O2J1ETc/hqdefault.jpg",
+   "query": "खाटू श्याम",
+   "subs": 2290,
+   "median": 1403,
+   "n_shorts": 30,
+   "multiple": 133.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "chamatkar"
+    ],
+    "hook": "chamatkar",
+    "format": "other",
+    "deity": "khatu",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "chamatkar",
+    "hooks": [
+     "chamatkar"
+    ],
+    "format": "other",
+    "deity": "khatu",
+    "topic": "Khatu Shyam ji ki kripa, sadak durghatna",
+    "cover_style": "CCTV-style road still, red arrow and circle on a pedestrian, murti at bottom, Hindi bands",
+    "art_style": "real-photo",
+    "why": "miracle-story format with a red arrow on the cover; 8 s",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "KCM-SMFQ8T0",
+   "url": "https://youtube.com/shorts/KCM-SMFQ8T0",
+   "title": "महाकालेश्वर ज्योतिर्लिंग की रहस्यमयी कथा 🔱 | उज्जैन महाकाल का अद्भुत इतिहास | 12 Jyotirlinga",
+   "channel": "भोले के सरकारी भक्त ",
+   "channelId": "UC-i06NQmB0V1WA2PdcpY4Zw",
+   "published": "2026-12-01T11:29:51Z",
+   "ageDays": 5.7,
+   "seconds": 179,
+   "views": 1126206,
+   "likes": 31888,
+   "thumb": "https://i.ytimg.com/vi/KCM-SMFQ8T0/hqdefault.jpg",
+   "query": "पौराणिक कथा",
+   "subs": 34500,
+   "median": 10140,
+   "n_shorts": 29,
+   "multiple": 111.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "shiv",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "listicle"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "topic": "Mahakal Jyotirlinga ka itihas",
+    "cover_style": "tall Shiv with aura, child devotee, Hindi title band, social handle strip",
+    "art_style": "cinematic",
+    "why": "'रहस्यमयी कथा' title plus the 12 Jyotirlinga series hint; 3-minute format",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "jPymcbIcRTk",
+   "url": "https://youtube.com/shorts/jPymcbIcRTk",
+   "title": "जब भगवान स्त्री का सृजन कर रहे थे.! नारदजी का यह सवाल और ब्रह्माजी का जवाब आँखें खोल देगा!",
+   "channel": "𝐃𝐊𝐌 | दिव्य कथा मंदिर",
+   "channelId": "UCVA6VhZptnIACLEUErPgxjA",
+   "published": "2026-11-29T21:05:31Z",
+   "ageDays": 7.3,
+   "seconds": 16,
+   "views": 276082,
+   "likes": 1794,
+   "thumb": "https://i.ytimg.com/vi/jPymcbIcRTk/hqdefault.jpg",
+   "query": "पौराणिक कथा",
+   "subs": 2430,
+   "median": 3471,
+   "n_shorts": 21,
+   "multiple": 79.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "jab"
+    ],
+    "hook": "jab",
+    "format": "other",
+    "deity": "other",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "jab",
+    "hooks": [
+     "jab"
+    ],
+    "format": "katha",
+    "deity": "other",
+    "topic": "Narad ji aur Brahma ji: sristi ka sawaal",
+    "cover_style": "painted sage and seated figure, long Hindi paragraph overlay, jab headline band",
+    "art_style": "illustrated",
+    "why": "jab headline over a dialogue text block; 16 s",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "sFubU86MHAI",
+   "url": "https://youtube.com/shorts/sFubU86MHAI",
+   "title": "मौत के वक़्त आत्मा किस दरवाज़े से निकलती है? शरीर के 9 द्वार #shorts",
+   "channel": "Tantra Gatha | तंत्र गाथा",
+   "channelId": "UCiWVmFQa4efbEal2nRbeQGg",
+   "published": "2026-12-03T06:51:44Z",
+   "ageDays": 3.9,
+   "seconds": 70,
+   "views": 121405,
+   "likes": 1143,
+   "thumb": "https://i.ytimg.com/vi/sFubU86MHAI/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 570,
+   "median": 1577,
+   "n_shorts": 21,
+   "multiple": 77,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "tiny channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "question"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "other",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question",
+     "listicle"
+    ],
+    "format": "facts",
+    "deity": "other",
+    "topic": "Shareer ke 9 dwar (Garud Puran tag)",
+    "cover_style": "aerial glowing city image, red 'Garud Puran' tag, big Hindi question headline",
+    "art_style": "cinematic",
+    "why": "question headline plus a 9-count listicle; death topic carries fear risk, do not copy",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "3N_dU61e9PY",
+   "url": "https://youtube.com/shorts/3N_dU61e9PY",
+   "title": "दत्तगुरू रात्री विश्रांतीसाठी माहूरलाच का येतात? | माहूरगडाचे रहस्य!",
+   "channel": "कथा आणि प्रथा",
+   "channelId": "UC2bg3Clcn8XjBj_7qnsB0qA",
+   "published": "2026-11-30T23:30:08Z",
+   "ageDays": 6.2,
+   "seconds": 147,
+   "views": 610592,
+   "likes": 18962,
+   "thumb": "https://i.ytimg.com/vi/3N_dU61e9PY/hqdefault.jpg",
+   "query": "पौराणिक कथा",
+   "subs": 6810,
+   "median": 8817,
+   "n_shorts": 12,
+   "multiple": 69.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "other",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "other",
+    "topic": "Dattatreya ka Mahur mein vishram (Marathi)",
+    "cover_style": "AI cinematic sleeping deity in a shrine, big Marathi headline band",
+    "art_style": "cinematic",
+    "why": "question title plus a Marathi regional audience; 147 s",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "_eoD1osnE4M",
+   "url": "https://youtube.com/shorts/_eoD1osnE4M",
+   "title": "🙏 महाभारत की अंतिम रात | श्रीकृष्ण ने युधिष्ठिर को जीवन का सबसे बड़ा सत्य बताया 🕉️",
+   "channel": "T2Z AYUSH ",
+   "channelId": "UCVr9nZptC3hXtjT7fOfcqVg",
+   "published": "2026-12-05T02:16:43Z",
+   "ageDays": 2.1,
+   "seconds": 10,
+   "views": 447146,
+   "likes": 1525,
+   "thumb": "https://i.ytimg.com/vi/_eoD1osnE4M/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 3550,
+   "median": 7489,
+   "n_shorts": 29,
+   "multiple": 59.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "emotional",
+    "hooks": [
+     "emotional"
+    ],
+    "format": "katha",
+    "deity": "krishna",
+    "topic": "Mahabharat ki antim raat, Yudhishthir aur Krishna",
+    "cover_style": "parchment text card with a Hindi story paragraph, 'Radhe Radhe' band",
+    "art_style": "text-card",
+    "why": "text card with a moving Mahabharat ending; 10 s",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "0cik8HYiLdo",
+   "url": "https://youtube.com/shorts/0cik8HYiLdo",
+   "title": "पांडवों की सेना के राजा आज कहाँ हैं? दिल्ली से तमिलनाडु तक | Pandava Allies on the Map",
+   "channel": "Curio",
+   "channelId": "UCXxaw4i4_UG2C-kS_irzURg",
+   "published": "2026-12-04T02:39:22Z",
+   "ageDays": 3,
+   "seconds": 163,
+   "views": 160456,
+   "likes": 4396,
+   "thumb": "https://i.ytimg.com/vi/0cik8HYiLdo/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 10200,
+   "median": 2909,
+   "n_shorts": 29,
+   "multiple": 55.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "other",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question"
+    ],
+    "format": "facts",
+    "deity": "other",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "dEx_WbtDAys",
+   "url": "https://youtube.com/shorts/dEx_WbtDAys",
+   "title": "ft. Nazarlagi 🥀♥️ Arjun Panchali Love Edit... #mahabharat #draupdi #arjuna",
+   "channel": "Sisters'Creations",
+   "channelId": "UCJw_oIuDhfswwpzGqXuRsVg",
+   "published": "2026-12-03T11:00:02Z",
+   "ageDays": 3.7,
+   "seconds": 20,
+   "views": 306704,
+   "likes": 4957,
+   "thumb": "https://i.ytimg.com/vi/dEx_WbtDAys/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 2310,
+   "median": 6596,
+   "n_shorts": 29,
+   "multiple": 46.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "mahabharat",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "mahabharat",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "dNLcjCpIUks",
+   "url": "https://youtube.com/shorts/dNLcjCpIUks",
+   "title": "😢🙏 बिखरी पड़ी थीं माँ दुर्गा की मूर्तियाँ, लड़के ने पूरे सम्मान से किया विसर्जन! #shorts #bhakti",
+   "channel": "AI BHAKTI SHORT ",
+   "channelId": "UCQbuZ80Jdx1vzCTju9gzsww",
+   "published": "2026-12-04T00:32:05Z",
+   "ageDays": 3.1,
+   "seconds": 63,
+   "views": 799941,
+   "likes": 33623,
+   "thumb": "https://i.ytimg.com/vi/dNLcjCpIUks/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 14800,
+   "median": 17643,
+   "n_shorts": 24,
+   "multiple": 45.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "jrwbl198LFY",
+   "url": "https://youtube.com/shorts/jrwbl198LFY",
+   "title": "मेरी मायी का अधूरा मंदिर..😓💔 | mata rani special shorts 🙏  | #viral #maa",
+   "channel": "3d Art by Krish",
+   "channelId": "UCzVNZlYibbHMAQPm-lcErqQ",
+   "published": "2026-12-01T12:45:20Z",
+   "ageDays": 5.6,
+   "seconds": 119,
+   "views": 3748195,
+   "likes": 101018,
+   "thumb": "https://i.ytimg.com/vi/jrwbl198LFY/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 263000,
+   "median": 88989,
+   "n_shorts": 29,
+   "multiple": 42.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "q2uG7s2s3Ks",
+   "url": "https://youtube.com/shorts/q2uG7s2s3Ks",
+   "title": "Mata Rani ki Mahima 🚩🙏 #shorts #shortvideo #status #viralshorts #viralvideo",
+   "channel": "Riyanshi ki bhakti",
+   "channelId": "UCKL79oSp-FvfU6zdsr6I_xg",
+   "published": "2026-11-30T07:00:09Z",
+   "ageDays": 6.9,
+   "seconds": 57,
+   "views": 1980435,
+   "likes": 15310,
+   "thumb": "https://i.ytimg.com/vi/q2uG7s2s3Ks/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 34600,
+   "median": 51457,
+   "n_shorts": 29,
+   "multiple": 38.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "lS6TToLanDQ",
+   "url": "https://youtube.com/shorts/lS6TToLanDQ",
+   "title": "माँ के पेट में बच्चा भगवान से क्या वादा करता है? गरुड़ पुराण का रहस्य 👶 #shorts",
+   "channel": "Shlok Rahasya | श्लोक रहस्य",
+   "channelId": "UCHnMJXEDkXkgh5tPPSyaR4g",
+   "published": "2026-12-02T07:30:17Z",
+   "ageDays": 4.8,
+   "seconds": 77,
+   "views": 104303,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/lS6TToLanDQ/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 3310,
+   "median": 3511.5,
+   "n_shorts": 30,
+   "multiple": 29.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "devi",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "um3jKwY7M8Y",
+   "url": "https://youtube.com/shorts/um3jKwY7M8Y",
+   "title": "Ujjain: माँ हरसिद्धि का रहस्यमयी मंदिर! | Ujjain Secrets Temple #shorts #ujjain #temple",
+   "channel": "Talk And Thoughts With Arnit",
+   "channelId": "UC3BUNhf9fTKpo7PPSFofV9w",
+   "published": "2026-12-01T15:12:01Z",
+   "ageDays": 5.5,
+   "seconds": 58,
+   "views": 148004,
+   "likes": 4174,
+   "thumb": "https://i.ytimg.com/vi/um3jKwY7M8Y/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 52000,
+   "median": 4995.5,
+   "n_shorts": 30,
+   "multiple": 29.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "devi",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "Vx3wHujuRqs",
+   "url": "https://youtube.com/shorts/Vx3wHujuRqs",
+   "title": "ऋषि ने अमृत क्यों ठुकराया? | Krishna Story | Mahabharat Ki Kahani",
+   "channel": "Parabrahma World",
+   "channelId": "UCwOcC5MtCL0zjRInb3dPUgg",
+   "published": "2026-11-30T04:30:59Z",
+   "ageDays": 7,
+   "seconds": 171,
+   "views": 438829,
+   "likes": 6561,
+   "thumb": "https://i.ytimg.com/vi/Vx3wHujuRqs/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 5530,
+   "median": 15868,
+   "n_shorts": 14,
+   "multiple": 27.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "hook": "kyon",
+    "format": "facts",
+    "deity": "krishna",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "QHrPb9IZJTU",
+   "url": "https://youtube.com/shorts/QHrPb9IZJTU",
+   "title": "Mrityu Ke Baad 13 Din Mein Kya Hota Hai? | Garud Puran #shorts",
+   "channel": "Untold Katha",
+   "channelId": "UCtc4PMk1WvdOKyIZPUNH5Eg",
+   "published": "2026-12-01T02:55:50Z",
+   "ageDays": 6,
+   "seconds": 148,
+   "views": 630875,
+   "likes": 21429,
+   "thumb": "https://i.ytimg.com/vi/QHrPb9IZJTU/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 14600,
+   "median": 24474.5,
+   "n_shorts": 24,
+   "multiple": 25.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "vishnu",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question"
+    ],
+    "format": "facts",
+    "deity": "vishnu",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "lmpIsXNzwuY",
+   "url": "https://youtube.com/shorts/lmpIsXNzwuY",
+   "title": "मुन्ना की गोद में आया माँ दुर्गा का अवतार! 😱🙏 | Munna Ki Kahani #shorts",
+   "channel": "AS Road Stories",
+   "channelId": "UCpKED3SglXBI47qljOoA0dQ",
+   "published": "2026-12-02T12:29:04Z",
+   "ageDays": 4.6,
+   "seconds": 47,
+   "views": 585820,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/lmpIsXNzwuY/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 14200,
+   "median": 24003,
+   "n_shorts": 29,
+   "multiple": 24.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "devi",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "xe0Sq9GvIo8",
+   "url": "https://youtube.com/shorts/xe0Sq9GvIo8",
+   "title": "महाभारत के ये 8 सवाल सुनकर चकरा जाएगा दिमाग!",
+   "channel": " ShonaTannu 2024",
+   "channelId": "UC6hIskOmfz8djGPVw4oe_Kw",
+   "published": "2026-12-01T07:00:14Z",
+   "ageDays": 5.9,
+   "seconds": 11,
+   "views": 490061,
+   "likes": 499,
+   "thumb": "https://i.ytimg.com/vi/xe0Sq9GvIo8/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 96100,
+   "median": 21494,
+   "n_shorts": 29,
+   "multiple": 22.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle"
+    ],
+    "hook": "listicle",
+    "format": "other",
+    "deity": "mahabharat",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "listicle",
+    "hooks": [
+     "listicle"
+    ],
+    "format": "other",
+    "deity": "mahabharat",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "lArqzwQJAxU",
+   "url": "https://youtube.com/shorts/lArqzwQJAxU",
+   "title": "Vishwamitra, menka aur rambha ki katha [Pauranik katha] #shorts",
+   "channel": "Epic Tales India",
+   "channelId": "UC_tru5Z2ONoKAAfcUcSjhRQ",
+   "published": "2026-12-02T13:30:06Z",
+   "ageDays": 4.6,
+   "seconds": 139,
+   "views": 383653,
+   "likes": 8923,
+   "thumb": "https://i.ytimg.com/vi/lArqzwQJAxU/hqdefault.jpg",
+   "query": "पौराणिक कथा",
+   "subs": 16800,
+   "median": 17398,
+   "n_shorts": 29,
+   "multiple": 22.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "other",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "other",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "Y2YF6xa53nE",
+   "url": "https://youtube.com/shorts/Y2YF6xa53nE",
+   "title": "😨 माँ दुर्गा को लेकर निकला मुन्ना, रास्ते में हुआ बड़ा कांड! 🚛🙏 #Shorts",
+   "channel": "AS Road Stories",
+   "channelId": "UCpKED3SglXBI47qljOoA0dQ",
+   "published": "2026-12-04T12:29:29Z",
+   "ageDays": 2.6,
+   "seconds": 56,
+   "views": 527028,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/Y2YF6xa53nE/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 14200,
+   "median": 24003,
+   "n_shorts": 29,
+   "multiple": 22,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "p-3i9SOO_qo",
+   "url": "https://youtube.com/shorts/p-3i9SOO_qo",
+   "title": "Maa Tu Mujhe Darshan De #maa #mata #durgapuja #durga #maadurga #shorts #shortsfeed",
+   "channel": "Devotional Route ",
+   "channelId": "UCpQo8MQAwRBpvpq82J4_9Zg",
+   "published": "2026-12-02T01:49:24Z",
+   "ageDays": 5.1,
+   "seconds": 25,
+   "views": 559855,
+   "likes": 3954,
+   "thumb": "https://i.ytimg.com/vi/p-3i9SOO_qo/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 342000,
+   "median": 33172,
+   "n_shorts": 29,
+   "multiple": 16.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "darshan",
+    "deity": "devi",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "darshan",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "bhS50F9kgqQ",
+   "url": "https://youtube.com/shorts/bhS50F9kgqQ",
+   "title": "Mata Rani ki Mahima 🚩🙏 #shorts #shortvideo #status #viralshorts #viralvideo",
+   "channel": "Riyanshi ki bhakti",
+   "channelId": "UCKL79oSp-FvfU6zdsr6I_xg",
+   "published": "2026-12-03T07:00:15Z",
+   "ageDays": 3.9,
+   "seconds": 52,
+   "views": 843313,
+   "likes": 7265,
+   "thumb": "https://i.ytimg.com/vi/bhS50F9kgqQ/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 34600,
+   "median": 51457,
+   "n_shorts": 29,
+   "multiple": 16.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "MuvJ4nqax8c",
+   "url": "https://youtube.com/shorts/MuvJ4nqax8c",
+   "title": "जब अर्जुन और दुर्योधन श्रीकृष्ण से सहायता मांगने पहुंचे | किसने क्या मांगा? | Mahabharat",
+   "channel": "Shree Ram",
+   "channelId": "UClv-XbensclULYdhpJH9Vow",
+   "published": "2026-12-02T16:00:03Z",
+   "ageDays": 4.5,
+   "seconds": 126,
+   "views": 312902,
+   "likes": 2369,
+   "thumb": "https://i.ytimg.com/vi/MuvJ4nqax8c/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 16700,
+   "median": 20554.5,
+   "n_shorts": 30,
+   "multiple": 15.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "jab",
+     "question"
+    ],
+    "hook": "jab",
+    "format": "facts",
+    "deity": "krishna",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "jab",
+    "hooks": [
+     "jab",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "sSQKZ0m95DU",
+   "url": "https://youtube.com/shorts/sSQKZ0m95DU",
+   "title": "😱 देखो दुर्गा माँ और महादेव का अद्भुत योगासन 🔱🔥 | Divine Yoga Pose 🙏 #shorts",
+   "channel": "FIT AURA",
+   "channelId": "UCLTob756wV-K18S0O0skjxA",
+   "published": "2026-11-30T01:30:11Z",
+   "ageDays": 7.1,
+   "seconds": 18,
+   "views": 451086,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/sSQKZ0m95DU/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 6770,
+   "median": 34769,
+   "n_shorts": 29,
+   "multiple": 13,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "shiv",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "YXagENV_zys",
+   "url": "https://youtube.com/shorts/YXagENV_zys",
+   "title": "🔱लड़की जलेबी को चुराकर माता दुर्गा को खिलाया😱 #trendingshorts #bhakti #shortvideo #viral #story",
+   "channel": "Jayhanuman2a",
+   "channelId": "UCAiZIaEqLogmfINnHm30-vQ",
+   "published": "2026-12-04T12:00:38Z",
+   "ageDays": 2.7,
+   "seconds": 70,
+   "views": 324041,
+   "likes": 5769,
+   "thumb": "https://i.ytimg.com/vi/YXagENV_zys/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 263000,
+   "median": 25864,
+   "n_shorts": 29,
+   "multiple": 12.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "devi",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "CwAe7PVL5BQ",
+   "url": "https://youtube.com/shorts/CwAe7PVL5BQ",
+   "title": "भीष्म पितामह धृतराष्ट्र पर क्रोधित क्यों हुए 😱😱😱#mahabharat #krishna #arjun#karna#bhishma #duryodhan",
+   "channel": "Ram editor 07",
+   "channelId": "UCBOpf7fSVFgixLyYr9JsKHA",
+   "published": "2026-12-02T12:30:01Z",
+   "ageDays": 4.6,
+   "seconds": 55,
+   "views": 462972,
+   "likes": 5098,
+   "thumb": "https://i.ytimg.com/vi/CwAe7PVL5BQ/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 92600,
+   "median": 41714,
+   "n_shorts": 29,
+   "multiple": 11.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "kyon"
+    ],
+    "hook": "kyon",
+    "format": "facts",
+    "deity": "krishna",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon"
+    ],
+    "format": "facts",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "erf97Z0tTk8",
+   "url": "https://youtube.com/shorts/erf97Z0tTk8",
+   "title": "रामेश्वरम मंदिर का ये चमत्कारी रहस्य! 😳 #shorts #rameshwaram #youtubeshorts #facts",
+   "channel": "Har har mahadev ji 😘🛕",
+   "channelId": "UCPudv9co4_IKRN0zEF2vaPQ",
+   "published": "2026-12-01T02:30:30Z",
+   "ageDays": 6.1,
+   "seconds": 32,
+   "views": 218228,
+   "likes": 4386,
+   "thumb": "https://i.ytimg.com/vi/erf97Z0tTk8/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 130000,
+   "median": 30129.5,
+   "n_shorts": 30,
+   "multiple": 7.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "chamatkar",
+     "rahasya"
+    ],
+    "hook": "chamatkar",
+    "format": "facts",
+    "deity": "other",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "chamatkar",
+    "hooks": [
+     "chamatkar",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "other",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "8_zKHJQJmxE",
+   "url": "https://youtube.com/shorts/8_zKHJQJmxE",
+   "title": "भीड़ नहीं, सत्य का साथ चुनो | महाभारत #adhyatmikvichar",
+   "channel": "अनमोल विचार",
+   "channelId": "UCe7wdaH6LmgKYa2H65oQQTw",
+   "published": "2026-12-03T09:37:20Z",
+   "ageDays": 3.8,
+   "seconds": 6,
+   "views": 462316,
+   "likes": 2919,
+   "thumb": "https://i.ytimg.com/vi/8_zKHJQJmxE/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 9720,
+   "median": 64748,
+   "n_shorts": 29,
+   "multiple": 7.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "mahabharat",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "mahabharat",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "Z3XZnSI4OGs",
+   "url": "https://youtube.com/shorts/Z3XZnSI4OGs",
+   "title": "दुर्गा माँ और काली लड़की || माता रानी और भक्त ||सांप ने किया पीछा 😱",
+   "channel": "Pihu ki bhakti",
+   "channelId": "UCGzw2dzW4S0UDYD5om_9CLw",
+   "published": "2026-12-04T02:00:17Z",
+   "ageDays": 3.1,
+   "seconds": 41,
+   "views": 475758,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/Z3XZnSI4OGs/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 1970000,
+   "median": 70866,
+   "n_shorts": 29,
+   "multiple": 6.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "heH475zGMtY",
+   "url": "https://youtube.com/shorts/heH475zGMtY",
+   "title": "🌺 मासिक शिवरात्रि पर जरूर सुनें शिव जी की आरती 🙏 | Shiv Ji Ki Aarti | Anuradha Paudwal 🔱 #Shorts",
+   "channel": "Bhakti Aur Dhyan",
+   "channelId": "UCUicVnxaAFVDgdrfLjXtOcg",
+   "published": "2026-12-06T22:30:39Z",
+   "ageDays": 0.2,
+   "seconds": 56,
+   "views": 59997,
+   "likes": 1130,
+   "thumb": "https://i.ytimg.com/vi/heH475zGMtY/hqdefault.jpg",
+   "query": "मासिक शिवरात्रि",
+   "subs": 133000,
+   "median": 9716.5,
+   "n_shorts": 30,
+   "multiple": 6.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "darshan",
+    "deity": "shiv",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "darshan",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "LiZd6SeYJYQ",
+   "url": "https://youtube.com/shorts/LiZd6SeYJYQ",
+   "title": "ये क्या माँग डाला माता रानी से #matarani  #मातरानी #comedy #कामेडी 🤣😂🤪🙏😝😜😜😝😂🤣",
+   "channel": "Team Revengers ",
+   "channelId": "UCxA-Wn0udXO27uIxGMgwUJw",
+   "published": "2026-11-30T14:41:25Z",
+   "ageDays": 6.5,
+   "seconds": 13,
+   "views": 328846,
+   "likes": 11237,
+   "thumb": "https://i.ytimg.com/vi/LiZd6SeYJYQ/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 265000,
+   "median": 56486,
+   "n_shorts": 29,
+   "multiple": 5.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "u2jYBF41QLM",
+   "url": "https://youtube.com/shorts/u2jYBF41QLM",
+   "title": "दुर्गा माँ और काली लड़की || माता रानी और भक्त ||पेड़ काटने पर लड़की को क्या हुआ 😱||",
+   "channel": "Pihu ki bhakti",
+   "channelId": "UCGzw2dzW4S0UDYD5om_9CLw",
+   "published": "2026-11-30T02:00:38Z",
+   "ageDays": 7.1,
+   "seconds": 61,
+   "views": 400385,
+   "likes": 5403,
+   "thumb": "https://i.ytimg.com/vi/u2jYBF41QLM/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 1970000,
+   "median": 70866,
+   "n_shorts": 29,
+   "multiple": 5.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "7GvhVoeRJO0",
+   "url": "https://youtube.com/shorts/7GvhVoeRJO0",
+   "title": "jay mata di 🐾🙏 mata rani ki mahima #shorts #shortvideo #status #viralshorts #viralvideo",
+   "channel": "Swati ki Bhakti",
+   "channelId": "UCPVIU-NUu_I2URQiglX4goA",
+   "published": "2026-12-02T00:41:47Z",
+   "ageDays": 5.1,
+   "seconds": 54,
+   "views": 691130,
+   "likes": 5081,
+   "thumb": "https://i.ytimg.com/vi/7GvhVoeRJO0/hqdefault.jpg",
+   "query": "माता रानी|दुर्गा",
+   "subs": 377000,
+   "median": 131828,
+   "n_shorts": 29,
+   "multiple": 5.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "devi",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "devi",
+    "by": "rules"
+   }
+  }
+ ],
+ "strong": [
+  {
+   "id": "Tg1xYxv0IQg",
+   "url": "https://youtube.com/shorts/Tg1xYxv0IQg",
+   "title": "भारत के 5 ऐसे रहस्य जिनका जवाब आज तक विज्ञान नहीं दे पाया!#AkshatGupta#IndianMystery #KailasaTemple",
+   "channel": "HINDU-SANATAN-70",
+   "channelId": "UCaveg6KxAajsfymcEImt-RA",
+   "published": "2026-12-04T04:30:33Z",
+   "ageDays": 3,
+   "seconds": 128,
+   "views": 533795,
+   "likes": 18638,
+   "thumb": "https://i.ytimg.com/vi/Tg1xYxv0IQg/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 109000,
+   "median": 288300,
+   "n_shorts": 29,
+   "multiple": 1.9,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "1.9x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "modern-question",
+     "rahasya"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "other",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "modern-question",
+    "hooks": [
+     "modern-question",
+     "listicle",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "other",
+    "topic": "Bharat ke 5 rahasya (list)",
+    "cover_style": "bearded speaker photo on a lab backdrop, Hindi headline band, shock emoji",
+    "art_style": "real-photo",
+    "why": "science-question headline; the 'science could not answer' claim is one we would not copy",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "jMfgxQlAhgE",
+   "url": "https://youtube.com/shorts/jMfgxQlAhgE",
+   "title": "कर्ण के वध के बाद क्यों टूट गए अर्जुन? | Kaalchakra Edits | #sanatandharma",
+   "channel": "Kaalchakra Edits",
+   "channelId": "UCJOWXEVBHgDggpvorXqaALg",
+   "published": "2026-11-30T03:30:05Z",
+   "ageDays": 7,
+   "seconds": 43,
+   "views": 285171,
+   "likes": 4887,
+   "thumb": "https://i.ytimg.com/vi/jMfgxQlAhgE/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 57700,
+   "median": 278044,
+   "n_shorts": 30,
+   "multiple": 1,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "1.0x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "hook": "kyon",
+    "format": "facts",
+    "deity": "mahabharat",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "format": "katha",
+    "deity": "mahabharat",
+    "topic": "Karn ke vadh ke baad Arjun ka toot jana",
+    "cover_style": "stylised warrior on a dark ground, red cape, one cut Hindi word",
+    "art_style": "illustrated",
+    "why": "'क्यों टूट गए?' question with a stylised edit cover; 43 s",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "IODmryr7wcY",
+   "url": "https://youtube.com/shorts/IODmryr7wcY",
+   "title": "द्रौपदी पर कीचक का हमला।✨️🕉🙏#mahabharat #sanatandharma #shorts",
+   "channel": "GITAM RIT700",
+   "channelId": "UC-R6aDdu9f_T-wjK2xmV91A",
+   "published": "2026-12-02T13:38:11Z",
+   "ageDays": 4.6,
+   "seconds": 96,
+   "views": 193326,
+   "likes": 2155,
+   "thumb": "https://i.ytimg.com/vi/IODmryr7wcY/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 56100,
+   "median": 46726,
+   "n_shorts": 29,
+   "multiple": 4.1,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "4.1x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "mahabharat",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "mahabharat",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "ou9Uv_g8R2s",
+   "url": "https://youtube.com/shorts/ou9Uv_g8R2s",
+   "title": "गुरु द्रोणाचार्य का असली रूप और भयंकर क्रोध! 😡🔥 | महाभारत कंपैरिजन #shorts #mahabharat",
+   "channel": "Nirmal Mahato Verse",
+   "channelId": "UC1OmI4HbfKrzo-APVSGpWkQ",
+   "published": "2026-12-01T11:29:37Z",
+   "ageDays": 5.7,
+   "seconds": 38,
+   "views": 157171,
+   "likes": 3691,
+   "thumb": "https://i.ytimg.com/vi/ou9Uv_g8R2s/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 10600,
+   "median": 136850.5,
+   "n_shorts": 30,
+   "multiple": 1.1,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "1.1x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "mahabharat",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "mahabharat",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "UIzV7cSHfqM",
+   "url": "https://youtube.com/shorts/UIzV7cSHfqM",
+   "title": "Mere Pyare Baba Ka Jannam Din Aa Gaya l 🙏🚩 #shyam #birthday",
+   "channel": "khatu shyam manona dham",
+   "channelId": "UCnZnnyR5iennfeJZSt00JuA",
+   "published": "2026-11-30T02:39:14Z",
+   "ageDays": 7,
+   "seconds": 8,
+   "views": 108579,
+   "likes": 1216,
+   "thumb": "https://i.ytimg.com/vi/UIzV7cSHfqM/hqdefault.jpg",
+   "query": "खाटू श्याम",
+   "subs": 235000,
+   "median": 1520019,
+   "n_shorts": 30,
+   "multiple": 0.1,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "0.1x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "vishnu",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "vishnu",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "x_flu2vjcqA",
+   "url": "https://youtube.com/shorts/x_flu2vjcqA",
+   "title": "मां खुड़िया रानी मंदिर का रहस्य! 450 सीढ़ियां नीचे छिपा है माता का अद्भुत धाम जशपुर #MaaKhudiyaRani",
+   "channel": "CG Hindi Fact",
+   "channelId": "UC49AhTBc3HScO8L-36VA1_Q",
+   "published": "2026-12-04T12:28:55Z",
+   "ageDays": 2.6,
+   "seconds": 167,
+   "views": 77090,
+   "likes": 1795,
+   "thumb": "https://i.ytimg.com/vi/x_flu2vjcqA/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 11700,
+   "median": 46229,
+   "n_shorts": 30,
+   "multiple": 1.7,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "1.7x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "devi",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "listicle",
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "devi",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "4XNVEApa56w",
+   "url": "https://youtube.com/shorts/4XNVEApa56w",
+   "title": "😱 काठमांडू के काल भैरव मंदिर का रहस्य! इस विशाल प्रतिमा को देखकर हैरान रह जाएंगे आप 🔱🙏",
+   "channel": "FactJunction ",
+   "channelId": "UCo_hw6fmYgHnYH42PAk12Lg",
+   "published": "2026-12-06T03:32:51Z",
+   "ageDays": 1,
+   "seconds": 19,
+   "views": 47277,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/4XNVEApa56w/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 96200,
+   "median": 91713,
+   "n_shorts": 30,
+   "multiple": 0.5,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "0.5x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "other",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "other",
+    "by": "rules"
+   }
+  }
+ ],
+ "near": [
+  {
+   "id": "ds4jUz972G0",
+   "url": "https://youtube.com/shorts/ds4jUz972G0",
+   "title": "Karna Questions Krishna's Dharma ? | Mahabharata #shorts #krishnvani | Mahabharata in English Part 1",
+   "channel": "India Unpacked",
+   "views": 515668,
+   "multiple": 92.4,
+   "why_not": []
+  },
+  {
+   "id": "XFIxingHbtw",
+   "url": "https://youtube.com/shorts/XFIxingHbtw",
+   "title": "90s Winter Night|| रजाई की महाभारत 😂 | #nostalgia #ghibli #90s #winter #winternight #ytshorts",
+   "channel": "The Nostalgic Cafe",
+   "views": 481405,
+   "multiple": 13.4,
+   "why_not": []
+  },
+  {
+   "id": "wNDG9B0hWGM",
+   "url": "https://youtube.com/shorts/wNDG9B0hWGM",
+   "title": "भूखे बच्चे की पुकार सुन दौड़ीं माता रानी 🙏❤️ #jaimatadi #matranivideo #durgamaa #bhakti #shorts",
+   "channel": "Jaksh Vlogs",
+   "views": 342011,
+   "multiple": 924.4,
+   "why_not": []
+  },
+  {
+   "id": "UTTzm-1eg38",
+   "url": "https://youtube.com/shorts/UTTzm-1eg38",
+   "title": "साल की आखिरी अमावस्या पर करें ये काम पितरों का मिलेगा आशीर्वाद? #amavasya #pitru #dharmfal",
+   "channel": "DHARMFAL",
+   "views": 332075,
+   "multiple": 13.3,
+   "why_not": []
+  },
+  {
+   "id": "1KUAvTDbyVY",
+   "url": "https://youtube.com/shorts/1KUAvTDbyVY",
+   "title": "मिसरी पर आई माता रानी, अब खुलेगा अनु का सबसे बड़ा राज!😱 | Sindoor Ki Kimat | Dangal TV #shorts",
+   "channel": "AARU EXPLAIN 3.0",
+   "views": 302123,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "8U8H9BHVFR0",
+   "url": "https://youtube.com/shorts/8U8H9BHVFR0",
+   "title": "#Jay Mata Rani ki#",
+   "channel": "Archana Tiwari",
+   "views": 292822,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "yi-LT1H9sp0",
+   "url": "https://youtube.com/shorts/yi-LT1H9sp0",
+   "title": "महाभारत का खौफनाक सच: 18 दिन में सब खत्म 💀 #Shorts #Mythology",
+   "channel": "Ankur Uncovers",
+   "views": 286740,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "22YfZS1oSFs",
+   "url": "https://youtube.com/shorts/22YfZS1oSFs",
+   "title": "एक स्त्री कब टूटती है🥀krishna motivation #gyan #shorts #viral #mahabharat #quotes #explorepage #fyp",
+   "channel": "MrRahul_78",
+   "views": 281934,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  }
+ ],
+ "reuploads": [
+  {
+   "id": "BM3UckQCi3c",
+   "url": "https://youtube.com/shorts/BM3UckQCi3c",
+   "title": "December 5, 2026 खाटू श्याम बाबा 🙏ए भाई गाड़ी पर से गिर गया कैसाहै मरीज के गिरा दिया डॉक्टर 🚑",
+   "channel": "@uditkumar Uditkumar-w1j",
+   "views": 2754419,
+   "signals": [
+    "views far beyond subscribers",
+    "random topics"
+   ]
+  },
+  {
+   "id": "nu7qWL8JT-A",
+   "url": "https://youtube.com/shorts/nu7qWL8JT-A",
+   "title": "🌺 Mata Rani Beauty | Divine Blessings 🙏❤#Short video #trending short # #thefamilyfunnyteams",
+   "channel": "The family funny teams",
+   "views": 896999,
+   "signals": [
+    "random topics",
+    "spammy title",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "EPO9Wgi632w",
+   "url": "https://youtube.com/shorts/EPO9Wgi632w",
+   "title": "पहाड़ की चट्टान में बना प्राचीन माता रानी का मंदिर 🙏",
+   "channel": "Beyond History ",
+   "views": 570321,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "5uhA08O3XiI",
+   "url": "https://youtube.com/shorts/5uhA08O3XiI",
+   "title": "लड़की ने चोरी की जलेबी मां दुर्गा को खिलाई😱🔱#trendingshorts#youtubeshorts#bhaktishorts#ytshorts",
+   "channel": "BITTU EXPLAIN",
+   "views": 472631,
+   "signals": [
+    "random topics",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "KDXFrYF72j4",
+   "url": "https://youtube.com/shorts/KDXFrYF72j4",
+   "title": "रावण और युधिष्ठिर भी भूल कर बैठे! 😔 जीवन की सबसे बड़ी सीख 🙏 #जयश्रीराम #रामायण #महाभारत #रावण",
+   "channel": "Annu Gollen Bhakti ",
+   "views": 392728,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "xGBxTKnmBGE",
+   "url": "https://youtube.com/shorts/xGBxTKnmBGE",
+   "title": "Gandhari ne khud karwaya Mahabharat? 😳",
+   "channel": "Untold Katha",
+   "views": 362516,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "XlH4rUciu00",
+   "url": "https://youtube.com/shorts/XlH4rUciu00",
+   "title": "माता रानी का श्रृंगार #youtubeshorts #diy #craft #makeover #viralvideo #matarani #shorts",
+   "channel": "creative vandana",
+   "views": 314630,
+   "signals": [
+    "random topics",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "1ZZ7YbGOxQw",
+   "url": "https://youtube.com/shorts/1ZZ7YbGOxQw",
+   "title": "में बापू पर सांप का हमला! 😱🐍 माता रानी का चमत्कार 🙏 #MahaShakti #Chunmun",
+   "channel": "Dhiraj Gond 05",
+   "views": 269799,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "dt3-q0Qy1Ug",
+   "url": "https://youtube.com/shorts/dt3-q0Qy1Ug",
+   "title": "#shortvideo द्रोपदी के सोमवार में अर्जुन ने शादी किया #trending",
+   "channel": "Pallu Babu up 66",
+   "views": 259226,
+   "signals": [
+    "tiny channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "Po_0gJ5b1ag",
+   "url": "https://youtube.com/shorts/Po_0gJ5b1ag",
+   "title": "Mere bache..... mahabharat shakuni dialogue",
+   "channel": "Society Norms",
+   "views": 236091,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "hl6wGRT6mio",
+   "url": "https://youtube.com/shorts/hl6wGRT6mio",
+   "title": "ब्रह्मा ने महादेव को ये क्या कह दिया? 😱 #Shorts",
+   "channel": "Chhupi Kathayen",
+   "views": 228783,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "3ef3SvHTJT8",
+   "url": "https://youtube.com/shorts/3ef3SvHTJT8",
+   "title": "🔥 जब अर्जुन के बाणों से कांप उठा पूरा युद्धक्षेत्र! 😱 महाभारत का सबसे अद्भुत दृश्य 🚩#Arjun",
+   "channel": "khatu shyam ",
+   "views": 224857,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "_Mi9WrclBpU",
+   "url": "https://youtube.com/shorts/_Mi9WrclBpU",
+   "title": "Karna stops Duryodhana from insulting Mother Kunti #mahabharat",
+   "channel": "Bhakti Puraan",
+   "views": 215395,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "KPYeh3javCM",
+   "url": "https://youtube.com/shorts/KPYeh3javCM",
+   "title": "माता रानी ने 7 सालों बाद हमें आशीर्वाद दिया है 🧿🙏🏻",
+   "channel": "Sachman Vlogs",
+   "views": 164605,
+   "signals": [
+    "new channel",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "DgncI-nB1os",
+   "url": "https://youtube.com/shorts/DgncI-nB1os",
+   "title": "200 रुपये बाबा के चरणों में गिरे, फिर जो हुआ....🙏 | Khatu Shyam Ji Ka Chamatkar #shorts#viralshorts",
+   "channel": "Ghibli musafir ",
+   "views": 163297,
+   "signals": [
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "X1irCw9A-vk",
+   "url": "https://youtube.com/shorts/X1irCw9A-vk",
+   "title": "माता का सच्चा भक्त 🦁🙏 | Mata Rani Ki Mahima jai mata Di",
+   "channel": "Arandom vlogs",
+   "views": 151067,
+   "signals": [
+    "tiny channel",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "t6_kyCEbpfM",
+   "url": "https://youtube.com/shorts/t6_kyCEbpfM",
+   "title": "Mahabharat Day 3 | Krishna Lifts the Chakra | What Happened on Day 3 of the Kurukshetra War?",
+   "channel": "Katha Chakra",
+   "views": 134829,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "w67qXL-zr6o",
+   "url": "https://youtube.com/shorts/w67qXL-zr6o",
+   "title": "महाभारत के 5 सबसे खतरनाक योद्धा 😱🔥 | अकेले पूरी सेना खत्म करने की ताकत रखते थे! #shorts",
+   "channel": "DHEERAJ KUMAR ",
+   "views": 126022,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "Qi7SpBVeu34",
+   "url": "https://youtube.com/shorts/Qi7SpBVeu34",
+   "title": "What Happened on Day 1 of the Mahabharata War? | Bhishma's Flag Falls | Kurukshetra Part 1",
+   "channel": "Katha Chakra",
+   "views": 111837,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "AZv_av-KUO8",
+   "url": "https://youtube.com/shorts/AZv_av-KUO8",
+   "title": "खाटू श्याम जी मंदिर Rajasthan | Rajasthan viral khatu Shyam bhajan | #shorts #khatushyam #shyam #om",
+   "channel": "Rajasthani Chhora",
+   "views": 61558,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "Lzhwzfzr_-o",
+   "url": "https://youtube.com/shorts/Lzhwzfzr_-o",
+   "title": "Draupadi Chir Haran | Krishna Do Everything...🙏#krishna #draupadi #mahabharat #devotional #shirts",
+   "channel": "Puja's Art And Motivation ",
+   "views": 1177649,
+   "signals": [
+    "views far beyond subscribers",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "nvzx32GIiyk",
+   "url": "https://youtube.com/shorts/nvzx32GIiyk",
+   "title": "अर्जुन को गंगा माता का आशीर्वाद लेने से उनके 7 पुत्रों ने क्यों रोका?✨️🕉🙏#mahabharat #sanatandharma",
+   "channel": "GITAM RIT700",
+   "views": 3006231,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "3WlP3k3teaU",
+   "url": "https://youtube.com/shorts/3WlP3k3teaU",
+   "title": "जब भगवान वराह और महादेव के बीच हुआ प्रलयंकारी युद्ध! 😱 #facts",
+   "channel": "Priyansh Shukla",
+   "views": 1860810,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "lxI91cdxeEU",
+   "url": "https://youtube.com/shorts/lxI91cdxeEU",
+   "title": "Karn & Bhishma: Two Disciples of Parshuram! 🔥 Mahabharat Facts 😱 #mahabharat",
+   "channel": "Mythology by Tomesh",
+   "views": 415045,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "JWk91-V-ghw",
+   "url": "https://youtube.com/shorts/JWk91-V-ghw",
+   "title": "Aap Apni Mata Ke Samaksh Nirvastra Ja Rahe Hain, Yeh Uchit Nahi! #shorts #krishna #4k #mahabharat",
+   "channel": "hari_2611",
+   "views": 304154,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  }
+ ],
+ "ideas_added": [
+  "facts:radar-datta-mahur-raat",
+  "facts:radar-arjun-yudhishthir-talwar",
+  "facts:radar-brahma-sarovar-kyun",
+  "kailash:radar-sawan-pehli-kanwar",
+  "pov:radar-thali-jootha-anna"
+ ],
+ "analysis_problems": []
+}

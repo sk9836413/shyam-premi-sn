@@ -6242,6 +6242,93 @@
     "added": "2026-12-06"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-datta-mahur-raat",
+   "p": 2,
+   "deity": "other",
+   "name": "Datt Guru aur Mahur Gad",
+   "playlist": "Prasiddh Mandir",
+   "label": "tradition",
+   "variant_only": "kyun",
+   "hook": "Datt Guru raat ko Mahur kyun aate?",
+   "hook_hi": "दत्त गुरु रात को माहुर क्यों आते हैं?",
+   "angle": "The Mahur parampara (manyata hai): Dattatreya's night rest at Mahur. Tell only the parampara, say 'manyata hai', and check the Mahurgad mahatmya and Guru Charitra for what the text says before writing. No claims about temple timings or rules.",
+   "cite": {
+    "work": "TODO: verify (likely Mahurgad mahatmya; Shri Guru Charitra, Dattatreya prasang)",
+    "ref": "TODO: verify (Mahur parampara, Datt nidra)"
+   },
+   "sources": [],
+   "keywords": [
+    "Mahur Gad",
+    "Datt Guru"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-07",
+    "refs": [
+     "https://www.youtube.com/shorts/3N_dU61e9PY"
+    ],
+    "added": "2026-12-07"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-arjun-yudhishthir-talwar",
+   "p": 2,
+   "deity": "mahabharat",
+   "name": "Arjun aur Yudhishthir (Karn ke baad)",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "variant_only": "kyun",
+   "hook": "Arjun ne Yudhishthir par talwar?",
+   "hook_hi": "अर्जुन ने युधिष्ठिर पर तलवार क्यों उठाई?",
+   "angle": "Mahabharat, Karna Parva, after Karna's fall: Yudhishthir's harsh words to Arjun, Arjun draws the sword against his elder brother, and Krishna stops him with dharma advice. Say only what the text says; check the exact adhyays before writing.",
+   "cite": {
+    "work": "TODO: verify (likely Mahabharat, Karna Parva, Arjun-Yudhishthir prasang)",
+    "ref": "TODO: verify (Karna Parva adhyay range)"
+   },
+   "sources": [],
+   "keywords": [
+    "Karn Parva",
+    "Arjun Yudhishthir"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-07",
+    "refs": [
+     "https://www.youtube.com/shorts/jMfgxQlAhgE"
+    ],
+    "added": "2026-12-07"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-brahma-sarovar-kyun",
+   "p": 2,
+   "deity": "other",
+   "name": "Kurukshetra ka Brahma Sarovar",
+   "playlist": "Mandir Itihas",
+   "label": "tradition",
+   "variant_only": "kyun",
+   "hook": "Brahma Sarovar kyun pavitra?",
+   "hook_hi": "ब्रह्म सरोवर क्यों पवित्र?",
+   "angle": "Kurukshetra's Brahma Sarovar: the tradition (manyata hai) of snan and daan here, linked to the Mahabharat-era tirth lists and the solar-eclipse snan parampara. Say it as tradition; check the Vana Parva tirth account and the Kurukshetra mahatmya before writing.",
+   "cite": {
+    "work": "TODO: verify (likely Mahabharat, Vana Parva, tirth yatra; Kurukshetra mahatmya)",
+    "ref": "TODO: verify (Brahma Sarovar, Kurukshetra tirth)"
+   },
+   "sources": [],
+   "keywords": [
+    "Brahma Sarovar",
+    "Kurukshetra"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-07",
+    "refs": [
+     "https://www.youtube.com/shorts/6zHmp_ZKrBA"
+    ],
+    "added": "2026-12-07"
+   },
+   "status": "idea"
   }
  ]
 }
