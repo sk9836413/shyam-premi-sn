@@ -492,3 +492,4 @@
 - 2026-12-07-status-masik-shivratri-trial | instagram: https://www.instagram.com/reel/Dgod-Jsx3-e/ (trial reel, SS_PERFORMANCE)
 - 2026-12-07-morning-trimbakeshwar-jyotirlinga-darshan | claim: 2026-12-07 morning by run 47744374880.1 at 2026-12-07T04:05:19.940Z
 - 2026-12-07-morning-trimbakeshwar-jyotirlinga-darshan | youtube: https://youtube.com/shorts/Yuhd0yYEmNU | social: fb: https://www.facebook.com/reel/1169487572243213 (scheduled 2026-12-07T05:00:00.000Z) | ig: https://www.instagram.com/reel/Dgoh-RCqVJc/
+- 2026-12-07-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DgooPECCncR/
