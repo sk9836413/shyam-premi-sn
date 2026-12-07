@@ -14,6 +14,23 @@
         "at": "2026-12-07T03:44:33.452Z"
       },
       "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-07-morning.jpg"
+    },
+    {
+      "key": "video",
+      "type": "video",
+      "source": "2026-12-07-status-masik-shivratri",
+      "fb": {
+        "claim": {
+          "run": "47751281173.1",
+          "at": "2026-12-07T04:44:00.356Z"
+        }
+      },
+      "ig": {
+        "claim": {
+          "run": "47751281173.1",
+          "at": "2026-12-07T04:44:00.356Z"
+        }
+      }
     }
   ]
 }
