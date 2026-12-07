@@ -494,3 +494,4 @@
 - 2026-12-07-morning-trimbakeshwar-jyotirlinga-darshan | youtube: https://youtube.com/shorts/Yuhd0yYEmNU | social: fb: https://www.facebook.com/reel/1169487572243213 (scheduled 2026-12-07T05:00:00.000Z) | ig: https://www.instagram.com/reel/Dgoh-RCqVJc/
 - 2026-12-07-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DgooPECCncR/
 - 2026-12-07-evening-karni-mata-deshnoke-emotional | claim: 2026-12-07 evening by run 47754642272.1 at 2026-12-07T06:03:32.003Z
+- 2026-12-07-evening-karni-mata-deshnoke-emotional | youtube: https://youtube.com/shorts/q3ZxTRbrjaI (public at 2026-12-07T13:30:00.000Z) | social: fb: https://www.facebook.com/reel/1171604508731844 (scheduled 2026-12-07T15:00:00.000Z) | ig: pending 2026-12-07T13:30:00.000Z

@@ -1,0 +1,61 @@
+{
+  "slug": "2026-12-07-evening-karni-mata-deshnoke-emotional",
+  "title": "Karni Mata Mandir Darshan",
+  "kicker": "Deshnoke · Bikaner",
+  "playlist": "Maa Durga aur Devi ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "hook_style": "emotional",
+  "temple": "karni-mata",
+  "hook": "Sab saath chhode, Karni Maa nahi",
+  "cover": "करणी माता दर्शन",
+  "scenes": [
+    {
+      "prompt": "Close-up of the divine murti of Karni Mata, Rajasthan's goddess, shown as a calm Devi with a golden crown, a trident in her hand and marigold garlands, in a dark sanctum lit only by many small brass diyas, deep shadows, warm golden glow, centred face",
+      "tts": "सब साथ छोड़ दें… पर करणी माता नहीं छोड़तीं।",
+      "sub": "Sab saath chhod dein… par Karni Mata nahi chhodtin.",
+      "mood": "emotional",
+      "motion": "in",
+      "deity": true,
+      "hero": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the diya flames flicker softly and the warm golden glow gently pulses"
+    },
+    {
+      "prompt": "Courtyard of the Karni Mata temple at Deshnoke near Bikaner, Rajasthan, marble arches and carved gateway at dusk, soft warm light",
+      "real": true,
+      "tts": "देशनोक, बीकानेर। मान्यता है, माँ के दर से कोई खाली न लौटा।",
+      "sub": "Deshnoke, Bikaner. Manyata hai, Maa ke dar se koi khaali na lauta.",
+      "motion": "pan",
+      "animate": "the warm evening light gently shifts over the marble arches, a few birds drift slowly in the sky",
+      "real_image": "footage/karni-mata/commons-courtyard-of-the-karni-mata-temple-at-de-45e1e1.jpg"
+    },
+    {
+      "prompt": "A devotee woman with folded hands and closed eyes kneeling before a brass diya in a dark temple, soft golden light on her face, tears of relief, quiet and peaceful, small diyas glowing around",
+      "tts": "थके मन से बस एक दीया जलाओ… और माँ को याद करो।",
+      "sub": "Thake man se bas ek diya jalao… aur Maa ko yaad karo.",
+      "mood": "emotional",
+      "motion": "in",
+      "animate": "the diya flames flicker softly, a thin line of incense smoke rises slowly, the woman breathes gently"
+    },
+    {
+      "endcard": true,
+      "tts": "जय माता दी। अच्छा लगा तो लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें। जय करणी माता!",
+      "sub": "Jai Mata Di. Achha laga to Like, Share aur Shyam Premi SN ko Subscribe karein. Jai Karni Mata!"
+    }
+  ],
+  "youtube_title": "Sab Saath Chhode Karni Mata Darshan | सब साथ छोड़ें, करणी माता नहीं #Shorts",
+  "youtube_description": "Karni Mata Mandir Darshan, Deshnoke (Bikaner, Rajasthan): jab koi saath na de, Maa ka sahara. Manyata hai ki Karni Mata Durga ka roop hain.\nकरणी माता मंदिर दर्शन, देशनोक, बीकानेर। जब कोई साथ न दे, तब माँ का सहारा 🙏\nजय माता दी, जय करणी माता।\nJai Shree Shyam 🙏\nPehla aur teesra drishya AI se bani sanketik chitra hain; mandir ki tasveer Wikimedia Commons se hai.\nVideo pasand aaye to like, share aur subscribe karein.\n#KarniMata #Deshnoke #JaiMataDi #Bikaner\n\nPhoto: Pablo Nicolás Taibi Cicare from León, Spain, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Courtyard_of_the_Karni_Mata_temple_at_Deshnoke_near_Bikaner.jpg)",
+  "youtube_tags": "Karni Mata Mandir, करणी माता मंदिर, Karni Mata Darshan, करणी माता दर्शन, Deshnoke, देशनोक, Bikaner, बीकानेर, Jai Karni Mata, जय करणी माता, Maa Durga, Rajasthan temple, Karni Mata Mandir Deshnoke, Jai Mata Di, जय माता दी",
+  "instagram_caption": "Sab saath chhod dein… par Maa nahi chhodtin 🙏 Karni Mata Mandir, Deshnoke (Bikaner).\nThake man se ek diya jalaiye, Maa ko yaad kijiye.\nJai Mata Di, Jai Karni Mata.\nVideo achha lage to like, share aur follow karein.\n#KarniMata #Deshnoke #JaiMataDi #Bikaner #Rajasthan\n\nPhoto: Pablo Nicolás Taibi Cicare from León, Spain, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Courtyard_of_the_Karni_Mata_temple_at_Deshnoke_near_Bikaner.jpg)",
+  "facebook_caption": "जय माता दी 🙏 जब मन थक जाए, तब आप किस माँ के दर पर जाकर सुकून पाते हैं?\nकरणी माता मंदिर, देशनोक (बीकानेर, राजस्थान) के दर्शन। मान्यता है कि करणी माता दुर्गा का रूप हैं।\n#KarniMata #JaiMataDi #Deshnoke\n\nPhoto: Pablo Nicolás Taibi Cicare from León, Spain, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Courtyard_of_the_Karni_Mata_temple_at_Deshnoke_near_Bikaner.jpg)",
+  "music": {
+    "id": "cc-eastern-loop-shruti",
+    "mood": "calm",
+    "title": "Eastern instrumental loop with shruti",
+    "licence": "original arrangement of CC0 / public-domain-dedicated recordings (Shyam Premi SN, music/build-library.mjs)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": true
+  }
+}
