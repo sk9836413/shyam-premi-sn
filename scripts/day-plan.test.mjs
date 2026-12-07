@@ -11,6 +11,8 @@ import { AT, CAP, CAP_BEFORE, CAP_FROM, DAWN, DAWN_LONG_KINDS, FACTS_PER_WEEK, L
 import { DAILY_CAP, DAILY_CAP_BEFORE, DAILY_CAP_FROM } from './upload-guard.mjs';
 import { placements } from './status-engine.mjs';
 import { factsReview, factsReviewSection, median } from './growth-compare.mjs';
+import { KAHANI_LONG_FROM } from './kahani-series.mjs';
+
 
 const fest = (date, key, tier = 'status', theme = 'ekadashi', extra = {}) => ({
   date, key, tier, theme, label: key, names: [{ en: `${key} a`, hi: 'क' }, { en: `${key} b`, hi: 'ख' }, { en: `${key} c`, hi: 'ग' }], sources: [], ...extra,
@@ -54,6 +56,12 @@ describe('cap and priority', () => {
         const d = addDays(from, i);
         const r = isPlanned(d, 'long', inputs);
         if (!r.planned) { assert.match(r.why, /plain long katha is stopped/, d); continue; }
+        if (String(r.upload.topic).startsWith('kahani-long:')) { // the weekly kahani episode (owner, 6 Dec 2026): Saturdays 12:30
+          assert.equal(new Date(`${d}T00:00:00Z`).getUTCDay(), 6, d);
+          assert.ok(d >= KAHANI_LONG_FROM, d);
+          assert.equal(r.upload.at, '12:30', d);
+          continue;
+        }
         n++;
         assert.ok(DAWN_LONG_KINDS.includes(r.upload.kind), `${d} ${r.upload.kind}`);
         assert.equal(r.upload.at, DAWN.long, d);

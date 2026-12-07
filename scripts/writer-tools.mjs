@@ -30,6 +30,21 @@ export function toolCounts(data) {
   return { tools, calls, web };
 }
 
+/** Why a writer wrote nothing (7 Dec 2026): its denied tool calls (name + 160 characters of input) and its own words
+ *  (400 characters a message), plus the names of the tools it called; never any tool output. Lines to print. */
+export function whyLines(data) {
+  const lines = [];
+  for (const m of Array.isArray(data) ? data : []) {
+    if (m?.type === 'result') lines.push(`DENIED: ${JSON.stringify((m.permission_denials || []).map((d) => ({ tool: d.tool_name, input: String(JSON.stringify(d.tool_input)).slice(0, 160) })))}`);
+    if (m?.type !== 'assistant') continue;
+    for (const c of m.message?.content || []) {
+      if (c.type === 'text') lines.push(`SAID: ${String(c.text).slice(0, 400)}`);
+      if (c.type === 'tool_use') lines.push(`TOOL: ${c.name} ${String(c.input?.file_path || c.input?.command || c.input?.url || c.input?.query || '').slice(0, 120)}`);
+    }
+  }
+  return lines;
+}
+
 export function parseExecution(text) {
   try { return JSON.parse(text); } catch { /* JSON lines */ }
   return text.split(/\r?\n/).filter((l) => l.trim()).map((l) => { try { return JSON.parse(l); } catch { return null; } });
@@ -42,6 +57,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     console.log(JSON.stringify({ note: `no execution file (${file || 'none given'})` }));
     process.exit(0);
   }
+  if (rest.includes('--why')) { console.log(whyLines(parseExecution(text)).join('\n') || 'no messages in the execution file'); process.exit(0); }
   const r = toolCounts(parseExecution(text));
   console.log(JSON.stringify(r));
   if (rest.includes('--need-web') && r.calls > 0 && r.web === 0) process.exitCode = 1;

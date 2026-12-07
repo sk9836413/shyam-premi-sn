@@ -1159,8 +1159,9 @@ validate.mjs PLAYLISTS; created on YouTube at the first upload). `youtube_title`
 line> | रामायण तथ्य <n>: <देवनागरी> #Shorts`** (Roman part max 48, whole title max 100). `youtube_description`: 2-4
 Hinglish lines, a Devanagari line, `Source: <item source>`, `Chitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.`,
 the like/share/subscribe line, then `#ramayan #facts` + 1-2 subject tags. `facts`: at least the item's fact with 2 URLs,
-one of them the item's `verify` page (re-check it before writing; if the text does not support the item, write
-nothing and report it). Instagram and Facebook captions as for every Short (Facebook: no asks; its 3 hashtags from
+one of them the item's `verify` page (re-check it before writing with `node scripts/ramayan-series.mjs verse <verify
+url>`: the page is built with JavaScript, so WebFetch shows only its title; if the text does not support the item,
+write nothing and report it). Instagram and Facebook captions as for every Short (Facebook: no asks; its 3 hashtags from
 `node scripts/fb.mjs tags <spec>`).
 
 **Hard rules (`scripts/ramayan-rules.mjs`, run by `node scripts/validate.mjs`):** the hook, fact and source must match

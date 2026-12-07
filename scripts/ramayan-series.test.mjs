@@ -5,7 +5,8 @@
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { loadSeries, nextItem, parseSeries, sourceParts } from './ramayan-series.mjs';
+import { loadSeries, nextItem, parseSeries, sourceParts, VERSE_HOST, verseText } from './ramayan-series.mjs';
+import { ramayanBrief } from './facts.mjs';
 import { checkRamayanSpec, checkSeries, visualProblems } from './ramayan-rules.mjs';
 import { PRIORITY, RAMAYAN_DAYS, RAMAYAN_FROM, RAMAYAN_RANK, planDay } from './day-plan.mjs';
 import { placements } from './status-engine.mjs';
@@ -126,5 +127,34 @@ describe('plan', () => {
     assert.deepEqual(p.dropped, []);
     // the ranking that decides a full day: after the festival status Shorts, the day status and both darshans, before Kailash / POV
     assert.ok(RAMAYAN_RANK > PRIORITY.evening && RAMAYAN_RANK < PRIORITY.kailash && RAMAYAN_RANK < PRIORITY.facts);
+  });
+});
+
+// 7 Dec 2026 (run 47754642272): heritage.iitk.ac.in builds its pages with JavaScript, WebFetch showed the Ramayan 10
+// writer only the title, and it wrote nothing. `verse <url>` prints the page's own JSON-LD text instead.
+describe('the citation text (ramayan-series.mjs verse)', () => {
+  const ld = (o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`;
+  const page = '<html><head><title>VRAM 1.48.30</title><meta name="description" content="desc &#x27;x&#x27;">'
+    + ld({ '@type': 'Organization', name: 'Heritage IITKanpur', description: 'site' })
+    + ld({ '@type': 'Quotation', name: 'VRAM 1.48.30', text: 'इह वर्षसहस्राणि बहूनि त्वं निवत्स्यसि। वायुभक्षा निराहारा' })
+    + ld({ '@type': 'CreativeWork', additionalType: ['https://schema.org/Translation'], name: 'English', text: 'without being seen by any living beings in this ashrama' })
+    + ld({ '@type': 'ScholarlyArticle', name: 'Commentary', text: 'क'.repeat(900) })
+    + '</head><body><div id="root"></div></body></html>';
+  test('prints the verse, the translations and the commentary (cut short), not the site blurb', () => {
+    const t = verseText(page);
+    assert.match(t, /^VERSE VRAM 1\.48\.30: इह वर्षसहस्राणि/m);
+    assert.match(t, /^TRANSLATION \(English\): without being seen by any living beings/m);
+    assert.match(t, /^COMMENTARY \(Commentary\): क{700}$/m);
+    assert.doesNotMatch(t, /Heritage IITKanpur|site/);
+  });
+  test('falls back to the page description; nothing at all = empty', () => {
+    assert.equal(verseText('<meta name="description" content="desc &#x27;x&#x27;">'), "DESCRIPTION: desc 'x'");
+    assert.equal(verseText('<html></html>'), '');
+  });
+  test('every item cites a heritage.iitk.ac.in page, and the brief tells the writer to read it with the command', () => {
+    for (const it of items) assert.ok(it.verify.startsWith(VERSE_HOST), it.id);
+    const b = ramayanBrief(items[9], items.length);
+    assert.match(b, /node scripts\/ramayan-series\.mjs verse https:\/\/heritage\.iitk\.ac\.in\/VRAM\/1\.48\.30/);
+    assert.match(b, /write nothing and say so/); // the check itself stays
   });
 });

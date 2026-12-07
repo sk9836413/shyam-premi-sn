@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
-import { parseExecution, toolCounts } from './writer-tools.mjs';
+import { parseExecution, toolCounts, whyLines } from './writer-tools.mjs';
 
 const msg = (...names) => ({ type: 'assistant', message: { content: names.map((name) => ({ type: 'tool_use', id: name, name, input: {} })) } });
 
@@ -33,4 +33,17 @@ test('writer-tools --need-web: fails only when there are calls and none is a web
   const missing = run(undefined, '--need-web');
   assert.equal(missing.status, 0);
   assert.match(missing.stdout, /no execution file/);
+});
+
+test('--why lists the denied calls and the writer\'s own words, never tool output (7 Dec 2026)', () => {
+  const data = [
+    { type: 'assistant', message: { content: [{ type: 'text', text: 'Checking the citation.' }, { type: 'tool_use', name: 'Bash', input: { command: 'node scripts/ramayan-series.mjs next' } }] } },
+    { type: 'user', message: { content: [{ type: 'tool_result', content: 'SECRET TOOL OUTPUT' }] } },
+    { type: 'result', permission_denials: [{ tool_name: 'Bash', tool_input: { command: 'node scripts/ramayan-series.mjs next' } }] },
+  ];
+  const out = whyLines(data).join('\n');
+  assert.match(out, /^SAID: Checking the citation\.$/m);
+  assert.match(out, /^TOOL: Bash node scripts\/ramayan-series\.mjs next$/m);
+  assert.match(out, /^DENIED: \[\{"tool":"Bash","input":".*ramayan-series\.mjs next/m);
+  assert.doesNotMatch(out, /SECRET TOOL OUTPUT/);
 });

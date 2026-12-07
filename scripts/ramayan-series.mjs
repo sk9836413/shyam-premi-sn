@@ -77,8 +77,49 @@ export function seriesState(root = '.', env = process.env) {
   return { on: env.RAMAYAN !== 'off' && items.length > 0, total: items.length, done: done.size, left: next ? items.filter((x) => x.n >= next.n).length : 0, next };
 }
 
+// ---- The citation's own text (7 Dec 2026) ---------------------------------------------------------------------------
+// heritage.iitk.ac.in builds its verse pages with JavaScript: WebFetch (no JavaScript, scripts stripped) shows only the
+// title, e.g. the first half of VRAM 1.48.30, so on 7 Dec 2026 the writer could not see that the verse supports
+// Ramayan 10 ("invisible to all beings, living on air") and, as told, wrote nothing (run 47754642272). The same page
+// carries the verse, its translations and the commentaries as schema.org JSON-LD; `verse <url>` prints them.
+export const VERSE_HOST = 'https://heritage.iitk.ac.in/';
+const typesOf = (o) => [].concat(o?.['@type'] || [], o?.additionalType || []).map(String);
+
+/** The verse, translations and commentaries of a heritage.iitk.ac.in page's JSON-LD, as plain lines ('' = none). */
+export function verseText(html = '', commentaryChars = 700) {
+  const out = [];
+  for (const m of String(html).matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
+    let o;
+    try { o = JSON.parse(m[1]); } catch { continue; }
+    for (const x of [].concat(o?.['@graph'] || o)) {
+      const t = typesOf(x);
+      if (typeof x?.text !== 'string' || !x.text.trim()) continue;
+      if (t.includes('Quotation')) out.push(`VERSE ${x.name || x.identifier || ''}: ${x.text.trim()}`);
+      else if (t.some((y) => /Translation/.test(y))) out.push(`TRANSLATION (${x.name || 'translation'}): ${x.text.trim()}`);
+      else if (t.includes('ScholarlyArticle')) out.push(`COMMENTARY (${x.name || 'commentary'}): ${x.text.trim().slice(0, commentaryChars)}`);
+    }
+  }
+  if (!out.length) {
+    const d = String(html).match(/<meta name="description" content="([^"]*)"/)?.[1];
+    if (d) out.push(`DESCRIPTION: ${d.replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&')}`);
+  }
+  return out.join('\n');
+}
+
+async function verse(url) {
+  if (!String(url || '').startsWith(VERSE_HOST)) {
+    console.log(`usage: node scripts/ramayan-series.mjs verse ${VERSE_HOST}VRAM/<kand>.<sarga>.<verse> (or RCM/...)`);
+    process.exit(2);
+  }
+  const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (shyam-premi-sn verse check)' } }).catch((e) => ({ ok: false, status: e.message }));
+  const t = r.ok ? verseText(await r.text()) : '';
+  if (!t) { console.log(`No verse text on ${url} (HTTP ${r.status}). Check the source with WebSearch instead.`); process.exit(1); }
+  console.log(`${url}\n${t}`);
+}
+
 function main() {
   const [cmd, arg] = process.argv.slice(2);
+  if (cmd === 'verse') { verse(arg); return; }
   const items = loadSeries('.');
   if (cmd === 'check') {
     import('./ramayan-rules.mjs').then(({ checkSeries }) => {
@@ -90,7 +131,7 @@ function main() {
   }
   if (cmd === 'next') { console.log(JSON.stringify(seriesState('.'), null, 1)); return; }
   if (cmd === 'show') { console.log(JSON.stringify(items.find((x) => x.n === Number(arg)) || null, null, 1)); return; }
-  console.log('usage: node scripts/ramayan-series.mjs check | next | show <n>');
+  console.log('usage: node scripts/ramayan-series.mjs check | next | show <n> | verse <heritage.iitk.ac.in url>');
   process.exit(2);
 }
 

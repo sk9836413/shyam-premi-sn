@@ -370,7 +370,7 @@ export function withTask(d) {
       'make `node scripts/validate.mjs <that file>` pass, and change nothing else.'
     : `Write the next "pauranik facts / rahasya" Short of Shyam Premi SN. Its release day (IST) is ${d.release}, public at ${d.publish_at}. Topic: "${d.topic}" in automation/facts-topics.json ` +
       `(read its angle, citation, sources and notes), variant "${d.variant}", art "${d.art}". Follow automation/STORY.md section "Facts Shorts" exactly (and section 2 for accuracy, "Spoken style" ` +
-      `for every tts): verify every fact with WebSearch/WebFetch (2 URLs per fact, at least one not Wikipedia or a blog), label folk versions in the narration, never invent numbers or events. ` +
+      `for every tts): verify every fact with WebSearch/WebFetch (2 URLs per fact, at least one not Wikipedia or a blog; a heritage.iitk.ac.in verse page shows WebFetch only its title, so read it with \`node scripts/ramayan-series.mjs verse <url>\`), label folk versions in the narration, never invent numbers or events. ` +
       `Write ${file} with slug ${slug}, make \`node scripts/validate.mjs <that file>\` pass, and change nothing else.`;
   return { ...d, file, slug, task };
 }
@@ -381,7 +381,9 @@ export function ramayanBrief(it, total) {
     `automation/facts-topics.json. Follow automation/STORY.md section 11 "Ramayan Ke Rochak Tathya" instead of the facts variants: the hook and fact ` +
     `beats speak the item's hook_hi / fact_hi word for word (their sub lines are hook / fact word for word), the source scene shows "${it.source}" ` +
     `(source_line), then the one-line lesson and the end card; "series": "ramayan", "variant": "ramayan", playlist "Ramayan Ke Rochak Tathya". ` +
-    `Re-check the citation at ${it.verify} before writing; if the text there does not support the item, write nothing and say so.`;
+    `Re-check the citation before writing: run \`node scripts/ramayan-series.mjs verse ${it.verify}\` (the page is built with JavaScript, so ` +
+    `WebFetch shows only its title; the command prints the page's own verse, translation and commentary). If that text does not ` +
+    `support the item, write nothing and say so.`;
 }
 
 // ---------------------------------------------------------------- spec rules (scripts/validate.mjs calls these)

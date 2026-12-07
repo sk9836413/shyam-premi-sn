@@ -2531,7 +2531,9 @@ jobs:
           allowed_bots: "*"
           claude_args: |
             --max-turns 100
-            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(node scripts/validate.mjs:*),Bash(node scripts/facts.mjs:*),Bash(node scripts/kahani-series.mjs:*),Bash(node scripts/jab-series.mjs:*),Bash(ls:*)"
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(node scripts/validate.mjs:*),Bash(node scripts/facts.mjs:*),Bash(node scripts/kahani-series.mjs:*),Bash(node scripts/jab-series.mjs:*),Bash(node scripts/ramayan-series.mjs:*),Bash(node scripts/fb.mjs tags:*),Bash(ls:*)"
+          # every command STORY.md tells the writer to run is allowed (7 Dec 2026: ramayan-series.mjs next / verse and
+          # fb.mjs tags were not, and the Ramayan 10 writer stopped without a file)
           # the task line (facts.mjs withTask): the pauranik facts / Ramayan Short (story/facts/<release>-<topic>.json, slug
           # <release>-facts-<topic>), the kahani or the jab Short (story/facts/<release>-<item id>.json, slug <release>-<item id>)
           prompt: |
@@ -2544,7 +2546,12 @@ jobs:
         run: |
           f="${{ steps.d.outputs.file }}"
           [ -n "$f" ] || f=$(ls story/facts/${{ steps.d.outputs.release }}-*.json 2>/dev/null | head -1)
-          [ -n "$f" ] && [ -f "$f" ] || { echo "::error::No facts Short file for ${{ steps.d.outputs.release }}"; exit 1; }
+          if ! { [ -n "$f" ] && [ -f "$f" ]; }; then
+            # why (7 Dec 2026): the denied tool calls and the writer's own words, never tool output (scripts/writer-tools.mjs --why)
+            ef="${{ steps.write.outputs.execution_file }}"; [ -n "$ef" ] || ef="$RUNNER_TEMP/claude-execution-output.json"
+            [ "${{ steps.d.outputs.mode }}" = write ] && node scripts/writer-tools.mjs "$ef" --why
+            echo "::error::No facts Short file for ${{ steps.d.outputs.release }}"; exit 1
+          fi
           node scripts/validate.mjs --soft-topics "$f"
           # the writer's tool calls (scripts/writer-tools.mjs, counts only, 4 Dec 2026): a kahani or jab Short needs at least
           # one WebSearch / WebFetch (STORY.md sections 13 and 14: re-check the story and source), else no Short from this
