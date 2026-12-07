@@ -496,3 +496,4 @@
 - 2026-12-07-evening-karni-mata-deshnoke-emotional | claim: 2026-12-07 evening by run 47754642272.1 at 2026-12-07T06:03:32.003Z
 - 2026-12-07-evening-karni-mata-deshnoke-emotional | youtube: https://youtube.com/shorts/q3ZxTRbrjaI (public at 2026-12-07T13:30:00.000Z) | social: fb: https://www.facebook.com/reel/1171604508731844 (scheduled 2026-12-07T15:00:00.000Z) | ig: pending 2026-12-07T13:30:00.000Z
 - 2026-12-08-status-margashirsha-amavasya | claim: 2026-12-08 status by run 47754642272.1 at 2026-12-07T07:07:21.097Z
+- 2026-12-08-status-margashirsha-amavasya | youtube: https://youtube.com/shorts/sXJISFnSjXs (public at 2026-12-07T19:00:00.000Z) | status variant, made 07 Dec 12:37 IST | social: fb: https://www.facebook.com/reel/1156568813748725 (scheduled 2026-12-07T19:00:00.000Z) | ig: pending 2026-12-07T19:00:00.000Z
