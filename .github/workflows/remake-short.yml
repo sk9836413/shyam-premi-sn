@@ -1,0 +1,99 @@
+# Withhold + remake (owner, 8 Dec 2026: "mujhe manual kuch na karna pare sab automatic ho", nothing on the PC): takes back
+# scheduled facts / kahani / jab / Ramayan Shorts before they go public (scripts/withhold.mjs: YouTube private, publishAt
+# removed, title [withheld]; the Facebook Reel moved 27 days on and marked [WITHHELD]; Instagram not posted; NOTHING is
+# deleted) and has each made again by the normal facts job (daily.yml slot=facts facts_spec=<spec>: Workers AI klein
+# pictures, the deity look check, the picture gate, the Whisper pronunciation gate, the same publish time; a time already
+# past = public at once). Every hour from 05:50 to 18:50 IST it retries any withheld Short of today or later whose remake
+# is not on YouTube yet (max 4 tries each). First use: the two 9 Dec 2026 Shorts with wrong deity pictures.
+name: Withhold and remake a Short
+
+on:
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: 'Slugs to withhold first, comma-separated (empty = only remake what is already withheld)'
+        required: false
+        default: ''
+      reason:
+        description: 'Why (goes into automation/published.md)'
+        required: false
+        default: ''
+  schedule:
+    - cron: '20 0-13 * * *'  # 05:50-18:50 IST, hourly: remake retries
+
+permissions:
+  contents: write
+  actions: write # dispatches daily.yml slot=facts
+
+concurrency:
+  group: remake-short
+  cancel-in-progress: false
+
+jobs:
+  remake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Git identity
+        run: git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Withhold
+        if: github.event_name == 'workflow_dispatch' && inputs.slugs != ''
+        env:
+          SLUGS: ${{ inputs.slugs }}
+          REASON: ${{ inputs.reason }}
+        run: |
+          [ -n "$REASON" ] || { echo "::error::reason is required"; exit 1; }
+          bad=0
+          for s in $(echo "$SLUGS" | tr ',' ' '); do
+            r=$(node scripts/withhold.mjs run --slug "$s" --reason "$REASON") || bad=1
+            echo "$r"
+            echo "- Withhold $s: $(echo "$r" | node -pe 'const r=JSON.parse(require("fs").readFileSync(0,"utf8")); r.status + (r.why ? " (" + r.why + ")" : "") + (r.facebook ? "; facebook " + (r.facebook.moved ? "moved to " + r.facebook.until : "NOT withheld: " + (r.facebook.errors||[]).join("; ")) : "")')" >> "$GITHUB_STEP_SUMMARY"
+          done
+          git add automation/published.md
+          git diff --cached --quiet || git commit -qm "Withheld before going public: $SLUGS"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i * 5)); done
+          [ "$bad" = 0 ] || echo "::warning::not every Short was withheld (see the summary)"
+
+      - name: Remake
+        run: |
+          push() { git add automation/published.md; git diff --cached --quiet || git commit -qm "$1"; for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && return 0; sleep $((i * 5)); done; return 1; }
+          git pull -q --rebase origin main
+          todo=$(node scripts/withhold.mjs pending | node -pe 'JSON.parse(require("fs").readFileSync(0,"utf8")).pending.map((p) => p.slug + "=" + p.spec).join(" ")')
+          [ -n "$todo" ] || { echo "Nothing to remake."; exit 0; }
+          for x in $todo; do
+            slug="${x%%=*}"; spec="${x#*=}"
+            t0=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+            gh workflow run daily.yml --ref main -f slot=facts -f facts_spec="$spec"
+            run=""
+            for i in $(seq 1 30); do
+              sleep 10
+              run=$(gh run list --workflow daily.yml --event workflow_dispatch -L 10 --json databaseId,createdAt --jq "[.[] | select(.createdAt >= \"$t0\")] | sort_by(.createdAt) | .[0].databaseId // empty")
+              [ -n "$run" ] && break
+            done
+            [ -n "$run" ] || { echo "::warning::$slug: the remake run did not start"; continue; }
+            node scripts/withhold.mjs mark --slug "$slug" --text "remake: dispatched run $run at $(date -u +%Y-%m-%dT%H:%M:%S.000Z)"
+            push "Remake of $slug: run $run"
+            echo "- Remake $slug: https://github.com/$GITHUB_REPOSITORY/actions/runs/$run" >> "$GITHUB_STEP_SUMMARY"
+            gh run watch "$run" --interval 60 > /dev/null 2>&1 || true
+            facts=$(gh run view "$run" --json jobs --jq '[.jobs[] | select(.name == "facts")][0].conclusion // "none"')
+            git pull -q --rebase origin main
+            if grep -A1000 -- "- $slug | withheld:" automation/published.md | grep -q -- "^- $slug | youtube: https"; then out="uploaded"; else out="$facts (no upload)"; fi
+            node scripts/withhold.mjs mark --slug "$slug" --text "remake: run $run $out"
+            push "Remake of $slug: $out"
+            echo "  - result: $out" >> "$GITHUB_STEP_SUMMARY"
+          done

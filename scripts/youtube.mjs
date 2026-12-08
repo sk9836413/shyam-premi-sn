@@ -7,6 +7,8 @@
 //   node scripts/youtube.mjs upload --video <mp4> --scenes story/today/scenes.json [--publish-at 19:00 | 2026-11-06T06:00] [--dry-run] [--allow-duplicate]
 //   node scripts/youtube.mjs upload --long --video <mp4> --scenes story/long/scenes.json --meta <out/slug.json>
 //        [--thumbnail <jpg>] [--publish-at 15:00]   regular video, chapters from --meta, scheduled at that IST time
+//   node scripts/youtube.mjs withhold --id <videoId>   takes back a SCHEDULED upload before it goes public (a remake
+//        follows, scripts/withhold.mjs): private, publishAt removed, title prefixed [withheld]; nothing is deleted.
 //   node scripts/youtube.mjs playlist-ensure [--add <videoId,...>]   the public "Bhakti Geet | Shyam Bhajan | भक्ति गीत"
 //        playlist (created once, idempotent; scripts/bhakti-seo.mjs); --add puts already-uploaded BHAJAN videos in it
 //
@@ -219,6 +221,34 @@ async function findRecentUpload(env, title, hours = 36) {
   return { id, privacy: status.privacyStatus, ...(status.publishAt ? { publishAt: status.publishAt } : {}) };
 }
 
+// The status fields a videos.update may send (the read-only ones such as uploadStatus or madeForKids are left out).
+const WRITABLE_STATUS = ['license', 'embeddable', 'publicStatsViewable', 'selfDeclaredMadeForKids', 'containsSyntheticMedia'];
+
+/**
+ * Takes back a scheduled upload before it goes public (8 Dec 2026, scripts/withhold.mjs; done by hand on 15 Nov and 2 Dec):
+ * private with no publishAt (it never goes public by itself), title prefixed "[withheld] " (so the remake's duplicate check
+ * does not match it), description, tags, language and the AI / made-for-kids flags kept. Nothing is deleted. Refuses a
+ * video that is already public. Returns { id, privacy, publishAt, title, was: { privacy, publishAt } }.
+ */
+export async function withholdVideo(env, id, { fetchImpl = fetch, token } = {}) {
+  if (!/^[\w-]{6,20}$/.test(String(id || ''))) throw new Error(`not a YouTube video id: ${id}`);
+  const auth = { Authorization: `Bearer ${token || await accessToken(env)}` };
+  const api = 'https://www.googleapis.com/youtube/v3/videos';
+  const v = (await json(await fetchImpl(`${api}?part=snippet,status&id=${id}`, { headers: auth }), 'Video lookup')).items?.[0];
+  if (!v) throw new Error(`video ${id} is not on the channel`);
+  if (v.status?.privacyStatus === 'public') throw new Error(`video ${id} is already public: not withheld`);
+  const sn = v.snippet || {};
+  const title = sn.title.startsWith('[withheld]') ? sn.title : `[withheld] ${sn.title}`.slice(0, 100);
+  const snippet = { title, categoryId: sn.categoryId, description: sn.description || '' };
+  for (const k of ['tags', 'defaultLanguage', 'defaultAudioLanguage']) if (sn[k]) snippet[k] = sn[k];
+  const status = { privacyStatus: 'private' };
+  for (const k of WRITABLE_STATUS) if (v.status?.[k] !== undefined) status[k] = v.status[k];
+  const r = await json(await fetchImpl(`${api}?part=snippet,status`, {
+    method: 'PUT', headers: { ...auth, 'Content-Type': 'application/json' }, body: JSON.stringify({ id, snippet, status }),
+  }), 'Video update');
+  return { id, privacy: r.status?.privacyStatus, publishAt: r.status?.publishAt || null, title: r.snippet?.title, was: { privacy: v.status?.privacyStatus, publishAt: v.status?.publishAt || null } };
+}
+
 // Custom thumbnails need a phone-verified channel; a failure is reported, never fatal.
 async function setThumbnail(env, videoId, file) {
   const token = await accessToken(env);
@@ -378,6 +408,7 @@ async function main() {
   if (command === 'check') return { status: 'ok', channel: await channel(await accessToken(env)) };
   if (command === 'playlist-ensure') return bhaktiPlaylist(env, String(option('--add') || '').split(',').map((x) => x.trim()));
   if (command === 'find') return { status: 'ok', match: await findRecentUpload(env, option('--title'), Number(option('--hours') || 36)) };
+  if (command === 'withhold') return { status: 'ok', youtube: await withholdVideo(env, option('--id')) };
   if (command === 'upload') {
     const video = option('--video');
     const scenes = option('--scenes');

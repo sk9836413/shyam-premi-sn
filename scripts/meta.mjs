@@ -7,6 +7,8 @@
 //                              [--fb-at now|HH:MM|YYYY-MM-DDTHH:MM | --no-fb] [--ig-at YYYY-MM-DDTHH:MM] [--dry-run]
 //   node scripts/meta.mjs long --video <mp4> --scenes <json> --meta <out/slug.json> [--thumbnail <jpg>] [--publish-at 12:30] [--no-fb] [--dry-run]
 //   node scripts/meta.mjs flush [--log automation/published.md] [--dry-run]
+//   node scripts/meta.mjs withhold --fb-id <videoId>      a SCHEDULED Reel taken back (scripts/withhold.mjs): moved 27 days on,
+//                              text prefixed [WITHHELD]; never deleted
 //
 // short  Facebook: a Reel when the video is vertical and 3-90 s (Meta's Reel limit), otherwise a normal Page video
 //        (the 90-120 s Dadi aur Chhotu Short). Instagram: a Reel (the API takes 3 s to 15 min). Captions:
@@ -424,6 +426,33 @@ export async function igExisting(caption) {
   const hit = data.find((m) => Date.parse(m.timestamp) >= Date.now() - RECENT_MS && sameText(m.caption, caption));
   return hit ? { id: hit.id, url: hit.permalink, type: 'reel', duplicate: true } : null;
 }
+/**
+ * Takes back a SCHEDULED Facebook Reel / video before it goes public (scripts/withhold.mjs, 8 Dec 2026; the 2 Dec 2026
+ * remake did it by hand): its description prefixed "[WITHHELD] " (the remake's duplicate check then does not match it)
+ * and its scheduled time moved `days` on, on the video and on the Page's scheduled post for it. NOTHING IS DELETED (the
+ * owner deletes it, or says so). Never throws: { id, moved, renamed, until, post?, errors[] }; moved false = it may still
+ * go public at its old time.
+ */
+export async function fbWithhold(id, { now = Date.now(), days = 27, call = graph, pageId = env.META_PAGE_ID } = {}) {
+  const out = { id: String(id), moved: false, renamed: false, errors: [] };
+  const err = (what, e) => out.errors.push(`${what}: ${redact(String(e?.message || e)).slice(0, 160)}`);
+  if (!/^\d{6,25}$/.test(out.id)) { out.errors.push(`not a Facebook video id: ${id}`); return out; }
+  let v = {};
+  try { v = await call('GET', out.id, { fields: 'id,description,published,scheduled_publish_time' }); } catch (e) { err('lookup', e); }
+  if (v.published === true && !v.scheduled_publish_time) { out.errors.push('already public: not withheld'); return out; }
+  const at = String(Math.floor(now / 1000) + days * 86400);
+  out.until = new Date(Number(at) * 1000).toISOString();
+  const mark = (t) => (String(t || '').startsWith('[WITHHELD]') ? String(t) : `[WITHHELD] ${t || ''}`.trim());
+  try { await call('POST', out.id, { description: mark(v.description) }); out.renamed = true; } catch (e) { err('rename', e); }
+  try { await call('POST', out.id, { scheduled_publish_time: at }); out.moved = true; } catch (e) { err('move video', e); }
+  try {
+    const { data = [] } = await call('GET', `${pageId}/scheduled_posts`, { fields: 'id,message,attachments{target{id}}', limit: '50' });
+    const p = data.find((x) => (x.attachments?.data || []).some((a) => String(a.target?.id) === out.id) || (v.description && sameText(x.message, v.description)));
+    if (p) { await call('POST', p.id, { scheduled_publish_time: at, message: mark(p.message) }); out.post = p.id; out.moved = true; }
+  } catch (e) { err('scheduled post', e); }
+  return out;
+}
+
 const orNull = (p) => p.catch((e) => { console.error(`::warning::Meta duplicate check failed (${redact(e.message)}); posting`); return null; });
 
 function probe(file) {
@@ -561,6 +590,11 @@ async function main() {
     return postLong({ video, spec, meta, thumbnail: opt('--thumbnail'), publishAt: opt('--publish-at'), noFb, dryRun });
   }
   if (cmd === 'flush') return flush({ log: opt('--log') || 'automation/published.md', dryRun });
+  if (cmd === 'withhold') {
+    if (!configured()) return { status: 'not-configured' };
+    const facebook = await fbWithhold(opt('--fb-id'));
+    return { status: facebook.moved ? 'ok' : 'partial-failure', facebook };
+  }
   throw new Error('Usage: meta.mjs check | short ... | long ... | flush (see the header)');
 }
 
