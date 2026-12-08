@@ -538,3 +538,4 @@
 - 2026-12-09-kahani-03-vidur-saag | claim: 2026-12-09 kahani by run 48068406870.1 at 2026-12-08T13:58:46.352Z
 - 2026-12-09-kahani-03-vidur-saag | youtube: https://youtube.com/shorts/MT_WfO6jHIA (public at 2026-12-09T07:30:00.000Z) | facts kahani/3d, 66 s, made 08 Dec 19:29 IST | social: fb: https://www.facebook.com/reel/1390033633067399 (scheduled 2026-12-09T07:30:00.000Z) | ig: pending 2026-12-09T07:30:00.000Z
 - 2026-12-09-facts-ramayan-11-hanuman-laghu-roop | claim: 2026-12-09 facts by run 48076131609.1 at 2026-12-08T14:19:41.468Z
+- 2026-12-09-facts-ramayan-11-hanuman-laghu-roop | youtube: https://youtube.com/shorts/HgrZXyU8nkc (public at 2026-12-09T11:30:00.000Z) | facts ramayan/cinematic, 24 s, made 08 Dec 19:50 IST | social: fb: https://www.facebook.com/reel/1208501618500826 (scheduled 2026-12-09T11:30:00.000Z) | ig: pending 2026-12-09T11:30:00.000Z

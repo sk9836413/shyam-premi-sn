@@ -1,0 +1,81 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "cinematic",
+  "release": "2026-12-09",
+  "publish_at": "17:00",
+  "topic": "ramayan-11-hanuman-laghu-roop",
+  "slug": "2026-12-09-facts-ramayan-11-hanuman-laghu-roop",
+  "title": "Billi jitna roop",
+  "kicker": "Ramayan Tathya 11/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Bajrangbali",
+  "style": "cinematic Indian devotional film still, dramatic moonlit lighting, rich colours, modest respectful framing, no text, no letters, no writing",
+  "hook": "Hanuman ji Lanka mein kitne chhote?",
+  "cover": "हनुमान जी कितने छोटे?",
+  "cover_lines": ["हनुमान जी", "बिल्ली जितने", "छोटे हुए!"],
+  "source": "Valmiki Ramayan, Sundar Kand, Sarga 2",
+  "deity": "Hanuman ji",
+  "summary": "Ramayan Tathya 11/60: Valmiki Ramayan ke anusaar Hanuman ji ne sooraj doobne ke baad billi jitna chhota roop liya (Sundar Kand, Sarga 2)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Hanuman ji in his traditional vanara form, orange-vermilion body, golden mukut, gada on shoulder, clean-shaven vanara face, no beard, determined eyes, moonlit night sky behind him, no text",
+      "tts": "क्या आप जानते हैं? हनुमान जी लंका में कितने छोटे रूप में गए?",
+      "sub": "Kya aap jaante hain? Hanuman ji Lanka mein kitne chhote roop mein gaye?",
+      "motion": "in",
+      "animate": "moonlight glows softly on Hanuman ji and his mukut shimmers"
+    },
+    {
+      "beat": "fact",
+      "prompt": "cinematic dusk over a mountain peak facing the golden city of Lanka, sun setting on the horizon, Hanuman ji in traditional vanara form (orange-vermilion, mukut, gada, clean-shaven vanara face, no beard) standing watchful, no text",
+      "tts": "वाल्मीकि रामायण के अनुसार, सूरज डूबने के बाद हनुमान जी ने अपना शरीर छोटा कर लिया।",
+      "sub": "Valmiki Ramayan ke anusaar, sooraj doobne ke baad Hanuman ji ne apna sharir chhota kar liya.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "cinematic night scene, a tiny Hanuman ji the size of a cat in traditional vanara form (orange-vermilion, small golden mukut, clean-shaven vanara face, no beard) quietly walking along a grand moonlit rampart of Lanka, wonderful and respectful mood, no text",
+      "tts": "वे एक बिल्ली जितने आकार के हो गए, और रात में लंका में प्रवेश किया।",
+      "sub": "Woh ek billi jitne aakaar ke ho gaye, aur raat mein Lanka mein pravesh kiya.",
+      "motion": "in",
+      "animate": "soft moonlit clouds drift past the towers of Lanka"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Sundar Kand, Sarga 2",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के सुंदरकांड में है।",
+      "sub": "Valmiki Ramayan, Sundar Kand, Sarga 2",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "Hanuman ji in traditional vanara form (orange-vermilion, gada, mukut, clean-shaven vanara face, no beard) with folded hands under a calm moonlit sky, humble devotional mood, soft divine light, no text",
+      "tts": "बड़ा काम करने के लिए कभी छोटा बनना पड़ता है।",
+      "sub": "Bada kaam karne ke liye kabhi chhota banna padta hai.",
+      "motion": "in",
+      "animate": "soft golden light drifts around Hanuman ji"
+    },
+    {
+      "endcard": true,
+      "tts": "जय बजरंगबली! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Bajrangbali! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Valmiki Ramayan, Sundara Kanda 5.2.49: after the sun had set, Maruti (Hanuman) contracted his body at night to the size of a cat (prishadamshaka), wonderful to behold, in order to enter Lanka. Verse text and translation (Rashtriya Sanskrita Vidyapeetham) read on heritage.iitk.ac.in; the commentary glosses prishadamshaka as a cat.",
+      "source": "Valmiki Ramayan, Sundar Kand, Sarga 2",
+      "sources": ["https://heritage.iitk.ac.in/VRAM/5.2.49", "https://www.valmikiramayan.net/utf8/sundara/sarga2/sundara_2_prose.htm"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 11/60: Billi jitna roop | रामायण तथ्य 11: हनुमान जी #Shorts",
+  "youtube_description": "Ramayan Tathya 11/60: Hanuman ji Lanka mein kitne chhote roop mein gaye?\nValmiki Ramayan ke anusaar, sooraj doobne ke baad Hanuman ji ne apna sharir chhota kar liya aur billi jitne aakaar ke hokar raat mein Lanka mein pravesh kiya.\nवाल्मीकि रामायण, सुंदरकांड: हनुमान जी का लघु रूप।\nSource: Valmiki Ramayan, Sundar Kand, Sarga 2\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Bajrangbali 🙏\n#ramayan #facts #hanuman #jaibajrangbali",
+  "youtube_tags": "Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, वाल्मीकि रामायण, Hanuman ji, हनुमान जी, Sundar Kand, सुंदरकांड, Ramayan Tathya",
+  "instagram_caption": "Hanuman ji Lanka mein kitne chhote roop mein gaye? Valmiki Ramayan ke anusaar sooraj doobne ke baad woh billi jitne aakaar ke ho gaye aur raat mein Lanka mein pravesh kiya (Valmiki Ramayan, Sundar Kand, Sarga 2). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiBajrangbali #Hanuman #RamayanFacts",
+  "facebook_caption": "जय बजरंगबली 🙏 क्या आप जानते थे कि वाल्मीकि रामायण के अनुसार हनुमान जी लंका में बिल्ली जितने आकार के होकर गए?\nवाल्मीकि रामायण, सुंदरकांड का प्रसंग।\nValmiki Ramayan, Sundar Kand, Sarga 2.\n#HanumanJi #JaiHanuman #Bhakti"
+}
