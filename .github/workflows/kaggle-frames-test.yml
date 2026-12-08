@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: kaggle-frames-test
@@ -25,7 +26,7 @@ concurrency:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 170
+    timeout-minutes: 330
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
@@ -41,6 +42,18 @@ jobs:
           node-version: 22
       - name: Kaggle CLI
         run: pip install -q 'kaggle>=2.2' six
+      - name: Production first (daily.yml and remake runs)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 150); do
+            n=0
+            for wf in daily.yml remake-short.yml; do
+              for st in in_progress queued; do n=$(( n + $(gh run list --workflow $wf --status $st -L 20 --json databaseId --jq length) )); done
+            done
+            [ "$n" = 0 ] && break
+            echo "waiting: $n production run(s) in progress or queued"; sleep 60
+          done
       - name: Pictures on Kaggle + deity look check
         run: |
           mkdir -p out/kt
