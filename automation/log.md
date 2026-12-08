@@ -205,3 +205,4 @@
 2026-12-09 | morning | 2026-12-09-morning-budhvar-ganesh | Budhvar Ganesh ji | Day status Short "Budhvar Ganesh ji Status" (12-20 s loop, download link), public 06:00 IST
 2026-12-08 | facts | 2026-12-08-facts-ramayan-10-ahalya-tapasya | Ahalya ji / Shri Ram | Ramayan Tathya 10/60: Valmiki Ramayan ke anusaar Ahalya ji shaap se adrishya rahin aur tapasya karti rahin (Bal Kand, Sarga 48-49) (variant ramayan, art illustrated, 32 s)
 2026-12-09 | jab | 2026-12-09-jab-03-arjun-dhanush-rakh-diya | Shri Krishna / Arjun | Pauranik Katha 3: Kurukshetra mein Arjun ne dhanush rakh diya, tab Shri Krishna ne Gita ka updesh diya (Shrimad Bhagavad Gita) (variant jab, art cinematic, 52 s)
+2026-12-09 | shyamdaily | 2026-12-09-shyamdaily-khatu-shyam-darshan | Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani) | Daily darshan status Short "Haare ka Sahara Shyam Baba Status" (12-20 s loop, real pandal stills, download link), public 06:30 IST2026-12-09T06:30
