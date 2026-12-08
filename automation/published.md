@@ -535,3 +535,4 @@
 - 2026-12-09-dhandhan-tida-gela-dadi-darshan | claim: 2026-12-09 dhandhan by run 48068406870.1 at 2026-12-08T13:21:21.681Z
 - 2026-12-09-dhandhan-tida-gela-dadi-darshan | youtube: https://youtube.com/shorts/ylA2uD6usIY (public at 2026-12-09T05:00:00.000Z) | daily darshan Short (dhandhan), made 08 Dec 18:51 IST | social: fb: https://www.facebook.com/reel/1551806843441227 (scheduled 2026-12-09T13:00:00.000Z) | ig: pending 2026-12-09T05:00:00.000Z
 - 2026-12-08-evening-dakshineswar-kali-mandir-darshan | instagram: https://www.instagram.com/reel/DgsHWIKzIXI/
+- 2026-12-09-kahani-03-vidur-saag | claim: 2026-12-09 kahani by run 48068406870.1 at 2026-12-08T13:58:46.352Z
