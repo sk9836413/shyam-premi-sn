@@ -2540,6 +2540,26 @@ jobs:
             ${{ steps.d.outputs.task }}
             ${{ steps.d.outputs.brief }}
 
+      # allowed_bots (above) puts the action in its "credential helper" mode: it removes the credential actions/checkout
+      # saved, sets origin to https://x-access-token@github.com/... and leaves a helper that answers only when GH_TOKEN is
+      # set. Every later git pull / push of this job then failed with "could not read Password" (run 47828815356, 7 Dec
+      # 2026: the jab-02 Short went out, but its upload claim and Record were never pushed, so no chained run). Put the
+      # checkout credential back as actions/checkout had it. Never stops the Short (the upload guard falls back to the
+      # YouTube/Meta duplicate check); the Record step fails the run if its push still fails.
+      - name: Git credentials back (after the writer)
+        if: always() && steps.d.outputs.mode == 'write'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          b64=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0); echo "::add-mask::$b64"
+          git remote set-url origin "https://github.com/$GITHUB_REPOSITORY"
+          git config --local --unset-all 'credential.https://github.com.helper' || true
+          git config --local --replace-all 'http.https://github.com/.extraheader' "AUTHORIZATION: basic $b64"
+          # a dry-run push needs the credential (the repo is public: a fetch would pass without one) and creates nothing
+          GH_TOKEN= GIT_TERMINAL_PROMPT=0 git push -q --dry-run origin HEAD:refs/heads/credential-check && echo "git credentials OK" \
+            || { echo "::warning::git credentials still not working after the writer"; exit 1; }
+
       - name: Spec
         id: spec
         if: steps.d.outputs.mode == 'produce' || steps.write.outcome == 'success'
@@ -2791,7 +2811,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add automation/log.md automation/published.md "story/published/$SLUG.json" "$F"
           git commit -qm "Facts Short $SLUG scheduled for $rel ${{ steps.spec.outputs.publish_at }}"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 10; done
+          ok=; for i in 1 2 3; do git pull -q --rebase && git push -q && { ok=1; break; }; sleep 10; done
+          # a Short that is out but not recorded would be made again by the next run (7 Dec 2026): fail loudly
+          [ -n "$ok" ] || { echo "::error::$SLUG is uploaded but its Record was not pushed: add its log.md / published.md lines by hand"; exit 1; }
 
       # The facts job makes ONE Short per run, but only ~2 runs a day reach it (the GitHub schedule rarely fires; the
       # 10:43 and 18:46 IST dispatches do) for 3 slots (jab 08:00, kahani 13:00, facts 17:00): on 6 Dec 2026 no kahani
