@@ -153,6 +153,13 @@
    "reply": "Haare ka sahara, Baba Shyam hamara 🙏 Baba Shyam aapke ghar mein sukh-shanti banaye rakhein.",
    "source": "template",
    "replyId": "UgxxVtMOQtmDlihtix14AaABAg.Ae8cZaiek-2Ae8g0fWdzHC"
+  },
+  "ig:18103925288440975": {
+   "at": "2026-12-08T13:17:16.717Z",
+   "action": "replied",
+   "reply": "धन्यवाद, आपका दिन शुभ हो 🙏",
+   "source": "template",
+   "replyId": "18429839881158241"
   }
  },
  "recent": [
@@ -227,6 +234,10 @@
   {
    "text": "Haare ka sahara, Baba Shyam hamara 🙏 Baba Shyam aapke ghar mein sukh-shanti banaye rakhein.",
    "at": "2026-12-08T04:44:06.231Z"
+  },
+  {
+   "text": "धन्यवाद, आपका दिन शुभ हो 🙏",
+   "at": "2026-12-08T13:17:16.717Z"
   }
  ],
  "flags": [],
@@ -269,8 +280,8 @@
   "2026-12-08": {
    "yt": 1,
    "fb": 0,
-   "ig": 1
+   "ig": 2
   }
  },
- "lastRun": "2026-12-08T04:44:06.232Z"
+ "lastRun": "2026-12-08T13:17:16.717Z"
 }
