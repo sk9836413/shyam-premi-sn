@@ -510,3 +510,4 @@
 - 2026-12-07-evening-karni-mata-deshnoke-emotional | instagram: https://www.instagram.com/reel/DgpijTrMNlg/
 - 2026-12-08-status-margashirsha-amavasya | instagram: https://www.instagram.com/reel/DgqIUcexP_X/
 - 2026-12-08-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgqxhB8BtuC/
+- 2026-12-08-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/Dgq_QERtEfR/
