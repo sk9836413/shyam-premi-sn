@@ -302,6 +302,18 @@ export function factsDue({ root = '.', today = istToday(), now = Date.now(), inp
   const files = (fs.existsSync(dir) ? fs.readdirSync(dir) : []).filter((x) => x.endsWith('.json')).sort();
   const hm = istHM(now);
   const why = [];
+  // Specs kept after the picture gate (daily.yml "Keep the spec and pictures for the next try", 8 Dec 2026): their
+  // pictures (story/facts/images/<slug>-<i>.jpg) are the scarce part, so such a slot goes first after the gate-skip
+  // order, and a kept series spec whose day passed unmade moves to this day with them (redate_from; facts.mjs redate).
+  const picsDir = path.join(root, SPEC_DIR, 'images');
+  const pics = fs.existsSync(picsDir) ? fs.readdirSync(picsDir) : [];
+  const slugOf = (f) => { try { return JSON.parse(read(path.join(root, SPEC_DIR, f))).slug || ''; } catch { return ''; } };
+  const hasPics = (f) => { const s = f && slugOf(f); return !!s && pics.some((x) => x.startsWith(`${s}-`) && /-\d+\.jpg$/.test(x)); };
+  const keptFor = (id, day) => files.filter((x) => x === `${x.slice(0, 10)}-${id}.json` && /^\d{4}-\d{2}-\d{2}$/.test(x.slice(0, 10)) && x.slice(0, 10) < day).sort().pop();
+  const redated = (kept, day, skips) => {
+    const s = info(path.posix.join(SPEC_DIR, kept));
+    return { ...s, release: day, file: path.posix.join(SPEC_DIR, `${day}${kept.slice(10)}`), slug: String(s.slug).replace(kept.slice(0, 10), day), redate_from: s.file, skips, gpu };
+  };
   for (const day of [today, addDays(today, 1)]) {
     const plan = planDay(day, inputs).uploads;
     const cands = [];
@@ -310,20 +322,25 @@ export function factsDue({ root = '.', today = istToday(), now = Date.now(), inp
       const up = plan.find((u) => u.slot === slot);
       if (!up) { why.push(`${day}: no ${slot} slot`); continue; }
       if (new RegExp(`^${day} \\| ${slot} \\|`, 'm').test(log)) { why.push(`${day}: ${slot} already scheduled`); continue; }
-      cands.push({ slot, js, up, skips: slotSkips(pub, day, slot) });
-    }
-    // a slot that failed the gate never blocks the others; then the earliest public time (the tightest cutoff) first
-    cands.sort((a, b) => a.skips - b.skips || a.js.at.localeCompare(b.js.at));
-    for (const { slot, up, skips } of cands) {
-      const kah = slot === KAHANI_SLOT;
       const f = files.find((x) => x.startsWith(`${day}-`) && fileSlot(x, day) === slot);
+      // the series state counts spec files from the planned day on: a kept spec of an earlier day is not "made"
+      const st = slot === JAB_SLOT ? jabState(root, undefined, day) : slot === KAHANI_SLOT ? kahaniState(root, undefined, day)
+        : up.kind === 'ramayan' ? seriesState(root, undefined, day) : null;
+      const kept = !f && st?.next ? keptFor(st.next.id, day) : undefined;
+      cands.push({ slot, js, up, skips: slotSkips(pub, day, slot), f, st, kept, ahead: hasPics(f || kept) });
+    }
+    // a slot that failed the gate never blocks the others; then a Short with pictures already made (kept after the
+    // picture gate); then the earliest public time (the tightest cutoff) first
+    cands.sort((a, b) => a.skips - b.skips || Number(b.ahead) - Number(a.ahead) || a.js.at.localeCompare(b.js.at));
+    for (const { slot, up, skips, f, st, kept } of cands) {
+      const kah = slot === KAHANI_SLOT;
       if (f) return { ...info(path.posix.join(SPEC_DIR, f)), skips, gpu };
       if (slot === JAB_SLOT) {
         // Jab... Pauranik Katha: the next item of automation/jab-series.json, in order. A day whose Short failed the
         // pronunciation gate JAB_SKIPS times is left alone (the item goes out the next day; the gate never loosens).
         if (skips >= JAB_SKIPS) { why.push(`${day}: the jab Short failed the pronunciation gate ${skips} times`); continue; }
-        const st = jabState(root);
         if (!st.next) { why.push(`${day}: the jab series is complete`); continue; }
+        if (kept) return redated(kept, day, skips);
         return withTask({ mode: 'write', slot, release: day, publish_at: JAB_AT, topic: st.next.id, variant: 'jab', art: 'cinematic', series: 'jab',
           item: st.next.n, total: st.total, file: jabFile(day, st.next), slug: jabSlug(day, st.next), brief: jabBrief(st.next, st.total, day), skips, gpu });
       }
@@ -331,15 +348,15 @@ export function factsDue({ root = '.', today = istToday(), now = Date.now(), inp
         // Bhakt aur Bhagwan Ki Kahani: the next item of automation/kahani-series.json, in order. A day whose Short failed
         // the pronunciation gate KAHANI_SKIPS times is left alone (the item goes out the next day; the gate never loosens).
         if (skips >= KAHANI_SKIPS) { why.push(`${day}: the kahani Short failed the pronunciation gate ${skips} times`); continue; }
-        const st = kahaniState(root);
         if (!st.next) { why.push(`${day}: the kahani series is complete`); continue; }
+        if (kept) return redated(kept, day, skips);
         return withTask({ mode: 'write', slot, release: day, publish_at: KAHANI_AT, topic: st.next.id, variant: 'kahani', art: day < KAHANI_3D_FROM ? 'illustrated' : '3d', series: 'kahani',
           item: st.next.n, total: st.total, file: kahaniFile(day, st.next), slug: kahaniSlug(day, st.next), brief: kahaniBrief(st.next, st.total, day), skips, gpu });
       }
       if (up.kind === 'ramayan') {
         // Ramayan Ke Rochak Tathya (STORY.md section 11): the next item of automation/ramayan-series.md, in order
-        const st = seriesState(root);
         if (!st.next) { why.push(`${day}: the Ramayan series is complete`); continue; }
+        if (kept) return redated(kept, day, skips);
         return withTask({ mode: 'write', slot, release: day, publish_at: PUBLISH_AT, topic: st.next.id, variant: 'ramayan', art: artFor(day, factsHistory(root)), series: 'ramayan',
           item: st.next.n, total: st.total, brief: ramayanBrief(st.next, st.total), skips, gpu });
       }
@@ -350,6 +367,29 @@ export function factsDue({ root = '.', today = istToday(), now = Date.now(), inp
     }
   }
   return { mode: 'none', why: why.join('; ') || 'nothing due', gpu };
+}
+
+/**
+ * Moves a spec kept after the picture gate to another day (factsDue `redate_from`, daily.yml Spec step): the release,
+ * the slug (every mention of it) and its pictures story/facts/images/<old slug>-<i>.jpg (copied to the new slug). The
+ * old files stay. -> { file, slug, release, pictures }
+ */
+export function redateSpec(from, to, root = '.') {
+  const day = path.basename(to).slice(0, 10);
+  const s = JSON.parse(read(path.join(root, from)));
+  const old = String(s.slug || '');
+  const slug = old.replace(path.basename(from).slice(0, 10), day);
+  const t = old ? JSON.parse(JSON.stringify(s).split(old).join(slug)) : { ...s };
+  t.release = day;
+  fs.writeFileSync(path.join(root, to), `${JSON.stringify(t, null, 2)}\n`);
+  const dir = path.join(root, SPEC_DIR, 'images');
+  let pictures = 0;
+  for (const f of old && fs.existsSync(dir) ? fs.readdirSync(dir) : []) {
+    if (!f.startsWith(`${old}-`)) continue;
+    fs.copyFileSync(path.join(dir, f), path.join(dir, slug + f.slice(old.length)));
+    pictures++;
+  }
+  return { file: to, slug, release: day, pictures };
 }
 
 /** Adds the file, slug and the prompt's task line (daily.yml "Write the facts Short") to a write decision. */
@@ -726,6 +766,12 @@ function main() {
   if (cmd === 'due') {
     const now = opt('--now') ? Date.parse(opt('--now')) : Date.now();
     setOutput(factsDue({ today: opt('--today') || istToday(), now, spec: opt('--spec') || undefined }));
+    return;
+  }
+  if (cmd === 'redate') {
+    if (!opt('--from') || !opt('--to')) { console.log('usage: node scripts/facts.mjs redate --from <kept spec> --to <story/facts/<day>-<id>.json>'); process.exit(2); }
+    const r = redateSpec(opt('--from'), opt('--to'));
+    console.log(`- Kept spec moved: ${opt('--from')} -> ${r.file} (${r.pictures} picture(s) made ahead)`);
     return;
   }
   if (cmd === 'check') {

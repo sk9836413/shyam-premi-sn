@@ -60,7 +60,8 @@ describe('the series file', () => {
     const d = tmpRoot();
     fs.writeFileSync(path.join(d, 'automation/log.md'), '2026-12-07 | jab | 2026-12-07-jab-01-bhim-hanuman-poonch | Hanuman ji | x\n2026-12-07 | kahani | 2026-12-07-kahani-03-x | y | z\n');
     fs.writeFileSync(path.join(d, 'story/facts/2026-12-08-jab-02-barbarik-sheesh-daan.json'), '{}');
-    assert.deepEqual([...doneNumbers(d)].sort(), [1, 2]);
+    assert.deepEqual([...doneNumbers(d, '2026-12-08')].sort(), [1, 2]);
+    assert.deepEqual([...doneNumbers(d, '2026-12-09')].sort(), [1]);
     assert.deepEqual([...jabLogDates(fs.readFileSync(path.join(d, 'automation/log.md'), 'utf8'))], ['2026-12-07']);
   });
 });

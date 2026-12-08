@@ -44,14 +44,19 @@ export function loadSeries(root = '.') {
 export const slugFor = (release, it) => `${release}-${it.id}`;
 export const fileFor = (release, it) => `story/facts/${release}-${it.id}.json`;
 
+// A spec file counts as made ahead only while its day is still to come (a made Short counts through its log.md line):
+// a spec kept for a retry after the picture gate (daily.yml, 8 Dec 2026) whose day passed unmade must not skip its
+// item; scripts/facts.mjs factsDue moves it, with its pictures, to the next free day of its slot.
+const istDay = () => new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
+
 /** Series numbers already made: from the jab lines of log.md and the spec files in story/facts (written ahead). */
-export function doneNumbers(root = '.') {
+export function doneNumbers(root = '.', today = istDay()) {
   const nums = new Set();
   for (const m of read(path.join(root, 'automation/log.md')).matchAll(/^\d{4}-\d{2}-\d{2} \| jab \| \S*-jab-(\d{2,3})-/gm)) nums.add(Number(m[1]));
   const dir = path.join(root, 'story/facts');
   for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) {
-    const m = f.match(/^\d{4}-\d{2}-\d{2}-jab-(\d{2,3})-.+\.json$/);
-    if (m) nums.add(Number(m[1]));
+    const m = f.match(/^(\d{4}-\d{2}-\d{2})-jab-(\d{2,3})-.+\.json$/);
+    if (m && m[1] >= today) nums.add(Number(m[2]));
   }
   return nums;
 }
@@ -66,9 +71,9 @@ export function nextItem(items, done = new Set()) {
 }
 
 /** The series state for the planner: { on, total, done, left, next } (repo variable JAB=off pauses it). */
-export function seriesState(root = '.', env = process.env) {
+export function seriesState(root = '.', env = process.env, today = undefined) {
   const items = loadSeries(root);
-  const done = doneNumbers(root);
+  const done = doneNumbers(root, today);
   const next = nextItem(items, done);
   return { on: env.JAB !== 'off' && items.length > 0, total: items.length, done: done.size, left: next ? items.filter((x) => x.n >= next.n).length : 0, next };
 }

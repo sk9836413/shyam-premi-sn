@@ -53,7 +53,9 @@ describe('the series file', () => {
     const d = tmpRoot();
     fs.writeFileSync(path.join(d, 'automation/log.md'), '2026-12-05 | kahani | 2026-12-05-kahani-01-karmabai-khichdi | Jagannath ji | x\n2026-12-05 | facts | 2026-12-05-facts-ramayan-08-x | y | z\n');
     fs.writeFileSync(path.join(d, 'story/facts/2026-12-06-kahani-02-shabari-ber.json'), '{}');
-    assert.deepEqual([...doneNumbers(d)].sort(), [1, 2]);
+    assert.deepEqual([...doneNumbers(d, '2026-12-06')].sort(), [1, 2]);
+    // a spec whose day passed without a log line (kept after the picture gate, 8 Dec 2026) does not skip its item
+    assert.deepEqual([...doneNumbers(d, '2026-12-07')].sort(), [1]);
     assert.deepEqual([...kahaniLogDates(fs.readFileSync(path.join(d, 'automation/log.md'), 'utf8'))], ['2026-12-05']);
   });
 });

@@ -2564,6 +2564,10 @@ jobs:
         id: spec
         if: steps.d.outputs.mode == 'produce' || steps.write.outcome == 'success'
         run: |
+          # a spec kept after the picture gate whose day passed unmade: moved to this day with its pictures (8 Dec 2026)
+          if [ -n "${{ steps.d.outputs.redate_from }}" ]; then
+            node scripts/facts.mjs redate --from "${{ steps.d.outputs.redate_from }}" --to "${{ steps.d.outputs.file }}" | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
           f="${{ steps.d.outputs.file }}"
           [ -n "$f" ] || f=$(ls story/facts/${{ steps.d.outputs.release }}-*.json 2>/dev/null | head -1)
           if ! { [ -n "$f" ] && [ -f "$f" ]; }; then
@@ -2687,13 +2691,36 @@ jobs:
           SPS_GEMINI_TTS: ${{ vars.GEMINI_TTS || 'on' }}
           GEMINI_NAME_MODEL: large-v3  # the facts gate's own Whisper model (cached above)
         run: |
-          node story/render-story.mjs "$W/scenes.json" > "$RUNNER_TEMP/render.log" || { tail -5 "$RUNNER_TEMP/render.log"; exit 1; }
+          node story/render-story.mjs "$W/scenes.json" > "$RUNNER_TEMP/render.log" 2> >(tee "$RUNNER_TEMP/render.err" >&2) || { tail -5 "$RUNNER_TEMP/render.log"; exit 1; }
           tail -3 "$RUNNER_TEMP/render.log"
           grep -E "^voice engine|^music:" "$RUNNER_TEMP/render.log" | cut -c1-500 | sed 's/^/- /' >> "$GITHUB_STEP_SUMMARY" || true
           s=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$W/out/$SLUG.mp4")
           echo "SECONDS_LONG=$s" >> "$GITHUB_ENV"
           echo "- Rendered $SLUG: ${s} s" >> "$GITHUB_STEP_SUMMARY"
           node -e "process.exit(Number('$s') <= 179 ? 0 : 1)" || { echo "::error::$s s is over a Short's 3 minutes"; exit 1; }
+
+      # Pictures are the scarce part of a facts Short: Workers AI's free 10,000 neurons a day (~30 pictures, shared with
+      # every Short) and Kaggle FLUX when its GPU queue moves. 8 Dec 2026: Kaggle sat queued all day, the first 3D kahani
+      # (11 pictures) got 6 from Workers AI, 5 scenes fell to the plain stand-in, the picture gate (max 3) stopped it (run
+      # 48015274061) and its 6 pictures were thrown away. Now a Short the picture gate stops keeps its spec and its real
+      # pictures on main (story/facts/<release>-<id>.json + story/facts/images/<slug>-<i>.jpg, the "made ahead" path of
+      # the Spec step; the plain stand-in is never in images/): the next run makes it without a new writer run, makes only
+      # the pictures still missing and takes it first (facts.mjs factsDue); a kept series spec whose day passed moves to
+      # the slot's next day with its pictures. The picture gate itself is unchanged.
+      - name: Keep the spec and pictures for the next try (picture gate)
+        if: failure() && steps.render.outcome == 'failure' && !inputs.dry_run
+        run: |
+          grep -q "picture gate:" "$RUNNER_TEMP/render.err" 2>/dev/null || { echo "not the picture gate: nothing kept"; exit 0; }
+          mkdir -p story/facts/images
+          n=0; for p in "$W/images/$SLUG"-*.jpg; do [ -f "$p" ] || continue; cp "$p" story/facts/images/; n=$((n + 1)); done
+          [ "$n" -gt 0 ] || { echo "no picture made: nothing kept"; exit 0; }
+          git config user.name "shyam-premi-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$F" story/facts/images/"$SLUG"-*.jpg
+          git commit -qm "Facts $SLUG: picture gate; spec and $n picture(s) kept for the next try"
+          ok=; for i in 1 2 3; do git pull -q --rebase && git push -q && { ok=1; break; }; sleep 10; done
+          [ -n "$ok" ] || { echo "::warning::could not push the kept spec and pictures of $SLUG"; exit 0; }
+          echo "- Picture gate: spec and $n picture(s) of $SLUG kept on main for the next try" >> "$GITHUB_STEP_SUMMARY"
 
       # Owner rule (14 Nov 2026, "Quality me no compromised"): deity names must be heard right, else no upload.
       - name: Pronunciation gate (Whisper, never loosened)

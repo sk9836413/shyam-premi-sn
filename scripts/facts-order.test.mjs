@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { loadInputs } from './day-plan.mjs';
-import { factsDue, slotSkips, TOPICS_FILE } from './facts.mjs';
+import { factsDue, redateSpec, slotSkips, TOPICS_FILE } from './facts.mjs';
 import { loadSeries as jabSeries, SERIES_FILE as JAB_FILE } from './jab-series.mjs';
 import { loadSeries as kahaniSeries, SERIES_FILE as KAHANI_FILE } from './kahani-series.mjs';
 
@@ -62,5 +62,57 @@ describe('facts job order', () => {
     assert.equal(slotSkips(pub, '2026-12-07', 'jab'), 1);
     assert.equal(slotSkips(pub, '2026-12-07', 'kahani'), 2);
     assert.equal(slotSkips(pub, '2026-12-07', 'facts'), 0);
+  });
+});
+
+// 8 Dec 2026 (run 48015274061): Kaggle sat queued all day, the first 3D kahani got 6 of its 11 pictures from Workers AI
+// and the picture gate stopped it; the 6 pictures were thrown away. daily.yml now keeps the spec and its real pictures
+// on main; the next run makes that Short first, without a writer, and a kept spec whose day passed moves to the next day.
+describe('specs kept after the picture gate', () => {
+  const keep = (d, day, id, n) => {
+    const slug = `${day}-${id}`;
+    fs.writeFileSync(path.join(d, `story/facts/${slug}.json`), JSON.stringify({ slug, release: day, slot: 'kahani', publish_at: '13:00', series: 'kahani', variant: 'kahani', art: '3d', topic: id,
+      scenes: [{ prompt: 'p', image_note: `see ${slug}` }] }));
+    fs.mkdirSync(path.join(d, 'story/facts/images'), { recursive: true });
+    for (let i = 0; i < n; i++) fs.writeFileSync(path.join(d, `story/facts/images/${slug}-${i}.jpg`), 'jpg');
+    return slug;
+  };
+  test('a kept spec of the planned day is produced as it is (no writer)', () => {
+    const d = tmpRoot();
+    const kid = kahaniSeries('.')[0].id;
+    keep(d, '2026-12-07', kid, 6);
+    const r = factsDue({ root: d, today: '2026-12-06', now: NOW, inputs: inputs() });
+    assert.equal(r.mode, 'produce');
+    assert.equal(r.slot, 'kahani');
+    assert.equal(r.file, `story/facts/2026-12-07-${kid}.json`);
+    assert.equal(r.redate_from, undefined);
+  });
+  test('a kept spec whose day passed unmade moves to the next day of its slot, ahead of the fresh 08:00 jab', () => {
+    const d = tmpRoot();
+    const kid = kahaniSeries('.')[0].id;
+    keep(d, '2026-12-06', kid, 6);
+    // 7 Dec 22:10 IST: the 7 Dec kahani slot is past its cutoff; jab/facts of 8 Dec are fresh, the kept kahani goes first
+    fs.appendFileSync(path.join(d, 'automation/log.md'), '2026-12-07 | facts | 2026-12-07-facts-x | x | x\n');
+    const r = factsDue({ root: d, today: '2026-12-07', now: Date.parse('2026-12-07T16:40:00Z'), inputs: inputs() });
+    assert.equal(r.mode, 'produce');
+    assert.equal(r.slot, 'kahani');
+    assert.equal(r.release, '2026-12-08');
+    assert.equal(r.file, `story/facts/2026-12-08-${kid}.json`);
+    assert.equal(r.slug, `2026-12-08-${kid}`);
+    assert.equal(r.redate_from, `story/facts/2026-12-06-${kid}.json`);
+    const m = redateSpec(r.redate_from, r.file, d);
+    assert.equal(m.pictures, 6);
+    const t = JSON.parse(fs.readFileSync(path.join(d, r.file), 'utf8'));
+    assert.equal(t.release, '2026-12-08');
+    assert.equal(t.slug, `2026-12-08-${kid}`);
+    assert.equal(t.scenes[0].image_note, `see 2026-12-08-${kid}`);
+    assert.ok(fs.existsSync(path.join(d, `story/facts/images/2026-12-08-${kid}-5.jpg`)));
+    // once made, the new spec is "made ahead" for its day: produced as it is
+    assert.equal(factsDue({ root: d, today: '2026-12-07', now: Date.parse('2026-12-07T16:40:00Z'), inputs: inputs() }).redate_from, undefined);
+  });
+  test('without kept pictures the order stays: the earliest public time first', () => {
+    const d = tmpRoot();
+    const r = factsDue({ root: d, today: '2026-12-06', now: NOW, inputs: inputs() });
+    assert.equal(r.mode, 'write');
   });
 });
