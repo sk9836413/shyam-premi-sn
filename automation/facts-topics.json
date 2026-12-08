@@ -6329,6 +6329,65 @@
     "added": "2026-12-07"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-gandhari-patti",
+   "p": 2,
+   "deity": "krishna",
+   "name": "Gandhari",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Gandhari ne aankh par patti kyun?",
+   "hook_hi": "गांधारी ने आँख पर पट्टी क्यों?",
+   "angle": "Gandhari ne pati Dhritarashtra ki andhta ka saath dene ke liye aankhon par patti bandhi; check the marriage episode in the Adi Parva and the vow's own words before telling it",
+   "cite": {
+    "work": "TODO: verify (likely Mahabharata, Adi Parva, Gandhari's marriage and vow)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "gandhari patti",
+    "dhritarashtra"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-08",
+    "refs": [
+     "https://www.youtube.com/watch?v=DLwjz8h4fU4"
+    ],
+    "added": "2026-12-08"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-agastya-divya-baan",
+   "p": 2,
+   "deity": "ram",
+   "name": "Agastya muni",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "kind": "astra",
+   "hook": "Agastya ne Ram ko divya baan diye!",
+   "hook_hi": "अगस्त्य ने राम को दिव्य बाण दिए!",
+   "angle": "Agastya muni ne vanvas mein Ram ko Vishnu ka dhanush aur akshay tarkash diye; Valmiki Aranya Kanda ka sarg dekh kar ye baat check karo, bina naye dialogue ke",
+   "cite": {
+    "work": "TODO: verify (likely Valmiki Ramayana, Aranya Kanda, Agastya ashram)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "agastya muni",
+    "divya baan"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-08",
+    "refs": [
+     "https://www.youtube.com/watch?v=3hp_Q_F1fyc"
+    ],
+    "added": "2026-12-08"
+   },
+   "status": "idea"
   }
  ]
 }

@@ -1,0 +1,1643 @@
+{
+ "date": "2026-12-08",
+ "mode": "daily",
+ "queries": [
+  "महाभारत",
+  "रामायण"
+ ],
+ "thresholds": {
+  "views": 100000,
+  "fastViews": 30000,
+  "fastDays": 3,
+  "multiple": 5,
+  "minShorts": 3,
+  "strongMedian": 40000,
+  "maxSeconds": 180
+ },
+ "quota": {
+  "searches": 2,
+  "list_calls": 54,
+  "units": 254,
+  "cap": 900
+ },
+ "counts": {
+  "found": 100,
+  "shorts": 97,
+  "over_threshold": 96,
+  "viral": 24,
+  "strong": 4,
+  "likely_reuploads": 13
+ },
+ "viral": [
+  {
+   "id": "Zrc1_OZyMhI",
+   "url": "https://youtube.com/shorts/Zrc1_OZyMhI",
+   "title": "Mahabharat ke in prernadayak dohon mein chhipa he Dharm karm Satya aur jivan ka gehra gyan🙏",
+   "channel": "Tasty Bites...😋",
+   "channelId": "UCEwtn1RIGvGIFnwUff6YHEw",
+   "published": "2026-12-01T12:55:40Z",
+   "ageDays": 6.6,
+   "seconds": 35,
+   "views": 1199809,
+   "likes": 28672,
+   "thumb": "https://i.ytimg.com/vi/Zrc1_OZyMhI/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 11800,
+   "median": 1671,
+   "n_shorts": 29,
+   "multiple": 718,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "mahabharat",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "emotional",
+    "hooks": [
+     "emotional"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "topic": "Mahabharat ke prernadayak dohe",
+    "cover_style": "Krishna Vishwaroop, many faces behind, no text",
+    "art_style": "illustrated",
+    "why": "Text-free glowing icon with a motivational title; 718x median",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "6zHmp_ZKrBA",
+   "url": "https://youtube.com/shorts/6zHmp_ZKrBA",
+   "title": "दुर्योधन की तरफ़ से लड़े ये राजा आज पाकिस्तान और असम में हैं | Mahabharata Map",
+   "channel": "Curio",
+   "channelId": "UCXxaw4i4_UG2C-kS_irzURg",
+   "published": "2026-12-03T02:00:24Z",
+   "ageDays": 5.1,
+   "seconds": 176,
+   "views": 524107,
+   "likes": 17999,
+   "thumb": "https://i.ytimg.com/vi/6zHmp_ZKrBA/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 10200,
+   "median": 2909,
+   "n_shorts": 29,
+   "multiple": 180.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "mahabharat",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question",
+     "modern-question"
+    ],
+    "format": "facts",
+    "deity": "mahabharat",
+    "topic": "Kaurav ke saathi, aaj kahan?",
+    "cover_style": "flat parchment map, red pins, big Hindi question band",
+    "art_style": "infographic-2d",
+    "why": "Map plus an aaj kahan? question is a clear curiosity hook; a flat infographic is quick to make",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "DLwjz8h4fU4",
+   "url": "https://youtube.com/shorts/DLwjz8h4fU4",
+   "title": "🚩 श्रीकृष्ण ने गांधारी को बताया कठोर सत्य 😔 | 100 पुत्रों के विनाश का असली कारण | महाभारत की सीख 🙏..",
+   "channel": "T2Z AYUSH ",
+   "channelId": "UCVr9nZptC3hXtjT7fOfcqVg",
+   "published": "2026-12-01T02:20:53Z",
+   "ageDays": 7.1,
+   "seconds": 11,
+   "views": 1241765,
+   "likes": 5231,
+   "thumb": "https://i.ytimg.com/vi/DLwjz8h4fU4/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 3550,
+   "median": 7489,
+   "n_shorts": 29,
+   "multiple": 165.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle"
+    ],
+    "hook": "listicle",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "emotional"
+    ],
+    "format": "katha",
+    "deity": "krishna",
+    "topic": "Gandhari ko Krishna ka kathor satya",
+    "cover_style": "parchment text card, Hindi title, quote lines, own handle @T2zayush",
+    "art_style": "text-card",
+    "why": "Text card promising the real reason for 100 sons' deaths; rahasya title; the handle is the channel's own",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "mJgMFFZ6cRM",
+   "url": "https://youtube.com/shorts/mJgMFFZ6cRM",
+   "title": "राम सेतु का पहला पूरा नक्शा: ISRO ने समुद्र के नीचे क्या पाया? | Ram Setu",
+   "channel": "Curio",
+   "channelId": "UCXxaw4i4_UG2C-kS_irzURg",
+   "published": "2026-12-01T02:38:40Z",
+   "ageDays": 7,
+   "seconds": 142,
+   "views": 423723,
+   "likes": 11018,
+   "thumb": "https://i.ytimg.com/vi/mJgMFFZ6cRM/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 10200,
+   "median": 2909,
+   "n_shorts": 29,
+   "multiple": 145.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "ram",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "modern-question",
+    "hooks": [
+     "modern-question",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "ram",
+    "topic": "Ram Setu aur ISRO ka sach",
+    "cover_style": "painted monkey face above water, big ISRO ka sach header, Hindi band",
+    "art_style": "illustrated",
+    "why": "Science-question hook on Ram Setu; any science claim must stay in the text, never proven",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "HLq0jddANkA",
+   "url": "https://youtube.com/shorts/HLq0jddANkA",
+   "title": "Jab Suparkha Ram ji par ho gayi lattu🚩#ram  #ramayan #ramayana",
+   "channel": "Ai Mister Indian",
+   "channelId": "UCDlr11WxxvWEU-wiC-vpQeQ",
+   "published": "2026-12-04T15:49:05Z",
+   "ageDays": 3.5,
+   "seconds": 11,
+   "views": 327838,
+   "likes": 1783,
+   "thumb": "https://i.ytimg.com/vi/HLq0jddANkA/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 1350,
+   "median": 2638,
+   "n_shorts": 29,
+   "multiple": 124.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "jab"
+    ],
+    "hook": "jab",
+    "format": "other",
+    "deity": "ram",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "jab",
+    "hooks": [
+     "jab"
+    ],
+    "format": "other",
+    "deity": "ram",
+    "topic": "Surpanakha ka Ram par lattu hona",
+    "cover_style": "AI-style forest scene, Ram and Surpanakha face to face, no text",
+    "art_style": "cinematic",
+    "why": "Jab hook on an 11-second AI comedy clip at 124x median",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "_eoD1osnE4M",
+   "url": "https://youtube.com/shorts/_eoD1osnE4M",
+   "title": "🙏 महाभारत की अंतिम रात | श्रीकृष्ण ने युधिष्ठिर को जीवन का सबसे बड़ा सत्य बताया 🕉️",
+   "channel": "T2Z AYUSH ",
+   "channelId": "UCVr9nZptC3hXtjT7fOfcqVg",
+   "published": "2026-12-05T02:16:43Z",
+   "ageDays": 3.1,
+   "seconds": 10,
+   "views": 569440,
+   "likes": 1809,
+   "thumb": "https://i.ytimg.com/vi/_eoD1osnE4M/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 3550,
+   "median": 7489,
+   "n_shorts": 29,
+   "multiple": 76,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "emotional",
+    "hooks": [
+     "emotional",
+     "rahasya"
+    ],
+    "format": "katha",
+    "deity": "krishna",
+    "topic": "Mahabharat ki antim raat, Krishna-Yudhishthir",
+    "cover_style": "parchment text card, Hindi title, Radhe Radhe band, own handle",
+    "art_style": "text-card",
+    "why": "Emotional life-lesson text card at 76x median; the handle is the channel's own",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "ucDj-uBQHVE",
+   "url": "https://youtube.com/shorts/ucDj-uBQHVE",
+   "title": "PURE GOOSEBUMPS 🚩 Man Santosh Sunat Kapi Bani | Ramayan Epic Scene #jaishreeram #shorts",
+   "channel": "भक्तिगंगा",
+   "channelId": "UCKK54o7SagYCWHymqoV2gHA",
+   "published": "2026-12-02T14:49:13Z",
+   "ageDays": 5.5,
+   "seconds": 50,
+   "views": 699675,
+   "likes": 9056,
+   "thumb": "https://i.ytimg.com/vi/ucDj-uBQHVE/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 37200,
+   "median": 10231,
+   "n_shorts": 29,
+   "multiple": 68.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "ram",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "0cik8HYiLdo",
+   "url": "https://youtube.com/shorts/0cik8HYiLdo",
+   "title": "पांडवों की सेना के राजा आज कहाँ हैं? दिल्ली से तमिलनाडु तक | Pandava Allies on the Map",
+   "channel": "Curio",
+   "channelId": "UCXxaw4i4_UG2C-kS_irzURg",
+   "published": "2026-12-04T02:39:22Z",
+   "ageDays": 4,
+   "seconds": 163,
+   "views": 178776,
+   "likes": 4924,
+   "thumb": "https://i.ytimg.com/vi/0cik8HYiLdo/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 10200,
+   "median": 2909,
+   "n_shorts": 29,
+   "multiple": 61.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "other",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question"
+    ],
+    "format": "facts",
+    "deity": "other",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "dEx_WbtDAys",
+   "url": "https://youtube.com/shorts/dEx_WbtDAys",
+   "title": "ft. Nazarlagi 🥀♥️ Arjun Panchali Love Edit... #mahabharat #draupdi #arjuna",
+   "channel": "Sisters'Creations",
+   "channelId": "UCJw_oIuDhfswwpzGqXuRsVg",
+   "published": "2026-12-03T11:00:02Z",
+   "ageDays": 4.7,
+   "seconds": 20,
+   "views": 374186,
+   "likes": 5789,
+   "thumb": "https://i.ytimg.com/vi/dEx_WbtDAys/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 2310,
+   "median": 6596,
+   "n_shorts": 29,
+   "multiple": 56.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "mahabharat",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "mahabharat",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "3s6fZxHRzw0",
+   "url": "https://youtube.com/shorts/3s6fZxHRzw0",
+   "title": "श्री राम के बाण से भी रावण क्यों नहीं मरा?🤔 #facts",
+   "channel": "THE MOTIVATED MIND",
+   "channelId": "UC1TIOBlVSR_6pbpDZdHlzJg",
+   "published": "2026-12-06T12:16:27Z",
+   "ageDays": 1.6,
+   "seconds": 136,
+   "views": 2795121,
+   "likes": 74037,
+   "thumb": "https://i.ytimg.com/vi/3s6fZxHRzw0/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 771000,
+   "median": 82140,
+   "n_shorts": 29,
+   "multiple": 34,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "varjit",
+     "kyon",
+     "question"
+    ],
+    "hook": "varjit",
+    "format": "facts",
+    "deity": "ram",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "varjit",
+    "hooks": [
+     "varjit",
+     "kyon",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "KpbyjdiXMvM",
+   "url": "https://youtube.com/shorts/KpbyjdiXMvM",
+   "title": "Vishnu Offers a Path Back to Vaikuntha | Shrimad Ramayan | #shrimadramayan #shriram",
+   "channel": "Ramayan - Shri Ram Aayenge",
+   "channelId": "UCOp48yPUhL2rwaYyZYXe48Q",
+   "published": "2026-12-02T12:30:28Z",
+   "ageDays": 5.6,
+   "seconds": 70,
+   "views": 394105,
+   "likes": 9760,
+   "thumb": "https://i.ytimg.com/vi/KpbyjdiXMvM/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 19100,
+   "median": 12477,
+   "n_shorts": 29,
+   "multiple": 31.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "ram",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "xe0Sq9GvIo8",
+   "url": "https://youtube.com/shorts/xe0Sq9GvIo8",
+   "title": "महाभारत के ये 8 सवाल सुनकर चकरा जाएगा दिमाग!",
+   "channel": " ShonaTannu 2024",
+   "channelId": "UC6hIskOmfz8djGPVw4oe_Kw",
+   "published": "2026-12-01T07:00:14Z",
+   "ageDays": 6.9,
+   "seconds": 11,
+   "views": 661401,
+   "likes": 676,
+   "thumb": "https://i.ytimg.com/vi/xe0Sq9GvIo8/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 96100,
+   "median": 21494,
+   "n_shorts": 29,
+   "multiple": 30.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle"
+    ],
+    "hook": "listicle",
+    "format": "other",
+    "deity": "mahabharat",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "listicle",
+    "hooks": [
+     "listicle"
+    ],
+    "format": "other",
+    "deity": "mahabharat",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "Dm0TP2JWSh4",
+   "url": "https://youtube.com/shorts/Dm0TP2JWSh4",
+   "title": "जिसका मांस राक्षसों ने भी खाने से कर दिया इनकार! 😱 गौतम का भयानक पाप | Mahabharat Katha",
+   "channel": "Sanatan Katha",
+   "channelId": "UCJcEIsAhlv2UblyvX-PvHyg",
+   "published": "2026-12-02T13:45:35Z",
+   "ageDays": 5.6,
+   "seconds": 173,
+   "views": 988571,
+   "likes": 38554,
+   "thumb": "https://i.ytimg.com/vi/Dm0TP2JWSh4/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 83700,
+   "median": 43403,
+   "n_shorts": 29,
+   "multiple": 22.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "mahabharat",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "mahabharat",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "vN_khLebg54",
+   "url": "https://youtube.com/shorts/vN_khLebg54",
+   "title": "Sita vs the 1000-headed Ravana 😨 #shorts #ramayan #ravana #mahakali #hindumythology",
+   "channel": "Mytho Legend",
+   "channelId": "UCxH2yZx4oRPs8WNqzbgF6Ow",
+   "published": "2026-12-05T10:20:49Z",
+   "ageDays": 2.7,
+   "seconds": 130,
+   "views": 560707,
+   "likes": 9010,
+   "thumb": "https://i.ytimg.com/vi/vN_khLebg54/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 4120,
+   "median": 25285.5,
+   "n_shorts": 28,
+   "multiple": 22.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "shiv",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "MuvJ4nqax8c",
+   "url": "https://youtube.com/shorts/MuvJ4nqax8c",
+   "title": "जब अर्जुन और दुर्योधन श्रीकृष्ण से सहायता मांगने पहुंचे | किसने क्या मांगा? | Mahabharat",
+   "channel": "Shree Ram",
+   "channelId": "UClv-XbensclULYdhpJH9Vow",
+   "published": "2026-12-02T16:00:03Z",
+   "ageDays": 5.5,
+   "seconds": 126,
+   "views": 374109,
+   "likes": 2660,
+   "thumb": "https://i.ytimg.com/vi/MuvJ4nqax8c/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 16700,
+   "median": 20554.5,
+   "n_shorts": 30,
+   "multiple": 18.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "jab",
+     "question"
+    ],
+    "hook": "jab",
+    "format": "facts",
+    "deity": "krishna",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "jab",
+    "hooks": [
+     "jab",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "RWvKYxifnuM",
+   "url": "https://youtube.com/shorts/RWvKYxifnuM",
+   "title": "😱 रावण का गोत्र क्या था? जानिए महर्षि पुलस्त्य से जुड़ा हैरान करने वाला रहस्य! 🔱",
+   "channel": " ShonaTannu 2024",
+   "channelId": "UC6hIskOmfz8djGPVw4oe_Kw",
+   "published": "2026-12-01T13:30:01Z",
+   "ageDays": 6.6,
+   "seconds": 11,
+   "views": 384875,
+   "likes": 392,
+   "thumb": "https://i.ytimg.com/vi/RWvKYxifnuM/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 96100,
+   "median": 21494,
+   "n_shorts": 29,
+   "multiple": 17.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "ram",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "B07A_oypLOg",
+   "url": "https://youtube.com/shorts/B07A_oypLOg",
+   "title": "साल लक्ष्मण ने माता सीता का चेहरा नहीं देखा! 🙏 #shorts #ramayan",
+   "channel": "The views hub",
+   "channelId": "UCE7DyGhVIE8Zdf8wenb9LlA",
+   "published": "2026-12-04T06:19:08Z",
+   "ageDays": 3.9,
+   "seconds": 24,
+   "views": 488006,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/B07A_oypLOg/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 5380,
+   "median": 37952,
+   "n_shorts": 29,
+   "multiple": 12.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "ram",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "CwAe7PVL5BQ",
+   "url": "https://youtube.com/shorts/CwAe7PVL5BQ",
+   "title": "भीष्म पितामह धृतराष्ट्र पर क्रोधित क्यों हुए 😱😱😱#mahabharat #krishna #arjun#karna#bhishma #duryodhan",
+   "channel": "Ram editor 07",
+   "channelId": "UCBOpf7fSVFgixLyYr9JsKHA",
+   "published": "2026-12-02T12:30:01Z",
+   "ageDays": 5.6,
+   "seconds": 55,
+   "views": 514620,
+   "likes": 5743,
+   "thumb": "https://i.ytimg.com/vi/CwAe7PVL5BQ/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 92600,
+   "median": 41714,
+   "n_shorts": 29,
+   "multiple": 12.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "kyon"
+    ],
+    "hook": "kyon",
+    "format": "facts",
+    "deity": "krishna",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon"
+    ],
+    "format": "facts",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "8_zKHJQJmxE",
+   "url": "https://youtube.com/shorts/8_zKHJQJmxE",
+   "title": "भीड़ नहीं, सत्य का साथ चुनो | महाभारत #adhyatmikvichar",
+   "channel": "अनमोल विचार",
+   "channelId": "UCe7wdaH6LmgKYa2H65oQQTw",
+   "published": "2026-12-03T09:37:20Z",
+   "ageDays": 4.8,
+   "seconds": 6,
+   "views": 607082,
+   "likes": 3820,
+   "thumb": "https://i.ytimg.com/vi/8_zKHJQJmxE/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 9720,
+   "median": 64748,
+   "n_shorts": 29,
+   "multiple": 9.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "mahabharat",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "mahabharat",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "Slp_aQiW7PA",
+   "url": "https://youtube.com/shorts/Slp_aQiW7PA",
+   "title": "Mata Seeta Ki Mrityu Kab Hui | Mata Seeta Ki Kahani | Ramayan Story | Mythology Story In Hindi",
+   "channel": "InstaBhakti TV",
+   "channelId": "UCfkocbQ68Lm-OeydfHURbIg",
+   "published": "2026-12-01T14:30:22Z",
+   "ageDays": 6.6,
+   "seconds": 175,
+   "views": 240232,
+   "likes": 5811,
+   "thumb": "https://i.ytimg.com/vi/Slp_aQiW7PA/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 36900,
+   "median": 32037,
+   "n_shorts": 15,
+   "multiple": 7.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "ram",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "Dr34hfKmid8",
+   "url": "https://youtube.com/shorts/Dr34hfKmid8",
+   "title": "Hanuman ji ne Mandodari ko Maa Sita samajh liya tha? #ramayan",
+   "channel": "The views hub",
+   "channelId": "UCE7DyGhVIE8Zdf8wenb9LlA",
+   "published": "2026-12-06T06:32:37Z",
+   "ageDays": 1.9,
+   "seconds": 25,
+   "views": 228267,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/Dr34hfKmid8/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 5380,
+   "median": 37952,
+   "n_shorts": 29,
+   "multiple": 6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "hanuman",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question"
+    ],
+    "format": "facts",
+    "deity": "hanuman",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "xzGHtR2-JmU",
+   "url": "https://youtube.com/shorts/xzGHtR2-JmU",
+   "title": "क्या आपने रामायण का असली नक्शा देखा है? #Ramayan #Shorts #History",
+   "channel": "Ankur Uncovers",
+   "channelId": "UCjbFh-qkzBK7ZBsbJUBAgIw",
+   "published": "2026-12-04T03:30:36Z",
+   "ageDays": 4,
+   "seconds": 50,
+   "views": 399766,
+   "likes": 2682,
+   "thumb": "https://i.ytimg.com/vi/xzGHtR2-JmU/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 7170,
+   "median": 70446,
+   "n_shorts": 29,
+   "multiple": 5.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "ram",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question"
+    ],
+    "format": "facts",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "5E0rDWP57dY",
+   "url": "https://youtube.com/shorts/5E0rDWP57dY",
+   "title": "Kumbhakarna Exposed🤯 In RAMAYAN🔥 #shorts #kumbhakaran",
+   "channel": "OG POCKET",
+   "channelId": "UC3dkZlt7Hv3CmcWZrjxiEeA",
+   "published": "2026-12-03T00:30:34Z",
+   "ageDays": 5.1,
+   "seconds": 40,
+   "views": 1149334,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/5E0rDWP57dY/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 141000,
+   "median": 203946,
+   "n_shorts": 30,
+   "multiple": 5.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "ram",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "IODmryr7wcY",
+   "url": "https://youtube.com/shorts/IODmryr7wcY",
+   "title": "द्रौपदी पर कीचक का हमला।✨️🕉🙏#mahabharat #sanatandharma #shorts",
+   "channel": "GITAM RIT700",
+   "channelId": "UC-R6aDdu9f_T-wjK2xmV91A",
+   "published": "2026-12-02T13:38:11Z",
+   "ageDays": 5.6,
+   "seconds": 96,
+   "views": 259989,
+   "likes": 2688,
+   "thumb": "https://i.ytimg.com/vi/IODmryr7wcY/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 56100,
+   "median": 46726,
+   "n_shorts": 29,
+   "multiple": 5.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "mahabharat",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "mahabharat",
+    "by": "rules"
+   }
+  }
+ ],
+ "strong": [
+  {
+   "id": "Yxr9sn5TOsA",
+   "url": "https://youtube.com/shorts/Yxr9sn5TOsA",
+   "title": "जब बेटे ने कहा “मम्मा, चौपाई सुनाओ” 🥹❤️ | श्री रामचरितमानस | राम भक्ति #shorts",
+   "channel": "Devna Bhardwaj ",
+   "channelId": "UCn-0S3TWS7xjWPO66ftfTiQ",
+   "published": "2026-12-03T14:25:15Z",
+   "ageDays": 4.6,
+   "seconds": 25,
+   "views": 306964,
+   "likes": 7723,
+   "thumb": "https://i.ytimg.com/vi/Yxr9sn5TOsA/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 27900,
+   "median": 65133,
+   "n_shorts": 30,
+   "multiple": 4.7,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "4.7x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "jab"
+    ],
+    "hook": "jab",
+    "format": "other",
+    "deity": "ram",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "jab",
+    "hooks": [
+     "jab",
+     "emotional"
+    ],
+    "format": "other",
+    "deity": "ram",
+    "topic": "Chaupai sunane wala bachcha",
+    "cover_style": "mother and toddler close-up, purple caption band with a quote",
+    "art_style": "real-photo",
+    "why": "Jab family-emotion hook on a real home video; 4.7x of a strong channel",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "h5LO_Re40Kw",
+   "url": "https://youtube.com/shorts/h5LO_Re40Kw",
+   "title": "महाभारत में दुर्योधन टेस्ट ट्यूब बेबी की तरह पैदा हुआ था?",
+   "channel": "The Vedic Variable",
+   "channelId": "UCEXvivTDLS9ltq52_skNEnA",
+   "published": "2026-12-07T02:00:13Z",
+   "ageDays": 1.1,
+   "seconds": 67,
+   "views": 225363,
+   "likes": 1160,
+   "thumb": "https://i.ytimg.com/vi/h5LO_Re40Kw/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 27400,
+   "median": 110330.5,
+   "n_shorts": 30,
+   "multiple": 2,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "2.0x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "mahabharat",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question"
+    ],
+    "format": "facts",
+    "deity": "mahabharat",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "ou9Uv_g8R2s",
+   "url": "https://youtube.com/shorts/ou9Uv_g8R2s",
+   "title": "गुरु द्रोणाचार्य का असली रूप और भयंकर क्रोध! 😡🔥 | महाभारत कंपैरिजन #shorts #mahabharat",
+   "channel": "Nirmal Mahato Verse",
+   "channelId": "UC1OmI4HbfKrzo-APVSGpWkQ",
+   "published": "2026-12-01T11:29:37Z",
+   "ageDays": 6.7,
+   "seconds": 38,
+   "views": 169243,
+   "likes": 4003,
+   "thumb": "https://i.ytimg.com/vi/ou9Uv_g8R2s/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 10600,
+   "median": 136850.5,
+   "n_shorts": 30,
+   "multiple": 1.2,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "1.2x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "mahabharat",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "mahabharat",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "9WwgPMLGrVM",
+   "url": "https://youtube.com/shorts/9WwgPMLGrVM",
+   "title": "धृतराष्ट्र ने विदुर को हस्तिनापुर से क्यों निकाला।✨️🕉🙏#mahabharat #sanatandharma #shorts",
+   "channel": "GITAM RIT700",
+   "channelId": "UC-R6aDdu9f_T-wjK2xmV91A",
+   "published": "2026-12-06T12:54:14Z",
+   "ageDays": 1.6,
+   "seconds": 95,
+   "views": 125306,
+   "likes": 1931,
+   "thumb": "https://i.ytimg.com/vi/9WwgPMLGrVM/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 56100,
+   "median": 46726,
+   "n_shorts": 29,
+   "multiple": 2.7,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "2.7x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "kyon"
+    ],
+    "hook": "kyon",
+    "format": "facts",
+    "deity": "mahabharat",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon"
+    ],
+    "format": "facts",
+    "deity": "mahabharat",
+    "by": "rules"
+   }
+  }
+ ],
+ "near": [
+  {
+   "id": "rqXbWsruiHE",
+   "url": "https://youtube.com/shorts/rqXbWsruiHE",
+   "title": "रावण बुरा क्यों बना? 😱 | रावण की पूरी कहानी | Ramayan Story in Hindi 🚩",
+   "channel": "KahaniKisse",
+   "views": 1463738,
+   "multiple": 855,
+   "why_not": []
+  },
+  {
+   "id": "2Ip5iDuxo6o",
+   "url": "https://youtube.com/shorts/2Ip5iDuxo6o",
+   "title": "रामायण और लक्ष्मण सीता की सच्ची कहानी || Mufti Sadun Najeeb",
+   "channel": "Zahid Islamic takrir ",
+   "views": 1349303,
+   "multiple": 43.5,
+   "why_not": []
+  },
+  {
+   "id": "jmlMbZhpDPM",
+   "url": "https://youtube.com/shorts/jmlMbZhpDPM",
+   "title": "Ramayana 1987 vs 2026 — Pure Nostalgia & Aura 👑🔥 #ramayana  #ramayanaedit",
+   "channel": "DeSa_Edit",
+   "views": 563288,
+   "multiple": 19,
+   "why_not": []
+  },
+  {
+   "id": "yHrUMqVkH00",
+   "url": "https://youtube.com/shorts/yHrUMqVkH00",
+   "title": "रामायण के राम अरुण गोविल जी का 68वां जन्मदिन 🎂🙏 | क्या आपको श्रीराम का किरदार याद है? ❤️",
+   "channel": "Nitesh YouTube shorts ",
+   "views": 497686,
+   "multiple": 52.3,
+   "why_not": []
+  },
+  {
+   "id": "2e9AiIuDSgA",
+   "url": "https://youtube.com/shorts/2e9AiIuDSgA",
+   "title": "Ramayan 1987 Star Cast Then And Now #ramayan #ramayana #shorts",
+   "channel": "Shailendra Upadhyay Filmy Data",
+   "views": 388448,
+   "multiple": 14.9,
+   "why_not": []
+  },
+  {
+   "id": "Esja-HjJAiY",
+   "url": "https://youtube.com/shorts/Esja-HjJAiY",
+   "title": "रामायण सीरियल के बाद ऐसी हंसी सुनने का मौका मिला है। #narendramodi",
+   "channel": "Mahrabit",
+   "views": 378707,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "mkmlxC5bao8",
+   "url": "https://youtube.com/shorts/mkmlxC5bao8",
+   "title": "सीता माता की जिद पर जब भगवान राम ने चमकीले सोने के हिरण पर तीर चलाया, तो वह हिरण अचानक",
+   "channel": "War zone ai ",
+   "views": 332823,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "WJ8uQsABl60",
+   "url": "https://youtube.com/shorts/WJ8uQsABl60",
+   "title": "सुपनखा की नाक राम ने काटी या किसी और ने...? Airamayanreel",
+   "channel": "Mannu Bhai",
+   "views": 331033,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  }
+ ],
+ "reuploads": [
+  {
+   "id": "vAFMhznYFEk",
+   "url": "https://youtube.com/shorts/vAFMhznYFEk",
+   "title": "राम को लंका पहुँचने में 13 साल क्यों लगे?  श्रीराम का पूरा वनवास मार्ग #shorts #viral #ytshorts",
+   "channel": "Harsh Explains Official",
+   "views": 2550871,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel",
+    "random topics",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "I-DZMy_A5XE",
+   "url": "https://youtube.com/shorts/I-DZMy_A5XE",
+   "title": "#RamKatha#Bhakti #BhaktiKatha #Sanatan #जयश्रीराम#day130 #HindiKatha#Devotional Reels #RamBhakt",
+   "channel": "Nidhi Thakur",
+   "views": 945029,
+   "signals": [
+    "views far beyond subscribers",
+    "random topics"
+   ]
+  },
+  {
+   "id": "_IEbF0wW1H8",
+   "url": "https://youtube.com/shorts/_IEbF0wW1H8",
+   "title": "abhimanyu #motivation #mahabharat #exampreparation #exammotivation #upscmotivation",
+   "channel": "lifelines ",
+   "views": 760113,
+   "signals": [
+    "views far beyond subscribers",
+    "random topics"
+   ]
+  },
+  {
+   "id": "ds4jUz972G0",
+   "url": "https://youtube.com/shorts/ds4jUz972G0",
+   "title": "Karna Questions Krishna's Dharma ? | Mahabharata #shorts #krishnvani | Mahabharata in English Part 1",
+   "channel": "India Unpacked",
+   "views": 647152,
+   "signals": [
+    "views far beyond subscribers",
+    "random topics"
+   ]
+  },
+  {
+   "id": "KDXFrYF72j4",
+   "url": "https://youtube.com/shorts/KDXFrYF72j4",
+   "title": "रावण और युधिष्ठिर भी भूल कर बैठे! 😔 जीवन की सबसे बड़ी सीख 🙏 #जयश्रीराम #रामायण #महाभारत #रावण",
+   "channel": "Annu Gollen Bhakti ",
+   "views": 539885,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "xGBxTKnmBGE",
+   "url": "https://youtube.com/shorts/xGBxTKnmBGE",
+   "title": "Gandhari ne khud karwaya Mahabharat? 😳",
+   "channel": "Untold Katha",
+   "views": 451321,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "JZH3cO5Pbyg",
+   "url": "https://youtube.com/shorts/JZH3cO5Pbyg",
+   "title": "Shri Ram Ka Ek Baan Aur Bali Ka Ant! 🚩🙏 | Ramayan Ka Adbhut Prasang #Shorts #ramayanpart2 #sugriva",
+   "channel": "Sanatan Short Scenes",
+   "views": 442759,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "Po_0gJ5b1ag",
+   "url": "https://youtube.com/shorts/Po_0gJ5b1ag",
+   "title": "Mere bache..... mahabharat shakuni dialogue",
+   "channel": "Society Norms",
+   "views": 345591,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "3ef3SvHTJT8",
+   "url": "https://youtube.com/shorts/3ef3SvHTJT8",
+   "title": "🔥 जब अर्जुन के बाणों से कांप उठा पूरा युद्धक्षेत्र! 😱 महाभारत का सबसे अद्भुत दृश्य 🚩#Arjun",
+   "channel": "khatu shyam ",
+   "views": 282620,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "_Mi9WrclBpU",
+   "url": "https://youtube.com/shorts/_Mi9WrclBpU",
+   "title": "Karna stops Duryodhana from insulting Mother Kunti #mahabharat",
+   "channel": "Bhakti Puraan",
+   "views": 237658,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "P0K-HGI03vs",
+   "url": "https://youtube.com/shorts/P0K-HGI03vs",
+   "title": "Subscribe for more🙏🏻 #viral #ytshorts #mahabharat #mythology #ancienthistory #historicalmyths",
+   "channel": "Funfacts08",
+   "views": 183748,
+   "signals": [
+    "tiny channel",
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "t6_kyCEbpfM",
+   "url": "https://youtube.com/shorts/t6_kyCEbpfM",
+   "title": "Mahabharat Day 3 | Krishna Lifts the Chakra | What Happened on Day 3 of the Kurukshetra War?",
+   "channel": "Katha Chakra",
+   "views": 154914,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "Qi7SpBVeu34",
+   "url": "https://youtube.com/shorts/Qi7SpBVeu34",
+   "title": "What Happened on Day 1 of the Mahabharata War? | Bhishma's Flag Falls | Kurukshetra Part 1",
+   "channel": "Katha Chakra",
+   "views": 130647,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "e33n1oBdQdU",
+   "url": "https://youtube.com/shorts/e33n1oBdQdU",
+   "title": "Mahabharat Jay Shri Krishna #mahabharat #vijay #hindiganabhojpuriganakaiselikhe",
+   "channel": "Shyam lal koiri ",
+   "views": 857406,
+   "signals": [
+    "views far beyond subscribers",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "3hp_Q_F1fyc",
+   "url": "https://youtube.com/shorts/3hp_Q_F1fyc",
+   "title": "रावण अगस्त्य ऋषि का नाम सुनकर क्यों कांप उठा?😨@BhaktiPath | Indresh Ji Maharaj #shorts",
+   "channel": "Moksha Path Hindi",
+   "views": 4437475,
+   "signals": [
+    "views far beyond subscribers",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "gf9V9kthM0E",
+   "url": "https://youtube.com/shorts/gf9V9kthM0E",
+   "title": "भीष्म पितामह ने तुड़वाई भगवान् श्री कृष्ण की प्रतिज्ञा। जय श्री कृष्ण। 🚩🙏",
+   "channel": "Rana goutam ",
+   "views": 837750,
+   "signals": [
+    "views far beyond subscribers",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "EbdUmePP74c",
+   "url": "https://youtube.com/shorts/EbdUmePP74c",
+   "title": "🎭 Ramleela Drama: Surpanakha's Bold Proposal #shorts #ramayan #funny",
+   "channel": "Ai Mister Indian",
+   "views": 518263,
+   "signals": [
+    "views far beyond subscribers",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "qHfvX5B8QiM",
+   "url": "https://youtube.com/shorts/qHfvX5B8QiM",
+   "title": "जय श्री राम #",
+   "channel": "Deepika singh 5508",
+   "views": 606335,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "iLFEHnngYtE",
+   "url": "https://youtube.com/shorts/iLFEHnngYtE",
+   "title": "कलयुग की कड़वी सच्चाई! 😱 श्रीराम ने माता सीता को बताई इंसान की असली पहचान | Kalyug Truth |Shorts 🌹",
+   "channel": "Pouranik Katha ",
+   "views": 807492,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "Lzhwzfzr_-o",
+   "url": "https://youtube.com/shorts/Lzhwzfzr_-o",
+   "title": "Draupadi Chir Haran | Krishna Do Everything...🙏#krishna #draupadi #mahabharat #devotional #shirts",
+   "channel": "Puja's Art And Motivation ",
+   "views": 1452397,
+   "signals": [
+    "views far beyond subscribers",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "weG_ibHd9zg",
+   "url": "https://youtube.com/shorts/weG_ibHd9zg",
+   "title": "all ramayan best dialogues 😱🤯 #fect #ramayan #ranveerkapoor #dialogue #shorts",
+   "channel": "Arvind Fact Lab",
+   "views": 382996,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "nvzx32GIiyk",
+   "url": "https://youtube.com/shorts/nvzx32GIiyk",
+   "title": "अर्जुन को गंगा माता का आशीर्वाद लेने से उनके 7 पुत्रों ने क्यों रोका?✨️🕉🙏#mahabharat #sanatandharma",
+   "channel": "GITAM RIT700",
+   "views": 3782171,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "JWk91-V-ghw",
+   "url": "https://youtube.com/shorts/JWk91-V-ghw",
+   "title": "Aap Apni Mata Ke Samaksh Nirvastra Ja Rahe Hain, Yeh Uchit Nahi! #shorts #krishna #4k #mahabharat",
+   "channel": "hari_2611",
+   "views": 508272,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "BTBmzUw9bU0",
+   "url": "https://youtube.com/shorts/BTBmzUw9bU0",
+   "title": "🚩राम जी ने अपने नेत्र को किया माता को समर्पित | #shorts #ram #hanuman #shortsfeed",
+   "channel": "TIGER 437",
+   "views": 474953,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "xkWp63T6mIs",
+   "url": "https://youtube.com/shorts/xkWp63T6mIs",
+   "title": "Ramayan Actor's😱 Fees REVEALED🔥 #shorts #ramayan",
+   "channel": "OG POCKET",
+   "views": 438495,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "zytoi484kBk",
+   "url": "https://youtube.com/shorts/zytoi484kBk",
+   "title": "Arjun's Devadatta Conch & Agyatvas Debate! 😱 Mahabharat Facts 🔥 #mahabharat",
+   "channel": "Mythology by Tomesh",
+   "views": 414582,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  }
+ ],
+ "ideas_added": [
+  "facts:radar-gandhari-patti",
+  "facts:radar-agastya-divya-baan",
+  "kailash:radar-kailash-pehli-chai",
+  "pov:radar-pehla-dhanyavad"
+ ],
+ "analysis_problems": []
+}
