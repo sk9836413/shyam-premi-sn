@@ -39,6 +39,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { linkLines } from './festival-links.mjs';
 import { workersFlux } from './flux.mjs';
+import { verifiedFlux } from './deity-check.mjs';
 import { libraryPrompt, libraryWants } from './picture-library.mjs';
 import { IG_TAGS_MAX, checkFbCaption, fbPhotoCaption, fbSubject, igTagList, photoSubject } from './fb.mjs';
 import { cardHtml, imageSize, renderCards } from './photo-cards.mjs';
@@ -269,6 +270,15 @@ export async function topup({ max = 2, now = Date.now(), log = console.log } = {
     try {
       const got = await flux(w.prompt, path.join(dir, `${name}.jpg`));
       const model = got.model === 'klein' ? 'flux-2-klein-4b' : 'flux-1-schnell';
+      // a library seed must pass the deity look check and show the deity alone (scripts/picture-library.mjs)
+      const c = got.check;
+      if (w.key.startsWith('deity-') && !(c?.checked && c.ok && !c.others)) {
+        fs.rmSync(path.join(dir, `${name}.jpg`), { force: true });
+        log(`topup ${w.key}: not kept (deity check: ${c?.checked ? c.problems.join('; ') || `${c.others} other figure(s)` : c?.why || 'not checked'})`);
+        neurons += got.neurons;
+        left--;
+        continue;
+      }
       fs.writeFileSync(path.join(dir, `${name}.json`), `${JSON.stringify({ ai: true, source: `workers-ai ${model} (media Worker /ai/flux)`, prompt: w.prompt, made: today }, null, 2)}\n`);
       made.push(`${w.key}/${name}.jpg`);
       neurons += got.neurons;
@@ -516,7 +526,8 @@ function textsFor(date, p) {
 // FLUX.2 klein 4B, FLUX.1 schnell (8 steps) when klein fails (scripts/flux.mjs). Returns { model, neurons }.
 async function flux(prompt, file) {
   if (!env.MEDIA_TOKEN) throw new Error('no MEDIA_TOKEN');
-  const got = await workersFlux(`${prompt}. ${STYLE}`, { steps: 8, url: env.MEDIA_URL, token: env.MEDIA_TOKEN });
+  // deity look check (scripts/deity-check.mjs): a picture with a wrong look is made again (got.check: the last result)
+  const got = await verifiedFlux(`${prompt}. ${STYLE}`, { flux: (p, o) => workersFlux(p, { ...o, steps: 8, url: env.MEDIA_URL, token: env.MEDIA_TOKEN }), log: (m) => console.log(`flux: ${m}`) });
   fs.writeFileSync(file, got.image);
   return got;
 }

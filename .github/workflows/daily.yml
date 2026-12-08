@@ -143,6 +143,7 @@ env:
   # Picture model (scripts/flux.mjs, owner 8 Dec 2026): FLUX.2 klein 4B first, FLUX.1 schnell when klein fails, then
   # Kaggle FLUX / picture bank / real photo. Repo variable IMAGE_MODEL=schnell = schnell only (off switch); klein = klein only.
   SPS_IMAGE_MODEL: ${{ vars.IMAGE_MODEL }}
+  SPS_DEITY_CHECK: ${{ vars.DEITY_CHECK }}  # off = no deity look check (scripts/deity-check.mjs)
   MUSIC_ENGINE: ${{ vars.MUSIC_ENGINE }}
   # AI-sung bhajans (music/bhajan.mjs, owner 13 Nov 2026): repo variable BHAJAN_VOCALS=on puts a QA-passed library bhajan
   # (deity / festival match, no repeat within 5 days) into the Shorts and the long video; the voice never overlaps it.
@@ -489,6 +490,7 @@ jobs:
         timeout-minutes: 10
         env:
           MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           INGEST_TOKEN: ${{ secrets.INGEST_TOKEN }}
         run: node scripts/veo-kit.mjs --date "${{ steps.date.outputs.today }}"
@@ -540,6 +542,7 @@ jobs:
         env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
           MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
           SPS_SLOT: ${{ steps.date.outputs.slot }}
         run: |
           [ -n "$KAGGLE_API_TOKEN" ] && pip install -q 'kaggle>=2.2' six
@@ -560,6 +563,7 @@ jobs:
           MIN_HOURS: ${{ steps.date.outputs.slot == 'morning' && '5' || '3' }}
           LOCK_MINUTES: ${{ steps.date.outputs.slot == 'evening' && '45' || '15' }}
           MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
           SPS_FLUX: ${{ vars.SPS_FLUX }}
           SPS_ENHANCE: ${{ vars.SPS_ENHANCE }}
           SPS_HERO14B: ${{ vars.SPS_HERO14B }}
@@ -591,6 +595,7 @@ jobs:
         if: steps.date.outputs.done != 'true' && steps.date.outputs.slot == 'noon'
         env:
           MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
         run: |
           pip install -q pillow
           c="python -I characters/dialogue.py"; d=story/today/char
@@ -633,6 +638,7 @@ jobs:
         if: steps.date.outputs.done != 'true'
         env:
           MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
           VOICE_DIR: story/today/voice
         run: |
           if [ "${{ steps.date.outputs.slot }}" = noon ]; then
@@ -688,6 +694,7 @@ jobs:
         if: steps.date.outputs.done != 'true' && !inputs.dry_run && steps.claim.outputs.go == 'true'
         env:
           MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
           MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
           MAKE_API_KEY: ${{ secrets.MAKE_API_KEY }}
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
@@ -757,6 +764,7 @@ jobs:
       SUB_FONT: /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
       MEDIA_URL: https://shyam-premi-media.sk9836413.workers.dev
       MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
       SPS_WORKERS_AI: ${{ inputs.force_fallback && '0' || '' }}
       # Saturdays from 12 Dec 2026: the weekly Bhakt aur Bhagwan Ki Kahani episode (scripts/kahani-series.mjs kahaniLongFor;
       # owner, 6 Dec 2026). KAHANI=off pauses the whole series, KAHANI_LONG=off only the weekly long episode.
@@ -1114,6 +1122,7 @@ jobs:
       SUB_FONT: /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
       MEDIA_URL: https://shyam-premi-media.sk9836413.workers.dev
       MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
       KALYUG: ${{ vars.KALYUG }}
       W: story/status/work
       SPS_WORKERS_AI: ${{ inputs.force_fallback && '0' || '' }}
@@ -1392,6 +1401,7 @@ jobs:
       SUB_FONT: /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
       MEDIA_URL: https://shyam-premi-media.sk9836413.workers.dev
       MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
       W: story/bhajan/work
       DAY: ${{ matrix.item.day }}
       SLOT: ${{ matrix.item.slot }}
@@ -1509,6 +1519,7 @@ jobs:
       FFMPEG_PATH: ffmpeg
       MEDIA_URL: https://shyam-premi-media.sk9836413.workers.dev
       MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
       W: story/jukebox/work
       DRY: ${{ inputs.dry_run }}
     steps:
@@ -1629,6 +1640,7 @@ jobs:
       PYTHON: python
       MEDIA_URL: https://shyam-premi-media.sk9836413.workers.dev
       MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
       KALYUG: ${{ vars.KALYUG }}
       W: story/mantra/work
       DRY: ${{ inputs.dry_run }}
@@ -1761,6 +1773,7 @@ jobs:
       KOKORO_DIR: ${{ github.workspace }}/.kokoro
       MEDIA_URL: https://shyam-premi-media.sk9836413.workers.dev
       MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
       W: story/movies/work
     steps:
       - uses: actions/checkout@v4
@@ -2027,6 +2040,7 @@ jobs:
       KOKORO_DIR: ${{ github.workspace }}/.kokoro
       MEDIA_URL: https://shyam-premi-media.sk9836413.workers.dev
       MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
       KALYUG: ${{ vars.KALYUG }}
       W: story/kalyug/work
     steps:
@@ -2353,6 +2367,7 @@ jobs:
       FFMPEG_PATH: ffmpeg
       MEDIA_URL: https://shyam-premi-media.sk9836413.workers.dev
       MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
       SPS_WORKERS_AI: ${{ inputs.force_fallback && '0' || '' }}
       DAY: ${{ matrix.item.day }}
       KIND: ${{ matrix.item.kind }}
@@ -2495,6 +2510,7 @@ jobs:
       SUB_FONT: /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
       MEDIA_URL: https://shyam-premi-media.sk9836413.workers.dev
       MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
       FACTS: ${{ vars.FACTS }}
       RAMAYAN: ${{ vars.RAMAYAN }}  # Ramayan Ke Rochak Tathya series (STORY.md section 11); off = paused
       KAHANI: ${{ vars.KAHANI }}  # Bhakt aur Bhagwan Ki Kahani series (STORY.md section 13); off = paused

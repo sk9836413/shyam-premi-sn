@@ -393,6 +393,8 @@ Each scene:
     plainly in each scene prompt (Shri Ram, Hanuman ji, Maa Durga...) so it is found; describe the action, not the
     look, and never ask for a look that contradicts it (Shri Ram and Krishna dark blue, Lakshman golden, Mahadev
     ash-white with a blue throat, Hanuman clean-shaven except Salasar Balaji, Vishnu four arms).
+    Every deity picture is then checked by a vision model (scripts/deity-check.mjs) and made again when it shows a
+    "never" mistake, so a scene with ONE deity and few other figures gives the cleanest, most checkable picture.
   - `hero: true` (optional, at most one scene, evening only): the single most important darshan shot. When the
     bigger 14B video model is on, that one scene is animated with it (animate/REPORT.md section 10).
 - **Morning (partly animated):** mark the **visually strongest 1-4 scenes** (ideally 3-4) with `animate`: the

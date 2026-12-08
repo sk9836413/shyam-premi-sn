@@ -35,6 +35,7 @@ import { coverGate, coverTexts, makeCover } from './cover.mjs';
 import { drawLines, fitText, fontInfo, textGate } from './glyphs.mjs';
 import { fallbackImage, iconography } from '../animate/frames.mjs';
 import { workersFlux } from '../scripts/flux.mjs';
+import { readCheck, rejected, verifiedFlux, writeCheck } from '../scripts/deity-check.mjs';
 import { workersAiHeld } from '../scripts/resource-budget.mjs';
 import { speakerVoice } from '../scripts/speakers.mjs';
 
@@ -104,6 +105,10 @@ let workersAiDown = false;
 let workersAiImages = 0;
 let workersAiNeurons = 0; // as the budget counts them (scripts/flux.mjs neuronsFor)
 const workersAiModels = {};
+// Deity look check (scripts/deity-check.mjs): a picture marked wrong shows a stand-in (library, bank, temple photo) instead,
+// unless only the plain background is left and the picture gate would stop the Short: then it comes back (keepRejected).
+const keepRejected = new Set();
+const wrongLook = (file, i) => new Error(`deity check: scene ${i + 1} shows a wrong look (${(readCheck(file)?.problems || []).join('; ').slice(0, 160)})`);
 async function image(scene, i) {
   if (scene.image) return path.resolve(base, scene.image);
   if (fellBack.has(i)) return fellBack.get(i).file;
@@ -113,7 +118,7 @@ async function image(scene, i) {
     workersAiDown = workersAiDown || /4006|allocation|neurons/i.test(e.message);
     const fb = fallbackImage(spec, scene.prompt, i, work);
     console.log(`::warning::${e.message.slice(0, 200)}; scene ${i + 1} uses ${fb.source}`);
-    fellBack.set(i, fb);
+    fellBack.set(i, { ...fb, rejected: e.message.startsWith('deity check') });
     return fb.file;
   }
 }
@@ -122,7 +127,10 @@ async function workersImage(scene, i) {
   const up = path.join(STILLS, `${i}.jpg`);
   if (!process.argv.includes('--prepare') && fs.existsSync(up)) return up;
   const file = path.join(base, 'images', `${spec.slug}-${i}.jpg`);
-  if (fs.existsSync(file)) return file;
+  if (fs.existsSync(file)) {
+    if (rejected(file) && !keepRejected.has(i)) throw wrongLook(file, i);
+    return file;
+  }
   if (workersAiDown || process.env.SPS_WORKERS_AI === '0') throw new Error('Workers AI skipped (4006 earlier in this run or SPS_WORKERS_AI=0)');
   // animate/frames.mjs held this image back today for the neuron budget (scripts/resource-budget.mjs): bank / photo instead
   if (workersAiHeld(path.dirname(file))) throw new Error('Workers AI skipped (neuron budget: the evening darshan keeps its neurons)');
@@ -133,12 +141,14 @@ async function workersImage(scene, i) {
   if (process.env.MEDIA_URL && process.env.MEDIA_TOKEN) {
     let got;
     try {
-      got = await workersFlux(prompt, { log: (m) => console.log(`image ${i}: ${m}`) });
+      got = await verifiedFlux(prompt, { flux: workersFlux, log: (m) => console.log(`image ${i}: ${m}`) });
     } catch (e) { throw new Error(`image ${i}: ${e.message}`); }
     fs.writeFileSync(file, got.image);
+    if (got.check) writeCheck(file, got.check);
     workersAiImages++;
     workersAiNeurons += got.neurons;
     workersAiModels[got.model] = (workersAiModels[got.model] || 0) + 1;
+    if (got.check?.ok === false && !keepRejected.has(i)) throw wrongLook(file, i);
     return file;
   }
   const res = await fetch(`https://api.cloudflare.com/client/v4/accounts/${ACCOUNT}/ai/run/@cf/black-forest-labs/flux-1-schnell`, {
@@ -392,7 +402,15 @@ if (process.env.SPS_PLAIN_OK !== '1') {
   const { plainGate } = await import('./picture-gate.mjs');
   const need = spec.scenes.map((s, i) => i).filter((i) => !spec.scenes[i].endcard && !photoFor(i) && !videoFor(spec.scenes[i]));
   for (const i of need) await image(spec.scenes[i], i);
-  const gate = plainGate(need, (i) => fellBack.get(i)?.source === 'plain');
+  let gate = plainGate(need, (i) => fellBack.get(i)?.source === 'plain');
+  // The deity check never stops an upload (owner: "upload nahi rukni chaiye"): pictures it rejected whose only stand-in
+  // is the plain background come back when the gate would stop the Short without them.
+  const back = gate.ok ? [] : need.filter((i) => fellBack.get(i)?.rejected && fellBack.get(i)?.source === 'plain');
+  if (back.length) {
+    for (const i of back) { keepRejected.add(i); fellBack.delete(i); await image(spec.scenes[i], i); }
+    console.log(`::warning::deity check: ${back.length} picture(s) with a wrong look kept (scenes ${back.map((i) => i + 1).join(', ')}): only the plain background could replace them`);
+    gate = plainGate(need, (i) => fellBack.get(i)?.source === 'plain');
+  }
   if (!gate.ok) {
     console.error(`::error::picture gate: ${gate.why}; not rendered (nothing is uploaded; a later run retries)`);
     process.exit(3);
@@ -401,7 +419,7 @@ if (process.env.SPS_PLAIN_OK !== '1') {
   // later Short that gets no picture from any generator. The job commits brand/photo-bank with the upload.
   if (process.env.GITHUB_ACTIONS) {
     const { keepPictures } = await import('../scripts/picture-library.mjs');
-    const items = need.filter((i) => !fellBack.has(i) && !spec.scenes[i].image)
+    const items = need.filter((i) => !fellBack.has(i) && !keepRejected.has(i) && !spec.scenes[i].image)
       .map((i) => ({ i, file: path.join(base, 'images', `${spec.slug}-${i}.jpg`), prompt: spec.scenes[i].prompt }));
     const kept = keepPictures(items, { slug: spec.slug, log: (m) => console.log(m) });
     if (kept.length) console.log(`picture library: kept ${kept.length} (${kept.map((f) => path.basename(path.dirname(f))).join(', ')})`);

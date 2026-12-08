@@ -5,12 +5,14 @@
 // (klein, then schnell), Kaggle FLUX, the owner's real stills or the temple's real photos, animate/frames.mjs
 // fallbackImage() shows a library picture of the deity its scene names (else of the Short's main deity) instead of the
 // plain stand-in, so the picture gate (story/picture-gate.mjs, unchanged) does not stop the upload.
+// Only pictures the deity look check (scripts/deity-check.mjs) passed and that show the deity alone are kept.
 // Never a different deity: a scene that names two or more deities is not kept, and a picture is only taken from the
 // folder of a deity named in the scene or, for a scene with no deity (a close-up of a bhakt, a diya), the Short's most
 // named deity. The deity names come from scripts/deity-looks.mjs.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readCheck } from './deity-check.mjs';
 import { deitiesIn, deityLooks } from './deity-looks.mjs';
 
 export const LIBRARY_MAX = 4; // ~150 KB each: about 40 deities x 4 = ~24 MB at most, no churn (full folders take no more)
@@ -47,6 +49,10 @@ export function keepPictures(items, { slug, today = new Date().toISOString().sli
     try {
       const keys = deitiesIn(it.prompt || '');
       if (keys.length !== 1 || !fs.existsSync(it.file) || fs.statSync(it.file).size < 20e3) continue;
+      // Only a picture the deity look check passed, showing the deity alone (it stands in for any scene of that deity:
+      // Vidur or a bhakt beside Shri Krishna would not fit another story). 9 Dec 2026: 4 Hanuman pictures with a beard.
+      const c = readCheck(it.file);
+      if (!c?.checked || !c.ok || (c.others ?? 1) > 0 || (c.visible && !c.visible.includes(keys[0]))) continue;
       const dir = libraryDir(keys[0], root);
       if (jpgs(dir).length >= LIBRARY_MAX) continue;
       const name = `${slug}-${it.i}.jpg`.replace(/[^\w.-]/g, '_');

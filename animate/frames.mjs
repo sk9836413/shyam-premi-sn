@@ -4,6 +4,10 @@
 //      schnell when klein fails (scripts/flux.mjs; repo variable IMAGE_MODEL=schnell = schnell only);
 //   2. Kaggle GPU FLUX.1-schnell (Apache-2.0, GGUF Q6_K, animate/kaggle/flux_frames.py) for everything still missing,
 //      in ONE short session (private kernel sps-frames-<slot>, ~5.5 min setup + ~1 min per 1024 px image on a T4);
+//   Deity look check (scripts/deity-check.mjs, 8 Dec 2026): every picture of a deity, from any source, is checked by a
+//      vision model against automation/deity-looks.json; a wrong one is made again with Workers AI (klein first) within
+//      the budget, else it is marked (<image>.check.json ok:false) and the renderers show a stand-in. In a --kaggle-first
+//      run the deity pictures still go to Workers AI first (the best model for them), the rest to Kaggle.
 //   3. fallbackImage() below (the renderers call it): the AI picture bank (brand/photo-bank: Khatu Shyam ji sheesh,
 //      festival keys), the picture library (brand/photo-bank/deity-<key>: earlier Shorts' pictures of the same deity,
 //      scripts/picture-library.mjs, no quota), the spec temple's licence-safe real photos (footage/), else a plain
@@ -31,6 +35,7 @@ import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { checkPictures, checkedDeities, readCheck, verifiedFlux, writeCheck } from '../scripts/deity-check.mjs';
 import { deitiesIn, deityPrompt } from '../scripts/deity-looks.mjs';
 import { libraryPicture } from '../scripts/picture-library.mjs';
 import { photosFor } from '../scripts/real-photos.mjs';
@@ -138,10 +143,12 @@ function wanted(specFile, mode, visualsDir) {
 
 // ---- 1. Workers AI ------------------------------------------------------------------------------------------------
 // klein first, schnell when klein fails; err.exhausted on 4006. Returns { model, neurons } (the neurons the budget counts).
-async function workersAi(job, log = () => {}) {
-  const got = await workersFlux(job.prompt, { w: job.w || 1024, h: job.h || 1024, log: (m) => log(`image ${job.id}: ${m}`) });
+// The deity look check runs on the new picture and makes it again while it is wrong (canSpend: the neuron budget).
+async function workersAi(job, log = () => {}, canSpend = () => true) {
+  const got = await verifiedFlux(job.prompt, { flux: workersFlux, w: job.w || 1024, h: job.h || 1024, canSpend, log: (m) => log(`image ${job.id}: ${m}`) });
   fs.mkdirSync(path.dirname(job.out), { recursive: true });
   fs.writeFileSync(job.out, got.image);
+  if (got.check) writeCheck(job.out, got.check); else fs.rmSync(`${job.out}.check.json`, { force: true });
   return got;
 }
 
@@ -198,23 +205,36 @@ async function kaggleFrames(jobs, { waitMin, slot }) {
 // ---- main ---------------------------------------------------------------------------------------------------------
 export async function ensureImages(jobs, { kaggleFirst = false, workersAfter = false, kaggle = true, waitMin = 40, slot = 'pilot', dryRun = false, log = console.log, allowance = Infinity } = {}) {
   const todo = jobs.filter((j) => !fs.existsSync(j.out));
-  const ledger = { asked: jobs.length, cached: jobs.length - todo.length, workers_ai: 0, workers_ai_neurons: 0, models: {}, kaggle: 0, missing: 0, exhausted: false, allowance, held: 0 };
+  const ledger = { asked: jobs.length, cached: jobs.length - todo.length, workers_ai: 0, workers_ai_neurons: 0, models: {}, kaggle: 0, missing: 0, exhausted: false, allowance, held: 0,
+    deity: { checked: 0, wrong: 0, fixed: 0, stand_in: 0, unchecked: 0 } };
   // The allowance is in schnell pictures (scripts/resource-budget.mjs, NEURONS_PER_IMAGE each); it is spent in neurons,
   // so the cheaper klein pictures make more of them in the same neurons (a run never counts more than before).
   const budget = allowance * NEURONS_PER_IMAGE;
   const next = (j) => neuronsFor(modelOrder()[0], { w: j.w || 1024, h: j.h || 1024 });
   const allowed = (j) => ledger.workers_ai_neurons + next(j) <= budget || (ledger.held++, false);
-  const made = (j, got) => {
+  const canSpend = (n) => ledger.workers_ai_neurons + n <= budget;
+  const spent = (j, got) => {
     ledger.workers_ai++; ledger.workers_ai_neurons += got.neurons; ledger.models[got.model] = (ledger.models[got.model] || 0) + 1;
     j.source = `workers-ai:${got.model}`;
+    if (got.exhausted) ledger.exhausted = true;
+  };
+  const made = (j, got) => {
+    spent(j, got);
+    const c = got.check;
+    if (c?.checked) { ledger.deity.checked++; if (got.tries > 1) ledger.deity.wrong++; if (got.tries > 1 && c.ok) ledger.deity.fixed++; if (!c.ok) ledger.deity.stand_in++; }
+    else if (c) ledger.deity.unchecked++;
   };
   if (dryRun) { log(JSON.stringify({ dryRun: true, todo: todo.map((j) => ({ id: j.id, out: path.relative(ROOT, j.out) })) })); return ledger; }
-  const canWorkers = process.env.MEDIA_URL && process.env.MEDIA_TOKEN && !kaggleFirst && process.env.SPS_WORKERS_AI !== '0';
+  const workersEnv = Boolean(process.env.MEDIA_URL && process.env.MEDIA_TOKEN && process.env.SPS_WORKERS_AI !== '0');
+  const canWorkers = workersEnv && !kaggleFirst;
+  // The best model first for a deity picture (owner, 8 Dec 2026), also in a --kaggle-first run: Kaggle FLUX.1 schnell drew
+  // Hanuman ji with a human face and a beard in all 4 pictures of the 9 Dec Short. Never in a pilot (--kaggle only).
+  const deityFirst = workersEnv && kaggleFirst && workersAfter;
   const left = [];
   for (const j of todo) {
-    if (!canWorkers || ledger.exhausted || !allowed(j)) { left.push(j); continue; }
+    if (!(canWorkers || (deityFirst && checkedDeities(j.prompt).length)) || ledger.exhausted || !allowed(j)) { left.push(j); continue; }
     try {
-      made(j, await workersAi(j, log));
+      made(j, await workersAi(j, log, canSpend));
     } catch (e) {
       log(`image ${j.id}: ${e.message}`);
       if (e.exhausted) ledger.exhausted = true;
@@ -232,7 +252,31 @@ export async function ensureImages(jobs, { kaggleFirst = false, workersAfter = f
   if (kaggleFirst && workersAfter && process.env.MEDIA_URL && process.env.MEDIA_TOKEN && process.env.SPS_WORKERS_AI !== '0') {
     for (const j of left.filter((x) => x.source !== 'kaggle')) {
       if (ledger.exhausted || !allowed(j)) break;
-      try { made(j, await workersAi(j, log)); } catch (e) { log(`image ${j.id}: ${e.message}`); if (e.exhausted) ledger.exhausted = true; }
+      try { made(j, await workersAi(j, log, canSpend)); } catch (e) { log(`image ${j.id}: ${e.message}`); if (e.exhausted) ledger.exhausted = true; }
+    }
+  }
+  // Deity look check of the pictures no Workers AI call checked (Kaggle, or cached from an earlier run): a wrong one is
+  // made again with Workers AI when this run may use it, else marked so the renderers show a stand-in.
+  const unchecked = jobs.filter((j) => fs.existsSync(j.out) && !readCheck(j.out) && checkedDeities(j.prompt).length && !String(j.source || '').startsWith('workers-ai'));
+  if (unchecked.length && !dryRun) {
+    const res = await checkPictures(unchecked.map((j) => ({ id: j.id, file: j.out, prompt: j.prompt })), { log });
+    for (const j of unchecked) {
+      const c = res.get(j.id);
+      if (!c) continue;
+      writeCheck(j.out, c);
+      if (!c.checked) { ledger.deity.unchecked++; continue; }
+      ledger.deity.checked++;
+      if (c.ok) continue;
+      ledger.deity.wrong++;
+      log(`image ${j.id} (${j.source || 'cached'}): deity check failed: ${c.problems.join('; ')}`);
+      if (workersEnv && (!kaggleFirst || workersAfter) && !ledger.exhausted && allowed(j)) {
+        try {
+          const got = await workersAi(j, log, canSpend);
+          spent(j, got);
+          if (got.check?.ok !== false) { ledger.deity.fixed++; continue; }
+        } catch (e) { log(`image ${j.id}: ${e.message}`); if (e.exhausted) ledger.exhausted = true; }
+      }
+      if (!readCheck(j.out)?.ok) ledger.deity.stand_in++;
     }
   }
   ledger.missing = left.filter((j) => !j.source).length;
@@ -268,7 +312,8 @@ if (MAIN) {
   const line = `- Images (${slot}): ${ledger.asked} needed, ${ledger.cached} cached, Workers AI ${ledger.workers_ai} (${Object.entries(ledger.models).map(([m, n]) => `${m} ${n}`).join(', ') || 'none'}; ~${ledger.workers_ai_neurons} neurons counted)` +
     `${ledger.exhausted ? ' then 4006 (daily neurons used up)' : ''}, Kaggle FLUX ${ledger.kaggle}` +
     `${ledger.kaggle_detail?.session_s ? ` (${Math.round(ledger.kaggle_detail.session_s / 60)} GPU-min)` : ''}, left for bank/photo fallback ${ledger.missing}` +
-    `${ledger.held ? `; ${ledger.held} held back by the neuron budget (${budget.why})` : ''}`;
+    `${ledger.held ? `; ${ledger.held} held back by the neuron budget (${budget.why})` : ''}` +
+    `; deity check: ${ledger.deity.checked} checked, ${ledger.deity.wrong} wrong, ${ledger.deity.fixed} made again right, ${ledger.deity.stand_in} get a stand-in${ledger.deity.unchecked ? `, ${ledger.deity.unchecked} not checked (vision model busy)` : ''}`;
   console.log(line);
   console.log(JSON.stringify(ledger));
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${line}\n`);

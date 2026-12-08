@@ -7,6 +7,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import { writeCheck } from './deity-check.mjs';
 import { deitiesIn, deityLooks, deityNever, deityPrompt } from './deity-looks.mjs';
 import { LIBRARY_MAX, LIBRARY_SEED, keepPictures, libraryDir, libraryPicture, libraryPrompt, libraryWants, mainDeity } from './picture-library.mjs';
 
@@ -84,7 +85,8 @@ describe('deityPrompt: the look goes into the prompt once', () => {
 
 describe('picture library: a picture source with no quota, never another deity', () => {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'lib-'));
-  const jpg = (name) => { const f = path.join(root, name); fs.writeFileSync(f, Buffer.alloc(30e3, 1)); return f; };
+  // every picture here passed the deity look check alone (scripts/deity-check.test.mjs tests the ones that did not)
+  const jpg = (name) => { const f = path.join(root, name); fs.writeFileSync(f, Buffer.alloc(30e3, 1)); writeCheck(f, { checked: true, ok: true, problems: [], others: 0 }); return f; };
   test('keeps only pictures of ONE deity, at most LIBRARY_MAX a deity', () => {
     const items = [
       { i: 0, file: jpg('a.jpg'), prompt: 'Shri Ram smiling, yellow pitambar' },

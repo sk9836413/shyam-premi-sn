@@ -25,6 +25,7 @@ import { coverWords, longThumbs } from './cover.mjs';
 import { drawLines, fitText, fontInfo, textGate } from './glyphs.mjs';
 import { fallbackImage, iconography } from '../animate/frames.mjs';
 import { workersFlux } from '../scripts/flux.mjs';
+import { rejected, verifiedFlux, writeCheck } from '../scripts/deity-check.mjs';
 import { workersAiHeld } from '../scripts/resource-budget.mjs';
 import { lookLine, speakerVoice } from '../scripts/speakers.mjs';
 
@@ -116,7 +117,16 @@ async function image(img, i) {
   if (photoOf.has(i)) return photoOf.get(i).file;
   if (img.file) return path.resolve(base, img.file);
   const file = path.join(base, 'images', `${spec.slug}-img${i}.jpg`);
-  if (fs.existsSync(file)) return file;
+  // Deity look check (scripts/deity-check.mjs): a picture marked wrong gives way to a stand-in, never to the plain background.
+  const checked = () => {
+    if (!rejected(file)) return file;
+    const fb = fallbackImage(spec, img.prompt, i, work);
+    if (fb.source === 'plain') return file;
+    console.log(`::warning::image ${i}: deity check: wrong look; using ${fb.source}`);
+    fbOf.set(i, fb);
+    return fb.file;
+  };
+  if (fs.existsSync(file)) return checked();
   // Workers AI out of neurons (4006): animate/frames.mjs --long normally made the image on the Kaggle GPU first; whatever
   // is still missing gets a bank picture / real photo / plain background (animate/frames.mjs fallbackImage), never a failure.
   const standIn = (why) => {
@@ -131,12 +141,13 @@ async function image(img, i) {
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
       // FLUX.2 klein 4B first, FLUX.1 schnell when klein fails (scripts/flux.mjs; repo variable IMAGE_MODEL=schnell = schnell only)
-      const got = await workersFlux(`${iconography(img.prompt)}.${lookLine(img, spec)} Wide cinematic composition with the main subject in the middle band. ${spec.style}`,
-        { log: (m) => console.log(`image ${i}: ${m}`) });
+      const got = await verifiedFlux(`${iconography(img.prompt)}.${lookLine(img, spec)} Wide cinematic composition with the main subject in the middle band. ${spec.style}`,
+        { flux: workersFlux, log: (m) => console.log(`image ${i}: ${m}`) });
       fs.writeFileSync(file, got.image);
+      if (got.check) writeCheck(file, got.check);
       generated++;
       neurons += got.neurons;
-      return file;
+      return checked();
     } catch (e) {
       last = e;
       if (/4006|allocation|neurons/i.test(e.message)) { workersAiDown = true; break; }

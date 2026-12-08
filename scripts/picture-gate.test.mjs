@@ -38,7 +38,7 @@ test('render-story runs the gate before the render and stops with exit 3 (nothin
   assert.ok(at > 0);
   assert.ok(at > src.indexOf("process.argv.includes('--prepare')"), 'after the --prepare step (Kaggle frames come first)');
   assert.ok(at < src.indexOf('Still path (and fallback)'), 'before the scenes are rendered');
-  assert.match(src.slice(at, at + 900), /process\.exit\(3\)/);
+  assert.match(src.slice(at, at + 1800), /process\.exit\(3\)/); // after the deity check's plain-gate rescue (8 Dec 2026)
 });
 
 test('render-long runs the same gate after its images, before any clip is made', () => {
