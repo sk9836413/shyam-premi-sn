@@ -520,3 +520,4 @@
 - 2026-12-08-evening-dakshineswar-kali-mandir-darshan | claim: 2026-12-08 evening by run 47992533180.1 at 2026-12-08T05:37:39.121Z
 - 2026-12-08-evening-dakshineswar-kali-mandir-darshan | youtube: https://youtube.com/shorts/JJkkFUxGMco (public at 2026-12-08T13:30:00.000Z) | social: fb: https://www.facebook.com/reel/1065585683216497 (scheduled 2026-12-08T15:00:00.000Z) | ig: pending 2026-12-08T13:30:00.000Z
 - 2026-12-09-morning-budhvar-ganesh | claim: 2026-12-09 morning by run 47992533180.1 at 2026-12-08T06:42:04.676Z
+- 2026-12-09-morning-budhvar-ganesh | youtube: https://youtube.com/shorts/bc-38eagvnA (public at 2026-12-09T00:30:00.000Z) | status variant, made 08 Dec 12:12 IST | social: fb: https://www.facebook.com/reel/1132240609576695 (scheduled 2026-12-09T00:30:00.000Z) | ig: pending 2026-12-09T00:30:00.000Z
