@@ -50,15 +50,18 @@ const MOVIE = ['movie', 'kalyug', 'kailash', 'krishna-pov'].includes(SLOT);
 // frames-<slot>: FLUX.1-schnell start frames / story images on the GPU when Workers AI is out of neurons (animate/frames.mjs,
 // kernel animate/kaggle/frames_kernel.py, dataset built by frames.mjs and sent with `upload`).
 const FRAMES = SLOT.startsWith('frames-');
-const DATASET = SLOT === 'long' ? 'sps-tts-inputs-long' : MOVIE ? `sps-${SLOT}-inputs` : CHAR ? `sps-char-inputs-${SLOT.slice(5)}`
+// s2v: PILOT only (owner, 8 Dec 2026), Wan2.2-S2V-14B audio-driven talking clips (animate/kaggle/s2v_kernel.py, dataset
+// built by .github/workflows/s2v-test.yml), kernel sps-pilot-s2v. Never used by a production slot.
+const S2V = SLOT === 's2v';
+const DATASET = S2V ? 'sps-pilot-s2v-inputs' : SLOT === 'long' ? 'sps-tts-inputs-long' : MOVIE ? `sps-${SLOT}-inputs` : CHAR ? `sps-char-inputs-${SLOT.slice(5)}`
   : FRAMES ? `sps-frames-inputs-${SLOT.slice(7)}` : `sps-animate-inputs-${SLOT}`;
-const KERNEL = SLOT === 'long' ? 'sps-tts-long' : MOVIE ? `sps-${SLOT}` : CHAR ? `sps-${SLOT}` : FRAMES ? `sps-${SLOT}` : `sps-animate-${SLOT}`;
-const CODE = MOVIE ? path.join(DIR, '..', 'story', 'movie_kernel.py') : CHAR ? path.join(DIR, '..', 'characters', 'kaggle', 'lipsync_daily.py')
+const KERNEL = S2V ? 'sps-pilot-s2v' : SLOT === 'long' ? 'sps-tts-long' : MOVIE ? `sps-${SLOT}` : CHAR ? `sps-${SLOT}` : FRAMES ? `sps-${SLOT}` : `sps-animate-${SLOT}`;
+const CODE = S2V ? path.join(DIR, 'kaggle', 's2v_kernel.py') : MOVIE ? path.join(DIR, '..', 'story', 'movie_kernel.py') : CHAR ? path.join(DIR, '..', 'characters', 'kaggle', 'lipsync_daily.py')
   : FRAMES ? path.join(DIR, 'kaggle', 'frames_kernel.py') : path.join(DIR, 'kaggle', 'animate.py');
 // Every GPU kernel of both channels (one Kaggle account): `lock` waits while any other one runs.
 // (facts: the "pauranik facts" Short, scripts/facts.mjs; loop: the bhajan loop / veer Shorts, scripts/loop.mjs)
 const ALL_KERNELS = [...['morning', 'evening', 'noon', 'status', 'daily', 'facts', 'loop'].map((x) => `sps-animate-${x}`), 'sps-tts-long',
-  'sps-char-shyam', 'sps-char-epifive', 'sps-char-anim', 'sps-movie', 'sps-kalyug', 'sps-kailash', 'sps-krishna-pov', 'sps-music',
+  'sps-char-shyam', 'sps-char-epifive', 'sps-char-anim', 'sps-pilot-s2v', 'sps-movie', 'sps-kalyug', 'sps-kailash', 'sps-krishna-pov', 'sps-music',
   ...['morning', 'evening', 'noon', 'status', 'long', 'photos', 'veo', 'pilot', 'facts', 'loop'].map((x) => `sps-frames-${x}`)];
 const stateOf = (out) => (out.match(/status "(?:KernelWorkerStatus\.)?(\w+)"/i)?.[1] || '').toUpperCase();
 const args = process.argv.slice(2);
@@ -226,7 +229,7 @@ export function framePrompt(s, spec) {
 async function upload() {
   const out = DATA_DIR;
   // The lip-sync kernel upscales its clips with the same enhance.py (Real-ESRGAN); the frames kernel needs neither.
-  if (!FRAMES) {
+  if (!FRAMES && !S2V) {
     fs.copyFileSync(path.join(DIR, 'kaggle', 'enhance.py'), path.join(out, 'enhance.py'));
     await esrWeights(out);
   }

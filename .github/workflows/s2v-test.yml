@@ -1,0 +1,92 @@
+# PILOT (owner, 8 Dec 2026): Wan2.2-S2V-14B talking clips on Kaggle (animate/kaggle/s2v_kernel.py, kernel sps-pilot-s2v)
+# for two Kalyug cast portraits with an edge-tts line each (Chintu, and Bal Ganesh, whom MuseTalk cannot lip-sync).
+# TEST ONLY: nothing is uploaded or posted. Production keeps Kaggle first: the run waits until no daily.yml run is in
+# progress and no other sps kernel is running or queued, and stops if under 10 GPU hours are left this week. The clips
+# (with the voice added) and the MuseTalk clips of the same characters are the artifact; timings are in the summary.
+name: S2V lip-sync pilot
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_minutes:
+        description: 'GPU minutes the Kaggle session may use'
+        default: '140'
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: s2v-test
+  cancel-in-progress: false
+
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      GH_TOKEN: ${{ github.token }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      SPS_SLOT: s2v
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q 'kaggle>=2.2' six edge-tts
+      - name: Production first (daily.yml runs, other Kaggle kernels, weekly quota)
+        run: |
+          for i in $(seq 1 150); do  # up to 150 min for the evening runs and any Short being remade (remake-short.yml)
+            n=0
+            for wf in daily.yml remake-short.yml; do
+              for st in in_progress queued; do n=$(( n + $(gh run list --workflow $wf --status $st -L 20 --json databaseId --jq length) )); done
+            done
+            [ "$n" = 0 ] && break
+            echo "waiting: $n production run(s) in progress or queued"; sleep 60
+          done
+          node animate/kaggle.mjs quota --min 10 > quota.json || { echo "::error::under 10 Kaggle GPU hours left: $(cat quota.json)"; exit 1; }
+          echo "- Kaggle quota before: $(cat quota.json)" >> "$GITHUB_STEP_SUMMARY"
+          node animate/kaggle.mjs lock --minutes 120 --stuck-minutes 60
+      - name: Inputs (portraits + edge-tts voice lines)
+        run: |
+          D=animate/dataset; rm -rf $D; mkdir -p $D out/s2v
+          cp characters/kalyug/chintu.png characters/kalyug/bal-ganesh.png $D/
+          edge-tts --voice hi-IN-MadhurNeural --rate=+6% --pitch=+24Hz --text "मम्मी, आज मैं मंदिर जाकर गणेश जी को लड्डू चढ़ाऊँगा, फिर सबको प्रसाद बाँटूँगा!" --write-media chintu.mp3
+          edge-tts --voice hi-IN-SwaraNeural --rate=+8% --pitch=+38Hz --text "चिंटू, सच्चे मन से की गई सेवा ही सबसे बड़ी पूजा है।" --write-media bal-ganesh.mp3
+          for v in chintu bal-ganesh; do ffmpeg -v error -y -i $v.mp3 -ac 1 -ar 16000 $D/$v.wav; cp $D/$v.wav out/s2v/; done
+          node -e '
+            const fs = require("fs");
+            const jobs = [
+              { id: "chintu", image: "chintu.png", audio: "chintu.wav", seed: 7,
+                prompt: "A cute 3D animated cartoon Indian boy talking happily and excitedly to the camera, clear natural lip movement matching his words, small expressive head nods and hand gestures, warm cosy home background, soft light, Pixar-like style" },
+              { id: "bal-ganesh", image: "bal-ganesh.png", audio: "bal-ganesh.wav", seed: 11,
+                prompt: "Cute 3D animated cartoon Bal Ganesh, the elephant-headed child deity with a small curved trunk, speaking gently and lovingly to the camera, natural mouth movement under the trunk, calm blessing hand gesture, soft divine glow, warm temple background, Pixar-like style" },
+            ];
+            fs.writeFileSync("animate/dataset/jobs.json", JSON.stringify({ stamp: `s2v-${Date.now()}`, settings: { s2v: { max_minutes: Number(process.env.MAXM) } }, jobs }, null, 2));
+          '
+        env:
+          MAXM: ${{ inputs.max_minutes }}
+      - name: Kaggle (upload, push, wait, fetch)
+        run: |
+          node animate/kaggle.mjs upload
+          node animate/kaggle.mjs push --queue-minutes 90 --retry-minutes 60
+          node animate/kaggle.mjs wait --minutes $(( ${{ inputs.max_minutes }} + 100 )) --queue-minutes 90 | tee wait.json || true
+          node animate/kaggle.mjs fetch --to out/s2v | tee out/s2v/fetch.json
+          cp animate/kaggle-out/results.json out/s2v/results.json 2>/dev/null || true
+      - name: Voice on the clips + summary
+        if: always()
+        run: |
+          for v in chintu bal-ganesh; do
+            [ -f out/s2v/$v.mp4 ] && ffmpeg -v error -y -i out/s2v/$v.mp4 -i out/s2v/$v.wav -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -b:a 160k -shortest out/s2v/$v-with-voice.mp4
+          done
+          mkdir -p out/s2v/musetalk && cp characters/kalyug/clips/chintu.mp4 characters/kalyug/clips/bal-ganesh-talk.mp4 out/s2v/musetalk/ 2>/dev/null || true
+          { echo "### Wan2.2-S2V-14B pilot"; echo; echo '```json'; cat out/s2v/results.json 2>/dev/null | head -c 6000 || echo "no results.json ($(cat wait.json 2>/dev/null))"; echo; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: s2v-pilot
+          path: out/s2v
+          retention-days: 14

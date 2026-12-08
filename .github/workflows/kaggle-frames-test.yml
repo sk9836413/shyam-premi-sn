@@ -25,11 +25,12 @@ concurrency:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 70
+    timeout-minutes: 170
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
       SPS_SLOT: pilot
+      SPS_KAGGLE_QUEUE_MINUTES: '90'  # Kaggle's T4 queue was jammed on 8 Dec (25 min was not enough)
       SPS_KAGGLE_MODEL: ${{ inputs.model }}
       SPS_IMAGE_MODEL: ${{ vars.IMAGE_MODEL }}
       FFMPEG_PATH: ffmpeg
@@ -51,7 +52,7 @@ jobs:
             { "id": "vidur", "out": "out/kt/vidur.jpg", "seed": 17, "prompt": "Shri Krishna sitting on the floor of Vidur's simple hut eating plain saag from a leaf plate, Vidur serving with joy, devotional Indian painting, oil lamp light" }
           ]
           EOF
-          node animate/frames.mjs --jobs out/kt/jobs.json --kaggle --no-budget --wait 50 2>&1 | tee out/kt/run.log
+          node animate/frames.mjs --jobs out/kt/jobs.json --kaggle --no-budget --wait 140 2>&1 | tee out/kt/run.log
       - name: Summary
         if: always()
         run: |

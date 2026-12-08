@@ -194,8 +194,10 @@ async function kaggleFrames(jobs, { waitMin, slot }) {
   fs.writeFileSync(path.join(ds, 'jobs.json'), JSON.stringify({ stamp, settings: { flux: kaggleSettings() }, jobs: kj }, null, 2));
   if (!kaggleMjs(['upload'], env).ok) return { error: 'dataset upload failed' };
   // No `lock`: this session is short, and push already retries while the account runs its 2 GPU sessions.
-  if (!kaggleMjs(['push', '--queue-minutes', '25', '--retry-minutes', '30'], env).ok) return { error: 'kernel push failed' };
-  const w = kaggleMjs(['wait', '--minutes', String(waitMin), '--queue-minutes', '25'], env);
+  // SPS_KAGGLE_QUEUE_MINUTES: how long the session may sit in Kaggle's queue (25; a test run at night may wait longer).
+  const qm = String(Number(process.env.SPS_KAGGLE_QUEUE_MINUTES) || 25);
+  if (!kaggleMjs(['push', '--queue-minutes', qm, '--retry-minutes', '30'], env).ok) return { error: 'kernel push failed' };
+  const w = kaggleMjs(['wait', '--minutes', String(waitMin), '--queue-minutes', qm], env);
   const tmp = path.join(DIR, 'kaggle-frames');
   fs.rmSync(tmp, { recursive: true, force: true });
   const f = kaggleMjs(['fetch', '--to', tmp], env);
@@ -254,7 +256,7 @@ export async function ensureImages(jobs, { kaggleFirst = false, workersAfter = f
   }
   const hasKaggle = process.env.KAGGLE_API_TOKEN || process.env.KAGGLE_CLI || fs.existsSync(path.join(process.env.HOME || process.env.USERPROFILE || '', '.kaggle'));
   if (left.length && kaggle && hasKaggle) {
-    log(`${left.length} image(s) left for Kaggle FLUX.1-schnell (sps-frames-${slot})`);
+    log(`${left.length} image(s) left for Kaggle ${kaggleSettings().model === 'klein' ? 'FLUX.2 klein 4B' : 'FLUX.1-schnell'} (sps-frames-${slot})`);
     const k = await kaggleFrames(left, { waitMin, slot });
     ledger.kaggle = k.made || 0;
     ledger.kaggle_detail = k;
