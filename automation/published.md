@@ -509,3 +509,4 @@
 - 2026-12-08-dhandhan-tida-gela-dadi-darshan | youtube: https://youtube.com/shorts/d3WnmXWS3x0 (public at 2026-12-08T05:00:00.000Z) | daily darshan Short (dhandhan), made 07 Dec 18:51 IST | social: fb: https://www.facebook.com/reel/1183394964377745 (scheduled 2026-12-08T13:00:00.000Z) | ig: pending 2026-12-08T05:00:00.000Z
 - 2026-12-07-evening-karni-mata-deshnoke-emotional | instagram: https://www.instagram.com/reel/DgpijTrMNlg/
 - 2026-12-08-status-margashirsha-amavasya | instagram: https://www.instagram.com/reel/DgqIUcexP_X/
+- 2026-12-08-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgqxhB8BtuC/
