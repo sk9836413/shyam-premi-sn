@@ -530,3 +530,4 @@
 - 2026-12-09-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/8PhsUMNr67c (public at 2026-12-09T01:00:00.000Z) | daily darshan Short (shyamdaily), made 08 Dec 18:48 IST | social: fb: https://www.facebook.com/reel/1655841289012558 (scheduled 2026-12-09T04:00:00.000Z) | ig: pending 2026-12-09T01:00:00.000Z
 - 2026-12-09-vichar-jaki-rahi-bhavna-jaisi-prabhu-murat-dekhi | claim: 2026-12-09 vichar by run 48068410328.1 at 2026-12-08T13:18:59.343Z
 - 2026-12-09-vichar-jaki-rahi-bhavna-jaisi-prabhu-murat-dekhi | youtube: https://youtube.com/shorts/03vpUt76UQ8 (public at 2026-12-09T03:30:00.000Z) | vichar Short, made 08 Dec 18:49 IST
+- 2026-12-09-ranisati-rani-sati-dadi-darshan | claim: 2026-12-09 ranisati by run 48068406870.1 at 2026-12-08T13:19:49.536Z
