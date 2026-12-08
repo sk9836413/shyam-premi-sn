@@ -514,3 +514,4 @@
 - 2026-12-08-morning-shani-shingnapur-darshan | claim: 2026-12-08 morning by run 47969090453.1 at 2026-12-08T03:17:52.307Z
 - 2026-12-08-morning-shani-shingnapur-darshan | youtube: https://youtube.com/shorts/CEhD3bK-qGo | social: fb: https://www.facebook.com/reel/1170827165341236 (scheduled 2026-12-08T05:00:00.000Z) | ig: https://www.instagram.com/reel/DgrBVRIhecG/ | animated 3/4
 - 2026-12-08-status-margashirsha-amavasya-trial | instagram: https://www.instagram.com/reel/DgrCrjkzGjY/ (trial reel, SS_PERFORMANCE)
+- 2026-12-08-jab-02-barbarik-sheesh-daan | youtube: https://youtube.com/shorts/hpLJ4B3BAaI (public at 2026-12-08T02:30:00.000Z) | facts jab/cinematic, 60 s, made 07 Dec 19:16 IST | social: fb: https://www.facebook.com/reel/1146127031643084 (scheduled 2026-12-08T02:30:00.000Z) | ig: pending 2026-12-08T02:30:00.000Z

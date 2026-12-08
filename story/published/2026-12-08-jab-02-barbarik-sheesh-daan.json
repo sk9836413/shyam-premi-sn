@@ -1,0 +1,112 @@
+{
+  "format": "facts",
+  "series": "jab",
+  "variant": "jab",
+  "slot": "jab",
+  "art": "cinematic",
+  "release": "2026-12-08",
+  "publish_at": "08:00",
+  "topic": "jab-02-barbarik-sheesh-daan",
+  "slug": "2026-12-08-jab-02-barbarik-sheesh-daan",
+  "title": "Jab Shri Krishna ne maanga sheesh ka daan",
+  "kicker": "Pauranik Katha 2",
+  "playlist": "Jab... | Pauranik Katha ke Bade Pal",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "hyper-real cinematic epic, golden hour light, rich colours, dramatic depth, traditional Indian setting, no text, no letters, no writing",
+  "hook": "Shri Krishna ne maanga sheesh ka daan",
+  "cover": "शीश का दान",
+  "source": "Khatu Shyam parampara; Barbarik ka ullekh Skanda Purana mein",
+  "deity": "Shri Krishna / Khatu Shyam parampara",
+  "summary": "Pauranik Katha 2: Khatu Shyam parampara ke anusaar Shri Krishna ne ek veer se sheesh ka daan maanga; Barbarik ka ullekh Skanda Purana mein",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of dark-complexioned Shri Krishna with a peacock feather crown and a calm, deep, serious gaze, golden dawn light on his face, Kurukshetra plain blurred behind, no text",
+      "tts": "जब श्रीकृष्ण ने एक वीर से उसका शीश ही दान में माँग लिया!",
+      "sub": "Jab Shri Krishna ne ek veer se uska sheesh hi daan mein maang liya!",
+      "motion": "in",
+      "animate": "golden dawn light glows softly and the peacock feather sways gently"
+    },
+    {
+      "beat": "setup",
+      "prompt": "the vast Kurukshetra plain at dawn seen from a hilltop, two armies as distant silhouettes, golden light rising over the hills, a bow and glowing arrows resting on a rock, no text",
+      "tts": "कहते हैं, भीम के पोते बर्बरीक कुरुक्षेत्र की ओर चले।",
+      "sub": "Kehte hain, Bhim ke pote Barbarik Kurukshetra ki or chale.",
+      "motion": "pan"
+    },
+    {
+      "beat": "setup",
+      "prompt": "a great peepal tree on a hilltop at dawn with a small hole in every leaf, a bow and glowing arrows resting on a rock beside it, an old brahmin with a staff and a tilak standing under the tree seen from behind, no text",
+      "tts": "वचन था, वे हारते पक्ष से लड़ेंगे। श्रीकृष्ण ब्राह्मण बनकर मिले।",
+      "sub": "Vachan tha, ve haarte paksh se ladenge. Shri Krishna brahmin bankar mile.",
+      "motion": "in"
+    },
+    {
+      "beat": "tension",
+      "prompt": "close-up of the old brahmin, Shri Krishna in disguise, dark-complexioned, with a staff and a tilak and a quiet knowing smile, beneath a peepal tree whose every leaf has a small hole, golden morning light, no text",
+      "tts": "पीपल का हर पत्ता बिंध गया। कहते हैं, एक पत्ता श्रीकृष्ण के पैर के नीचे छिपा था।",
+      "sub": "Peepal ka har patta bindh gaya. Kehte hain, ek patta Shri Krishna ke pair ke neeche chhipa tha.",
+      "motion": "in",
+      "animate": "peepal leaves flutter gently in the morning breeze"
+    },
+    {
+      "beat": "tension",
+      "prompt": "dark-complexioned Shri Krishna as an old brahmin with a staff and tilak, thoughtful, looking out over the Kurukshetra plain at dawn from the hilltop, distant armies in silhouette, no text",
+      "tts": "श्रीकृष्ण समझ गए, यह वचन युद्ध का पलड़ा पलटता रहेगा। तब उन्होंने दान माँगा।",
+      "sub": "Shri Krishna samajh gaye, yeh vachan yuddh ka palda palatta rahega. Tab unhone daan maanga.",
+      "motion": "out"
+    },
+    {
+      "beat": "tension",
+      "prompt": "a garland of red roses and a bow resting on a rock on the hilltop, a still golden beam of dawn light falling on them, the Kurukshetra plain far below, no people, no text",
+      "tts": "उन्होंने कहा, मुझे तुम्हारा शीश चाहिए।",
+      "sub": "Unhone kaha, mujhe tumhara sheesh chahiye.",
+      "motion": "in"
+    },
+    {
+      "beat": "payoff",
+      "reveal": true,
+      "prompt": "Shri Krishna revealed in his divine form, dark-complexioned, peacock feather crown, yellow silk garments, radiant golden light filling the sky above the hilltop at dawn, hands raised in blessing, a rose garland on a rock below, no text",
+      "tts": "वीर ने शीश दान कर दिया। श्रीकृष्ण बोले, कलियुग में तुम मेरे नाम से पूजे जाओगे।",
+      "sub": "Veer ne sheesh daan kar diya. Shri Krishna bole, Kaliyug mein tum mere naam se pooje jaoge.",
+      "motion": "out"
+    },
+    {
+      "beat": "payoff",
+      "prompt": "a lone hilltop at golden sunrise overlooking the whole Kurukshetra plain with distant army silhouettes, a rose garland on a rock glowing in warm light, divine golden rays, no people, no text",
+      "tts": "कहते हैं, उनका शीश पहाड़ी पर रखा गया, जहाँ से उसने पूरा युद्ध देखा।",
+      "sub": "Kehte hain, unka sheesh pahadi par rakha gaya, jahan se usne poora yuddh dekha.",
+      "motion": "pan"
+    },
+    {
+      "beat": "source",
+      "source_line": "Khatu Shyam parampara; Barbarik ka ullekh Skanda Purana mein",
+      "prompt": "a serene temple courtyard at dawn with a rose garland, lamps glowing and warm golden light, devotional and peaceful, no people, no text, no letters, no writing",
+      "tts": "यह कथा खाटू श्याम की परंपरा में सुनाई जाती है, बर्बरीक का उल्लेख स्कंद पुराण में है।",
+      "sub": "Khatu Shyam parampara; Barbarik ka ullekh Skanda Purana mein",
+      "motion": "out"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री कृष्ण! क्या आपने कभी खाटू धाम जाकर बाबा के दर्शन किए हैं? ऐसी कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna! Kya aapne kabhi Khatu Dham jakar Baba ke darshan kiye hain? Like, Share aur Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Khatu Shyam parampara: before the war Barbarik (Ghatotkach's son, Bhim's grandson) vowed to fight for the losing side; Shri Krishna, disguised as a brahmin, tested him with a peepal-leaf test, asked for his head as daan, and blessed him with worship under Krishna's own name in Kaliyug; the head watched the war from a hill. The Skanda Purana (Kaumarika Khanda) names Barbarika and has his head watch the battle from a peak, but tells the beheading differently (Krishna does not ask for it as daan), so the daan version is told as parampara.",
+      "source": "Khatu Shyam parampara; Barbarik ka ullekh Skanda Purana mein",
+      "sources": [
+        "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc366053.html",
+        "https://mahabharataonline.com/stories/mahabharata_character.php?id=83"
+      ]
+    }
+  ],
+  "youtube_title": "Jab Shri Krishna ne maanga sheesh ka daan | जब श्रीकृष्ण ने माँगा शीश दान | Pauranik Katha 2 #Shorts",
+  "youtube_description": "Khatu Shyam ki parampara ke anusaar, Shri Krishna ne ek veer se uska sheesh daan mein maanga. Kyun? Dekhiye yeh katha.\nजब श्रीकृष्ण ने माँगा शीश का दान: बर्बरीक की परंपरा कथा।\nSource: Khatu Shyam parampara; Barbarik ka ullekh Skanda Purana mein\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi pauranik kathaon ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#bhakti #katha #krishna #mahabharat",
+  "youtube_tags": "Barbarik ki katha, बर्बरीक की कथा, Shri Krishna sheesh daan, श्रीकृष्ण शीश दान, Mahabharat katha, महाभारत कथा, Skanda Purana, स्कंद पुराण, pauranik katha, पौराणिक कथा, Khatu Shyam parampara, खाटू श्याम परंपरा",
+  "instagram_caption": "Jab Shri Krishna ne ek veer se uska sheesh hi daan mein maang liya! Khatu Shyam parampara ki katha; Barbarik ka ullekh Skanda Purana mein.\nJai Shri Krishna 🙏\n#Krishna #Mahabharat #PauranikKatha #Bhakti",
+  "facebook_caption": "जय श्री कृष्ण 🙏 क्या आप जानते हैं कि श्रीकृष्ण ने एक वीर से उसका शीश दान में क्यों माँगा?\nखाटू श्याम की परंपरा की कथा; बर्बरीक का उल्लेख स्कंद पुराण में है।\n#KhatuShyam #JaiShreeShyam #Krishna"
+}
