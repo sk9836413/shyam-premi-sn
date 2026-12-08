@@ -256,19 +256,38 @@ def cmd_images(a):
         f = f"{a.out}/{key}.jpg"
         if os.path.exists(f) or (is_real and real):
             continue
-        try:
-            req = urllib.request.Request(f"{os.environ['MEDIA_URL']}/ai/flux", method="POST",
-                                         data=json.dumps({"prompt": prompt, "steps": 4}).encode(),
-                                         # Cloudflare answers Python's default User-Agent with 403 (error 1010)
-                                         headers={"Authorization": f"Bearer {os.environ['MEDIA_TOKEN']}", "Content-Type": "application/json",
-                                                  "User-Agent": "shyam-premi-sn/1.0 (+https://github.com/sk9836413/shyam-premi-sn)"})
-            j = json.load(urllib.request.urlopen(req, timeout=120))
-            if not j.get("success"):
-                raise RuntimeError(str(j.get("errors"))[:200])
-            import base64
-            open(f, "wb").write(base64.b64decode(j["result"]["image"])); made += 1
-        except Exception as e:  # the renderer falls back to a calm background for this visual
-            failed.append(key); print(f"image {key} failed: {e}", flush=True)
+        # FLUX.2 klein 4B first, FLUX.1 schnell when klein fails (same order and switch as scripts/flux.mjs:
+        # repo variable IMAGE_MODEL / env SPS_IMAGE_MODEL = schnell -> schnell only, klein -> klein only).
+        choice = os.environ.get("SPS_IMAGE_MODEL", "").strip().lower()
+        bodies = [{"model": "flux-2-klein-4b", "width": 1024, "height": 1024}, {"steps": 4}]
+        if choice in ("schnell", "off", "flux-1-schnell"):
+            bodies = bodies[1:]
+        elif choice in ("klein", "flux-2-klein-4b"):
+            bodies = bodies[:1]
+        errors = []
+        for body in bodies:
+            try:
+                req = urllib.request.Request(f"{os.environ['MEDIA_URL']}/ai/flux", method="POST",
+                                             data=json.dumps({"prompt": prompt, **body}).encode(),
+                                             # Cloudflare answers Python's default User-Agent with 403 (error 1010)
+                                             headers={"Authorization": f"Bearer {os.environ['MEDIA_TOKEN']}", "Content-Type": "application/json",
+                                                      "User-Agent": "shyam-premi-sn/1.0 (+https://github.com/sk9836413/shyam-premi-sn)"})
+                try:
+                    j = json.load(urllib.request.urlopen(req, timeout=120))
+                except urllib.error.HTTPError as he:  # the Worker answers a model error with 502 + JSON
+                    j = json.loads(he.read() or b"{}")
+                if not j.get("success"):
+                    raise RuntimeError(str(j.get("errors"))[:200])
+                import base64
+                open(f, "wb").write(base64.b64decode(j["result"]["image"])); made += 1
+                errors = []
+                break
+            except Exception as e:
+                errors.append(f"{body.get('model', 'flux-1-schnell')}: {e}")
+                if "4006" in str(e) or "neurons" in str(e):  # the day's free neurons are used up: no other model either
+                    break
+        if errors:  # the renderer falls back to a calm background for this visual
+            failed.append(key); print(f"image {key} failed: {' | '.join(errors)}", flush=True)
     print(json.dumps({"images": made, "failed": failed, "footage_clips": len(real)}))
 
 

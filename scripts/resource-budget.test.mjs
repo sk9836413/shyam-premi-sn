@@ -63,27 +63,34 @@ describe('Workers AI neurons: the evening darshan keeps its share', () => {
     assert.equal(workersAiHeld(dir, IST('2026-11-27', '09:00')), false);
     fs.rmSync(dir, { recursive: true, force: true });
   });
-  test('animate/frames.mjs ensureImages stops at the allowance and leaves the marker (no Kaggle, Workers AI mocked)', async () => {
-    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'rb-img-'));
-    const env = { url: process.env.MEDIA_URL, token: process.env.MEDIA_TOKEN };
-    const realFetch = globalThis.fetch;
-    let calls = 0;
-    process.env.MEDIA_URL = 'https://media.invalid';
-    process.env.MEDIA_TOKEN = 'test';
-    globalThis.fetch = async () => { calls++; return { status: 200, json: async () => ({ success: true, result: { image: Buffer.from('jpg').toString('base64') } }) }; };
-    try {
-      const jobs = [0, 1, 2, 3].map((i) => ({ id: String(i), out: path.join(dir, 'images', `s-${i}.jpg`), prompt: `p ${i}` }));
-      const ledger = await ensureImages(jobs, { kaggle: false, allowance: 2, log: () => {} });
-      assert.deepEqual([calls, ledger.workers_ai, ledger.missing], [2, 2, 2]);
-      assert.ok(ledger.held >= 1);
-      assert.equal(workersAiHeld(path.join(dir, 'images')), true);
-    } finally {
-      globalThis.fetch = realFetch;
-      if (env.url === undefined) delete process.env.MEDIA_URL; else process.env.MEDIA_URL = env.url;
-      if (env.token === undefined) delete process.env.MEDIA_TOKEN; else process.env.MEDIA_TOKEN = env.token;
-      fs.rmSync(dir, { recursive: true, force: true });
-    }
-  });
+  // The allowance is in schnell pictures (326 neurons counted each) and is spent in counted neurons (scripts/flux.mjs):
+  // 2 pictures = 652 neurons = 2 schnell pictures (IMAGE_MODEL=schnell, the old path) or 3 klein pictures (209 each).
+  for (const [model, made] of [['schnell', 2], ['', 3]]) {
+    test(`animate/frames.mjs ensureImages stops at the allowance and leaves the marker (${model || 'klein first'}: ${made} of 5; no Kaggle, Workers AI mocked)`, async () => {
+      const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'rb-img-'));
+      const env = { url: process.env.MEDIA_URL, token: process.env.MEDIA_TOKEN, model: process.env.SPS_IMAGE_MODEL };
+      const realFetch = globalThis.fetch;
+      let calls = 0;
+      process.env.MEDIA_URL = 'https://media.invalid';
+      process.env.MEDIA_TOKEN = 'test';
+      process.env.SPS_IMAGE_MODEL = model;
+      globalThis.fetch = async () => { calls++; return { status: 200, json: async () => ({ success: true, result: { image: Buffer.from('jpg').toString('base64') } }) }; };
+      try {
+        const jobs = [0, 1, 2, 3, 4].map((i) => ({ id: String(i), out: path.join(dir, 'images', `s-${i}.jpg`), prompt: `p ${i}` }));
+        const ledger = await ensureImages(jobs, { kaggle: false, allowance: 2, log: () => {} });
+        assert.deepEqual([calls, ledger.workers_ai, ledger.missing], [made, made, 5 - made]);
+        assert.ok(ledger.workers_ai_neurons <= 2 * NEURONS_PER_IMAGE);
+        assert.ok(ledger.held >= 1);
+        assert.equal(workersAiHeld(path.join(dir, 'images')), true);
+      } finally {
+        globalThis.fetch = realFetch;
+        for (const [k, v] of [['MEDIA_URL', env.url], ['MEDIA_TOKEN', env.token], ['SPS_IMAGE_MODEL', env.model]]) {
+          if (v === undefined) delete process.env[k]; else process.env[k] = v;
+        }
+        fs.rmSync(dir, { recursive: true, force: true });
+      }
+    });
+  }
 });
 
 describe('Kaggle GPU: lower-priority animations keep the daily Shorts\' reserve', () => {

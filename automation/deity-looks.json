@@ -1,0 +1,1274 @@
+{
+ "_about": "How every deity must look in a picture (owner, 8 Dec 2026). Researched 8 Dec 2026 from the sources listed per deity; scripts/deity-looks.mjs adds look and never to every image prompt that names the deity. Looks describe appearance only (the scene says what the deity does); research_look keeps the researched sentence where it was shortened. replaces: a more exact form wins over the general one.",
+ "general": [
+  "Serene, compassionate, dignified divine expression; fierce forms (Kali, Kalratri, Bhairav, Narasimha) look powerful and protective, never horror, gore or cruelty.",
+  "No text of any kind: no letters, numbers, Devanagari/Sanskrit script, captions, watermarks, signatures, artist marks or logos.",
+  "Draw exactly the stated number of heads, eyes and arms; every hand holds its listed object or shows a clear mudra; no extra, fused or missing limbs or fingers.",
+  "Fully and modestly clothed in traditional Indian silk garments with gold jewellery; never nude, revealing, sexualised or in Western/modern clothing, even where scripture calls a form unclad (Kali, Kalratri, Bhairav, Shiva).",
+  "Keep each deity's stated skin colour and never default to fair or pale skin: Krishna, Ram and Vishnu are dark rain-cloud blue; Kali, Kalratri, Shani and Bhairav are dark; Shiva is ash-white with a blue throat.",
+  "Adults stay adult: show a child form only when the prompt names one (Bal Krishna/Laddu Gopal, Bal Hanuman, Ram Lalla, baby Ganesh).",
+  "Style: Indian devotional calendar art, temple-murti photo look or soft 3D devotional render, warm golden light, soft halo (prabhamandal) behind the head; never comic, chibi, cartoon, caricature or meme.",
+  "Never mix attributes between deities (no peacock feather on Ram, no third eye or matted hair on Vishnu, no flute on Shiva, no human beard on Hanuman); include the correct vahana when one is shown.",
+  "Deity faces are smooth and youthful; the only bearded forms here are Brahma and Salasar Balaji.",
+  "Deities are barefoot; Surya's boots are the one traditional exception."
+ ],
+ "deities": [
+  {
+   "key": "krishna",
+   "names": [
+    "Krishna",
+    "Shri Krishna",
+    "Shree Krishna",
+    "Krishn",
+    "Kanha",
+    "Kanhaiya",
+    "Murlidhar",
+    "Murli Manohar",
+    "Govind",
+    "Gopal",
+    "Banke Bihari",
+    "Madhav",
+    "Keshav",
+    "Murari",
+    "Krishna ji"
+   ],
+   "look": "Shri Krishna as an adult: dark rain-cloud blue skin, two arms, a peacock feather in his golden crown, yellow silk pitambar, Vaijayanti forest-flower garland, bamboo flute at his waist or in hand",
+   "arms": 2,
+   "never": [
+    "fair, pale or pink skin",
+    "child body unless Bal Krishna/Laddu Gopal is asked",
+    "four arms unless Chaturbhuja/Dwarkadhish is asked",
+    "beard or moustache",
+    "missing peacock feather"
+   ],
+   "research_look": "Adult Krishna with dark rain-cloud blue skin, two arms playing a bamboo flute (bansuri), yellow silk pitambar dhoti, peacock feather in a golden crown, knee-length Vaijayanti forest-flower garland, standing in relaxed tribhanga pose, often with a cow or calf.",
+   "note": "Scripture says dark (shyam, like jamun fruit); calendar art paints him blue. The Bhagavata (10.21.5) lists the peacock-feather ornament, golden-yellow garment and Vaijayanti garland.",
+   "sources": [
+    "https://www.drikpanchang.com/dashavatara/lord-krishna/dashavatara-lord-krishna.html",
+    "https://en.wikipedia.org/wiki/Krishna",
+    "https://www.wisdomlib.org/hinduism/book/sri-bhakti-rasamrta-sindhu/d/doc217872.html"
+   ]
+  },
+  {
+   "key": "bal-krishna",
+   "names": [
+    "Bal Krishna",
+    "Baal Krishna",
+    "Bal Gopal",
+    "Baal Gopal",
+    "Laddu Gopal",
+    "Laddoo Gopal",
+    "Makhan Chor",
+    "Makhanchor",
+    "Nandlala",
+    "Nand Lala",
+    "baby Krishna"
+   ],
+   "look": "Bal Krishna as a chubby infant: dark blue skin, kohl-lined eyes, a small peacock feather in his top-knot or tiny crown, bright silk poshak and little gold ornaments, a laddu or butter ball in one hand",
+   "arms": 2,
+   "never": [
+    "adult or teenage body",
+    "fair or pink skin",
+    "standing flute-playing adult pose",
+    "more than two arms"
+   ],
+   "replaces": [
+    "krishna"
+   ],
+   "research_look": "Chubby infant Krishna with dark blue skin, crawling on hands and knees, one hand raised holding a round laddu or butter ball, small peacock feather in his top-knot or tiny crown, bright silk poshak and gold ornaments, kohl-lined eyes.",
+   "sources": [
+    "https://www.drikpanchang.com/dashavatara/lord-krishna/dashavatara-lord-krishna.html",
+    "https://en.wikipedia.org/wiki/Krishna",
+    "https://www.exoticindiaart.com/product/sculptures/crawling-child-krishna-brass-statue-6-zer368/"
+   ]
+  },
+  {
+   "key": "radha",
+   "names": [
+    "Radha",
+    "Radha Rani",
+    "Radhe",
+    "Radhika",
+    "Shri Radha",
+    "Shriji",
+    "Kishori ji",
+    "Radha ji",
+    "Barsane wali"
+   ],
+   "look": "Radha rani: fair golden skin, two arms, ghagra-choli with an odhni over her head (red or pink), gold jewellery and nose ring, tilak, forest-flower garland",
+   "arms": 2,
+   "never": [
+    "blue or dark skin",
+    "holding Krishna's flute",
+    "more than two arms",
+    "child body",
+    "revealing or modern clothes"
+   ],
+   "research_look": "Young adult goddess with fair golden skin, two arms holding a lotus or blessing, traditional ghagra-choli with an odhni over her head (often red or pink), gold jewellery and nose ring, musk tilak with sandal dots, forest-flower garland, standing at Krishna's left.",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/radha/goddess-radha/goddess-radha.html"
+   ]
+  },
+  {
+   "key": "ram",
+   "names": [
+    "Ram",
+    "Rama",
+    "Shri Ram",
+    "Shree Ram",
+    "Ramchandra",
+    "Ram Chandra",
+    "Raghunandan",
+    "Raghav",
+    "Raghupati",
+    "Siyapati",
+    "Siyaram",
+    "Kodandram",
+    "Prabhu Shri Ram",
+    "Ram ji",
+    "Dashrath Nandan"
+   ],
+   "look": "Shri Ram as an adult prince: dark blue-black skin like a blue lotus, two arms, the Kodanda bow with arrows and a quiver, yellow pitambar dhoti, golden kirit crown, calm gentle face, clean-shaven",
+   "arms": 2,
+   "never": [
+    "fair or pale skin",
+    "four arms",
+    "beard or moustache",
+    "angry warrior snarl",
+    "child body unless Ram Lalla is asked"
+   ],
+   "research_look": "Adult prince Rama with dark blue-black skin like a blue lotus (neelambuj shyamal), two arms: Kodanda bow in the left hand, arrow in the right, quiver on his back, yellow pitambar dhoti, golden kirit crown, calm cheerful face; in Ram Darbar Sita sits at his left.",
+   "note": "Valmiki and Tulsidas both call him dark (shyam, ghana-shyam); TV and some posters made him pale blue or fair, which scripture does not support. The Ayodhya Ram Lalla murti is black stone.",
+   "sources": [
+    "https://www.drikpanchang.com/dashavatara/rama-navami/dashavatara-lord-rama.html",
+    "https://www.outlookindia.com/national/the-dark-mien-how-ram-is-portrayed-in-different-skin-colours",
+    "https://www.bhaktibharat.com/en/mantra/neelambuj-shyamal-komalangam"
+   ]
+  },
+  {
+   "key": "sita",
+   "names": [
+    "Sita",
+    "Seeta",
+    "Sita Mata",
+    "Sita Maa",
+    "Siya",
+    "Siya ji",
+    "Janaki",
+    "Janaki Mata",
+    "Vaidehi",
+    "Maithili",
+    "Bhumija"
+   ],
+   "look": "Sita Mata: fair golden skin, two arms, red or yellow silk saree with gold border, gold crown and jewellery, sindoor in the hair parting, serene face",
+   "arms": 2,
+   "never": [
+    "blue or dark skin",
+    "more than two arms",
+    "weapons",
+    "revealing clothing"
+   ],
+   "research_look": "Serene adult queen with fair golden skin, two arms in blessing gestures or holding a lotus, red or yellow silk saree with gold border, gold crown and jewellery, sindoor in the hair parting, seated on the divine throne at Rama's left side.",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/sita/goddess-sita/goddess-sita.html",
+    "https://www.bhaktibharat.com/en/mantra/neelambuj-shyamal-komalangam"
+   ]
+  },
+  {
+   "key": "lakshman",
+   "names": [
+    "Lakshman",
+    "Laxman",
+    "Lakshmana",
+    "Laxmana",
+    "Lakhan",
+    "Lakhan Lal",
+    "Saumitra",
+    "Saumitri",
+    "Laxman ji",
+    "Lakshman ji"
+   ],
+   "look": "Lakshman ji, younger than Shri Ram: fair golden complexion, two arms, bow and arrows with a quiver, yellow dhoti, gold crown, alert young face, clean-shaven",
+   "arms": 2,
+   "never": [
+    "dark blue skin (that is Rama's colour)",
+    "beard or moustache",
+    "four arms",
+    "looking older than Rama"
+   ],
+   "research_look": "Young adult warrior-prince with fair golden complexion, two arms holding a bow and arrow, quiver on his back, yellow dhoti and gold crown, standing alert beside Rama, sometimes holding the royal parasol over Rama and Sita.",
+   "note": "In Valmiki's Sundara Kanda, Hanuman says Lakshman is golden and Rama is dark.",
+   "sources": [
+    "https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424594.html"
+   ]
+  },
+  {
+   "key": "hanuman",
+   "names": [
+    "Hanuman",
+    "Hanuman ji",
+    "Bajrangbali",
+    "Bajrang Bali",
+    "Bajrang",
+    "Pavanputra",
+    "Pawan Putra",
+    "Pawanputra",
+    "Anjaneya",
+    "Anjani Putra",
+    "Anjaniputra",
+    "Maruti",
+    "Sankat Mochan",
+    "Kesari Nandan",
+    "Ram Bhakt Hanuman",
+    "Mehandipur Balaji"
+   ],
+   "look": "Hanuman ji: vanara monkey face with a short muzzle and clean-shaven cheeks, muscular body coated orange-red with sindoor, two arms, a gada mace, red or saffron langot, gold crown, long curled tail",
+   "arms": 2,
+   "never": [
+    "human beard",
+    "moustache",
+    "fully human face",
+    "missing tail",
+    "more than two arms unless Panchmukhi",
+    "fat or comic body",
+    "Western superhero costume"
+   ],
+   "research_look": "Vanara monkey face with short muzzle and clean-shaven cheeks, muscular body coated orange-red with sindoor (golden in some art), two arms holding a gada mace or the Sanjeevani mountain on one palm, red/saffron langot, gold crown, long curled tail; often kneeling before Rama.",
+   "note": "Panchmukhi (five faces: Hanuman, Narasimha, Garuda, Varaha, Hayagriva) is a separate, less common form. Matching tip: check 'Salasar' before 'Balaji'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hanuman",
+    "https://www.drikpanchang.com/hindu-gods/hanuman/lord-hanuman.html"
+   ]
+  },
+  {
+   "key": "salasar-balaji",
+   "names": [
+    "Salasar Balaji",
+    "Salasar Bala ji",
+    "Salasar wale Balaji",
+    "Salasar Dham",
+    "Salasar Hanuman",
+    "Salasar Balaji Maharaj",
+    "Salasar Bajrangbali"
+   ],
+   "look": "Salasar Balaji temple murti close-up: a round face coated in orange-red sindoor with a distinct moustache and beard, large wide eyes and tilak, ornate gold or silver mukut and chhatra, dense marigold and rose garlands on a decorated altar",
+   "arms": null,
+   "never": [
+    "clean-shaven monkey muzzle",
+    "missing moustache or beard",
+    "full-body action pose",
+    "Western-style beard on a human face"
+   ],
+   "replaces": [
+    "hanuman"
+   ],
+   "research_look": "Temple-murti close-up of Salasar Balaji (Churu, Rajasthan): a round face coated in orange-red sindoor with a distinct moustache and beard, large wide eyes and tilak, under an ornate gold/silver mukut and chhatra, framed by dense marigold and rose garlands on a decorated altar.",
+   "note": "This is the one Hanuman form shown bearded; temple and devotional sources call it unique. Every other Hanuman stays clean-shaven.",
+   "sources": [
+    "https://www.oneindia.com/temples/salasar-balaji-temple-salasar-t945/",
+    "https://www.bhaktibharat.com/en/mandir/salasar-balaji-mandir"
+   ]
+  },
+  {
+   "key": "shiv",
+   "names": [
+    "Shiv",
+    "Shiva",
+    "Shiv ji",
+    "Shivji",
+    "Mahadev",
+    "Bholenath",
+    "Bhole Baba",
+    "Bhole",
+    "Shankar",
+    "Shiv Shankar",
+    "Shambhu",
+    "Neelkanth",
+    "Rudra",
+    "Mahesh",
+    "Har Har Mahadev",
+    "Gangadhar",
+    "Kailashpati",
+    "Adiyogi",
+    "Mahadeva"
+   ],
+   "look": "Mahadev: youthful, ash-smeared camphor-white to pale-blue skin with a blue throat, third eye, matted jata with a crescent moon and the stream of Ganga, a serpent at the neck, rudraksha beads, tiger skin, trishul with a damaru",
+   "arms": 2,
+   "never": [
+    "dark navy Krishna-like skin",
+    "crown instead of matted jata",
+    "missing third eye, crescent moon or blue throat",
+    "old man with long beard",
+    "more than four arms",
+    "smoking chillum"
+   ],
+   "research_look": "Youthful god with ash-smeared camphor-white to pale-blue skin and a blue throat, third eye, matted jata bun holding a crescent moon and Ganga's stream, serpent at the neck, rudraksha beads, tiger skin, trishul with damaru, meditating on Kailash, Nandi bull nearby.",
+   "note": "Four-armed (trishul, damaru, abhaya, varada) calendar images also occur. The aarti verse 'Karpur gauram' means white as camphor.",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-gods/trimurti/lord-shiva/trimurti-lord-shiva.html",
+    "https://shlokam.org/shloka/karpura-gauram.htm"
+   ]
+  },
+  {
+   "key": "mahakal-shivling",
+   "names": [
+    "Mahakal",
+    "Mahakaal",
+    "Baba Mahakal",
+    "Mahakaleshwar",
+    "Ujjain Mahakal",
+    "Mahakal Ujjain",
+    "Bhasma Aarti",
+    "Bhasm Aarti",
+    "Shivling",
+    "Shivlinga",
+    "Shiv Ling",
+    "Jyotirlinga",
+    "Jyotirling"
+   ],
+   "look": "Dark stone Shivling on a yoni base. For Mahakal, smeared grey-white with bhasma, then dressed in shringar as a divine face of bhang and sandalwood with large eyes, tripund and crescent moon, silver Sheshnag crown, rudraksha, silver mundmala, bel leaves, flowers and lamps.",
+   "arms": null,
+   "never": [
+    "full human body for Shivling or Mahakal prompts",
+    "anatomical or phallic realism",
+    "text or Om carved on the linga",
+    "plastic Halloween-style mask"
+   ],
+   "replaces": [
+    "shiv"
+   ],
+   "sources": [
+    "https://www.ujjaindarshan.com/?p=568",
+    "https://english.dainikjagranmpcg.com/religion/-draft--add-your-title/article-23095"
+   ]
+  },
+  {
+   "key": "parvati",
+   "names": [
+    "Parvati",
+    "Parvati Maa",
+    "Mata Parvati",
+    "Gauri",
+    "Gauri Maa",
+    "Maa Gauri",
+    "Uma",
+    "Girija",
+    "Shailja",
+    "Bhavani",
+    "Parvati ji"
+   ],
+   "look": "Mata Parvati: gentle, fair skin, two arms in blessing or holding a lotus, red silk saree, gold jewellery and crown, sindoor and bindi",
+   "arms": 2,
+   "never": [
+    "dark or blue skin (except in Kali/Kalratri forms)",
+    "weapons unless a Durga form is asked",
+    "more than two arms",
+    "revealing clothes"
+   ],
+   "research_look": "Gentle fair goddess (Gauri) with two arms in varada and abhaya mudra or holding a lotus, red silk bridal saree, full solah-shringar gold jewellery, sindoor and bindi, crown, seated beside Shiva on Kailash, often with baby Ganesh; a lion or tiger as vahana in some images.",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/parvati/goddess-parvati/goddess-parvati.html"
+   ]
+  },
+  {
+   "key": "ganesh",
+   "names": [
+    "Ganesh",
+    "Ganesha",
+    "Ganesh ji",
+    "Ganpati",
+    "Ganapati",
+    "Ganpati Bappa",
+    "Bappa",
+    "Vinayak",
+    "Vinayaka",
+    "Vighnaharta",
+    "Gajanan",
+    "Lambodar",
+    "Ekdant",
+    "Vakratunda",
+    "Siddhivinayak",
+    "Gajanana"
+   ],
+   "look": "Ganesh ji: elephant head with one broken tusk, large ears and curling trunk, pot-bellied body with reddish-golden skin, four arms with noose, goad, a bowl of modak and a blessing hand, red or yellow dhoti, gold crown, his mouse vahana",
+   "arms": 4,
+   "never": [
+    "two complete tusks",
+    "whole elephant body",
+    "more than four arms unless a named form is asked",
+    "cartoon baby styling unless Bal Ganesh is asked"
+   ],
+   "research_look": "Elephant head with one broken tusk, large ears and curling trunk, pot-bellied human body with reddish or golden skin, four arms holding pash noose, ankush goad, modak bowl and a blessing hand, red or yellow dhoti, gold crown and sacred thread, mouse vahana beside him.",
+   "note": "Ganapati Atharvashirsha: one-tusked, four-handed, noose and goad, mouse on his banner, red body, pot belly, winnowing-fan ears, red garments. Some images put the broken tusk in the lower right hand.",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-gods/ganesha/lord-ganesha.html",
+    "https://www.astroved.com/articles/sri-ganapati-atharvashirsha-lyrics-in-english"
+   ]
+  },
+  {
+   "key": "kartikeya",
+   "names": [
+    "Kartikeya",
+    "Kartikey",
+    "Kartik",
+    "Kartik Swami",
+    "Skanda",
+    "Skand",
+    "Murugan",
+    "Subramanya",
+    "Subrahmanya",
+    "Shanmukha",
+    "Shadanan",
+    "Kumar",
+    "Senapati Kartikeya"
+   ],
+   "look": "Kartikeya: youthful, golden complexion, a vel spear in one hand and the other blessing, peacock-feather crown, red or yellow dhoti with gold ornaments, his peacock beside him",
+   "arms": null,
+   "never": [
+    "old or bearded face",
+    "elephant features",
+    "missing peacock",
+    "fair-pink Western boy look"
+   ],
+   "research_look": "Youthful golden-complexioned warrior god with six faces (one face in many Murugan images), holding a vel/shakti spear with one hand blessing, peacock-feather crown, red or yellow dhoti with gold ornaments, riding or standing beside a peacock.",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-gods/kartikeya/lord-kartikeya.html"
+   ]
+  },
+  {
+   "key": "durga",
+   "names": [
+    "Durga",
+    "Durga Maa",
+    "Maa Durga",
+    "Durga Mata",
+    "Sherawali",
+    "Sheranwali",
+    "Sherawali Maa",
+    "Jagdamba",
+    "Jagadamba",
+    "Ambe Maa",
+    "Amba",
+    "Mahishasurmardini",
+    "Jai Mata Di",
+    "Adishakti"
+   ],
+   "look": "Maa Durga: radiant golden skin, third eye, eight arms holding trishul, chakra, sword, conch, bow, arrow, mace and lotus, red silk saree with gold border, tall gold crown, her lion",
+   "arms": 8,
+   "never": [
+    "fewer or more than eight arms unless the ten-armed Bengal or eighteen-armed form is asked",
+    "blue or black skin",
+    "Western armour",
+    "gory Mahishasura detail",
+    "revealing clothing"
+   ],
+   "research_look": "Radiant goddess with golden skin and a third eye, eight arms holding trishul, chakra, sword, conch, bow, arrow, mace and lotus (one hand may bless), red silk saree with gold border, tall gold crown, riding a lion (a tiger in some images).",
+   "note": "Ten arms are standard in the Bengal Mahishasuramardini; texts also give 18 arms and red, yellow or saffron complexions.",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/durga/goddess-durga/goddess-durga.html",
+    "https://www.hindu-blog.com/2013/02/goddess-sheravali.html"
+   ]
+  },
+  {
+   "key": "navdurga-shailputri",
+   "names": [
+    "Shailputri",
+    "Shailaputri",
+    "Maa Shailputri",
+    "Shailputri Mata",
+    "Vrisharudha"
+   ],
+   "look": "Fair goddess with three eyes and two arms, trishul in the right hand and lotus in the left, crescent moon on her crown, red or pink saree with light gold jewellery, seated on a white bull.",
+   "arms": 2,
+   "never": [
+    "lion vahana",
+    "more than two arms",
+    "weapons other than the trishul"
+   ],
+   "replaces": [
+    "durga",
+    "parvati"
+   ],
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/parvati/durga/navdurga-shailputri.html",
+    "https://en.wikipedia.org/wiki/Navadurga"
+   ]
+  },
+  {
+   "key": "navdurga-brahmacharini",
+   "names": [
+    "Brahmacharini",
+    "Brahmcharini",
+    "Maa Brahmacharini",
+    "Brahmacharini Mata"
+   ],
+   "look": "Fair, calm ascetic goddess walking barefoot, two arms: rudraksha japa mala in the right hand, kamandalu water pot in the left; plain white saree, flower and rudraksha ornaments instead of gold, half-moon on her head, no vahana.",
+   "arms": 2,
+   "never": [
+    "lion or any vahana",
+    "heavy gold jewellery and royal crown",
+    "weapons",
+    "more than two arms"
+   ],
+   "replaces": [
+    "durga",
+    "parvati"
+   ],
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/parvati/durga/navdurga-brahmacharini.html",
+    "https://en.wikipedia.org/wiki/Navadurga"
+   ]
+  },
+  {
+   "key": "navdurga-chandraghanta",
+   "names": [
+    "Chandraghanta",
+    "Chandra Ghanta",
+    "Maa Chandraghanta",
+    "Chandraghanta Mata"
+   ],
+   "look": "Golden warrior goddess with ten arms holding trishul, mace, sword, kamandalu, lotus, arrow, bow and japa mala, one hand in abhaya and one in varada, a bell-shaped half-moon on her forehead, third eye, red saree, riding a tiger or lion.",
+   "arms": 10,
+   "never": [
+    "fewer than ten arms",
+    "missing bell-shaped crescent on forehead",
+    "angry or gory face"
+   ],
+   "replaces": [
+    "durga"
+   ],
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/parvati/durga/navdurga-chandraghanta.html",
+    "https://en.wikipedia.org/wiki/Navadurga"
+   ]
+  },
+  {
+   "key": "navdurga-kushmanda",
+   "names": [
+    "Kushmanda",
+    "Kooshmanda",
+    "Maa Kushmanda",
+    "Kushmanda Mata",
+    "Ashtabhuja Devi"
+   ],
+   "look": "Smiling goddess glowing like the sun, eight arms (Ashtabhuja) holding kamandalu, bow, arrow, lotus, amrit kalash, japa mala, mace and chakra, three eyes, crown with crescent moon, red saree with gold ornaments, riding a lion.",
+   "arms": 8,
+   "never": [
+    "fewer or more than eight arms",
+    "dark skin",
+    "bull vahana"
+   ],
+   "replaces": [
+    "durga"
+   ],
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/parvati/durga/navdurga-kushmanda.html",
+    "https://en.wikipedia.org/wiki/Navadurga"
+   ]
+  },
+  {
+   "key": "navdurga-skandamata",
+   "names": [
+    "Skandamata",
+    "Skanda Mata",
+    "Maa Skandamata",
+    "Skandmata",
+    "Padmasana Devi"
+   ],
+   "look": "Fair motherly goddess with four arms: lotuses in the two upper hands, one hand holding the six-headed infant Skanda (Kartikeya) on her lap, one in abhaya; seated on a lotus atop a lion, silk saree, crown and gold jewellery.",
+   "arms": 4,
+   "never": [
+    "adult Kartikeya on her lap",
+    "missing child",
+    "weapons",
+    "more than four arms"
+   ],
+   "replaces": [
+    "durga",
+    "kartikeya"
+   ],
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/parvati/durga/navdurga-skandamata.html",
+    "https://en.wikipedia.org/wiki/Navadurga"
+   ]
+  },
+  {
+   "key": "navdurga-katyayani",
+   "names": [
+    "Katyayani",
+    "Maa Katyayani",
+    "Katyayani Mata",
+    "Katyayini"
+   ],
+   "look": "Golden-hued warrior goddess with three eyes and four arms: sword and lotus in the left hands, abhaya and varada in the right; silk saree with heavy gold jewellery, anklets and earrings, serene smiling face, riding a lion.",
+   "arms": 4,
+   "never": [
+    "more than four arms",
+    "dark skin",
+    "bull vahana"
+   ],
+   "replaces": [
+    "durga"
+   ],
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/parvati/durga/navdurga-katyayani.html",
+    "https://en.wikipedia.org/wiki/Navadurga"
+   ]
+  },
+  {
+   "key": "navdurga-kalratri",
+   "names": [
+    "Kalratri",
+    "Kaalratri",
+    "Kalaratri",
+    "Maa Kalratri",
+    "Kalratri Mata",
+    "Shubhankari"
+   ],
+   "look": "Maa Kalratri: jet-black skin, loose wild hair, three blazing eyes, four arms with abhaya and varada mudra, a sword and an iron hook, dark red clothing, riding a donkey, protective, fully clothed",
+   "arms": 4,
+   "never": [
+    "nudity (the dhyana says unclad; always show her clothed)",
+    "lion vahana",
+    "fair skin",
+    "horror-movie gore"
+   ],
+   "replaces": [
+    "durga",
+    "kali"
+   ],
+   "research_look": "Fierce protective goddess with jet-black skin, loose wild hair, three blazing eyes and a lightning-bright necklace, four arms: right hands in abhaya and varada, left hands holding a sword and an iron hook; dark red or black clothing, riding a donkey.",
+   "note": "Some sources put a cleaver or vajra and a torch in the left hands; the donkey stays constant.",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/parvati/durga/navdurga-kalaratri.html",
+    "https://en.wikipedia.org/wiki/Navadurga"
+   ]
+  },
+  {
+   "key": "navdurga-mahagauri",
+   "names": [
+    "Mahagauri",
+    "Maha Gauri",
+    "Maa Mahagauri",
+    "Mahagauri Mata",
+    "Shwetambardhara"
+   ],
+   "look": "Extremely fair goddess, white as conch, moon and jasmine, in a pure white saree, four arms: trishul and damaru, abhaya and varada mudra; serene smile, riding a white bull.",
+   "arms": 4,
+   "never": [
+    "dark skin",
+    "coloured saree",
+    "lion vahana"
+   ],
+   "replaces": [
+    "durga",
+    "parvati"
+   ],
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/parvati/durga/navdurga-mahagauri.html",
+    "https://en.wikipedia.org/wiki/Navadurga"
+   ]
+  },
+  {
+   "key": "navdurga-siddhidatri",
+   "names": [
+    "Siddhidatri",
+    "Siddhidhatri",
+    "Maa Siddhidatri",
+    "Siddhidatri Mata"
+   ],
+   "look": "Golden goddess with three eyes and a crescent-moon crown, seated on a fully bloomed pink lotus (lion as vahana), four arms holding chakra, mace, conch and lotus, yellow-gold silk with gold ornaments, calm and benevolent.",
+   "arms": 4,
+   "never": [
+    "more than four arms",
+    "dark skin",
+    "bull vahana"
+   ],
+   "replaces": [
+    "durga"
+   ],
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/parvati/durga/navdurga-siddhidatri.html",
+    "https://en.wikipedia.org/wiki/Navadurga"
+   ]
+  },
+  {
+   "key": "kali",
+   "names": [
+    "Kali",
+    "Kali Maa",
+    "Maa Kali",
+    "Kaali",
+    "Mahakali",
+    "Kalika",
+    "Kalika Mata",
+    "Dakshina Kali",
+    "Bhadrakali",
+    "Shyama Maa"
+   ],
+   "look": "Maa Kali: dark blue-black skin, three eyes, loose wild hair, red tongue, four arms holding a sword and a bowl with two hands blessing, skull garland and red cloth, protective and powerful, never gory",
+   "arms": 4,
+   "never": [
+    "nudity (cover with garland, skirt and red cloth)",
+    "fair skin",
+    "horror-movie gore or dripping blood",
+    "sexualised pose",
+    "more than four arms unless ten-armed Mahakali is asked"
+   ],
+   "research_look": "Fierce goddess with dark blue-black skin, three eyes, wild loose hair and red tongue out, four arms: raised khadga sword, a stylised demon head, a bowl, and a blessing hand; skull garland and skirt of arms over red cloth, one foot on supine Shiva.",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/parvati/mahavidya/kali/goddess-kali.html"
+   ]
+  },
+  {
+   "key": "lakshmi",
+   "names": [
+    "Lakshmi",
+    "Laxmi",
+    "Lakshmi Maa",
+    "Maa Lakshmi",
+    "Laxmi Mata",
+    "Lakshmi ji",
+    "Laxmi ji",
+    "Mahalakshmi",
+    "Maha Lakshmi",
+    "Kamala",
+    "Dhan Lakshmi",
+    "Shri Lakshmi"
+   ],
+   "look": "Maa Lakshmi: golden skin, four arms with lotuses in the upper hands and the lower hands blessing with gold coins, red silk saree with gold border, gold crown, a pink lotus seat",
+   "arms": 4,
+   "never": [
+    "more than four arms",
+    "dark skin",
+    "paper currency notes",
+    "owl as the main subject"
+   ],
+   "research_look": "Golden-skinned goddess with four arms: lotuses in the two upper hands, lower hands in abhaya and varada (gold coins often flowing), red silk saree with gold border and jewellery, crown, seated or standing on a pink lotus, white elephants pouring water, owl nearby.",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/lakshmi/maha-lakshmi.html"
+   ]
+  },
+  {
+   "key": "saraswati",
+   "names": [
+    "Saraswati",
+    "Sarasvati",
+    "Saraswati Maa",
+    "Maa Saraswati",
+    "Saraswati Mata",
+    "Sharda",
+    "Sharada",
+    "Vani",
+    "Vagdevi",
+    "Veenavadini",
+    "Veena Vadini",
+    "Bharati",
+    "Vidya Devi"
+   ],
+   "look": "Maa Saraswati: fair, serene, pure white saree, four arms holding a veena, a book and a rosary, a white lotus seat, a white swan beside her",
+   "arms": 4,
+   "never": [
+    "red saree",
+    "weapons",
+    "sitar or guitar instead of veena",
+    "more than four arms"
+   ],
+   "research_look": "Fair, serene goddess in a pure white saree, four arms: two playing a veena, one holding a book, one holding a rosary; seated on a blossomed white lotus by water, white swan beside her, peacock nearby, light jewellery.",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/saraswati/goddess-saraswati.html"
+   ]
+  },
+  {
+   "key": "vishnu",
+   "names": [
+    "Vishnu",
+    "Vishnu ji",
+    "Bhagwan Vishnu",
+    "Narayan",
+    "Narayana",
+    "Shri Hari",
+    "Hari",
+    "Lakshmi Narayan",
+    "Laxmi Narayan",
+    "Satyanarayan",
+    "Satya Narayan",
+    "Padmanabh",
+    "Achyut",
+    "Shrihari"
+   ],
+   "look": "Bhagwan Vishnu: dark cloud-blue skin, exactly four arms holding conch, Sudarshan chakra, Kaumodaki mace and lotus, yellow pitambar silk, tall jewelled crown, Kaustubh gem and long garland",
+   "arms": 4,
+   "never": [
+    "six or more arms",
+    "fair skin",
+    "matted hair or third eye (Shiva's marks)",
+    "objects other than conch, discus, mace and lotus"
+   ],
+   "research_look": "Dark cloud-blue (meghavarna) god with four arms holding conch, Sudarshan chakra, Kaumodaki mace and lotus, yellow pitambar silk, tall jewelled kirit crown, Kaustubh gem and long garland; standing, or reclining on Sheshnag in the milk ocean with Lakshmi.",
+   "sources": [
+    "https://education.asianart.org/resources/hindu-deity-vishnu/",
+    "https://www.drikpanchang.com/hindu-gods/trimurti/lord-vishnu/trimurti-lord-vishnu.html",
+    "https://sssbalvikas.in/lessons/meaning-in-detail-fr/"
+   ]
+  },
+  {
+   "key": "narasimha",
+   "names": [
+    "Narasimha",
+    "Narsimha",
+    "Narsingh",
+    "Narsingh Bhagwan",
+    "Narsimha Bhagwan",
+    "Nrisimha",
+    "Narasimha Avatar",
+    "Lakshmi Narasimha",
+    "Ugra Narasimha",
+    "Narsingh Dev"
+   ],
+   "look": "Narasimha Bhagwan: lion head with a flowing golden mane on a powerful human body, four arms, crown, yellow dhoti, protective and calm, no gore",
+   "arms": 4,
+   "never": [
+    "four-legged lion body",
+    "human face",
+    "spilled entrails or heavy gore",
+    "modern weapons"
+   ],
+   "replaces": [
+    "vishnu"
+   ],
+   "research_look": "Lion head with flowing golden mane and claws on a powerful human body, crown and yellow dhoti, usually four arms, tearing Hiranyakashipu across his lap at a palace threshold, broken pillar behind, child Prahlad with folded hands; calm seated Lakshmi-Narasimha also popular.",
+   "note": "Arm count varies (2 in early images, 8-16 in some ugra forms).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Narasimha",
+    "https://artsandculture.google.com/asset/zwH8eEdbuJo0cw"
+   ]
+  },
+  {
+   "key": "jagannath",
+   "names": [
+    "Jagannath",
+    "Jagannath ji",
+    "Jagannatha",
+    "Jagannath Puri",
+    "Kalia Thakur",
+    "Rath Yatra",
+    "Rathyatra"
+   ],
+   "look": "Puri wooden triad, viewer's left to right: white-faced Balabhadra with oval eyes, short yellow armless Subhadra, black-faced Jagannath with huge round eyes; stump arms and no legs, flower garlands and silk drapes, red Sudarshan pillar beside Jagannath.",
+   "arms": 0,
+   "never": [
+    "human proportions",
+    "hands, fingers or legs",
+    "blue Krishna-style body",
+    "flute or peacock feather",
+    "wrong colour order"
+   ],
+   "replaces": [
+    "krishna"
+   ],
+   "sources": [
+    "https://www.asianart.com/articles/patachitra/jagannath.html"
+   ]
+  },
+  {
+   "key": "shani",
+   "names": [
+    "Shani",
+    "Shani Dev",
+    "Shanidev",
+    "Shani Maharaj",
+    "Shani Dev ji",
+    "Shanishchar",
+    "Shanaishchara",
+    "Shani Bhagwan"
+   ],
+   "look": "Shani Dev: stern, dark sapphire-blue skin, blue garments, gold crown, four arms with bow, arrow, trident and a blessing hand, a crow vahana",
+   "arms": 4,
+   "never": [
+    "fair skin",
+    "red or yellow clothing",
+    "cheerful festive colours",
+    "demonic horns"
+   ],
+   "research_look": "Stern god with dark sapphire-blue skin, blue garments, gold crown and jewellery, four arms holding bow, arrow and trident with one hand in blessing, seated on a crow or vulture, or in an iron chariot.",
+   "note": "Some images give him a sword; texts also list horse, elephant, buffalo and other mounts.",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-gods/navagraha/shani/lord-shani.html"
+   ]
+  },
+  {
+   "key": "surya",
+   "names": [
+    "Surya",
+    "Surya Dev",
+    "Suryadev",
+    "Surya Narayan",
+    "Suryanarayan",
+    "Surya Bhagwan",
+    "Bhaskar",
+    "Sun God",
+    "Dinanath"
+   ],
+   "look": "Surya Dev: radiant golden-red, sunburst halo and gold crown, lotuses in his hands, North Indian dress with boots, a chariot drawn by seven horses",
+   "arms": null,
+   "never": [
+    "Greek Apollo look",
+    "cartoon sun face",
+    "anything other than seven horses",
+    "dark skin"
+   ],
+   "research_look": "Radiant golden-red sun god with a sunburst halo and gold crown, holding lotuses in his hands, wearing North Indian dress with boots, riding a one-wheeled chariot drawn by seven horses with Aruna as charioteer, sunrise sky.",
+   "note": "Classical sculptures show two arms with two lotuses; a popular four-armed form holds conch, discus and lotus, with one hand blessing.",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-gods/navagraha/surya/lord-surya.html",
+    "https://collections.vam.ac.uk/item/O25017",
+    "https://www.philamuseum.org/objects/41833"
+   ]
+  },
+  {
+   "key": "chhathi-maiya",
+   "names": [
+    "Chhathi Maiya",
+    "Chhathi Maa",
+    "Chhath Maiya",
+    "Chhathi Mata",
+    "Chhath Puja",
+    "Chhath",
+    "Chhath Parv",
+    "Shashthi Devi",
+    "Surya Shashti"
+   ],
+   "look": "Usually no figure: the sun rising or setting over a river ghat, women in yellow, orange or red sarees standing waist-deep offering arghya, bamboo soop and daura filled with thekua, fruits and lit diyas, sugarcane stalks tied as a canopy.",
+   "arms": null,
+   "never": [
+    "invented goddess portrait as the main subject (Chhath is aniconic)",
+    "temple idol or murti",
+    "fireworks or party lights"
+   ],
+   "replaces": [
+    "surya"
+   ],
+   "note": "She is worshipped through the soop and the sun, without an idol; some modern posters personify her as a goddess, but that is not traditional.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chhath",
+    "https://www.outlookindia.com/astrology/astro-picks/chhath-puja-2026-why-do-devotees-worship-the-setting-and-rising-sun"
+   ]
+  },
+  {
+   "key": "ganga",
+   "names": [
+    "Ganga Maa",
+    "Maa Ganga",
+    "Ganga Maiya",
+    "Ganga Mata",
+    "Devi Ganga"
+   ],
+   "look": "Ganga Maa: serene goddess in a white saree with crown and jewellery, seated on a lotus atop a makara, holding a kalash pouring water and a lotus",
+   "arms": null,
+   "never": [
+    "real crocodile attacking",
+    "mermaid fish tail",
+    "dark skin",
+    "polluted water"
+   ],
+   "research_look": "Fair, serene goddess in a white saree with crown and jewellery, seated on a lotus atop a makara (crocodile-like river creature), holding a water kalash pouring a stream and a lotus, other hands blessing, flowing river and Himalayan backdrop.",
+   "note": "Two-armed (kalash and lotus) and four-armed forms both occur. In Shiva images she is a small stream or figure in his jata.",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/ganga/goddess-ganga/goddess-ganga.html",
+    "https://www.ngv.vic.gov.au/explore/collection/work/23229"
+   ]
+  },
+  {
+   "key": "tulsi",
+   "names": [
+    "Tulsi",
+    "Tulsi Maa",
+    "Tulsi Mata",
+    "Tulsi Maiya",
+    "Tulasi",
+    "Vrinda",
+    "Vrinda Devi",
+    "Tulsi Vivah",
+    "Tulsi Pujan",
+    "Tulsi Chaura"
+   ],
+   "look": "Primarily the sacred holy-basil plant in a decorated raised tulsi chaura in a courtyard, with a lit diya, red chunri, kumkum and flowers; for Tulsi Vivah, the plant is wed to a Shaligram stone or small Krishna image.",
+   "arms": null,
+   "never": [
+    "cannabis-like or generic houseplant leaves",
+    "goddess image without the tulsi plant",
+    "modern plastic pot"
+   ],
+   "note": "When personified, popular art shows a gentle goddess, often in green, beside the plant (weakly sourced). The plant itself is the object of worship.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tulasi_in_Hinduism",
+    "https://www.exoticindiaart.com/blog/story-of-tulasi-devi/"
+   ]
+  },
+  {
+   "key": "rani-sati",
+   "names": [
+    "Rani Sati",
+    "Rani Sati Dadi",
+    "Rani Sati Dadi ji",
+    "Rani Sati ji",
+    "Jhunjhunu Dadi",
+    "Jhunjhunu wali Dadi",
+    "Narayani Devi",
+    "Dadi Rani Sati"
+   ],
+   "look": "Aniconic shrine: a trishul dressed like a bride with a red chunri, bindi and nose-ring, flowers and an eternal flame (akhand jyot) under an ornate canopy in the Jhunjhunu temple; a framed portrait of a woman in red bridal dress is secondary.",
+   "arms": null,
+   "never": [
+    "funeral pyre, burning or sati scene",
+    "carved human idol as the main object",
+    "multi-armed goddess figure"
+   ],
+   "note": "The temple has no murti; the trishul (Shakti) is worshipped.",
+   "sources": [
+    "https://cultureandheritage.org/rani-sati-dadi-temple-in-jhunjhunu-rajasthan",
+    "https://en.wikipedia.org/wiki/Rani_Sati_Temple"
+   ]
+  },
+  {
+   "key": "vaishno-devi",
+   "names": [
+    "Vaishno Devi",
+    "Mata Vaishno Devi",
+    "Vaishno Mata",
+    "Vaishno Maa",
+    "Vaishnavi Mata",
+    "Trikuta",
+    "Trikuta wali",
+    "Pindi darshan"
+   ],
+   "look": "Inside a natural rock cave: three natural stone pindis rising from one rock base (whitish Mahasaraswati, yellowish-red Mahalakshmi, black Mahakali), adorned with flowers and lamplight; calendar art may add the goddess above in red saree and crown riding a lion.",
+   "arms": null,
+   "never": [
+    "a carved statue inside the holy cave",
+    "man-made marble sanctum for the pindi view",
+    "modern LED fixtures"
+   ],
+   "replaces": [
+    "durga"
+   ],
+   "note": "The Shrine Board says there are no statues or pictures inside the cave. Personified, she looks like Durga (usually eight arms, lion or tiger).",
+   "sources": [
+    "https://legacy.maavaishnodevi.org/inside_cave.aspx",
+    "https://www.wikipedia.org/wiki/Vaishnodevi"
+   ]
+  },
+  {
+   "key": "kal-bhairav",
+   "names": [
+    "Kal Bhairav",
+    "Kaal Bhairav",
+    "Kalbhairav",
+    "Kaal Bhairava",
+    "Bhairav",
+    "Bhairava",
+    "Bhairav Baba",
+    "Bhairon",
+    "Bhairon Baba",
+    "Bhairo Baba",
+    "Kashi Kotwal"
+   ],
+   "look": "Kal Bhairav: dark bluish-black skin, matted locks, blazing eyes, four arms holding trishul, noose, staff and axe, rudraksha and snakes, a black dog beside him, protective, fully clothed",
+   "arms": 4,
+   "never": [
+    "nudity",
+    "fair skin",
+    "cute cartoon dog",
+    "horror gore"
+   ],
+   "research_look": "Fierce dark bluish-black god with matted locks and blazing eyes, four arms holding trishul, noose, staff and axe, skull garland (munda mala), snakes as sacred thread and belt, tiger or elephant hide around the waist, black dog beside him.",
+   "note": "Some images give a damaru, sword or skull-cup (Brahma's skull from his origin story).",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-gods/bhairava/lord-bhairava.html"
+   ]
+  },
+  {
+   "key": "annapurna",
+   "names": [
+    "Annapurna",
+    "Annapurna Devi",
+    "Annapurna Maa",
+    "Maa Annapurna",
+    "Annapurna Mata",
+    "Annapoorna",
+    "Annapurneshwari"
+   ],
+   "look": "Maa Annapurna: warm red-gold complexion, three eyes, crescent-moon crown, four arms with a golden ladle, a vessel of rice and two blessing hands, red saree",
+   "arms": 4,
+   "never": [
+    "empty bowl",
+    "weapons",
+    "dark skin"
+   ],
+   "research_look": "Gracious goddess with a warm red-gold complexion, full-moon face, three eyes and crescent-moon crown, four arms: jewelled golden ladle, vessel of rice porridge, abhaya and varada; red saree, seated on a throne, Shiva sometimes beside her holding a begging bowl.",
+   "note": "The four-armed form is Agamic; popular two-armed images keep just the ladle and food vessel.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Annapurna_(goddess)"
+   ]
+  },
+  {
+   "key": "santoshi-mata",
+   "names": [
+    "Santoshi Mata",
+    "Santoshi Maa",
+    "Maa Santoshi",
+    "Santoshi Mata ji",
+    "Jai Santoshi Maa",
+    "Santoshi Mata Vrat"
+   ],
+   "look": "Santoshi Mata: smiling, four arms holding a sword, a trishul, a golden bowl of sweets and a blessing hand, red saree with gold border and crown, a lotus seat",
+   "arms": 4,
+   "never": [
+    "sour items (lemon, tamarind) in offerings",
+    "more than four arms",
+    "dark skin"
+   ],
+   "research_look": "Smiling goddess with four arms holding a sword, a trishul, a golden pot of rice or bowl of sweets, and a blessing hand, red saree with gold border and crown, seated on a lotus in a Lakshmi-like pose; tiger as vahana; gur-chana offerings nearby.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Santoshi_Mata"
+   ]
+  },
+  {
+   "key": "gayatri",
+   "names": [
+    "Gayatri",
+    "Gayatri Maa",
+    "Gayatri Mata",
+    "Maa Gayatri",
+    "Ved Mata",
+    "Vedmata",
+    "Gayatri Devi"
+   ],
+   "look": "Goddess with five faces coloured pearl, coral, gold, blue and white, three eyes each, crescent-moon crown, ten arms holding conch, discus, two lotuses, goad, noose, mace and skull-cup, with abhaya and varada; seated on a lotus.",
+   "arms": 10,
+   "never": [
+    "more than five faces",
+    "single dark skin colour on all faces",
+    "missing lotus seat"
+   ],
+   "note": "A simpler one-faced, swan-seated Gayatri Mata image is also widely used.",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-goddesses/gayatri/goddess-gayatri.html",
+    "https://www.metmuseum.org/en/art/collection/search/838324"
+   ]
+  },
+  {
+   "key": "brahma",
+   "names": [
+    "Brahma",
+    "Brahma ji",
+    "Brahmadev",
+    "Brahma Dev",
+    "Vidhata",
+    "Srishtikarta"
+   ],
+   "look": "Brahma ji: elderly, red-gold complexion, four bearded faces (three visible), four arms holding the Vedas, a kamandalu and a rosary, white or yellow dhoti, crown, a pink lotus seat and a white swan",
+   "arms": 4,
+   "never": [
+    "single face",
+    "clean-shaven young face",
+    "weapons",
+    "five heads"
+   ],
+   "research_look": "Elderly creator with red-gold complexion, four bearded faces (three visible), four arms holding the Vedas, kamandalu water pot and akshamala rosary, one hand in varada; white or yellow dhoti, crown, seated on a pink lotus with a white swan (hamsa).",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-gods/trimurti/lord-brahma/trimurti-lord-brahma.html",
+    "https://www.worldhistory.org/Brahma/",
+    "https://www.metmuseum.org/art/collection/search/825648"
+   ]
+  },
+  {
+   "key": "kuber",
+   "names": [
+    "Kuber",
+    "Kubera",
+    "Kuber ji",
+    "Kuber Dev",
+    "Kuber Devta",
+    "Dhanpati",
+    "Dhanadhyaksha",
+    "Yaksharaj",
+    "Kuber Maharaj"
+   ],
+   "look": "Kuber ji: short, pot-bellied, jovial, golden complexion, heavy gold jewellery and crown, a pot of gold coins, a mongoose beside him",
+   "arms": null,
+   "never": [
+    "Laughing Buddha / Chinese Budai look",
+    "bald monk",
+    "paper currency notes",
+    "pirate treasure chest"
+   ],
+   "research_look": "Short, pot-bellied, jovial king of wealth with lotus-leaf/golden complexion, heavy gold jewellery and crown, holding a pot or bag of gold coins (mace or pomegranate in some images), a mongoose beside him, seated on a throne among treasure.",
+   "sources": [
+    "https://www.drikpanchang.com/hindu-gods/kubera/lord-kubera.html"
+   ]
+  },
+  {
+   "key": "barbarik",
+   "names": [
+    "Barbarik",
+    "Barbareek",
+    "Barbarika",
+    "Teen Baan Dhari",
+    "Teen Baan Dhaari",
+    "Teenbaan Dhaari",
+    "Ghatotkach Putra",
+    "Leele ka Aswar",
+    "Neele Ghode wala"
+   ],
+   "look": "Barbarik before his sacrifice: a young adult warrior, crowned, in armour and dhoti, a bow and exactly three arrows, a quiver on his back, calm devoted face",
+   "arms": 2,
+   "never": [
+    "more than three arrows",
+    "severed head or headless body when the warrior is asked",
+    "Krishna's flute or peacock-feather crown"
+   ],
+   "research_look": "Young adult Mahabharata warrior (son of Ghatotkacha, grandson of Bhima), strong and crowned, in armour and dhoti, holding a bow with exactly three arrows (teen baan), quiver on his back, often riding a blue horse, calm devoted face before his sacrifice.",
+   "note": "Sources say the three arrows were a gift of Durga or Shiva. The blue horse (Leela) comes from epithet lists and is weakly sourced.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barbarika",
+    "https://www.boldsky.com/yoga-spirituality/faith-mysticism/2018/the-incredible-warrior-shyam-baba-122983.html"
+   ]
+  },
+  {
+   "key": "khatu-shyam",
+   "names": [
+    "Khatu Shyam",
+    "Khatu Shyam ji",
+    "Khatushyam",
+    "Khatu Shyam Baba",
+    "Shyam Baba",
+    "Baba Shyam",
+    "Shyam Dhani",
+    "Shyam Sarkar",
+    "Khatu Naresh",
+    "Haare ka Sahara",
+    "Sheesh ke Daani",
+    "Sheesh Ka Daani",
+    "Morchhadi wala",
+    "Lakhdatar",
+    "Khatu wale Shyam"
+   ],
+   "look": "Head-only (sheesh) temple murti of dark/black shaligram stone with large expressive eyes and tilak, an ornate gold mukut with peacock feathers, framed by dense rose and marigold garlands; the area below is hidden under a colourful cloth bagha, no body or limbs.",
+   "arms": null,
+   "never": [
+    "full body",
+    "arms, hands or legs",
+    "blue flute-playing Krishna figure",
+    "severed or bloody neck"
+   ],
+   "note": "Only the sheesh is decorated and worshipped; the dhad below is covered with cloth. Matching tip: check 'Khatu'/'Shyam Baba' before plain 'Shyam' (Krishna).",
+   "sources": [
+    "https://khatu.org/2024/07/khatu-shyam-mandir.html",
+    "https://www.exoticindiaart.com/article/khatu-shyam-ji/",
+    "https://en.wikipedia.org/wiki/Khatu_Shyam_Temple"
+   ]
+  }
+ ]
+}

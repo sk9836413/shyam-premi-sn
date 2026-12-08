@@ -1,10 +1,13 @@
 // Start frames and story images for every video and post, so a post is never skipped when Cloudflare Workers AI is out
 // of its free daily allocation (10,000 neurons, resets 00:00 UTC = 05:30 IST; error 4006). Order per image:
-//   1. Workers AI FLUX.1-schnell through the media Worker (/ai/flux), the normal path, while it answers;
+//   1. Workers AI through the media Worker (/ai/flux), the normal path, while it answers: FLUX.2 klein 4B first, FLUX.1
+//      schnell when klein fails (scripts/flux.mjs; repo variable IMAGE_MODEL=schnell = schnell only);
 //   2. Kaggle GPU FLUX.1-schnell (Apache-2.0, GGUF Q6_K, animate/kaggle/flux_frames.py) for everything still missing,
 //      in ONE short session (private kernel sps-frames-<slot>, ~5.5 min setup + ~1 min per 1024 px image on a T4);
 //   3. fallbackImage() below (the renderers call it): the AI picture bank (brand/photo-bank: Khatu Shyam ji sheesh,
-//      festival keys), the spec temple's licence-safe real photos (footage/), else a plain warm background.
+//      festival keys), the picture library (brand/photo-bank/deity-<key>: earlier Shorts' pictures of the same deity,
+//      scripts/picture-library.mjs, no quota), the spec temple's licence-safe real photos (footage/), else a plain
+//      warm background.
 //   node animate/frames.mjs <scenes.json>                 Shorts / status (render-story.mjs): images/<slug>-<i>.jpg
 //   node animate/frames.mjs <scenes.json> --long          long video (render-long.mjs): images/<slug>-img<i>.jpg
 //   node animate/frames.mjs <scenes.json> --visuals <dir> noon dialogue Short (characters/dialogue.py): <dir>/<key>.jpg
@@ -28,7 +31,10 @@ import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { deitiesIn, deityPrompt } from '../scripts/deity-looks.mjs';
+import { libraryPicture } from '../scripts/picture-library.mjs';
 import { photosFor } from '../scripts/real-photos.mjs';
+import { modelOrder, neuronsFor, workersFlux } from '../scripts/flux.mjs';
 import { NEURONS_PER_IMAGE, workersAiAllowance, writeWorkersAiMarker } from '../scripts/resource-budget.mjs';
 import { KHATU_NEGATIVE, SHEESH_LOOK, longImagesFor, pickStill, realScenesFor, realShyamOn, shyamStills, showsShyamDarshan } from '../scripts/shyam-darshan.mjs';
 import { lookLine } from '../scripts/speakers.mjs';
@@ -42,9 +48,10 @@ export { NEURONS_PER_IMAGE }; // 326: FLUX.1-schnell 1024 px, 4 steps (commit 9c
 // The look is written from the owner's real darshan stills (scripts/shyam-darshan.mjs SHEESH_LOOK, 20 Nov 2026).
 export const KHATU_SHEESH = SHEESH_LOOK;
 const KHATU = /khatu\s*shyam|shyam\s*baba|baba\s*shyam|shri\s*shyam\s*ji/i;
+// Every other deity the prompt names gets its researched look (scripts/deity-looks.mjs, automation/deity-looks.json).
 export function iconography(prompt) {
   const p = String(prompt || '');
-  return KHATU.test(p) && !/sheesh|head only/i.test(p) && !/barbari/i.test(p) ? `${p}. Shown as ${KHATU_SHEESH}` : p;
+  return deityPrompt(KHATU.test(p) && !/sheesh|head only/i.test(p) && !/barbari/i.test(p) ? `${p}. Shown as ${KHATU_SHEESH}` : p);
 }
 
 // ---- fallback of last resort (no Workers AI, no Kaggle): bank picture, real photo or a warm plain background ----------
@@ -70,12 +77,20 @@ export function fallbackImage(spec, prompt, i = 0, workDir = path.join(ROOT, 'an
     if (still) return { file: still.file, photo: still, source: 'real:shyam-baba-pandal-darshan' };
   }
   if (KHATU.test(prompt || '') && bank('khatu').length) return { file: pick(bank('khatu')), source: 'bank:khatu' };
+  // The deity this scene names: an earlier Short's picture of that deity (never another deity).
+  if (deitiesIn(prompt || '').length) {
+    const lib = libraryPicture(spec, prompt, i);
+    if (lib) return lib;
+  }
   const fk = festivalKey(spec);
   if (fk && bank(fk).length && !/murti|deity|darshan|krishna|shiva|hanuman|ganesh|lakshmi|devi|mata/i.test(prompt || '')) {
     return { file: pick(bank(fk)), source: `bank:${fk}` };
   }
   const photos = photosFor(spec?.temple);
   if (photos.length) return { file: pick(photos).file, photo: pick(photos), source: `photo:${spec.temple}` };
+  // A scene with no deity (a bhakt's close-up, a diya): a picture of the Short's main deity.
+  const lib = libraryPicture(spec, prompt, i);
+  if (lib) return lib;
   // Plain deep-saffron to maroon background with a soft glow: honest, never a wrong deity.
   fs.mkdirSync(workDir, { recursive: true });
   const file = path.join(workDir, 'fallback-plain.jpg');
@@ -122,20 +137,12 @@ function wanted(specFile, mode, visualsDir) {
 }
 
 // ---- 1. Workers AI ------------------------------------------------------------------------------------------------
-async function workersAi(job) {
-  const r = await fetch(`${process.env.MEDIA_URL}/ai/flux`, {
-    method: 'POST', headers: { Authorization: `Bearer ${process.env.MEDIA_TOKEN}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ prompt: job.prompt, steps: 4 }), signal: AbortSignal.timeout(120e3),
-  }).catch((e) => ({ status: e.message, json: async () => ({}) }));
-  const j = await r.json().catch(() => ({}));
-  if (!j.success || !j.result?.image) {
-    const msg = JSON.stringify(j.errors || j).slice(0, 200);
-    const e = new Error(`Workers AI ${r.status}: ${msg}`);
-    e.exhausted = /4006|daily free allocation|neurons/i.test(msg);
-    throw e;
-  }
+// klein first, schnell when klein fails; err.exhausted on 4006. Returns { model, neurons } (the neurons the budget counts).
+async function workersAi(job, log = () => {}) {
+  const got = await workersFlux(job.prompt, { w: job.w || 1024, h: job.h || 1024, log: (m) => log(`image ${job.id}: ${m}`) });
   fs.mkdirSync(path.dirname(job.out), { recursive: true });
-  fs.writeFileSync(job.out, Buffer.from(j.result.image, 'base64'));
+  fs.writeFileSync(job.out, got.image);
+  return got;
 }
 
 // ---- 2. Kaggle GPU ------------------------------------------------------------------------------------------------
@@ -191,22 +198,29 @@ async function kaggleFrames(jobs, { waitMin, slot }) {
 // ---- main ---------------------------------------------------------------------------------------------------------
 export async function ensureImages(jobs, { kaggleFirst = false, workersAfter = false, kaggle = true, waitMin = 40, slot = 'pilot', dryRun = false, log = console.log, allowance = Infinity } = {}) {
   const todo = jobs.filter((j) => !fs.existsSync(j.out));
-  const ledger = { asked: jobs.length, cached: jobs.length - todo.length, workers_ai: 0, workers_ai_neurons: 0, kaggle: 0, missing: 0, exhausted: false, allowance, held: 0 };
-  const allowed = () => ledger.workers_ai < allowance || (ledger.held++, false);
+  const ledger = { asked: jobs.length, cached: jobs.length - todo.length, workers_ai: 0, workers_ai_neurons: 0, models: {}, kaggle: 0, missing: 0, exhausted: false, allowance, held: 0 };
+  // The allowance is in schnell pictures (scripts/resource-budget.mjs, NEURONS_PER_IMAGE each); it is spent in neurons,
+  // so the cheaper klein pictures make more of them in the same neurons (a run never counts more than before).
+  const budget = allowance * NEURONS_PER_IMAGE;
+  const next = (j) => neuronsFor(modelOrder()[0], { w: j.w || 1024, h: j.h || 1024 });
+  const allowed = (j) => ledger.workers_ai_neurons + next(j) <= budget || (ledger.held++, false);
+  const made = (j, got) => {
+    ledger.workers_ai++; ledger.workers_ai_neurons += got.neurons; ledger.models[got.model] = (ledger.models[got.model] || 0) + 1;
+    j.source = `workers-ai:${got.model}`;
+  };
   if (dryRun) { log(JSON.stringify({ dryRun: true, todo: todo.map((j) => ({ id: j.id, out: path.relative(ROOT, j.out) })) })); return ledger; }
   const canWorkers = process.env.MEDIA_URL && process.env.MEDIA_TOKEN && !kaggleFirst && process.env.SPS_WORKERS_AI !== '0';
   const left = [];
   for (const j of todo) {
-    if (!canWorkers || ledger.exhausted || !allowed()) { left.push(j); continue; }
+    if (!canWorkers || ledger.exhausted || !allowed(j)) { left.push(j); continue; }
     try {
-      await workersAi(j); ledger.workers_ai++; j.source = 'workers-ai';
+      made(j, await workersAi(j, log));
     } catch (e) {
       log(`image ${j.id}: ${e.message}`);
       if (e.exhausted) ledger.exhausted = true;
       left.push(j);
     }
   }
-  ledger.workers_ai_neurons = ledger.workers_ai * NEURONS_PER_IMAGE;
   const hasKaggle = process.env.KAGGLE_API_TOKEN || process.env.KAGGLE_CLI || fs.existsSync(path.join(process.env.HOME || process.env.USERPROFILE || '', '.kaggle'));
   if (left.length && kaggle && hasKaggle) {
     log(`${left.length} image(s) left for Kaggle FLUX.1-schnell (sps-frames-${slot})`);
@@ -217,10 +231,9 @@ export async function ensureImages(jobs, { kaggleFirst = false, workersAfter = f
   // --kaggle-first: Workers AI for whatever Kaggle did not make (never for pilots: they pass --kaggle only).
   if (kaggleFirst && workersAfter && process.env.MEDIA_URL && process.env.MEDIA_TOKEN && process.env.SPS_WORKERS_AI !== '0') {
     for (const j of left.filter((x) => x.source !== 'kaggle')) {
-      if (ledger.exhausted || !allowed()) break;
-      try { await workersAi(j); ledger.workers_ai++; j.source = 'workers-ai'; } catch (e) { log(`image ${j.id}: ${e.message}`); if (e.exhausted) ledger.exhausted = true; }
+      if (ledger.exhausted || !allowed(j)) break;
+      try { made(j, await workersAi(j, log)); } catch (e) { log(`image ${j.id}: ${e.message}`); if (e.exhausted) ledger.exhausted = true; }
     }
-    ledger.workers_ai_neurons = ledger.workers_ai * NEURONS_PER_IMAGE;
   }
   ledger.missing = left.filter((j) => !j.source).length;
   // held back by the neuron budget and still missing: the renderers must not make them with Workers AI either
@@ -252,7 +265,7 @@ if (MAIN) {
     kaggleFirst: args.includes('--kaggle') || args.includes('--kaggle-first'), workersAfter: args.includes('--kaggle-first'), kaggle: !args.includes('--no-kaggle'), waitMin: Number(opt('--wait', 40)), slot, dryRun: args.includes('--dry-run'),
     allowance: budget.max,
   });
-  const line = `- Images (${slot}): ${ledger.asked} needed, ${ledger.cached} cached, Workers AI ${ledger.workers_ai} (~${ledger.workers_ai_neurons} neurons)` +
+  const line = `- Images (${slot}): ${ledger.asked} needed, ${ledger.cached} cached, Workers AI ${ledger.workers_ai} (${Object.entries(ledger.models).map(([m, n]) => `${m} ${n}`).join(', ') || 'none'}; ~${ledger.workers_ai_neurons} neurons counted)` +
     `${ledger.exhausted ? ' then 4006 (daily neurons used up)' : ''}, Kaggle FLUX ${ledger.kaggle}` +
     `${ledger.kaggle_detail?.session_s ? ` (${Math.round(ledger.kaggle_detail.session_s / 60)} GPU-min)` : ''}, left for bank/photo fallback ${ledger.missing}` +
     `${ledger.held ? `; ${ledger.held} held back by the neuron budget (${budget.why})` : ''}`;

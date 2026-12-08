@@ -388,6 +388,11 @@ Each scene:
   - Deity `prompt`s state the skin colour and key iconography explicitly (e.g. "blue-skinned Lord Krishna",
     "dark stone Banke Bihari murti", "orange-vermilion Hanuman ji"): the image model otherwise sometimes paints
     Krishna or Shyam ji fair-skinned.
+    The researched look of 44 deities (8 Dec 2026, with sources) is in automation/deity-looks.json: every picture
+    prompt that names a deity gets that look added automatically (scripts/deity-looks.mjs). Write the deity's name
+    plainly in each scene prompt (Shri Ram, Hanuman ji, Maa Durga...) so it is found; describe the action, not the
+    look, and never ask for a look that contradicts it (Shri Ram and Krishna dark blue, Lakshman golden, Mahadev
+    ash-white with a blue throat, Hanuman clean-shaven except Salasar Balaji, Vishnu four arms).
   - `hero: true` (optional, at most one scene, evening only): the single most important darshan shot. When the
     bigger 14B video model is on, that one scene is animated with it (animate/REPORT.md section 10).
 - **Morning (partly animated):** mark the **visually strongest 1-4 scenes** (ideally 3-4) with `animate`: the

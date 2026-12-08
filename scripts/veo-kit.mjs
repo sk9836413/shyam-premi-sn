@@ -26,7 +26,8 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { fallbackImage } from '../animate/frames.mjs';
-import { workersAiAllowance } from './resource-budget.mjs';
+import { workersFlux } from './flux.mjs';
+import { NEURONS_PER_IMAGE, workersAiAllowance } from './resource-budget.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argv = process.argv.slice(2);
@@ -591,29 +592,22 @@ const STEPS_HI = [
 ];
 
 // ---------- images ----------
-// FLUX.2 [klein] 9B draws a true 9:16 picture (and kept Khatu Shyam ji's iconography best in the 5 Nov test);
-// FLUX.1 schnell (square) is the fallback. Returns true when the picture is square.
+// FLUX.2 [klein] 4B draws a true 9:16 picture (until 8 Dec 2026 this used klein 9B: non-commercial licence and ~1,360
+// neurons a picture); FLUX.1 schnell (square) when klein fails (scripts/flux.mjs). Returns true when the picture is square.
 // Neuron budget (scripts/resource-budget.mjs, slot `veo`): the kit runs in the morning window, before the evening darshan.
 let fluxLeft = null;
 async function flux(prompt, file) {
   if (fluxLeft === null) {
     let log = '';
     try { log = fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'automation', 'log.md'), 'utf8'); } catch { /* none */ }
-    fluxLeft = workersAiAllowance('veo', { log }).max;
+    fluxLeft = workersAiAllowance('veo', { log }).max * NEURONS_PER_IMAGE; // in schnell pictures, spent in counted neurons
   }
-  if (fluxLeft-- <= 0) throw new Error('Workers AI held back by the neuron budget (the evening darshan keeps its neurons)');
-  let last = '';
-  for (const body of [{ model: 'flux-2-klein-9b', width: 720, height: 1280 }, { steps: STEPS }]) {
-    const r = await fetch(`${MEDIA_URL}/ai/flux`, {
-      method: 'POST', headers: { Authorization: `Bearer ${MEDIA_TOKEN}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ prompt: `${prompt}. ${STYLE}`, ...body }), signal: AbortSignal.timeout(120e3),
-    }).catch((e) => ({ status: e.message, json: async () => ({}) }));
-    const j = await r.json().catch(() => ({}));
-    if (j.success && j.result?.image) { fs.writeFileSync(file, Buffer.from(j.result.image, 'base64')); return !body.model; }
-    last = `FLUX ${body.model || 'schnell'} ${r.status}: ${JSON.stringify(j.errors || j).slice(0, 200)}`;
-    console.log(`::warning::${last}`);
-  }
-  throw new Error(last);
+  if (fluxLeft <= 0) throw new Error('Workers AI held back by the neuron budget (the evening darshan keeps its neurons)');
+  const got = await workersFlux(`${prompt}. ${STYLE}`, { w: 720, h: 1280, steps: STEPS, url: MEDIA_URL, token: MEDIA_TOKEN,
+    log: (m) => console.log(`::warning::FLUX ${m}`) });
+  fluxLeft -= got.neurons;
+  fs.writeFileSync(file, got.image);
+  return got.square;
 }
 function toPortrait(src, dst, square) {
   // A square FLUX.1 picture keeps its centre 9:16 strip (prompts centre the subject); others are cover-cropped to 720x1280.

@@ -24,6 +24,7 @@ import { focusCrop, longImagesFor, relStill } from '../scripts/shyam-darshan.mjs
 import { coverWords, longThumbs } from './cover.mjs';
 import { drawLines, fitText, fontInfo, textGate } from './glyphs.mjs';
 import { fallbackImage, iconography } from '../animate/frames.mjs';
+import { workersFlux } from '../scripts/flux.mjs';
 import { workersAiHeld } from '../scripts/resource-budget.mjs';
 import { lookLine, speakerVoice } from '../scripts/speakers.mjs';
 
@@ -47,7 +48,7 @@ function safe(where, text) {
 }
 const LOGO = process.env.LOGO || path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../brand/logo.png');
 const W = 1920, H = 1080, FPS = 30, FADE_FRAMES = 12, FADE = FADE_FRAMES / FPS;
-const NEURONS_PER_IMAGE = 4 * 4.8 + 8 * 9.6;
+let neurons = 0; // as the budget counts them (scripts/flux.mjs neuronsFor)
 const JOBS = Math.max(2, os.cpus().length);
 // Where each focus puts the 16:9 window inside the square image (scaled to 2880x2880; 0-1260 possible).
 const FOCUS_Y = { top: 250, center: 630, bottom: 1010 };
@@ -129,15 +130,12 @@ async function image(img, i) {
   let last;
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
-      const res = await fetch(`${process.env.MEDIA_URL}/ai/flux`, {
-        method: 'POST',
-        headers: { Authorization: `Bearer ${process.env.MEDIA_TOKEN}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ prompt: `${iconography(img.prompt)}.${lookLine(img, spec)} Wide cinematic composition with the main subject in the middle band. ${spec.style}`, steps: 4 }),
-      });
-      const j = await res.json();
-      if (!j.success) throw new Error(JSON.stringify(j.errors));
-      fs.writeFileSync(file, Buffer.from(j.result.image, 'base64'));
+      // FLUX.2 klein 4B first, FLUX.1 schnell when klein fails (scripts/flux.mjs; repo variable IMAGE_MODEL=schnell = schnell only)
+      const got = await workersFlux(`${iconography(img.prompt)}.${lookLine(img, spec)} Wide cinematic composition with the main subject in the middle band. ${spec.style}`,
+        { log: (m) => console.log(`image ${i}: ${m}`) });
+      fs.writeFileSync(file, got.image);
       generated++;
+      neurons += got.neurons;
       return file;
     } catch (e) {
       last = e;
@@ -303,7 +301,7 @@ async function clip(scene, i, img, voice) {
 const voices = await tts();
 console.log(`voice: ${voices.length} lines, ${voices.reduce((n, v) => n + v.seconds, 0).toFixed(0)} s of narration`);
 const imageFiles = await pool(spec.images, 3, image);
-console.log(`images: ${spec.images.length} (${generated} generated, ~${Math.round(generated * NEURONS_PER_IMAGE)} neurons, ${fbOf.size} stand-ins)`);
+console.log(`images: ${spec.images.length} (${generated} generated, ~${neurons} neurons counted, ${fbOf.size} stand-ins)`);
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `- Images (render-long): Workers AI ${generated} (~${generated * 326} neurons), stand-ins ${fbOf.size}
 `);
 // PICTURE GATE (same rule as story/render-story.mjs, owner 2 Dec 2026: "ramayan wala image h hi nahi"): a long video whose
@@ -512,7 +510,7 @@ const meta = {
     ...(bh ? [{ title: `Bhajan: ${bhajan.meta.title}`.slice(0, 90), start: bh.outroStart }] : [])],
   images: spec.images.length,
   images_generated: generated,
-  neurons: Math.round(generated * NEURONS_PER_IMAGE),
+  neurons,
   render_seconds: Math.round((Date.now() - started) / 1000),
 };
 meta.real_photos = usedPhotos.size;

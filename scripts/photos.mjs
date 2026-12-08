@@ -30,7 +30,7 @@
 //   node scripts/photos.mjs flush [--dry-run]         publish the Instagram post that is due (at most one per run)
 //   node scripts/photos.mjs topup [--max 2]          morning runs: AI pictures for upcoming festivals / Khatu into brand/photo-bank
 // Env: META_PAGE_ID, META_PAGE_TOKEN, IG_USER_ID, META_API_VERSION, MEDIA_URL, MEDIA_TOKEN (else ~/.shyampremisk/social.env
-// and media-token.txt). FLUX: media Worker /ai/flux (FLUX.1 schnell, ~170 neurons per picture; 1-2 pictures a day).
+// and media-token.txt). FLUX: media Worker /ai/flux (FLUX.2 klein 4B, FLUX.1 schnell when klein fails: scripts/flux.mjs; 1-2 pictures a day).
 // Fail-soft by design: the workflow is separate from the video pipeline, and a missing text, picture or platform only
 // drops or simplifies that one post.
 import fs from 'node:fs';
@@ -38,6 +38,8 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { linkLines } from './festival-links.mjs';
+import { workersFlux } from './flux.mjs';
+import { libraryPrompt, libraryWants } from './picture-library.mjs';
 import { IG_TAGS_MAX, checkFbCaption, fbPhotoCaption, fbSubject, igTagList, photoSubject } from './fb.mjs';
 import { cardHtml, imageSize, renderCards } from './photo-cards.mjs';
 import { photosFor, FOOTAGE } from './real-photos.mjs';
@@ -248,6 +250,7 @@ export async function topup({ max = 2, now = Date.now(), log = console.log } = {
   const madeToday = fs.existsSync(BANK) ? fs.readdirSync(BANK).flatMap((k) => fs.readdirSync(path.join(BANK, k)).filter((f) => f.endsWith('.json')).map((f) => path.join(BANK, k, f)))
     .filter((f) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')).made === today && /workers-ai/.test(JSON.parse(fs.readFileSync(f, 'utf8')).source || ''); } catch { return false; } }).length : 0;
   let left = Math.max(0, max - madeToday);
+  let neurons = 0;
   const wants = [];
   for (let d = 1; d <= 4; d++) { // tomorrow is built this evening; today is already built
     const f = festivalOn(addDays(today, d));
@@ -255,22 +258,27 @@ export async function topup({ max = 2, now = Date.now(), log = console.log } = {
   }
   // Khatu: only while there are no real darshan stills (they win everywhere a Khatu picture is needed; saves neurons).
   if (bankFiles('khatu').length < 24 && !shyamStills().length) wants.push({ key: 'khatu', prompt: `${KHATU_SHEESH}, ${AARTI_LIGHT[hash(today) % AARTI_LIGHT.length]}` });
+  // Then the picture library (scripts/picture-library.mjs): a seed portrait of a main deity that has too few pictures,
+  // so a Short with no generator left still shows that deity instead of the plain stand-in (owner, 8 Dec 2026).
+  for (const k of libraryWants()) wants.push({ key: `deity-${k}`, prompt: libraryPrompt(k) });
   for (const w of wants) {
     if (left <= 0) break;
     const dir = path.join(BANK, w.key);
     fs.mkdirSync(dir, { recursive: true });
     const name = `workers-ai-${today}-${hash(w.prompt + today) % 1000}`;
     try {
-      await flux(w.prompt, path.join(dir, `${name}.jpg`));
-      fs.writeFileSync(path.join(dir, `${name}.json`), `${JSON.stringify({ ai: true, source: 'workers-ai flux-1-schnell (media Worker /ai/flux)', prompt: w.prompt, made: today }, null, 2)}\n`);
+      const got = await flux(w.prompt, path.join(dir, `${name}.jpg`));
+      const model = got.model === 'klein' ? 'flux-2-klein-4b' : 'flux-1-schnell';
+      fs.writeFileSync(path.join(dir, `${name}.json`), `${JSON.stringify({ ai: true, source: `workers-ai ${model} (media Worker /ai/flux)`, prompt: w.prompt, made: today }, null, 2)}\n`);
       made.push(`${w.key}/${name}.jpg`);
+      neurons += got.neurons;
       left--;
     } catch (e) {
       log(`topup ${w.key}: ${redact(e.message)}`);
       break; // usually the daily neuron budget: stop for today
     }
   }
-  return { status: 'ok', made, neurons: made.length * 170 };
+  return { status: 'ok', made, neurons };
 }
 
 const photoInfo = (p) => ({ file: rel(p.file), credit: p.attribution || `Photo: ${p.author}, ${p.licence}`, url: p.url || '', licence: p.licence, author: p.author, title: p.title || '',
@@ -505,15 +513,12 @@ function textsFor(date, p) {
   });
 }
 
+// FLUX.2 klein 4B, FLUX.1 schnell (8 steps) when klein fails (scripts/flux.mjs). Returns { model, neurons }.
 async function flux(prompt, file) {
   if (!env.MEDIA_TOKEN) throw new Error('no MEDIA_TOKEN');
-  const r = await fetch(`${env.MEDIA_URL}/ai/flux`, {
-    method: 'POST', headers: { Authorization: `Bearer ${env.MEDIA_TOKEN}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ prompt: `${prompt}. ${STYLE}`, steps: 8 }), signal: AbortSignal.timeout(120e3),
-  });
-  const j = await r.json().catch(() => ({}));
-  if (!j.success || !j.result?.image) throw new Error(`FLUX ${r.status}: ${JSON.stringify(j.errors || j).slice(0, 160)}`);
-  fs.writeFileSync(file, Buffer.from(j.result.image, 'base64'));
+  const got = await workersFlux(`${prompt}. ${STYLE}`, { steps: 8, url: env.MEDIA_URL, token: env.MEDIA_TOKEN });
+  fs.writeFileSync(file, got.image);
+  return got;
 }
 
 /** Cards for every planned post -> out/<n>-<i>.jpg; writes out/posts.json (what publish posts). */
@@ -536,7 +541,7 @@ export async function build(date, { noFlux = false, log = console.log } = {}) {
       const pre = path.join(workDir(date), `kaggle-${entry.n}.jpg`);
       if (fs.existsSync(pre)) { fs.copyFileSync(pre, f); image = f; ai = true; } else try {
         if (noFlux) throw new Error('--no-flux');
-        await flux(entry.flux, f); neurons += 170; image = f; ai = true;
+        neurons += (await flux(entry.flux, f)).neurons; image = f; ai = true;
       } catch (e) {
         log(`post ${entry.n}: FLUX failed (${redact(e.message)})`);
         if (entry.kind === 'festival') greetingOnly = true; // the greeting card needs no picture

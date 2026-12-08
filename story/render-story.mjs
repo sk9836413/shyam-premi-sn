@@ -34,6 +34,7 @@ import { framePrompt } from '../animate/kaggle.mjs';
 import { coverGate, coverTexts, makeCover } from './cover.mjs';
 import { drawLines, fitText, fontInfo, textGate } from './glyphs.mjs';
 import { fallbackImage, iconography } from '../animate/frames.mjs';
+import { workersFlux } from '../scripts/flux.mjs';
 import { workersAiHeld } from '../scripts/resource-budget.mjs';
 import { speakerVoice } from '../scripts/speakers.mjs';
 
@@ -101,6 +102,8 @@ const GRAIN = LOOK_ON ? ',noise=c0s=5:c0f=t+u' : '';
 const fellBack = new Map(); // scene index -> { file, photo?, source }
 let workersAiDown = false;
 let workersAiImages = 0;
+let workersAiNeurons = 0; // as the budget counts them (scripts/flux.mjs neuronsFor)
+const workersAiModels = {};
 async function image(scene, i) {
   if (scene.image) return path.resolve(base, scene.image);
   if (fellBack.has(i)) return fellBack.get(i).file;
@@ -123,20 +126,32 @@ async function workersImage(scene, i) {
   if (workersAiDown || process.env.SPS_WORKERS_AI === '0') throw new Error('Workers AI skipped (4006 earlier in this run or SPS_WORKERS_AI=0)');
   // animate/frames.mjs held this image back today for the neuron budget (scripts/resource-budget.mjs): bank / photo instead
   if (workersAiHeld(path.dirname(file))) throw new Error('Workers AI skipped (neuron budget: the evening darshan keeps its neurons)');
-  // In CI the media Worker runs FLUX through its AI binding (no Cloudflare API token needed);
-  // locally the Workers AI REST API is called with the wrangler login.
-  const viaWorker = process.env.MEDIA_URL && process.env.MEDIA_TOKEN;
-  const res = await fetch(viaWorker ? `${process.env.MEDIA_URL}/ai/flux`
-    : `https://api.cloudflare.com/client/v4/accounts/${ACCOUNT}/ai/run/@cf/black-forest-labs/flux-1-schnell`, {
+  // Lighting, lens and composition added to every image prompt (same neurons); SPS_FRAME_PROMPT=0 = the old prompt.
+  const prompt = process.env.SPS_FRAME_PROMPT === '0' ? `${iconography(scene.prompt)}. ${spec.style}` : framePrompt({ ...scene, prompt: iconography(scene.prompt) }, spec);
+  // In CI the media Worker runs the models through its AI binding (no Cloudflare API token needed): FLUX.2 klein 4B
+  // first, FLUX.1 schnell when klein fails (scripts/flux.mjs). Locally: the Workers AI REST API (schnell) with the wrangler login.
+  if (process.env.MEDIA_URL && process.env.MEDIA_TOKEN) {
+    let got;
+    try {
+      got = await workersFlux(prompt, { log: (m) => console.log(`image ${i}: ${m}`) });
+    } catch (e) { throw new Error(`image ${i}: ${e.message}`); }
+    fs.writeFileSync(file, got.image);
+    workersAiImages++;
+    workersAiNeurons += got.neurons;
+    workersAiModels[got.model] = (workersAiModels[got.model] || 0) + 1;
+    return file;
+  }
+  const res = await fetch(`https://api.cloudflare.com/client/v4/accounts/${ACCOUNT}/ai/run/@cf/black-forest-labs/flux-1-schnell`, {
     method: 'POST',
-    headers: { Authorization: `Bearer ${viaWorker ? process.env.MEDIA_TOKEN : cfToken()}`, 'Content-Type': 'application/json' },
-    // Lighting, lens and composition added to every image prompt (same neurons); SPS_FRAME_PROMPT=0 = the old prompt.
-    body: JSON.stringify({ prompt: process.env.SPS_FRAME_PROMPT === '0' ? `${iconography(scene.prompt)}. ${spec.style}` : framePrompt({ ...scene, prompt: iconography(scene.prompt) }, spec), steps: 4 }),
+    headers: { Authorization: `Bearer ${cfToken()}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ prompt, steps: 4 }),
   });
   const j = await res.json().catch(() => ({ errors: [`HTTP ${res.status}`] }));
   if (!j.success) throw new Error(`image ${i}: ${JSON.stringify(j.errors)}`);
   fs.writeFileSync(file, Buffer.from(j.result.image, 'base64'));
   workersAiImages++;
+  workersAiNeurons += 326;
+  workersAiModels.schnell = (workersAiModels.schnell || 0) + 1;
   return file;
 }
 
@@ -361,7 +376,7 @@ if (process.argv.includes('--prepare')) {
     if (fellBack.has(i)) continue; // a bank picture / real photo stand-in is not animated (zoompan in the render)
     plan.scenes.push({ i, image: img, seconds: Number(sceneSeconds(i).toFixed(2)) });
   }
-  console.log(`- Images (render-story --prepare): Workers AI ${workersAiImages} (~${workersAiImages * 326} neurons), fallback ${fellBack.size}${fellBack.size ? ` (${[...fellBack.values()].map((f) => f.source).join(', ')})` : ''}`);
+  console.log(`- Images (render-story --prepare): Workers AI ${workersAiImages} (${Object.entries(workersAiModels).map(([m, n]) => `${m} ${n}`).join(', ') || 'none'}; ~${workersAiNeurons} neurons counted), fallback ${fellBack.size}${fellBack.size ? ` (${[...fellBack.values()].map((f) => f.source).join(', ')})` : ''}`);
   fs.writeFileSync(path.join(work, 'plan.json'), JSON.stringify(plan, null, 2));
   console.log(JSON.stringify({ plan: path.join(work, 'plan.json'), scenes: plan.scenes.length }));
   process.exit(0);
@@ -381,6 +396,15 @@ if (process.env.SPS_PLAIN_OK !== '1') {
   if (!gate.ok) {
     console.error(`::error::picture gate: ${gate.why}; not rendered (nothing is uploaded; a later run retries)`);
     process.exit(3);
+  }
+  // The picture library (scripts/picture-library.mjs): this Short's own AI pictures of a single deity are kept for a
+  // later Short that gets no picture from any generator. The job commits brand/photo-bank with the upload.
+  if (process.env.GITHUB_ACTIONS) {
+    const { keepPictures } = await import('../scripts/picture-library.mjs');
+    const items = need.filter((i) => !fellBack.has(i) && !spec.scenes[i].image)
+      .map((i) => ({ i, file: path.join(base, 'images', `${spec.slug}-${i}.jpg`), prompt: spec.scenes[i].prompt }));
+    const kept = keepPictures(items, { slug: spec.slug, log: (m) => console.log(m) });
+    if (kept.length) console.log(`picture library: kept ${kept.length} (${kept.map((f) => path.basename(path.dirname(f))).join(', ')})`);
   }
 }
 
@@ -722,8 +746,8 @@ if (usedPhotos.length) {
   fs.writeFileSync(specFile, `${JSON.stringify(spec, null, 2)}\n`);
 }
 console.log(JSON.stringify({ out, seconds: Number(total.toFixed(1)), scenes: n, real_photos: usedPhotos.length, ambience: amb, look: LOOK_ON,
-  workers_ai_images: workersAiImages, neurons: workersAiImages * 326, stand_ins: [...fellBack.values()].map((f) => f.source) }));
+  workers_ai_images: workersAiImages, models: workersAiModels, neurons: workersAiNeurons, stand_ins: [...fellBack.values()].map((f) => f.source) }));
 if (process.env.GITHUB_STEP_SUMMARY) {
-  fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `- Images (render): Workers AI ${workersAiImages} (~${workersAiImages * 326} neurons), stand-ins ${fellBack.size}${fellBack.size ? ` (${[...fellBack.values()].map((f) => f.source).join(', ')})` : ''}
+  fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `- Images (render): Workers AI ${workersAiImages} (${Object.entries(workersAiModels).map(([m, n]) => `${m} ${n}`).join(', ') || 'none'}; ~${workersAiNeurons} neurons counted), stand-ins ${fellBack.size}${fellBack.size ? ` (${[...fellBack.values()].map((f) => f.source).join(', ')})` : ''}
 `);
 }
