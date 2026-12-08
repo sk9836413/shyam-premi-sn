@@ -14,6 +14,23 @@
         "at": "2026-12-08T02:14:33.561Z"
       },
       "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-08-morning.jpg"
+    },
+    {
+      "key": "video",
+      "type": "video",
+      "source": "2026-12-08-status-margashirsha-amavasya",
+      "fb": {
+        "claim": {
+          "run": "47981075171.1",
+          "at": "2026-12-08T03:44:23.405Z"
+        }
+      },
+      "ig": {
+        "claim": {
+          "run": "47981075171.1",
+          "at": "2026-12-08T03:44:23.405Z"
+        }
+      }
     }
   ]
 }
