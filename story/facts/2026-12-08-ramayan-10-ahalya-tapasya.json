@@ -1,0 +1,89 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "illustrated",
+  "release": "2026-12-08",
+  "publish_at": "17:00",
+  "topic": "ramayan-10-ahalya-tapasya",
+  "slug": "2026-12-08-facts-ramayan-10-ahalya-tapasya",
+  "title": "Ahalya ji ki tapasya",
+  "kicker": "Ramayan Tathya 10/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Ram",
+  "style": "traditional Indian devotional illustration, soft painterly storybook style, warm golden light, rich colours, modest respectful framing, no text, no letters, no writing",
+  "hook": "Ahalya ji patthar nahi bani thin",
+  "cover": "अहल्या जी पत्थर नहीं?",
+  "cover_lines": ["अहल्या जी", "पत्थर", "नहीं बनी थीं!"],
+  "source": "Valmiki Ramayan, Bal Kand, Sarga 48-49",
+  "deity": "Ahalya ji / Shri Ram",
+  "summary": "Ramayan Tathya 10/60: Valmiki Ramayan ke anusaar Ahalya ji shaap se adrishya rahin aur tapasya karti rahin (Bal Kand, Sarga 48-49)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up illustration of Mata Ahalya, a serene sage's wife in simple saffron-white dress and modest ornaments, eyes closed in meditation, softly glowing aura, forest ashram behind her, no text",
+      "tts": "क्या आप जानते हैं? वाल्मीकि रामायण में अहल्या जी पत्थर नहीं बनी थीं!",
+      "sub": "Kya aap jaante hain? Valmiki Ramayan mein Ahalya ji patthar nahi bani thin!",
+      "motion": "in",
+      "animate": "soft glowing aura around Ahalya ji pulses gently and leaves stir"
+    },
+    {
+      "beat": "fact",
+      "prompt": "quiet forest ashram of Gautam rishi, a faint translucent shimmering figure of a woman in meditation seated in the hermitage courtyard, unseen by the birds and deer around her, soft morning mist, no text",
+      "tts": "वाल्मीकि रामायण के अनुसार, गौतम ऋषि के शाप से अहल्या जी आश्रम में सब प्राणियों से अदृश्य रहीं।",
+      "sub": "Valmiki Ramayan ke anusaar, Gautam rishi ke shaap se Ahalya ji ashram mein sab praniyon se adrishya rahin.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Mata Ahalya seated in tapasya in a forest hermitage, eyes closed, hands in dhyana mudra, a small ring of sacred ash around her, gentle wind moving the leaves, serene mood, no text",
+      "tts": "वे वायु पर जीवित रहकर तपस्या करती रहीं।",
+      "sub": "Woh vayu par jeevit rehkar tapasya karti rahin.",
+      "motion": "in",
+      "animate": "wind stirs the leaves and her scarf softly"
+    },
+    {
+      "beat": "fact",
+      "prompt": "dark blue-complexioned Shri Ram with a bow, yellow pitambar, golden mukut, and Lakshman ji entering a forest ashram, Mata Ahalya becoming visible in a glowing light and bowing, respectful framing, flower petals in the air, no text",
+      "tts": "श्री राम के आने पर वे फिर सबको दिखने लगीं।",
+      "sub": "Shri Ram ke aane par woh phir sabko dikhne lagin.",
+      "motion": "out",
+      "animate": "petals drift down and the golden light around Ahalya ji brightens"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Bal Kand, Sarga 48-49",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के बालकांड में है।",
+      "sub": "Valmiki Ramayan, Bal Kand, Sarga 48-49",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "Mata Ahalya with folded hands before dark blue-complexioned Shri Ram in a peaceful golden-hour ashram, hopeful devotional mood, soft divine light, no text",
+      "tts": "धैर्य और तपस्या का फल देर से सही, मिलता ज़रूर है।",
+      "sub": "Dhairya aur tapasya ka phal der se sahi, milta zaroor hai.",
+      "motion": "in",
+      "animate": "golden light drifts softly through the ashram"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री राम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Shree Ram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In Valmiki Ramayan, Gautama's curse (Bala Kanda 1.48.29-30) says Ahalya will stay in the ashrama for many years, subsisting on air, without food, lying in ashes, doing penance, unseen by all beings. She is not turned to stone. At 1.49.15-16 she is invisible to the three worlds until Rama's appearance and becomes perceptible when Rama touches her feet. (The stone version is a later folk retelling.)",
+      "source": "Valmiki Ramayan, Bal Kand, Sarga 48-49",
+      "sources": ["https://heritage.iitk.ac.in/VRAM/1.48.30", "https://www.valmikiramayan.net/utf8/baala/sarga49/bala_49_prose.htm"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 10/60: Ahalya ji ki tapasya | रामायण तथ्य 10: अहल्या #Shorts",
+  "youtube_description": "Ramayan Tathya 10/60: Valmiki Ramayan mein Ahalya ji patthar nahi bani thin.\nGautam rishi ke shaap se woh ashram mein adrishya rahin aur tapasya karti rahin; Shri Ram ke aane par phir dikhne lagin.\nवाल्मीकि रामायण, बालकांड: अहल्या जी की तपस्या।\nSource: Valmiki Ramayan, Bal Kand, Sarga 48-49\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Shree Ram 🙏\n#ramayan #facts #ahalya #jaishreeram",
+  "youtube_tags": "Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, वाल्मीकि रामायण, Ahalya, अहल्या, Shri Ram, Gautam rishi, Ramayan Tathya",
+  "instagram_caption": "Valmiki Ramayan mein Ahalya ji patthar nahi bani thin! Gautam rishi ke shaap se woh adrishya rahin aur tapasya karti rahin; Shri Ram ke aane par phir dikhne lagin (Valmiki Ramayan, Bal Kand, Sarga 48-49). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiShreeRam #Ahalya #RamayanFacts",
+  "facebook_caption": "जय श्री राम 🙏 क्या आप जानते थे कि वाल्मीकि रामायण में अहल्या जी पत्थर नहीं बनी थीं?\nवाल्मीकि रामायण, बालकांड का प्रसंग।\nValmiki Ramayan, Bal Kand, Sarga 48-49.\n#ShreeRam #JaiShreeRam #Bhakti"
+}
