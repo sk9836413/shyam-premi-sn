@@ -65,6 +65,16 @@ const args = process.argv.slice(2);
 const cmd = args[0] || 'status';
 const opt = (n, d) => (args.includes(n) ? args[args.indexOf(n) + 1] : d);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// STUCK QUEUE (8 Dec 2026): sps-animate-evening and sps-frames-facts sat QUEUED ("Starting..." on kaggle.com) for 5+
+// hours: Kaggle did not start T4 sessions (the weekly quota was fine: 1.8 of 30 h), and the two queued sessions held
+// the account's 2 batch GPU sessions, so every later push of the day waited 20-30 min in vain and every frames / animate
+// step fell back. A queued session leaves only by starting or by a cancel, and the public API cannot cancel it
+// (CancelKernelSession needs a session id that no public call returns), so the runs stop waiting at once and name the
+// sessions to cancel on kaggle.com (the owner cancelled these two by hand at ~11:00Z).
+const stuckWarning = (ks, why) => console.error(`::warning::Kaggle: ${ks.join(', ')} ${why}; the public API cannot cancel a queued session: ` +
+  `cancel it on kaggle.com (${ks.map((k) => `https://www.kaggle.com/code/${user()}/${k}`).join(' ')}, Cancel) or wait for Kaggle`);
+const statesOf = (ks) => Object.fromEntries(ks.map((k) => [k, stateOf(kaggle('kernels', 'status', `${user()}/${k}`).out)]));
 // SPS_DATASET_DIR / SPS_PUSH_DIR / SPS_FETCH_DIR: other folders than animate/dataset, animate/kaggle-push and animate/kaggle-out (local pilots that must not
 // touch a CI-style run's files on the same PC).
 const DATA_DIR = process.env.SPS_DATASET_DIR ? path.resolve(process.env.SPS_DATASET_DIR) : path.join(DIR, 'dataset');
@@ -259,6 +269,10 @@ async function push() {
     console.log(r.out.split('\n').pop());
     if (r.ok && /successfully pushed/i.test(r.out)) return;
     if (!/maximum batch GPU session/i.test(r.out) || Date.now() > until) process.exit(1);
+    // both sessions held by our own QUEUED kernels (not running): no slot frees up by waiting (STUCK QUEUE above)
+    const st = statesOf(ALL_KERNELS);
+    const queued = Object.keys(st).filter((k) => st[k] === 'QUEUED');
+    if (queued.length >= 2 && !Object.values(st).includes('RUNNING')) { stuckWarning(queued, 'are queued (not starting) and hold both batch GPU sessions'); process.exit(1); }
     await sleep(60e3);
   }
 }
@@ -266,10 +280,18 @@ async function push() {
 // One sps-animate session at a time: wait while another slot's kernel is running or queued.
 async function lock() {
   const until = Date.now() + Number(opt('--minutes', 45)) * 60e3;
+  let queuedSince = 0; // the busy kernels have all been QUEUED (none running) since then
   for (;;) {
-    const busy = ALL_KERNELS.filter((k) => k !== KERNEL)
-      .filter((k) => /RUNNING|QUEUED/.test(stateOf(kaggle('kernels', 'status', `${user()}/${k}`).out)));
+    const st = statesOf(ALL_KERNELS.filter((k) => k !== KERNEL));
+    const busy = Object.keys(st).filter((k) => /RUNNING|QUEUED/.test(st[k]));
     if (!busy.length) { console.log(JSON.stringify({ lock: 'free' })); return; }
+    queuedSince = busy.every((k) => st[k] === 'QUEUED') ? queuedSince || Date.now() : 0;
+    // STUCK QUEUE: sessions that stay queued for --stuck-minutes are not going to start soon
+    if (queuedSince && Date.now() - queuedSince > Number(opt('--stuck-minutes', 10)) * 60e3) {
+      stuckWarning(busy, `stayed queued (not starting) for ${opt('--stuck-minutes', 10)}+ min`);
+      console.log(JSON.stringify({ lock: 'timeout', busy, queued: true }));
+      process.exit(1);
+    }
     if (Date.now() > until) { console.log(JSON.stringify({ lock: 'timeout', busy })); process.exit(1); }
     console.log(`waiting for ${busy.join(', ')}`);
     await sleep(60e3);
@@ -286,7 +308,11 @@ async function wait() {
     if (st) last = st;
     if (/RUNNING|COMPLETE|ERROR/.test(last)) started = true;
     if (/COMPLETE|ERROR|CANCEL/.test(last)) break;
-    if (!started && Date.now() > queueLimit) { last = 'QUEUED_TOO_LONG'; break; }
+    if (!started && Date.now() > queueLimit) {
+      last = 'QUEUED_TOO_LONG';
+      stuckWarning([KERNEL], 'was still queued when this run gave up; it exits unused if it starts after START_BY, but holds a GPU session until then');
+      break;
+    }
     await sleep(60e3);
   }
   console.log(JSON.stringify({ status: last || 'unknown' }));

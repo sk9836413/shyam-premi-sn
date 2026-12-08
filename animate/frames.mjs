@@ -143,6 +143,7 @@ function kaggleMjs(args, env) {
   const r = spawnSync(process.execPath, [path.join(DIR, 'kaggle.mjs'), ...args], { encoding: 'utf8', env, maxBuffer: 64 << 20 });
   const out = `${r.stdout || ''}${r.stderr || ''}`.trim();
   console.log(`kaggle ${args[0]}: ${out.split('\n').slice(-2).join(' | ')}`);
+  for (const l of out.split('\n')) if (l.startsWith('::warning::')) console.log(l); // e.g. kaggle.mjs STUCK QUEUE, as an annotation
   return { ok: r.status === 0, out };
 }
 
