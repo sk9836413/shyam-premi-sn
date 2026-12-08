@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-09",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "ashtavinayak-ozar",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/ashtavinayak-ozar/commons-ozhar-shri-vighnahar-b78d53.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-09T01:00:00.000Z",
+      "igAt": "2026-12-09T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-09-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Budhvar ki subah Ganpati Bappa ke naam.\nऋद्धि-सिद्धि के दाता, विघ्नहर्ता गणेश जी की जय।\nAaj ke darshan: Vighneshwar, Ozar (Maharashtra), jo Ashtavinayak ke aath mandiron mein se ek hai.\nBudhvar ko Ganesh ji ki puja ki parampara hai.\nAapke ghar mein Budhvar ko Ganesh ji ki puja kaise hoti hai?\n\n📷 Photo: Borayin Maitreya Larios, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Ozhar_-_Shri_Vighnahar.jpg\n\n#Ganesh #GanpatiBappaMorya #Ashtavinayak #Vighneshwar #Ozar",
+      "fbCaption": "सुप्रभात 🙏 गणपति बप्पा मोरया। क्या आपने कभी अष्टविनायक के दर्शन किए हैं?\nआज बुधवार को दर्शन: विघ्नेश्वर गणपति, ओझर (महाराष्ट्र), अष्टविनायक के आठ मंदिरों में से एक।\nविघ्नहर्ता गणेश जी सबके घर सुख-शांति बनाए रखें।\n\n📷 Photo: Borayin Maitreya Larios, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Ozhar_-_Shri_Vighnahar.jpg\n\n#Ganesh #GanpatiBappaMorya #Ashtavinayak",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1634399792036318",
+        "scheduled": "2026-12-09T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-09T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": null,
+      "quote": 9,
+      "ai": true,
+      "bank": "brand/photo-bank/khatu/owner-20261201-3c8214-02.jpg",
+      "photos": [],
+      "source": "claude",
+      "fbAt": "2026-12-09T03:30:00.000Z",
+      "igAt": "2026-12-09T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-09-2-1.jpg"
+      ],
+      "caption": "Aaj ka vichar 🪔\nजाकी रही भावना जैसी।\nप्रभु मूरति देखी तिन तैसी॥\nRamcharitmanas (Balkand) ki is chaupai ka bhaav hai: jiska jaisa bhaav hota hai, use Prabhu waise hi dikhte hain.\nAapko aaj kis bhaav se Prabhu ka smaran karna sabse achha lagta hai?\n\nChitra AI dwara banaya gaya hai (sanketik).\n\n#JaiShreeShyam #KhatuShyam #AajKaVichar #Ramcharitmanas #Bhakti",
+      "fbCaption": "आज का विचार 🪔 आज आप इस विचार को अपने जीवन में कैसे उतारेंगे?\n“जाकी रही भावना जैसी। प्रभु मूरति देखी तिन तैसी॥” — रामचरितमानस (बालकांड)\nJiska jaisa bhaav hota hai, use Prabhu waise hi dikhte hain.\n\nChitra AI dwara banaya gaya hai (sanketik).\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1634399865369644",
+        "scheduled": "2026-12-09T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-09T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
