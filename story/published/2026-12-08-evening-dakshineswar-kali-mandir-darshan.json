@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-08-evening-dakshineswar-kali-mandir-darshan",
+  "title": "Dakshineswar Kali Mandir Darshan",
+  "kicker": "Kolkata · Maa Kali",
+  "playlist": "Maa Durga aur Devi ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "temple": "dakshineswar",
+  "hook": "Dakshineswar Kali Maa: kisne banwaya?",
+  "cover": "दक्षिणेश्वर काली मंदिर",
+  "scenes": [
+    {
+      "prompt": "Close-up darshan of a dark-complexioned Maa Bhavatarini Kali murti in a Bengal temple sanctum, calm benevolent face, gold crown, red hibiscus garlands, red sindoor tilak, brass diyas glowing behind, front-facing, symmetrical",
+      "tts": "दक्षिणेश्वर काली मंदिर के दर्शन। इसे किसने बनवाया?",
+      "sub": "Dakshineswar Kali Mandir ke darshan. Ise kisne banwaya?",
+      "motion": "in",
+      "deity": true,
+      "hero": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the diya glow softly pulses, a few hibiscus petals lie still in the foreground"
+    },
+    {
+      "prompt": "Dakshineswar Kali Temple beside the Hooghly river near Kolkata, nine-spired Bengal temple, warm light, no text",
+      "tts": "कोलकाता में हुगली किनारे, माँ भवतारिणी का धाम।",
+      "sub": "Kolkata mein Hooghly kinare, Maa Bhavtarini ka dham.",
+      "motion": "out",
+      "animate": "soft warm light shifts slowly on the temple, gentle ripples move on the river",
+      "real": true,
+      "real_image": "footage/dakshineswar/commons-dakhineshwar-temple-28dd8f.jpg"
+    },
+    {
+      "prompt": "A dignified Bengali widow of the nineteenth century in a simple white sari, folded hands, standing at a riverside temple site at dawn, soft golden light, calm devotion, no text",
+      "tts": "रानी रासमणि ने यह मंदिर बनवाया। सन अठारह सौ पचपन में।",
+      "sub": "Rani Rashmoni ne yeh mandir banwaya. San 1855 mein.",
+      "motion": "pan",
+      "animate": "the river light glimmers softly, the end of the sari sways slightly in the breeze"
+    },
+    {
+      "prompt": "Evening aarti at a Kali temple: a devotee holds a brass aarti thali with a lit diya, red hibiscus flowers beside, soft golden glow, calm devotion, no text",
+      "tts": "बेटा, माँ के आगे एक दीया जलाओ। जय माँ काली।",
+      "sub": "Beta, Maa ke aage ek diya jalao. Jai Maa Kali.",
+      "motion": "in",
+      "animate": "the diya flame flickers softly, a thin line of incense smoke rises, hibiscus petals rest gently on the thali"
+    },
+    {
+      "endcard": true,
+      "tts": "जय माँ काली! दर्शन अच्छे लगें तो लाइक, शेयर और सब्सक्राइब करें। जय दक्षिणेश्वर!",
+      "sub": "Jai Maa Kali! Darshan achhe lagein to Like, Share aur Subscribe karein. Jai Dakshineswar!"
+    }
+  ],
+  "youtube_title": "Dakshineswar Kali Mandir Darshan | दक्षिणेश्वर काली मंदिर दर्शन #Shorts",
+  "youtube_description": "Dakshineswar Kali Mandir ke darshan: Kolkata mein Hooghly kinare Maa Bhavtarini ka dham. Rani Rashmoni ne yeh mandir banwaya, 1855 mein pratishtha hui.\nदक्षिणेश्वर काली मंदिर दर्शन, कोलकाता।\nजय माँ काली 🙏\nChitra AI dwara banaye gaye hain (sanketik).\nJai Shree Shyam 🙏\nVideo achha laga ho to Like, Share aur Subscribe karein.\n#Dakshineswar #MaaKali #KaliMandir #Kolkata\n\nPhoto: Sndutta99, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Dakhineshwar_Temple.jpg)",
+  "youtube_tags": "Dakshineswar Kali Mandir, दक्षिणेश्वर काली मंदिर, Dakshineswar darshan, दक्षिणेश्वर दर्शन, Dakshineswar temple, Maa Kali, माँ काली, Kali Mandir Kolkata, कोलकाता काली मंदिर, Bhavtarini, भवतारिणी, Rani Rashmoni, Jai Maa Kali",
+  "instagram_caption": "Dakshineswar Kali Mandir ke darshan 🙏 Kolkata mein Hooghly kinare Maa Bhavtarini ka dham, Rani Rashmoni ne banwaya. Jai Maa Kali!\n#Dakshineswar #MaaKali #KaliMandir #Kolkata #JaiMaaKali\nVideo achha laga ho to Like, Share aur Follow karein.\n\nPhoto: Sndutta99, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Dakhineshwar_Temple.jpg)",
+  "facebook_caption": "जय माँ काली 🙏 क्या आपने कभी दक्षिणेश्वर काली मंदिर के दर्शन किए हैं?\nकोलकाता में हुगली किनारे माँ भवतारिणी का धाम, जिसे रानी रासमणि ने बनवाया।\n#MaaKali #JaiMaaKali #Dakshineswar\n\nPhoto: Sndutta99, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Dakhineshwar_Temple.jpg)",
+  "music": {
+    "id": "cc-sitar-room-harmonium",
+    "mood": "calm",
+    "title": "Sitar with harmonium drone",
+    "licence": "original arrangement of CC0 / public-domain-dedicated recordings (Shyam Premi SN, music/build-library.mjs)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": true
+  }
+}
