@@ -1,0 +1,99 @@
+{
+  "format": "facts",
+  "series": "jab",
+  "variant": "jab",
+  "slot": "jab",
+  "art": "cinematic",
+  "release": "2026-12-09",
+  "publish_at": "08:00",
+  "topic": "jab-03-arjun-dhanush-rakh-diya",
+  "slug": "2026-12-09-jab-03-arjun-dhanush-rakh-diya",
+  "title": "Jab Arjun ne yuddh se pehle dhanush rakh diya",
+  "kicker": "Pauranik Katha 3",
+  "playlist": "Jab... | Pauranik Katha ke Bade Pal",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "hyper-real cinematic epic, golden hour light, rich colours, dramatic depth, traditional Indian setting, no text, no letters, no writing",
+  "hook": "Arjun ne yuddh se pehle dhanush rakh diya",
+  "cover": "अर्जुन का धनुष",
+  "source": "Shrimad Bhagavad Gita, Adhyay 1 aur 2 (Mahabharat, Bhishma Parva)",
+  "deity": "Shri Krishna / Arjun",
+  "summary": "Pauranik Katha 3: Kurukshetra mein Arjun ne dhanush rakh diya, tab Shri Krishna ne Gita ka updesh diya (Shrimad Bhagavad Gita)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Arjun, a noble Pandava warrior in golden armour, eyes full of sorrow and trembling hands, the Gandiv bow slipping from his grasp, seated in a chariot at dawn, no text",
+      "tts": "जब युद्ध शुरू होने से पहले ही अर्जुन ने धनुष रख दिया!",
+      "sub": "Jab yuddh shuru hone se pehle hi Arjun ne dhanush rakh diya!",
+      "motion": "in",
+      "animate": "dust drifts slowly across the battlefield and the chariot banner sways gently"
+    },
+    {
+      "beat": "setup",
+      "prompt": "Arjun in armour standing in a grand chariot with white horses, dark-complexioned Shri Krishna as charioteer with a peacock feather and yellow pitambar, vast armies as distant silhouettes at dawn on the plain of Kurukshetra, no text",
+      "tts": "कुरुक्षेत्र का मैदान था। अर्जुन ने श्रीकृष्ण से कहा, रथ को सेनाओं के बीच ले चलिए।",
+      "sub": "Kurukshetra ka maidan tha. Arjun ne Shri Krishna se kaha, rath ko senaaon ke beech le chaliye.",
+      "motion": "pan"
+    },
+    {
+      "beat": "tension",
+      "prompt": "Arjun looking across the battlefield, in the distance the silhouettes of the elder Bhishma with white hair and the teacher Dronacharya among the army, conch shells and dust at dawn, Arjun's face full of worry, no text",
+      "tts": "सामने खड़े थे दादा भीष्म, गुरु द्रोणाचार्य, अपने ही रिश्तेदार और मित्र। अर्जुन का मन काँप उठा।",
+      "sub": "Saamne khade the dada Bhishma, guru Dronacharya, apne hi rishtedaar aur mitra. Arjun ka man kaanp utha.",
+      "motion": "in"
+    },
+    {
+      "beat": "tension",
+      "prompt": "Arjun sitting down in the chariot with his head bowed in grief, the Gandiv bow lying beside him, dark-complexioned Shri Krishna watching him calmly with a peacock feather, Hanuman ji on the flag with a clean-shaven vanara face, no beard, no text",
+      "tts": "गांडीव हाथ से फिसल गया। अर्जुन रथ में बैठ गए, बोले, मैं अपनों से नहीं लड़ूँगा।",
+      "sub": "Gandiv haath se phisal gaya. Arjun rath mein baith gaye, bole, main apnon se nahi ladunga.",
+      "motion": "in",
+      "mood": "emotional"
+    },
+    {
+      "beat": "payoff",
+      "reveal": true,
+      "prompt": "dark-complexioned Shri Krishna with a peacock feather and yellow pitambar speaking gently to Arjun in the chariot, a divine golden glow around him, armies as distant silhouettes, golden dawn light, no text",
+      "tts": "तब श्रीकृष्ण बोले। और वहीं से शुरू हुई भगवद्गीता।",
+      "sub": "Tab Shri Krishna bole. Aur wahin se shuru hui Bhagavad Gita.",
+      "motion": "out",
+      "animate": "golden light pulses softly around Shri Krishna and the banner sways gently"
+    },
+    {
+      "beat": "payoff",
+      "prompt": "Arjun listening with folded hands and a calmer face, Shri Krishna with a dark complexion and a gentle smile beside him in the chariot, warm golden light on the battlefield, no text",
+      "tts": "श्रीकृष्ण ने सिखाया, कर्म करो, फल की चिंता मत करो। कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।",
+      "sub": "Shri Krishna ne sikhaya, karm karo, phal ki chinta mat karo. Karmanye vadhikaraste ma phaleshu kadachana.",
+      "motion": "in"
+    },
+    {
+      "beat": "source",
+      "source_line": "Shrimad Bhagavad Gita, Adhyay 1 aur 2 (Mahabharat, Bhishma Parva)",
+      "prompt": "the open field of Kurukshetra at sunrise with a lone chariot silhouette and a bow resting on the ground, soft golden light, devotional and peaceful, no text, no letters, no writing",
+      "tts": "यह प्रसंग श्रीमद्भगवद्गीता के पहले और दूसरे अध्याय में आता है।",
+      "sub": "Shrimad Bhagavad Gita, Adhyay 1 aur 2 (Mahabharat, Bhishma Parva)",
+      "motion": "out"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री कृष्ण! गीता का कौन सा श्लोक आपके दिल के सबसे करीब है? ऐसी कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna! Geeta ka kaun sa shlok aapke dil ke sabse kareeb hai? Like, Share aur Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Bhagavad Gita, Arjuna asks Krishna, his charioteer, to drive between the armies at Kurukshetra, sees relatives, friends and teachers on the other side, grieves, puts down his bow and sits down in the chariot (1.47); Krishna then teaches, including that one has a right to duty but not to its fruits (2.47).",
+      "source": "Shrimad Bhagavad Gita, Adhyay 1 aur 2 (Mahabharat, Bhishma Parva)",
+      "sources": [
+        "https://www.holy-bhagavad-gita.org/chapter/1/verse/47",
+        "https://en.wikipedia.org/wiki/Bhagavad_Gita"
+      ]
+    }
+  ],
+  "youtube_title": "Jab Arjun ne dhanush rakh diya 😱 | जब अर्जुन ने धनुष रख दिया | Pauranik Katha 3 #Shorts",
+  "youtube_description": "Kurukshetra mein Arjun ne yuddh se pehle hi dhanush rakh diya. Phir Shri Krishna ne kya kaha?\nजब अर्जुन ने धनुष रख दिया: गीता के उपदेश की शुरुआत की कथा।\nSource: Shrimad Bhagavad Gita, Adhyay 1 aur 2 (Mahabharat, Bhishma Parva)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi pauranik kathaon ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#bhakti #katha #krishna #bhagavadgita",
+  "youtube_tags": "Arjun ne dhanush rakha, अर्जुन ने धनुष रखा, Bhagavad Gita katha, भगवद्गीता कथा, Krishna Arjun samvad, कृष्ण अर्जुन संवाद, Kurukshetra, कुरुक्षेत्र, pauranik katha, पौराणिक कथा, Mahabharat katha, महाभारत कथा",
+  "instagram_caption": "Jab yuddh shuru hone se pehle hi Arjun ne dhanush rakh diya! Tab Shri Krishna ne Gita ka updesh diya (Shrimad Bhagavad Gita, Adhyay 1 aur 2).\nJai Shri Krishna 🙏\n#Krishna #BhagavadGita #PauranikKatha #Bhakti",
+  "facebook_caption": "जय श्री कृष्ण 🙏 गीता का कौन सा श्लोक आपके दिल के सबसे करीब है?\nकुरुक्षेत्र में अर्जुन ने धनुष रख दिया, तब श्रीकृष्ण ने गीता का उपदेश दिया।\n#Krishna #Bhakti #BhagavadGita"
+}

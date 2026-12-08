@@ -524,3 +524,4 @@
 - 2026-12-08-facts-ramayan-10-ahalya-tapasya | claim: 2026-12-08 facts by run 47992533180.1 at 2026-12-08T06:42:29.999Z
 - 2026-12-08-facts-ramayan-10-ahalya-tapasya | youtube: https://youtube.com/shorts/CRxM_uccQ3U (public at 2026-12-08T11:30:00.000Z) | facts ramayan/illustrated, 32 s, made 08 Dec 12:12 IST | social: fb: https://www.facebook.com/reel/2448333092670826 (scheduled 2026-12-08T11:30:00.000Z) | ig: pending 2026-12-08T11:30:00.000Z
 - 2026-12-09-jab-03-arjun-dhanush-rakh-diya | claim: 2026-12-09 jab by run 48004495982.1 at 2026-12-08T07:58:13.063Z
+- 2026-12-09-jab-03-arjun-dhanush-rakh-diya | youtube: https://youtube.com/shorts/aP3_oWh-o7E (public at 2026-12-09T02:30:00.000Z) | facts jab/cinematic, 52 s, made 08 Dec 13:28 IST | social: fb: https://www.facebook.com/reel/1517937193252581 (scheduled 2026-12-09T02:30:00.000Z) | ig: pending 2026-12-09T02:30:00.000Z
