@@ -544,3 +544,4 @@
 - 2026-12-09-facts-ramayan-11-hanuman-laghu-roop | withheld: deity look check (scripts/deity-check.mjs): wrong deity look in some pictures (Shri Krishna drawn fair-skinned, Hanuman ji drawn with a beard); YouTube HgrZXyU8nkc kept private, publishAt removed, title prefixed [withheld]; Facebook Reel 1208501618500826 moved to 2027-01-04 and marked [WITHHELD] (scheduled post 388779648425633_1634465118696452) (owner: delete it); remade by .github/workflows/remake-short.yml
 - 2026-12-09-facts-ramayan-11-hanuman-laghu-roop | instagram: skipped (withheld: deity look check (scripts/deity-check.mjs): wrong deity look in some pictures (S; the remake is queued instead)
 - 2026-12-09-kahani-03-vidur-saag | remake: dispatched run 48089437215 at 2026-12-08T15:06:36.000Z
+- 2026-12-09-kahani-03-vidur-saag | claim: 2026-12-09 kahani by run 48089437215.1 at 2026-12-08T16:10:46.866Z
