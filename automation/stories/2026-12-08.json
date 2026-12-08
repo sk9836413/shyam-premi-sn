@@ -6,17 +6,14 @@
       "type": "image",
       "source": "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-08-1-1.jpg",
       "fb": {
-        "claim": {
-          "run": "47969090453.1",
-          "at": "2026-12-08T02:14:03.552Z"
-        }
+        "id": "1716821876719631",
+        "at": "2026-12-08T02:14:20.415Z"
       },
       "ig": {
-        "claim": {
-          "run": "47969090453.1",
-          "at": "2026-12-08T02:14:03.552Z"
-        }
-      }
+        "id": "18211881199323357",
+        "at": "2026-12-08T02:14:33.561Z"
+      },
+      "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-08-morning.jpg"
     }
   ]
 }
