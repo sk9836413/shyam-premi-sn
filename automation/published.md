@@ -517,3 +517,4 @@
 - 2026-12-08-jab-02-barbarik-sheesh-daan | youtube: https://youtube.com/shorts/hpLJ4B3BAaI (public at 2026-12-08T02:30:00.000Z) | facts jab/cinematic, 60 s, made 07 Dec 19:16 IST | social: fb: https://www.facebook.com/reel/1146127031643084 (scheduled 2026-12-08T02:30:00.000Z) | ig: pending 2026-12-08T02:30:00.000Z
 - 2026-12-08-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DgrNDglvn79/
 - 2026-12-08-jab-02-barbarik-sheesh-daan | instagram: https://www.instagram.com/reel/DgrNKxtBERf/
+- 2026-12-08-evening-dakshineswar-kali-mandir-darshan | claim: 2026-12-08 evening by run 47992533180.1 at 2026-12-08T05:37:39.121Z
