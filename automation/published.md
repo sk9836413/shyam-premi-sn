@@ -545,3 +545,4 @@
 - 2026-12-09-facts-ramayan-11-hanuman-laghu-roop | instagram: skipped (withheld: deity look check (scripts/deity-check.mjs): wrong deity look in some pictures (S; the remake is queued instead)
 - 2026-12-09-kahani-03-vidur-saag | remake: dispatched run 48089437215 at 2026-12-08T15:06:36.000Z
 - 2026-12-09-kahani-03-vidur-saag | claim: 2026-12-09 kahani by run 48089437215.1 at 2026-12-08T16:10:46.866Z
+- 2026-12-09-kahani-03-vidur-saag | youtube: https://youtube.com/shorts/64nonHp3Vwo (public at 2026-12-09T07:30:00.000Z) | facts kahani/3d, 66 s, made 08 Dec 21:41 IST | social: fb: https://www.facebook.com/reel/1181393667613650 (scheduled 2026-12-09T07:30:00.000Z) | ig: pending 2026-12-09T07:30:00.000Z
