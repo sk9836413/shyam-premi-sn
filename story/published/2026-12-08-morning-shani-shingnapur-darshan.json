@@ -1,0 +1,68 @@
+{
+  "slug": "2026-12-08-morning-shani-shingnapur-darshan",
+  "title": "Shani Shingnapur Mandir Darshan",
+  "kicker": "Margashirsha Amavasya",
+  "playlist": "Shani Dev ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "temple": "shani-shingnapur",
+  "hook": "Shani Shingnapur: darwaze kyun nahi?",
+  "cover": "शनि शिंगणापुर दर्शन",
+  "scenes": [
+    {
+      "prompt": "Close-up of the self-emerged dark black stone murti of Shani Dev, a tall upright rough black stone slab standing on an open platform, garlanded with marigold, glowing diyas in front, soft dawn light, face of the stone in the middle third, serene devotional mood",
+      "tts": "शनि शिंगणापुर, महाराष्ट्र। यहाँ घरों में दरवाज़े क्यों नहीं होते?",
+      "sub": "Shani Shingnapur, Maharashtra. Yahan gharon mein darwaze kyun nahi hote?",
+      "motion": "in",
+      "deity": true,
+      "animate": "the diya flames flicker softly, marigold petals drift slowly, the stone stays still and the glow gently pulses",
+      "video": "clips/0.mp4"
+    },
+    {
+      "prompt": "The black stone Shani Dev murti standing in the open air on a raised platform with no roof above it, blue morning sky, a few devotees with folded hands far behind, marigold garlands, peaceful atmosphere",
+      "tts": "यहाँ शनि देव की शिला खुले आसमान के नीचे है। कोई छत नहीं।",
+      "sub": "Yahan Shani Dev ki shila khule aasmaan ke neeche hai. Koi chhat nahi.",
+      "motion": "out",
+      "deity": true,
+      "animate": "soft clouds drift slowly in the sky, marigold garlands sway gently, the stone stays still",
+      "video": "clips/1.mp4"
+    },
+    {
+      "prompt": "A quiet Maharashtra village street at golden hour with simple stone houses with open doorways, a devotee walking calmly with a small lamp, warm peaceful light",
+      "tts": "मान्यता है, यहाँ लोग शनि देव की छाया पर भरोसा रखते हैं।",
+      "sub": "Manyata hai, yahan log Shani Dev ki chhaya par bharosa rakhte hain.",
+      "motion": "pan",
+      "real": true,
+      "real_image": "footage/shani-shingnapur/commons-interior-view-of-shani-temple-shani-shin-7cec7b.jpg"
+    },
+    {
+      "prompt": "A brass thali with a small bowl of mustard oil, blue flowers, black sesame seeds and a lit diya placed before the black stone Shani Dev murti, warm dusk light, devotional mood",
+      "tts": "अमावस्या पर भक्त शनि देव को सरसों का तेल चढ़ाते हैं।",
+      "sub": "Amavasya par bhakt Shani Dev ko sarson ka tel chadhate hain.",
+      "motion": "in",
+      "deity": true,
+      "animate": "the diya flame flickers softly, thin incense smoke rises slowly, warm light gently pulses",
+      "video": "clips/3.mp4"
+    },
+    {
+      "endcard": true,
+      "tts": "ॐ शं शनैश्चराय नमः। दर्शन अच्छे लगे हों तो लाइक, शेयर और सब्सक्राइब करें। जय शनि शिंगणापुर!",
+      "sub": "Om Sham Shanaishcharaya Namah. Darshan achhe lage hon to Like, Share aur Subscribe karein. Jai Shani Shingnapur!"
+    }
+  ],
+  "youtube_title": "Shani Shingnapur Mandir Darshan | शनि शिंगणापुर मंदिर दर्शन #Shorts",
+  "youtube_description": "Shani Shingnapur mandir (Maharashtra) ka darshan, Margashirsha Amavasya par. Khule aasmaan ke neeche shila aur bina darwaze ke gaon: ye sab manyata aur parampara ke anusar hai.\nशनि शिंगणापुर मंदिर के दर्शन, मार्गशीर्ष अमावस्या पर 🙏\nॐ शं शनैश्चराय नमः\nJai Shree Shyam 🙏\nAI se bani tasveerein (kalpanik chitran), mandir ki asli tasveer nahi.\nVideo pasand aaye to like, share aur subscribe karein.\n#ShaniShingnapur #ShaniDev #Amavasya #Shorts\n\nPhoto: K.Venkataramana, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Interior_view_of_shani_temple,_Shani_Shingnapur,_Maharastra_(1).jpg)",
+  "youtube_tags": "Shani Shingnapur, शनि शिंगणापुर, Shani Shingnapur mandir darshan, शनि शिंगणापुर मंदिर दर्शन, Shani Dev, शनि देव, Shani Dev ki kahani, शनि देव की कहानी, Margashirsha Amavasya, मार्गशीर्ष अमावस्या, Amavasya darshan, Shani temple Maharashtra",
+  "instagram_caption": "Shani Shingnapur: bina darwaze ka gaon, khule aasmaan ke neeche Shani Dev 🙏\nMargashirsha Amavasya par darshan (manyata). Om Sham Shanaishcharaya Namah\nLike, share aur follow karein 🙏\n#ShaniShingnapur #ShaniDev #Amavasya #Maharashtra #Bhakti\n\nPhoto: K.Venkataramana, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Interior_view_of_shani_temple,_Shani_Shingnapur,_Maharastra_(1).jpg)",
+  "facebook_caption": "जय शनि देव 🙏 क्या आपने कभी शनि शिंगणापुर के दर्शन किए हैं?\nमहाराष्ट्र के शनि शिंगणापुर में खुले आसमान के नीचे शनि देव की शिला (मान्यता)।\nMargashirsha Amavasya par Shani Shingnapur ke darshan.\n#ShaniDev #ShaniShingnapur #Bhakti\n\nPhoto: K.Venkataramana, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Interior_view_of_shani_temple,_Shani_Shingnapur,_Maharastra_(1).jpg)",
+  "music": {
+    "id": "cc-shruti-swarmandal",
+    "mood": "calm",
+    "title": "Shruti box and swarmandal",
+    "licence": "original arrangement of CC0 / public-domain-dedicated recordings (Shyam Premi SN, music/build-library.mjs)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": true
+  }
+}
