@@ -139,17 +139,16 @@
    "reply": "हर हर महादेव 🙏 महादेव आपकी भक्ति सदा बनाए रखें।",
    "source": "template",
    "replyId": "17915813757660804"
+  },
+  "ig:18020014703986414": {
+   "at": "2026-12-08T03:44:19.857Z",
+   "action": "replied",
+   "reply": "Jai Shree Shyam 🙏 Baba Shyam aapke ghar mein sukh-shanti banaye rakhein.",
+   "source": "template",
+   "replyId": "18118374872331939"
   }
  },
  "recent": [
-  {
-   "text": "Bajrangbali ki kripa aap aur aapke parivar par sada bani rahe. Jai Bajrangbali 🙏",
-   "at": "2026-11-29T14:16:55.948Z"
-  },
-  {
-   "text": "Bajrangbali ki kripa se aapka har din mangalmay ho. Jai Shree Hanuman 🙏",
-   "at": "2026-11-29T14:17:09.775Z"
-  },
   {
    "text": "जय श्री श्याम 🙏 बाबा श्याम आपको सदा प्रसन्न रखें।",
    "at": "2026-12-01T03:44:03.342Z"
@@ -213,6 +212,10 @@
   {
    "text": "Aapka bahut-bahut dhanyavaad 🙏",
    "at": "2026-12-07T03:45:13.933Z"
+  },
+  {
+   "text": "Jai Shree Shyam 🙏 Baba Shyam aapke ghar mein sukh-shanti banaye rakhein.",
+   "at": "2026-12-08T03:44:19.857Z"
   }
  ],
  "flags": [],
@@ -251,7 +254,12 @@
    "yt": 2,
    "fb": 0,
    "ig": 2
+  },
+  "2026-12-08": {
+   "yt": 0,
+   "fb": 0,
+   "ig": 1
   }
  },
- "lastRun": "2026-12-07T03:45:13.933Z"
+ "lastRun": "2026-12-08T03:44:19.858Z"
 }
