@@ -2,8 +2,10 @@
 // of its free daily allocation (10,000 neurons, resets 00:00 UTC = 05:30 IST; error 4006). Order per image:
 //   1. Workers AI through the media Worker (/ai/flux), the normal path, while it answers: FLUX.2 klein 4B first, FLUX.1
 //      schnell when klein fails (scripts/flux.mjs; repo variable IMAGE_MODEL=schnell = schnell only);
-//   2. Kaggle GPU FLUX.1-schnell (Apache-2.0, GGUF Q6_K, animate/kaggle/flux_frames.py) for everything still missing,
-//      in ONE short session (private kernel sps-frames-<slot>, ~5.5 min setup + ~1 min per 1024 px image on a T4);
+//   2. Kaggle GPU (animate/kaggle/flux_frames.py) for everything still missing, in ONE short session (private kernel
+//      sps-frames-<slot>): FLUX.2 klein 4B first (Apache-2.0, the same model as Workers AI; 8 Dec 2026), FLUX.1-schnell
+//      (Apache-2.0, GGUF Q6_K, ~5.5 min setup + ~1 min per 1024 px image on a T4) for any picture klein did not make;
+//      repo variable IMAGE_MODEL=schnell keeps Kaggle on schnell too;
 //   Deity look check (scripts/deity-check.mjs, 8 Dec 2026): every picture of a deity, from any source, is checked by a
 //      vision model against automation/deity-looks.json; a wrong one is made again with Workers AI (klein first) within
 //      the budget, else it is marked (<image>.check.json ok:false) and the renderers show a stand-in. In a --kaggle-first
@@ -161,6 +163,15 @@ function kaggleMjs(args, env) {
   return { ok: r.status === 0, out };
 }
 
+// klein 4B on Kaggle too (the best free model; schnell in the same session for what it does not make). KAGGLE_MODEL is
+// the default until the Kaggle test run (.github/workflows/kaggle-frames-test.yml, SPS_KAGGLE_MODEL=klein) has been
+// checked; IMAGE_MODEL=schnell always keeps Kaggle on schnell. NEVER klein 9B / FLUX.2 dev (non-commercial).
+export const KAGGLE_MODEL = 'schnell';
+export function kaggleSettings(env = process.env) {
+  const klein = String(env.SPS_KAGGLE_MODEL || KAGGLE_MODEL).toLowerCase() === 'klein' && modelOrder(env)[0] !== 'schnell';
+  return { size: 1024, steps: 8, ...(klein ? { model: 'klein', klein_steps: 4 } : {}) };
+}
+
 async function kaggleFrames(jobs, { waitMin, slot }) {
   const env = { ...process.env, SPS_SLOT: `frames-${slot}` };
   const ds = path.join(DIR, 'dataset');
@@ -180,7 +191,7 @@ async function kaggleFrames(jobs, { waitMin, slot }) {
     return { id: j.id, flux_prompt: j.prompt, seed: j.seed || 42, ...(j.w ? { w: j.w, h: j.h } : {}), ...(khatu ? { negative: KHATU_NEGATIVE } : {}),
       ...(ref ? { init_image: `ref-${j.id}.jpg`, strength: Number(process.env.SPS_SHYAM_REF_STRENGTH || 0.6), ref_focus: [ref.focus?.x ?? 0.5, ref.focus?.y ?? 0.5] } : {}) };
   });
-  fs.writeFileSync(path.join(ds, 'jobs.json'), JSON.stringify({ stamp, settings: { flux: { size: 1024, steps: 8 } }, jobs: kj }, null, 2));
+  fs.writeFileSync(path.join(ds, 'jobs.json'), JSON.stringify({ stamp, settings: { flux: kaggleSettings() }, jobs: kj }, null, 2));
   if (!kaggleMjs(['upload'], env).ok) return { error: 'dataset upload failed' };
   // No `lock`: this session is short, and push already retries while the account runs its 2 GPU sessions.
   if (!kaggleMjs(['push', '--queue-minutes', '25', '--retry-minutes', '30'], env).ok) return { error: 'kernel push failed' };

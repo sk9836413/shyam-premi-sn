@@ -92,10 +92,32 @@ describe('licence: never FLUX.2 dev or FLUX.2 klein 9B (non-commercial)', () => 
         if (e.isDirectory()) { if (!/node_modules|^out$|dataset|library|^cast$/.test(e.name)) walk(p); continue; }
         if (!/\.(mjs|js|py)$/.test(e.name) || /\.test\./.test(e.name)) continue;
         const s = fs.readFileSync(p, 'utf8');
-        if (/flux-2-klein-9b|flux-2-dev/.test(s.replace(/\/\/.*$/gm, '').replace(/#.*$/gm, ''))) hits.push(p);
+        // Workers AI slugs and the Hugging Face repo names (the Kaggle kernels: animate/kaggle/*.py, story/movie_kernel.py)
+        if (/flux-2-klein-9b|flux-2-dev|FLUX\.2-klein-9B|FLUX\.2-dev|klein-9b/i.test(s.replace(/\/\/.*$/gm, '').replace(/#.*$/gm, ''))) hits.push(p);
       }
     };
     roots.forEach(walk);
     assert.deepEqual(hits, []);
+  });
+});
+
+describe('Kaggle frames (animate/kaggle/flux_frames.py): klein 4B first, schnell for the rest (8 Dec 2026)', () => {
+  test('frames.mjs asks the kernel for klein 4B (KAGGLE_MODEL or SPS_KAGGLE_MODEL), never with IMAGE_MODEL=schnell', async () => {
+    const { KAGGLE_MODEL, kaggleSettings } = await import('../animate/frames.mjs');
+    const kleinCfg = { size: 1024, steps: 8, model: 'klein', klein_steps: 4 };
+    const schnellCfg = { size: 1024, steps: 8 };
+    assert.deepEqual(kaggleSettings({}), KAGGLE_MODEL === 'klein' ? kleinCfg : schnellCfg);
+    assert.deepEqual(kaggleSettings({ SPS_KAGGLE_MODEL: 'klein' }), kleinCfg);
+    assert.deepEqual(kaggleSettings({ SPS_KAGGLE_MODEL: 'schnell' }), schnellCfg);
+    assert.deepEqual(kaggleSettings({ SPS_KAGGLE_MODEL: 'klein', SPS_IMAGE_MODEL: 'schnell' }), schnellCfg);
+  });
+  test('the kernel loads only the Apache-2.0 klein 4B and keeps schnell as the fallback', () => {
+    const py = fs.readFileSync(path.join('animate', 'kaggle', 'flux_frames.py'), 'utf8');
+    assert.match(py, /KLEIN = "black-forest-labs\/FLUX\.2-klein-4B"/);
+    assert.match(py, /cfg\.get\("model"\) == "klein"/);
+    assert.match(py, /SPS_FLUX_ONLY/); // schnell makes only what klein left
+    assert.match(py, /weights_only=True/);
+    assert.doesNotMatch(py, /weights_only=False/);
+    assert.match(fs.readFileSync(path.join('animate', 'kaggle', 'frames_kernel.py'), 'utf8'), /diffusers>=0\.37/); // Flux2KleinPipeline
   });
 });

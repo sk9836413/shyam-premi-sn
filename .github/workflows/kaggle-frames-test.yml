@@ -1,0 +1,76 @@
+# Kaggle picture test (owner, 8 Dec 2026: "sab automatic github/cloud me ho", nothing on the PC): makes a few deity
+# pictures on the Kaggle GPU with FLUX.2 klein 4B (animate/kaggle/flux_frames.py, cfg model "klein"; FLUX.1 schnell in
+# the same session for any it does not make), then runs the deity look check (scripts/deity-check.mjs) on each. No
+# Workers AI neurons (--kaggle, and no MEDIA_TOKEN here, so a wrong picture is only marked, never made again). The
+# step summary has the per-picture model, seconds and check result; the pictures are an artifact. Kernel sps-frames-pilot.
+# Once a run is good, animate/frames.mjs KAGGLE_MODEL becomes 'klein' for production (the Shorts' Kaggle fallback).
+name: Kaggle picture test
+
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: 'Kaggle model: klein (FLUX.2 klein 4B, schnell for the rest) or schnell'
+        default: klein
+        type: choice
+        options: [klein, schnell]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kaggle-frames-test
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      SPS_SLOT: pilot
+      SPS_KAGGLE_MODEL: ${{ inputs.model }}
+      SPS_IMAGE_MODEL: ${{ vars.IMAGE_MODEL }}
+      FFMPEG_PATH: ffmpeg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Kaggle CLI
+        run: pip install -q 'kaggle>=2.2' six
+      - name: Pictures on Kaggle + deity look check
+        run: |
+          mkdir -p out/kt
+          cat > out/kt/jobs.json <<'EOF'
+          [
+            { "id": "hanuman", "out": "out/kt/hanuman.jpg", "seed": 7, "prompt": "Hanuman ji kneeling with folded hands in devotion, temple courtyard at sunrise, devotional Indian painting, warm golden light, detailed" },
+            { "id": "krishna", "out": "out/kt/krishna.jpg", "seed": 11, "prompt": "Shri Krishna playing the flute under a kadamba tree in Vrindavan, cows nearby, devotional Indian painting, soft evening light" },
+            { "id": "ram", "out": "out/kt/ram.jpg", "seed": 13, "prompt": "Shri Ram holding his bow, standing in a forest ashram, calm divine smile, devotional Indian painting, morning light" },
+            { "id": "vidur", "out": "out/kt/vidur.jpg", "seed": 17, "prompt": "Shri Krishna sitting on the floor of Vidur's simple hut eating plain saag from a leaf plate, Vidur serving with joy, devotional Indian painting, oil lamp light" }
+          ]
+          EOF
+          node animate/frames.mjs --jobs out/kt/jobs.json --kaggle --no-budget --wait 50 2>&1 | tee out/kt/run.log
+      - name: Summary
+        if: always()
+        run: |
+          node -e '
+            const fs = require("fs"), p = require("path");
+            const rows = ["| picture | made | deity check | problems |", "|---|---|---|---|"];
+            for (const id of ["hanuman", "krishna", "ram", "vidur"]) {
+              const f = `out/kt/${id}.jpg`;
+              let c = {}; try { c = JSON.parse(fs.readFileSync(f + ".check.json", "utf8")); } catch {}
+              rows.push(`| ${id} | ${fs.existsSync(f) ? "yes" : "no"} | ${c.checked ? (c.ok ? "ok" : "WRONG") : "not checked"} | ${(c.problems || []).join("; ").replace(/\|/g, "/")} |`);
+            }
+            let k = {}; for (const d of ["animate/kaggle-frames", "animate/kaggle-frames/frames"]) for (const n of ["flux.json", "klein.json", "results.json"]) { try { k[n] = JSON.parse(fs.readFileSync(p.join(d, n), "utf8")); } catch {} }
+            fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `### Kaggle picture test (${process.env.SPS_KAGGLE_MODEL})\n\n${rows.join("\n")}\n\n\`\`\`json\n${JSON.stringify(k, null, 1).slice(0, 6000)}\n\`\`\`\n`);
+          '
+          mkdir -p out/kt/kaggle && cp -r animate/kaggle-frames/. out/kt/kaggle/ 2>/dev/null || true
+          rm -f out/kt/kaggle/*.png
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kaggle-picture-test
+          path: out/kt
+          retention-days: 7

@@ -1,7 +1,8 @@
-# Kaggle GPU kernel (T4 x2): start frames / story images with FLUX.1-schnell (Apache-2.0) when Cloudflare Workers AI
+# Kaggle GPU kernel (T4 x2): start frames / story images with FLUX.2 klein 4B first (settings.flux.model "klein"), then
+# FLUX.1-schnell for any it did not make (both Apache-2.0), when Cloudflare Workers AI
 # cannot make them (daily 10k-neuron allocation used up: error 4006). Pushed by animate/frames.mjs through
 # animate/kaggle.mjs (SPS_SLOT=frames-<slot>: kernel sps-frames-<slot>, dataset sps-frames-inputs-<slot>).
-# Input: jobs.json { stamp, settings.flux {size, steps}, jobs: [{ id, flux_prompt, seed, w?, h? }] } + flux_frames.py.
+# Input: jobs.json { stamp, settings.flux {size, steps, model?, klein_steps?}, jobs: [{ id, flux_prompt, seed, w?, h? }] } + flux_frames.py.
 # Output: /kaggle/working/frames/<id>.png, results.json { stamp, flux: timings }. Never holds any secret.
 # ~5.5 min setup (pip, download, text encoder, load) + ~55 s per 1024 px frame (animate/REPORT.md section 10).
 import glob, json, os, subprocess, sys, time
@@ -26,7 +27,7 @@ def main():
     if EXPECT_STAMP and spec.get("stamp") != EXPECT_STAMP:
         raise SystemExit(f"stale dataset: jobs.json is {spec.get('stamp')}, expected {EXPECT_STAMP}")
     subprocess.run(["nvidia-smi"], check=False)
-    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "diffusers>=0.35.1", "transformers>=4.51",
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "diffusers>=0.37.0", "transformers>=4.51",
                     "accelerate", "gguf>=0.10.0", "sentencepiece", "protobuf"], check=True)
     cfg = (spec.get("settings") or {}).get("flux") or {"size": 1024, "steps": 8}
     r = subprocess.run([sys.executable, f"{inp}/flux_frames.py", inp, f"{WORK}/frames", json.dumps(cfg)])
