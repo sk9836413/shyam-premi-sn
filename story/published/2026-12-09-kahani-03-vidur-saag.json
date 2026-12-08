@@ -1,0 +1,150 @@
+{
+  "format": "facts",
+  "series": "kahani",
+  "variant": "kahani",
+  "slot": "kahani",
+  "art": "3d",
+  "release": "2026-12-09",
+  "publish_at": "13:00",
+  "topic": "kahani-03-vidur-saag",
+  "slug": "2026-12-09-kahani-03-vidur-saag",
+  "title": "Vidur ke Ghar ka Saag",
+  "kicker": "Bhakt Kahani 3",
+  "playlist": "Bhakt aur Bhagwan Ki Kahani",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "soft 3D animated family-film look of our own design, rounded friendly characters with big expressive eyes and gentle smiles, warm cinematic golden light, cozy traditional Indian village and temple setting, no text, no letters, no writing",
+  "hook": "Shri Krishna aur Vidur ke ghar ka saag",
+  "cover": "विदुर का साग",
+  "source": "Mahabharat, Udyog Parva",
+  "deity": "Shri Krishna / Vidur",
+  "summary": "Bhakt Kahani 3: Krishna ne Duryodhan ka bhoj chhod Vidur ke ghar bhojan kiya; chhilke lokkatha ke; sabak: prem (Mahabharat, Udyog Parva)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "animate": "Vidur smiles softly and a gentle breeze moves his white shawl",
+      "prompt": "warm close-up portrait of elderly Vidur in simple white clothes, smiling gently with folded hands at the door of his small home, soft golden light, no text",
+      "tts": "श्री कृष्ण ने दुर्योधन के पकवान छोड़ विदुर के घर भोजन किया!",
+      "sub": "Shri Krishna ne Duryodhan ke pakwan chhod Vidur ke ghar bhojan kiya!",
+      "motion": "in",
+      "speaker": "narrator",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "bhakt",
+      "prompt": "a small simple home in Hastinapur with elderly Vidur and his wife standing together at the doorway, flowers at the door, calm evening light, no text",
+      "tts": "विदुर सीधे-सादे घर में रहते थे, और श्री कृष्ण से बहुत प्रेम करते थे।",
+      "sub": "Vidur seedhe-saade ghar mein rehte the, aur Shri Krishna se bahut prem karte the.",
+      "motion": "pan",
+      "speaker": "narrator",
+      "chars": ["bhakt", "saathi"]
+    },
+    {
+      "beat": "bhakt",
+      "prompt": "elderly Vidur at his doorway with folded hands and a warm welcoming smile, soft evening light, no text",
+      "tts": "प्रभु, मेरा घर छोटा है, पर मेरा प्रेम बहुत बड़ा है।",
+      "sub": "Prabhu, mera ghar chhota hai, par mera prem bahut bada hai.",
+      "motion": "in",
+      "speaker": "bhakt",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "bhog",
+      "animate": "Shri Krishna steps in with a gentle smile and Vidur bows with folded hands",
+      "prompt": "dark-complexioned Shri Krishna in yellow pitambar with a peacock feather arriving at Vidur's small home, Vidur welcoming him with folded hands, golden evening light, no text",
+      "tts": "महाभारत के अनुसार, कृष्ण शांति-दूत बनकर हस्तिनापुर आए, और विदुर के घर भोजन किया।",
+      "sub": "Mahabharat ke anusaar, Krishna shanti-doot bankar Hastinapur aaye, aur Vidur ke ghar bhojan kiya.",
+      "motion": "in",
+      "speaker": "narrator",
+      "chars": ["bhagwan", "bhakt"]
+    },
+    {
+      "beat": "bhog",
+      "prompt": "dark-complexioned Shri Krishna smiling warmly and seated on a simple mat in Vidur's home, Vidur standing beside him, soft lamp light, no text",
+      "tts": "मैं विदुर के घर ही भोजन करूँगा, वे मेरे प्रेमी मित्र हैं।",
+      "sub": "Main Vidur ke ghar hi bhojan karunga, we mere premi mitra hain.",
+      "motion": "in",
+      "speaker": "bhagwan",
+      "chars": ["bhagwan", "bhakt"]
+    },
+    {
+      "beat": "pariksha",
+      "prompt": "a grand royal palace hall with a rich feast of golden plates, regal and dignified, dark-complexioned Shri Krishna in yellow pitambar gently declining with folded hands, no text",
+      "tts": "दुर्योधन ने भव्य भोज बुलाया था, पर कृष्ण ने उसे विनम्रता से मना कर दिया।",
+      "sub": "Duryodhan ne bhavya bhoj bulaya tha, par Krishna ne use vinamrata se mana kar diya.",
+      "motion": "pan",
+      "speaker": "narrator",
+      "chars": ["bhagwan"]
+    },
+    {
+      "beat": "payoff",
+      "reveal": true,
+      "animate": "the old woman offers the plate and Shri Krishna happily eats with a glowing smile",
+      "prompt": "elderly Vidur's wife with joyful tears offering banana peels on a leaf plate to dark-complexioned Shri Krishna, who eats happily with a smile, warm lamp light, no text",
+      "tts": "लोककथा के अनुसार, विदुर की पत्नी प्रेम में खोकर केले के छिलके खिलाने लगीं, और कृष्ण खाते रहे।",
+      "sub": "Lokkatha ke anusaar, Vidur ki patni prem mein khokar kele ke chhilke khilane lagin, aur Krishna khaate rahe.",
+      "motion": "in",
+      "speaker": "narrator",
+      "chars": ["bhagwan", "saathi"]
+    },
+    {
+      "beat": "payoff",
+      "prompt": "elderly Vidur surprised in the doorway, his wife embarrassed with hands to her cheeks, dark-complexioned Shri Krishna smiling kindly between them, soft warm light, no text",
+      "tts": "अरे, यह क्या! प्रभु, आप तो छिलके खा रहे हैं?",
+      "sub": "Arre, yeh kya! Prabhu, aap to chhilke kha rahe hain?",
+      "motion": "in",
+      "speaker": "bhakt",
+      "chars": ["bhagwan", "bhakt", "saathi"]
+    },
+    {
+      "beat": "source",
+      "source_line": "Mahabharat, Udyog Parva",
+      "prompt": "an old palm-leaf manuscript of the Mahabharat resting on a wooden stand beside a brass diya, soft warm light, calm devotional still life, no text, no letters, no writing",
+      "tts": "विदुर के घर भोजन की बात महाभारत में है, साग और छिलकों की बात लोककथा की है।",
+      "sub": "Mahabharat, Udyog Parva",
+      "motion": "out",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "sabak",
+      "moral": true,
+      "prompt": "a simple leaf plate of green saag with a single marigold beside a glowing diya on a mat, soft warm light, peaceful devotional still life, no text",
+      "tts": "सीख: भगवान अहंकार के पकवान नहीं, प्रेम का साग स्वीकार करते हैं।",
+      "sub": "Sabak: Bhagwan ahankar ke pakwan nahi, prem ka saag sweekar karte hain.",
+      "motion": "in",
+      "speaker": "narrator"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री कृष्ण! भगवान की कौन सी कथा आपको सबसे ज़्यादा भावुक करती है? ऐसी भक्त कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna! Bhagwan ki kaun si katha aapko sabse zyada bhaavuk karti hai? Like, Share aur Subscribe karein.",
+      "speaker": "narrator"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Mahabharat (Udyog Parva), Duryodhan invites Shri Krishna, who has come to Hastinapur as a peace envoy, to dine; Krishna declines for the moment and eats at Vidur's home, saying Vidur is a friend who loves him. The banana peels offered by Vidur's wife is a folk story (lokkatha) told in bhakti tradition, not in the Mahabharat text.",
+      "source": "Mahabharat, Udyog Parva",
+      "sources": [
+        "https://erenow.org/common/the-mahabharata-a-modern-rendering-vol-2/12.php",
+        "https://iskcondesiretree.com/profiles/blogs/delicious-banana-peels"
+      ]
+    }
+  ],
+  "youtube_title": "Shri Krishna aur Vidur ke Ghar ka Saag | विदुर के घर का साग | Bhakt Kahani 3 #Shorts",
+  "youtube_description": "Shri Krishna ne Duryodhan ke pakwan chhod Vidur ke ghar bhojan kiya. Mahabharat mein bhojan ki baat hai.\nKele ke chhilke ki baat lokkatha ki hai.\nविदुर के घर का साग: भगवान अहंकार के पकवान नहीं, प्रेम का साग स्वीकार करते हैं।\nSource: Mahabharat, Udyog Parva\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi bhakt kathaon ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#bhakti #kahani #krishna #vidur",
+  "youtube_tags": "Vidur ke ghar ka saag, विदुर के घर का साग, Krishna Vidur katha, कृष्ण विदुर कथा, Mahabharat Udyog Parva, महाभारत उद्योग पर्व, bhakt aur bhagwan ki kahani, भक्त और भगवान की कहानी, bhakti kahani, भक्ति कहानी, Vidur, विदुर",
+  "instagram_caption": "Shri Krishna ne Duryodhan ke pakwan chhod Vidur ke ghar bhojan kiya! Mahabharat mein bhojan ki baat hai, chhilke ki baat lokkatha ki. Sabak: Bhagwan ahankar ke pakwan nahi, prem ka saag sweekar karte hain.\nJai Shri Krishna 🙏\n#Krishna #Bhakti #BhaktKahani #Vidur",
+  "facebook_caption": "जय श्री कृष्ण 🙏 भगवान की कौन सी कथा आपको सबसे ज़्यादा भावुक करती है?\nमहाभारत में कृष्ण विदुर के घर भोजन करते हैं; छिलकों की बात लोककथा की है।\nSabak: Bhagwan ahankar ke pakwan nahi, prem ka saag sweekar karte hain.\n#JaiShriKrishna #Bhakti #BhaktKahani",
+  "characters": {
+    "bhakt": "Vidur, a small round-faced elderly man with big kind eyes, short white beard, simple white dhoti and shawl, gentle smile",
+    "bhagwan": "Shri Krishna, a graceful dark-complexioned young man with big shining eyes, a peacock feather in his hair, yellow pitambar, soft golden divine glow",
+    "saathi": "Vidur's wife, a small round-faced elderly village woman with warm eyes, grey hair in a neat bun, simple cream cotton saree"
+  },
+  "cast": {
+    "bhakt": "old-male",
+    "bhagwan": "krishna",
+    "saathi": "old-female"
+  }
+}
