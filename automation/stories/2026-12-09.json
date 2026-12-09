@@ -20,17 +20,18 @@
       "type": "video",
       "source": "2026-12-09-morning-budhvar-ganesh",
       "fb": {
-        "claim": {
-          "run": "48227713826.1",
-          "at": "2026-12-09T04:20:57.601Z"
-        }
+        "id": "1158736726935989",
+        "at": "2026-12-09T04:21:24.562Z"
       },
       "ig": {
-        "claim": {
-          "run": "48227713826.1",
-          "at": "2026-12-09T04:20:57.601Z"
-        }
-      }
+        "id": "17943835053400442",
+        "at": "2026-12-09T04:22:54.967Z"
+      },
+      "seconds": {
+        "source": 27,
+        "story": 26.9
+      },
+      "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-09-video.mp4"
     }
   ]
 }
