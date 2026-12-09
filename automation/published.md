@@ -575,3 +575,4 @@
 - 2026-12-09-facts-ramayan-11-hanuman-laghu-roop | instagram: https://www.instagram.com/reel/DgueaHJpwkf/
 - 2026-12-10-shyamdaily-khatu-shyam-darshan | claim: 2026-12-10 shyamdaily by run 48293066741.1 at 2026-12-09T11:37:49.249Z
 - 2026-12-10-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/G9SRkfigwyA (public at 2026-12-10T01:00:00.000Z) | daily darshan Short (shyamdaily), made 09 Dec 17:08 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-10T01:00:00.000Z
+- 2026-12-10-ranisati-rani-sati-dadi-darshan | claim: 2026-12-10 ranisati by run 48293066741.1 at 2026-12-09T11:39:11.585Z
