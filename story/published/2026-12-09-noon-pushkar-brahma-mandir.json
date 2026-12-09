@@ -1,0 +1,178 @@
+{
+  "slug": "2026-12-09-noon-pushkar-brahma-mandir",
+  "format": "dialogue",
+  "title": "Pushkar Brahma Mandir",
+  "kicker": "Dadi ki Kahani",
+  "playlist": "Mandir Itihas",
+  "temple": "brahma-mandir-pushkar",
+  "next": "Eklingji, Udaipur",
+  "deity": "Brahma Mandir, Pushkar (Mandir series, Brahma ji)",
+  "summary": "Pushkar Brahma Mandir: Padma Puran ki manyata, kamal se Pushkar jheel, Savitri-Gayatri ki lok katha, Kartik Purnima mela; agla: Eklingji, Udaipur",
+  "hook": "Pushkar Brahma Mandir ki kahani?",
+  "cover": "पुष्कर ब्रह्मा मंदिर",
+  "style": "stylized 3D animated feature film look, soft warm cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "look": {
+    "setting": "on wide white stone steps of a lake ghat at early sunrise, a calm holy lake with floating marigold diyas, doves on the steps, hazy Aravalli hills behind",
+    "dadi": "a peacock-green khadi saree with a rust-orange border and a white woollen shawl",
+    "chhotu": "a mustard-yellow kurta with a brown jacket and white pyjama",
+    "light": "soft pink-gold sunrise light with morning mist"
+  },
+  "visuals": {
+    "temple": {
+      "prompt": "Front view of the Brahma Temple at Pushkar, Rajasthan: a red-spired temple on a raised platform with a silver-coloured doorway, devotees climbing the steps, warm morning light",
+      "real": true
+    },
+    "murti": {
+      "prompt": "Divine darshan of Lord Brahma, four-faced, with a white beard, seated on a lotus holding a kamandalu and a book of Vedas, marigold garlands and brass diyas, warm golden glow",
+      "real": false
+    },
+    "lotus": {
+      "prompt": "A single glowing pink lotus flower falling gently from the sky into a quiet valley, a sacred lake forming below with soft ripples, golden sunrise, peaceful mood",
+      "real": false
+    },
+    "yagya": {
+      "prompt": "A sage performing a sacred yagya beside a calm lake, a small clean havan kund with ghee diya and flowers, priests chanting with folded hands, soft golden light",
+      "real": false
+    },
+    "savitri": {
+      "prompt": "A graceful goddess in a red saree standing alone on a small hilltop above a lake at dawn, looking at the water, calm serious mood, soft light",
+      "real": false
+    },
+    "mela": {
+      "prompt": "Devotees bathing and offering marigold diyas on the steps of a holy lake at dawn, decorated camels resting nearby, village fair tents in the distance, warm golden light",
+      "real": false
+    }
+  },
+  "lines": [
+    {
+      "who": "chhotu",
+      "tts": "पुष्कर के ब्रह्मा मंदिर की कहानी क्या है, दादी?",
+      "sub": "Pushkar ke Brahma Mandir ki kahani kya hai, Dadi?",
+      "top": "temple"
+    },
+    {
+      "who": "dadi",
+      "tts": "सुनो बेटा, यह मंदिर राजस्थान के पुष्कर में है। अजमेर के पास, पवित्र पुष्कर झील के किनारे।",
+      "sub": "Suno beta, yeh mandir Rajasthan ke Pushkar mein hai. Ajmer ke paas, pavitra Pushkar jheel ke kinare.",
+      "top": "temple"
+    },
+    {
+      "who": "chhotu",
+      "tts": "यहाँ किसकी पूजा होती है?",
+      "sub": "Yahan kiski pooja hoti hai?",
+      "top": "murti"
+    },
+    {
+      "who": "dadi",
+      "tts": "जगतपिता ब्रह्मा जी की। मान्यता है कि उनके मंदिर बहुत कम हैं। यह उनमें सबसे प्रसिद्ध है।",
+      "sub": "Jagatpita Brahma ji ki. Manyata hai ki unke mandir bahut kam hain. Yeh unmein sabse prasiddh hai.",
+      "top": "murti"
+    },
+    {
+      "who": "chhotu",
+      "tts": "तो पुष्कर में ही क्यों, दादी?",
+      "sub": "To Pushkar mein hi kyon, Dadi?",
+      "top": "lotus"
+    },
+    {
+      "who": "dadi",
+      "tts": "पद्म पुराण की कथा सुनो। मान्यता है, ब्रह्मा जी के हाथ से कमल का फूल यहाँ गिरा।",
+      "sub": "Padma Puran ki katha suno. Manyata hai, Brahma ji ke haath se kamal ka phool yahan gira.",
+      "top": "lotus"
+    },
+    {
+      "who": "chhotu",
+      "tts": "अरे वाह! फिर क्या हुआ?",
+      "sub": "Are wah! Phir kya hua?",
+      "top": "lotus"
+    },
+    {
+      "who": "dadi",
+      "tts": "कहते हैं, वहीं पुष्कर झील बनी। ब्रह्मा जी ने यहाँ यज्ञ करने का सोचा।",
+      "sub": "Kehte hain, wahin Pushkar jheel bani. Brahma ji ne yahan yagya karne ka socha.",
+      "top": "yagya"
+    },
+    {
+      "who": "chhotu",
+      "tts": "यज्ञ में तो पत्नी भी साथ बैठती हैं ना?",
+      "sub": "Yagya mein to patni bhi saath baithti hain na?",
+      "top": "yagya"
+    },
+    {
+      "who": "dadi",
+      "tts": "हाँ बेटा। लोक कथा है, सावित्री जी समय पर नहीं पहुँचीं। तब यज्ञ गायत्री जी के साथ पूरा हुआ।",
+      "sub": "Haan beta. Lok katha hai, Savitri ji samay par nahin pahunchin. Tab yagya Gayatri ji ke saath poora hua.",
+      "top": "yagya"
+    },
+    {
+      "who": "chhotu",
+      "tts": "फिर सावित्री जी ने क्या किया?",
+      "sub": "Phir Savitri ji ne kya kiya?",
+      "top": "savitri"
+    },
+    {
+      "who": "dadi",
+      "tts": "मान्यता है, वे नाराज़ हुईं और श्राप दिया। इसीलिए कहते हैं, ब्रह्मा जी की पूजा बहुत कम होती है।",
+      "sub": "Manyata hai, ve naraz huin aur shraap diya. Isiliye kehte hain, Brahma ji ki pooja bahut kam hoti hai.",
+      "top": "savitri"
+    },
+    {
+      "who": "chhotu",
+      "tts": "और पुष्कर का मेला कब लगता है?",
+      "sub": "Aur Pushkar ka mela kab lagta hai?",
+      "top": "mela"
+    },
+    {
+      "who": "dadi",
+      "tts": "कार्तिक पूर्णिमा के आसपास। लोग झील में स्नान करते हैं और ब्रह्मा जी के दर्शन करते हैं।",
+      "sub": "Kartik Purnima ke aaspaas. Log jheel mein snan karte hain aur Brahma ji ke darshan karte hain.",
+      "top": "mela"
+    },
+    {
+      "who": "chhotu",
+      "tts": "सच में? मुझे भी देखना है!",
+      "sub": "Sach mein? Mujhe bhi dekhna hai!",
+      "top": "temple"
+    },
+    {
+      "who": "chhotu",
+      "tts": "दादी, कल किस मंदिर की कहानी सुनाओगी?",
+      "sub": "Dadi, kal kis mandir ki kahani sunaogi?",
+      "top": "end"
+    },
+    {
+      "who": "dadi",
+      "tts": "कल सुनाऊँगी एकलिंग जी की कहानी। लाइक, शेयर और सब्सक्राइब करना, बेटा! जय ब्रह्मा जी!",
+      "sub": "Kal sunaungi Eklingji ki kahani. Like, Share aur Subscribe karna, beta! Jai Brahma ji!",
+      "top": "end"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "The Brahma Temple is at Pushkar near Ajmer, Rajasthan, beside the holy Pushkar Lake, and is dedicated to Brahma",
+      "sources": [
+        "https://incredibleindia.gov.in/en/rajasthan/ajmer/brahma-temple",
+        "https://www.oneindia.com/temples/brahma-temple-pushkar-i926"
+      ]
+    },
+    {
+      "claim": "Local legend (Srishti Khand of the Padma Purana): Brahma's lotus fell at Pushkar and Brahma performed a yagya there; Savitri was late, Gayatri completed it, Savitri cursed Brahma; belief that Brahma is rarely worshipped elsewhere",
+      "sources": [
+        "https://www.patrika.com/en/patrika-special/why-is-lord-brahma-not-worshiped-in-homes-unveiling-the-centuries-old-mystery-linked-to-the-pushkar-fair-20076739",
+        "https://www.tourmyindia.com/states/rajasthan/brahma-temple-pushkar.html"
+      ]
+    },
+    {
+      "claim": "The Pushkar fair and lake bathing take place around Kartik Purnima in November, marking the five days of Brahma's yagya in the tradition",
+      "sources": [
+        "https://www.patrika.com/en/patrika-special/why-is-lord-brahma-not-worshiped-in-homes-unveiling-the-centuries-old-mystery-linked-to-the-pushkar-fair-20076739",
+        "https://incredibleindia.gov.in/en/rajasthan/ajmer/brahma-temple"
+      ]
+    }
+  ],
+  "youtube_title": "Pushkar Brahma Mandir ki Kahani | पुष्कर ब्रह्मा मंदिर की कहानी #Shorts",
+  "youtube_description": "Pushkar Brahma Mandir ki kahani: Dadi aur Chhotu ki baatcheet. Padma Puran ki manyata, kamal se Pushkar jheel, Savitri-Gayatri ki lok katha aur Kartik Purnima ka mela.\nपुष्कर ब्रह्मा मंदिर की कहानी, दादी और छोटू की ज़ुबानी।\nजय ब्रह्मा जी 🙏\nJai Shree Shyam 🙏\nChitra AI dwara banaye gaye hain (sanketik). Awaaz aur animation AI se.\nPasand aaye to Like, Share aur Subscribe karein.\n#Pushkar #BrahmaMandir #Rajasthan #DadiChhotu\n\nPhoto: Pinakpani, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pushkar_Brahma_Temple,_at_Pushkar_in_Rajasthan_02.jpg)\nPhoto: Pinakpani, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pushkar_Brahma_Temple,_at_Pushkar_in_Rajasthan_03.jpg)\nPhoto: Vberger, Public Domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pushkar05.jpg)",
+  "youtube_tags": "Pushkar Brahma Mandir, पुष्कर ब्रह्मा मंदिर, Pushkar Brahma Mandir ki kahani, पुष्कर ब्रह्मा मंदिर की कहानी, Brahma temple Pushkar history, ब्रह्मा मंदिर पुष्कर इतिहास, Pushkar jheel, पुष्कर झील, Ajmer temple, Dadi aur Chhotu, Mandir Itihas, Shyam Premi SN",
+  "instagram_caption": "Pushkar Brahma Mandir ki kahani! Chhotu ne Dadi se poochha.\nKamal se Pushkar jheel aur Savitri-Gayatri ki lok katha (manyata).\nJai Brahma ji 🙏\nLike, Share aur Subscribe karein.\n#Pushkar #BrahmaMandir #Rajasthan #DadiChhotu #Ajmer\n\nPhoto: Pinakpani, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pushkar_Brahma_Temple,_at_Pushkar_in_Rajasthan_02.jpg)\nPhoto: Pinakpani, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pushkar_Brahma_Temple,_at_Pushkar_in_Rajasthan_03.jpg)\nPhoto: Vberger, Public Domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pushkar05.jpg)",
+  "facebook_caption": "जय ब्रह्मा जी 🙏 क्या आपने कभी पुष्कर में ब्रह्मा जी के दर्शन किए हैं?\nदादी और छोटू की बातचीत में पुष्कर ब्रह्मा मंदिर की कथा और कार्तिक पूर्णिमा का मेला (मान्यता)।\n#Pushkar #BrahmaMandir #Rajasthan\n\nPhoto: Pinakpani, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pushkar_Brahma_Temple,_at_Pushkar_in_Rajasthan_02.jpg)\nPhoto: Pinakpani, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pushkar_Brahma_Temple,_at_Pushkar_in_Rajasthan_03.jpg)\nPhoto: Vberger, Public Domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pushkar05.jpg)"
+}
