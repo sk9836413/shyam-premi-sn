@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-10",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "jagannath-puri",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/jagannath-puri/commons-jagganath-temple-2024-91d307.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-10T01:00:00.000Z",
+      "igAt": "2026-12-10T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-10-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Jai Jagannath!\nGuruvar ki shuruaat Puri ke Jagannath Mandir ke darshan se.\nजय जगन्नाथ, सबका दिन मंगलमय हो।\nPrabhu ka naam lekar din shuru karne se man ko shanti milti hai.\nAapne Puri Jagannath Mandir ke darshan kab kiye the?\n\n📷 Photo: Dev Jadiya, CC BY 4.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Jagganath_Temple_2024.jpg\n\n#JagannathPuri #JaiJagannath #Puri #Suprabhat #GuruvarSpecial",
+      "fbCaption": "सुप्रभात 🙏 जय जगन्नाथ। क्या आपने कभी पुरी के जगन्नाथ मंदिर के दर्शन किए हैं?\nगुरुवार की सुबह प्रभु जगन्नाथ के नाम से शुरू करें।\nप्रभु की कृपा से आपका दिन मंगलमय हो।\n\n📷 Photo: Dev Jadiya, CC BY 4.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Jagganath_Temple_2024.jpg\n\n#JagannathPuri #JaiJagannath #Vishnu",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1635626685246962",
+        "scheduled": "2026-12-10T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-10T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": null,
+      "quote": 10,
+      "ai": true,
+      "bank": "brand/photo-bank/khatu/owner-20261201-3c8214-03.jpg",
+      "photos": [],
+      "source": "claude",
+      "fbAt": "2026-12-10T03:30:00.000Z",
+      "igAt": "2026-12-10T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-10-2-1.jpg"
+      ],
+      "caption": "आज का विचार 🪔\n\"उद्धरेदात्मनात्मानं नात्मानमवसादयेत्।\"\n— श्रीमद्भगवद्गीता 6.5\nMatlab: apne aap ko khud upar uthaiye, khud ko kabhi girne mat dijiye.\nShyam Baba ka yeh chitra sanketik hai.\nAaj aap apne aap ko upar uthane ke liye kaunsa chhota kadam uthayenge?\n\nChitra AI dwara banaya gaya hai (sanketik).\n\n#AajKaVichar #JaiShreeShyam #KhatuShyam #BhagavadGita #Suvichar",
+      "fbCaption": "आज का विचार 🪔 आज आप इस विचार को अपने जीवन में कैसे उतारेंगे?\n“उद्धरेदात्मनात्मानं नात्मानमवसादयेत्।” — श्रीमद्भगवद्गीता 6.5\nApne aap ko khud upar uthaiye, khud ko kabhi girne mat dijiye.\n\nChitra AI dwara banaya gaya hai (sanketik).\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1635626748580289",
+        "scheduled": "2026-12-10T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-10T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-10",
+  "weekday": "Guruvar",
+  "festival": null,
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-12-10T01:00:00.000Z",
+      "igAt": "2026-12-10T03:43:00.000Z",
+      "kind": "darshan",
+      "temple": "jagannath-puri",
+      "templeName": "Jagannath Mandir, Puri",
+      "category": "vishnu",
+      "photos": [
+        {
+          "file": "footage/jagannath-puri/commons-jagganath-temple-2024-91d307.jpg",
+          "credit": "Photo: Dev Jadiya, CC BY 4.0, via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Jagganath_Temple_2024.jpg",
+          "licence": "CC BY 4.0",
+          "author": "Dev Jadiya",
+          "title": "File:Jagganath Temple 2024.jpg"
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    },
+    {
+      "n": 2,
+      "fbAt": "2026-12-10T03:30:00.000Z",
+      "igAt": "2026-12-10T05:13:00.000Z",
+      "kind": "vichar",
+      "quote": 10,
+      "quoteText": {
+        "dev": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत्।",
+        "source": "श्रीमद्भगवद्गीता 6.5",
+        "roman": "Uddhared atmanatmanam natmanam avasadayet",
+        "meaning": "Apne aap ko khud upar uthaiye, khud ko kabhi girne mat dijiye."
+      },
+      "templeName": "Shyam Baba",
+      "bank": "brand/photo-bank/khatu/owner-20261201-3c8214-03.jpg",
+      "write": [
+        "caption",
+        "hashtags"
+      ]
+    }
+  ]
+}
