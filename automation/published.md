@@ -563,3 +563,4 @@
 - 2026-12-09-evening-grishneshwar-jyotirlinga-emotional | claim: 2026-12-09 evening by run 48234323971.1 at 2026-12-09T05:44:13.123Z
 - 2026-12-09-evening-grishneshwar-jyotirlinga-emotional | youtube: https://youtube.com/shorts/bw0JUH-AoMc (public at 2026-12-09T13:30:00.000Z) | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-09T13:30:00.000Z
 - 2026-12-10-morning-guruvar-vishnu | claim: 2026-12-10 morning by run 48234323971.1 at 2026-12-09T06:01:33.741Z
+- 2026-12-10-morning-guruvar-vishnu | youtube: https://youtube.com/shorts/sMsC7sb536g (public at 2026-12-10T00:30:00.000Z) | status variant, made 09 Dec 11:31 IST | social: fb: https://www.facebook.com/reel/1460253086192886 (scheduled 2026-12-10T00:30:00.000Z) | ig: pending 2026-12-10T00:30:00.000Z
