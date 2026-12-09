@@ -551,3 +551,4 @@
 - 2026-12-09-facts-ramayan-11-hanuman-laghu-roop | remake: run 48102948079 failure (no upload)
 - 2026-12-09-morning-budhvar-ganesh | instagram: https://www.instagram.com/reel/DgtS4VDBmoc/
 - 2026-12-09-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgtWVsNs8EL/
+- 2026-12-09-jab-03-arjun-dhanush-rakh-diya | instagram: https://www.instagram.com/reel/DgtgncNBTHa/
