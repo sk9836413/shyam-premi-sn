@@ -1,0 +1,35 @@
+# Facebook reach check (owner, 9 Dec 2026: "Facebook reach lagbhag zero hai ... isko bhi solve karwao"). READ-ONLY: GET
+# calls only (scripts/fb-check.mjs): the Page's settings, the last Reels with privacy / publish state / plays, the Page's
+# views per day, the last posts. Nothing is posted or changed. The numbers are in the job summary and in the log between
+# "=== FB BEGIN" and "=== FB END".
+#   gh workflow run fb-check.yml -R sk9836413/shyam-premi-sn
+name: Facebook reach check
+
+on:
+  workflow_dispatch:
+    inputs:
+      reels:
+        description: 'How many recent Reels to check'
+        default: '40'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          REELS: ${{ inputs.reels }}
+        run: |
+          node scripts/fb-check.mjs --reels "$REELS" > "$RUNNER_TEMP/fb.md" || true
+          cat "$RUNNER_TEMP/fb.md" >> "$GITHUB_STEP_SUMMARY"
+          echo "=== FB BEGIN"; cat "$RUNNER_TEMP/fb.md"; echo "=== FB END"
