@@ -569,3 +569,4 @@
 - 2026-12-10-kahani-04-sudama-chawal | claim: 2026-12-10 kahani by run 48245168869.1 at 2026-12-09T07:09:35.041Z
 - 2026-12-10-kahani-04-sudama-chawal | youtube: https://youtube.com/shorts/jl2TCFyZDpc (public at 2026-12-10T07:30:00.000Z) | facts kahani/3d, 67 s, made 09 Dec 12:39 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-10T07:30:00.000Z
 - 2026-12-09-kahani-03-vidur-saag | instagram: https://www.instagram.com/reel/DguC8mtCUo6/
+- 2026-12-10-facts-ramayan-12-nau-aur-paanch-varsh | claim: 2026-12-10 facts by run 48249651795.1 at 2026-12-09T08:36:53.678Z
