@@ -6388,6 +6388,92 @@
     "added": "2026-12-08"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-kali-jeebh-kyun",
+   "p": 2,
+   "deity": "devi",
+   "name": "Maa Kali aur Shiv ji",
+   "playlist": "Maa Durga aur Devi ki Kathayein",
+   "label": "tradition",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Maa Kali ki jeebh bahar kyun?",
+   "hook_hi": "माँ काली की जीभ बाहर क्यों?",
+   "angle": "Bhakt manyata: after the battle Maa Kali's fury would not settle; Shiv ji lay down at her feet, she saw him and grew calm. Tell it as belief in one calm line, no violence or gore, and name the text the belief comes from once it is checked.",
+   "cite": {
+    "work": "TODO: verify (likely Devi Bhagavata or Kalika Purana, Kali-Shiv episode)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "Maa Kali",
+    "jeebh bahar"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-09",
+    "refs": [],
+    "added": "2026-12-09"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-khatu-mala-kyun",
+   "p": 2,
+   "deity": "khatu",
+   "name": "Khatu Shyam ji ki mala",
+   "playlist": "Khatu Shyam ji ki Kathayein",
+   "label": "tradition",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Khatu Shyam ko mala kyun chadhti?",
+   "hook_hi": "खाटू श्याम को माला क्यों चढ़ती है?",
+   "angle": "Bhakt manyata: why flower garlands (mala, shringar) are offered at Khatu Shyam ji, told through Barbarik's devotion. On screen only the sheesh, never the full figure. Give the custom as tradition with a temple or text source to check; no shop, price or miracle talk.",
+   "cite": {
+    "work": "TODO: verify (likely Khatu temple tradition, Skanda Purana Barbarik katha)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "Khatu Shyam",
+    "mala shringar"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-09",
+    "refs": [
+     "https://youtube.com/shorts/-T46zV_BWTM",
+     "https://youtube.com/shorts/Vjw9bv98VUo"
+    ],
+    "added": "2026-12-09"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-hanuman-seena-kyun",
+   "p": 2,
+   "deity": "hanuman",
+   "name": "Hanuman ji ke hriday mein Ram-Sita",
+   "playlist": "Hanuman ji ki Kathayein",
+   "label": "tradition",
+   "variant_only": "kyun",
+   "hook": "Hanuman ne seena kyun dikhaya?",
+   "hook_hi": "हनुमान जी ने सीना क्यों दिखाया?",
+   "angle": "Bhakti manyata (a folk and temple image, not a Valmiki or Tulsidas verse): devotees say Hanuman showed Ram and Sita living in his heart, as the answer to where his devotion lies. Tell it as belief in calm words, no blood or gore, and check the source before use.",
+   "cite": {
+    "work": "TODO: verify (folk / temple belief; check Tulsidas and Valmiki for the image)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "Hanuman ji",
+    "Ram Sita hriday"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-09",
+    "refs": [],
+    "added": "2026-12-09"
+   },
+   "status": "idea"
   }
  ]
 }

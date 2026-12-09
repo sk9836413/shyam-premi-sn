@@ -1,0 +1,1279 @@
+{
+ "date": "2026-12-09",
+ "mode": "daily",
+ "queries": [
+  "खाटू श्याम",
+  "महादेव"
+ ],
+ "thresholds": {
+  "views": 100000,
+  "fastViews": 30000,
+  "fastDays": 3,
+  "multiple": 5,
+  "minShorts": 3,
+  "strongMedian": 40000,
+  "maxSeconds": 180
+ },
+ "quota": {
+  "searches": 2,
+  "list_calls": 54,
+  "units": 254,
+  "cap": 900
+ },
+ "counts": {
+  "found": 100,
+  "shorts": 93,
+  "over_threshold": 71,
+  "viral": 20,
+  "strong": 1,
+  "likely_reuploads": 10
+ },
+ "viral": [
+  {
+   "id": "8aIF-kMoOZA",
+   "url": "https://youtube.com/shorts/8aIF-kMoOZA",
+   "title": "har har Mahadev 🪷🧿📿🙏 #status #shorts",
+   "channel": "Mahadev Power shorts",
+   "channelId": "UC7SRTL9n7p4IX3E0_oQe7Pw",
+   "published": "2026-12-03T01:30:34Z",
+   "ageDays": 6.1,
+   "seconds": 10,
+   "views": 536409,
+   "likes": 3127,
+   "thumb": "https://i.ytimg.com/vi/8aIF-kMoOZA/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 1410,
+   "median": 611,
+   "n_shorts": 29,
+   "multiple": 877.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "veer",
+    "deity": "shiv",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "emotional",
+    "hooks": [
+     "emotional"
+    ],
+    "format": "veer",
+    "deity": "shiv",
+    "topic": "Har har Mahadev jaikara status at a giant Shiva statue",
+    "cover_style": "woman in red at a giant Shiva statue, crowd around, no text",
+    "art_style": "real-photo",
+    "why": "Pure chant status on a 10 s clip (536k views); the statue and the real crowd carry it, no text hook needed",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "-T46zV_BWTM",
+   "url": "https://youtube.com/shorts/-T46zV_BWTM",
+   "title": "31 Mala Ekadashi & New Year Special #khatushyam #shyambaba #shringar #khatushyamji #khatu #shorts",
+   "channel": "Manishflowers99",
+   "channelId": "UClYUeHJNpkKTtnslHxOLCIw",
+   "published": "2026-12-04T07:31:19Z",
+   "ageDays": 4.8,
+   "seconds": 26,
+   "views": 633314,
+   "likes": 4715,
+   "thumb": "https://i.ytimg.com/vi/-T46zV_BWTM/hqdefault.jpg",
+   "query": "खाटू श्याम",
+   "subs": 1720,
+   "median": 1019.5,
+   "n_shorts": 28,
+   "multiple": 621.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle"
+    ],
+    "hook": "listicle",
+    "format": "darshan",
+    "deity": "khatu",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "khatu",
+    "topic": "Khatu Shyam ji 31 mala shringar (Ekadashi)",
+    "cover_style": "man holding a green garland, Hindi text band, shop phone number",
+    "art_style": "real-photo",
+    "why": "Shop promo that puts Khatu Shyam ji in the title; real footage, no story hook, 633k views on a flower-shop channel",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "0vDQb4cWmTE",
+   "url": "https://youtube.com/shorts/0vDQb4cWmTE",
+   "title": "Jab Patal Lok Mein Bhide Bhagwan Vishnu ke Varaha aur Mahadev ke Vrishabha Avatar! | Shiv Mahapuran",
+   "channel": "Dinesh StoryVerse",
+   "channelId": "UCxVT6X7Q5kB-u8320NPCDhw",
+   "published": "2026-12-05T09:46:41Z",
+   "ageDays": 3.7,
+   "seconds": 160,
+   "views": 623337,
+   "likes": 22086,
+   "thumb": "https://i.ytimg.com/vi/0vDQb4cWmTE/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 2250,
+   "median": 1698,
+   "n_shorts": 27,
+   "multiple": 367.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "jab"
+    ],
+    "hook": "jab",
+    "format": "other",
+    "deity": "shiv",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon",
+     "jab"
+    ],
+    "format": "katha",
+    "deity": "shiv",
+    "topic": "Varaha and Vrishabha avatars clash in Patal",
+    "cover_style": "split screen: boar-faced Varaha vs bull-faced Vrishabha, fire and lightning, Hindi question band",
+    "art_style": "illustrated",
+    "why": "Clash question on a split screen; 160 s katha at 623k views (367x), the question band does the hook",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "Vjw9bv98VUo",
+   "url": "https://youtube.com/shorts/Vjw9bv98VUo",
+   "title": "Orchid Special 21 Mala for Khatu Shyam Baba #khatushyam #shyambaba #shringar #khatushyamji #khatu",
+   "channel": "Manishflowers99",
+   "channelId": "UClYUeHJNpkKTtnslHxOLCIw",
+   "published": "2026-12-03T14:07:35Z",
+   "ageDays": 5.6,
+   "seconds": 33,
+   "views": 241926,
+   "likes": 3094,
+   "thumb": "https://i.ytimg.com/vi/Vjw9bv98VUo/hqdefault.jpg",
+   "query": "खाटू श्याम",
+   "subs": 1720,
+   "median": 1019.5,
+   "n_shorts": 28,
+   "multiple": 237.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "darshan",
+    "deity": "khatu",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "khatu",
+    "topic": "Orchid mala for Khatu Shyam Baba shringar",
+    "cover_style": "man holding a pink orchid garland, shop text band, phone number",
+    "art_style": "real-photo",
+    "why": "Same shop style as the green-mala Short, fewer views; the garland and the deity name carry it",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "r4F1pnqAfqw",
+   "url": "https://youtube.com/shorts/r4F1pnqAfqw",
+   "title": "Har har mahadev song #hanuman #hanumanji #mahadev #mahadevsong #bholenath #shorts #viral #song",
+   "channel": "Ketul Rathod",
+   "channelId": "UCJuRIc0OQOq7_wVPdczcpfg",
+   "published": "2026-12-02T01:30:34Z",
+   "ageDays": 7.1,
+   "seconds": 13,
+   "views": 3019075,
+   "likes": 10693,
+   "thumb": "https://i.ytimg.com/vi/r4F1pnqAfqw/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 8100000,
+   "median": 14437,
+   "n_shorts": 29,
+   "multiple": 209.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "loop",
+    "deity": "hanuman",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "loop",
+    "deity": "shiv",
+    "topic": "Har Har Mahadev bhajan song loop",
+    "cover_style": "man in Shiv look seen in a yellow rickshaw side mirror, street, no text",
+    "art_style": "real-photo",
+    "why": "13 s song loop with 3M views (209x); the title tag says hanuman but the cover and title show Mahadev, so deity is shiv",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "PQakxfLZvUM",
+   "url": "https://youtube.com/shorts/PQakxfLZvUM",
+   "title": "🍃 बाल नंदी का बिल्वपत्र भोलेनाथ के मस्तक पर कैसे पहुँचा? Mahadev ki kahani #shorts #mahadev #fyp",
+   "channel": "VedRahasya   8m",
+   "channelId": "UCJ4fWdHR7gm5a5EgJJYmVdA",
+   "published": "2026-12-02T03:12:41Z",
+   "ageDays": 7,
+   "seconds": 157,
+   "views": 1207424,
+   "likes": 49535,
+   "thumb": "https://i.ytimg.com/vi/PQakxfLZvUM/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 26700,
+   "median": 8239,
+   "n_shorts": 30,
+   "multiple": 146.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "shiv",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "topic": "Baby Nandi's bilva leaf reaches Shiv's head",
+    "cover_style": "white baby Nandi with red collar and bell holding leaves in snow, mountains, no text",
+    "art_style": "cinematic",
+    "why": "A how-did-it-happen question on a calm image; 157 s facts-style explainer at 1.2M views (146x)",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "qMU0O2J1ETc",
+   "url": "https://youtube.com/shorts/qMU0O2J1ETc",
+   "title": "👉 ऐसे ही चमत्कार करते है अपने भक्तों पर खाटू श्याम🙏जय श्रीश्याम🙏#khatushyamji#khatuwalashyam#लखदातार",
+   "channel": "Manish Kirar",
+   "channelId": "UC4W2hWglZgMx2a7-MnfXePw",
+   "published": "2026-12-03T04:03:45Z",
+   "ageDays": 6,
+   "seconds": 8,
+   "views": 187577,
+   "likes": 1211,
+   "thumb": "https://i.ytimg.com/vi/qMU0O2J1ETc/hqdefault.jpg",
+   "query": "खाटू श्याम",
+   "subs": 2290,
+   "median": 1403,
+   "n_shorts": 30,
+   "multiple": 133.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "chamatkar"
+    ],
+    "hook": "chamatkar",
+    "format": "other",
+    "deity": "khatu",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "chamatkar",
+    "hooks": [
+     "chamatkar"
+    ],
+    "format": "other",
+    "deity": "khatu",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "VkTND7pC_fc",
+   "url": "https://youtube.com/shorts/VkTND7pC_fc",
+   "title": "#har #har #mahadev 🙏🙏🙏 #bhakti #mahakal",
+   "channel": "Suraj",
+   "channelId": "UCLAV5dcWPoDrvUfzfykOQkA",
+   "published": "2026-12-04T08:03:23Z",
+   "ageDays": 4.8,
+   "seconds": 11,
+   "views": 540767,
+   "likes": 2671,
+   "thumb": "https://i.ytimg.com/vi/VkTND7pC_fc/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 9930,
+   "median": 4625,
+   "n_shorts": 29,
+   "multiple": 116.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "shiv",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "BlAKbhmrki8",
+   "url": "https://youtube.com/shorts/BlAKbhmrki8",
+   "title": "51 Mala ka Bhavya Shringar for khatu shyam #khatushyam #shyambaba #shringar #khatushyamji #khatu",
+   "channel": "Manishflowers99",
+   "channelId": "UClYUeHJNpkKTtnslHxOLCIw",
+   "published": "2026-12-08T07:15:58Z",
+   "ageDays": 0.9,
+   "seconds": 21,
+   "views": 116048,
+   "likes": 1278,
+   "thumb": "https://i.ytimg.com/vi/BlAKbhmrki8/hqdefault.jpg",
+   "query": "खाटू श्याम",
+   "subs": 1720,
+   "median": 1019.5,
+   "n_shorts": 28,
+   "multiple": 113.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle"
+    ],
+    "hook": "listicle",
+    "format": "darshan",
+    "deity": "khatu",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "listicle",
+    "hooks": [
+     "listicle"
+    ],
+    "format": "darshan",
+    "deity": "khatu",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "TdVXKDJA8H0",
+   "url": "https://youtube.com/shorts/TdVXKDJA8H0",
+   "title": "माता पार्वती की रबर बैंड की खोज 😂🚩 महादेव की साइकिल में गणपति की मस्ती 🚲 और बाप्पा की अनोखी शरारतें",
+   "channel": "Jyoti singh Chandravati ",
+   "channelId": "UCBWtzssuC3qv04rxOv1Vc7w",
+   "published": "2026-12-05T09:25:40Z",
+   "ageDays": 3.8,
+   "seconds": 58,
+   "views": 727703,
+   "likes": 12307,
+   "thumb": "https://i.ytimg.com/vi/TdVXKDJA8H0/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 38300,
+   "median": 9289,
+   "n_shorts": 29,
+   "multiple": 78.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "kailash",
+    "deity": "shiv",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "kailash",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "gWezxfkWUZE",
+   "url": "https://youtube.com/shorts/gWezxfkWUZE",
+   "title": "😂 पार्वती के कुरकुरे पर भी महादेव ने कर दिया कब्जा! #mahadev #mahakal #shiv #shiva #shorts",
+   "channel": "Jai Bolenath",
+   "channelId": "UCJaPZW3fuu_FUPN1zzdvY9w",
+   "published": "2026-12-04T12:13:15Z",
+   "ageDays": 4.6,
+   "seconds": 31,
+   "views": 691459,
+   "likes": 10136,
+   "thumb": "https://i.ytimg.com/vi/gWezxfkWUZE/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 3200,
+   "median": 8874,
+   "n_shorts": 29,
+   "multiple": 77.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "kailash",
+    "deity": "shiv",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "kailash",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "VwsfijLmo0c",
+   "url": "https://youtube.com/shorts/VwsfijLmo0c",
+   "title": "🕉 जय महाकालेश्वर 🌺☘️# trending #viralshorts # हर हर महादेव 🌺☘️🕉",
+   "channel": "poojasirohi-r5j",
+   "channelId": "UCkO2n8NU_Mmyo-5STWap0nA",
+   "published": "2026-12-03T11:16:44Z",
+   "ageDays": 5.7,
+   "seconds": 11,
+   "views": 621731,
+   "likes": 3489,
+   "thumb": "https://i.ytimg.com/vi/VwsfijLmo0c/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 21900,
+   "median": 12513,
+   "n_shorts": 30,
+   "multiple": 49.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "shiv",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "YCbNTT9k7e0",
+   "url": "https://youtube.com/shorts/YCbNTT9k7e0",
+   "title": "गणों ने चुरा ली महादेव की बाघ की खाल 😂 फिर माता पार्वती ने पकड़ा! 😡🔱 #shorts",
+   "channel": "Angel Chhavi",
+   "channelId": "UCC40EFsOAgWsWaZtaNEA4Jw",
+   "published": "2026-12-03T12:43:06Z",
+   "ageDays": 5.6,
+   "seconds": 11,
+   "views": 877299,
+   "likes": 4165,
+   "thumb": "https://i.ytimg.com/vi/YCbNTT9k7e0/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 6760,
+   "median": 32165,
+   "n_shorts": 29,
+   "multiple": 27.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "kailash",
+    "deity": "shiv",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "kailash",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "DcAjRBaoqrM",
+   "url": "https://youtube.com/shorts/DcAjRBaoqrM",
+   "title": "महादेव और हनुमान जी का यह शानदार पोज़ रिक्रिएट किया! 🔥🚩 #shorts #mahadev #hanuman #mahadeva",
+   "channel": "SNATANI YOGA ",
+   "channelId": "UCo9OejMw2v8uBqpnPDMLUBg",
+   "published": "2026-12-02T11:46:15Z",
+   "ageDays": 6.7,
+   "seconds": 12,
+   "views": 918420,
+   "likes": 3450,
+   "thumb": "https://i.ytimg.com/vi/DcAjRBaoqrM/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 30300,
+   "median": 35570,
+   "n_shorts": 29,
+   "multiple": 25.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "hanuman",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "hanuman",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "v_IbLx6mgxQ",
+   "url": "https://youtube.com/shorts/v_IbLx6mgxQ",
+   "title": "महादेव का चांद चुरा ले गया भूतगण 😂🌙 | माता पार्वती का गुस्सा 🔱 #shorts",
+   "channel": "Angel Chhavi",
+   "channelId": "UCC40EFsOAgWsWaZtaNEA4Jw",
+   "published": "2026-12-05T17:45:18Z",
+   "ageDays": 3.4,
+   "seconds": 19,
+   "views": 668942,
+   "likes": 4900,
+   "thumb": "https://i.ytimg.com/vi/v_IbLx6mgxQ/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 6760,
+   "median": 32165,
+   "n_shorts": 29,
+   "multiple": 20.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "kailash",
+    "deity": "shiv",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "kailash",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "6MWiLtkf7UI",
+   "url": "https://youtube.com/shorts/6MWiLtkf7UI",
+   "title": "महादेव ने बदल दी घर की सजावट 😂 माता पार्वती ने गण को जड़ दिया थप्पड़! 🔱 #shorts",
+   "channel": "Angel Chhavi",
+   "channelId": "UCC40EFsOAgWsWaZtaNEA4Jw",
+   "published": "2026-12-07T03:40:31Z",
+   "ageDays": 2,
+   "seconds": 11,
+   "views": 636378,
+   "likes": 3125,
+   "thumb": "https://i.ytimg.com/vi/6MWiLtkf7UI/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 6760,
+   "median": 32165,
+   "n_shorts": 29,
+   "multiple": 19.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "kailash",
+    "deity": "shiv",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "kailash",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "JF30Wh6lNLw",
+   "url": "https://youtube.com/shorts/JF30Wh6lNLw",
+   "title": "🔱भूतगण चुरा ले गए महादेव का त्रिशूल 😂 माता पार्वती हुईं गुस्सा! #shorts",
+   "channel": "Angel Chhavi",
+   "channelId": "UCC40EFsOAgWsWaZtaNEA4Jw",
+   "published": "2026-12-06T11:31:24Z",
+   "ageDays": 2.7,
+   "seconds": 19,
+   "views": 554294,
+   "likes": 4193,
+   "thumb": "https://i.ytimg.com/vi/JF30Wh6lNLw/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 6760,
+   "median": 32165,
+   "n_shorts": 29,
+   "multiple": 17.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "kailash",
+    "deity": "shiv",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "kailash",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "4yiPr_3oLqE",
+   "url": "https://youtube.com/shorts/4yiPr_3oLqE",
+   "title": "😱 महादेव और काली माँ के आशीर्वाद से किया ऐसा खतरनाक योगा पोज़! 🔥🙏 #Shorts",
+   "channel": "FIT AURA",
+   "channelId": "UCLTob756wV-K18S0O0skjxA",
+   "published": "2026-12-03T09:30:02Z",
+   "ageDays": 5.8,
+   "seconds": 19,
+   "views": 464776,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/4yiPr_3oLqE/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 6770,
+   "median": 34769,
+   "n_shorts": 29,
+   "multiple": 13.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "shiv",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "nTP7ywA9_rs",
+   "url": "https://youtube.com/shorts/nTP7ywA9_rs",
+   "title": "ज्योति और छुटकी का सेम हालात।#viralvideo #jyoti #mahadev #fannyvideo",
+   "channel": "Mr Mahadev Short",
+   "channelId": "UCq3Aiu-A8jQKv40k0IEwfSg",
+   "published": "2026-12-02T17:13:27Z",
+   "ageDays": 6.4,
+   "seconds": 29,
+   "views": 1384842,
+   "likes": 28094,
+   "thumb": "https://i.ytimg.com/vi/nTP7ywA9_rs/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 2440000,
+   "median": 166837,
+   "n_shorts": 30,
+   "multiple": 8.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "shiv",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "keK5rHBG-P8",
+   "url": "https://youtube.com/shorts/keK5rHBG-P8",
+   "title": "जल पीते ही जलने लगे ताकतवर प्रेत! महादेव के जल के सामने नहीं टिक पा रहीं नकारात्मक शक्तियाँ! #shorts",
+   "channel": "Shiv Kalka Dham Trust (Regd.)",
+   "channelId": "UC1M6SKtuEt-W4R67MFMo08w",
+   "published": "2026-12-06T06:22:49Z",
+   "ageDays": 2.9,
+   "seconds": 54,
+   "views": 642479,
+   "likes": 3841,
+   "thumb": "https://i.ytimg.com/vi/keK5rHBG-P8/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 51300,
+   "median": 128005.5,
+   "n_shorts": 14,
+   "multiple": 5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "shiv",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  }
+ ],
+ "strong": [
+  {
+   "id": "4X8uZoj9KQc",
+   "url": "https://youtube.com/shorts/4X8uZoj9KQc",
+   "title": "Mere Pyare Baba Ka Jannam Din Aa Gaya l 🙏🚩 #shyam #birthday",
+   "channel": "khatu shyam manona dham",
+   "channelId": "UCnZnnyR5iennfeJZSt00JuA",
+   "published": "2026-12-02T04:20:22Z",
+   "ageDays": 7,
+   "seconds": 8,
+   "views": 370397,
+   "likes": 1506,
+   "thumb": "https://i.ytimg.com/vi/4X8uZoj9KQc/hqdefault.jpg",
+   "query": "खाटू श्याम",
+   "subs": 235000,
+   "median": 1520019,
+   "n_shorts": 30,
+   "multiple": 0.2,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "0.2x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "vishnu",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "emotional",
+    "hooks": [
+     "emotional",
+     "name"
+    ],
+    "format": "darshan",
+    "deity": "khatu",
+    "topic": "Khatu Shyam ji birthday countdown",
+    "cover_style": "man in blue kurta and orange pagri on temple terrace, text: coming soon happy birthday khatu shyam ji",
+    "art_style": "real-photo",
+    "why": "Temple channel's own birthday countdown; strong channel, not a viral outlier (0.2x its median), useful only as a warm tone reference",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  }
+ ],
+ "near": [
+  {
+   "id": "5Wam5aNOZZU",
+   "url": "https://youtube.com/shorts/5Wam5aNOZZU",
+   "title": "पार्वती महादेव की नोक झोंक#ShivParvati#bhakti#natak short",
+   "channel": "Priti Bhakti Vlogs 33",
+   "views": 547775,
+   "multiple": 216.3,
+   "why_not": []
+  },
+  {
+   "id": "werlGyUgmkI",
+   "url": "https://youtube.com/shorts/werlGyUgmkI",
+   "title": "जय हो श्री श्याम जय खाटू श्याम जय हो सांवरिया सेठ की 🙏🙏🙏🙏",
+   "channel": "Neetu ji Rajput",
+   "views": 509122,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "IOGsQB9XILs",
+   "url": "https://youtube.com/shorts/IOGsQB9XILs",
+   "title": "🙏 महादेव पार्वती गणेश कार्तिकेय की अद्भुत मूर्तियां ❤️🚩 | Divine Statue Making #Shorts",
+   "channel": "ak_edit_10m",
+   "views": 436964,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "asr7juA2nBc",
+   "url": "https://youtube.com/shorts/asr7juA2nBc",
+   "title": "🌹खाटू श्याम🌹#shyam #khatushyam #youtubeshorts #viralvideo #bhakti #shorts #trending #viral #ytshorts",
+   "channel": "SHREE SHYAM DAILY DARSHAN ",
+   "views": 435903,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "-QZfVcyLM1M",
+   "url": "https://youtube.com/shorts/-QZfVcyLM1M",
+   "title": "ॐ नमः पार्वती पतये 🙏 मृत्युंजय रुद्र मंत्र 🔱 हर हर महादेव #Shorts",
+   "channel": "Subholina Tales",
+   "views": 433576,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "_MTfV-n0P1E",
+   "url": "https://youtube.com/shorts/_MTfV-n0P1E",
+   "title": "महादेव का त्रिशूल आखिर कहाँ गायब हुआ? 😱🔱 #shorts #mahadev #trending #bhakti #shiv #parvati #ytshorts",
+   "channel": "Shrimmili ",
+   "views": 433354,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "CkDNbXObpLo",
+   "url": "https://youtube.com/shorts/CkDNbXObpLo",
+   "title": "जब भगवान वराह और महादेव के वृषभ अवतार में हुआ भयंकर युद्ध 😱 | Vishnu vs Shiva  #facts",
+   "channel": "guluedittzd",
+   "views": 424549,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "uBtuLVJg94I",
+   "url": "https://youtube.com/shorts/uBtuLVJg94I",
+   "title": "Mahadev & Sons Today Episode NEW PROMO | 3rd Dec 2026 | Rajji Maregi Thappad Vishwa Ko",
+   "channel": "Telly Tashan",
+   "views": 421613,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  }
+ ],
+ "reuploads": [
+  {
+   "id": "BM3UckQCi3c",
+   "url": "https://youtube.com/shorts/BM3UckQCi3c",
+   "title": "December 5, 2026 खाटू श्याम बाबा 🙏ए भाई गाड़ी पर से गिर गया कैसाहै मरीज के गिरा दिया डॉक्टर 🚑",
+   "channel": "@uditkumar Uditkumar-w1j",
+   "views": 3807859,
+   "signals": [
+    "views far beyond subscribers",
+    "random topics"
+   ]
+  },
+  {
+   "id": "7tdDBseQRc4",
+   "url": "https://youtube.com/shorts/7tdDBseQRc4",
+   "title": "हर हर महादेव शिव शंभु। #shiv #shankar #mahadev #bhakti #viral #shorts #video #trending",
+   "channel": "Tarun Shrivastava ",
+   "views": 3127581,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "ZV6o7G7aKIU",
+   "url": "https://youtube.com/shorts/ZV6o7G7aKIU",
+   "title": "नागराज ने महादेव को पकड़ा 😱 #mahadev #mahakal #shiv #bholenath #shivshakti #shorts #viral",
+   "channel": "Buzz Rudra",
+   "views": 1854686,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "xhNteuRpn2w",
+   "url": "https://youtube.com/shorts/xhNteuRpn2w",
+   "title": "ज्योति और छोटकी का पेट नहीं मिलने दिया गले #viralvideo #jyoti #mahadev #fannyvideo",
+   "channel": "Mr Mahadev Fun",
+   "views": 1024623,
+   "signals": [
+    "spammy title",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "KiNEHOhQ4as",
+   "url": "https://youtube.com/shorts/KiNEHOhQ4as",
+   "title": "shiv ke manaini 🙏🏻✨ #mahadev #parvati #kailash",
+   "channel": "Shivnagri",
+   "views": 860551,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "73Y1yPQ20B8",
+   "url": "https://youtube.com/shorts/73Y1yPQ20B8",
+   "title": "हर हर महादेव शिव शंभु 🔱🙏 #viral #shorts ​#bhakti​#mahakal​ #reels​ #bhajan​ #trending​",
+   "channel": "Tarun Shrivastava ",
+   "views": 627858,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "wS8ddybQuSc",
+   "url": "https://youtube.com/shorts/wS8ddybQuSc",
+   "title": "कैसे बने महादेव 'गोपेश्वर महादेव'? अद्भुत लीला ज़रूर देखें 🙏✨ #shorts #harharmahadev #radhakrishna",
+   "channel": "P&PPKVlogs",
+   "views": 525078,
+   "signals": [
+    "views far beyond subscribers",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "aNDhwvgfaOc",
+   "url": "https://youtube.com/shorts/aNDhwvgfaOc",
+   "title": "अगर महादेव Avengers जॉइन कर लें तो? 🔱 Thanos भी कुछ नहीं कर पाया! ⭐",
+   "channel": "Avengverse",
+   "views": 312344,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "AZv_av-KUO8",
+   "url": "https://youtube.com/shorts/AZv_av-KUO8",
+   "title": "खाटू श्याम जी मंदिर Rajasthan | Rajasthan viral khatu Shyam bhajan | #shorts #khatushyam #shyam #om",
+   "channel": "Rajasthani Chhora",
+   "views": 106753,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "dfJvbCBrNxI",
+   "url": "https://youtube.com/shorts/dfJvbCBrNxI",
+   "title": "After Khatu Shyam, Don't Miss These 4 Temples 🙏 | Salasar, Mehandipur, Sanwariya Seth #khatushyam",
+   "channel": "Travel Theory",
+   "views": 40952,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "SyZfeI-styY",
+   "url": "https://youtube.com/shorts/SyZfeI-styY",
+   "title": "\"चोर शिवलिंग पर चढ़ गया... 😳\"@BhaktiPath #mahadev #bhakti #mahadevstory #shorts",
+   "channel": "DIVYA LEELA ",
+   "views": 1028561,
+   "signals": [
+    "views far beyond subscribers",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "eqpeqkCzR-g",
+   "url": "https://youtube.com/shorts/eqpeqkCzR-g",
+   "title": "🌬️ Jaldi Gussa Karne Wali Patni Sabse Zyada Pyaar Karti Hai | Mahadev Parvati Story",
+   "channel": " Krishna@Bhakti Bhajan ",
+   "views": 771614,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "Qfi_Ck4F2GE",
+   "url": "https://youtube.com/shorts/Qfi_Ck4F2GE",
+   "title": "महादेव के सामने आ गया महानाग 😱 #shorts #mahadev #bholenath #viral",
+   "channel": "Hsn divine",
+   "views": 1743379,
+   "signals": [
+    "spammy title",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "_KxSLbydlvM",
+   "url": "https://youtube.com/shorts/_KxSLbydlvM",
+   "title": "l महादेव और माता पार्वती का भावुक संवाद l🙏किसी की बेटियाँ बिगड़े बेटों को सुधारने की मशीन नहीं हैं!",
+   "channel": "Raj kumar Raj",
+   "views": 773054,
+   "signals": [
+    "views far beyond subscribers",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "VCqm3h4jsAQ",
+   "url": "https://youtube.com/shorts/VCqm3h4jsAQ",
+   "title": "Shiv Parvati Ka Pyaar Part 2 ❤️ Parvati Ne Mahadev Ke Liye Kya Kiya?",
+   "channel": "Kiran Singh Radha Rani",
+   "views": 836028,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "fZ8siaw3nrM",
+   "url": "https://youtube.com/shorts/fZ8siaw3nrM",
+   "title": "🔱😱 पार्वती ने पकड़ा डमरू चोर! भूत महादेव की भांग भी पी गए 😂🔱 #Mahadev #Shorts#viral#shiv",
+   "channel": "@ bhole ka bhagat",
+   "views": 665917,
+   "signals": [
+    "spammy title",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "nm9GHA4-MVg",
+   "url": "https://youtube.com/shorts/nm9GHA4-MVg",
+   "title": "पार्वती जल्दी आओ नंदी जल्दी आओ । ऐसा शिव जी ने क्यों कहा 😱🙏🔱",
+   "channel": "Spiritual-Girl23",
+   "views": 526572,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "uhzw7T_Ys5w",
+   "url": "https://youtube.com/shorts/uhzw7T_Ys5w",
+   "title": "🏔️कैलाश में आ गए दो नकली महादेव! असली महादेव भी हैरान 😂 #mahadev #shortvideo",
+   "channel": "सनातन दिव्य कथा",
+   "views": 2239787,
+   "signals": [
+    "views far beyond subscribers",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "cniymxWQpWU",
+   "url": "https://youtube.com/shorts/cniymxWQpWU",
+   "title": "पार्वती क्यो डर गई झोला देखकर ?😂  Mahadev Comedy #shorts",
+   "channel": "Lavlishorts ",
+   "views": 1415934,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  }
+ ],
+ "ideas_added": [
+  "facts:radar-kali-jeebh-kyun",
+  "facts:radar-khatu-mala-kyun",
+  "facts:radar-hanuman-seena-kyun",
+  "kailash:radar-chaupar-shiv-parvati",
+  "pov:radar-janmashtami-jaagran"
+ ],
+ "analysis_problems": []
+}
