@@ -39,6 +39,7 @@ jobs:
           pip install -q 'kaggle>=2.2' six edge-tts
       - name: Production first (daily.yml runs, other Kaggle kernels, weekly quota)
         run: |
+          bash scripts/pilot-window.sh
           for i in $(seq 1 150); do  # up to 150 min for the evening runs and any Short being remade (remake-short.yml)
             n=0
             for wf in daily.yml remake-short.yml; do

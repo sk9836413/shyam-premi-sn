@@ -46,6 +46,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          bash scripts/pilot-window.sh
           for i in $(seq 1 150); do
             n=0
             for wf in daily.yml remake-short.yml; do
@@ -54,6 +55,8 @@ jobs:
             [ "$n" = 0 ] && break
             echo "waiting: $n production run(s) in progress or queued"; sleep 60
           done
+          # never beside the other pilot or a production kernel (9 Dec 2026: both pilots and production at once)
+          SPS_SLOT=frames-pilot node animate/kaggle.mjs lock --minutes 120 --stuck-minutes 60
       - name: Pictures on Kaggle + deity look check
         run: |
           mkdir -p out/kt

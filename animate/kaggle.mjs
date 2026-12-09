@@ -280,12 +280,19 @@ async function push() {
   }
 }
 
+// Test-only kernels (kaggle-frames-test.yml, s2v-test.yml). PRODUCTION FIRST (9 Dec 2026): a leftover sps-frames-pilot
+// session made the facts Short's `lock` time out, so its pictures fell back to the plain stand-in. A production kernel
+// now never waits for a pilot (a pilot holds at most 1 of the account's 2 GPU sessions, and push retries while both are
+// taken); a pilot still waits for every other kernel, the other pilot included.
+const PILOT_KERNELS = ['sps-frames-pilot', 'sps-pilot-s2v'];
+const lockTargets = (kernel) => ALL_KERNELS.filter((k) => k !== kernel && (PILOT_KERNELS.includes(kernel) || !PILOT_KERNELS.includes(k)));
+
 // One sps-animate session at a time: wait while another slot's kernel is running or queued.
 async function lock() {
   const until = Date.now() + Number(opt('--minutes', 45)) * 60e3;
   let queuedSince = 0; // the busy kernels have all been QUEUED (none running) since then
   for (;;) {
-    const st = statesOf(ALL_KERNELS.filter((k) => k !== KERNEL));
+    const st = statesOf(lockTargets(KERNEL));
     const busy = Object.keys(st).filter((k) => /RUNNING|QUEUED/.test(st[k]));
     if (!busy.length) { console.log(JSON.stringify({ lock: 'free' })); return; }
     queuedSince = busy.every((k) => st[k] === 'QUEUED') ? queuedSince || Date.now() : 0;

@@ -2970,6 +2970,38 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: bash scripts/ig-timer-start.sh
 
+  # Withhold + remake retries (.github/workflows/remake-short.yml): GitHub fired NONE of that workflow's hourly schedules
+  # on 9 Dec 2026 (and only 3 of this workflow's 26 on 8 Dec), so every run of this workflow (the scheduler Worker's
+  # dispatches included) also starts remake-short.yml when a withheld Short of today or later still needs its remake.
+  # scripts/withhold.mjs pending skips a remake already running or tried 4 times; one remake-short run at a time.
+  remake_retry:
+    if: ${{ !inputs.dry_run && !inputs.facts_spec }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: write # starts remake-short.yml
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Start remake-short.yml if a withheld Short waits
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(node scripts/withhold.mjs pending | node -pe 'JSON.parse(require("fs").readFileSync(0,"utf8")).pending.length')
+          [ "${n:-0}" -gt 0 ] || { echo "No withheld Short waits for a remake."; exit 0; }
+          busy=$(gh run list -R "$GITHUB_REPOSITORY" -w remake-short.yml -L 5 --json status --jq '[.[] | select(.status != "completed")] | length')
+          [ "${busy:-0}" = 0 ] || { echo "remake-short.yml is already running or queued."; exit 0; }
+          gh workflow run remake-short.yml -R "$GITHUB_REPOSITORY" --ref main
+          echo "- Remake retry: started remake-short.yml for $n withheld Short(s)" >> "$GITHUB_STEP_SUMMARY"
+
   # Facebook Page + Instagram Stories (repo variable STORIES=on; scripts/stories.mjs via .github/workflows/stories.yml):
   # every trigger of this workflow posts the story that is due, if any (max 4 per platform a day, deduped). No new cron.
   stories:
