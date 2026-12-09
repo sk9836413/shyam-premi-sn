@@ -1,0 +1,106 @@
+{
+  "format": "facts",
+  "series": "jab",
+  "variant": "jab",
+  "slot": "jab",
+  "art": "cinematic",
+  "release": "2026-12-10",
+  "publish_at": "08:00",
+  "topic": "jab-04-karn-kavach-kundal",
+  "slug": "2026-12-10-jab-04-karn-kavach-kundal",
+  "title": "Jab Karn ne apne kavach-kundal daan kar diye",
+  "kicker": "Pauranik Katha 4",
+  "playlist": "Jab... | Pauranik Katha ke Bade Pal",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "hyper-real cinematic epic, golden hour light, rich colours, dramatic depth, traditional Indian setting, no text, no letters, no writing",
+  "hook": "Karn ke kavach-kundal ka daan",
+  "cover": "कर्ण का दान",
+  "source": "Mahabharat, Vana Parva (Kundalaharan Parva)",
+  "deity": "Karn / Indra",
+  "summary": "Pauranik Katha 4: Karn ne Indra ko kavach-kundal daan kiye, badle mein Vasavi shakti mili (Mahabharat, Vana Parva)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Karn, a noble warrior with a radiant golden armour and shining golden earrings, calm determined face, sunrise glow behind him, no text",
+      "tts": "जब कर्ण ने अपनी जान बचाने वाले कवच-कुंडल भी दान कर दिए!",
+      "sub": "Jab Karn ne apni jaan bachane wale kavach-kundal bhi daan kar diye!",
+      "motion": "in",
+      "animate": "sunrise light glimmers softly on the golden armour and earrings"
+    },
+    {
+      "beat": "setup",
+      "prompt": "Karn standing waist-deep in a river at sunrise, offering water to the Sun with folded hands, golden armour shining on his chest, peaceful morning mist, no text",
+      "tts": "कर्ण जन्म से ही कवच और कुंडल पहने थे। सूर्य की पूजा के बाद, वे किसी को खाली हाथ नहीं लौटाते थे।",
+      "sub": "Karn janm se hi kavach aur kundal pehne the. Surya ki pooja ke baad, ve kisi ko khaali haath nahi lautate the.",
+      "motion": "pan"
+    },
+    {
+      "beat": "tension",
+      "prompt": "Karn asleep at night, a radiant Surya dev appearing in a golden dream above him, warm glowing light, serene and respectful, no text",
+      "tts": "सपने में सूर्य देव ने चेताया, इंद्र ब्राह्मण बनकर आएँगे, और तुमसे कवच-कुंडल माँगेंगे।",
+      "sub": "Sapne mein Surya dev ne chetaya, Indra brahmin bankar aayenge, aur tumse kavach-kundal maangenge.",
+      "motion": "in"
+    },
+    {
+      "beat": "tension",
+      "prompt": "Indra disguised as an old brahmin with a staff standing on the river bank at dawn, extending his hand to ask, Karn facing him with a gentle smile, no text",
+      "tts": "फिर एक ब्राह्मण आया। असल में वे इंद्र थे। उन्होंने माँगा, तुम्हारे कवच-कुंडल।",
+      "sub": "Phir ek brahmin aaya. Asal mein ve Indra the. Unhone manga, tumhare kavach-kundal.",
+      "motion": "in"
+    },
+    {
+      "beat": "tension",
+      "prompt": "Karn with a calm, resolute face, his hands resting on his glowing golden armour, the old brahmin waiting before him, soft golden light, no text",
+      "tts": "सोचो… जान बचाने वाला कवच! फिर भी कर्ण ने मना नहीं किया।",
+      "sub": "Socho... jaan bachane wala kavach! Phir bhi Karn ne mana nahi kiya.",
+      "motion": "in",
+      "mood": "emotional"
+    },
+    {
+      "beat": "payoff",
+      "reveal": true,
+      "prompt": "Karn holding out the glowing golden armour and shining earrings in both hands toward the brahmin, radiant light all around, a moment of great generosity, no text",
+      "tts": "कर्ण ने कवच और कुंडल अपने शरीर से उतारे, और इंद्र को दान कर दिए।",
+      "sub": "Karn ne kavach aur kundal apne shareer se utaare, aur Indra ko daan kar diye.",
+      "motion": "out",
+      "animate": "golden light pulses softly around the armour held in his hands"
+    },
+    {
+      "beat": "payoff",
+      "prompt": "Indra in his divine form with a crown, radiant and pleased, presenting a glowing golden orb of light to Karn who bows with folded hands, heavenly clouds, no text",
+      "tts": "इंद्र खुश हुए। बदले में उन्होंने कर्ण को वासवी शक्ति दी। वो सिर्फ़ एक बार चलती थी।",
+      "sub": "Indra khush hue. Badle mein unhone Karn ko Vasavi shakti di. Wo sirf ek baar chalti thi.",
+      "motion": "in"
+    },
+    {
+      "beat": "source",
+      "source_line": "Mahabharat, Vana Parva (Kundalaharan Parva)",
+      "prompt": "a calm river bank at golden sunrise with soft mist and warm light, a glowing sun on the horizon, devotional and peaceful, no text, no letters, no writing",
+      "tts": "यह प्रसंग महाभारत के वन पर्व के कुंडलाहरण पर्व में आता है।",
+      "sub": "Mahabharat, Vana Parva (Kundalaharan Parva)",
+      "motion": "out"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री कृष्ण! आपकी नज़र में महाभारत का सबसे बड़ा दानवीर कौन है? ऐसी कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna! Aapki nazar mein Mahabharat ka sabse bada daanveer kaun hai? Like, Share aur Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Vana Parva, Surya warns Karna in a dream that Indra will come to ask for his natural armour and earrings; Indra comes disguised as a brahmin, Karna cuts them from his body and gives them, and Indra gives him the Vasavi dart, which can slay only one powerful enemy and which he may use when in imminent peril.",
+      "source": "Mahabharat, Vana Parva (Kundalaharan Parva)",
+      "sources": [
+        "https://www.ibiblio.org/sripedia/ebooks/mb/m03/m03308.htm",
+        "https://www.wisdomlib.org/hinduism/compilation/puranic-encyclopaedia/d/doc241687.html"
+      ]
+    }
+  ],
+  "youtube_title": "Jab Karn ne kavach-kundal daan kiye 😱 | जब कर्ण ने कवच-कुंडल दान किए | Pauranik Katha 4 #Shorts",
+  "youtube_description": "Jaan bachane wale kavach-kundal, aur maangne wale the swayam Indra. Karn ne kya kiya?\nजब कर्ण ने कवच-कुंडल दान किए: महाभारत के दानवीर कर्ण की कथा।\nSource: Mahabharat, Vana Parva (Kundalaharan Parva)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi pauranik kathaon ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#bhakti #katha #karn #mahabharat",
+  "youtube_tags": "Karn kavach kundal, कर्ण कवच कुंडल, Karn daanveer, कर्ण दानवीर, Mahabharat katha, महाभारत कथा, Vana Parva, वन पर्व, pauranik katha, पौराणिक कथा, Indra Karn, इंद्र कर्ण",
+  "instagram_caption": "Jab Karn ne apni jaan bachane wale kavach-kundal bhi daan kar diye! Indra ko diya daan, badle mein mili Vasavi shakti (Mahabharat, Vana Parva).\nJai Shri Krishna 🙏\n#Karn #Mahabharat #PauranikKatha #Bhakti",
+  "facebook_caption": "जय श्री कृष्ण 🙏 आपकी नज़र में महाभारत का सबसे बड़ा दानवीर कौन है?\nमहाभारत के वन पर्व की कथा: कर्ण ने इंद्र को अपने कवच-कुंडल दान कर दिए।\n#Karn #JaiShreeKrishna #Bhakti"
+}
