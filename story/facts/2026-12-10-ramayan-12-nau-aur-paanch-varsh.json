@@ -1,0 +1,88 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "illustrated",
+  "release": "2026-12-10",
+  "publish_at": "17:00",
+  "topic": "ramayan-12-nau-aur-paanch-varsh",
+  "slug": "2026-12-10-facts-ramayan-12-nau-aur-paanch-varsh",
+  "title": "Nau aur paanch varsh",
+  "kicker": "Ramayan Tathya 12/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Ram",
+  "style": "warm hand-drawn illustration, clean outlines, soft sunset light, expressive faces, traditional Indian devotional art, no text, no letters, no writing",
+  "hook": "Kaikeyi ne vanvaas kaise kaha?",
+  "cover": "कैकेयी का वनवास?",
+  "cover_lines": ["कैकेयी ने कहा", "नौ और पाँच", "वर्ष वनवास!"],
+  "source": "Valmiki Ramayan, Ayodhya Kand, Sarga 11",
+  "deity": "Shri Ram",
+  "summary": "Ramayan Tathya 12/60: Valmiki Ramayan mein Kaikeyi vanvaas ko 'nav pancha cha varshani' (nau aur paanch varsh) kehti hain (Ayodhya Kand, Sarga 11)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Queen Kaikeyi in traditional royal dress and gold ornaments inside a palace chamber, serious thoughtful expression, soft lamp light, respectful modest framing, no text",
+      "tts": "क्या आप जानते हैं? कैकेयी ने वनवास के चौदह वर्ष कैसे कहे थे?",
+      "sub": "Kya aap jaante hain? Kaikeyi ne vanvaas ke chaudah varsh kaise kahe the?",
+      "motion": "in",
+      "animate": "lamp light flickers softly on the queen's face and ornaments"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Queen Kaikeyi in traditional royal dress speaking to King Dasharath in a palace chamber, King Dasharath sorrowful with bowed head, warm lamp light, respectful framing, no text",
+      "tts": "वाल्मीकि रामायण में कैकेयी अपना वरदान माँगते हुए वनवास को नव पञ्च च वर्षाणि कहती हैं।",
+      "sub": "Valmiki Ramayan mein Kaikeyi apna vardan maangte hue vanvaas ko 'nav pancha cha varshani' kehti hain.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "an old palm-leaf manuscript open on a carved wooden stand with a glowing brass diya beside it, soft golden light, calm scholarly mood, no text, no letters, no writing",
+      "tts": "इसका अर्थ है, नौ और पाँच वर्ष।",
+      "sub": "Iska arth hai, nau aur paanch varsh.",
+      "motion": "in",
+      "animate": "diya flame glows gently over the manuscript"
+    },
+    {
+      "beat": "fact",
+      "prompt": "dark blue-complexioned Shri Ram with a bow, yellow pitambar, golden mukut, standing at the edge of a quiet forest at dawn, calm dignified mood, no text",
+      "tts": "दोनों मिलाकर चौदह वर्ष होते हैं।",
+      "sub": "Dono milakar chaudah varsh hote hain.",
+      "motion": "out"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Ayodhya Kand, Sarga 11",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के अयोध्याकांड में है।",
+      "sub": "Valmiki Ramayan, Ayodhya Kand, Sarga 11",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "dark blue-complexioned Shri Ram with a bow, yellow pitambar, golden mukut, with folded hands in a serene forest, soft divine light, calm devotional mood, no text",
+      "tts": "शब्द कैसे भी कहे जाएँ, वचन का भार एक ही होता है।",
+      "sub": "Shabd kaise bhi kahe jaayen, vachan ka bhaar ek hi hota hai.",
+      "motion": "in",
+      "animate": "soft golden light drifts around Shri Ram"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री राम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Shri Ram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Valmiki Ramayan, Ayodhya Kanda 2.11.26: in Kaikeyi's second boon the verse reads 'nava pancha cha varshani dandakaranyam ashritah'; the word-by-word gloss (Rashtriya Sanskrita Vidyapeetham) renders it 'for fourteen (nine and five) years', Rama to live in the Dandaka forest as an ascetic. Verse and gloss read on heritage.iitk.ac.in; the second page gives the same boon as fourteen years.",
+      "source": "Valmiki Ramayan, Ayodhya Kand, Sarga 11",
+      "sources": ["https://heritage.iitk.ac.in/VRAM/2.11.26", "https://www.valmikiramayan.net/utf8/ayodhya/sarga11/ayodhya_11_prose.htm"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 12/60: Nau aur paanch varsh | रामायण तथ्य 12: कैकेयी #Shorts",
+  "youtube_description": "Ramayan Tathya 12/60: Kaikeyi ne vanvaas ke chaudah varsh kaise kahe the?\nValmiki Ramayan mein Kaikeyi vardan maangte hue vanvaas ko 'nav pancha cha varshani' kehti hain, yaani nau aur paanch varsh. Dono milakar chaudah varsh.\nवाल्मीकि रामायण, अयोध्याकांड: नौ और पाँच वर्ष का वनवास।\nSource: Valmiki Ramayan, Ayodhya Kand, Sarga 11\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Shri Ram 🙏\n#ramayan #facts #shriram #jaishriram",
+  "youtube_tags": "Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, वाल्मीकि रामायण, Shri Ram, श्री राम, Kaikeyi, कैकेयी, Ayodhya Kand, अयोध्याकांड, Ramayan Tathya",
+  "instagram_caption": "Kaikeyi ne vanvaas ke chaudah varsh kaise kahe the? Valmiki Ramayan mein woh 'nav pancha cha varshani' kehti hain, yaani nau aur paanch varsh, dono milakar chaudah varsh (Valmiki Ramayan, Ayodhya Kand, Sarga 11). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiShriRam #ShriRam #RamayanFacts",
+  "facebook_caption": "जय श्री राम 🙏 क्या आप जानते थे कि वाल्मीकि रामायण में कैकेयी वनवास को 'नव पञ्च च वर्षाणि' यानी नौ और पाँच वर्ष कहती हैं?\nवाल्मीकि रामायण, अयोध्याकांड का प्रसंग।\nValmiki Ramayan, Ayodhya Kand, Sarga 11.\n#ShreeRam #JaiShreeRam #Bhakti"
+}

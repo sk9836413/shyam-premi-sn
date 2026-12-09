@@ -218,3 +218,4 @@
 2026-12-10 | morning | 2026-12-10-morning-guruvar-vishnu | Guruvar Sai Baba | Day status Short "Guruvar Sai Baba Status" (12-20 s loop, download link), public 06:00 IST
 2026-12-10 | jab | 2026-12-10-jab-04-karn-kavach-kundal | Karn / Indra | Pauranik Katha 4: Karn ne Indra ko kavach-kundal daan kiye, badle mein Vasavi shakti mili (Mahabharat, Vana Parva) (variant jab, art cinematic, 55 s)
 2026-12-10 | kahani | 2026-12-10-kahani-04-sudama-chawal | Shri Krishna / Sudama | Bhakt Kahani 4: gareeb Sudama dost Krishna ke liye chiwda lekar Dwarka gaye; Krishna ne mutthi bhar prem se khaya; sabak: sachchi dosti (Bhagavat Mahapuran) (variant kahani, art 3d, 67 s)
+2026-12-10 | facts | 2026-12-10-facts-ramayan-12-nau-aur-paanch-varsh | Shri Ram | Ramayan Tathya 12/60: Valmiki Ramayan mein Kaikeyi vanvaas ko 'nav pancha cha varshani' (nau aur paanch varsh) kehti hain (Ayodhya Kand, Sarga 11) (variant ramayan, art illustrated, 34 s)
