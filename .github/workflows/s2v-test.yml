@@ -39,7 +39,6 @@ jobs:
           pip install -q 'kaggle>=2.2' six edge-tts
       - name: Production first (daily.yml runs, other Kaggle kernels, weekly quota)
         run: |
-          bash scripts/pilot-window.sh
           for i in $(seq 1 150); do  # up to 150 min for the evening runs and any Short being remade (remake-short.yml)
             n=0
             for wf in daily.yml remake-short.yml; do
@@ -51,6 +50,7 @@ jobs:
           node animate/kaggle.mjs quota --min 10 > quota.json || { echo "::error::under 10 Kaggle GPU hours left: $(cat quota.json)"; exit 1; }
           echo "- Kaggle quota before: $(cat quota.json)" >> "$GITHUB_STEP_SUMMARY"
           node animate/kaggle.mjs lock --minutes 120 --stuck-minutes 60
+          bash scripts/pilot-window.sh  # checked last, just before the Kaggle push
       - name: Inputs (portraits + edge-tts voice lines)
         run: |
           D=animate/dataset; rm -rf $D; mkdir -p $D out/s2v
