@@ -4,7 +4,7 @@
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { GAP_MIN, assemble, checkFbCaption, fbDay, fbDecision, fbHashtags, fbLongText, fbPhotoCaption, fbPosted, fbSubject, fbVideoCaption, hindiName, igHashtags, igTagList, istAt, splitCaption } from './fb.mjs';
+import { FB_MAX_REELS, FB_RANK, GAP_MIN, assemble, checkFbCaption, fbDay, fbDecision, fbHashtags, fbLongText, fbPhotoCaption, fbPosted, fbSubject, fbVideoCaption, hindiName, igHashtags, igTagList, istAt, splitCaption } from './fb.mjs';
 import { addDays, loadInputs, planDay } from './day-plan.mjs';
 import { placements } from './status-engine.mjs';
 import { fbAtOption, planShort } from './meta.mjs';
@@ -21,6 +21,7 @@ const synth = (list, o = {}) => ({
 });
 const vids = (d) => d.videos.map((v) => `${v.slot} ${v.at}`);
 const at = (date, hm) => istAt(date, hm);
+const NO_CAP = { SPS_FB_MAX_REELS: '0' }; // spacing tests written before the 3-a-day cap (9 Dec 2026)
 
 describe('the Facebook day plan: every Short is a Facebook Reel, 90 min apart (owner, 13 Nov 2026)', () => {
   test('normal day: day-status Reel 06:00 (dawn, made the evening before; owner 16 Nov 2026), evening darshan 20:30, photo 06:30', () => {
@@ -122,7 +123,7 @@ describe('fbDecision: the flag each workflow step passes', () => {
     const posted = fbPosted(md);
     assert.deepEqual(posted, [{ slug: '2026-12-10-morning-x', date: '2026-12-10', slot: 'morning', at: Date.parse('2026-12-10T05:00:00.000Z') }]);
     // the morning Reel went out at 10:30 IST; a replacement Short of another slot ready at 10:40 -> 12:00
-    const d = fbDecision({ date: '2026-12-10', slot: 'pov', now: at('2026-12-10', '10:40'), inputs: i, posted });
+    const d = fbDecision({ date: '2026-12-10', slot: 'pov', now: at('2026-12-10', '10:40'), inputs: i, posted, env: NO_CAP });
     assert.equal(d.at, '2026-12-10T12:00', d.why);
   });
   test('a Reel scheduled for 20:30 already (published.md) pushes a late Short to 22:00', () => {
@@ -430,7 +431,7 @@ describe('dawn uploads on Facebook', () => {
   test('rendered the evening before (18:46 IST): Facebook scheduled for 06:00 of the publish day', () => {
     const pub = fs.readFileSync('automation/published.md', 'utf8');
     for (const d of ['2026-11-15', '2026-11-16']) {
-      const r = fbDecision({ date: d, slot: 'morning', now: at(addDays(d, -1), '18:46'), inputs: real, posted: fbPosted(pub) });
+      const r = fbDecision({ date: d, slot: 'morning', now: at(addDays(d, -1), '18:46'), inputs: real, posted: fbPosted(pub), env: NO_CAP }); // Nov 2026: no cap yet
       assert.equal(r.at, `${d}T06:00`, r.why);
     }
   });
@@ -474,5 +475,46 @@ describe('dawn uploads on Facebook', () => {
     assert.equal(late.igAt, null);
     const plain = planShort({ seconds: 88, width: 1080, height: 1920, publishAt: at('2026-11-15', '19:00'), now });
     assert.equal(plain.igAt, new Date(at('2026-11-15', '19:00')).toISOString(), 'without --ig-at Instagram follows YouTube');
+  });
+});
+
+// Owner, 9 Dec 2026 ("Haan, 2-3 daalo"): every Reel was public and published (scripts/fb-check.mjs) yet 40 Reels got
+// 24 plays, so Facebook gets at most 3 Reels a day, the best formats first.
+describe('Facebook: at most 3 Reels a day, best formats first (owner, 9 Dec 2026)', () => {
+  const i = synth([]);
+  const md = (date, slots) => slots.map((s, n) => [
+    `- ${date}-${s}-x${n} | claim: ${date} ${s} by run ${n} at ${new Date(at(date, '06:00') + n * 3600e3).toISOString()}`,
+    `- ${date}-${s}-x${n} | youtube: https://youtube.com/shorts/${n} | social: fb: https://www.facebook.com/reel/${n}`]).flat().join('\n');
+  test('the cap and the order are what the owner chose', () => {
+    assert.equal(FB_MAX_REELS, 3);
+    assert.deepEqual(FB_RANK.slice(0, 5), ['status', 'eve', 'statusday', 'owner', 'jab']);
+  });
+  test('three Reels already on Facebook for the date: the fourth Short stays off Facebook (YouTube + Instagram only)', () => {
+    const posted = fbPosted(md('2026-12-10', ['morning', 'jab', 'facts']));
+    assert.equal(posted.length, 3);
+    const d = fbDecision({ date: '2026-12-10', slot: 'evening', now: at('2026-12-10', '12:00'), inputs: i, posted, env: {} });
+    assert.equal(d.post, false);
+    assert.match(d.why, /already has 3 Reels/);
+  });
+  test('a weaker Short ready first waits for the better ones planned the same day', () => {
+    const day = fbDay('2026-12-10', i).videos.map((v) => v.slot);
+    const better = day.filter((s) => FB_RANK.indexOf(s) >= 0 && FB_RANK.indexOf(s) < FB_RANK.indexOf('evening'));
+    const d = fbDecision({ date: '2026-12-10', slot: 'evening', now: at('2026-12-09', '19:00'), inputs: i, posted: [], env: {} });
+    if (better.length >= 3) {
+      assert.equal(d.post, false, d.why);
+      assert.match(d.why, /kept for better formats/);
+    } else assert.equal(d.post, true, `${day.join(', ')}: ${d.why}`);
+    const s = fbDecision({ date: '2026-12-10', slot: 'morning', now: at('2026-12-09', '19:00'), inputs: i, posted: [], env: {} });
+    assert.equal(s.post, true, s.why); // the day status is near the top
+  });
+  test('a better Reel whose time is over 3 h past and not on Facebook has failed: its place goes to the next one', () => {
+    const plan = fbDay('2026-12-10', i).videos;
+    const late = Math.max(...plan.map((v) => at('2026-12-10', v.at))) + 4 * 3600e3;
+    const d = fbDecision({ date: '2026-12-10', slot: 'evening', now: late, inputs: i, posted: [], env: {} });
+    assert.equal(d.post, true, d.why);
+  });
+  test('SPS_FB_MAX_REELS=0 turns the cap off (every Short a Reel, as from 13 Nov to 9 Dec 2026)', () => {
+    const posted = fbPosted(md('2026-12-10', ['morning', 'jab', 'facts']));
+    assert.equal(fbDecision({ date: '2026-12-10', slot: 'evening', now: at('2026-12-10', '12:00'), inputs: i, posted, env: NO_CAP }).post, true);
   });
 });

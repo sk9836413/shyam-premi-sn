@@ -2,7 +2,10 @@
 // Facebook Page plan for reach (owner, 11 Nov 2026: Facebook monetization challenge, 1,000,000 views in 30 days from
 // 11 Nov). 11 Nov plan: at most 2 Reels + 1 photo a day. 13 Nov 2026 the owner changed it ("sare reel facebook me bhi
 // jane chaiye"): EVERY Short that goes to YouTube also goes to Facebook as a Reel, spaced so the Page never gets several
-// at once. YouTube's caps (scripts/day-plan.mjs, scripts/upload-guard.mjs: 8 Shorts from 25 Nov 2026, 3 before, + 1 long
+// at once. 9 Dec 2026 (owner: "Haan, 2-3 daalo"): AT MOST FB_MAX_REELS = 3 Reels a day, the best formats first
+// (FB_RANK: festival status, day status, owner footage, jab, Khatu daily darshan, facts ...). Why: scripts/fb-check.mjs
+// found every Reel public and published, yet 40 Reels got 24 plays and the Page's daily views fell from ~50 to 1-5 once
+// 8+ Reels a day went out with the same caption questions. A Short below the top 3 still goes to YouTube and Instagram. YouTube's caps (scripts/day-plan.mjs, scripts/upload-guard.mjs: 8 Shorts from 25 Nov 2026, 3 before, + 1 long
 // a day) are NOT changed here, and neither is Instagram's timing. With up to 8 Shorts the Reels still fit: 07:00-23:00
 // holds 11 Reels 90 min apart, plus the 00:30 status and the 06:00 dawn Reel (test: the real calendar, KALYUG on).
 //
@@ -68,6 +71,23 @@ import { SAMAGRI_LINE } from './amazon.mjs';
 export const REEL_AT = { owner: '07:15', status: '00:30', movie: '07:30', jab: '08:00', kahani: '13:00', kalyug: '14:30', kailash: '08:00', pov: '08:00', statusday: '07:30', morning: '10:30', noon: '15:00', facts: '17:00', bhajan: '19:45', eve: '20:00', evening: '20:30' };
 export const FB_TIMES = { photo: '06:30', long: '12:30', ...REEL_AT };
 export const GAP_MIN = 90; // minutes between two Facebook Reels (owner, 13 Nov 2026: "at least about 90 minutes")
+// Reels a day on Facebook (owner, 9 Dec 2026: "Haan, 2-3 daalo"); env SPS_FB_MAX_REELS overrides (0 = no cap).
+export const FB_MAX_REELS = 3;
+// Which Shorts get those places, best first (YouTube medians, 9 Dec 2026: festival status 122, day status next, owner
+// footage 36-47, jab 67 for its best, then the rest). A day-status Short in the morning slot (kind daystatus) counts as
+// statusday. Slots not listed (anything new) come last.
+export const FB_RANK = ['status', 'eve', 'statusday', 'owner', 'jab', 'shyamdaily', 'facts', 'bhajan', 'movie', 'kahani', 'ranisati',
+  'dhandhan', 'evening', 'morning', 'kalyug', 'noon', 'kailash', 'pov'];
+export const fbRank = (it) => {
+  const key = it.kind === 'daystatus' ? 'statusday' : it.slot;
+  const i = FB_RANK.indexOf(key);
+  return i < 0 ? FB_RANK.length : i;
+};
+const fbMax = (env = process.env) => {
+  const n = Number(env.SPS_FB_MAX_REELS);
+  return env.SPS_FB_MAX_REELS !== undefined && env.SPS_FB_MAX_REELS !== '' && Number.isFinite(n) ? n : FB_MAX_REELS;
+};
+const RESERVE_H = 3; // a better Reel planned more than 3 h ago and not on Facebook has failed: its place is free again
 // Placed in this order (festival status first: the format that can go viral keeps its exact time).
 const PLACE_ORDER = ['status', 'eve', 'dawn', 'statusday', 'movie', 'evening', 'facts', 'kahani', 'bhajan', 'morning', 'jab', 'kailash', 'pov', 'kalyug', 'noon'];
 // Tried before the 15-minute search when the wanted time is taken (the evening darshan on a 20:00 eve-status day).
@@ -168,7 +188,7 @@ export function fbPosted(text) {
  * The Facebook decision for one Short (or the long video): { post, at: 'YYYY-MM-DDTHH:MM' | 'now' | null, why }.
  * posted: fbPosted(published.md), the Reels already on Facebook (or scheduled there).
  */
-export function fbDecision({ date, slot, festivalDate = null, now = Date.now(), inputs, posted = [], at: wantAt = null }) {
+export function fbDecision({ date, slot, festivalDate = null, now = Date.now(), inputs, posted = [], at: wantAt = null, env = process.env }) {
   const day = fbDay(date, inputs);
   if (slot === 'long') {
     const v0 = day.feed[0];
@@ -185,6 +205,19 @@ export function fbDecision({ date, slot, festivalDate = null, now = Date.now(), 
   // replacement Short) gets its slot's time.
   const v = day.videos.find((x) => x.slot === slot && (!festivalDate || !x.festivalDate || x.festivalDate === festivalDate))
     || day.videos.find((x) => x.slot === slot) || { slot, at: REEL_AT[slot] || '12:00', adhoc: true };
+  // At most fbMax() Reels a day (owner, 9 Dec 2026), the best formats first: the Reels already on Facebook for this date,
+  // plus the better ones planned for it that are not there yet (unless their time is over RESERVE_H past: they failed).
+  const max = fbMax(env);
+  if (max > 0) {
+    const mine = fbRank(v);
+    const onFb = (s) => posted.some((p) => p.date === date && p.slot === s);
+    const already = posted.filter((p) => p.date === date && p.slot !== slot);
+    const better = day.videos.filter((x) => x.slot !== slot && !onFb(x.slot) && fbRank(x) < mine && istAt(date, x.at) > now - RESERVE_H * 3600e3);
+    if (already.length >= max) return { post: false, at: null, why: `${slot}: Facebook already has ${already.length} Reels for ${date} (max ${max} a day)` };
+    if (already.length + better.length >= max) {
+      return { post: false, at: null, why: `${slot}: Facebook's ${max} Reels for ${date} are kept for better formats (${[...already.map((p) => p.slot), ...better.map((x) => x.slot)].join(', ')})` };
+    }
+  }
   // Times to keep GAP_MIN away from: Reels already on Facebook, and the planned Reels (yesterday, today, tomorrow) not
   // posted yet and still ahead.
   const others = posted.filter((p) => !(p.date === date && p.slot === slot)).map((p) => p.at);
@@ -317,7 +350,10 @@ const QUESTIONS = {
   eve: ['कल {name} पर आपके घर क्या ख़ास होगा?', 'इस बार {name} पर आपकी क्या तैयारी है?'],
   temple: ['क्या आपने कभी {name} के दर्शन किए हैं?', '{name} से जुड़ी आपकी कोई याद है?', 'क्या {name} जाना आपकी यात्रा-सूची में है?'],
   khatu: ['क्या आप कभी खाटू धाम गए हैं?', 'बाबा श्याम का कौन सा भजन आपको सबसे प्रिय है?', 'बाबा श्याम से जुड़ी आपकी सबसे प्यारी याद कौन सी है?'],
-  day: ['आज सुबह आपके घर कौन सी आरती हुई?', 'आपके दिन की शुरुआत किस भजन से होती है?', 'आज आप किस मंदिर के दर्शन करने जा रहे हैं?'],
+  // 9 Dec 2026: 3 questions made the same line go out 4-5 times a day; more of them, and 3 Reels a day now.
+  day: ['आज सुबह आपके घर कौन सी आरती हुई?', 'आपके दिन की शुरुआत किस भजन से होती है?', 'आज आप किस मंदिर के दर्शन करने जा रहे हैं?',
+    'आज आप भगवान से किसके लिए प्रार्थना करेंगे?', 'आपके घर के मंदिर में आज कौन सा फूल चढ़ा?', 'किस नाम का जाप आपके मन को सबसे ज़्यादा शांति देता है?',
+    'आपके गाँव या शहर का सबसे प्रिय मंदिर कौन सा है?', 'आज के दिन आप कौन सा अच्छा काम करने का संकल्प लेंगे?'],
   movie: ['इस कथा का कौन सा पल आपके मन को सबसे ज़्यादा छू गया?', 'क्या आपने यह कथा पहले सुनी थी?'],
   photo: ['क्या आपने कभी {name} के दर्शन किए हैं?', '{name} से जुड़ी आपकी कोई याद है?'],
   festival: ['आपके घर में {name} पर क्या ख़ास होता है?', '{name} की आपकी सबसे प्यारी याद कौन सी है?'],
