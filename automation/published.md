@@ -555,3 +555,4 @@
 - 2026-12-09-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/DgtkHrJzCSm/
 - 2026-12-09-facts-ramayan-11-hanuman-laghu-roop | remake: dispatched run 48227713826 at 2026-12-09T04:20:31.000Z
 - 2026-12-09-facts-ramayan-11-hanuman-laghu-roop | claim: 2026-12-09 facts by run 48227713826.1 at 2026-12-09T04:37:14.428Z
+- 2026-12-09-facts-ramayan-11-hanuman-laghu-roop | youtube: https://youtube.com/shorts/AscNl3VbTsw (public at 2026-12-09T11:30:00.000Z) | facts ramayan/cinematic, 24 s, made 09 Dec 10:07 IST | social: fb: https://www.facebook.com/reel/1445140810935220 (scheduled 2026-12-09T11:30:00.000Z) | ig: pending 2026-12-09T11:30:00.000Z
