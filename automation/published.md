@@ -567,3 +567,4 @@
 - 2026-12-10-jab-04-karn-kavach-kundal | claim: 2026-12-10 jab by run 48234323971.1 at 2026-12-09T06:36:45.843Z
 - 2026-12-10-jab-04-karn-kavach-kundal | youtube: https://youtube.com/shorts/74kUiDiu2_8 (public at 2026-12-10T02:30:00.000Z) | facts jab/cinematic, 55 s, made 09 Dec 12:07 IST | social: fb: https://www.facebook.com/reel/1696282948567639 (scheduled 2026-12-10T02:30:00.000Z) | ig: pending 2026-12-10T02:30:00.000Z
 - 2026-12-10-kahani-04-sudama-chawal | claim: 2026-12-10 kahani by run 48245168869.1 at 2026-12-09T07:09:35.041Z
+- 2026-12-10-kahani-04-sudama-chawal | youtube: https://youtube.com/shorts/jl2TCFyZDpc (public at 2026-12-10T07:30:00.000Z) | facts kahani/3d, 67 s, made 09 Dec 12:39 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-10T07:30:00.000Z

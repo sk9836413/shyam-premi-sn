@@ -1,0 +1,150 @@
+{
+  "format": "facts",
+  "series": "kahani",
+  "variant": "kahani",
+  "slot": "kahani",
+  "art": "3d",
+  "release": "2026-12-10",
+  "publish_at": "13:00",
+  "topic": "kahani-04-sudama-chawal",
+  "slug": "2026-12-10-kahani-04-sudama-chawal",
+  "title": "Sudama ke Chawal",
+  "kicker": "Bhakt Kahani 4",
+  "playlist": "Bhakt aur Bhagwan Ki Kahani",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "soft 3D animated family-film look of our own design, rounded friendly characters with big expressive eyes and gentle smiles, warm cinematic golden light, cozy traditional Indian village and temple setting, no text, no letters, no writing",
+  "hook": "Shri Krishna aur Sudama ke chawal",
+  "cover": "सुदामा के चावल",
+  "source": "Shrimad Bhagavat Mahapuran, Skandh 10, Adhyay 80-81",
+  "deity": "Shri Krishna / Sudama",
+  "summary": "Bhakt Kahani 4: gareeb Sudama dost Krishna ke liye chiwda lekar Dwarka gaye; Krishna ne mutthi bhar prem se khaya; sabak: sachchi dosti (Bhagavat Mahapuran)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "warm close-up portrait of thin Sudama, smiling gently with love, holding a small cloth bundle of flattened rice to his chest, soft golden light, no text",
+      "tts": "जब श्री कृष्ण ने सुदामा के मुट्ठी भर चावल प्रेम से खाए!",
+      "sub": "Jab Shri Krishna ne Sudama ke mutthi bhar chawal prem se khaye!",
+      "speaker": "narrator",
+      "chars": ["bhakt"],
+      "motion": "in",
+      "animate": "the cloth bundle rises and falls gently as Sudama breathes and smiles"
+    },
+    {
+      "beat": "bhakt",
+      "prompt": "a tiny worn village hut at dusk, Sudama's wife with folded hands speaking gently to thin Sudama, an empty clay pot beside them, warm lamp light, no text",
+      "tts": "सुदामा श्री कृष्ण के बचपन के गरीब दोस्त थे, पर कभी कुछ माँगते नहीं थे।",
+      "sub": "Sudama Shri Krishna ke bachpan ke gareeb dost the, par kabhi kuchh maangte nahin the.",
+      "speaker": "narrator",
+      "chars": ["bhakt", "saathi"],
+      "motion": "pan"
+    },
+    {
+      "beat": "bhakt",
+      "prompt": "Sudama walking a long dusty road toward the golden city of Dwarka, holding the cloth bundle close, a little shy and worried, warm cinematic light, no text",
+      "tts": "मैं खाली हाथ तो नहीं जा सकता, बस यह चिवड़ा ले जाता हूँ।",
+      "sub": "Main khaali haath toh nahin ja sakta, bas yeh chivda le jaata hoon.",
+      "speaker": "bhakt",
+      "chars": ["bhakt"],
+      "motion": "pan"
+    },
+    {
+      "beat": "bhog",
+      "prompt": "Shri Krishna, dark-complexioned in royal Dwarka palace robes, joyfully embracing thin Sudama in a grand palace hall, soft divine glow, no text",
+      "tts": "द्वारका में श्री कृष्ण ने अपने मित्र को गले लगा लिया।",
+      "sub": "Dwarka mein Shri Krishna ne apne mitra ko gale laga liya.",
+      "speaker": "narrator",
+      "chars": ["bhagwan", "bhakt"],
+      "motion": "in",
+      "animate": "Krishna's robes sway gently as he embraces Sudama and both smile"
+    },
+    {
+      "beat": "pariksha",
+      "prompt": "Sudama hiding the cloth bundle behind his back, ashamed, lowering his eyes in the palace hall while dark blue-complexioned Shri Krishna smiles warmly at him, no text",
+      "tts": "मित्र को क्या दूँ? मेरी भेंट तो बहुत छोटी है।",
+      "sub": "Mitra ko kya doon? Meri bhent toh bahut chhoti hai.",
+      "speaker": "bhakt",
+      "chars": ["bhakt", "bhagwan"],
+      "motion": "out"
+    },
+    {
+      "beat": "pariksha",
+      "prompt": "Shri Krishna, dark-complexioned, gently reaching for the bundle in Sudama's hands with a loving smile, soft golden glow, no text",
+      "tts": "मित्र, मेरे लिए जो लाए हो, वह मुझे भी दिखाओ।",
+      "sub": "Mitra, mere liye jo laaye ho, woh mujhe bhi dikhao.",
+      "speaker": "bhagwan",
+      "chars": ["bhagwan", "bhakt"],
+      "motion": "in"
+    },
+    {
+      "beat": "payoff",
+      "reveal": true,
+      "prompt": "Shri Krishna, dark-complexioned, joyfully eating flattened rice from the open bundle with a handful in his hand, Sudama watching with tears of joy, golden palace light, no text",
+      "tts": "श्री कृष्ण ने मुट्ठी भर चावल बड़े प्रेम से खाए!",
+      "sub": "Shri Krishna ne mutthi bhar chawal bade prem se khaye!",
+      "speaker": "narrator",
+      "chars": ["bhagwan", "bhakt"],
+      "motion": "in",
+      "animate": "Krishna lifts a handful of rice to his mouth with joy"
+    },
+    {
+      "beat": "payoff",
+      "prompt": "Sudama standing in front of his old hut that has become a golden palace, his wife in fine clothes smiling at the gate, warm sunrise light, no text",
+      "tts": "घर लौटे तो सुदामा की झोपड़ी महल बन चुकी थी, पर उन्होंने कुछ माँगा नहीं था।",
+      "sub": "Ghar laute toh Sudama ki jhopdi mahal ban chuki thi, par unhone kuchh maanga nahin tha.",
+      "speaker": "narrator",
+      "chars": ["bhakt", "saathi"],
+      "motion": "in"
+    },
+    {
+      "beat": "source",
+      "source_line": "Shrimad Bhagavat Mahapuran, Skandh 10, Adhyay 80-81",
+      "prompt": "a grand ancient palm-leaf manuscript beside a brass diya and marigold flowers on a wooden stand, warm soft light, devotional still life, no text, no letters, no writing",
+      "tts": "यह कथा श्रीमद्भागवत महापुराण के दशम स्कंध में है।",
+      "sub": "Shrimad Bhagavat Mahapuran, Skandh 10, Adhyay 80-81",
+      "motion": "out",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "sabak",
+      "moral": true,
+      "prompt": "a small cloth bundle of flattened rice and a single marigold on a banana leaf beside a glowing diya, soft warm light, peaceful devotional still life, no text",
+      "tts": "सीख: सच्ची दोस्ती में दिया छोटा उपहार भी अनमोल होता है।",
+      "sub": "Sabak: sachchi dosti mein diya chhota uphaar bhi anmol hota hai.",
+      "motion": "in",
+      "speaker": "narrator"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री कृष्ण! आपके जीवन में सुदामा जैसा सच्चा दोस्त कौन है? ऐसी भक्त कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna! Aapke jeevan mein Sudama jaisa sachcha dost kaun hai? Like, Share, Subscribe karein.",
+      "speaker": "narrator"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Bhagavata Purana, poor Sudama, Krishna's childhood friend, took a small bundle of flattened rice to Dwarka at his wife's urging, too ashamed to offer it; Krishna took it and ate a handful with joy. Sudama asked for nothing, and on returning home he found his hut replaced by palaces.",
+      "source": "Shrimad Bhagavat Mahapuran, Skandh 10, Adhyay 80-81",
+      "sources": [
+        "https://vedabase.net/sb/10/81/summary.htm",
+        "https://en.wikipedia.org/wiki/Sudama"
+      ]
+    }
+  ],
+  "youtube_title": "Sudama ke Chawal aur Shri Krishna | सुदामा के चावल | Bhakt Kahani 4 #Shorts",
+  "youtube_description": "Gareeb Sudama apne dost Shri Krishna ke liye chhota sa uphaar lekar Dwarka gaye. Phir kya hua?\nसुदामा के चावल: सच्ची दोस्ती में दिया छोटा उपहार भी अनमोल होता है।\nSource: Shrimad Bhagavat Mahapuran, Skandh 10, Adhyay 80-81\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi bhakt kathaon ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#bhakti #kahani #krishna #sudama",
+  "youtube_tags": "Sudama ke chawal, सुदामा के चावल, Krishna Sudama dosti, कृष्ण सुदामा की दोस्ती, bhakt aur bhagwan ki kahani, भक्त और भगवान की कहानी, bhakti kahani, भक्ति कहानी, Sudama charitra, सुदामा चरित्र, Shri Krishna, श्री कृष्ण",
+  "instagram_caption": "Shri Krishna ne Sudama ke mutthi bhar chawal prem se khaye! Sabak: sachchi dosti mein diya chhota uphaar bhi anmol hota hai.\nJai Shri Krishna 🙏\n#Krishna #Sudama #Bhakti #BhaktKahani",
+  "facebook_caption": "जय श्री कृष्ण 🙏 आपके जीवन में सुदामा जैसा सच्चा दोस्त कौन है?\nगरीब सुदामा का छोटा सा उपहार और श्री कृष्ण का प्रेम।\nSabak: sachchi dosti mein diya chhota uphaar bhi anmol hota hai.\n#JaiShriKrishna #Bhakti #BhaktKahani",
+  "characters": {
+    "bhakt": "Sudama, a thin gentle poor Brahmin with big kind eyes, a short grey-streaked beard, worn white dhoti and shoulder cloth, a small cloth bundle in hand",
+    "bhagwan": "Shri Krishna, a graceful dark-complexioned king in yellow silk dhoti and golden crown with a peacock feather, big shining eyes, soft golden divine glow",
+    "saathi": "Sudama's wife, a slim kind village woman in a patched orange saree, hair in a bun, gentle worried eyes"
+  },
+  "cast": {
+    "bhakt": "old-male",
+    "bhagwan": "krishna",
+    "saathi": "female"
+  }
+}
