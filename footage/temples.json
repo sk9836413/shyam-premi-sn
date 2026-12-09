@@ -972,7 +972,10 @@
     ],
     "search": "Lete Hanuman Prayagraj",
     "must": "lete hanuman|bade hanuman|bandh(wa)? hanuman|hanuman mandir",
-    "place": "prayagraj|allahabad|sangam"
+    "place": "prayagraj|allahabad|sangam",
+    "skip": [
+      "File:Lete Hanuman Ji Mandir.jpg"
+    ]
   },
   "kashtbhanjan-sarangpur": {
     "name": "Kashtbhanjan Hanuman, Sarangpur (Gujarat)",
