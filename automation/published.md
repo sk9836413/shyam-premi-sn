@@ -552,3 +552,4 @@
 - 2026-12-09-morning-budhvar-ganesh | instagram: https://www.instagram.com/reel/DgtS4VDBmoc/
 - 2026-12-09-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgtWVsNs8EL/
 - 2026-12-09-jab-03-arjun-dhanush-rakh-diya | instagram: https://www.instagram.com/reel/DgtgncNBTHa/
+- 2026-12-09-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/DgtkHrJzCSm/
