@@ -562,3 +562,4 @@
 - 2026-12-09-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/Dgtxxr8Rkz5/
 - 2026-12-09-evening-grishneshwar-jyotirlinga-emotional | claim: 2026-12-09 evening by run 48234323971.1 at 2026-12-09T05:44:13.123Z
 - 2026-12-09-evening-grishneshwar-jyotirlinga-emotional | youtube: https://youtube.com/shorts/bw0JUH-AoMc (public at 2026-12-09T13:30:00.000Z) | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-09T13:30:00.000Z
+- 2026-12-10-morning-guruvar-vishnu | claim: 2026-12-10 morning by run 48234323971.1 at 2026-12-09T06:01:33.741Z
