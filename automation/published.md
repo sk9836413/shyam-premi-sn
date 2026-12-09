@@ -550,3 +550,4 @@
 - 2026-12-09-facts-ramayan-11-hanuman-laghu-roop | remake: dispatched run 48102948079 at 2026-12-08T16:12:17.000Z
 - 2026-12-09-facts-ramayan-11-hanuman-laghu-roop | remake: run 48102948079 failure (no upload)
 - 2026-12-09-morning-budhvar-ganesh | instagram: https://www.instagram.com/reel/DgtS4VDBmoc/
+- 2026-12-09-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DgtWVsNs8EL/
