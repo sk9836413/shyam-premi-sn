@@ -580,3 +580,4 @@
 - 2026-12-10-dhandhan-tida-gela-dadi-darshan | claim: 2026-12-10 dhandhan by run 48293066741.1 at 2026-12-09T11:40:31.971Z
 - 2026-12-10-dhandhan-tida-gela-dadi-darshan | youtube: https://youtube.com/shorts/Lh1ZhvAOgIU (public at 2026-12-10T05:00:00.000Z) | daily darshan Short (dhandhan), made 09 Dec 17:10 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-10T05:00:00.000Z
 - 2026-12-10-vichar-uddhared-atmanatmanam-natmanam-avasadayet | claim: 2026-12-10 vichar by run 48310521547.1 at 2026-12-09T13:21:14.589Z
+- 2026-12-10-vichar-uddhared-atmanatmanam-natmanam-avasadayet | youtube: https://youtube.com/shorts/eRr_z3mF7V0 (public at 2026-12-10T03:30:00.000Z) | vichar Short, made 09 Dec 18:51 IST
