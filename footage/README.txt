@@ -5,3 +5,6 @@
 # Top up temples with fewer than 4 photos: node scripts/real-photos.mjs --all --min 4 --max 6
 # Own phone photos (e.g. Khatu Shyam ji, Salasar): footage/<slug>/<name>.jpg + <name>.licence.json with "source": "own", "licence": "own".
 # Owner's mailed photos (scripts/inbox.mjs, the darshan inbox): footage/<subject-slug>-own/ or, when the subject names a known temple, footage/<temple>/own-*.jpg; licence.json source "own", place only as the owner named it; Shyam Baba darshan photos carry bank "shyam-darshan" (scripts/shyam-darshan.mjs real-stills bank).
+# Reference photos (9 Dec 2026, repo variable REF_PHOTOS, default off): footage/ref-photos.json lists looked-at CC0 / PD / CC BY photos per temple
+#   (exterior | interior | murti) that FLUX.2 klein 4B may use as image 0 (scripts/ref-photos.mjs). The result is an AI picture, labelled AI;
+#   the photo's author is credited ("AI chitra (sanketik), asli photo par adharit (AI se badla gaya): Photo: ..."). Never Khatu Shyam ji / sati temples.

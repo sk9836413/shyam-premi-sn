@@ -144,6 +144,9 @@ env:
   # Kaggle FLUX / picture bank / real photo. Repo variable IMAGE_MODEL=schnell = schnell only (off switch); klein = klein only.
   SPS_IMAGE_MODEL: ${{ vars.IMAGE_MODEL }}
   SPS_DEITY_CHECK: ${{ vars.DEITY_CHECK }}  # off = no deity look check (scripts/deity-check.mjs)
+  # Reference photos (scripts/ref-photos.mjs, 9 Dec 2026): repo variable REF_PHOTOS=on lets klein make temple / murti
+  # pictures from a licence-checked real photo (footage/ref-photos.json; credited, still labelled AI). Unset = off.
+  SPS_REF_PHOTOS: ${{ vars.REF_PHOTOS }}
   MUSIC_ENGINE: ${{ vars.MUSIC_ENGINE }}
   # AI-sung bhajans (music/bhajan.mjs, owner 13 Nov 2026): repo variable BHAJAN_VOCALS=on puts a QA-passed library bhajan
   # (deity / festival match, no repeat within 5 days) into the Shorts and the long video; the voice never overlaps it.

@@ -1,0 +1,69 @@
+# Reference photo A/B test (owner, 9 Dec 2026: viewers swipe away our AI pictures, the owner's real darshan photos get
+# ~4x the views). Makes the SAME scene with FLUX.2 klein 4B twice per temple: as today (words only) and with the temple's
+# licence-checked real photo (footage/ref-photos.json, CC0 / PD / CC BY) as the reference image, then runs the deity look
+# check (scripts/deity-check.mjs) on every picture. scripts/ref-photo-test.mjs has the scenes and the guards.
+# READ-ONLY: nothing is uploaded, posted or committed; the pictures + the source photo + its licence record are the
+# artifact. Workers AI neurons are shared with production: at most `max_pictures` (default 6, hard cap 12), never
+# 18:00-22:30 IST, never while a daily.yml / remake-short.yml run is in progress or queued (waits up to 45 min, else
+# makes nothing). Needs the media Worker with reference support (media-deploy/worker.js, `refs` in its answer).
+# Never Khatu Shyam ji / Barbarik or a sati temple. Production switch: repo variable REF_PHOTOS (this test ignores it).
+name: Reference photo test
+
+on:
+  workflow_dispatch:
+    inputs:
+      cases:
+        description: 'Temples (footage/ref-photos.json slugs with a scene in scripts/ref-photo-test.mjs)'
+        default: kedarnath,trimbakeshwar,moti-dungri-ganesh
+      max_pictures:
+        description: 'Most pictures to make (2 per temple; hard cap 12)'
+        default: '6'
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: ref-photo-test
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      MEDIA_URL: https://shyam-premi-media.sk9836413.workers.dev
+      MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      SPS_DEITY_CHECK: ${{ vars.DEITY_CHECK }}
+      FFMPEG_PATH: ffmpeg
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Production first (daily.yml and remake runs)
+        run: |
+          for i in $(seq 1 45); do
+            n=0
+            for wf in daily.yml remake-short.yml; do
+              for st in in_progress queued; do n=$(( n + $(gh run list --workflow $wf --status $st -L 20 --json databaseId --jq length) )); done
+            done
+            [ "$n" = 0 ] && exit 0
+            echo "waiting: $n production run(s) in progress or queued"; sleep 60
+          done
+          echo "::warning::production still busy after 45 min; the test makes no pictures (scripts/ref-photo-test.mjs checks again)"
+      - name: Pictures with and without the reference photo + deity look check
+        env:
+          CASES: ${{ inputs.cases }}
+          MAX_PICTURES: ${{ inputs.max_pictures }}
+        run: node scripts/ref-photo-test.mjs --out out/ref-test --max "$MAX_PICTURES" --cases "$CASES"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ref-photo-test
+          path: out/ref-test
+          retention-days: 7

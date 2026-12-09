@@ -1,6 +1,8 @@
 # Media + image Worker for Shyam Premi SN. GitHub Actions calls it with the MEDIA_TOKEN secret:
 #   POST /ai/flux  {prompt, steps}  -> FLUX.1-schnell image (Workers AI binding, no API token needed);
 #                  {prompt, model: flux-2-klein-9b|4b, width, height} -> FLUX.2 [klein] at any size (Veo kit 9:16)
+#                  + images: [base64 JPEG < 512 px] (klein 4B only) -> reference photos as input_image_0..3; answer refs: n
+#                    (scripts/ref-photos.mjs; deploy: npx wrangler login, then npx wrangler deploy in this folder)
 #   PUT  /m/<file>                  -> store a video/thumbnail in KV for 7 days
 #   GET  /m/<file>                  -> public URL that Make/Instagram/Facebook fetch (Range supported)
 #   PUT/GET /kit/<date>.html|json  -> the daily Veo kit page (scripts/veo-kit.mjs), 7 days

@@ -36,6 +36,7 @@ import { drawLines, fitText, fontInfo, textGate } from './glyphs.mjs';
 import { fallbackImage, iconography } from '../animate/frames.mjs';
 import { workersFlux } from '../scripts/flux.mjs';
 import { readCheck, rejected, verifiedFlux, writeCheck } from '../scripts/deity-check.mjs';
+import { clearRef, readRef, refCredit, refLabel, writeRef } from '../scripts/ref-photos.mjs';
 import { workersAiHeld } from '../scripts/resource-budget.mjs';
 import { speakerVoice } from '../scripts/speakers.mjs';
 
@@ -83,6 +84,11 @@ const realIdx = spec.scenes.map((s, i) => (s.real && !s.endcard ? i : -1)).filte
 const shyamReal = realScenesFor(spec);
 const photoFor = (i) => shyamReal.get(i) || (photos.length && realIdx.includes(i) ? photos[realIdx.indexOf(i) % photos.length] : null);
 const usedPhotos = [];
+// AI pictures made from a licence-checked real photo (scripts/ref-photos.mjs; images/<slug>-<i>.jpg.ref.json): the
+// photo is credited like a real photo (description / captions, and "AI chitra, photo: <author>" on screen), the scene
+// gets `ref_photo` (scripts/ai-disclosure.mjs: a realistic AI visual), and it is never called a real photo.
+const refOf = (i) => (photoFor(i) || fellBack.has(i) || spec.scenes[i]?.image || spec.scenes[i]?.endcard ? null
+  : readRef(path.join(base, 'images', `${spec.slug}-${i}.jpg`)));
 if (spec.temple) console.log(`real photos for ${spec.temple}: ${photos.length}${photos.length ? `, used on scenes ${realIdx.map((i) => i + 1).join(', ')}` : ''}`);
 if (shyamReal.size) console.log(`Shyam Baba real darshan stills on scenes ${[...shyamReal.keys()].map((i) => i + 1).join(', ')}`);
 
@@ -141,10 +147,12 @@ async function workersImage(scene, i) {
   if (process.env.MEDIA_URL && process.env.MEDIA_TOKEN) {
     let got;
     try {
-      got = await verifiedFlux(prompt, { flux: workersFlux, log: (m) => console.log(`image ${i}: ${m}`) });
+      // refs: a temple / murti scene may be made from a licence-checked real photo (scripts/ref-photos.mjs, REF_PHOTOS)
+      got = await verifiedFlux(prompt, { flux: (p, o) => workersFlux(p, { ...o, refs: { temple: spec.temple || null } }), log: (m) => console.log(`image ${i}: ${m}`) });
     } catch (e) { throw new Error(`image ${i}: ${e.message}`); }
     fs.writeFileSync(file, got.image);
     if (got.check) writeCheck(file, got.check);
+    writeRef(file, got.ref || null);
     workersAiImages++;
     workersAiNeurons += got.neurons;
     workersAiModels[got.model] = (workersAiModels[got.model] || 0) + 1;
@@ -159,6 +167,7 @@ async function workersImage(scene, i) {
   const j = await res.json().catch(() => ({ errors: [`HTTP ${res.status}`] }));
   if (!j.success) throw new Error(`image ${i}: ${JSON.stringify(j.errors)}`);
   fs.writeFileSync(file, Buffer.from(j.result.image, 'base64'));
+  clearRef(file);
   workersAiImages++;
   workersAiNeurons += 326;
   workersAiModels.schnell = (workersAiModels.schnell || 0) + 1;
@@ -608,6 +617,13 @@ for (const [i, scene] of spec.scenes.entries()) {
         fs.writeFileSync(cf, safe('photo credit', (shot.label || `Asli photo: ${shot.author}`).slice(0, 60)));
         credit = `,drawtext=fontfile='${FONT}':textfile='${esc(cf)}':expansion=none:fontsize=26:fontcolor=white@0.9:box=1:boxcolor=0x000000@0.45:boxborderw=8:x=w-text_w-24:y=1290`;
       }
+      const refShown = shot ? null : refOf(i);
+      if (refShown) {
+        spec.scenes[i].ref_photo = refShown.rel || refShown.url || true;
+        const cf = path.join(work, `ref-${i}.txt`);
+        fs.writeFileSync(cf, safe('photo credit', refLabel(refShown)));
+        credit = `,drawtext=fontfile='${FONT}':textfile='${esc(cf)}':expansion=none:fontsize=26:fontcolor=white@0.9:box=1:boxcolor=0x000000@0.45:boxborderw=8:x=w-text_w-24:y=1290`;
+      }
       run(['-i', img, ...(LOGO ? ['-i', LOGO] : []), ...ovIn, ...sendIn, ...coverIn, '-filter_complex', [
         `[0:v]${cover(W, H)},boxblur=28:4,eq=brightness=-0.18[bg]`,
         `[0:v]${anyAspect ? cover(2160, 2160) : 'scale=2160:2160:flags=lanczos'},zoompan=${motion(scene.motion, frames)}:d=${frames}:s=${W}x${W}:fps=${FPS}${shot ? '' : `,unsharp=3:3:0.3${LOOK}${GRAIN}`}[fg]`,
@@ -754,8 +770,12 @@ if ((music || bhajan) && !usedPhotos.length) fs.writeFileSync(specFile, `${JSON.
 // Shyam Baba's real stills: "Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu
 // mandir nahi" (once). When EVERY picture of the video was real, the description's AI-picture sentence would be untrue:
 // it becomes "Chitra: asli darshan, koi AI chitra nahi." (the voice / music AI lines stay; ai-disclosure.mjs decides the flags).
-if (usedPhotos.length) {
-  const credit = [...new Set(usedPhotos.map(creditLine))].join('\n');
+// AI pictures made from a real photo (refOf, scripts/ref-photos.mjs; also the animated scenes whose start frame it was):
+// that photo's author too, as "AI chitra (sanketik), asli photo par adharit (AI se badla gaya): Photo: <author>, ...".
+const usedRefs = [];
+spec.scenes.forEach((s, i) => { const r = refOf(i); if (r) { s.ref_photo ||= r.rel || r.url || true; usedRefs.push(r); } });
+if (usedPhotos.length || usedRefs.length) {
+  const credit = [...new Set([...usedPhotos.map(creditLine), ...usedRefs.map(refCredit)])].join('\n');
   const allReal = spec.scenes.every((s) => s.endcard || s.real_image);
   for (const k of ['youtube_description', 'instagram_caption', 'facebook_caption']) {
     if (spec[k] && !spec[k].includes(credit)) spec[k] = `${spec[k].trimEnd()}\n\n${credit}`;
@@ -763,7 +783,7 @@ if (usedPhotos.length) {
   }
   fs.writeFileSync(specFile, `${JSON.stringify(spec, null, 2)}\n`);
 }
-console.log(JSON.stringify({ out, seconds: Number(total.toFixed(1)), scenes: n, real_photos: usedPhotos.length, ambience: amb, look: LOOK_ON,
+console.log(JSON.stringify({ out, seconds: Number(total.toFixed(1)), scenes: n, real_photos: usedPhotos.length, ref_photos: usedRefs.length, ambience: amb, look: LOOK_ON,
   workers_ai_images: workersAiImages, models: workersAiModels, neurons: workersAiNeurons, stand_ins: [...fellBack.values()].map((f) => f.source) }));
 if (process.env.GITHUB_STEP_SUMMARY) {
   fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `- Images (render): Workers AI ${workersAiImages} (${Object.entries(workersAiModels).map(([m, n]) => `${m} ${n}`).join(', ') || 'none'}; ~${workersAiNeurons} neurons counted), stand-ins ${fellBack.size}${fellBack.size ? ` (${[...fellBack.values()].map((f) => f.source).join(', ')})` : ''}

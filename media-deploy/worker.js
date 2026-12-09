@@ -45,7 +45,7 @@ export default {
     }
 
     if (url.pathname === '/ai/flux' && req.method === 'POST') {
-      const { prompt, steps = 8, model, width, height } = await req.json();
+      const { prompt, steps = 8, model, width, height, images } = await req.json();
       try {
         // FLUX.2 [klein] takes any size (multiples of 16), e.g. 9:16 ingredient images for the Veo kit; default FLUX.1 schnell (square).
         if (model === 'flux-2-klein-4b' || model === 'flux-2-klein-9b') {
@@ -53,9 +53,18 @@ export default {
           form.append('prompt', prompt);
           form.append('width', String(Math.min(1536, Math.max(256, Math.round((width || 1024) / 16) * 16))));
           form.append('height', String(Math.min(1536, Math.max(256, Math.round((height || 1024) / 16) * 16))));
+          // Reference photos (scripts/ref-photos.mjs, 9 Dec 2026): base64 JPEGs under 512x512, sent as input_image_0..3
+          // (Workers AI field names). klein 4B only (Apache-2.0); `refs` in the answer = how many were sent, so the
+          // caller knows the photo was used (an older Worker answers without it).
+          const refs = model === 'flux-2-klein-4b' && Array.isArray(images) ? images.slice(0, 4) : [];
+          refs.forEach((b64, k) => {
+            const bin = Uint8Array.from(atob(String(b64)), (c) => c.charCodeAt(0));
+            if (bin.length > 600 * 1024 || bin[0] !== 0xff || bin[1] !== 0xd8) throw new Error(`input_image_${k}: not a JPEG under 600 KB`);
+            form.append(`input_image_${k}`, new Blob([bin], { type: 'image/jpeg' }), `ref${k}.jpg`);
+          });
           const body = new Response(form);
           const out = await env.AI.run(`@cf/black-forest-labs/${model}`, { multipart: { body: body.body, contentType: body.headers.get('content-type') } });
-          return Response.json({ success: true, result: { image: out.image } });
+          return Response.json({ success: true, result: { image: out.image, ...(refs.length ? { refs: refs.length } : {}) } });
         }
         const out = await env.AI.run('@cf/black-forest-labs/flux-1-schnell', { prompt, steps });
         return Response.json({ success: true, result: { image: out.image } });

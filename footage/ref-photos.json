@@ -1,0 +1,46 @@
+{
+  "_about": "Reference photos for FLUX.2 klein 4B (scripts/ref-photos.mjs; repo variable REF_PHOTOS, default off). Per temple slug (footage/<slug>/): the photos a person LOOKED AT and found clean enough to be a model's reference, each as exterior | interior | murti, and `deity` = the deity of the temple's murti (a murti scene must name that deity or none). Every photo must still pass scripts/real-photos.mjs photosFor() (CC0 / Public Domain / CC BY with a named author, its .licence.json beside it) and come from Wikimedia Commons or Openverse; the author is credited wherever the picture is shown. Never Khatu Shyam ji, Barbarik, the owner's pandal stills or the sati temples (the code refuses them anyway). Added 9 Dec 2026 after looking at every photo listed; footage/bade-hanuman-prayagraj (Lete Hanuman ji, 'CC0') is left out on purpose: it looks like a photo of a screen or print, so the CC0 claim is doubtful.",
+  "kedarnath": {
+    "photos": {
+      "commons-kedarnath-temple-e62eb3.jpg": "exterior",
+      "commons-majestic-and-serene-kedarnath-temple-fc7b1c.jpg": "exterior"
+    }
+  },
+  "trimbakeshwar": {
+    "photos": {
+      "commons-trimbak-nashik-256ee5.jpg": "exterior",
+      "commons-trimbakeshwar-shiva-temple-trimbak-nashi-450500.jpg": "exterior",
+      "commons-trimbakeshwar-shiva-temple-trimbak-nashi-57655e.jpg": "exterior"
+    }
+  },
+  "somnath": {
+    "photos": {
+      "commons-somanath-from-the-beach-edit-75531c.jpg": "exterior",
+      "commons-somanatha-view-ii-609b4e.jpg": "exterior"
+    }
+  },
+  "siddhivinayak-mumbai": {
+    "deity": "ganesh",
+    "photos": {
+      "commons-shree-siddhivinayak-mandir-0ae954.jpg": "exterior"
+    }
+  },
+  "moti-dungri-ganesh": {
+    "deity": "ganesh",
+    "photos": {
+      "commons-ganesh-temple-jaipur-2-c910d4.jpg": "murti",
+      "commons-ganesh-temple-jaipur-b080fc.jpg": "murti",
+      "commons-moti-dungri-ganesh-ji-mandir-jaipur-janu-e4bfb5.jpg": "murti",
+      "commons-jaipur-sri-moti-dungri-ganesh-ji-mandir-b4d90e.jpg": "interior",
+      "commons-jaipur-sri-moti-dungri-ganesh-ji-mandir-df8d07.jpg": "interior"
+    }
+  },
+  "jakhu": {
+    "deity": "hanuman",
+    "photos": {
+      "commons-pavanputra-hanuman-7c03f3.jpg": "murti",
+      "commons-sdhp-3521-hanuman-statue-near-jakhu-temp-a169ae.jpg": "murti",
+      "commons-hanuman-statue-jakhoo-shimla-2014-05-07-6bdd4c.jpg": "exterior"
+    }
+  }
+}

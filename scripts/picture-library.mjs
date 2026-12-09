@@ -53,6 +53,9 @@ export function keepPictures(items, { slug, today = new Date().toISOString().sli
       // Vidur or a bhakt beside Shri Krishna would not fit another story). 9 Dec 2026: 4 Hanuman pictures with a beard.
       const c = readCheck(it.file);
       if (!c?.checked || !c.ok || (c.others ?? 1) > 0 || (c.visible && !c.visible.includes(keys[0]))) continue;
+      // Never a picture made from a real photo (scripts/ref-photos.mjs): it shows one real temple's murti, and the
+      // photo's credit would not travel with it.
+      if (fs.existsSync(`${it.file}.ref.json`)) continue;
       const dir = libraryDir(keys[0], root);
       if (jpgs(dir).length >= LIBRARY_MAX) continue;
       const name = `${slug}-${it.i}.jpg`.replace(/[^\w.-]/g, '_');

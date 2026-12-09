@@ -90,6 +90,9 @@ export function aiLook(spec = {}) {
   const scenes = all.filter((s) => !shownReal(s));
   const images = scenes.map((s) => String(s.image || ''));
   if (images.some((i) => /photo-bank/.test(i))) return 'realistic'; // bank pictures include "realistic photograph" prompts
+  // An AI picture made from a real photo of a real temple or murti (`ref_photo`, scripts/ref-photos.mjs) can look real
+  // ("Alters footage of a real event or place"): always labelled, whatever the style says.
+  if (scenes.some((s) => s?.ref_photo) || (spec.images || []).some((im) => im?.ref_photo)) return 'realistic';
   const text = [spec.style, spec.picture_style, FORMAT_LOOK[spec.format], ...scenes.map((s) => s.prompt)].filter(Boolean).join(' ');
   if (REALISTIC.test(text)) return 'realistic';
   if (STYLIZED.test(text)) return 'stylized';

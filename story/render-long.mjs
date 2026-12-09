@@ -26,6 +26,7 @@ import { drawLines, fitText, fontInfo, textGate } from './glyphs.mjs';
 import { fallbackImage, iconography } from '../animate/frames.mjs';
 import { workersFlux } from '../scripts/flux.mjs';
 import { rejected, verifiedFlux, writeCheck } from '../scripts/deity-check.mjs';
+import { readRef, refCredit, refLabel, writeRef } from '../scripts/ref-photos.mjs';
 import { workersAiHeld } from '../scripts/resource-budget.mjs';
 import { lookLine, speakerVoice } from '../scripts/speakers.mjs';
 
@@ -111,6 +112,7 @@ const photoOf = new Map(photos.length ? realImages.map((i, k) => [i, photos[k % 
 // Shyam Baba darshan images: the owner's real landscape stills (scripts/shyam-darshan.mjs), before temple photos / FLUX.
 for (const [i, still] of longImagesFor(spec)) photoOf.set(i, still);
 const usedPhotos = new Set();
+const usedRefs = new Map(); // AI pictures made from a real photo (scripts/ref-photos.mjs): photo -> its licence record
 const fbOf = new Map(); // image index -> stand-in { file, photo?, source }
 let workersAiDown = false;
 async function image(img, i) {
@@ -141,10 +143,12 @@ async function image(img, i) {
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
       // FLUX.2 klein 4B first, FLUX.1 schnell when klein fails (scripts/flux.mjs; repo variable IMAGE_MODEL=schnell = schnell only)
+      // refs: a temple / murti image may be made from a licence-checked real photo (scripts/ref-photos.mjs, REF_PHOTOS)
       const got = await verifiedFlux(`${iconography(img.prompt)}.${lookLine(img, spec)} Wide cinematic composition with the main subject in the middle band. ${spec.style}`,
-        { flux: workersFlux, log: (m) => console.log(`image ${i}: ${m}`) });
+        { flux: (p, o) => workersFlux(p, { ...o, refs: { temple: spec.temple || null } }), log: (m) => console.log(`image ${i}: ${m}`) });
       fs.writeFileSync(file, got.image);
       if (got.check) writeCheck(file, got.check);
+      writeRef(file, got.ref || null);
       generated++;
       neurons += got.neurons;
       return checked();
@@ -293,6 +297,13 @@ async function clip(scene, i, img, voice) {
       usedPhotos.add(photo);
       if (spec.images[scene.img]) spec.images[scene.img].real_image = relStill(photo);
       label.push(draw(textFile(`photo-${i}.txt`, safe('photo credit', (photo.label || `Asli photo: ${photo.author}`).slice(0, 70))), 'fontsize=28:fontcolor=white@0.9:box=1:boxcolor=0x000000@0.45:boxborderw=8:x=w-text_w-30:y=30'));
+    }
+    // An AI picture made from a real photo (scripts/ref-photos.mjs): "AI chitra, photo: <author>", credited at the end.
+    const refShown = photo || fbOf.has(scene.img) ? null : readRef(img);
+    if (refShown) {
+      usedRefs.set(refShown.rel || refShown.url, refShown);
+      if (spec.images[scene.img]) spec.images[scene.img].ref_photo = refShown.rel || refShown.url || true;
+      label.push(draw(textFile(`ref-${i}.txt`, safe('photo credit', refLabel(refShown))), 'fontsize=28:fontcolor=white@0.9:box=1:boxcolor=0x000000@0.45:boxborderw=8:x=w-text_w-30:y=30'));
     }
     // A real photo (any aspect) is cover-cropped to 16:9; a FLUX image is square and cropped at its focus band.
     const fc = photo?.focus && Array.isArray(photo.size) ? (() => { const k = Math.max(2880 / photo.size[0], 1620 / photo.size[1]); const c = focusCrop(photo, Math.round(photo.size[0] * k), Math.round(photo.size[1] * k), 2880, 1620); return `:${c.x}:${c.y}`; })() : '';
@@ -525,6 +536,7 @@ const meta = {
   render_seconds: Math.round((Date.now() - started) / 1000),
 };
 meta.real_photos = usedPhotos.size;
+meta.ref_photos = usedRefs.size;
 if (thumbVariants) meta.thumbnail_variants = { winner: thumbVariants.winner, scores: thumbVariants.variants.map(({ kind, score, contrast, face }) => ({ kind, score, contrast, face })) };
 fs.writeFileSync(path.join(base, 'out', `${spec.slug}.json`), JSON.stringify(meta, null, 2));
 if (bh) {
@@ -533,9 +545,9 @@ if (bh) {
   (await import('../music/bhajan.mjs')).discloseBhajan(spec);
   fs.writeFileSync(path.join(base, 'out', `${spec.slug}.json`), JSON.stringify(meta, null, 2));
 }
-if (usedPhotos.size) {
-  const credit = [...new Set([...usedPhotos].map(creditLine))].join('\n');
+if (usedPhotos.size || usedRefs.size) {
+  const credit = [...new Set([...[...usedPhotos].map(creditLine), ...[...usedRefs.values()].map(refCredit)])].join('\n');
   if (!spec.youtube_description.includes(credit)) spec.youtube_description = `${spec.youtube_description.trimEnd()}\n\n${credit}`;
 }
-if (usedPhotos.size || bh || music) fs.writeFileSync(specFile, `${JSON.stringify(spec, null, 2)}\n`);
+if (usedPhotos.size || usedRefs.size || bh || music) fs.writeFileSync(specFile, `${JSON.stringify(spec, null, 2)}\n`);
 console.log(JSON.stringify(meta));

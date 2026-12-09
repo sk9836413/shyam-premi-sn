@@ -42,6 +42,7 @@ import { deitiesIn, deityPrompt } from '../scripts/deity-looks.mjs';
 import { libraryPicture } from '../scripts/picture-library.mjs';
 import { photosFor } from '../scripts/real-photos.mjs';
 import { modelOrder, neuronsFor, workersFlux } from '../scripts/flux.mjs';
+import { clearRef, writeRef } from '../scripts/ref-photos.mjs';
 import { NEURONS_PER_IMAGE, workersAiAllowance, writeWorkersAiMarker } from '../scripts/resource-budget.mjs';
 import { KHATU_NEGATIVE, SHEESH_LOOK, longImagesFor, pickStill, realScenesFor, realShyamOn, shyamStills, showsShyamDarshan } from '../scripts/shyam-darshan.mjs';
 import { lookLine } from '../scripts/speakers.mjs';
@@ -113,13 +114,15 @@ function wanted(specFile, mode, visualsDir) {
   const base = path.dirname(specFile);
   const photos = photosFor(spec.temple);
   const list = [];
+  // Reference photos (scripts/ref-photos.mjs, REF_PHOTOS): only for the Shorts and the long video, whose renderers credit them.
+  const refs = { temple: spec.temple || null };
   if (mode === 'long') {
     const real = (spec.images || []).map((im, i) => (im.real ? i : -1)).filter((i) => i >= 0);
     const shyam = longImagesFor(spec); // Shyam Baba darshan images: the owner's real (landscape) stills, no FLUX
     (spec.images || []).forEach((im, i) => {
       if (im.file || (photos.length && real.includes(i)) || shyam.has(i) || !im.prompt) return;
       list.push({ id: `img${i}`, out: path.join(base, 'images', `${spec.slug}-img${i}.jpg`),
-        prompt: `${iconography(im.prompt)}.${lookLine(im, spec)} Wide cinematic composition with the main subject in the middle band. ${spec.style || ''}`, seed: im.seed || 42 + i });
+        prompt: `${iconography(im.prompt)}.${lookLine(im, spec)} Wide cinematic composition with the main subject in the middle band. ${spec.style || ''}`, seed: im.seed || 42 + i, refs });
     });
   } else if (mode === 'visuals') {
     for (const [key, v] of Object.entries(spec.visuals || {})) {
@@ -135,7 +138,7 @@ function wanted(specFile, mode, visualsDir) {
         if (s.endcard || s.image || !s.prompt || shyam.has(i) || (photos.length && realIdx.includes(i))) return;
         const sc = { ...s, prompt: iconography(s.prompt) };
         list.push({ id: String(i), out: path.join(base, 'images', `${spec.slug}-${i}.jpg`),
-          prompt: process.env.SPS_FRAME_PROMPT === '0' ? `${sc.prompt}. ${spec.style}` : framePrompt(sc, spec), seed: s.seed || 42 });
+          prompt: process.env.SPS_FRAME_PROMPT === '0' ? `${sc.prompt}. ${spec.style}` : framePrompt(sc, spec), seed: s.seed || 42, refs });
       });
       return list;
     });
@@ -146,11 +149,15 @@ function wanted(specFile, mode, visualsDir) {
 // ---- 1. Workers AI ------------------------------------------------------------------------------------------------
 // klein first, schnell when klein fails; err.exhausted on 4006. Returns { model, neurons } (the neurons the budget counts).
 // The deity look check runs on the new picture and makes it again while it is wrong (canSpend: the neuron budget).
+// A job with `refs` may be made from a licence-checked real photo (scripts/ref-photos.mjs): <out>.ref.json says which,
+// for the renderers' credits.
 async function workersAi(job, log = () => {}, canSpend = () => true) {
-  const got = await verifiedFlux(job.prompt, { flux: workersFlux, w: job.w || 1024, h: job.h || 1024, canSpend, log: (m) => log(`image ${job.id}: ${m}`) });
+  const flux = job.refs ? (p, o) => workersFlux(p, { ...o, refs: job.refs }) : workersFlux;
+  const got = await verifiedFlux(job.prompt, { flux, w: job.w || 1024, h: job.h || 1024, canSpend, log: (m) => log(`image ${job.id}: ${m}`) });
   fs.mkdirSync(path.dirname(job.out), { recursive: true });
   fs.writeFileSync(job.out, got.image);
   if (got.check) writeCheck(job.out, got.check); else fs.rmSync(`${job.out}.check.json`, { force: true });
+  if (got.ref) { writeRef(job.out, got.ref); log(`image ${job.id}: made from the real photo ${got.ref.rel} (${got.ref.licence}, ${got.ref.author})`); } else clearRef(job.out);
   return got;
 }
 
@@ -210,7 +217,7 @@ async function kaggleFrames(jobs, { waitMin, slot }) {
     fs.mkdirSync(path.dirname(j.out), { recursive: true });
     const r = spawnSync(FF, ['-y', '-v', 'error', '-i', png, '-q:v', '2', j.out], { encoding: 'utf8' });
     if (r.status !== 0 || !fs.existsSync(j.out)) fs.copyFileSync(png, j.out); // no ffmpeg: PNG bytes (readers sniff the content)
-    if (fs.existsSync(j.out)) { made++; j.source = 'kaggle'; }
+    if (fs.existsSync(j.out)) { made++; j.source = 'kaggle'; clearRef(j.out); }
   }
   return { made, wait: w.out.split('\n').pop(), session_s: got.session_s, flux: got.flux };
 }
