@@ -560,3 +560,4 @@
 - 2026-12-09-noon-pushkar-brahma-mandir | claim: 2026-12-09 noon by run 48230646907.1 at 2026-12-09T04:51:02.263Z
 - 2026-12-09-noon-pushkar-brahma-mandir | youtube: https://youtube.com/shorts/S8CaMqecoUk (public at 2026-12-09T09:30:00.000Z) | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-09T09:30:00.000Z | dialogue stills, lip-synced 0/17, 87 s, real footage 3
 - 2026-12-09-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/Dgtxxr8Rkz5/
+- 2026-12-09-evening-grishneshwar-jyotirlinga-emotional | claim: 2026-12-09 evening by run 48234323971.1 at 2026-12-09T05:44:13.123Z
