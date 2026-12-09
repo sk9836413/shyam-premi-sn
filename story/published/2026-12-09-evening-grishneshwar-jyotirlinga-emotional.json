@@ -1,0 +1,62 @@
+{
+  "slug": "2026-12-09-evening-grishneshwar-jyotirlinga-emotional",
+  "title": "Grishneshwar Mahadev Darshan",
+  "kicker": "Ellora · Maharashtra",
+  "playlist": "Shiv ji ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "hook_style": "emotional",
+  "temple": "grishneshwar",
+  "hook": "Sab saath chhode, Mahadev nahi",
+  "cover": "घृष्णेश्वर महादेव",
+  "scenes": [
+    {
+      "prompt": "Close-up of a dark stone Shivling of Mahadev with white ash tripund, a bilva leaf garland and marigold flowers, in a dark sanctum lit only by many small brass diyas, deep shadows, warm golden glow, centred",
+      "tts": "सब साथ छोड़ दें… पर महादेव नहीं छोड़ते।",
+      "sub": "Sab saath chhod dein… par Mahadev nahi chhodte.",
+      "mood": "emotional",
+      "motion": "in",
+      "deity": true,
+      "hero": true,
+      "animate": "a very slow gentle camera push-in, the Shivling stays still and serene, the diya flames flicker softly and the warm golden glow gently pulses"
+    },
+    {
+      "prompt": "Grishneshwar Mahadev temple near Ellora, Maharashtra, red stone temple with carved tower in soft warm light",
+      "real": true,
+      "tts": "एलोरा के पास घृष्णेश्वर। आख़िरी ज्योतिर्लिंग, मान्यता है।",
+      "sub": "Ellora ke paas Grishneshwar. Aakhri Jyotirlinga, manyata hai.",
+      "motion": "pan",
+      "animate": "the warm evening light gently shifts over the stone, a few birds drift slowly in the sky",
+      "real_image": "footage/grishneshwar/commons-grishneshwar-temple-sive-view-in-auranga-73438a.jpg"
+    },
+    {
+      "prompt": "A devotee man with folded hands and closed eyes sitting before a brass diya and a small Shivling in a dark temple, soft golden light on his face, tears of relief, quiet and peaceful, small diyas glowing around",
+      "tts": "थके मन से बस एक दीया जलाओ… और ओम नमः शिवाय कहो।",
+      "sub": "Thake man se bas ek diya jalao… aur Om Namah Shivaya kaho.",
+      "mood": "emotional",
+      "motion": "in",
+      "animate": "the diya flames flicker softly, a thin line of incense smoke rises slowly, the man breathes gently",
+      "real_image": "footage/grishneshwar/commons-grishneshwar-temple-sive-view-in-auranga-73438a.jpg"
+    },
+    {
+      "endcard": true,
+      "tts": "हर हर महादेव। अच्छा लगा तो लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें। जय घृष्णेश्वर महादेव!",
+      "sub": "Har Har Mahadev. Achha laga to Like, Share aur Shyam Premi SN ko Subscribe karein. Jai Grishneshwar Mahadev!"
+    }
+  ],
+  "youtube_title": "Sab Saath Chhode Grishneshwar Darshan | सब साथ छोड़ें, घृष्णेश्वर महादेव #Shorts",
+  "youtube_description": "Grishneshwar Jyotirlinga Darshan, Ellora (Maharashtra): jab koi saath na de, Mahadev ka sahara. Manyata hai ki yeh barah Jyotirlingon mein aakhri hai.\nघृष्णेश्वर ज्योतिर्लिंग दर्शन, एलोरा। जब कोई साथ न दे, तब महादेव का सहारा 🙏\nॐ नमः शिवाय, हर हर महादेव।\nJai Shree Shyam 🙏\nPehla aur teesra drishya AI se bani sanketik chitra hain; mandir ki tasveer Wikimedia Commons se hai.\nVideo pasand aaye to like, share aur subscribe karein.\n#Grishneshwar #Mahadev #HarHarMahadev #Jyotirlinga\n\nPhoto: K.Venkataramana, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Grishneshwar_temple_sive_view_in_Aurangabad.jpg)\n\nPhoto: K.Venkataramana, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Grishneshwar_temple_(Sive_view)_in_Aurangabad_district.jpg)",
+  "youtube_tags": "Grishneshwar Jyotirlinga, घृष्णेश्वर ज्योतिर्लिंग, Grishneshwar Mahadev Darshan, घृष्णेश्वर महादेव दर्शन, Grishneshwar temple Aurangabad, Ellora, एलोरा, Har Har Mahadev, हर हर महादेव, Om Namah Shivaya, ॐ नमः शिवाय, Mahadev, Jyotirlinga darshan, Shiv ji",
+  "instagram_caption": "Sab saath chhod dein… par Mahadev nahi chhodte 🙏 Grishneshwar Jyotirlinga, Ellora.\nThake man se ek diya jalaiye, Om Namah Shivaya kahiye.\nHar Har Mahadev.\nVideo achha lage to like, share aur follow karein.\n#Grishneshwar #HarHarMahadev #Jyotirlinga #Mahadev #OmNamahShivaya\n\nPhoto: K.Venkataramana, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Grishneshwar_temple_sive_view_in_Aurangabad.jpg)\n\nPhoto: K.Venkataramana, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Grishneshwar_temple_(Sive_view)_in_Aurangabad_district.jpg)",
+  "facebook_caption": "हर हर महादेव 🙏 जब मन थक जाए, तब आप किस शिव मंदिर में जाकर सुकून पाते हैं?\nघृष्णेश्वर ज्योतिर्लिंग, एलोरा (महाराष्ट्र) के दर्शन। मान्यता है कि यह बारह ज्योतिर्लिंगों में आख़िरी है।\n#Mahadev #HarHarMahadev #Grishneshwar\n\nPhoto: K.Venkataramana, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Grishneshwar_temple_(Sive_view)_in_Aurangabad_district.jpg)",
+  "music": {
+    "id": "gen-i-emotional-krishna-flute",
+    "mood": "emotional",
+    "title": "i-emotional-krishna-flute",
+    "licence": "original, generated by ACE-Step 1.5 (MIT; commercial use of outputs allowed per the model card)",
+    "licence_url": "https://huggingface.co/ACE-Step/Ace-Step1.5",
+    "attribution": null,
+    "reused": false
+  }
+}
