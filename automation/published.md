@@ -583,3 +583,4 @@
 - 2026-12-10-vichar-uddhared-atmanatmanam-natmanam-avasadayet | youtube: https://youtube.com/shorts/eRr_z3mF7V0 (public at 2026-12-10T03:30:00.000Z) | vichar Short, made 09 Dec 18:51 IST
 - 2026-12-09-evening-grishneshwar-jyotirlinga-emotional | instagram: https://www.instagram.com/reel/DgusJWhShR6/
 - 2026-12-10-morning-guruvar-vishnu | instagram: https://www.instagram.com/reel/Dgv3xPvBKwc/
+- 2026-12-10-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/Dgv7HJCK0MD/
