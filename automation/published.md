@@ -596,3 +596,4 @@
 - 2026-12-10-kahani-04-sudama-chawal | instagram: https://www.instagram.com/reel/DgwnvDyhgab/
 - 2026-12-10-facts-ramayan-12-nau-aur-paanch-varsh | instagram: https://www.instagram.com/reel/DgxDRXkB8v6/
 - 2026-12-11-shyamdaily-khatu-shyam-darshan | claim: 2026-12-11 shyamdaily by run 48554493309.1 at 2026-12-10T13:19:05.178Z
+- 2026-12-11-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/G9li_Kmu1ME (public at 2026-12-11T01:00:00.000Z) | daily darshan Short (shyamdaily), made 10 Dec 18:49 IST | social: fb: https://www.facebook.com/reel/1388210556586166 (scheduled 2026-12-11T02:00:00.000Z) | ig: pending 2026-12-11T01:00:00.000Z
