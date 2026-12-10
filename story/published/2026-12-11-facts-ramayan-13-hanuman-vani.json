@@ -1,0 +1,88 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "cinematic",
+  "release": "2026-12-11",
+  "publish_at": "17:00",
+  "topic": "ramayan-13-hanuman-vani",
+  "slug": "2026-12-11-facts-ramayan-13-hanuman-vani",
+  "title": "Ek bhi ashuddh shabd nahi",
+  "kicker": "Ramayan Tathya 13/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Ram",
+  "style": "cinematic devotional film still, dramatic soft golden light, rich colours, shallow depth of field, traditional Indian epic mood, no text, no letters, no writing",
+  "hook": "Hanuman ji ki vaani par Ram ji ne kya kaha?",
+  "cover": "हनुमान जी की वाणी",
+  "cover_lines": ["हनुमान जी की", "पहली बात पर", "श्री राम बोले!"],
+  "source": "Valmiki Ramayan, Kishkindha Kand, Sarga 3",
+  "deity": "Hanuman ji / Shri Ram",
+  "summary": "Ramayan Tathya 13/60: Shri Ram ne Hanuman ji ki vaani mein ek bhi ashuddh shabd nahi paya (Kishkindha Kand, Sarga 3)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic cinematic close-up of Hanuman ji in traditional vanara form, orange-vermilion body, golden mukut, gada on shoulder, clean-shaven vanara face, no beard, calm humble gaze, soft golden light, no text",
+      "tts": "हनुमान जी की पहली बात सुनकर श्री राम ने क्या कहा?",
+      "sub": "Hanuman ji ki pehli baat sunkar Shri Ram ne kya kaha?",
+      "motion": "in",
+      "animate": "golden light glows softly around Hanuman ji's face"
+    },
+    {
+      "beat": "fact",
+      "prompt": "cinematic scene of a humble ascetic mendicant in simple saffron robes with folded hands meeting dark blue-complexioned Shri Ram with a bow, yellow pitambar, golden mukut, and Lakshman ji in traditional dress in a forest, soft morning light, respectful framing, no text",
+      "tts": "हनुमान जी श्री राम से पहली बार एक भिक्षु के वेश में मिले।",
+      "sub": "Hanuman ji Shri Ram se pehli baar ek bhikshu ke vesh mein mile.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "dark blue-complexioned Shri Ram with a bow, yellow pitambar, golden mukut, speaking thoughtfully to Lakshman ji in traditional dress in a forest clearing, warm dawn light, respectful framing, no text",
+      "tts": "श्री राम ने लक्ष्मण जी से कहा, इन्होंने वेदों और व्याकरण का गहरा अध्ययन किया है।",
+      "sub": "Shri Ram ne Lakshman ji se kaha, inhone vedon aur vyakaran ka gehra adhyayan kiya hai.",
+      "motion": "in",
+      "animate": "soft light drifts across Shri Ram and Lakshman ji"
+    },
+    {
+      "beat": "fact",
+      "prompt": "an old palm-leaf manuscript open on a carved wooden stand with a glowing brass diya beside it, soft golden light, calm scholarly mood, no text, no letters, no writing",
+      "tts": "इतना बोलने पर भी इनके मुख से एक भी अशुद्ध शब्द नहीं निकला।",
+      "sub": "Itna bolne par bhi inke mukh se ek bhi ashuddh shabd nahi nikla.",
+      "motion": "out"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Kishkindha Kand, Sarga 3",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के किष्किंधाकांड में है।",
+      "sub": "Valmiki Ramayan, Kishkindha Kand, Sarga 3",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "cinematic portrait of Hanuman ji in traditional vanara form with folded hands, orange-vermilion, golden mukut, clean-shaven vanara face, no beard, serene devotional mood, soft divine light, no text",
+      "tts": "मधुर और शुद्ध वाणी पहली मुलाकात में ही दिल जीत लेती है।",
+      "sub": "Madhur aur shuddh vaani pehli mulaqat mein hi dil jeet leti hai.",
+      "motion": "in",
+      "animate": "soft golden light drifts around Hanuman ji"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री राम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Shri Ram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Valmiki Ramayan, Kishkindha Kanda 4.3.2: Hanuman gives up his monkey form and takes the guise of a mendicant (bhikshu). 4.3.28-29: Shri Ram says no one could speak so well without mastery of Rigveda, Yajurveda and Samaveda, that he seems to have studied the whole of grammar, and that there is not a single mispronunciation in his entire speech. Verses and Rashtriya Sanskrita Vidyapeetham translation read on heritage.iitk.ac.in; the prose translation on valmikiramayan.net gives the same lines (it notes these verses are absent from some manuscripts, e.g. the Baroda edition).",
+      "source": "Valmiki Ramayan, Kishkindha Kand, Sarga 3",
+      "sources": ["https://heritage.iitk.ac.in/VRAM/4.3.29", "https://www.valmikiramayan.net/utf8/kish/sarga3/kishkindha_3_prose.htm"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 13/60: Ek bhi ashuddh shabd nahi | रामायण तथ्य 13: हनुमान जी #Shorts",
+  "youtube_description": "Ramayan Tathya 13/60: Hanuman ji ki pehli baat sunkar Shri Ram ne kya kaha?\nBhikshu vesh mein mile Hanuman ji ke baare mein Shri Ram ne Lakshman ji se kaha ki inhone vedon aur vyakaran ka gehra adhyayan kiya hai, aur inke mukh se ek bhi ashuddh shabd nahi nikla.\nवाल्मीकि रामायण, किष्किंधाकांड: हनुमान जी की शुद्ध वाणी।\nSource: Valmiki Ramayan, Kishkindha Kand, Sarga 3\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Shri Ram 🙏\n#ramayan #facts #hanuman #jaishriram",
+  "youtube_tags": "Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, वाल्मीकि रामायण, Hanuman ji, हनुमान जी, Shri Ram, श्री राम, Kishkindha Kand, किष्किंधाकांड, Ramayan Tathya",
+  "instagram_caption": "Hanuman ji ki pehli baat sunkar Shri Ram ne kya kaha? Bhikshu vesh mein mile Hanuman ji ke baare mein Shri Ram ne Lakshman ji se kaha ki inhone vedon aur vyakaran ka gehra adhyayan kiya hai, aur inke mukh se ek bhi ashuddh shabd nahi nikla (Valmiki Ramayan, Kishkindha Kand, Sarga 3). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiShriRam #Hanuman #RamayanFacts",
+  "facebook_caption": "जय श्री राम 🙏 क्या आप जानते थे कि वाल्मीकि रामायण में श्री राम ने हनुमान जी की वाणी में एक भी अशुद्ध शब्द नहीं पाया?\nवाल्मीकि रामायण, किष्किंधाकांड का प्रसंग।\nValmiki Ramayan, Kishkindha Kand, Sarga 3.\n#ShreeRam #JaiShreeRam #Bhakti"
+}
