@@ -589,3 +589,4 @@
 - 2026-12-10-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DgwWklsxmpQ/
 - 2026-12-10-evening-eklingji-udaipur-darshan | claim: 2026-12-10 evening by run 48477846853.1 at 2026-12-10T06:15:57.004Z
 - 2026-12-10-evening-eklingji-udaipur-darshan | youtube: https://youtube.com/shorts/GigBBpOzV7k (public at 2026-12-10T13:30:00.000Z) | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-10T13:30:00.000Z | animated 3/4
+- 2026-12-11-facts-ramayan-13-hanuman-vani | claim: 2026-12-11 facts by run 48477846853.1 at 2026-12-10T07:06:25.313Z
