@@ -6474,6 +6474,92 @@
     "added": "2026-12-09"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-shiv-shankh-jal",
+   "p": 2,
+   "deity": "shiv",
+   "name": "Shiv ji ko shankh ka jal",
+   "playlist": "Shiv ji ki Kathayein",
+   "label": "tradition",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Shiv ji ko shankh ka jal kyun nahi?",
+   "hook_hi": "शिव जी को शंख का जल क्यों नहीं चढ़ता?",
+   "angle": "Lok manyata in Shiv mandiron: why water poured from a conch is not offered on the Shivling, told as tradition with the Shankhachud lore. Check which Purana (Shiva or Padma) gives the story before saying it, and say it is a belief, not a rule of scripture.",
+   "cite": {
+    "work": "TODO: verify (likely Shiva Purana or Padma Purana, Shankhachud prasang; lok manyata)",
+    "ref": "TODO: verify (chapter and khand)"
+   },
+   "sources": [],
+   "keywords": [
+    "shankh jal",
+    "shiv pooja"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-10",
+    "refs": [
+     "https://youtube.com/shorts/huoUeCZx1sU"
+    ],
+    "added": "2026-12-10"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-hanuman-sita-chudamani",
+   "p": 2,
+   "deity": "hanuman",
+   "name": "Hanuman ji aur Sita ji ki chudamani",
+   "playlist": "Hanuman ji ki Kathayein",
+   "label": "scripture",
+   "hook": "Sita ji ne Hanuman ji ko kya diya?",
+   "hook_hi": "सीता जी ने हनुमान जी को क्या दिया था?",
+   "angle": "Valmiki Ramayan, Sundar Kand: at Ashok Vatika Hanuman meets Sita, and she gives him a token to carry to Ram as proof of the meeting. Check the sarga and the exact object in the text before narration, and say only what the text says.",
+   "cite": {
+    "work": "TODO: verify (likely Valmiki Ramayan, Sundar Kand)",
+    "ref": "TODO: verify (likely Ashok Vatika sarga, chudamani prasang)"
+   },
+   "sources": [],
+   "keywords": [
+    "sita hanuman",
+    "sundar kand"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-10",
+    "refs": [
+     "https://youtube.com/shorts/huoUeCZx1sU"
+    ],
+    "added": "2026-12-10"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-vrindavan-bansi-kuan",
+   "p": 2,
+   "deity": "krishna",
+   "name": "Krishna ki bansi se bana kuan",
+   "playlist": "Krishna Leela Dham",
+   "label": "tradition",
+   "hook": "Bansi se bana kuan: lok manyata?",
+   "hook_hi": "बंसी से बना कुआ: लोक मान्यता?",
+   "angle": "Vrindavan's lok manyata: a well at a temple is said to have been made by Krishna with his flute. Tell it as the local belief of the place, name the temple and the source of the account, and never state it as fact.",
+   "cite": {
+    "work": "TODO: verify (Vrindavan sthaniya lok manyata; the temple's own account)",
+    "ref": "TODO: verify (name of the temple and its published account)"
+   },
+   "sources": [],
+   "keywords": [
+    "vrindavan kuan",
+    "bansi krishna"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-10",
+    "refs": [
+     "https://youtube.com/shorts/1Hy30nQsh84"
+    ],
+    "added": "2026-12-10"
+   },
+   "status": "idea"
   }
  ]
 }
