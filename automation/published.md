@@ -586,3 +586,4 @@
 - 2026-12-10-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/Dgv7HJCK0MD/
 - 2026-12-10-jab-04-karn-kavach-kundal | instagram: https://www.instagram.com/reel/DgwFd0DTEtj/
 - 2026-12-10-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/DgwI1oOTDL4/
+- 2026-12-10-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DgwWklsxmpQ/
