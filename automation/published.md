@@ -592,3 +592,4 @@
 - 2026-12-11-facts-ramayan-13-hanuman-vani | claim: 2026-12-11 facts by run 48477846853.1 at 2026-12-10T07:06:25.313Z
 - 2026-12-11-morning-shukravar-lakshmi | claim: 2026-12-11 morning by run 48477846853.1 at 2026-12-10T07:06:41.192Z
 - 2026-12-11-facts-ramayan-13-hanuman-vani | youtube: https://youtube.com/shorts/E93sx6-eFhM (public at 2026-12-11T11:30:00.000Z) | facts ramayan/cinematic, 32 s, made 10 Dec 12:36 IST | social: fb: https://www.facebook.com/reel/2723451031418201 (scheduled 2026-12-11T11:30:00.000Z) | ig: pending 2026-12-11T11:30:00.000Z
+- 2026-12-11-morning-shukravar-lakshmi | youtube: https://youtube.com/shorts/S1sAXNDQU_A (public at 2026-12-11T00:30:00.000Z) | status variant, made 10 Dec 12:36 IST | social: fb: https://www.facebook.com/reel/4679993972250844 (scheduled 2026-12-11T00:30:00.000Z) | ig: pending 2026-12-11T00:30:00.000Z
