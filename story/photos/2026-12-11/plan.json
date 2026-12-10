@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-11",
+  "weekday": "Shukravar",
+  "festival": null,
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-12-11T01:00:00.000Z",
+      "igAt": "2026-12-11T03:43:00.000Z",
+      "kind": "darshan",
+      "temple": "chintpurni",
+      "templeName": "Chintpurni Mata, Una",
+      "category": "devi",
+      "photos": [
+        {
+          "file": "footage/chintpurni/commons-jai-mata-di-maa-chintpurni-s-durbar-as-s-72dcd0.jpg",
+          "credit": "Photo: Gopal Aggarwal from India, CC BY 2.0, via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Jai_Mata_Di...Maa_Chintpurni%27s_Durbar_as_seen_from_the_ancient_havan_kund_on_left.jpg",
+          "licence": "CC BY 2.0",
+          "author": "Gopal Aggarwal from India",
+          "title": "File:Jai Mata Di...Maa Chintpurni's Durbar as seen from the ancient havan kund on left.jpg"
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    },
+    {
+      "n": 2,
+      "fbAt": "2026-12-11T03:30:00.000Z",
+      "igAt": "2026-12-11T05:13:00.000Z",
+      "kind": "vichar",
+      "quote": 11,
+      "quoteText": {
+        "dev": "रहिमन धागा प्रेम का, मत तोड़ो चटकाय।\nटूटे से फिर ना जुड़े, जुड़े गाँठ परि जाय॥",
+        "source": "रहीम",
+        "roman": "Rahiman dhaga prem ka, mat todo chatkay",
+        "meaning": "Prem ka rishta jhatke se mat todiye. Toota rishta jud bhi jaye to gaanth reh jaati hai."
+      },
+      "templeName": "Shyam Baba",
+      "bank": "brand/photo-bank/khatu/owner-20261201-5ed66d-01.jpg",
+      "write": [
+        "caption",
+        "hashtags"
+      ]
+    }
+  ]
+}

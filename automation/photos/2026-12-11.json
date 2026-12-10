@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-11",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "chintpurni",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/chintpurni/commons-jai-mata-di-maa-chintpurni-s-durbar-as-s-72dcd0.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-11T01:00:00.000Z",
+      "igAt": "2026-12-11T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-11-1-1.jpg"
+      ],
+      "caption": "सुप्रभात 🙏 जय माता दी।\nआज शुक्रवार की सुबह चिंतपूर्णी माता, ऊना (हिमाचल प्रदेश) के दर्शन।\nमाँ का दरबार और पास का पुराना हवन कुंड, भक्ति से भरा नज़ारा।\nमाँ चिंतपूर्णी की कृपा आपके परिवार पर बनी रहे।\nAapne Chintpurni Mata ke darbar mein kabhi darshan kiye hain?\n\n📷 Photo: Gopal Aggarwal from India, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Jai_Mata_Di...Maa_Chintpurni%27s_Durbar_as_seen_from_the_ancient_havan_kund_on_left.jpg\n\n#ChintpurniMata #JaiMataDi #Chintpurni #Una #HimachalPradesh",
+      "fbCaption": "सुप्रभात 🙏 जय माता दी। क्या आपने कभी चिंतपूर्णी माता के दरबार के दर्शन किए हैं?\nहिमाचल प्रदेश के ऊना ज़िले में माँ चिंतपूर्णी का मंदिर है।\nआज शुक्रवार की सुबह माँ के दरबार के दर्शन।\n\n📷 Photo: Gopal Aggarwal from India, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Jai_Mata_Di...Maa_Chintpurni%27s_Durbar_as_seen_from_the_ancient_havan_kund_on_left.jpg\n\n#ChintpurniMata #JaiMataDi #Bhakti",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1636811045128526",
+        "scheduled": "2026-12-11T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-11T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": null,
+      "quote": 11,
+      "ai": true,
+      "bank": "brand/photo-bank/khatu/owner-20261201-5ed66d-01.jpg",
+      "photos": [],
+      "source": "claude",
+      "fbAt": "2026-12-11T03:30:00.000Z",
+      "igAt": "2026-12-11T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-11-2-1.jpg"
+      ],
+      "caption": "आज का विचार 🪔\nरहिमन धागा प्रेम का, मत तोड़ो चटकाय।\nटूटे से फिर ना जुड़े, जुड़े गाँठ परि जाय॥ - रहीम\nMatlab: prem ka rishta jhatke se mat todiye. Toota rishta jud bhi jaye to gaanth reh jaati hai.\nAapke jeevan mein kaunsa rishta hai jise aap sabse zyada sambhal kar rakhte hain?\n\nChitra AI dwara banaya gaya hai (sanketik).\n\n#JaiShreeShyam #KhatuShyam #AajKaVichar #Rahim #RahimKeDohe",
+      "fbCaption": "आज का विचार 🪔 यह विचार आपको किस अनुभव की याद दिलाता है?\n“रहिमन धागा प्रेम का, मत तोड़ो चटकाय। टूटे से फिर ना जुड़े, जुड़े गाँठ परि जाय॥” — रहीम\nPrem ka rishta jhatke se mat todiye. Toota rishta jud bhi jaye to gaanth reh jaati hai.\n\nChitra AI dwara banaya gaya hai (sanketik).\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1636811111795186",
+        "scheduled": "2026-12-11T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-11T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
