@@ -609,3 +609,4 @@
 - 2026-12-11-shyamsandhya-khatu-shyam-sandhya-darshan | youtube: https://youtube.com/shorts/UIxB-IAVLU8 (public at 2026-12-11T15:30:00.000Z) | daily darshan Short (shyamsandhya), made 10 Dec 18:55 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-11T15:30:00.000Z
 - 2026-12-11-sawaal-01-gussa | claim: 2026-12-11 sawaal by run 48554493309.1 at 2026-12-10T13:28:00.515Z
 - 2026-12-11-sawaal-01-gussa | youtube: https://youtube.com/shorts/K2HNF2qybXA (public at 2026-12-11T10:00:00.000Z) | facts sawaal/cinematic, 38 s, made 10 Dec 18:58 IST | social: fb: https://www.facebook.com/reel/2085256298817998 (scheduled 2026-12-11T10:00:00.000Z) | ig: pending 2026-12-11T10:00:00.000Z
+- 2026-12-10-evening-eklingji-udaipur-darshan | instagram: https://www.instagram.com/reel/DgxRCk2BDba/
