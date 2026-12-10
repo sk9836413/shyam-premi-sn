@@ -171,12 +171,14 @@ const P = {
     ],
     last: 'a small Hanuman temple on a green hill at sunrise with a saffron flag fluttering, peaceful, no text',
   },
+  // no tulsi in these prompts (Manas pilot 10 Dec 2026: FLUX drew a generic houseplant + small idols for 'tulsi mala', the
+  // deity check's tulsi rule rejected it, the remakes spent the run's pictures and step 3 fell to the plain stand-in)
   steps: [
     'a young Indian devotee sitting peacefully with folded hands and closed eyes before a small home altar at sunrise, seen from the side, soft warm light, no text',
-    'hands holding a tulsi mala in prayer, soft morning light, a diya glowing in the background, close view, no text',
+    'hands holding a wooden japa mala in prayer, soft morning light, a diya glowing in the background, close view, no text',
     'an Indian family lighting a diya together in a home temple in the evening, seen from behind, warm light, peaceful, no text',
     'an elderly woman and her grandson offering flowers at a small village temple at sunrise, seen from behind, peaceful, no text',
-    'a student studying calmly at a wooden desk by a window at sunrise, a small diya and a tulsi plant nearby, peaceful, no text',
+    'a student studying calmly at a wooden desk by a window at sunrise, a small diya and a pot of marigold flowers nearby, peaceful, no text',
   ],
 };
 const pick = (list, n) => list[(n - 1) % list.length];
