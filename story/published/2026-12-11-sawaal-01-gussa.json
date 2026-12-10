@@ -1,0 +1,138 @@
+{
+  "format": "facts",
+  "series": "sawaal",
+  "variant": "sawaal",
+  "slot": "sawaal",
+  "art": "cinematic",
+  "release": "2026-12-11",
+  "publish_at": "15:30",
+  "topic": "sawaal-01-gussa",
+  "item": 1,
+  "total": 60,
+  "slug": "2026-12-11-sawaal-01-gussa",
+  "title": "Gussa",
+  "kicker": "Bhakt ka Sawaal",
+  "playlist": "Bhakt ka Sawaal",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "hyper-real cinematic devotional art, soft golden light, warm colours, gentle depth, traditional Indian setting, peaceful mood, no text, no letters, no writing",
+  "hook": "",
+  "cover": "गुस्सा कैसे रोकें?",
+  "no_kaggle": true,
+  "no_bhajan": true,
+  "question": "गुस्सा बहुत आता है, क्या करूँ?",
+  "source": "Bhagavad Gita 2.63",
+  "source_hi": "श्रीमद्भगवद्गीता 2.63",
+  "deity": "Shri Krishna / Arjun",
+  "summary": "Bhakt ka Sawaal 1: Gussa bahut aata hai, kya karun? (Bhagavad Gita 2.63)",
+  "shloka": {
+    "text": "क्रोधाद्भवति संमोहः संमोहात्स्मृतिविभ्रमः। स्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति।।",
+    "ref": "Bhagavad Gita 2.63",
+    "ref_hi": "श्रीमद्भगवद्गीता 2.63",
+    "sources": [
+      "https://heritage.iitk.ac.in/SBG/2.63",
+      "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=2&field_nsutra_value=63"
+    ]
+  },
+  "scenes": [
+    {
+      "beat": "question",
+      "card": {
+        "kind": "question",
+        "label": "भक्त का सवाल",
+        "text": "गुस्सा बहुत आता है, क्या करूँ?"
+      },
+      "tts": "गुस्सा बहुत आता है, क्या करूँ?",
+      "sub": "Gussa bahut aata hai, kya karun?",
+      "prompt": "close-up portrait of dark-complexioned Shri Krishna with a peacock feather crown and yellow pitambar, a gentle compassionate smile, soft golden sunrise light behind him, calm devotional mood, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "verse",
+      "shloka": true,
+      "card": {
+        "kind": "verse",
+        "text": "क्रोधाद्भवति संमोहः संमोहात्स्मृतिविभ्रमः।\nस्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति।।",
+        "ref": "श्रीमद्भगवद्गीता 2.63"
+      },
+      "tts": "क्रोधाद्भवति संमोहः संमोहात्स्मृतिविभ्रमः। स्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति।।",
+      "tts_meaning": "श्रीमद्भगवद्गीता, अध्याय दो, श्लोक तिरसठ।",
+      "sub": "Bhagavad Gita 2.63",
+      "prompt": "dark-complexioned Shri Krishna with a peacock feather and yellow pitambar gently teaching Arjun, a noble Pandava warrior in golden armour who listens with folded hands, in a golden chariot with white horses, Kurukshetra at dawn, armies as distant silhouettes, no text",
+      "motion": "pan"
+    },
+    {
+      "beat": "meaning",
+      "card": {
+        "kind": "meaning",
+        "label": "गीता का जवाब",
+        "text": "क्रोध से मन में भ्रम होता है। भ्रम से याद और समझ खो जाती है, और इंसान अपना ही नुकसान कर बैठता है।"
+      },
+      "tts": "गीता में कृष्ण अर्जुन से कहते हैं। क्रोध से मन में भ्रम होता है। भ्रम से याद और समझ खो जाती है, और इंसान अपना ही नुकसान कर बैठता है।",
+      "prompt": "a single brass diya glowing in a quiet home temple at dawn, marigold flowers and a bamboo flute on a wooden altar, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 1,
+            "text": "गुस्सा आए तो दस तक गिनिए, फिर बोलिए।"
+          },
+          {
+            "n": 2,
+            "text": "उस जगह से थोड़ी देर हट जाइए, ठंडा पानी पीजिए।"
+          }
+        ]
+      },
+      "tts": "पहला, गुस्सा आए तो दस तक गिनिए, फिर बोलिए। दूसरा, उस जगह से थोड़ी देर हट जाइए, ठंडा पानी पीजिए।",
+      "prompt": "a young Indian devotee sitting peacefully with folded hands and closed eyes before a small home altar at sunrise, seen from the side, soft warm light, no text",
+      "motion": "out"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 3,
+            "text": "रोज़ सुबह पाँच मिनट शांत बैठकर नाम जप कीजिए।"
+          }
+        ]
+      },
+      "tts": "और तीसरा, रोज़ सुबह पाँच मिनट शांत बैठकर नाम जप कीजिए।",
+      "prompt": "silhouette of a chariot with white horses against a golden sunrise over the open plain of Kurukshetra, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "endcard": true,
+      "card": {
+        "kind": "end",
+        "text": "छोटा-सा कदम आज से शुरू कीजिए, प्रभु साथ हैं।",
+        "pill": "लाइक · शेयर · सब्सक्राइब 🙏"
+      },
+      "tts": "छोटा-सा कदम आज से शुरू कीजिए, प्रभु साथ हैं। जय श्री कृष्ण! ऐसे सवाल-जवाब के लिए सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Bhagavad Gita 2.63: क्रोधाद्भवति संमोहः संमोहात्स्मृतिविभ्रमः। स्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति।।",
+      "source": "Bhagavad Gita 2.63",
+      "sources": [
+        "https://heritage.iitk.ac.in/SBG/2.63",
+        "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=2&field_nsutra_value=63"
+      ]
+    }
+  ],
+  "youtube_title": "गुस्सा बहुत आता है, क्या करूँ? 🙏 गीता का जवाब | Bhakt ka Sawaal #Shorts",
+  "youtube_description": "गुस्सा बहुत आता है, क्या करूँ?\nश्रीमद्भगवद्गीता का जवाब (श्रीमद्भगवद्गीता 2.63):\nक्रोधाद्भवति संमोहः संमोहात्स्मृतिविभ्रमः।\nस्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति।।\nक्रोध से मन में भ्रम होता है। भ्रम से याद और समझ खो जाती है, और इंसान अपना ही नुकसान कर बैठता है।\nSource: Bhagavad Gita 2.63 (https://heritage.iitk.ac.in/SBG/2.63)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAise hi sawaal-jawab ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#BhaktKaSawaal #BhagavadGita #Krishna #Bhakti",
+  "youtube_tags": "Bhakt ka Sawaal, भक्त का सवाल, Gussa, गुस्सा, Gita gyan, गीता ज्ञान, Bhagavad Gita 2.63, श्रीमद्भगवद्गीता, Krishna updesh, कृष्ण उपदेश, Gita shlok, गीता श्लोक",
+  "instagram_caption": "Gussa bahut aata hai, kya karun? Bhagavad Gita ka jawab (Bhagavad Gita 2.63).\nJai Shri Krishna 🙏\n#BhaktKaSawaal #BhagavadGita #Krishna #Bhakti",
+  "facebook_caption": "गुस्सा बहुत आता है, क्या करूँ? 🙏\nश्रीमद्भगवद्गीता 2.63: क्रोध से मन में भ्रम होता है। भ्रम से याद और समझ खो जाती है, और इंसान अपना ही नुकसान कर बैठता है।\n#JaiShreeKrishna #BhagavadGita #Bhakti"
+}
