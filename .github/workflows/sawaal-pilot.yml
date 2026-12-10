@@ -76,6 +76,10 @@ jobs:
           echo "SLUG=$(node -p "require('./$f').slug")" >> "$GITHUB_ENV"
           echo "- Spec: $(node -p "const s=require('./$f'); s.slug + ' | ' + s.youtube_title + ' | ' + s.shloka.ref")" >> "$GITHUB_STEP_SUMMARY"
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'  # as the facts job (kokoro-onnx 0.6.1 needs < 3.13)
+
       - name: Tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-color-emoji > /dev/null
