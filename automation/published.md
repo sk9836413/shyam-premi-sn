@@ -587,3 +587,4 @@
 - 2026-12-10-jab-04-karn-kavach-kundal | instagram: https://www.instagram.com/reel/DgwFd0DTEtj/
 - 2026-12-10-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/DgwI1oOTDL4/
 - 2026-12-10-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DgwWklsxmpQ/
+- 2026-12-10-evening-eklingji-udaipur-darshan | claim: 2026-12-10 evening by run 48477846853.1 at 2026-12-10T06:15:57.004Z
