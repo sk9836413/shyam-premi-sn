@@ -12,7 +12,11 @@
 #         4-step LoRA (lightx2v, Apache-2.0; the T2V high-noise LoRA that the ComfyUI S2V template uses), guidance 1;
 #         a timed 1-step CFG pass without it gives the plain model's cost.
 # Output (/kaggle/working): clips/<id>.mp4 (16 fps, no sound; the workflow adds the voice), results.json (timings).
-import glob, json, math, os, shutil, subprocess, sys, time
+#   Weight names (10 Dec 2026): the Hub weights were uploaded on 5 Sep 2025; the pinned code was refactored after that
+#         (18-24 Sep 2025), so some transformer weights have older names. RENAME maps them while the shards load. Without it
+#         those weights stay on the meta device and loading stops with "Cannot copy out of meta tensor" (run 48499769396).
+#         s2v-test.yml runs animate/kaggle/s2v_keycheck.py on a CPU runner first, so a name mismatch never costs a GPU session.
+import glob, json, math, os, re, shutil, subprocess, sys, time, traceback
 
 SPS_S2V_PILOT = True
 MID = "tolgacangoz/Wan2.2-S2V-14B-Diffusers"
@@ -28,6 +32,49 @@ NEG = ("text, letters, watermark, logo, subtitles, deformed face, distorted face
        "extra limbs, blurry, low quality, jpeg artifacts, flicker, morphing, melting, "
        "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，"
        "多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走")
+# checkpoint name (5 Sep 2025 upload) -> name in the pinned code
+RENAME = [
+    # "Refactor audio encoder with weighted average layer" (18 Sep 2025)
+    (r"^(condition_embedder\.causal_audio_encoder)\.weights$", r"\1.weighted_avg.weights"),
+    # "Add WanS2VCausalConvLayer for modularism" (24 Sep 2025): conv2/conv3 became conv layers holding a causal conv
+    (r"^(condition_embedder\.causal_audio_encoder\.encoder\.conv[23])\.conv\.(weight|bias)$", r"\1.conv.conv.\2"),
+]
+
+
+def remap_key(k):
+    for pat, rep in RENAME:
+        k2 = re.sub(pat, rep, k)
+        if k2 != k:
+            return k2
+    return k
+
+
+def rename_on_load():
+    """Wrap diffusers' shard reader so every state dict it returns already uses the pinned code's names."""
+    import diffusers.models.model_loading_utils as mlu
+    import diffusers.models.modeling_utils as mu
+    orig = getattr(mlu.load_state_dict, "_sps_orig", mlu.load_state_dict)
+    renamed = []
+
+    def load_state_dict(*a, **kw):
+        sd = orig(*a, **kw)
+        out = {}
+        for k, v in sd.items():
+            k2 = remap_key(k)
+            if k2 != k:
+                renamed.append(k)
+            out[k2] = v
+        return out
+
+    load_state_dict._sps_orig = orig
+    mlu.load_state_dict = load_state_dict
+    if hasattr(mu, "load_state_dict"):
+        mu.load_state_dict = load_state_dict
+    return renamed
+
+
+def on_meta(m):
+    return [n for n, t in list(m.named_parameters()) + list(m.named_buffers()) if t.device.type == "meta"]
 
 
 def sh(cmd):
@@ -64,10 +111,20 @@ def load(model_dir, rec, cfg):
     from transformers import Wav2Vec2ForCTC
     s = time.time()
     q = DiffusersBnb(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.float16)
+    renamed = rename_on_load()
+    rec["stage"] = "load transformer"
     tr = WanS2VTransformer3DModel.from_pretrained(model_dir, subfolder="transformer", quantization_config=q, torch_dtype=torch.float16,
                                                   device_map={"": 0})
-    audio = Wav2Vec2ForCTC.from_pretrained(model_dir, subfolder="audio_encoder", torch_dtype=torch.float32).to("cuda:1")
-    vae = AutoencoderKLWan.from_pretrained(model_dir, subfolder="vae", torch_dtype=torch.float32).to("cuda:1")
+    rec["renamed_weights"] = sorted(set(renamed))
+    rec["stage"] = "load audio encoder + vae"
+    audio = Wav2Vec2ForCTC.from_pretrained(model_dir, subfolder="audio_encoder", torch_dtype=torch.float32)
+    vae = AutoencoderKLWan.from_pretrained(model_dir, subfolder="vae", torch_dtype=torch.float32)
+    for name, m in (("transformer", tr), ("audio_encoder", audio), ("vae", vae)):
+        left = on_meta(m)
+        if left:
+            raise RuntimeError(f"{name}: {len(left)} weights not in the checkpoint: {left[:12]}")
+    audio, vae = audio.to("cuda:1"), vae.to("cuda:1")
+    rec["stage"] = "pipeline"
     pipe = WanSpeechToVideoPipeline.from_pretrained(model_dir, transformer=tr, vae=vae, audio_encoder=audio, text_encoder=None,
                                                     tokenizer=None, torch_dtype=torch.float16)
     rec["load_s"] = round(time.time() - s)
@@ -94,14 +151,16 @@ def load(model_dir, rec, cfg):
     return pipe, plain, fast
 
 
-def run(inp, cfg, T0):
-    rec = {}
+def run(inp, cfg, T0, rec):
+    """Fills rec as it goes, so the timings reached so far are kept in results.json if a later step fails."""
+    rec["stage"] = "install"
     deadline = T0 + 60 * cfg.get("max_minutes", 140)
     sh(f"{sys.executable} -m pip install -q '{DIFFUSERS}' 'transformers>=4.51,<5' accelerate 'bitsandbytes>=0.45' peft ftfy "
        f"imageio-ffmpeg librosa soundfile && ({sys.executable} -m pip uninstall -y -q torchao || true)")
     from huggingface_hub import hf_hub_download, snapshot_download
     jobs = json.load(open(f"{inp}/jobs.json"))["jobs"]
     # text encoder first, then its 11 GB are removed before the 33 GB transformer comes down (disk)
+    rec["stage"] = "text encoder"
     s = time.time()
     te_dir = snapshot_download(MID, allow_patterns=["tokenizer/*", "text_encoder/*"], local_dir=f"{TMP}/s2v-te")
     rec["download_text_s"] = round(time.time() - s)
@@ -112,6 +171,7 @@ def run(inp, cfg, T0):
     if r.returncode != 0:
         rec["error"] = "text encoder failed"
         return rec
+    rec["stage"] = "download"
     s = time.time()
     model_dir = snapshot_download(MID, allow_patterns=["model_index.json", "scheduler/*", "audio_processor/*", "audio_encoder/*", "vae/*", "transformer/*"],
                                   local_dir=f"{TMP}/s2v")
@@ -121,6 +181,7 @@ def run(inp, cfg, T0):
     import numpy as np, torch, librosa
     from diffusers.utils import export_to_video, load_image
     pipe, plain, fast = load(model_dir, rec, cfg)
+    rec["stage"] = "clips"
     emb = torch.load(f"{TMP}/s2v-emb.pt", weights_only=True)
     os.makedirs(f"{WORK}/clips", exist_ok=True)
     rec["clips"] = []
@@ -199,10 +260,14 @@ def main():
     cfg = {"max_minutes": 140, **(spec.get("settings") or {}).get("s2v", {})}
     rec = {"stamp": spec.get("stamp"), "model": f"Wan2.2-S2V-14B NF4 ({MID})", "cfg": cfg}
     try:
-        rec.update(run(inp, cfg, T0))
+        run(inp, cfg, T0, rec)
+        if "error" not in rec:
+            rec["stage"] = "done"
     except Exception as e:  # noqa: BLE001
         rec["error"] = f"{type(e).__name__}: {str(e)[:600]}"
+        rec["trace"] = traceback.format_exc()[-2500:]
         print(rec["error"], flush=True)
+        print(rec["trace"], flush=True)
     rec["session_s"] = round(time.time() - T0)
     json.dump(rec, open(f"{WORK}/results.json", "w"), indent=2)
     print(json.dumps(rec, indent=2), flush=True)

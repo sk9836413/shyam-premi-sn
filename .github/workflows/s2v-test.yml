@@ -3,6 +3,8 @@
 # TEST ONLY: nothing is uploaded or posted. Production keeps Kaggle first: the run waits until no daily.yml run is in
 # progress and no other sps kernel is running or queued, and stops if under 10 GPU hours are left this week. The clips
 # (with the voice added) and the MuseTalk clips of the same characters are the artifact; timings are in the summary.
+# Job keycheck (CPU, a few minutes) runs first: every weight name and shape of the pinned code must match the Hub
+# checkpoint (animate/kaggle/s2v_keycheck.py), so a mismatch never spends a Kaggle GPU session (10 Dec 2026).
 name: S2V lip-sync pilot
 
 on:
@@ -11,6 +13,10 @@ on:
       max_minutes:
         description: 'GPU minutes the Kaggle session may use'
         default: '140'
+      keycheck_only:
+        description: 'Only check the weight names (CPU), no Kaggle session'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -21,7 +27,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  keycheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Weight names and shapes match the pinned code
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "$(python -c 'import sys; sys.path.insert(0, "animate/kaggle"); import s2v_kernel; print(s2v_kernel.DIFFUSERS)')" 'transformers>=4.51,<5' accelerate requests
+          rc=0; python animate/kaggle/s2v_keycheck.py > keycheck.json || rc=$?
+          cat keycheck.json
+          { echo "### Weight check"; echo; echo '```json'; head -c 6000 keycheck.json; echo; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          exit $rc
   pilot:
+    needs: keycheck
+    if: ${{ !inputs.keycheck_only }}
     runs-on: ubuntu-latest
     timeout-minutes: 355
     env:
