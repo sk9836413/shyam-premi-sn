@@ -1,0 +1,86 @@
+{
+  "slug": "2026-12-11-shyamvachan-shyam-baba-anmol-vachan",
+  "format": "status",
+  "loop": true,
+  "date": "2026-12-11",
+  "festival": "Khatu Shyam",
+  "family": "daily-daily-khatu-vachan",
+  "title": "Shyam Premi SN",
+  "kicker": "Khatu Shyam",
+  "playlist": "Khatu Shyam ji ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm festive colours, glowing diyas, vertical friendly centred composition, no text, no letters, no writing",
+  "cta": "स्टेटस पर लगाएं 📲",
+  "share_line": "📲 अपने WhatsApp स्टेटस पर लगाएं और परिवार में शेयर करें 🙏",
+  "send": {
+    "pre": "आपका दिन शुभ हो",
+    "big": "जय श्री श्याम, बाबा की कृपा बनी रहे 🙏",
+    "pill": "इसे अपने परिवार को भेजें 🙏",
+    "seconds": 3
+  },
+  "greeting": "आपका दिन शुभ हो, जय श्री श्याम, बाबा की कृपा बनी रहे 🙏",
+  "status_name": {
+    "en": "Khatu Shyam",
+    "hi": "खाटू श्याम"
+  },
+  "deity": "Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani)",
+  "day_status": "daily-khatu-vachan",
+  "daily_darshan": "shyamvachan",
+  "slot": "shyamvachan",
+  "publish_at": "13:00",
+  "no_bhajan": true,
+  "title_name": "Khatu Shyam Suvichar",
+  "scenes": [
+    {
+      "big": "श्याम नाम की सीख 🙏",
+      "line": "श्याम भरोसा",
+      "tts": "श्याम नाम की सीख! श्याम बाबा पर भरोसा रखिए, समय ज़रूर बदलेगा।",
+      "sub": "Shyam naam ki seekh! Shyam Baba par bharosa rakhiye, samay zaroor badlega.",
+      "motion": "in",
+      "hold": 6,
+      "deity": true,
+      "prompt": "Divine darshan of the divine Sheesh (head only, no body, no neck, no arms, no hands, no flute) of Shri Khatu Shyam ji as a temple murti: a dark, almost black sheesh face with large wide-open eyes, a curled black moustache and a red tilak on the forehead, golden ear ornaments on both sides of the face, a tall golden jewelled mukut with a crest and peacock-feather motifs and a round golden halo set with red and green stones behind it; the face is framed by heavy garlands of red roses, orange marigold and white flowers flowing down in wide layered arcs, a pink silk patka and a gold necklace below the face; behind it a carved silver and gold darbar backdrop with an arched canopy, small brass diyas and an akhand jyot glowing in front; front-facing, symmetrical, not Shri Krishna, no blue skin, no modern objects, with a white flower shringar of mogra and white roses, diyas glowing in front, the deity's face large, sharp and clearly visible in the upper half of the picture",
+      "real_still": "footage/shyam-baba-pandal-darshan/safed-shringar-05.jpg",
+      "real_image": "footage/shyam-baba-pandal-darshan/safed-shringar-05.jpg"
+    },
+    {
+      "big": "दान",
+      "line": "देने वाला कभी खाली नहीं रहता",
+      "tts": "लखदातार की सीख है, देने वाला कभी खाली नहीं रहता।",
+      "sub": "Lakhdatar ki seekh hai, dene wala kabhi khaali nahi rehta.",
+      "motion": "pan",
+      "hold": 6,
+      "prompt": "Divine darshan of the divine Sheesh (head only, no body, no neck, no arms, no hands, no flute) of Shri Khatu Shyam ji as a temple murti: a dark, almost black sheesh face with large wide-open eyes, a curled black moustache and a red tilak on the forehead, golden ear ornaments on both sides of the face, a tall golden jewelled mukut with a crest and peacock-feather motifs and a round golden halo set with red and green stones behind it; the face is framed by heavy garlands of red roses, orange marigold and white flowers flowing down in wide layered arcs, a pink silk patka and a gold necklace below the face; behind it a carved silver and gold darbar backdrop with an arched canopy, small brass diyas and an akhand jyot glowing in front; front-facing, symmetrical, not Shri Krishna, no blue skin, no modern objects, with a red rose shringar, diyas glowing in front",
+      "real_still": "footage/shyam-baba-pandal-darshan/gulab-shringar-05.jpg",
+      "cta": "रोज़ बाबा के दर्शन 🔔 सब्सक्राइब करें",
+      "real_image": "footage/shyam-baba-pandal-darshan/gulab-shringar-05.jpg"
+    },
+    {
+      "big": "हौसला",
+      "line": "हार के बाद ही जीत आती है",
+      "tts": "हार के बाद ही जीत आती है, श्याम पर भरोसा रखिए।",
+      "sub": "Haar ke baad hi jeet aati hai, Shyam par bharosa rakhiye.",
+      "motion": "out",
+      "hold": 6,
+      "prompt": "Divine darshan of the divine Sheesh (head only, no body, no neck, no arms, no hands, no flute) of Shri Khatu Shyam ji as a temple murti: a dark, almost black sheesh face with large wide-open eyes, a curled black moustache and a red tilak on the forehead, golden ear ornaments on both sides of the face, a tall golden jewelled mukut with a crest and peacock-feather motifs and a round golden halo set with red and green stones behind it; the face is framed by heavy garlands of red roses, orange marigold and white flowers flowing down in wide layered arcs, a pink silk patka and a gold necklace below the face; behind it a carved silver and gold darbar backdrop with an arched canopy, small brass diyas and an akhand jyot glowing in front; front-facing, symmetrical, not Shri Krishna, no blue skin, no modern objects, with a white flower shringar of mogra and white roses, diyas glowing in front",
+      "real_still": "footage/shyam-baba-pandal-darshan/safed-shringar-06.jpg",
+      "cta": "कमेंट में लिखें: जय श्री श्याम 🙏",
+      "real_image": "footage/shyam-baba-pandal-darshan/safed-shringar-06.jpg"
+    }
+  ],
+  "youtube_title": "Khatu Shyam Suvichar Status | खाटू श्याम सुविचार स्टेटस वीडियो #Shorts",
+  "youtube_description": "Shyam naam ki seekh! Shyam Baba (Khatu Shyam ji) se jude suvichar aur anmol vachan, roz ek: Haare ka Sahara, Sheesh ke Dani, Lakhdatar. WhatsApp status ke liye sundar video.\nश्याम नाम की सीख 🙏 श्याम भरोसा\nआपका दिन शुभ हो, जय श्री श्याम, बाबा की कृपा बनी रहे 🙏\n\nStatus video download karein (7 din tak, free): https://shyam-premi-media.sk9836413.workers.dev/m/2026-12-11-shyamvachan-shyam-baba-anmol-vachan.mp4\n\nIs status video ko download karke apne WhatsApp / Instagram status par lagayein.\n\nShyam Premi SN ki taraf se aapko aur aapke parivaar ko dher saari shubhkamnayein. Jai Shree Shyam 🙏\nAchha lage to Like karein, apno ko bhejein aur 🔔 roz naye darshan ke liye channel Subscribe karein.\nComment mein \"Jai Shree Shyam\" likhein 🙏\n#KhatuShyam #JaiShreeShyam #ShyamBaba #Suvichar #KhatuShyamStatus\nChitra: asli darshan, koi AI chitra nahi. Awaaz AI se.\n\nAsli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi",
+  "youtube_tags": "Khatu Shyam status, खाटू श्याम स्टेटस, Khatu Shyam whatsapp status, Khatu Shyam status video, खाटू श्याम स्टेटस वीडियो, खाटू श्याम व्हाट्सएप स्टेटस, Shyam Baba suvichar, Khatu Shyam suvichar, Shyam Baba anmol vachan, Suvichar status, श्याम बाबा सुविचार, खाटू श्याम सुविचार, Jai Shree Shyam, Shyam Baba status, Shyam Premi SN",
+  "instagram_caption": "Khatu Shyam Suvichar Status | Shyam naam ki seekh\nआपका दिन शुभ हो, जय श्री श्याम, बाबा की कृपा बनी रहे 🙏\nइसे अपने परिवार को भेजें 🙏\n#KhatuShyam #JaiShreeShyam #ShyamBaba #Suvichar #KhatuShyamStatus\n\nStatus video download karein (7 din tak, free): https://shyam-premi-media.sk9836413.workers.dev/m/2026-12-11-shyamvachan-shyam-baba-anmol-vachan.mp4\n\nAsli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi",
+  "facebook_caption": "Shyam naam ki seekh 🙏\nShyam Baba par bharosa rakhiye, samay zaroor badlega.\n#KhatuShyam #JaiShreeShyam #ShyamBaba\n\nStatus video download karein (7 din tak, free): https://shyam-premi-media.sk9836413.workers.dev/m/2026-12-11-shyamvachan-shyam-baba-anmol-vachan.mp4\n\nAsli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi",
+  "music": {
+    "id": "cc-dhol-tasha-1",
+    "mood": "festive",
+    "title": "Dhol-Tasha, Thane, part 1",
+    "licence": "CC0 1.0 (excerpt, loudness-normalised; Freesound)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": true
+  }
+}
