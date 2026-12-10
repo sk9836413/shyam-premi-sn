@@ -105,6 +105,8 @@ describe('the spec, built from the bank', () => {
     assert.ok(has(checkSawaalSpec(deity, items), /Shri Ram \/ Hanuman/));
     const kaggle = spec(1); kaggle.no_kaggle = false;
     assert.ok(has(checkSawaalSpec(kaggle, items), /no_kaggle/));
+    const outro = spec(1); delete outro.no_bhajan;
+    assert.ok(has(checkSawaalSpec(outro, items), /no_bhajan/), 'no AI-bhajan outro: it would push the Short past 45 s');
     const unknown = { ...spec(1), topic: 'sawaal-99-x' };
     assert.ok(has(checkSawaalSpec(unknown, items), /not an item/));
   });

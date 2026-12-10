@@ -1448,7 +1448,7 @@ mental-illness, legal or money advice; nothing on suicide or self-harm; no caste
 promised results or miracles; no living guru's name; never Shri Khatu Shyam ji / Barbarik (no AI picture of them, owner
 rule). Pictures: Shri Krishna and Arjun for the Gita, Shri Ram / Hanuman ji for the Manas, calm diya / temple / devotee
 scenes between; the deity look check and the picture gate are unchanged; Workers AI only (`no_kaggle`: no Kaggle GPU
-session). Voice: the verse is recited only if the Whisper gate passes it (CER <= 0.5, its names right); otherwise the
+session). No AI-bhajan outro (`no_bhajan`: it adds 8-15 s; the Short stays 25-45 s), only the facts music bed. Voice: the verse is recited only if the Whisper gate passes it (CER <= 0.5, its names right); otherwise the
 verse stays on screen and only its reference is spoken (the meaning follows anyway); deity names must be heard right or
 nothing goes out. Title: the Hindi question first, e.g. "गुस्सा बहुत आता है, क्या करूँ? 🙏 गीता का जवाब | Bhakt ka
 Sawaal #Shorts"; the description carries the verse, its source URL and the AI labels (pictures and voice).

@@ -28,6 +28,7 @@ export function checkSawaalSpec(s, items = []) {
   need(s.slug === `${s.release}-${it.id}`, `slug: "<release>-${it.id}"`);
   need(s.playlist === PLAYLIST && s.kicker === KICKER, `playlist and kicker "${PLAYLIST}"`);
   need(s.no_kaggle === true, 'no_kaggle: true (Workers AI pictures only, no Kaggle GPU session)');
+  need(s.no_bhajan === true, 'no_bhajan: true (no AI-bhajan outro: the Short stays 25-45 s)');
   need(/no text/i.test(s.style || ''), 'style says "no text"');
   const scenes = Array.isArray(s.scenes) ? s.scenes : [];
   const src = it.source;

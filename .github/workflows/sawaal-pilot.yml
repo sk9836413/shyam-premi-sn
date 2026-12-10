@@ -11,6 +11,10 @@ name: Sawaal pilot
 
 on:
   workflow_dispatch:
+    inputs:
+      items:
+        description: 'Bank items to make (JSON list; only 1 = Gita and 2 = Manas are allowed)'
+        default: '[1, 2]'
 
 permissions:
   contents: read
@@ -33,7 +37,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       matrix:
-        item: [1, 2]  # the first Gita and the first Manas item (never more: the neurons belong to production)
+        item: ${{ fromJSON(inputs.items || '[1, 2]') }}  # the first Gita and the first Manas item only (the neurons belong to production)
       max-parallel: 1
       fail-fast: false
     env:
@@ -49,8 +53,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Not in the evening production window (18:00-22:30 IST)
+      - name: Not in the evening production window (18:00-22:30 IST); items 1 and 2 only
         run: |
+          case '${{ matrix.item }}' in 1|2) ;; *) echo '::error::only bank items 1 and 2 are pilot items'; exit 1 ;; esac
           hm=$(TZ=Asia/Kolkata date +%H%M)
           if [ "$hm" -ge 1800 ] && [ "$hm" -lt 2230 ]; then echo "::error::$hm IST: the pilot never runs 18:00-22:30 IST"; exit 1; fi
 

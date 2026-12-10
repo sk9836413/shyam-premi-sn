@@ -217,6 +217,9 @@ export function buildSpec(it, { release, publish_at = SAWAAL_AT, total } = {}) {
     release, publish_at, topic: it.id, item: it.n, ...(total ? { total } : {}), slug,
     title: it.topic_roman, kicker: KICKER, playlist: PLAYLIST, voice: 'hm_omega', signoff: SIGNOFF[src], bed: 'devotional',
     style: STYLE, hook: '', cover: it.cover, no_kaggle: true,
+    // no AI-bhajan outro (music/bhajan.mjs adds 8-15 s after the voice): the format is 25-45 s (pilot 10 Dec 2026: the
+    // Gita Short's voice ended at 36.6 s, the outro made it 49 s)
+    no_bhajan: true,
     question: it.question, source: it.ref.roman, source_hi: it.ref.hi,
     deity: gita ? 'Shri Krishna / Arjun' : 'Shri Ram / Hanuman ji',
     summary: `Bhakt ka Sawaal ${it.n}: ${it.q_roman} (${it.ref.roman})`,
