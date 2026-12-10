@@ -38,7 +38,7 @@ jobs:
       - name: Weight names and shapes match the pinned code
         run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "$(python -c 'import sys; sys.path.insert(0, "animate/kaggle"); import s2v_kernel; print(s2v_kernel.DIFFUSERS)')" 'transformers>=4.51,<5' accelerate requests
+          pip install -q "$(python -c 'import sys; sys.path.insert(0, "animate/kaggle"); import s2v_kernel; print(s2v_kernel.DIFFUSERS)')" 'transformers>=4.51,<5' accelerate requests librosa soundfile ftfy
           rc=0; python animate/kaggle/s2v_keycheck.py > keycheck.json || rc=$?
           cat keycheck.json
           { echo "### Weight check"; echo; echo '```json'; head -c 6000 keycheck.json; echo; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
