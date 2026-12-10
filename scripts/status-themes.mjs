@@ -38,7 +38,7 @@ const T = (o) => ({ playlist: 'Tyohar aur Vrat Kathayein', voice: 'hf_alpha', ..
  *  20 Nov 2026: "Happy ..." 1.11x, BhaktiTube 3.75x inside the channel). Vrat days, Ekadashi, Pradosh, Sankashti,
  *  Amavasya, Purnima vrat, Kaal Bhairav, Sheetala, Pitru Paksha / Shraddh and the Khatu mela days never get "Happy";
  *  a festivals.json `happy` (true / false) overrides the theme. */
-export const HAPPY_THEMES = ['gita', 'ramsita', 'tulsi', 'lohri', 'vaikuntha', 'ganeshjayanti', 'holika', 'basant', 'mahashivratri', 'holi', 'devdeepawali', 'sankranti', 'janmotsav'];
+export const HAPPY_THEMES = ['gita', 'ramsita', 'tulsi', 'lohri', 'vaikuntha', 'ganeshjayanti', 'holika', 'basant', 'mahashivratri', 'holi', 'devdeepawali', 'sankranti', 'janmotsav', 'navvarsh'];
 
 /** Festival themes (status-engine buildFamily). */
 export const THEMES = {
@@ -371,6 +371,23 @@ export const THEMES = {
       { prompt: 'Divine darshan of Surya dev with a calm radiant golden face and a golden crown, rising in a glowing sun disc above the misty sangam on a winter sunrise, devotees in the river below offering water with folded hands seen from behind, saffron flags on the bank', animate: 'a very slow push-in, the river ripples, mist drifts slowly and the golden rays shimmer, the face stays still', deity: true, motion: 'in', hold: 6, big: 'संक्रांति स्नान', line: 'गंगा स्नान और दान', tts: 'संक्रांति पर स्नान और दान का बड़ा महत्व है।', sub: 'Sankranti par snan aur daan ka bada mahatva hai.' },
       { prompt: 'Golden sunrise over green mustard and wheat fields with a small village temple, a farmer family offering water to the sun, birds flying, the start of Uttarayan', motion: 'out', hold: 6, big: 'उत्तरायण', line: 'नई फसल, नई उम्मीद', tts: 'आज से उत्तरायण शुरू, नई फसल और नई उम्मीद।', sub: 'Aaj se Uttarayan shuru, nayi fasal aur nayi ummeed.' },
       { prompt: 'Close-up darshan of Surya dev with a radiant golden face and crown, a glowing sun disc behind his head, lotus flowers in his hands, warm sunrise colours', animate: 'a very slow push-in, the golden rays shimmer softly, the face stays still', deity: true, motion: 'pan', hold: 6, big: 'ॐ सूर्याय नमः', mantra: 'ॐ सूर्याय नमः', tts: 'ॐ सूर्याय नमः।', sub: 'Om Suryaya Namah.' },
+    ],
+  }),
+  // Naya saal 2027 (added 10 Dec 2026 for the owner's daily-reach push): 1 January is not a panchang festival, but
+  // "Happy New Year Khatu Shyam status" is what Shyam bhakt families forward on 31 Dec / 1 Jan. Khatu Shyam ji = SHEESH only.
+  navvarsh: T({
+    playlist: 'Khatu Shyam ji ki Kathayein', deity: 'Khatu Shyam ji (Naya Saal)', mantra: null, big: true,
+    wish: ['आपको और आपके परिवार को', 'नए साल की शुभकामनाएं, जय श्री श्याम 🙏'],
+    desc: 'Naye saal ki shuruaat Baba Shyam ke darshan aur aashirvaad ke saath: Shyam bhakt naye saal ki pehli subah Baba se parivar ke sukh, shanti aur samriddhi ki ardaas karte hain',
+    hashtags: ['#HappyNewYear2027', '#KhatuShyam', '#JaiShreeShyam', '#NayaSaal', '#HaareKaSahara'],
+    tags: ['Happy New Year Khatu Shyam status', 'New Year 2027 status', 'Happy New Year 2027 status', 'नया साल खाटू श्याम', 'नए साल की शुभकामनाएं', 'New Year Shyam Baba status', 'Naya saal status', 'नव वर्ष स्टेटस', 'Jai Shree Shyam', 'हारे का सहारा'],
+    scenes: [
+      { prompt: `Divine darshan of ${SHEESH}, decorated for the new year with fresh red roses, marigold garlands and white flowers, rows of glowing diyas, a festive golden sanctum`, animate: 'a very slow push-in, the diya light gently pulses and rose petals drift, the face stays still', deity: true, motion: 'in', hold: 6, big: 'जय श्री श्याम', line: 'नए साल की पहली अरदास', tts: 'नए साल में बाबा श्याम सबकी झोली खुशियों से भर दें।', sub: 'Naye saal mein Baba Shyam sabki jholi khushiyon se bhar dein.' },
+      { prompt: 'Colourful fireworks bursting in a dark night sky above a white marble Hindu temple in a small Rajasthan town, saffron flags on its spire, warm lights on the temple, a festive crowd seen from far away', animate: 'the fireworks burst and fade softly and the flags flutter', motion: 'out', hold: 6, big: 'नव वर्ष मंगलमय हो', line: 'बाबा श्याम का आशीर्वाद', tts: 'नया साल मंगलमय हो, बाबा श्याम का आशीर्वाद बना रहे।', sub: 'Naya saal mangalmay ho, Baba Shyam ka aashirvaad bana rahe.' },
+      { prompt: 'A family seen from behind offering a garland of red roses at the decorated wooden door of a temple, brass bells, warm lamps and marigold strings, a gentle festive evening', animate: 'the lamps flicker and the bells sway slightly', motion: 'out', hold: 6, big: 'परिवार पर कृपा', line: 'सुख, शांति और समृद्धि', tts: 'बाबा श्याम आपके परिवार को सुख, शांति और समृद्धि दें।', sub: 'Baba Shyam aapke parivar ko sukh, shanti aur samriddhi dein.' },
+      { prompt: `Close-up darshan of ${SHEESH}, with a fresh gajra of white flowers and peacock feathers, a soft golden glow, lit diyas in front`, animate: 'a very slow push-in, the golden glow pulses softly, the face stays still', deity: true, motion: 'in', hold: 6, big: 'हारे का सहारा', line: 'हर साल, हर पल साथ', tts: 'हारे का सहारा, बाबा श्याम हमारा!', sub: 'Haare ka sahara, Baba Shyam hamara!' },
+      { prompt: 'Devotees seen from behind with folded hands lighting clay diyas on the white stone steps of a temple at the first sunrise of the year, soft golden mist, marigold flowers, peaceful', animate: 'the diya flames flicker and the morning mist drifts slowly', motion: 'pan', hold: 6, big: 'पहली सुबह, पहला दर्शन', line: 'नए साल की शुरुआत बाबा के नाम', tts: 'नए साल की शुरुआत, बाबा श्याम के दर्शन से।', sub: 'Naye saal ki shuruaat, Baba Shyam ke darshan se.' },
+      { prompt: `Darshan of ${SHEESH}, at night with rows of lit diyas and soft golden light, rose petals in front, a devotional glow`, animate: 'the diya flames flicker and petals drift gently, the face stays still', deity: true, motion: 'pan', hold: 6, big: 'जय श्री श्याम', line: 'नया साल मुबारक हो', tts: 'जय श्री श्याम! आप सबको नया साल मुबारक हो।', sub: 'Jai Shree Shyam! Aap sabko naya saal mubarak ho.' },
     ],
   }),
 };

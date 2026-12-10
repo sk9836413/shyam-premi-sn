@@ -48,7 +48,7 @@ const NAMES = new RegExp('\\b(' + [
   'shrinathji', 'sanwaliya', 'tirupati', 'vaishno', 'kamakhya', 'char dham', 'ashtavinayak',
   // festival status Shorts (scripts/status-engine.mjs, automation/festivals.json) and the weekday day status Shorts
   'nahay', 'pradosh', 'sankashti', 'sakat', 'bhairav', 'kalbhairav', 'vivah', 'gita', 'lohri', 'sankranti', 'makar', 'uthani',
-  'gopashtami', 'akshaya', 'amla', 'vaikuntha', 'baikunth', 'santoshi', 'gyaras', 'somvar', 'mangalvar', 'budhvar', 'guruvar', 'shukravar', 'shanivar', 'ravivar',
+  'gopashtami', 'new ?year', 'naya saal', 'nav ?varsh', 'akshaya', 'amla', 'vaikuntha', 'baikunth', 'santoshi', 'gyaras', 'somvar', 'mangalvar', 'budhvar', 'guruvar', 'shukravar', 'shanivar', 'ravivar',
   // Feb-Mar 2027 rows (festivals.json, 20 Nov 2026)
   'basant', 'vasant', 'mahashivratri', 'holika', 'sheetala', 'basoda', 'mauni', 'somvati', 'phalgun',
   // season countdown names (festivals.json `season`, 20 Nov 2026): other searched spellings

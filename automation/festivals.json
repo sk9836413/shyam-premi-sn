@@ -639,6 +639,95 @@
       "small": true
     },
     {
+      "date": "2027-01-01",
+      "key": "naya-saal-2027",
+      "tier": "big",
+      "theme": "navvarsh",
+      "happy": true,
+      "lead": [
+        2
+      ],
+      "label": "Naya Saal 2027 (New Year, 1 January)",
+      "names": [
+        {
+          "en": "New Year Khatu Shyam",
+          "hi": "नया साल"
+        },
+        {
+          "en": "New Year Shyam Baba",
+          "hi": "नव वर्ष श्याम बाबा"
+        },
+        {
+          "en": "New Year Jai Shree Shyam",
+          "hi": "नए साल की पहली सुबह"
+        }
+      ],
+      "variants": [
+        {
+          "slot": "eve",
+          "offset": -1,
+          "at": "20:00",
+          "picks": [
+            5,
+            1,
+            3
+          ],
+          "name": {
+            "en": "New Year Khatu Shyam",
+            "hi": "नया साल खाटू श्याम"
+          },
+          "hook": {
+            "hi": "कल से नया साल, जय श्री श्याम 🙏",
+            "say": "कल से नया साल, जय श्री श्याम!",
+            "roman": "Kal se naya saal, Jai Shree Shyam 🙏"
+          }
+        },
+        {
+          "slot": "status",
+          "offset": 0,
+          "at": "00:30",
+          "picks": [
+            3,
+            1,
+            2
+          ],
+          "name": {
+            "en": "New Year Shyam Baba",
+            "hi": "नव वर्ष श्याम बाबा"
+          },
+          "hook": {
+            "hi": "नया साल मुबारक, जय श्री श्याम 🙏",
+            "say": "नया साल मुबारक, जय श्री श्याम!",
+            "roman": "Naya saal mubarak, Jai Shree Shyam 🙏"
+          }
+        },
+        {
+          "slot": "statusday",
+          "offset": 0,
+          "at": "07:30",
+          "picks": [
+            4,
+            0,
+            2
+          ],
+          "name": {
+            "en": "New Year Jai Shree Shyam",
+            "hi": "नए साल की पहली सुबह"
+          },
+          "hook": {
+            "hi": "नए साल की पहली सुबह 🙏",
+            "say": "नए साल की पहली सुबह!",
+            "roman": "Naye saal ki pehli subah 🙏"
+          }
+        }
+      ],
+      "sources": [
+        "T: timeanddate.com/holidays/india/new-year-day?year=2027: Friday 1 January 2027",
+        "Gregorian calendar: New Year Day is 1 January every year (not a panchang festival; no panchang source needed)"
+      ],
+      "note": "10 Dec 2026 (owner: daily 10K reach on every platform this month): festival status Shorts are the channel best format (avg 226 views 23 Nov-6 Dec); New Year status is what Shyam bhakt families forward on 31 Dec / 1 Jan. Own variants and hooks; one lead variant 2 days before (30 Dec, extra to the day status). Lead picks = scenes 0-2 (DEFAULT_PICKS), so those three suit an advance wish."
+    },
+    {
       "date": "2027-01-03",
       "key": "saphala-ekadashi",
       "tier": "status",

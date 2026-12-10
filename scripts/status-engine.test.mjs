@@ -364,7 +364,7 @@ describe('lead time (owner, 1 Dec 2026: festival and Ekadashi status 2-3 days ea
       const leads = placements([f]).filter((p) => p.lead);
       const own = f.variants || [];
       if (f.lead === false || (f.variants && f.tier !== 'big')) { assert.equal(leads.length, 0, f.key); continue; }
-      const want = LEAD_DAYS[f.tier].filter((d) => !own.some((v) => v.offset === -d));
+      const want = (Array.isArray(f.lead) ? f.lead : LEAD_DAYS[f.tier]).filter((d) => !own.some((v) => v.offset === -d)); // festivals.json `lead: [..]` overrides (Naya Saal 2027: [2])
       assert.deepEqual(leads.map((p) => -p.offset), want, f.key);
       for (const p of leads) { assert.equal(p.slot, 'statusday'); assert.equal(p.at, STATUSDAY_AT); assert.ok(!p.countdown); }
     }
