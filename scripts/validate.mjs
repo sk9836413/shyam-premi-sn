@@ -26,6 +26,7 @@ const PLAYLISTS = ['Khatu Shyam ji ki Kathayein', 'Shiv ji ki Kathayein', 'Hanum
   'Ramayan Ke Rochak Tathya', // the Ramayan series (owner, 24 Nov 2026; STORY.md section 11)
   'Bhakt aur Bhagwan Ki Kahani', // the bhakt katha series (owner, 4 Dec 2026; STORY.md section 13)
   'Jab... | Pauranik Katha ke Bade Pal', // the "जब…" moment series (owner, 5 Dec 2026; STORY.md section 14)
+  'Bhakt ka Sawaal', // a devotee's question, the Gita / Manas answer (owner, 9 Dec 2026; STORY.md section 15)
   // deity / festival playlists for search (1 Dec 2026): the daily Dadi darshan series and the Khatu Phalgun mela
   'Rani Sati Dadi ji ke Darshan', 'Dhandhan Dadi ji ke Darshan', 'Khatu Shyam Phalgun Mela'];
 
@@ -244,6 +245,34 @@ if (s.format === 'loop') {
 // fact cited (the existing facts-source rule: 2 URLs, one not Wikipedia/a blog), folk versions labelled, no invented
 // numbers, variants story (2-2.5 min) / kyun (45-60 s) / list (40-50 s) / gita (45-60 s), art A/B. The facts rules are
 // in scripts/facts.mjs (unit-tested); the channel's hook, opening, cover and title formulas apply as for every Short.
+// ---- "Bhakt ka Sawaal" Short (story/facts/<release>-sawaal-NN-<topic>.json; scripts/sawaal-series.mjs, STORY.md section 15) ----
+// Built from automation/sawaal-bank.json, so every shown or spoken word is the bank's (scripts/sawaal-rules.mjs: the
+// question first, ONE verse exactly as on its source pages with its reference, the meaning, the steps, the content and
+// picture rules, 25-45 s). Its title puts the Hindi question first (owner, 9 Dec 2026), so the facts hook / opening /
+// cover / title formulas below do not apply to it; the channel-wide checks (voice, playlist, tags, captions, bait) do.
+if (s.format === 'facts' && s.series === 'sawaal') {
+  const { checkSawaalSpec } = await import('./sawaal-rules.mjs');
+  const { loadSeries } = await import('./sawaal-series.mjs');
+  for (const p of checkSawaalSpec(s, loadSeries('.'))) problems.push(p);
+  need(['hm_omega', 'hf_alpha'].includes(s.voice), 'voice must be hm_omega or hf_alpha');
+  need(PLAYLISTS.includes(s.playlist), `playlist must be one of: ${PLAYLISTS.join(', ')}`);
+  const c = String(s.cover || '').trim();
+  need(c && DEVANAGARI.test(c) && c.split(/\s+/).length <= 4 && c.length <= 24, 'cover: 1-4 big Devanagari words, max 24 characters (the thumbnail)');
+  const tags = (s.youtube_tags || '').split(',').map((t) => t.trim()).filter(Boolean);
+  need(tags.length >= 10 && tags.length <= 15 && DEVANAGARI.test(s.youtube_tags || ''), `youtube_tags: 10-15 search phrases, about half Devanagari (has ${tags.length})`);
+  need(!/[<>]/.test((s.youtube_title || '') + (s.youtube_description || '') + (s.youtube_tags || '')), 'YouTube fields must not contain < or >');
+  need(s.instagram_caption && s.instagram_caption.length <= 2200 && !DEVANAGARI.test(s.instagram_caption), 'instagram_caption: Roman, 1-2200 characters');
+  need((s.facebook_caption || '').trim(), 'facebook_caption: the Facebook template (STORY.md "Facebook caption")');
+  need(!BAIT.test(JSON.stringify(s)), 'remove engagement bait, fear or money/miracle promises');
+  if (problems.length) {
+    console.log(problems.map((p) => `- ${p}`).join('\n'));
+    process.exit(1);
+  }
+  const { estimateSeconds } = await import('./facts.mjs');
+  console.log(`OK: ${file} (Bhakt ka Sawaal ${s.topic}, ${s.scenes.length} scenes, ~${Math.round(estimateSeconds(s.scenes))} s)`);
+  process.exit(0);
+}
+
 if (s.format === 'facts') {
   const { checkFactsSpec } = await import('./facts.mjs');
   if (s.series === 'jab') {

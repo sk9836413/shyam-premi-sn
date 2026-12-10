@@ -1,0 +1,1599 @@
+{
+  "series": "Bhakt ka Sawaal",
+  "about": "भक्त का सवाल, गीता/मानस का जवाब (STORY.md section 15; scripts/sawaal-series.mjs). Every verse was copied from its source page and is checked against it by `node scripts/sawaal-series.mjs verify`; a verse that cannot be verified does not go in the bank.",
+  "checked": "2026-12-09",
+  "sources": {
+    "gita": "IIT Kanpur Gita Supersite: heritage.iitk.ac.in/SBG/<ch>.<verse> and old.gitasupersite.in (same text on both, checked).",
+    "manas": "IIT Kanpur Ramcharitmanas text: heritage.iitk.ac.in/RCM/<kand>.<doha> and manas.gitasupersite.in (same text on both, checked; kand / doha numbering as in the Gita Press edition). No HTML text published by Gita Press itself was found online (gitapress.org offers PDFs only)."
+  },
+  "items": [
+    {
+      "id": "sawaal-01-gussa",
+      "n": 1,
+      "source": "gita",
+      "topic": "gussa",
+      "topic_roman": "Gussa",
+      "topic_hi": "गुस्सा",
+      "cover": "गुस्सा कैसे रोकें?",
+      "question": "गुस्सा बहुत आता है, क्या करूँ?",
+      "q_roman": "Gussa bahut aata hai, kya karun?",
+      "ref": {
+        "chapter": 2,
+        "verse": 63,
+        "hi": "श्रीमद्भगवद्गीता 2.63",
+        "roman": "Bhagavad Gita 2.63"
+      },
+      "verse": "क्रोधाद्भवति संमोहः संमोहात्स्मृतिविभ्रमः।\nस्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति।।",
+      "meaning": "क्रोध से मन में भ्रम होता है। भ्रम से याद और समझ खो जाती है, और इंसान अपना ही नुकसान कर बैठता है।",
+      "steps": [
+        "गुस्सा आए तो दस तक गिनिए, फिर बोलिए।",
+        "उस जगह से थोड़ी देर हट जाइए, ठंडा पानी पीजिए।",
+        "रोज़ सुबह पाँच मिनट शांत बैठकर नाम जप कीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/2.63",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=2&field_nsutra_value=63"
+    },
+    {
+      "id": "sawaal-02-kismat-ya-mehnat",
+      "n": 2,
+      "source": "manas",
+      "topic": "kismat-ya-mehnat",
+      "topic_roman": "Kismat ya mehnat",
+      "topic_hi": "किस्मत या मेहनत",
+      "cover": "किस्मत या मेहनत?",
+      "question": "सब किस्मत पर छोड़ दूँ, क्या ये सही है?",
+      "q_roman": "Sab kismat par chhod doon, kya ye sahi hai?",
+      "ref": {
+        "kand": 5,
+        "doha": 51,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, सुंदरकांड 51 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Sundar Kand 51 (chaupai)"
+      },
+      "verse": "कादर मन कहुँ एक अधारा।\nदैव दैव आलसी पुकारा।।",
+      "meaning": "डरपोक मन का एक ही सहारा होता है, भाग्य। आलसी इंसान ही बार-बार भाग्य-भाग्य पुकारता है।",
+      "steps": [
+        "जो काम हाथ में है, आज ही शुरू कीजिए।",
+        "भगवान को याद करके पूरी मेहनत कीजिए।",
+        "नतीजा प्रभु पर छोड़िए, कोशिश अपने हाथ में रखिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/5.51",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=5&tid_1=11&tid_2=8&page=0%2C50"
+    },
+    {
+      "id": "sawaal-03-result-ka-darr",
+      "n": 3,
+      "source": "gita",
+      "topic": "result-ka-darr",
+      "topic_roman": "Result ka darr",
+      "topic_hi": "रिज़ल्ट का डर",
+      "cover": "रिज़ल्ट का डर?",
+      "question": "रिज़ल्ट का डर सताता है, क्या करूँ?",
+      "q_roman": "Result ka darr satata hai, kya karun?",
+      "ref": {
+        "chapter": 2,
+        "verse": 47,
+        "hi": "श्रीमद्भगवद्गीता 2.47",
+        "roman": "Bhagavad Gita 2.47"
+      },
+      "verse": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि।।",
+      "meaning": "तुम्हारा अधिकार सिर्फ़ कर्म करने में है, फल में नहीं। फल की चिंता छोड़ो, पर कर्म करना भी मत छोड़ो।",
+      "steps": [
+        "आज की पढ़ाई का लक्ष्य छोटा और साफ़ रखिए।",
+        "बार-बार नतीजा सोचने के बजाय अगला पाठ पढ़िए।",
+        "पढ़ाई से पहले दो मिनट प्रभु को याद कीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/2.47",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=2&field_nsutra_value=47"
+    },
+    {
+      "id": "sawaal-04-ghar-mein-kalesh",
+      "n": 4,
+      "source": "manas",
+      "topic": "ghar-mein-kalesh",
+      "topic_roman": "Ghar mein kalesh",
+      "topic_hi": "घर में कलेश",
+      "cover": "घर में कलेश?",
+      "question": "घर में रोज़ कलेश होता है, क्या करूँ?",
+      "q_roman": "Ghar mein roz kalesh hota hai, kya karun?",
+      "ref": {
+        "kand": 5,
+        "doha": 40,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, सुंदरकांड 40 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Sundar Kand 40 (chaupai)"
+      },
+      "verse": "जहाँ सुमति तहँ संपति नाना।\nजहाँ कुमति तहँ बिपति निदाना।।",
+      "meaning": "जहाँ अच्छी समझ होती है, वहाँ तरह-तरह की खुशहाली होती है। जहाँ बुरी समझ है, वहाँ अंत में विपत्ति आती है।",
+      "steps": [
+        "बहस बढ़े तो उस वक्त चुप रहिए, बाद में शांति से बात कीजिए।",
+        "दिन में एक बार पूरा परिवार साथ बैठकर खाना खाए।",
+        "शाम को घर में मिलकर दीया जलाइए और भजन कीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/5.40",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=5&tid_1=11&tid_2=8&page=0%2C39"
+    },
+    {
+      "id": "sawaal-05-puja-mein-mann",
+      "n": 5,
+      "source": "gita",
+      "topic": "puja-mein-mann",
+      "topic_roman": "Pooja mein mann",
+      "topic_hi": "पूजा में मन",
+      "cover": "पूजा में मन भटके?",
+      "question": "पूजा में मन भटकता है, क्या करूँ?",
+      "q_roman": "Pooja mein mann bhatakta hai, kya karun?",
+      "ref": {
+        "chapter": 6,
+        "verse": 26,
+        "hi": "श्रीमद्भगवद्गीता 6.26",
+        "roman": "Bhagavad Gita 6.26"
+      },
+      "verse": "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम्।\nततस्ततो नियम्यैतदात्मन्येव वशं नयेत्।।",
+      "meaning": "यह चंचल मन जहाँ-जहाँ भागे, वहाँ-वहाँ से उसे लौटाकर फिर भगवान में लगाओ।",
+      "steps": [
+        "पूजा का समय और जगह रोज़ एक ही रखिए।",
+        "मन भटके तो खुद को डाँटिए मत, धीरे से वापस लाइए।",
+        "पाँच मिनट से शुरू कीजिए, फिर समय बढ़ाइए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/6.26",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=6&field_nsutra_value=26"
+    },
+    {
+      "id": "sawaal-06-mata-pita-ka-aadar",
+      "n": 6,
+      "source": "manas",
+      "topic": "mata-pita-ka-aadar",
+      "topic_roman": "Mata-pita ka aadar",
+      "topic_hi": "माता-पिता का आदर",
+      "cover": "माता-पिता का आदर",
+      "question": "माता-पिता का आदर कैसे करूँ?",
+      "q_roman": "Mata-pita ka aadar kaise karun?",
+      "ref": {
+        "kand": 1,
+        "doha": 205,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, बालकांड 205 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Baal Kand 205 (chaupai)"
+      },
+      "verse": "प्रातकाल उठि कै रघुनाथा।\nमातु पिता गुरु नावहिं माथा।।",
+      "meaning": "प्रभु राम खुद सुबह उठकर सबसे पहले माता, पिता और गुरु को सिर झुकाकर प्रणाम करते थे।",
+      "steps": [
+        "सुबह उठकर माता-पिता के पैर छूकर प्रणाम कीजिए।",
+        "दिन में एक बार उनसे प्यार से हाल पूछिए।",
+        "उनकी बात पूरी सुनिए, बीच में मत टोकिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/1.205",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=1&tid_1=11&tid_2=8&page=0%2C204"
+    },
+    {
+      "id": "sawaal-07-bura-samay",
+      "n": 7,
+      "source": "gita",
+      "topic": "bura-samay",
+      "topic_roman": "Bura samay",
+      "topic_hi": "बुरा समय",
+      "cover": "बुरा समय कब बीतेगा?",
+      "question": "बुरा समय चल रहा है, कब बीतेगा?",
+      "q_roman": "Bura samay chal raha hai, kab beetega?",
+      "ref": {
+        "chapter": 2,
+        "verse": 14,
+        "hi": "श्रीमद्भगवद्गीता 2.14",
+        "roman": "Bhagavad Gita 2.14"
+      },
+      "verse": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः।\nआगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत।।",
+      "meaning": "सर्दी-गर्मी की तरह सुख और दुख भी आते-जाते रहते हैं, हमेशा नहीं टिकते। इन्हें धीरज से सहन करो।",
+      "steps": [
+        "रोज़ एक छोटा काम पूरा कीजिए, जो आपके हाथ में है।",
+        "अपनों से मन की बात कहिए, अकेले मत घुटिए।",
+        "सुबह-शाम प्रभु का नाम लेकर दिन शुरू कीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/2.14",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=2&field_nsutra_value=14"
+    },
+    {
+      "id": "sawaal-08-dosh-kiska",
+      "n": 8,
+      "source": "manas",
+      "topic": "dosh-kiska",
+      "topic_roman": "Doosron ko dosh",
+      "topic_hi": "दूसरों को दोष",
+      "cover": "दुख का ज़िम्मेदार कौन?",
+      "question": "मेरे दुख का ज़िम्मेदार कौन है?",
+      "q_roman": "Mere dukh ka zimmedar kaun hai?",
+      "ref": {
+        "kand": 2,
+        "doha": 92,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, अयोध्याकांड 92 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Ayodhya Kand 92 (chaupai)"
+      },
+      "verse": "काहु न कोउ सुख दुख कर दाता।\nनिज कृत करम भोग सबु भ्राता।।",
+      "meaning": "कोई किसी को सुख या दुख नहीं देता। हर इंसान अपने ही किए कर्मों का फल भोगता है।",
+      "steps": [
+        "दूसरों को दोष देने से पहले अपना हिस्सा देखिए।",
+        "आज से एक अच्छा काम रोज़ जोड़िए।",
+        "जो बीत गया उसे सबक बनाइए, बोझ नहीं।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/2.92",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=2&tid_1=11&tid_2=8&page=0%2C91"
+    },
+    {
+      "id": "sawaal-09-mobile-ki-aadat",
+      "n": 9,
+      "source": "gita",
+      "topic": "mobile-ki-aadat",
+      "topic_roman": "Mobile ki aadat",
+      "topic_hi": "मोबाइल की आदत",
+      "cover": "मोबाइल की आदत?",
+      "question": "मोबाइल की आदत छूटती नहीं, क्या करूँ?",
+      "q_roman": "Mobile ki aadat chhootti nahi, kya karun?",
+      "ref": {
+        "chapter": 2,
+        "verse": 62,
+        "hi": "श्रीमद्भगवद्गीता 2.62",
+        "roman": "Bhagavad Gita 2.62"
+      },
+      "verse": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते।\nसङ्गात् संजायते कामः कामात्क्रोधोऽभिजायते।।",
+      "meaning": "जिस चीज़ को बार-बार सोचते हैं, उससे लगाव हो जाता है। लगाव से चाहत, और चाहत से गुस्सा पैदा होता है।",
+      "steps": [
+        "सोने से एक घंटा पहले फ़ोन दूर रख दीजिए।",
+        "बेकार के नोटिफ़िकेशन बंद कर दीजिए।",
+        "खाली समय में फ़ोन की जगह भजन या किताब चुनिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/2.62",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=2&field_nsutra_value=62"
+    },
+    {
+      "id": "sawaal-10-mata-pita-ki-baat",
+      "n": 10,
+      "source": "manas",
+      "topic": "mata-pita-ki-baat",
+      "topic_roman": "Mata-pita ki baat",
+      "topic_hi": "माता-पिता की बात",
+      "cover": "माता-पिता की बात",
+      "question": "माता-पिता की बात मानना क्यों ज़रूरी है?",
+      "q_roman": "Mata-pita ki baat maanna kyon zaroori hai?",
+      "ref": {
+        "kand": 2,
+        "doha": 41,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, अयोध्याकांड 41 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Ayodhya Kand 41 (chaupai)"
+      },
+      "verse": "सुनु जननी सोइ सुतु बड़भागी।\nजो पितु मातु बचन अनुरागी।।",
+      "meaning": "प्रभु राम ने कहा, वही संतान सच में बड़भागी है, जो माता-पिता के वचनों से प्रेम करती है।",
+      "steps": [
+        "उनकी बात से असहमत हों, तो भी आदर से कहिए।",
+        "हर हफ़्ते उनके साथ थोड़ा समय बिताइए।",
+        "उनकी छोटी-छोटी ज़रूरतों का ध्यान रखिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/2.41",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=2&tid_1=11&tid_2=8&page=0%2C40"
+    },
+    {
+      "id": "sawaal-11-aalas",
+      "n": 11,
+      "source": "gita",
+      "topic": "aalas",
+      "topic_roman": "Aalas",
+      "topic_hi": "आलस",
+      "cover": "आलस कैसे भगाएँ?",
+      "question": "आलस बहुत आता है, काम टालता हूँ?",
+      "q_roman": "Aalas bahut aata hai, kaam taalta hoon?",
+      "ref": {
+        "chapter": 3,
+        "verse": 8,
+        "hi": "श्रीमद्भगवद्गीता 3.8",
+        "roman": "Bhagavad Gita 3.8"
+      },
+      "verse": "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः।\nशरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः।।",
+      "meaning": "अपना तय कर्म करो, क्योंकि कर्म न करने से कर्म करना श्रेष्ठ है। बिना कर्म के तो शरीर भी नहीं चलता।",
+      "steps": [
+        "सुबह का पहला काम दो मिनट में शुरू कर दीजिए।",
+        "बड़े काम को छोटे-छोटे हिस्सों में बाँटिए।",
+        "रात को कल के तीन काम लिख लीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/3.8",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=3&field_nsutra_value=8"
+    },
+    {
+      "id": "sawaal-12-mann-na-lage-tab-bhi",
+      "n": 12,
+      "source": "manas",
+      "topic": "mann-na-lage-tab-bhi",
+      "topic_roman": "Mann na lage tab bhi",
+      "topic_hi": "नाम जप",
+      "cover": "मन न लगे तो?",
+      "question": "पूजा में मन नहीं लगता, फिर भी करूँ?",
+      "q_roman": "Pooja mein mann nahi lagta, phir bhi karun?",
+      "ref": {
+        "kand": 1,
+        "doha": 28,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, बालकांड 28 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Baal Kand 28 (chaupai)"
+      },
+      "verse": "भायँ कुभायँ अनख आलसहूँ।\nनाम जपत मंगल दिसि दसहूँ।।",
+      "meaning": "नाम जपने से दसों दिशाओं में मंगल होता है। अच्छे भाव से जपें या बुरे भाव से, गुस्से में या आलस में भी।",
+      "steps": [
+        "मन लगे या न लगे, रोज़ थोड़ा नाम जप कीजिए।",
+        "चलते-फिरते भी मन में राम नाम दोहराइए।",
+        "जप की गिनती से ज़्यादा नियम पर ध्यान दीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/1.28",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=1&tid_1=11&tid_2=8&page=0%2C27"
+    },
+    {
+      "id": "sawaal-13-asafalta-ka-darr",
+      "n": 13,
+      "source": "gita",
+      "topic": "asafalta-ka-darr",
+      "topic_roman": "Asafalta ka darr",
+      "topic_hi": "असफलता का डर",
+      "cover": "असफलता का डर?",
+      "question": "मेहनत के बाद भी असफलता का डर है?",
+      "q_roman": "Mehnat ke baad bhi asafalta ka darr hai?",
+      "ref": {
+        "chapter": 2,
+        "verse": 48,
+        "hi": "श्रीमद्भगवद्गीता 2.48",
+        "roman": "Bhagavad Gita 2.48"
+      },
+      "verse": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय।\nसिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते।।",
+      "meaning": "आसक्ति छोड़कर कर्म करो। सफलता मिले या असफलता, दोनों में मन को सम रखो, इसी समता को योग कहते हैं।",
+      "steps": [
+        "काम पर ध्यान दीजिए, दूसरों से तुलना पर नहीं।",
+        "हर दिन अपनी कोशिश को खुद परखिए।",
+        "नतीजा जो भी हो, उससे सीखकर आगे बढ़िए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/2.48",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=2&field_nsutra_value=48"
+    },
+    {
+      "id": "sawaal-14-dost-ka-dhokha",
+      "n": 14,
+      "source": "manas",
+      "topic": "dost-ka-dhokha",
+      "topic_roman": "Dost ka dhokha",
+      "topic_hi": "दोस्त का धोखा",
+      "cover": "दोस्त ने धोखा दिया?",
+      "question": "दोस्त ने धोखा दिया, अब क्या करूँ?",
+      "q_roman": "Dost ne dhokha diya, ab kya karun?",
+      "ref": {
+        "kand": 4,
+        "doha": 7,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, किष्किंधाकांड 7 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Kishkindha Kand 7 (chaupai)"
+      },
+      "verse": "आगें कह मृदु बचन बनाई।\nपाछें अनहित मन कुटिलाई।।",
+      "meaning": "ऐसा मित्र सामने मीठी बातें बनाकर कहता है, और पीठ पीछे बुरा सोचता है। उसके मन में कुटिलता होती है।",
+      "steps": [
+        "बदले की भावना मत पालिए, दूरी बना लीजिए।",
+        "सबको एक जैसा मत मानिए, सच्चे लोग भी हैं।",
+        "अपना मन साफ़ रखिए, प्रभु पर भरोसा रखिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/4.7",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=4&tid_1=11&tid_2=8&page=0%2C6"
+    },
+    {
+      "id": "sawaal-15-chanchal-mann",
+      "n": 15,
+      "source": "gita",
+      "topic": "chanchal-mann",
+      "topic_roman": "Chanchal mann",
+      "topic_hi": "चंचल मन",
+      "cover": "मन काबू कैसे हो?",
+      "question": "मन बहुत चंचल है, काबू कैसे करूँ?",
+      "q_roman": "Mann bahut chanchal hai, kaabu kaise karun?",
+      "ref": {
+        "chapter": 6,
+        "verse": 35,
+        "hi": "श्रीमद्भगवद्गीता 6.35",
+        "roman": "Bhagavad Gita 6.35"
+      },
+      "verse": "असंशयं महाबाहो मनो दुर्निग्रहं चलं।\nअभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते।।",
+      "meaning": "बेशक मन चंचल है और इसे रोकना कठिन है। पर अभ्यास और वैराग्य से यह वश में आ जाता है।",
+      "steps": [
+        "रोज़ एक ही समय पर पाँच मिनट ध्यान कीजिए।",
+        "एक समय में एक ही काम पूरे मन से कीजिए।",
+        "बेकार की चीज़ों से धीरे-धीरे दूरी बनाइए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/6.35",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=6&field_nsutra_value=35"
+    },
+    {
+      "id": "sawaal-16-bachche-baat-na-maanein",
+      "n": 16,
+      "source": "gita",
+      "topic": "bachche-baat-na-maanein",
+      "topic_roman": "Bachche aur sanskar",
+      "topic_hi": "बच्चों के संस्कार",
+      "cover": "बच्चे बात न मानें?",
+      "question": "बच्चे बात नहीं मानते, क्या करूँ?",
+      "q_roman": "Bachche baat nahi maante, kya karun?",
+      "ref": {
+        "chapter": 3,
+        "verse": 21,
+        "hi": "श्रीमद्भगवद्गीता 3.21",
+        "roman": "Bhagavad Gita 3.21"
+      },
+      "verse": "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः।\nस यत्प्रमाणं कुरुते लोकस्तदनुवर्तते।।",
+      "meaning": "बड़े लोग जैसा आचरण करते हैं, बाकी लोग भी वैसा ही करते हैं। वे जो मिसाल रखते हैं, लोग उसी पर चलते हैं।",
+      "steps": [
+        "जो आदत बच्चों में चाहिए, पहले खुद अपनाइए।",
+        "डाँटने से पहले प्यार से कारण समझाइए।",
+        "रोज़ थोड़ा समय बच्चों के साथ पूजा या कहानी में बिताइए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/3.21",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=3&field_nsutra_value=21"
+    },
+    {
+      "id": "sawaal-17-nayi-shuruaat",
+      "n": 17,
+      "source": "manas",
+      "topic": "nayi-shuruaat",
+      "topic_roman": "Nayi shuruaat",
+      "topic_hi": "नई शुरुआत",
+      "cover": "नई शुरुआत का डर?",
+      "question": "नया काम शुरू करते डर लगता है?",
+      "q_roman": "Naya kaam shuru karte darr lagta hai?",
+      "ref": {
+        "kand": 5,
+        "doha": 5,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, सुंदरकांड 5 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Sundar Kand 5 (chaupai)"
+      },
+      "verse": "प्रबिसि नगर कीजे सब काजा।\nहृदयँ राखि कौसलपुर राजा।।",
+      "meaning": "हृदय में अयोध्या के राजा, प्रभु राम को रखकर, नगर में प्रवेश करो और सारे काम करो।",
+      "steps": [
+        "काम शुरू करने से पहले प्रभु को याद कीजिए।",
+        "पहला छोटा कदम आज ही उठाइए।",
+        "जानकार लोगों से सलाह लेकर तैयारी कीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/5.5",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=5&tid_1=11&tid_2=8&page=0%2C4"
+    },
+    {
+      "id": "sawaal-18-jalan",
+      "n": 18,
+      "source": "gita",
+      "topic": "jalan",
+      "topic_roman": "Jalan",
+      "topic_hi": "जलन",
+      "cover": "जलन कैसे मिटे?",
+      "question": "किसी से जलन होती है, क्या करूँ?",
+      "q_roman": "Kisi se jalan hoti hai, kya karun?",
+      "ref": {
+        "chapter": 12,
+        "verse": 13,
+        "hi": "श्रीमद्भगवद्गीता 12.13",
+        "roman": "Bhagavad Gita 12.13"
+      },
+      "verse": "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च।\nनिर्ममो निरहङ्कारः समदुःखसुखः क्षमी।।",
+      "meaning": "सच्चा भक्त किसी से द्वेष नहीं करता। वह सबका मित्र और दयालु होता है, ममता और अहंकार से दूर रहता है।",
+      "steps": [
+        "जिससे जलन हो, उसकी भलाई के लिए मन में प्रार्थना कीजिए।",
+        "अपनी तुलना कल के खुद से कीजिए, दूसरों से नहीं।",
+        "रोज़ तीन चीज़ों के लिए धन्यवाद कहिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/12.13",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=12&field_nsutra_value=13"
+    },
+    {
+      "id": "sawaal-19-ghamand",
+      "n": 19,
+      "source": "manas",
+      "topic": "ghamand",
+      "topic_roman": "Ghamand",
+      "topic_hi": "घमंड",
+      "cover": "घमंड कैसे छूटे?",
+      "question": "तारीफ़ मिलते ही घमंड आ जाता है?",
+      "q_roman": "Taareef milte hi ghamand aa jata hai?",
+      "ref": {
+        "kand": 5,
+        "doha": 33,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, सुंदरकांड 33 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Sundar Kand 33 (chaupai)"
+      },
+      "verse": "सो सब तव प्रताप रघुराई।\nनाथ न कछू मोरि प्रभुताई।।",
+      "meaning": "लंका से लौटकर हनुमान जी ने प्रभु राम से कहा। यह सब आपका प्रताप है, इसमें मेरी कोई बड़ाई नहीं।",
+      "steps": [
+        "सफलता मिले तो सबसे पहले भगवान का धन्यवाद कीजिए।",
+        "अपनी टीम और परिवार को भी श्रेय दीजिए।",
+        "रोज़ किसी से कुछ नया सीखने का मन रखिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/5.33",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=5&tid_1=11&tid_2=8&page=0%2C32"
+    },
+    {
+      "id": "sawaal-20-kadwi-vani",
+      "n": 20,
+      "source": "gita",
+      "topic": "kadwi-vani",
+      "topic_roman": "Kadwi vani",
+      "topic_hi": "कड़वी वाणी",
+      "cover": "कड़वा बोल देते हैं?",
+      "question": "गुस्से में कड़वा बोल देता हूँ?",
+      "q_roman": "Gusse mein kadwa bol deta hoon?",
+      "ref": {
+        "chapter": 17,
+        "verse": 15,
+        "hi": "श्रीमद्भगवद्गीता 17.15",
+        "roman": "Bhagavad Gita 17.15"
+      },
+      "verse": "अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत्।\nस्वाध्यायाभ्यसनं चैव वाङ्मयं तप उच्यते।।",
+      "meaning": "ऐसी बात बोलो जो किसी को दुख न दे, सच हो, प्रिय हो और भला करे। यही वाणी का तप है।",
+      "steps": [
+        "बोलने से पहले एक पल रुककर सोचिए।",
+        "शिकायत भी नरम शब्दों में कहिए।",
+        "कड़वा बोल गए हों तो उसी दिन माफ़ी माँगिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/17.15",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=17&field_nsutra_value=15"
+    },
+    {
+      "id": "sawaal-21-tulna",
+      "n": 21,
+      "source": "manas",
+      "topic": "tulna",
+      "topic_roman": "Tulna aur santosh",
+      "topic_hi": "तुलना और संतोष",
+      "cover": "तुलना से दुख?",
+      "question": "दूसरों से तुलना करके दुखी होता हूँ?",
+      "q_roman": "Doosron se tulna karke dukhi hota hoon?",
+      "ref": {
+        "kand": 7,
+        "doha": 46,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, उत्तरकांड 46 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Uttar Kand 46 (chaupai)"
+      },
+      "verse": "सरल सुभाव न मन कुटिलाई।\nजथा लाभ संतोष सदाई।।",
+      "meaning": "स्वभाव सरल हो, मन में कुटिलता न हो। जो मिला है उसमें हमेशा संतोष रहे, यही भक्त की पहचान है।",
+      "steps": [
+        "दूसरों की चमक-दमक से अपनी ज़िंदगी मत नापिए।",
+        "जो है उसके लिए रोज़ धन्यवाद कहिए।",
+        "आगे बढ़ने की मेहनत कीजिए, पर जलन के बिना।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/7.46",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=7&tid_1=11&tid_2=8&page=0%2C45"
+    },
+    {
+      "id": "sawaal-22-haar-ka-darr",
+      "n": 22,
+      "source": "gita",
+      "topic": "haar-ka-darr",
+      "topic_roman": "Haar ka darr",
+      "topic_hi": "हार का डर",
+      "cover": "हार का डर?",
+      "question": "हारने से बहुत डर लगता है?",
+      "q_roman": "Haarne se bahut darr lagta hai?",
+      "ref": {
+        "chapter": 2,
+        "verse": 38,
+        "hi": "श्रीमद्भगवद्गीता 2.38",
+        "roman": "Bhagavad Gita 2.38"
+      },
+      "verse": "सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ।\nततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि।।",
+      "meaning": "सुख-दुख, लाभ-हानि और जीत-हार को एक समान समझकर, अपने कर्तव्य के लिए खड़े हो जाओ।",
+      "steps": [
+        "हार को अंत नहीं, सीखने का मौका मानिए।",
+        "तैयारी पूरी कीजिए, फिर नतीजे को स्वीकार कीजिए।",
+        "हर कोशिश के बाद खुद को शाबाशी दीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/2.38",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=2&field_nsutra_value=38"
+    },
+    {
+      "id": "sawaal-23-sachcha-dost",
+      "n": 23,
+      "source": "manas",
+      "topic": "sachcha-dost",
+      "topic_roman": "Sachcha dost",
+      "topic_hi": "सच्चा दोस्त",
+      "cover": "सच्चा दोस्त कौन?",
+      "question": "सच्चा दोस्त कैसे पहचानूँ?",
+      "q_roman": "Sachcha dost kaise pehchanoon?",
+      "ref": {
+        "kand": 4,
+        "doha": 7,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, किष्किंधाकांड 7 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Kishkindha Kand 7 (chaupai)"
+      },
+      "verse": "कुपथ निवारि सुपंथ चलावा।\nगुन प्रगटे अवगुनन्हि दुरावा।।",
+      "meaning": "सच्चा मित्र गलत रास्ते से रोककर सही रास्ते पर चलाता है। वह आपके गुण सामने लाता है और कमियाँ छिपाता है।",
+      "steps": [
+        "जो आपकी गलती पर टोके, उसकी कद्र कीजिए।",
+        "खुद भी ऐसे ही मित्र बनिए।",
+        "दोस्ती में दिखावे से ज़्यादा भरोसे को देखिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/4.7",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=4&tid_1=11&tid_2=8&page=0%2C6"
+    },
+    {
+      "id": "sawaal-24-ahankaar",
+      "n": 24,
+      "source": "gita",
+      "topic": "ahankaar",
+      "topic_roman": "Ahankaar",
+      "topic_hi": "अहंकार",
+      "cover": "मैं ही करता हूँ?",
+      "question": "मैं ही सब करता हूँ, ये सोच सही है?",
+      "q_roman": "Main hi sab karta hoon, ye soch sahi hai?",
+      "ref": {
+        "chapter": 3,
+        "verse": 27,
+        "hi": "श्रीमद्भगवद्गीता 3.27",
+        "roman": "Bhagavad Gita 3.27"
+      },
+      "verse": "प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः।\nअहङ्कारविमूढात्मा कर्ताऽहमिति मन्यते।।",
+      "meaning": "सारे काम प्रकृति के गुणों से होते हैं। पर अहंकार में डूबा इंसान सोचता है कि मैं ही करने वाला हूँ।",
+      "steps": [
+        "हर सफलता में दूसरों के योगदान को याद कीजिए।",
+        "दिन के अंत में भगवान को धन्यवाद कहिए।",
+        "दूसरों की बात भी ध्यान से सुनिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/3.27",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=3&field_nsutra_value=27"
+    },
+    {
+      "id": "sawaal-25-moh",
+      "n": 25,
+      "source": "manas",
+      "topic": "moh",
+      "topic_roman": "Moh",
+      "topic_hi": "मोह",
+      "cover": "मोह कैसे छूटे?",
+      "question": "चीज़ों और लोगों से मोह छूटता नहीं?",
+      "q_roman": "Cheezon aur logon se moh chhootta nahi?",
+      "ref": {
+        "kand": 3,
+        "doha": 39,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, अरण्यकांड 39 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Aranya Kand 39 (chaupai)"
+      },
+      "verse": "उमा कहउँ मैं अनुभव अपना।\nसत हरि भजनु जगत सब सपना।।",
+      "meaning": "शिव जी पार्वती जी से कहते हैं, मैं अपना अनुभव बताता हूँ। हरि का भजन ही सच है, बाकी संसार सपने जैसा है।",
+      "steps": [
+        "अपनों से प्रेम रखिए, पर उन पर हक़ मत जताइए।",
+        "चीज़ों को इस्तेमाल कीजिए, उनसे बँधिए मत।",
+        "रोज़ थोड़ा समय भजन को दीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/3.39",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=3&tid_1=11&tid_2=8&page=0%2C38"
+    },
+    {
+      "id": "sawaal-26-daftar-ka-tanav",
+      "n": 26,
+      "source": "gita",
+      "topic": "daftar-ka-tanav",
+      "topic_roman": "Daftar ka tanav",
+      "topic_hi": "दफ़्तर का तनाव",
+      "cover": "दफ़्तर में तनाव?",
+      "question": "दफ़्तर के माहौल से मन परेशान रहता है?",
+      "q_roman": "Daftar ke mahaul se mann pareshan rehta hai?",
+      "ref": {
+        "chapter": 5,
+        "verse": 10,
+        "hi": "श्रीमद्भगवद्गीता 5.10",
+        "roman": "Bhagavad Gita 5.10"
+      },
+      "verse": "ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः।\nलिप्यते न स पापेन पद्मपत्रमिवाम्भसा।।",
+      "meaning": "जो सब कर्म भगवान को अर्पण करके, आसक्ति छोड़कर काम करता है। उसे पाप नहीं छूता, जैसे कमल के पत्ते को पानी।",
+      "steps": [
+        "अपना काम ईमानदारी से कीजिए, गपशप से दूर रहिए।",
+        "काम शुरू करते समय मन में उसे भगवान को अर्पण कीजिए।",
+        "हर बात दिल पर मत लीजिए, कमल की तरह रहिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/5.10",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=5&field_nsutra_value=10"
+    },
+    {
+      "id": "sawaal-27-samay-ki-keemat",
+      "n": 27,
+      "source": "manas",
+      "topic": "samay-ki-keemat",
+      "topic_roman": "Samay ki keemat",
+      "topic_hi": "समय की कीमत",
+      "cover": "समय बर्बाद होता है?",
+      "question": "दिन यूँ ही बेकार निकल जाता है?",
+      "q_roman": "Din yoon hi bekaar nikal jata hai?",
+      "ref": {
+        "kand": 7,
+        "doha": 43,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, उत्तरकांड 43 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Uttar Kand 43 (chaupai)"
+      },
+      "verse": "बड़ें भाग मानुष तनु पावा।\nसुर दुर्लभ सब ग्रंथिन्ह गावा।।",
+      "meaning": "बड़े भाग्य से यह मनुष्य शरीर मिला है। सारे ग्रंथ कहते हैं, यह देवताओं को भी मुश्किल से मिलता है।",
+      "steps": [
+        "सुबह उठकर दिन के तीन ज़रूरी काम तय कीजिए।",
+        "बेकार स्क्रॉलिंग का समय रोज़ थोड़ा घटाइए।",
+        "दिन में कुछ पल भगवान और सेवा को दीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/7.43",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=7&tid_1=11&tid_2=8&page=0%2C42"
+    },
+    {
+      "id": "sawaal-28-saral-pooja",
+      "n": 28,
+      "source": "gita",
+      "topic": "saral-pooja",
+      "topic_roman": "Saral pooja",
+      "topic_hi": "सरल पूजा",
+      "cover": "छोटी-सी पूजा चलेगी?",
+      "question": "बड़ी पूजा नहीं कर पाता, भगवान मानेंगे?",
+      "q_roman": "Badi pooja nahi kar pata, Bhagwan maanenge?",
+      "ref": {
+        "chapter": 9,
+        "verse": 26,
+        "hi": "श्रीमद्भगवद्गीता 9.26",
+        "roman": "Bhagavad Gita 9.26"
+      },
+      "verse": "पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति।\nतदहं भक्त्युपहृतमश्नामि प्रयतात्मनः।।",
+      "meaning": "कोई भक्त प्रेम से मुझे एक पत्ता, फूल, फल या थोड़ा जल भी चढ़ाए। उसकी भेंट मैं प्रेम से स्वीकार करता हूँ।",
+      "steps": [
+        "रोज़ एक फूल या जल प्रेम से अर्पित कीजिए।",
+        "पूजा में दिखावे से ज़्यादा भाव रखिए।",
+        "भोजन से पहले भगवान को भोग लगाइए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/9.26",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=9&field_nsutra_value=26"
+    },
+    {
+      "id": "sawaal-29-kal-se-karunga",
+      "n": 29,
+      "source": "manas",
+      "topic": "kal-se-karunga",
+      "topic_roman": "Kal se karunga",
+      "topic_hi": "टालने की आदत",
+      "cover": "कल से करूँगा?",
+      "question": "पढ़ाई कल से करूँगा, ये आदत कैसे छूटे?",
+      "q_roman": "Padhai kal se karunga, ye aadat kaise chhoote?",
+      "ref": {
+        "kand": 1,
+        "doha": 261,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, बालकांड 261 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Baal Kand 261 (chaupai)"
+      },
+      "verse": "का बरषा सब कृषी सुखानें।\nसमय चुकें पुनि का पछितानें।।",
+      "meaning": "जब पूरी खेती सूख जाए, तब बारिश किसी काम की नहीं। समय निकल जाने के बाद पछताने से कुछ नहीं होता।",
+      "steps": [
+        "जो काम आज का है, उसे आज ही पूरा कीजिए।",
+        "पढ़ाई का रोज़ का एक तय समय रखिए।",
+        "शुरुआत सिर्फ़ दस मिनट से कीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/1.261",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=1&tid_1=11&tid_2=8&page=0%2C260"
+    },
+    {
+      "id": "sawaal-30-vyast-jeevan",
+      "n": 30,
+      "source": "gita",
+      "topic": "vyast-jeevan",
+      "topic_roman": "Busy life mein bhakti",
+      "topic_hi": "व्यस्त जीवन में भक्ति",
+      "cover": "पूजा का समय नहीं?",
+      "question": "काम में व्यस्त हूँ, पूजा का समय नहीं?",
+      "q_roman": "Kaam mein vyast hoon, pooja ka samay nahi?",
+      "ref": {
+        "chapter": 9,
+        "verse": 27,
+        "hi": "श्रीमद्भगवद्गीता 9.27",
+        "roman": "Bhagavad Gita 9.27"
+      },
+      "verse": "यत्करोषि यदश्नासि यज्जुहोषि ददासि यत्।\nयत्तपस्यसि कौन्तेय तत्कुरुष्व मदर्पणम्।।",
+      "meaning": "तुम जो भी करते हो, जो खाते हो, जो दान और तप करते हो। वह सब मुझे अर्पण कर दो।",
+      "steps": [
+        "सुबह उठते ही एक पल भगवान को याद कीजिए।",
+        "अपना काम ईमानदारी से कीजिए, यही अर्पण है।",
+        "खाने से पहले मन में धन्यवाद कहिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/9.27",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=9&field_nsutra_value=27"
+    },
+    {
+      "id": "sawaal-31-chidchidapan",
+      "n": 31,
+      "source": "gita",
+      "topic": "chidchidapan",
+      "topic_roman": "Chidchidapan",
+      "topic_hi": "चिड़चिड़ापन",
+      "cover": "चिड़चिड़ापन क्यों?",
+      "question": "हर बात पर चिड़चिड़ापन आ जाता है?",
+      "q_roman": "Har baat par chidchidapan aa jata hai?",
+      "ref": {
+        "chapter": 12,
+        "verse": 15,
+        "hi": "श्रीमद्भगवद्गीता 12.15",
+        "roman": "Bhagavad Gita 12.15"
+      },
+      "verse": "यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः।\nहर्षामर्षभयोद्वेगैर्मुक्तो यः स च मे प्रियः।।",
+      "meaning": "जिससे कोई परेशान न हो, जो खुद किसी से परेशान न हो। जो हर्ष, ईर्ष्या, भय से मुक्त हो, वह मुझे प्रिय है।",
+      "steps": [
+        "थकान और भूख में बड़े फ़ैसले मत कीजिए।",
+        "चिढ़ हो तो गहरी साँस लेकर जवाब दीजिए।",
+        "दिन में कुछ समय अकेले शांति से बैठिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/12.15",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=12&field_nsutra_value=15"
+    },
+    {
+      "id": "sawaal-32-pooja-ke-niyam",
+      "n": 32,
+      "source": "manas",
+      "topic": "pooja-ke-niyam",
+      "topic_roman": "Pooja ke niyam",
+      "topic_hi": "पूजा के नियम",
+      "cover": "पूजा के नियम?",
+      "question": "पूजा के नियम नहीं आते, भगवान नाराज़ होंगे?",
+      "q_roman": "Pooja ke niyam nahi aate, Bhagwan naraaz honge?",
+      "ref": {
+        "kand": 2,
+        "doha": 137,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, अयोध्याकांड 137 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Ayodhya Kand 137 (chaupai)"
+      },
+      "verse": "रामहि केवल प्रेमु पिआरा।\nजानि लेउ जो जाननिहारा।।",
+      "meaning": "प्रभु राम को केवल प्रेम प्यारा है। जो जानना चाहे, वह यह बात अच्छी तरह जान ले।",
+      "steps": [
+        "नियम धीरे-धीरे सीखिए, पर प्रेम आज से रखिए।",
+        "जितना आता है, उतना सच्चे मन से कीजिए।",
+        "रोज़ प्रभु से अपने मन की बात कहिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/2.137",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=2&tid_1=11&tid_2=8&page=0%2C136"
+    },
+    {
+      "id": "sawaal-33-apmaan",
+      "n": 33,
+      "source": "gita",
+      "topic": "apmaan",
+      "topic_roman": "Apmaan",
+      "topic_hi": "अपमान",
+      "cover": "अपमान भूलें कैसे?",
+      "question": "किसी ने अपमान किया, भूल नहीं पाता?",
+      "q_roman": "Kisi ne apmaan kiya, bhool nahi pata?",
+      "ref": {
+        "chapter": 12,
+        "verse": 18,
+        "hi": "श्रीमद्भगवद्गीता 12.18",
+        "roman": "Bhagavad Gita 12.18"
+      },
+      "verse": "समः शत्रौ च मित्रे च तथा मानापमानयोः।\nशीतोष्णसुखदुःखेषु समः सङ्गविवर्जितः।।",
+      "meaning": "सच्चा भक्त शत्रु और मित्र में, मान और अपमान में, सर्दी-गर्मी और सुख-दुख में एक-सा रहता है।",
+      "steps": [
+        "उस बात को बार-बार मन में मत दोहराइए।",
+        "जवाब देना ज़रूरी हो तो शांति से दीजिए।",
+        "अपनी कीमत लोगों की राय से मत आँकिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/12.18",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=12&field_nsutra_value=18"
+    },
+    {
+      "id": "sawaal-34-chhota-jhooth",
+      "n": 34,
+      "source": "manas",
+      "topic": "chhota-jhooth",
+      "topic_roman": "Jhooth",
+      "topic_hi": "झूठ",
+      "cover": "छोटा झूठ चलेगा?",
+      "question": "छोटा झूठ बोलने में क्या हर्ज है?",
+      "q_roman": "Chhota jhooth bolne mein kya harj hai?",
+      "ref": {
+        "kand": 2,
+        "doha": 28,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, अयोध्याकांड 28 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Ayodhya Kand 28 (chaupai)"
+      },
+      "verse": "नहिं असत्य सम पातक पुंजा।\nगिरि सम होहिं कि कोटिक गुंजा।।",
+      "meaning": "झूठ के बराबर कोई पाप नहीं। जैसे करोड़ों घुँघची के दाने मिलकर भी पहाड़ के बराबर नहीं हो सकते।",
+      "steps": [
+        "छोटी बातों में भी सच बोलने की आदत डालिए।",
+        "गलती हो जाए तो मान लीजिए, छिपाइए मत।",
+        "ऐसे वादे मत कीजिए जो निभा न सकें।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/2.28",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=2&tid_1=11&tid_2=8&page=0%2C27"
+    },
+    {
+      "id": "sawaal-35-laalach",
+      "n": 35,
+      "source": "gita",
+      "topic": "laalach",
+      "topic_roman": "Laalach",
+      "topic_hi": "लालच",
+      "cover": "लालच कैसे घटे?",
+      "question": "लालच बढ़ता ही जा रहा है, क्या करूँ?",
+      "q_roman": "Laalach badhta hi ja raha hai, kya karun?",
+      "ref": {
+        "chapter": 16,
+        "verse": 21,
+        "hi": "श्रीमद्भगवद्गीता 16.21",
+        "roman": "Bhagavad Gita 16.21"
+      },
+      "verse": "त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः।\nकामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत्।।",
+      "meaning": "काम, क्रोध और लोभ, ये तीनों नरक के दरवाज़े हैं और इंसान का पतन करते हैं। इसलिए इन तीनों को छोड़ दो।",
+      "steps": [
+        "जो है उसमें संतोष रखना सीखिए।",
+        "हर हफ़्ते किसी ज़रूरतमंद की मदद कीजिए।",
+        "चाहत आए तो पूछिए, क्या सच में ज़रूरत है?"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/16.21",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=16&field_nsutra_value=21"
+    },
+    {
+      "id": "sawaal-36-zyada-sochna",
+      "n": 36,
+      "source": "manas",
+      "topic": "zyada-sochna",
+      "topic_roman": "Zyada sochna",
+      "topic_hi": "ज़्यादा सोचना",
+      "cover": "ज़्यादा सोचते हैं?",
+      "question": "बहुत ज़्यादा सोचता हूँ, क्या करूँ?",
+      "q_roman": "Bahut zyada sochta hoon, kya karun?",
+      "ref": {
+        "kand": 1,
+        "doha": 52,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, बालकांड 52 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Baal Kand 52 (chaupai)"
+      },
+      "verse": "होइहि सोइ जो राम रचि राखा।\nको करि तर्क बढ़ावै साखा।।",
+      "meaning": "शिव जी कहते हैं, होगा वही जो राम ने रच रखा है। तर्क कर-करके बात को और बढ़ाने से क्या लाभ?",
+      "steps": [
+        "जो आपके हाथ में है, उस पर काम कीजिए।",
+        "जो हाथ में नहीं, उसे प्रभु पर छोड़ दीजिए।",
+        "उलझन हो तो उसे कागज़ पर लिखकर देखिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/1.52",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=1&tid_1=11&tid_2=8&page=0%2C51"
+    },
+    {
+      "id": "sawaal-37-khud-par-bharosa",
+      "n": 37,
+      "source": "gita",
+      "topic": "khud-par-bharosa",
+      "topic_roman": "Khud par bharosa",
+      "topic_hi": "खुद पर भरोसा",
+      "cover": "खुद पर भरोसा नहीं?",
+      "question": "खुद को कमज़ोर समझता हूँ, क्या करूँ?",
+      "q_roman": "Khud ko kamzor samajhta hoon, kya karun?",
+      "ref": {
+        "chapter": 6,
+        "verse": 5,
+        "hi": "श्रीमद्भगवद्गीता 6.5",
+        "roman": "Bhagavad Gita 6.5"
+      },
+      "verse": "उद्धरेदात्मनाऽऽत्मानं नात्मानमवसादयेत्।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः।।",
+      "meaning": "अपना उद्धार खुद करो, खुद को नीचे मत गिराओ। इंसान खुद ही अपना मित्र है और खुद ही अपना शत्रु।",
+      "steps": [
+        "अपनी छोटी-छोटी जीतें रोज़ लिखिए।",
+        "खुद से वैसे बात कीजिए, जैसे अच्छे दोस्त से।",
+        "हर दिन कुछ नया सीखने का एक कदम उठाइए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/6.5",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=6&field_nsutra_value=5"
+    },
+    {
+      "id": "sawaal-38-himmat",
+      "n": 38,
+      "source": "manas",
+      "topic": "himmat",
+      "topic_roman": "Himmat",
+      "topic_hi": "हिम्मत",
+      "cover": "हिम्मत कैसे रखें?",
+      "question": "ज़िंदगी की लड़ाई कैसे जीतूँ?",
+      "q_roman": "Zindagi ki ladai kaise jeetoon?",
+      "ref": {
+        "kand": 6,
+        "doha": 80,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, लंकाकांड 80 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Lanka Kand 80 (chaupai)"
+      },
+      "verse": "सौरज धीरज तेहि रथ चाका।\nसत्य सील दृढ़ ध्वजा पताका।।",
+      "meaning": "प्रभु राम कहते हैं, जीत के रथ के पहिए हैं शौर्य और धैर्य। उसकी मज़बूत ध्वजा-पताका हैं सत्य और शील।",
+      "steps": [
+        "मुश्किल में घबराइए नहीं, धीरज रखिए।",
+        "सच और अच्छे व्यवहार का साथ मत छोड़िए।",
+        "रोज़ राम नाम या हनुमान चालीसा से हिम्मत लीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/6.80",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=6&tid_1=11&tid_2=8&page=0%2C79"
+    },
+    {
+      "id": "sawaal-39-dincharya",
+      "n": 39,
+      "source": "gita",
+      "topic": "dincharya",
+      "topic_roman": "Sahi dincharya",
+      "topic_hi": "दिनचर्या",
+      "cover": "दिनचर्या बिगड़ी है?",
+      "question": "रात भर मोबाइल, सुबह थकान, क्या करूँ?",
+      "q_roman": "Raat bhar mobile, subah thakaan, kya karun?",
+      "ref": {
+        "chapter": 6,
+        "verse": 17,
+        "hi": "श्रीमद्भगवद्गीता 6.17",
+        "roman": "Bhagavad Gita 6.17"
+      },
+      "verse": "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु।\nयुक्तस्वप्नावबोधस्य योगो भवति दुःखहा।।",
+      "meaning": "जिसका खाना-पीना, घूमना, काम करना और सोना-जागना संतुलित है, उसी का योग दुखों को दूर करता है।",
+      "steps": [
+        "रोज़ एक ही समय पर सोने और जागने का नियम बनाइए।",
+        "सोने से पहले फ़ोन दूसरे कमरे में रखिए।",
+        "सुबह थोड़ा टहलिए और प्रभु का नाम लीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/6.17",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=6&field_nsutra_value=17"
+    },
+    {
+      "id": "sawaal-40-galat-sangat",
+      "n": 40,
+      "source": "manas",
+      "topic": "galat-sangat",
+      "topic_roman": "Galat sangat",
+      "topic_hi": "गलत संगत",
+      "cover": "गलत संगत?",
+      "question": "आसपास गलत लोग हैं, अच्छा कैसे रहूँ?",
+      "q_roman": "Aaspaas galat log hain, achchha kaise rahoon?",
+      "ref": {
+        "kand": 1,
+        "doha": 3,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, बालकांड 3 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Baal Kand 3 (chaupai)"
+      },
+      "verse": "बिधि बस सुजन कुसंगत परहीं।\nफनि मनि सम निज गुन अनुसरहीं।।",
+      "meaning": "भाग्यवश अच्छे लोग बुरी संगत में पड़ जाएँ, तो भी अपने गुण नहीं छोड़ते। वे साँप की मणि जैसे रहते हैं।",
+      "steps": [
+        "गलत बातों में हाँ मिलाने की ज़रूरत नहीं।",
+        "रोज़ अच्छे लोगों और अच्छी बातों के साथ समय बिताइए।",
+        "अपने नियम और पूजा पक्के रखिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/1.3",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=1&tid_1=11&tid_2=8&page=0%2C2"
+    },
+    {
+      "id": "sawaal-41-mann-ki-shanti",
+      "n": 41,
+      "source": "gita",
+      "topic": "mann-ki-shanti",
+      "topic_roman": "Mann ki shanti",
+      "topic_hi": "मन की शांति",
+      "cover": "मन की शांति कहाँ?",
+      "question": "मन में शांति क्यों नहीं रहती?",
+      "q_roman": "Mann mein shanti kyon nahi rehti?",
+      "ref": {
+        "chapter": 2,
+        "verse": 66,
+        "hi": "श्रीमद्भगवद्गीता 2.66",
+        "roman": "Bhagavad Gita 2.66"
+      },
+      "verse": "नास्ति बुद्धिरयुक्तस्य न चायुक्तस्य भावना।\nन चाभावयतः शान्तिरशान्तस्य कुतः सुखम्।।",
+      "meaning": "जिसका मन वश में नहीं, उसकी बुद्धि स्थिर नहीं रहती। भाव के बिना शांति नहीं, और अशांत को सुख कहाँ?",
+      "steps": [
+        "रोज़ सुबह दस मिनट मौन बैठिए।",
+        "मन की इच्छाओं को धीरे-धीरे संयम में लाइए।",
+        "दिन में कई बार प्रभु का नाम लीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/2.66",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=2&field_nsutra_value=66"
+    },
+    {
+      "id": "sawaal-42-sabse-bada-dharm",
+      "n": 42,
+      "source": "manas",
+      "topic": "sabse-bada-dharm",
+      "topic_roman": "Paropkar",
+      "topic_hi": "परोपकार",
+      "cover": "सबसे बड़ा धर्म?",
+      "question": "सबसे बड़ा धर्म क्या है?",
+      "q_roman": "Sabse bada dharm kya hai?",
+      "ref": {
+        "kand": 7,
+        "doha": 41,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, उत्तरकांड 41 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Uttar Kand 41 (chaupai)"
+      },
+      "verse": "पर हित सरिस धर्म नहिं भाई।\nपर पीड़ा सम नहिं अधमाई।।",
+      "meaning": "दूसरों की भलाई के बराबर कोई धर्म नहीं, और दूसरों को दुख देने के बराबर कोई नीचता नहीं।",
+      "steps": [
+        "रोज़ किसी एक की छोटी-सी मदद कीजिए।",
+        "अपनी बात या काम से किसी को चोट मत पहुँचाइए।",
+        "घर के बड़ों और पड़ोसियों का हाल पूछिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/7.41",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=7&tid_1=11&tid_2=8&page=0%2C40"
+    },
+    {
+      "id": "sawaal-43-shraddha",
+      "n": 43,
+      "source": "gita",
+      "topic": "shraddha",
+      "topic_roman": "Shraddha",
+      "topic_hi": "श्रद्धा",
+      "cover": "भरोसा डगमगाए?",
+      "question": "भगवान पर भरोसा डगमगा जाता है?",
+      "q_roman": "Bhagwan par bharosa dagmaga jata hai?",
+      "ref": {
+        "chapter": 4,
+        "verse": 39,
+        "hi": "श्रीमद्भगवद्गीता 4.39",
+        "roman": "Bhagavad Gita 4.39"
+      },
+      "verse": "श्रद्धावाँल्लभते ज्ञानं तत्परः संयतेन्द्रियः।\nज्ञानं लब्ध्वा परां शान्तिमचिरेणाधिगच्छति।।",
+      "meaning": "श्रद्धा रखने वाला, लगन से साधना करने वाला संयमी इंसान ज्ञान पाता है, और ज्ञान से परम शांति।",
+      "steps": [
+        "मन में शक हो तो गीता का एक श्लोक रोज़ पढ़िए।",
+        "अच्छे लोगों के साथ सत्संग में बैठिए।",
+        "छोटे-छोटे नियम रोज़ निभाइए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/4.39",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=4&field_nsutra_value=39"
+    },
+    {
+      "id": "sawaal-44-chinta",
+      "n": 44,
+      "source": "manas",
+      "topic": "chinta",
+      "topic_roman": "Chinta",
+      "topic_hi": "चिंता",
+      "cover": "चिंता कैसे छूटे?",
+      "question": "मन की चिंता जाती ही नहीं?",
+      "q_roman": "Mann ki chinta jaati hi nahi?",
+      "ref": {
+        "kand": 2,
+        "doha": 150,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, अयोध्याकांड 150 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Ayodhya Kand 150 (chaupai)"
+      },
+      "verse": "धीरज धरहु बिबेकु बिचारी।\nछाड़िअ सोच सकल हितकारी।।",
+      "meaning": "धीरज रखो और विवेक से विचार करो। मन में बैठा सारा शोक और चिंता छोड़ दो।",
+      "steps": [
+        "चिंता को कागज़ पर लिखिए और उसका एक हल सोचिए।",
+        "जो बदल नहीं सकते, उसे प्रभु पर छोड़िए।",
+        "किसी अपने से मन की बात कहिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/2.150",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=2&tid_1=11&tid_2=8&page=0%2C149"
+    },
+    {
+      "id": "sawaal-45-padhai-mein-dhyan",
+      "n": 45,
+      "source": "gita",
+      "topic": "padhai-mein-dhyan",
+      "topic_roman": "Padhai mein dhyan",
+      "topic_hi": "पढ़ाई में ध्यान",
+      "cover": "पढ़ाई में ध्यान?",
+      "question": "पढ़ाई में ध्यान भटकता है, क्या करूँ?",
+      "q_roman": "Padhai mein dhyan bhatakta hai, kya karun?",
+      "ref": {
+        "chapter": 2,
+        "verse": 58,
+        "hi": "श्रीमद्भगवद्गीता 2.58",
+        "roman": "Bhagavad Gita 2.58"
+      },
+      "verse": "यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः।\nइन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता।।",
+      "meaning": "जैसे कछुआ अंग समेट लेता है, वैसे ही इंद्रियों को विषयों से समेट लो। तब बुद्धि स्थिर होती है।",
+      "steps": [
+        "पढ़ते समय फ़ोन दूसरे कमरे में रखिए।",
+        "पच्चीस मिनट पढ़ाई, फिर पाँच मिनट आराम कीजिए।",
+        "पढ़ाई की जगह साफ़ और शांत रखिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/2.58",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=2&field_nsutra_value=58"
+    },
+    {
+      "id": "sawaal-46-gusse-ka-vega",
+      "n": 46,
+      "source": "gita",
+      "topic": "gusse-ka-vega",
+      "topic_roman": "Gusse ka vega",
+      "topic_hi": "गुस्से का वेग",
+      "cover": "गुस्से में गलत बोलें?",
+      "question": "गुस्से में मुँह से गलत निकल जाता है?",
+      "q_roman": "Gusse mein munh se galat nikal jata hai?",
+      "ref": {
+        "chapter": 5,
+        "verse": 23,
+        "hi": "श्रीमद्भगवद्गीता 5.23",
+        "roman": "Bhagavad Gita 5.23"
+      },
+      "verse": "शक्नोतीहैव यः सोढुं प्राक्शरीरविमोक्षणात्।\nकामक्रोधोद्भवं वेगं स युक्तः स सुखी नरः।।",
+      "meaning": "जो इसी जीवन में काम और क्रोध का वेग सहना सीख ले। वही योगी है और वही सुखी है।",
+      "steps": [
+        "गुस्से का वेग आए तो दस गहरी साँसें लीजिए।",
+        "उस वक्त कोई संदेश या फ़ैसला मत भेजिए।",
+        "शांत होकर ही बात दोबारा शुरू कीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/5.23",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=5&field_nsutra_value=23"
+    },
+    {
+      "id": "sawaal-47-mann-ke-vikar",
+      "n": 47,
+      "source": "manas",
+      "topic": "mann-ke-vikar",
+      "topic_roman": "Mann ke vikar",
+      "topic_hi": "मन के विकार",
+      "cover": "गुस्सा, लालच, घमंड?",
+      "question": "गुस्सा, लालच और घमंड से कैसे बचूँ?",
+      "q_roman": "Gussa, laalach aur ghamand se kaise bachoon?",
+      "ref": {
+        "kand": 5,
+        "doha": 38,
+        "kind": "doha",
+        "hi": "श्रीरामचरितमानस, सुंदरकांड, दोहा 38",
+        "roman": "Shri Ramcharitmanas, Sundar Kand, Doha 38"
+      },
+      "verse": "काम क्रोध मद लोभ सब नाथ नरक के पंथ।\nसब परिहरि रघुबीरहि भजहु भजहिं जेहि संत।।",
+      "meaning": "काम, क्रोध, घमंड और लोभ, ये सब नरक के रास्ते हैं। इन्हें छोड़कर राम का भजन करो, जैसे संत करते हैं।",
+      "steps": [
+        "रोज़ रात सोचिए, आज कौन-सा विकार हावी रहा।",
+        "उसकी जगह एक अच्छा काम जोड़िए।",
+        "सुबह-शाम राम नाम का जप कीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/5.38",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=5&tid_1=11&tid_2=8&page=0%2C37"
+    },
+    {
+      "id": "sawaal-48-kshama",
+      "n": 48,
+      "source": "gita",
+      "topic": "kshama",
+      "topic_roman": "Maaf karna",
+      "topic_hi": "क्षमा",
+      "cover": "माफ़ कैसे करें?",
+      "question": "माफ़ करना बहुत मुश्किल लगता है?",
+      "q_roman": "Maaf karna bahut mushkil lagta hai?",
+      "ref": {
+        "chapter": 16,
+        "verse": 3,
+        "hi": "श्रीमद्भगवद्गीता 16.3",
+        "roman": "Bhagavad Gita 16.3"
+      },
+      "verse": "तेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता।\nभवन्ति सम्पदं दैवीमभिजातस्य भारत।।",
+      "meaning": "तेज, क्षमा, धैर्य, पवित्रता, किसी से वैर न रखना और घमंड न करना। ये दैवी गुणों वाले इंसान के लक्षण हैं।",
+      "steps": [
+        "माफ़ी दूसरों के लिए नहीं, अपने मन की शांति के लिए दीजिए।",
+        "पुरानी बात बार-बार मत दोहराइए।",
+        "उस इंसान के लिए प्रभु से भला माँगिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/16.3",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=16&field_nsutra_value=3"
+    },
+    {
+      "id": "sawaal-49-log-galat-samjhein",
+      "n": 49,
+      "source": "manas",
+      "topic": "log-galat-samjhein",
+      "topic_roman": "Log galat samjhein",
+      "topic_hi": "गलतफ़हमी",
+      "cover": "लोग गलत समझें?",
+      "question": "लोग मुझे गलत समझते हैं, क्या करूँ?",
+      "q_roman": "Log mujhe galat samajhte hain, kya karun?",
+      "ref": {
+        "kand": 1,
+        "doha": 241,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, बालकांड 241 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Baal Kand 241 (chaupai)"
+      },
+      "verse": "जिन्ह कें रही भावना जैसी।\nप्रभु मूरति तिन्ह देखी तैसी।।",
+      "meaning": "जनकपुर में जिसकी जैसी भावना थी, उसने प्रभु राम की मूरत को वैसा ही देखा।",
+      "steps": [
+        "सबको खुश करना ज़रूरी नहीं, सही करना ज़रूरी है।",
+        "ज़रूरी हो तो शांति से अपनी बात रखिए।",
+        "अपनी भावना साफ़ रखिए, बाकी प्रभु पर छोड़िए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/1.241",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=1&tid_1=11&tid_2=8&page=0%2C240"
+    },
+    {
+      "id": "sawaal-50-har-baat-ki-chinta",
+      "n": 50,
+      "source": "gita",
+      "topic": "har-baat-ki-chinta",
+      "topic_roman": "Har baat ki chinta",
+      "topic_hi": "भगवान की शरण",
+      "cover": "हर बात की चिंता?",
+      "question": "हर बात की चिंता लगी रहती है?",
+      "q_roman": "Har baat ki chinta lagi rehti hai?",
+      "ref": {
+        "chapter": 18,
+        "verse": 66,
+        "hi": "श्रीमद्भगवद्गीता 18.66",
+        "roman": "Bhagavad Gita 18.66"
+      },
+      "verse": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।\nअहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः।।",
+      "meaning": "सब सहारे छोड़कर केवल मेरी शरण में आ जाओ। मैं तुम्हें सब पापों से मुक्त कर दूँगा, चिंता मत करो।",
+      "steps": [
+        "अपना कर्तव्य पूरा कीजिए, बाकी प्रभु पर छोड़िए।",
+        "रोज़ सोने से पहले अपना दिन प्रभु को सौंप दीजिए।",
+        "चिंता आए तो नाम जप शुरू कर दीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/18.66",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=18&field_nsutra_value=66"
+    },
+    {
+      "id": "sawaal-51-adhoora-kaam",
+      "n": 51,
+      "source": "manas",
+      "topic": "adhoora-kaam",
+      "topic_roman": "Adhoora kaam",
+      "topic_hi": "अधूरा काम",
+      "cover": "काम अधूरा रहता है?",
+      "question": "हर काम अधूरा छोड़ देता हूँ?",
+      "q_roman": "Har kaam adhoora chhod deta hoon?",
+      "ref": {
+        "kand": 5,
+        "doha": 1,
+        "kind": "doha",
+        "hi": "श्रीरामचरितमानस, सुंदरकांड, दोहा 1",
+        "roman": "Shri Ramcharitmanas, Sundar Kand, Doha 1"
+      },
+      "verse": "हनूमान तेहि परसा कर पुनि कीन्ह प्रनाम।\nराम काजु कीन्हें बिनु मोहि कहाँ बिश्राम।।",
+      "meaning": "मैनाक पर्वत ने आराम को कहा, तो हनुमान जी ने उसे छूकर प्रणाम किया। बोले, राम का काम किए बिना आराम कहाँ?",
+      "steps": [
+        "एक समय में एक ही काम हाथ में लीजिए।",
+        "काम पूरा होने तक बीच में आराम का लालच टालिए।",
+        "काम को सेवा मानिए, जैसे हनुमान जी ने माना।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/5.1",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=5&tid_1=11&tid_2=8&page=0%2C0"
+    },
+    {
+      "id": "sawaal-52-doosron-ka-dard",
+      "n": 52,
+      "source": "gita",
+      "topic": "doosron-ka-dard",
+      "topic_roman": "Doosron ka dard",
+      "topic_hi": "दूसरों का दर्द",
+      "cover": "दूसरों का दर्द?",
+      "question": "दूसरों का दर्द कैसे समझूँ?",
+      "q_roman": "Doosron ka dard kaise samjhoon?",
+      "ref": {
+        "chapter": 6,
+        "verse": 32,
+        "hi": "श्रीमद्भगवद्गीता 6.32",
+        "roman": "Bhagavad Gita 6.32"
+      },
+      "verse": "आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन।\nसुखं वा यदि वा दुःखं सः योगी परमो मतः।।",
+      "meaning": "जो सबके सुख-दुख को अपने जैसा समझता है, और सबमें खुद को देखता है। वही सबसे श्रेष्ठ योगी है।",
+      "steps": [
+        "बोलने से पहले सोचिए, अगर मेरे साथ ऐसा होता तो?",
+        "किसी दुखी की बात बिना टोके सुनिए।",
+        "हफ़्ते में एक बार किसी की मदद कीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/6.32",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=6&field_nsutra_value=32"
+    },
+    {
+      "id": "sawaal-53-karm-ka-phal",
+      "n": 53,
+      "source": "manas",
+      "topic": "karm-ka-phal",
+      "topic_roman": "Karm ka phal",
+      "topic_hi": "कर्म का फल",
+      "cover": "अच्छे कर्म क्यों करें?",
+      "question": "अच्छे कर्म करके क्या मिलेगा?",
+      "q_roman": "Achchhe karm karke kya milega?",
+      "ref": {
+        "kand": 2,
+        "doha": 219,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, अयोध्याकांड 219 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Ayodhya Kand 219 (chaupai)"
+      },
+      "verse": "करम प्रधान बिस्व करि राखा।\nजो जस करइ सो तस फलु चाखा।।",
+      "meaning": "विधाता ने इस दुनिया को कर्म प्रधान बनाया है। जो जैसा करता है, वह वैसा ही फल चखता है।",
+      "steps": [
+        "रोज़ एक अच्छा काम बिना दिखावे के कीजिए।",
+        "दूसरों के गलत काम देखकर अपना रास्ता मत बदलिए।",
+        "फल की जल्दी छोड़िए, कर्म ईमानदारी से कीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/2.219",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=2&tid_1=11&tid_2=8&page=0%2C218"
+    },
+    {
+      "id": "sawaal-54-chhoti-baaton-se-pareshan",
+      "n": 54,
+      "source": "gita",
+      "topic": "chhoti-baaton-se-pareshan",
+      "topic_roman": "Chhoti baaton ka tanav",
+      "topic_hi": "छोटी बातों का तनाव",
+      "cover": "छोटी बातों से परेशान?",
+      "question": "छोटी-छोटी बातों से परेशान हो जाता हूँ?",
+      "q_roman": "Chhoti-chhoti baaton se pareshan ho jata hoon?",
+      "ref": {
+        "chapter": 2,
+        "verse": 56,
+        "hi": "श्रीमद्भगवद्गीता 2.56",
+        "roman": "Bhagavad Gita 2.56"
+      },
+      "verse": "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः।\nवीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते।।",
+      "meaning": "जो दुख में घबराता नहीं और सुख की लालसा नहीं करता। जो राग, भय, क्रोध से दूर है, वही स्थिर बुद्धि वाला है।",
+      "steps": [
+        "हर बात पर तुरंत प्रतिक्रिया मत दीजिए।",
+        "खुद से पूछिए, क्या ये बात एक साल बाद भी मायने रखेगी?",
+        "रोज़ थोड़ी देर शांत बैठकर नाम जप कीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/2.56",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=2&field_nsutra_value=56"
+    },
+    {
+      "id": "sawaal-55-kamiyan-dhoondhna",
+      "n": 55,
+      "source": "manas",
+      "topic": "kamiyan-dhoondhna",
+      "topic_roman": "Kamiyan dhoondhna",
+      "topic_hi": "कमियाँ ढूँढना",
+      "cover": "सबमें कमियाँ दिखें?",
+      "question": "मुझे सबमें कमियाँ ही दिखती हैं?",
+      "q_roman": "Mujhe sabmein kamiyan hi dikhti hain?",
+      "ref": {
+        "kand": 1,
+        "doha": 6,
+        "kind": "doha",
+        "hi": "श्रीरामचरितमानस, बालकांड, दोहा 6",
+        "roman": "Shri Ramcharitmanas, Baal Kand, Doha 6"
+      },
+      "verse": "जड़ चेतन गुन दोषमय बिस्व कीन्ह करतार।\nसंत हंस गुन गहहिं पय परिहरि बारि बिकार।।",
+      "meaning": "संसार में गुण और दोष दोनों हैं। संत हंस की तरह दूध जैसे गुण ले लेते हैं, पानी जैसे दोष छोड़ देते हैं।",
+      "steps": [
+        "हर इंसान की एक अच्छाई रोज़ ढूँढिए।",
+        "किसी की कमी बतानी हो तो अकेले में, प्यार से।",
+        "दूसरों से पहले अपनी कमी सुधारिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/1.6",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=1&tid_1=11&tid_2=8&page=0%2C5"
+    },
+    {
+      "id": "sawaal-56-mann-nahi-bharta",
+      "n": 56,
+      "source": "gita",
+      "topic": "mann-nahi-bharta",
+      "topic_roman": "Shauk aur santosh",
+      "topic_hi": "शौक और संतोष",
+      "cover": "मन क्यों नहीं भरता?",
+      "question": "शौक पूरे करके भी मन नहीं भरता?",
+      "q_roman": "Shauk poore karke bhi mann nahi bharta?",
+      "ref": {
+        "chapter": 5,
+        "verse": 22,
+        "hi": "श्रीमद्भगवद्गीता 5.22",
+        "roman": "Bhagavad Gita 5.22"
+      },
+      "verse": "ये हि संस्पर्शजा भोगा दुःखयोनय एव ते।\nआद्यन्तवन्तः कौन्तेय न तेषु रमते बुधः।।",
+      "meaning": "इंद्रियों और विषयों के मेल से मिलने वाले सुख आते-जाते हैं और दुख की जड़ हैं। समझदार उनमें नहीं रमता।",
+      "steps": [
+        "शौक रखिए, पर उन्हें ज़िंदगी का केंद्र मत बनाइए।",
+        "किसी की सेवा करके देखिए, उसका सुख अलग होता है।",
+        "रोज़ थोड़ा समय भक्ति और अच्छी किताबों को दीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/5.22",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=5&field_nsutra_value=22"
+    },
+    {
+      "id": "sawaal-57-bhaagdaud-mein-bhakti",
+      "n": 57,
+      "source": "manas",
+      "topic": "bhaagdaud-mein-bhakti",
+      "topic_roman": "Bhaagdaud mein bhakti",
+      "topic_hi": "भागदौड़ में भक्ति",
+      "cover": "भागदौड़ में भक्ति?",
+      "question": "इस भागदौड़ में भक्ति कैसे करूँ?",
+      "q_roman": "Is bhaagdaud mein bhakti kaise karun?",
+      "ref": {
+        "kand": 7,
+        "doha": 103,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, उत्तरकांड 103 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Uttar Kand 103 (chaupai)"
+      },
+      "verse": "कलिजुग केवल हरि गुन गाहा।\nगावत नर पावहिं भव थाहा।।",
+      "meaning": "कलियुग में तो भगवान के गुणों का गान ही सहारा है। उसे गाकर लोग इस संसार-सागर की थाह पा लेते हैं।",
+      "steps": [
+        "रास्ते में या काम के बीच भजन गुनगुनाइए।",
+        "रोज़ एक भजन या चौपाई याद कीजिए।",
+        "हफ़्ते में एक बार परिवार के साथ कीर्तन कीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/7.103",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=7&tid_1=11&tid_2=8&page=0%2C102"
+    },
+    {
+      "id": "sawaal-58-prasann-mann",
+      "n": 58,
+      "source": "gita",
+      "topic": "prasann-mann",
+      "topic_roman": "Prasann mann",
+      "topic_hi": "प्रसन्न मन",
+      "cover": "मन प्रसन्न कैसे रहे?",
+      "question": "मन को प्रसन्न कैसे रखूँ?",
+      "q_roman": "Mann ko prasann kaise rakhoon?",
+      "ref": {
+        "chapter": 17,
+        "verse": 16,
+        "hi": "श्रीमद्भगवद्गीता 17.16",
+        "roman": "Bhagavad Gita 17.16"
+      },
+      "verse": "मनःप्रसादः सौम्यत्वं मौनमात्मविनिग्रहः।\nभावसंशुद्धिरित्येतत्तपो मानसमुच्यते।।",
+      "meaning": "मन की प्रसन्नता, सौम्य भाव, मौन, मन का संयम और भावों की शुद्धि। इसे मन का तप कहा जाता है।",
+      "steps": [
+        "रोज़ कुछ समय मौन रहने का अभ्यास कीजिए।",
+        "दिन की शुरुआत धन्यवाद के भाव से कीजिए।",
+        "मन में किसी के लिए बुरा भाव मत टिकने दीजिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/17.16",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=17&field_nsutra_value=16"
+    },
+    {
+      "id": "sawaal-59-nirmal-mann",
+      "n": 59,
+      "source": "manas",
+      "topic": "nirmal-mann",
+      "topic_roman": "Saaf mann",
+      "topic_hi": "निर्मल मन",
+      "cover": "कैसा भक्त प्यारा?",
+      "question": "भगवान को कैसा भक्त पसंद है?",
+      "q_roman": "Bhagwan ko kaisa bhakt pasand hai?",
+      "ref": {
+        "kand": 5,
+        "doha": 44,
+        "kind": "chaupai",
+        "hi": "श्रीरामचरितमानस, सुंदरकांड 44 (चौपाई)",
+        "roman": "Shri Ramcharitmanas, Sundar Kand 44 (chaupai)"
+      },
+      "verse": "निर्मल मन जन सो मोहि पावा।\nमोहि कपट छल छिद्र न भावा।।",
+      "meaning": "प्रभु राम कहते हैं, निर्मल मन वाला ही मुझे पाता है। मुझे कपट, छल और दूसरों के दोष ढूँढना नहीं भाता।",
+      "steps": [
+        "पूजा से पहले मन से किसी के लिए बैर निकालिए।",
+        "दिखावे की भक्ति छोड़कर सच्चे भाव से प्रार्थना कीजिए।",
+        "दूसरों की बुराई करने से बचिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/RCM/5.44",
+      "source_url_2": "https://manas.gitasupersite.in/ramcharitmanas?tid=5&tid_1=11&tid_2=8&page=0%2C43"
+    },
+    {
+      "id": "sawaal-60-mood-badalna",
+      "n": 60,
+      "source": "gita",
+      "topic": "mood-badalna",
+      "topic_roman": "Mann ka santulan",
+      "topic_hi": "मन का संतुलन",
+      "cover": "मूड बार-बार बदले?",
+      "question": "मूड हर बात पर बदल जाता है?",
+      "q_roman": "Mood har baat par badal jata hai?",
+      "ref": {
+        "chapter": 5,
+        "verse": 20,
+        "hi": "श्रीमद्भगवद्गीता 5.20",
+        "roman": "Bhagavad Gita 5.20"
+      },
+      "verse": "न प्रहृष्येत्प्रियं प्राप्य नोद्विजेत्प्राप्य चाप्रियम्।\nस्थिरबुद्धिरसम्मूढो ब्रह्मविद्ब्रह्मणि स्थितः।।",
+      "meaning": "जो मनचाहा मिलने पर फूल न जाए, और अनचाहा मिलने पर घबराए नहीं, वही स्थिर बुद्धि वाला है।",
+      "steps": [
+        "अच्छी खबर पर भी थोड़ा संयम रखिए।",
+        "बुरी खबर पर पहले रुकिए, फिर सोचिए।",
+        "रोज़ सुबह-शाम कुछ पल प्रभु के ध्यान में बैठिए।"
+      ],
+      "source_url": "https://heritage.iitk.ac.in/SBG/5.20",
+      "source_url_2": "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=5&field_nsutra_value=20"
+    }
+  ]
+}

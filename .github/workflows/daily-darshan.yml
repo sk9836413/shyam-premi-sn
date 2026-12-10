@@ -47,6 +47,8 @@ env:
   # Kaggle FLUX / picture bank / real photo. Repo variable IMAGE_MODEL=schnell = schnell only (off switch); klein = klein only.
   SPS_IMAGE_MODEL: ${{ vars.IMAGE_MODEL }}
   SPS_DEITY_CHECK: ${{ vars.DEITY_CHECK }}  # off = no deity look check (scripts/deity-check.mjs)
+  # Bhakt ka Sawaal (STORY.md section 15) in the day plan: fb.mjs flags keeps its Facebook place (FB_RANK) when on
+  SAWAAL: ${{ vars.SAWAAL }}
 
 jobs:
   darshan:

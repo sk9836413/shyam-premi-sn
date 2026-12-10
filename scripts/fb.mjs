@@ -76,7 +76,7 @@ export const FB_MAX_REELS = 3;
 // Which Shorts get those places, best first (YouTube medians, 9 Dec 2026: festival status 122, day status next, owner
 // footage 36-47, jab 67 for its best, then the rest). A day-status Short in the morning slot (kind daystatus) counts as
 // statusday. Slots not listed (anything new) come last.
-export const FB_RANK = ['status', 'eve', 'statusday', 'owner', 'jab', 'shyamdaily', 'facts', 'shyamsandhya', 'shyamkripa', 'shyamvachan', 'bhajan', 'movie', 'kahani', 'ranisati',
+export const FB_RANK = ['status', 'eve', 'statusday', 'owner', 'jab', 'shyamdaily', 'facts', 'sawaal', 'shyamsandhya', 'shyamkripa', 'shyamvachan', 'bhajan', 'movie', 'kahani', 'ranisati',
   'dhandhan', 'evening', 'morning', 'kalyug', 'noon', 'kailash', 'pov'];
 export const fbRank = (it) => {
   const key = it.kind === 'daystatus' ? 'statusday' : it.slot;

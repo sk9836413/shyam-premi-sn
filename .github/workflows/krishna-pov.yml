@@ -57,6 +57,7 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
       KRISHNA_POV: ${{ vars.KRISHNA_POV }}
       KALYUG: ${{ vars.KALYUG }}
+      SAWAAL: ${{ vars.SAWAAL }}  # Bhakt ka Sawaal (STORY.md section 15): on = in the day plan; unset = off
       EXTRA_UPLOAD_DAY: ${{ vars.EXTRA_UPLOAD_DAY }}
       W: story/krishna-pov/work
     steps:

@@ -72,6 +72,10 @@ const work = path.join(base, 'build', spec.slug);
 fs.mkdirSync(path.join(base, 'images'), { recursive: true });
 fs.mkdirSync(work, { recursive: true });
 const STATUS = spec.format === 'status';
+// Bhakt ka Sawaal (scripts/sawaal-series.mjs, STORY.md section 15): its Devanagari text (the question, the verse, the
+// meaning, the steps) is drawn as cards by story/sawaal-overlays.mjs instead of the Roman subtitles, and the question card
+// is on screen from the first frame (no cover words before it).
+const SAWAAL = spec.series === 'sawaal';
 // Subtitle size: 50 px (the default), or spec.sub_size (facts Shorts: big Hinglish subtitles, 60 px); the wrap width follows.
 const SUB_SIZE = Math.max(40, Math.min(72, Number(spec.sub_size) || 50));
 const SUB_WRAP = Math.round((30 * 50) / SUB_SIZE);
@@ -447,12 +451,14 @@ spec.scenes.forEach((s, i) => {
 try {
   if (STATUS) (await import('./status-overlays.mjs')).overlayGate(spec);
   else coverGate(coverTexts(spec));
+  if (SAWAAL) (await import('./sawaal-overlays.mjs')).sawaalGate(spec);
 } catch (e) {
   console.error(`::error::${e.message} (not rendered, nothing is uploaded)`);
   process.exit(4);
 }
 
-const overlays = STATUS ? (await import('./status-overlays.mjs')).makeOverlays(spec, work) : [];
+const overlays = STATUS ? (await import('./status-overlays.mjs')).makeOverlays(spec, work)
+  : SAWAAL ? (await import('./sawaal-overlays.mjs')).makeSawaalOverlays(spec, work) : [];
 // Send card (loop status Shorts, scripts/status-engine.mjs spec.send; research 20 Nov 2026): over the LAST scene, its own
 // overlay fades out and the forwardable greeting fades in for the final spec.send.seconds (default 3 s, the last 0.5 s
 // of which cross-fade into frame 0 below), so the video ends on the line people forward to family.
@@ -460,7 +466,7 @@ const SEND = STATUS && spec.loop && spec.send?.big ? (await import('./status-ove
 const SEND_SECONDS = Math.max(2, Math.min(4, Number(spec.send?.seconds) || 3));
 // Status Shorts already open on the big blessing (shown from frame one below), so they need no extra cover.
 let COVER = null;
-if (!STATUS) {
+if (!STATUS && !SAWAAL) {
   try { COVER = makeCover(spec, path.join(work, 'cover.png')); } catch (e) { console.log(`cover frame skipped: ${e.message}`); }
 }
 const COVER_END = 0.4; // seconds the cover words stay before they fade out (0.08 s)
@@ -524,7 +530,7 @@ for (const [i, scene] of spec.scenes.entries()) {
   // (a scene without voice spreads its chunks over the scene; DYNAMIC_CAPTIONS=0 brings back the 2-3 part blocks)
   const capSecs = durations[i] > 1 ? durations[i] : Math.max(1, seconds - voiceAt - 0.4);
   const chunks = process.env.DYNAMIC_CAPTIONS === '0' ? null : capChunks(scene.sub, capSecs);
-  const subtitle = STATUS ? 'null' : chunks?.length ? chunks.map((p, k) => {
+  const subtitle = STATUS || SAWAAL ? 'null' : chunks?.length ? chunks.map((p, k) => {
     const a = k === 0 ? (cover ? COVER_END : 0) : voiceAt + p.from;
     const b = k === chunks.length - 1 ? 999 : voiceAt + chunks[k + 1].from;
     return drawLines({ font: FONT, esc, lines: wrap(safe(`subtitle ${i + 1}`, p.text), CAP_WRAP).split('\n'),

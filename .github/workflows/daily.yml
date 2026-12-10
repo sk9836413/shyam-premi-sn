@@ -242,6 +242,7 @@ jobs:
       SPS_WORKERS_AI: ${{ inputs.force_fallback && '0' || '' }}
       # day-plan counts the Kalyug ke Bhagwan episode only when the repo variable is on (the same plan as the kalyug job)
       KALYUG: ${{ vars.KALYUG }}
+      SAWAAL: ${{ vars.SAWAAL }}  # Bhakt ka Sawaal (STORY.md section 15): on = in the day plan; unset = off
     steps:
       - uses: actions/checkout@v4
 
@@ -1127,6 +1128,7 @@ jobs:
       MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
       KALYUG: ${{ vars.KALYUG }}
+      SAWAAL: ${{ vars.SAWAAL }}  # Bhakt ka Sawaal (STORY.md section 15): on = in the day plan; unset = off
       W: story/status/work
       SPS_WORKERS_AI: ${{ inputs.force_fallback && '0' || '' }}
     steps:
@@ -1645,6 +1647,7 @@ jobs:
       MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
       KALYUG: ${{ vars.KALYUG }}
+      SAWAAL: ${{ vars.SAWAAL }}  # Bhakt ka Sawaal (STORY.md section 15): on = in the day plan; unset = off
       W: story/mantra/work
       DRY: ${{ inputs.dry_run }}
     steps:
@@ -2045,6 +2048,7 @@ jobs:
       MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
       KALYUG: ${{ vars.KALYUG }}
+      SAWAAL: ${{ vars.SAWAAL }}  # Bhakt ka Sawaal (STORY.md section 15): on = in the day plan; unset = off
       W: story/kalyug/work
     steps:
       - uses: actions/checkout@v4
@@ -2260,6 +2264,7 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       FACTS: ${{ vars.FACTS }}
       KALYUG: ${{ vars.KALYUG }}
+      SAWAAL: ${{ vars.SAWAAL }}  # Bhakt ka Sawaal (STORY.md section 15): on = in the day plan; unset = off
     steps:
       - uses: actions/checkout@v4
         with:
@@ -2519,6 +2524,7 @@ jobs:
       KAHANI: ${{ vars.KAHANI }}  # Bhakt aur Bhagwan Ki Kahani series (STORY.md section 13); off = paused
       JAB: ${{ vars.JAB }}  # Jab... Pauranik Katha series, 08:00 (STORY.md section 14; owner 5 Dec 2026); off = paused
       KALYUG: ${{ vars.KALYUG }}
+      SAWAAL: ${{ vars.SAWAAL }}  # Bhakt ka Sawaal (STORY.md section 15): on = in the day plan; unset = off
       W: story/facts/work
     steps:
       - uses: actions/checkout@v4

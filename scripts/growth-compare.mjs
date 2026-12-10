@@ -110,6 +110,8 @@ export function formatOf(slug, spec = {}) {
   const slot = String(slug || '').replace(/^\d{4}-\d{2}-\d{2}-/, '').split('-')[0];
   if (slot === 'facts') return `facts ${spec.variant || '?'}`;
   if (slot === 'loop' || slot === 'veer') return slot;
+  // Bhakt ka Sawaal (scripts/sawaal-series.mjs; owner, 9 Dec 2026): its own row, split by the answering scripture
+  if (slot === 'sawaal') return /^Bhagavad Gita/.test(spec.source || '') ? 'sawaal gita' : /Ramcharitmanas/.test(spec.source || '') ? 'sawaal manas' : 'sawaal';
   if (slot === 'long') return spec.kind === 'compilation' ? 'long (facts compilation)' : 'long';
   if (['status', 'eve', 'statusday'].includes(slot)) return 'festival status';
   if (slot === 'morning') return spec.format === 'status' ? (spec.bhajan_short ? 'bhajan Short' : 'day status') : spec.format === 'loop' ? spec.kind || 'loop' : 'morning darshan';

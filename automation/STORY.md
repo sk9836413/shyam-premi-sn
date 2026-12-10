@@ -1421,3 +1421,49 @@ render, upload, commit or push.
 
 **Judge it** against the slot it replaced: Kailash / POV medians 2 / 10 views (25 Nov-3 Dec 2026), over its first
 7 days (7-13 Dec 2026).
+
+## 15. "Bhakt ka Sawaal" (slot `sawaal` 15:30 every day while `SAWAAL=on`; job `facts`; owner, 9 Dec 2026; no action from you)
+
+Owner, 9 Dec 2026 ("Haan, banao"): the FORMAT of the viral question-and-answer clips, nothing else. A devotee's
+everyday question (gussa, chinta, exam / naukri ka darr, ghar ka kalesh, maa-baap ki seva, puja mein mann, bura samay,
+jalan, aalas, mobile ki lat, dhokha, ahankaar, moh ...) gets a short, warm, direct answer from ONE exact verse:
+- the question as big Hindi text from the FIRST frame (and spoken);
+- ONE verse, exactly as on its source pages, on screen with its reference (Bhagavad Gita chapter.verse, or Shri
+  Ramcharitmanas kand + doha / chaupai);
+- a simple Hindi meaning, then 2-3 practical steps, then a warm close (25-45 s).
+Never another creator's clips, picture, voice, an AI look-alike or name; never any living guru or kathavachak by name or
+look (our own narrator: the facts TTS chain; our own pictures: the facts picture pipeline).
+
+**The bank: `automation/sawaal-bank.json`** (60 items, 32 Gita + 28 Manas, interleaved). Each item: `id`
+(`sawaal-NN-<topic>`), `question` (+ `q_roman`), `topic` / `topic_roman` / `topic_hi`, `cover`, `ref` (Gita: chapter,
+verse; Manas: kand, doha, kind doha | chaupai; `hi` drawn, `roman` in the description), `verse` (copied from its source
+page, never typed or written from memory), `meaning`, `steps` (3), `source_url` + `source_url_2` (Gita: IIT Kanpur
+heritage.iitk.ac.in/SBG and old.gitasupersite.in; Manas: heritage.iitk.ac.in/RCM and manas.gitasupersite.in; both pages
+of every verse carry the same text). A verse that cannot be found word for word on its pages does not go in the bank.
+`node scripts/sawaal-series.mjs check` checks the bank's rules, `verify` fetches every source page again and compares the
+verse, `next` shows the next item, `build <n> --release <day>` writes a spec. Worked through in order.
+
+**Rules (hard; `scripts/sawaal-series.mjs` checkSeries, `scripts/sawaal-rules.mjs` checkSawaalSpec):** no medical,
+mental-illness, legal or money advice; nothing on suicide or self-harm; no caste, politics or other religions; no
+promised results or miracles; no living guru's name; never Shri Khatu Shyam ji / Barbarik (no AI picture of them, owner
+rule). Pictures: Shri Krishna and Arjun for the Gita, Shri Ram / Hanuman ji for the Manas, calm diya / temple / devotee
+scenes between; the deity look check and the picture gate are unchanged; Workers AI only (`no_kaggle`: no Kaggle GPU
+session). Voice: the verse is recited only if the Whisper gate passes it (CER <= 0.5, its names right); otherwise the
+verse stays on screen and only its reference is spoken (the meaning follows anyway); deity names must be heard right or
+nothing goes out. Title: the Hindi question first, e.g. "गुस्सा बहुत आता है, क्या करूँ? 🙏 गीता का जवाब | Bhakt ka
+Sawaal #Shorts"; the description carries the verse, its source URL and the AI labels (pictures and voice).
+
+**No writer:** the spec is BUILT from the bank (`buildSpec`): `facts.mjs due` returns `produce` with `build` = the item
+and writes `story/facts/<day>-sawaal-NN-<topic>.json`; `validate.mjs` checks it word for word against the bank. The
+cards (question, verse + reference, meaning, steps, close) are drawn by `story/sawaal-overlays.mjs` (headless Chrome,
+Tiro Devanagari) instead of subtitles.
+
+**Schedule** (`SAWAAL_AT` 15:30 IST, rank 3.9): a FREE place of the 8-Shorts cap (3-6 Shorts a day from 11 Dec 2026,
+after the owner's slot mix of 10 Dec), so it displaces nothing; on a full festival day the cap drops it after Kalyug and
+Dadi-Chhotu and before anything protected (festival / day status, the darshans; owner footage and the daily darshan
+series have their own caps). Never on movie or override days. The `facts` job makes it the evening before, after the
+day's facts / Ramayan Short (`JOB_SLOTS.sawaal.last`). Facebook: right after `facts` in `FB_RANK`. Repo variable
+**`SAWAAL=on`** runs it; unset = off. A day whose Short fails the pronunciation gate twice is left alone.
+
+**Judge it** (growth.md rows `sawaal gita` / `sawaal manas`) over its first 14 days against the facts / Ramayan Short
+(18 avg views, 23 Nov-6 Dec 2026).
