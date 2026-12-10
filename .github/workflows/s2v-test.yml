@@ -17,6 +17,14 @@ on:
         description: 'Only check the weight names (CPU), no Kaggle session'
         type: boolean
         default: false
+  # One rerun after the weight-name fix (owner "Haan, kal chalao", 10 Dec 2026): 11 Dec 2026 inside the 11:45-15:30 IST
+  # pilot window. Several times because GitHub drops many scheduled runs; job gate lets only the first one through.
+  schedule:
+    - cron: '20 6 11 12 *'
+    - cron: '50 6 11 12 *'
+    - cron: '20 7 11 12 *'
+    - cron: '50 7 11 12 *'
+    - cron: '20 8 11 12 *'
 
 permissions:
   contents: read
@@ -27,7 +35,29 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.g.outputs.go }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - id: g
+        run: |
+          go=true
+          if [ "${{ github.event_name }}" = schedule ]; then
+            day=$(date -u +%F)
+            # scheduled runs only on 11 Dec 2026, and only the first one of the day (a later one sees it and stops)
+            others=$(gh run list -R "$GITHUB_REPOSITORY" --workflow s2v-test.yml --created "$day" -L 50 --json databaseId,conclusion \
+              --jq "[.[] | select(.databaseId != $GITHUB_RUN_ID and .conclusion != \"cancelled\")] | length")
+            if [ "$day" != 2026-12-11 ] || [ "$others" != 0 ]; then go=false; fi
+            echo "scheduled run on $day, other runs today: $others, go=$go"
+          fi
+          echo "go=$go" >> "$GITHUB_OUTPUT"
   keycheck:
+    needs: gate
+    if: ${{ needs.gate.outputs.go == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -93,12 +123,12 @@ jobs:
             fs.writeFileSync("animate/dataset/jobs.json", JSON.stringify({ stamp: `s2v-${Date.now()}`, settings: { s2v: { max_minutes: Number(process.env.MAXM) } }, jobs }, null, 2));
           '
         env:
-          MAXM: ${{ inputs.max_minutes }}
+          MAXM: ${{ inputs.max_minutes || '140' }}
       - name: Kaggle (upload, push, wait, fetch)
         run: |
           node animate/kaggle.mjs upload
           node animate/kaggle.mjs push --queue-minutes 90 --retry-minutes 60
-          node animate/kaggle.mjs wait --minutes $(( ${{ inputs.max_minutes }} + 100 )) --queue-minutes 90 | tee wait.json || true
+          node animate/kaggle.mjs wait --minutes $(( ${{ inputs.max_minutes || '140' }} + 100 )) --queue-minutes 90 | tee wait.json || true
           node animate/kaggle.mjs fetch --to out/s2v | tee out/s2v/fetch.json
           cp animate/kaggle-out/results.json out/s2v/results.json 2>/dev/null || true
       - name: Voice on the clips + summary
