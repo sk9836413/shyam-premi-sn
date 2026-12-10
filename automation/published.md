@@ -595,3 +595,4 @@
 - 2026-12-11-morning-shukravar-lakshmi | youtube: https://youtube.com/shorts/S1sAXNDQU_A (public at 2026-12-11T00:30:00.000Z) | status variant, made 10 Dec 12:36 IST | social: fb: https://www.facebook.com/reel/4679993972250844 (scheduled 2026-12-11T00:30:00.000Z) | ig: pending 2026-12-11T00:30:00.000Z
 - 2026-12-10-kahani-04-sudama-chawal | instagram: https://www.instagram.com/reel/DgwnvDyhgab/
 - 2026-12-10-facts-ramayan-12-nau-aur-paanch-varsh | instagram: https://www.instagram.com/reel/DgxDRXkB8v6/
+- 2026-12-11-shyamdaily-khatu-shyam-darshan | claim: 2026-12-11 shyamdaily by run 48554493309.1 at 2026-12-10T13:19:05.178Z
