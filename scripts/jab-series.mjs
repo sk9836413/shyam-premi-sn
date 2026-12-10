@@ -25,6 +25,9 @@ export const KICKER = (n) => `Pauranik Katha ${n}`;
 export const JAB_SLOT = 'jab';
 export const JAB_AT = '08:00'; // IST: the Kailash / POV time it takes over (made the evening before)
 export const JAB_FROM = '2026-12-07';
+// RETIRED after JAB_UNTIL (owner, 10 Dec 2026: "Haan, badal do"; ~4 views a Short, 7-9 Dec 2026): the real-still Khatu
+// Shyam ji status loops of scripts/daily-darshan.mjs (shyamkripa 07:00 and two more) took its place. A logged one still counts.
+export const JAB_UNTIL = '2026-12-10';
 // Rank in the day plan: where Kailash Parivar sat (after the festival status Shorts, the day status, the evening darshan,
 // the Ramayan Short and the kahani Short; before the pauranik facts Short, Kalyug and Dadi-Chhotu).
 export const JAB_RANK = 3.6;
@@ -86,7 +89,7 @@ export function jabCandidate(date, inputs = {}, ctx = {}) {
   const low = k.left > 0 && k.left < LOW_WATER ? `; only ${k.left} items left, add more to ${SERIES_FILE}` : '';
   const what = `"Jab..." Pauranik Katha series Short${k.next ? ` (next: ${k.next.n}/${k.total} ${k.next.id})` : ''}, ${JAB_AT}, made the evening before by the facts job (${SERIES_FILE}, STORY.md section 14${low})`;
   if (k.logged?.has(date)) return { slot: JAB_SLOT, kind: 'jab', logged: true, at: JAB_AT, what };
-  if (!k.on || !(k.left > 0) || date < JAB_FROM || ctx.movie || ctx.override) return null;
+  if (!k.on || !(k.left > 0) || date < JAB_FROM || date > JAB_UNTIL || ctx.movie || ctx.override) return null;
   return { slot: JAB_SLOT, kind: 'jab', rank: JAB_RANK, at: JAB_AT, what };
 }
 

@@ -3023,7 +3023,8 @@ jobs:
 
   # Daily darshan series (owner, 30 Nov 2026: 3 EXTRA Shorts a day: Khatu Shyam ji 06:30, Rani Sati Dadi 08:30, Dhandhan
   # / Tida Gela Dadi 10:30 IST; .github/workflows/daily-darshan.yml, scripts/daily-darshan.mjs): upload-guard slots
-  # shyamdaily / ranisati / dhandhan, own cap of 1 each. Runs on every trigger like owner-footage: from 17:00 IST
+  # shyamdaily / ranisati / dhandhan (+ shyamkripa 07:00 / shyamvachan 13:00 / shyamsandhya 21:00 from 11 Dec 2026, owner
+  # 10 Dec 2026, in place of the jab / kahani / YouTube vichar Shorts), own cap of 1 each. Runs on every trigger like owner-footage: from 17:00 IST
   # tomorrow's three (publishAt), and every run first catches up today's missing ones (owner, 1 Dec 2026). No cron.
   daily-darshan:
     if: ${{ !inputs.dry_run }}

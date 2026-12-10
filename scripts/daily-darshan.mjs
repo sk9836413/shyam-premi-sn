@@ -8,6 +8,8 @@
 //   Khatu Shyam ji    shyamdaily                       06:30         the owner's REAL stills (footage/shyam-baba-pandal-darshan)
 //   Rani Sati Dadi    ranisati                         08:30         AI bank brand/photo-bank/rani-sati-dadi (sanketik)
 //   Dhandhan Dadi     dhandhan                         10:30         AI bank brand/photo-bank/dhandhan-sati-dadi (sanketik)
+//   Khatu Shyam ji    shyamkripa / shyamvachan /       07:00 / 13:00 the owner's REAL stills, own offset (owner, 10 Dec 2026: in place of
+//                     shyamsandhya                     / 21:00       the jab / kahani / YouTube vichar Shorts; SERIES_FROM 11 Dec 2026)
 // Format = the channel's status loop (status-engine compose: 3 scenes x STATUS_HOLD, bold Hindi hook on frame 0, the
 // darshan picture first, "स्टेटस पर लगाएं", the send line at the end), themes in status-themes.mjs DAILY_THEMES. Names,
 // hooks, lines and pictures rotate by DAY number, so two consecutive days never share a title, a hook or a picture.
@@ -43,17 +45,26 @@ import { creditLine } from './real-photos.mjs';
 
 export const DAILY_DARSHAN_FROM = '2026-12-01';
 // Public times (IST). One place to change them.
-export const DAILY_DARSHAN_AT = { shyamdaily: '06:30', ranisati: '08:30', dhandhan: '10:30' };
-export const SERIES = { shyamdaily: 'daily-khatu-shyam', ranisati: 'daily-rani-sati-dadi', dhandhan: 'daily-dhandhan-sati-dadi' };
+export const DAILY_DARSHAN_AT = { shyamdaily: '06:30', shyamkripa: '07:00', ranisati: '08:30', dhandhan: '10:30', shyamvachan: '13:00', shyamsandhya: '21:00' };
+export const SERIES = {
+  shyamdaily: 'daily-khatu-shyam', shyamkripa: 'daily-khatu-kripa', ranisati: 'daily-rani-sati-dadi', dhandhan: 'daily-dhandhan-sati-dadi',
+  shyamvachan: 'daily-khatu-vachan', shyamsandhya: 'daily-khatu-sandhya',
+};
+// The three more Khatu Shyam ji series (owner, 10 Dec 2026: "Haan, badal do"; status-themes.mjs, above DAILY_THEMES'
+// additions): in place of the jab (08:00), kahani (13:00) and YouTube vichar (09:00) Shorts, which stop after 10 Dec 2026.
+// A series is made from its SERIES_FROM day (never a catch-up of a day before it).
+export const SERIES_FROM = { shyamkripa: '2026-12-11', shyamvachan: '2026-12-11', shyamsandhya: '2026-12-11' };
+// The Khatu Shyam ji series (the subscribe and comment pills; never the two Sati Dadi series).
+export const KHATU_SLOTS = ['shyamdaily', 'shyamkripa', 'shyamvachan', 'shyamsandhya'];
 export const EVENING_FROM_H = 17; // from 17:00 IST a run makes TOMORROW's three
 export const LEAD_MIN = 20; // scheduled only while its time is this far ahead (render + upload ~5-10 min); else made now
 export const AI_PICS_LINE = 'Chitra AI dwara banaye gaye hain (sanketik).';
-// Subscribe pill of the middle scene (status-engine SUB_PILL, owner 5 Dec 2026): Khatu Shyam ji's daily darshan only.
+// Subscribe pill of the middle scene (status-engine SUB_PILL, owner 5 Dec 2026): the Khatu Shyam ji series only.
 // The two Sati Dadi series carry no channel ask (sati-temple rules: darshan and bhakti only, nothing that promotes).
 export const DARSHAN_SUB_PILL = 'रोज़ बाबा के दर्शन 🔔 सब्सक्राइब करें';
-export const subPillFor = (series) => (series === 'shyamdaily' ? DARSHAN_SUB_PILL : null);
-// Comment pill of the last scene (status-engine COMMENT_PILL, owner 5 Dec 2026): Khatu Shyam ji's daily darshan only.
-export const commentPillFor = (series) => (series === 'shyamdaily' ? COMMENT_PILL : null);
+export const subPillFor = (series) => (KHATU_SLOTS.includes(series) ? DARSHAN_SUB_PILL : null);
+// Comment pill of the last scene (status-engine COMMENT_PILL, owner 5 Dec 2026): the Khatu Shyam ji series only.
+export const commentPillFor = (series) => (KHATU_SLOTS.includes(series) ? COMMENT_PILL : null);
 // Festival SPECIALS (owner, 1 Dec 2026: "kal Rani Sati Dadi ka shaadi ka din hai, utsav hoga, log status bhajan video
 // khojenge" and "rani sati wala aaj post hoga tab kal views aayenge"): extra status loops of a series for one utsav,
 // public BEFORE and on the day so search finds them (status-themes.mjs SPECIAL_THEMES, variant k). They use the
@@ -101,6 +112,7 @@ export function dueSeries({ now = Date.now(), day = '', log = '', series = '', p
     if (date < today && !dry) { res.skipped.push(`${date}: a past day is never made`); continue; }
     for (const slot of DARSHAN_SLOTS) {
       if (series && ![slot, SERIES[slot]].includes(series)) continue;
+      if (SERIES_FROM[slot] && date < SERIES_FROM[slot]) { res.skipped.push(`${date} ${slot}: this series starts on ${SERIES_FROM[slot]}`); continue; }
       const at = DAILY_DARSHAN_AT[slot];
       const item = { slot, theme: SERIES[slot], day: date, at, publish_at: `${date}T${at}` };
       if (dry) { res.items.push(item); continue; }
@@ -186,7 +198,10 @@ export function picturesFor(t, n, { stills, real = [], own = [] } = {}) {
     for (let i = 0; Object.values(byKind).some((k) => k.length > i); i++) for (const k of Object.keys(byKind).sort().reverse()) if (byKind[k][i]) face.push(byKind[k][i]);
     const other = list.filter((x) => !x.deity_face).sort((a, b) => a.file.localeCompare(b.file));
     if (face.length < 4 || other.length < 2) throw new Error(`Khatu stills: need 4 face and 2 other real stills (have ${face.length} + ${other.length})`);
-    return [face[(2 * n) % face.length], other[n % other.length], face[(2 * n + 1) % face.length]].map((s) => ({ kind: 'still', still: s }));
+    // a theme's `offset` (the more Khatu series of 10 Dec 2026) starts its rotation elsewhere, so no still repeats on one day
+    const fo = t.offset?.face || 0;
+    const oo = t.offset?.other || 0;
+    return [face[(2 * n + fo) % face.length], other[(n + oo) % other.length], face[(2 * n + 1 + fo) % face.length]].map((s) => ({ kind: 'still', still: s }));
   }
   const { rest } = t.pictures;
   const lead = [...t.pictures.lead, ...own];

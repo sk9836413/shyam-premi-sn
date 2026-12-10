@@ -463,7 +463,7 @@ if (s.bhajan_short === true) {
 if (s.format === 'status') {
   const loop = s.loop === true;
   // (+ the daily darshan series' own slots, scripts/daily-darshan.mjs / upload-guard DARSHAN_SLOTS; owner, 30 Nov 2026)
-  need(/^\d{4}-\d{2}-\d{2}-(status|eve|statusday|morning|shyamdaily|ranisati|dhandhan)-[a-z0-9-]+$/.test(s.slug || ''), 'slug must be <yyyy-mm-dd>-<status|eve|statusday|morning|shyamdaily|ranisati|dhandhan>-<lowercase-english-slug>');
+  need(/^\d{4}-\d{2}-\d{2}-(status|eve|statusday|morning|shyamdaily|shyamkripa|shyamvachan|shyamsandhya|ranisati|dhandhan)-[a-z0-9-]+$/.test(s.slug || ''), 'slug must be <yyyy-mm-dd>-<status|eve|statusday|morning|shyamdaily|shyamkripa|shyamvachan|shyamsandhya|ranisati|dhandhan>-<lowercase-english-slug>');
   need(s.date && (s.slug || '').startsWith(s.date), 'date must be the public day (YYYY-MM-DD) and start the slug');
   need(s.publish_at === undefined || /^\d{2}:\d{2}$/.test(s.publish_at), 'publish_at: IST time on the public day, e.g. "00:30"');
   need(s.kicker && s.kicker.length <= 22 && !DEVANAGARI.test(s.kicker), 'kicker: Roman, 1-22 characters (drawn beside the logo)');

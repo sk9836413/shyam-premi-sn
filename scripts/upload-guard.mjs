@@ -57,7 +57,7 @@ export const OWNER_CAP = 1;
 // 3 series: Teda Gela Dadi, Khatu Shyam ji, Rani Sati Dadi. Baki jo jaise chal rha h wo chalne do"; scripts/daily-darshan.mjs,
 // .github/workflows/daily-darshan.yml): THREE extra Shorts a day, each in its own slot with its OWN cap of 1 per IST
 // date, outside the daily Shorts cap exactly like `owner`, so they never take a planned Short's place (nor it theirs).
-export const DARSHAN_SLOTS = ['shyamdaily', 'ranisati', 'dhandhan'];
+export const DARSHAN_SLOTS = ['shyamdaily', 'shyamkripa', 'ranisati', 'dhandhan', 'shyamvachan', 'shyamsandhya']; // + 3 Khatu series, 10 Dec 2026
 export const DARSHAN_CAP = 1;
 // Aaj ka vichar (owner, 3 Dec 2026: "youtube me bhi dal sakte ho to dal do"; scripts/vichar-short.mjs, photos.yml): the
 // daily quote card with Shyam Baba's picture as ONE extra Short in slot `vichar`, its own cap of 1, outside the daily

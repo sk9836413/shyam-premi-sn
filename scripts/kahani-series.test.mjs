@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { checkSeries, doneNumbers, KAHANI_AT, KAHANI_FROM, kahaniCandidate, kahaniLogDates, loadSeries, nextItem, SERIES_FILE } from './kahani-series.mjs';
+import { checkSeries, doneNumbers, KAHANI_AT, KAHANI_FROM, KAHANI_UNTIL, kahaniCandidate, kahaniLogDates, loadSeries, nextItem, SERIES_FILE } from './kahani-series.mjs';
 import { BAIT_ASK, checkKahaniSpec, kahaniVisualProblems } from './kahani-rules.mjs';
 import { loadInputs, planDay } from './day-plan.mjs';
 import { factsDue, withTask } from './facts.mjs';
@@ -145,9 +145,12 @@ describe('the day plan and the facts job', () => {
     i.kahani = { on: true, total: items.length, done: 0, left: items.length, next: items[0], logged: new Set(), ...extra };
     return i;
   };
-  test(`every day from ${KAHANI_FROM} at ${KAHANI_AT}, its own slot beside the facts / Ramayan Short`, () => {
+  test(`every day from ${KAHANI_FROM} until ${KAHANI_UNTIL} at ${KAHANI_AT}, its own slot beside the facts / Ramayan Short`, () => {
     const i = on();
-    for (const d of ['2026-12-05', '2026-12-09', '2026-12-12']) {
+    // the daily Short is retired after KAHANI_UNTIL (owner, 10 Dec 2026): shyamvachan (daily-darshan.mjs) has 13:00
+    assert.equal(KAHANI_UNTIL, '2026-12-10');
+    for (const d of ['2026-12-11', '2026-12-12', '2027-01-15']) assert.ok(!planDay(d, i).uploads.some((u) => u.slot === 'kahani'), `${d}: no kahani after KAHANI_UNTIL`);
+    for (const d of ['2026-12-05', '2026-12-09', '2026-12-10']) {
       const p = planDay(d, i);
       const k = p.uploads.find((u) => u.slot === 'kahani');
       assert.ok(k && k.at === KAHANI_AT, d);
@@ -165,33 +168,33 @@ describe('the day plan and the facts job', () => {
   test('facts.mjs due: tomorrow\'s kahani item with its file, slug and task line; nothing twice', () => {
     const d = tmpRoot();
     const inputs = on();
-    const now = Date.parse('2026-12-10T12:00:00Z'); // 17:30 IST: tomorrow's Shorts
-    const r = factsDue({ root: d, today: '2026-12-10', now, inputs });
+    const now = Date.parse('2026-12-09T12:00:00Z'); // 17:30 IST: tomorrow's Shorts
+    const r = factsDue({ root: d, today: '2026-12-09', now, inputs });
     assert.equal(r.mode, 'write');
     assert.equal(r.slot, 'kahani');
-    assert.equal(r.release, '2026-12-11');
+    assert.equal(r.release, '2026-12-10');
     assert.equal(r.publish_at, KAHANI_AT);
-    assert.equal(r.file, 'story/facts/2026-12-11-kahani-01-karmabai-khichdi.json');
-    assert.equal(r.slug, '2026-12-11-kahani-01-karmabai-khichdi');
+    assert.equal(r.file, 'story/facts/2026-12-10-kahani-01-karmabai-khichdi.json');
+    assert.equal(r.slug, '2026-12-10-kahani-01-karmabai-khichdi');
     assert.match(r.task, /Bhakt aur Bhagwan Ki Kahani/);
     assert.match(r.task, /section 13/);
     assert.match(r.brief, /^KAHANI SERIES/);
     // a written spec file is produced as it is
-    fs.writeFileSync(path.join(d, r.file), JSON.stringify({ ...sample(), release: '2026-12-11', slug: r.slug }));
-    const p = factsDue({ root: d, today: '2026-12-10', now, inputs });
+    fs.writeFileSync(path.join(d, r.file), JSON.stringify({ ...sample(), release: '2026-12-10', slug: r.slug }));
+    const p = factsDue({ root: d, today: '2026-12-09', now, inputs });
     assert.equal(p.mode, 'produce');
     assert.equal(p.slot, 'kahani');
     // logged: not again
-    fs.appendFileSync(path.join(d, 'automation/log.md'), `2026-12-11 | kahani | ${r.slug} | Jagannath ji | x\n`);
+    fs.appendFileSync(path.join(d, 'automation/log.md'), `2026-12-10 | kahani | ${r.slug} | Jagannath ji | x\n`);
     fs.rmSync(path.join(d, r.file));
-    const n = factsDue({ root: d, today: '2026-12-10', now, inputs });
+    const n = factsDue({ root: d, today: '2026-12-09', now, inputs });
     assert.notEqual(n.slot, 'kahani');
     assert.match(n.why || '', /kahani already scheduled/);
   });
   test('facts.mjs due: two pronunciation-gate skips leave the day alone (the gate never loosens)', () => {
     const d = tmpRoot();
-    fs.writeFileSync(path.join(d, 'automation/published.md'), ['a', 'b'].map((x) => `- 2026-12-11-kahani-01-karmabai-khichdi | skipped: pronunciation gate (${x})\n`).join(''));
-    const r = factsDue({ root: d, today: '2026-12-10', now: Date.parse('2026-12-10T12:00:00Z'), inputs: on() });
+    fs.writeFileSync(path.join(d, 'automation/published.md'), ['a', 'b'].map((x) => `- 2026-12-10-kahani-01-karmabai-khichdi | skipped: pronunciation gate (${x})\n`).join(''));
+    const r = factsDue({ root: d, today: '2026-12-09', now: Date.parse('2026-12-09T12:00:00Z'), inputs: on() });
     assert.notEqual(r.slot, 'kahani');
     assert.match(r.why || '', /failed the pronunciation gate 2 times/);
   });

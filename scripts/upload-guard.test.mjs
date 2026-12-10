@@ -248,8 +248,8 @@ describe('daily darshan slots (own cap 1 each, outside the Shorts cap)', async (
   const day = '2026-12-01';
   const line = (slot, slug = `${day}-${slot}-x`) => `${day} | ${slot} | ${slug} | x | y\n`;
   const at = (slot, o = {}) => decide({ day, slot, slug: `${day}-${slot}-new`, run: '7.1', now: NOW, ...o });
-  test('three slots, each its own kind with a cap of 1', () => {
-    assert.deepEqual(DARSHAN_SLOTS, ['shyamdaily', 'ranisati', 'dhandhan']);
+  test('six slots (three more Khatu series from 11 Dec 2026), each its own kind with a cap of 1', () => {
+    assert.deepEqual(DARSHAN_SLOTS, ['shyamdaily', 'shyamkripa', 'ranisati', 'dhandhan', 'shyamvachan', 'shyamsandhya']);
     assert.equal(DARSHAN_CAP, 1);
     for (const s of DARSHAN_SLOTS) assert.equal(kindOf(s), s);
     assert.equal(kindOf('morning'), 'short');
@@ -271,9 +271,9 @@ describe('daily darshan slots (own cap 1 each, outside the Shorts cap)', async (
     assert.match(r.reason, /dhandhan daily darshan Short/);
     assert.equal(at('shyamdaily', { pub }).go, true); // another series is not affected
   });
-  test('YouTube upload bucket with the three series: still under 100 videos.insert calls with retries', () => {
+  test('YouTube upload bucket with the six series: still under 100 videos.insert calls with retries', () => {
     const most = shortsCap(day, day, `${day}:3`) + LONG_CAP + OWNER_CAP + DARSHAN_SLOTS.length * DARSHAN_CAP;
-    assert.equal(most, 17);
+    assert.equal(most, 20);
     assert.ok(most * 2 < UPLOAD_CALLS_PER_DAY);
   });
 });

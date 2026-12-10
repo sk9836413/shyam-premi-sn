@@ -35,7 +35,7 @@ on:
         type: boolean
         default: false
       series:
-        description: Only one series (shyamdaily, ranisati or dhandhan; empty = all three)
+        description: Only one series (shyamdaily, shyamkripa, ranisati, dhandhan, shyamvachan or shyamsandhya; empty = all)
         required: false
         default: ''
 
@@ -51,7 +51,7 @@ env:
 jobs:
   darshan:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90 # six series since 11 Dec 2026 (each Short is committed as it goes; the next run goes on)
     concurrency:
       group: shyam-daily-darshan
       cancel-in-progress: false

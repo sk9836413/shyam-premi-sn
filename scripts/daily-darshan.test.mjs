@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { KHATU_SLOTS, SERIES_FROM } from './daily-darshan.mjs';
 import { AI_PICS_LINE, DARSHAN_SUB_PILL, commentPillFor, subPillFor, DAILY_DARSHAN_AT, DAILY_DARSHAN_FROM, LEAD_MIN, NOTICE_HEADING, REAL_PICS_LINE, SERIES, SPECIALS, addNotice, buildSpec, dueSeries, itemsTsv, mixedPicsLine, realPhotosFor, specialFor } from './daily-darshan.mjs';
 import { fbSubject, fbVideoCaption } from './fb.mjs';
 import { kindOf } from './upload-guard.mjs';
@@ -23,6 +24,28 @@ const pics = (s) => s.scenes.map((x) => x.real_still || x.image);
 const text = (s) => JSON.stringify(s);
 
 describe('specs', () => {
+  test('three more Khatu Shyam ji series (owner, 10 Dec 2026): from 11 Dec, real stills, no still or title twice a day', () => {
+    const khatu = ['shyamdaily', 'shyamkripa', 'shyamvachan', 'shyamsandhya'];
+    assert.deepEqual(KHATU_SLOTS, khatu);
+    assert.deepEqual(SERIES_FROM, { shyamkripa: '2026-12-11', shyamvachan: '2026-12-11', shyamsandhya: '2026-12-11' });
+    for (const d of ['2026-12-11', '2026-12-12', '2026-12-13', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18']) {
+      const specs = khatu.map((slot) => buildSpec(slot, d));
+      const all = specs.flatMap(pics);
+      assert.equal(new Set(all).size, 12, `${d}: 12 different stills ${all}`);
+      assert.ok(all.every((p) => /^footage\/shyam-baba-pandal-darshan\/.+\.jpg$/.test(p)), d);
+      const titles = DARSHAN_SLOTS.map((slot) => buildSpec(slot, d).youtube_title);
+      assert.equal(new Set(titles).size, DARSHAN_SLOTS.length, `${d}: titles ${titles}`);
+      for (const s of specs) {
+        assert.ok(!/sanketik/i.test(s.youtube_description) && /asli darshan/i.test(s.youtube_description), s.slug);
+        assert.ok(!/good\s*morning|सुप्रभात/i.test(s.youtube_title), s.slug);
+        assert.deepEqual(s.scenes.map((x) => x.cta), [undefined, DARSHAN_SUB_PILL, commentPillFor(s.daily_darshan)], s.slug);
+      }
+    }
+    // the evening of 10 Dec makes 11 Dec's six; 10 Dec itself never gets the new three (no catch-up before SERIES_FROM)
+    const eve = dueSeries({ now: at('2026-12-10', '18:46'), log: ['shyamdaily', 'ranisati', 'dhandhan'].map((s) => `2026-12-10 | ${s} | x | y | z\n`).join('') });
+    assert.deepEqual(eve.items.map((x) => `${x.day} ${x.slot} ${x.publish_at}`), DARSHAN_SLOTS.map((s) => `2026-12-11 ${s} 2026-12-11T${DAILY_DARSHAN_AT[s]}`));
+    assert.ok(eve.skipped.some((x) => /2026-12-10 shyamkripa: this series starts on 2026-12-11/.test(x)));
+  });
   test('subscribe pill (owner 5 Dec 2026): Khatu Shyam ji middle scene only, none on the Sati Dadi series', () => {
     const k = buildSpec('shyamdaily', '2026-12-06');
     assert.deepEqual(k.scenes.map((x) => x.cta), [undefined, DARSHAN_SUB_PILL, commentPillFor('shyamdaily')]);
@@ -38,9 +61,9 @@ describe('specs', () => {
     assert.match(commentPillFor('shyamdaily'), /^कमेंट में लिखें/);
     assert.equal(commentPillFor('dhandhan'), null);
   });
-  test('three series, one slot each, own times', () => {
+  test('six series (three more Khatu ones from 11 Dec 2026), one slot each, own times', () => {
     assert.deepEqual(Object.keys(SERIES), DARSHAN_SLOTS);
-    assert.deepEqual(DAILY_DARSHAN_AT, { shyamdaily: '06:30', ranisati: '08:30', dhandhan: '10:30' });
+    assert.deepEqual(DAILY_DARSHAN_AT, { shyamdaily: '06:30', shyamkripa: '07:00', ranisati: '08:30', dhandhan: '10:30', shyamvachan: '13:00', shyamsandhya: '21:00' });
     for (const slot of DARSHAN_SLOTS) {
       const s = buildSpec(slot, '2026-12-01');
       assert.equal(s.slug.startsWith(`2026-12-01-${slot}-`), true);
@@ -138,8 +161,8 @@ describe('dueSeries (which Shorts a run makes)', () => {
     // 06:30 is logged; 08:30 is under LEAD_MIN ahead: made now; 10:30 still scheduled
     assert.deepEqual(r.items.map((x) => [x.slot, x.publish_at, Boolean(x.catchup)]), [['ranisati', '', true], ['dhandhan', `${day}T10:30`, false]]);
     assert.equal(LEAD_MIN, 20);
-    // a 10:43 IST run with nothing logged: all three caught up
-    assert.deepEqual(due({ now: at(day, '10:43') }).items.map((x) => [x.slot, x.publish_at, x.catchup]), DARSHAN_SLOTS.map((s) => [s, '', true]));
+    // a 10:43 IST run with nothing logged: all three caught up (the Khatu series of SERIES_FROM start on 11 Dec 2026)
+    assert.deepEqual(due({ now: at(day, '10:43') }).items.map((x) => [x.slot, x.publish_at, x.catchup]), ['shyamdaily', 'ranisati', 'dhandhan'].map((s) => [s, '', true]));
     // dawn: all three still ahead
     assert.deepEqual(due({ now: at(day, '05:47') }).items.map((x) => x.publish_at), [`${day}T06:30`, `${day}T08:30`, `${day}T10:30`]);
     // the evening run first catches up today's missing one, then makes tomorrow's three

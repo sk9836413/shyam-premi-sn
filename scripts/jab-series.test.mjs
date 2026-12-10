@@ -7,7 +7,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { checkSeries, doneNumbers, JAB_AT, JAB_FROM, jabCandidate, jabLogDates, loadSeries, nextItem, SERIES_FILE } from './jab-series.mjs';
+import { checkSeries, doneNumbers, JAB_AT, JAB_FROM, JAB_UNTIL, jabCandidate, jabLogDates, loadSeries, nextItem, SERIES_FILE } from './jab-series.mjs';
 import { checkJabSpec, jabVisualProblems } from './jab-rules.mjs';
 import { loadInputs, planDay } from './day-plan.mjs';
 import { candidate, SERIES } from './series-plan.mjs';
@@ -123,9 +123,13 @@ describe('the day plan, the retired Kailash / POV slot and the facts job', () =>
     i.jab = { on: true, total: items.length, done: 0, left: items.length, next: items[0], logged: new Set(), ...extra };
     return i;
   };
-  test(`every day from ${JAB_FROM} at ${JAB_AT}; no Kailash / POV after 6 Dec 2026`, () => {
+  test(`every day from ${JAB_FROM} until ${JAB_UNTIL} at ${JAB_AT}; no Kailash / POV after 6 Dec 2026`, () => {
     const i = on();
-    for (const d of ['2026-12-07', '2026-12-08', '2026-12-10', '2026-12-12', '2027-01-14', '2027-01-15']) {
+    // retired after JAB_UNTIL (owner, 10 Dec 2026): the Khatu Shyam ji status loops of daily-darshan.mjs took its place
+    assert.equal(JAB_UNTIL, '2026-12-10');
+    for (const d of ['2026-12-11', '2026-12-12', '2027-01-14']) assert.ok(!planDay(d, i).uploads.some((u) => ['jab', 'kailash', 'pov'].includes(u.slot)), `${d}: no jab after JAB_UNTIL`);
+    assert.equal(jabCandidate('2026-12-11', { jab: { on: true, left: 5, logged: new Set(['2026-12-11']) } }).logged, true, 'a logged one still counts');
+    for (const d of ['2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10']) {
       const p = planDay(d, i);
       const j = p.uploads.find((u) => u.slot === 'jab');
       assert.ok(j && j.at === JAB_AT, d);

@@ -24,6 +24,9 @@ import { VICHAR_SLOT } from './upload-guard.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const VICHAR_AT = '09:00';
+// The YouTube vichar Short stops after VICHAR_SHORT_UNTIL (owner, 10 Dec 2026: "Haan, badal do"; ~7 views a Short): three
+// more Khatu Shyam ji status loops (scripts/daily-darshan.mjs) went in instead. The vichar photo posts (photos.yml) go on.
+export const VICHAR_SHORT_UNTIL = '2026-12-10';
 export const SECONDS = 15;
 export const FPS = 30;
 export const PLAYLIST = 'Aaj Ka Vichar | आज का विचार';
@@ -135,7 +138,7 @@ export function due({ now = Date.now(), root = ROOT } = {}) {
   const h = istHour(now);
   const log = fs.existsSync(path.join(root, 'automation', 'log.md')) ? fs.readFileSync(path.join(root, 'automation', 'log.md'), 'utf8') : '';
   return [...(h < 18 ? [today] : []), ...(h >= 17 ? [addDays(today, 1)] : [])]
-    .filter((d) => vicharOf(d, root) && !new RegExp(`^${d} \\| ${VICHAR_SLOT} \\|`, 'm').test(log));
+    .filter((d) => d <= VICHAR_SHORT_UNTIL && vicharOf(d, root) && !new RegExp(`^${d} \\| ${VICHAR_SLOT} \\|`, 'm').test(log));
 }
 
 const ffmpegBin = () => process.env.FFMPEG_PATH || (fs.existsSync('E:/tools/ffmpeg/bin/ffmpeg.exe') ? 'E:/tools/ffmpeg/bin/ffmpeg.exe' : 'ffmpeg');

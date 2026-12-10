@@ -23,6 +23,9 @@ export const KAHANI_SLOT = 'kahani';
 export const KAHANI_3D_FROM = '2026-12-08'; // 3D animated play from this release (owner, 6 Dec 2026); earlier ones may stay the illustrated storybook
 export const KAHANI_AT = '13:00'; // IST: lunch / bhog time; 14-16 h uploads did 1.09x the channel median (competitor decode)
 export const KAHANI_FROM = '2026-12-05';
+// The daily Short is RETIRED after KAHANI_UNTIL (owner, 10 Dec 2026: "Haan, badal do"; ~8 views a Short): the Khatu
+// Shyam ji status loop `shyamvachan` (scripts/daily-darshan.mjs) has 13:00. The weekly long episode is not touched.
+export const KAHANI_UNTIL = '2026-12-10';
 // Rank in the day plan: after the festival status Shorts, the day status, the evening darshan and the Ramayan Short
 // (3.5), before the Kailash / POV series (3.6 / 3.7), the pauranik facts Short, Kalyug and Dadi-Chhotu.
 export const KAHANI_RANK = 3.55;
@@ -103,7 +106,7 @@ export function kahaniCandidate(date, inputs = {}, ctx = {}) {
   const low = k.left > 0 && k.left < LOW_WATER ? `; only ${k.left} items left, add more to ${SERIES_FILE}` : '';
   const what = `Bhakt aur Bhagwan Ki Kahani series Short${k.next ? ` (next: ${k.next.n}/${k.total} ${k.next.id})` : ''}, ${KAHANI_AT}, made the evening before by the facts job (${SERIES_FILE}, STORY.md section 13${low})`;
   if (k.logged?.has(date)) return { slot: KAHANI_SLOT, kind: 'kahani', logged: true, at: KAHANI_AT, what };
-  if (!k.on || !(k.left > 0) || date < KAHANI_FROM || ctx.movie || ctx.override) return null;
+  if (!k.on || !(k.left > 0) || date < KAHANI_FROM || date > KAHANI_UNTIL || ctx.movie || ctx.override) return null;
   return { slot: KAHANI_SLOT, kind: 'kahani', rank: KAHANI_RANK, at: KAHANI_AT, what };
 }
 

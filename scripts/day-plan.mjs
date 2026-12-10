@@ -40,7 +40,8 @@
 //   3.6 jab        "Jab... Pauranik Katha" (owner, 5 Dec 2026: "QUANTITY KAM MAT KARO QUALITY BADHAO"): every day from
 //                  JAB_FROM (7 Dec 2026), 08:00, the next item of automation/jab-series.json (one famous scripture moment
 //                  told from a "जब…" hook), made the evening before by the facts job (scripts/jab-series.mjs, STORY.md
-//                  section 14); repo var JAB=off pauses it
+//                  section 14); repo var JAB=off pauses it. RETIRED after JAB_UNTIL (10 Dec 2026; owner, 10 Dec 2026: "Haan,
+//                  badal do", ~4 views a Short): the Khatu Shyam ji status loops of scripts/daily-darshan.mjs took its place
 //   3.5 facts      on RAMAYAN_DAYS (EVERY day since the owner asked "roj 1" on 24 Nov 2026, from RAMAYAN_FROM): the "Ramayan Ke Rochak Tathya" series Short instead (owner,
 //                  24 Nov 2026: "Ramayan se related facts video bahut viral ho rhe h"; automation/ramayan-series.md, STORY.md
 //                  section 11), 17:00, made the evening before by the facts job; outside the facts weekly limit and the
@@ -48,7 +49,9 @@
 //   3.55 kahani    "Bhakt aur Bhagwan Ki Kahani" (owner, 4 Dec 2026: "adhaiya khana banata h bhagwan aate h khate h ...
 //                  hm bhi ye series 1 + kare"): every day from KAHANI_FROM, 13:00, the next item of
 //                  automation/kahani-series.json, made the evening before by the facts job (scripts/kahani-series.mjs,
-//                  STORY.md section 13); its own slot beside the facts / Ramayan Short; repo var KAHANI=off pauses it
+//                  STORY.md section 13); its own slot beside the facts / Ramayan Short; repo var KAHANI=off pauses it.
+//                  The daily Short is RETIRED after KAHANI_UNTIL (10 Dec 2026, ~8 views; same owner answer as jab); the
+//                  weekly long episode goes on
 //   3.8 facts      "pauranik facts / rahasya" Short 17:00 (scripts/facts.mjs, made the evening before): at most
 //                  FACTS_PER_WEEK = 2 a week until the FACTS_REVIEW (25 Nov 2026) verdict in automation/facts-review.json
 //                  (scripts/growth-compare.mjs --facts-review): median under 20 views = facts stop; repo var FACTS=off too

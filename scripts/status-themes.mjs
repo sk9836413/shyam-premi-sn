@@ -619,6 +619,106 @@ export const DAILY_THEMES = {
 };
 
 /**
+ * THREE MORE Khatu Shyam ji status loops a day (owner, 10 Dec 2026: "Haan, badal do", on the question whether the weak
+ * daily slots should give way to status / darshan): the jab Short 08:00 (~4 views), the kahani Short 13:00 (~8) and the
+ * YouTube vichar card 09:00 (~7) stop after 10 Dec 2026; the format that works on normal days, the real-still Khatu
+ * status loop (`shyamdaily`, ~153 views a Short, 23 Nov-6 Dec 2026), takes their places from 11 Dec 2026
+ * (scripts/daily-darshan.mjs SERIES_FROM): `shyamkripa` 07:00, `shyamvachan` 13:00, `shyamsandhya` 21:00. The same real
+ * pandal stills as `daily-khatu-shyam` (never "Khatu mandir"), each series rotated by its own `offset` so no still
+ * repeats on one day (14 face + 9 other stills: faces 2n+0/4/8/11, others n+0/2/4/6); own names, hooks and lines, so
+ * no two Shorts of a day share a title. Titles name Shyam Baba first, never a greeting ("Good Morning" / "सुप्रभात"
+ * did 0.72x: validate.mjs).
+ */
+const khatuDaily = (o) => ({ ...DAILY_THEMES['daily-khatu-shyam'], ...o });
+Object.assign(DAILY_THEMES, {
+  'daily-khatu-kripa': khatuDaily({
+    key: 'daily-khatu-kripa', slug: 'shyam-baba-kripa', offset: { face: 4, other: 2 },
+    names: [{ en: 'Shyam Baba Kripa', hi: 'श्याम बाबा कृपा' }, { en: 'Khatu Wale Shyam', hi: 'खाटू वाले श्याम' }, { en: 'Shyam Dhani', hi: 'श्याम धणी' },
+      { en: 'Lakhdatar Shyam Baba', hi: 'लखदातार श्याम बाबा' }, { en: 'Shyam Sarkar', hi: 'श्याम सरकार' }, { en: 'Shyam Baba Ashirwad', hi: 'श्याम बाबा आशीर्वाद' },
+      { en: 'Shree Shyam', hi: 'श्री श्याम' }, { en: 'Shyam Baba Mehar', hi: 'श्याम बाबा मेहर' }],
+    hooks: [{ hi: 'श्याम बाबा का आशीर्वाद 🙏', roman: 'Shyam Baba ka ashirwad 🙏' }, { hi: 'खाटू वाले श्याम की जय 🙏', roman: 'Khatu wale Shyam ki jai 🙏' },
+      { hi: 'श्याम धणी सबका भला करें 🙏', roman: 'Shyam Dhani sabka bhala karein 🙏' }, { hi: 'लखदातार श्याम की कृपा 🙏', roman: 'Lakhdatar Shyam ki kripa 🙏' },
+      { hi: 'श्याम सरकार की जय हो 🙏', roman: 'Shyam Sarkar ki jai ho 🙏' }],
+    lead: [
+      { big: 'श्याम बाबा की कृपा', line: 'आपका हर काम सफल हो', tts: 'श्याम बाबा की कृपा से आपका हर काम सफल हो।', sub: 'Shyam Baba ki kripa se aapka har kaam safal ho.' },
+      { big: 'खाटू वाले श्याम', line: 'सबकी झोली भरने वाले', tts: 'खाटू वाले श्याम, सबकी झोली भरने वाले।', sub: 'Khatu wale Shyam, sabki jholi bharne wale.' },
+      { big: 'श्याम धणी की जय', line: 'हर दिन बाबा के नाम', tts: 'श्याम धणी की जय! हर दिन बाबा के नाम।', sub: 'Shyam Dhani ki jai! Har din Baba ke naam.' },
+      { big: 'लखदातार की जय', line: 'श्याम बाबा सदा सहाय', tts: 'लखदातार श्याम बाबा सदा आपके सहाय रहें।', sub: 'Lakhdatar Shyam Baba sada aapke sahay rahein.' },
+      { big: 'श्याम सरकार', line: 'हारे का सहारा, सबका सहारा', tts: 'श्याम सरकार, हारे का सहारा, सबका सहारा।', sub: 'Shyam Sarkar, haare ka sahara, sabka sahara.' },
+    ],
+    lines: [
+      { big: 'श्याम भरोसा', line: 'जिसका भरोसा श्याम, उसका कौन बिगाड़े काम', tts: 'जिसका भरोसा श्याम पर है, उसका काम कोई नहीं बिगाड़ सकता।', sub: 'Jiska bharosa Shyam par hai, uska kaam koi nahi bigaad sakta.' },
+      { big: 'बाबा का साथ', line: 'हर कदम पर श्याम बाबा साथ हैं', tts: 'हर कदम पर श्याम बाबा आपके साथ हैं।', sub: 'Har kadam par Shyam Baba aapke saath hain.' },
+      { big: 'मन में श्याम', line: 'हर सांस में जय श्री श्याम', tts: 'मन में श्याम, हर सांस में जय श्री श्याम।', sub: 'Man mein Shyam, har saans mein Jai Shree Shyam.' },
+      { big: 'श्याम की ज्योत', line: 'घर में सुख, मन में शांति', tts: 'बाबा श्याम की ज्योत से घर में सुख और मन में शांति रहे।', sub: 'Baba Shyam ki jyot se ghar mein sukh aur man mein shanti rahe.' },
+      { big: 'बाबा पर विश्वास', line: 'श्याम कभी हारने नहीं देते', tts: 'बाबा पर विश्वास रखिए, श्याम कभी हारने नहीं देते।', sub: 'Baba par vishwas rakhiye, Shyam kabhi haarne nahi dete.' },
+      { big: 'श्याम शरण', line: 'शरण में आए, संकट दूर हुए', tts: 'जो भी श्याम की शरण में आया, उसके सब संकट दूर हुए।', sub: 'Jo bhi Shyam ki sharan mein aaya, uske sab sankat door hue.' },
+    ],
+    wish: ['आपका दिन शुभ हो', 'श्याम बाबा की कृपा बनी रहे 🙏'],
+    desc: 'Shyam Baba (Khatu Shyam ji) ki kripa ka roz ka status: Shyam Dhani, Lakhdatar, Khatu wale Shyam',
+    hashtags: ['#KhatuShyam', '#JaiShreeShyam', '#ShyamBaba', '#ShyamDhani', '#KhatuShyamStatus'],
+    tags: ['Shyam Baba status', 'Khatu wale Shyam', 'Shyam Dhani status', 'Lakhdatar Shyam Baba', 'Khatu Shyam ji status', 'श्याम बाबा स्टेटस', 'खाटू वाले श्याम', 'Jai Shree Shyam'],
+  }),
+  'daily-khatu-vachan': khatuDaily({
+    key: 'daily-khatu-vachan', slug: 'shyam-baba-anmol-vachan', offset: { face: 8, other: 4 },
+    names: [{ en: 'Shyam Baba Suvichar', hi: 'श्याम बाबा सुविचार' }, { en: 'Khatu Shyam Suvichar', hi: 'खाटू श्याम सुविचार' },
+      { en: 'Shyam Baba Anmol Vachan', hi: 'श्याम बाबा अनमोल वचन' }, { en: 'Shyam Bhakti Suvichar', hi: 'श्याम भक्ति सुविचार' },
+      { en: 'Jai Shree Shyam Suvichar', hi: 'जय श्री श्याम सुविचार' },
+      { en: 'Khatu Shyam Anmol Vachan', hi: 'खाटू श्याम अनमोल वचन' }, { en: 'Haare ka Sahara Suvichar', hi: 'हारे का सहारा सुविचार' }],
+    hooks: [{ hi: 'श्याम बाबा का आज का विचार 🙏', roman: 'Shyam Baba ka aaj ka vichar 🙏' }, { hi: 'श्याम भक्ति का सुविचार 🙏', roman: 'Shyam bhakti ka suvichar 🙏' },
+      { hi: 'खाटू श्याम: अनमोल वचन 🙏', roman: 'Khatu Shyam: anmol vachan 🙏' }, { hi: 'श्याम नाम की सीख 🙏', roman: 'Shyam naam ki seekh 🙏' },
+      { hi: 'जय श्री श्याम: आज की सीख 🙏', roman: 'Jai Shree Shyam: aaj ki seekh 🙏' }],
+    lead: [
+      { big: 'श्याम सुविचार', line: 'हिम्मत मत हारिए, श्याम साथ हैं', tts: 'हारे का सहारा श्याम बाबा हैं, इसलिए कभी हिम्मत मत हारिए।', sub: 'Haare ka sahara Shyam Baba hain, isliye kabhi himmat mat haariye.' },
+      { big: 'श्याम नाम', line: 'नाम में ही सबसे बड़ी शक्ति', tts: 'श्याम नाम में ही सबसे बड़ी शक्ति है।', sub: 'Shyam naam mein hi sabse badi shakti hai.' },
+      { big: 'शीश का दान', line: 'त्याग से बड़ा कोई धर्म नहीं', tts: 'शीश के दानी श्याम बाबा की सीख, त्याग से बड़ा कोई धर्म नहीं।', sub: 'Sheesh ke daani Shyam Baba ki seekh, tyaag se bada koi dharm nahi.' },
+      { big: 'श्याम भरोसा', line: 'भरोसा रखिए, समय बदलेगा', tts: 'श्याम बाबा पर भरोसा रखिए, समय ज़रूर बदलेगा।', sub: 'Shyam Baba par bharosa rakhiye, samay zaroor badlega.' },
+      { big: 'जय श्री श्याम', line: 'सेवा में ही सच्ची भक्ति', tts: 'जय श्री श्याम! सेवा में ही सच्ची भक्ति है।', sub: 'Jai Shree Shyam! Seva mein hi sachchi bhakti hai.' },
+    ],
+    lines: [
+      { big: 'धैर्य', line: 'बाबा के घर देर है, अंधेर नहीं', tts: 'बाबा के घर देर है, अंधेर नहीं।', sub: 'Baba ke ghar der hai, andher nahi.' },
+      { big: 'विनम्रता', line: 'जो झुकता है, बाबा उसे उठाते हैं', tts: 'जो श्याम के आगे झुकता है, बाबा उसे उठा लेते हैं।', sub: 'Jo Shyam ke aage jhukta hai, Baba use utha lete hain.' },
+      { big: 'आभार', line: 'जो मिला, बाबा की कृपा से मिला', tts: 'जो कुछ मिला है, बाबा की कृपा से मिला है।', sub: 'Jo kuch mila hai, Baba ki kripa se mila hai.' },
+      { big: 'सच्ची भक्ति', line: 'मन साफ हो तो श्याम पास हैं', tts: 'मन साफ हो, तो श्याम बाबा हमेशा पास हैं।', sub: 'Man saaf ho, to Shyam Baba hamesha paas hain.' },
+      { big: 'दान', line: 'देने वाला कभी खाली नहीं रहता', tts: 'लखदातार की सीख है, देने वाला कभी खाली नहीं रहता।', sub: 'Lakhdatar ki seekh hai, dene wala kabhi khaali nahi rehta.' },
+      { big: 'हौसला', line: 'हार के बाद ही जीत आती है', tts: 'हार के बाद ही जीत आती है, श्याम पर भरोसा रखिए।', sub: 'Haar ke baad hi jeet aati hai, Shyam par bharosa rakhiye.' },
+    ],
+    desc: 'Shyam Baba (Khatu Shyam ji) se jude suvichar aur anmol vachan, roz ek: Haare ka Sahara, Sheesh ke Dani, Lakhdatar',
+    hashtags: ['#KhatuShyam', '#JaiShreeShyam', '#ShyamBaba', '#Suvichar', '#KhatuShyamStatus'],
+    tags: ['Shyam Baba suvichar', 'Khatu Shyam suvichar', 'Shyam Baba anmol vachan', 'Suvichar status', 'श्याम बाबा सुविचार', 'खाटू श्याम सुविचार', 'Jai Shree Shyam', 'Shyam Baba status'],
+  }),
+  'daily-khatu-sandhya': khatuDaily({
+    key: 'daily-khatu-sandhya', slug: 'khatu-shyam-sandhya-darshan', offset: { face: 11, other: 6 },
+    names: [{ en: 'Khatu Shyam Sandhya Darshan', hi: 'खाटू श्याम संध्या दर्शन' }, { en: 'Shyam Baba Jyot Darshan', hi: 'श्याम बाबा ज्योत दर्शन' },
+      { en: 'Shyam Baba Sandhya Darshan', hi: 'श्याम बाबा संध्या दर्शन' }, { en: 'Khatu Naresh Sandhya Darshan', hi: 'खाटू नरेश संध्या दर्शन' },
+      { en: 'Sheesh ke Dani Sandhya Darshan', hi: 'शीश के दानी संध्या दर्शन' },
+      { en: 'Khatu Shyam Jyot Darshan', hi: 'खाटू श्याम ज्योत दर्शन' }, { en: 'Haare ka Sahara Sandhya Darshan', hi: 'हारे का सहारा संध्या दर्शन' }],
+    hooks: [{ hi: 'श्याम बाबा के संध्या दर्शन 🙏', roman: 'Shyam Baba ke sandhya darshan 🙏' }, { hi: 'दिन भर का धन्यवाद, श्याम बाबा 🙏', roman: 'Din bhar ka dhanyavaad, Shyam Baba 🙏' },
+      { hi: 'जय श्री श्याम, शुभ रात्रि 🙏', roman: 'Jai Shree Shyam, shubh ratri 🙏' }, { hi: 'खाटू नरेश की ज्योत के दर्शन 🙏', roman: 'Khatu Naresh ki jyot ke darshan 🙏' },
+      { hi: 'शीश के दानी, सबकी रक्षा करें 🙏', roman: 'Sheesh ke Dani, sabki raksha karein 🙏' }],
+    lead: [
+      { big: 'संध्या दर्शन', line: 'श्याम बाबा के चरणों में', tts: 'दिन भर की थकान, श्याम बाबा के चरणों में।', sub: 'Din bhar ki thakaan, Shyam Baba ke charnon mein.' },
+      { big: 'जय श्री श्याम', line: 'आज के दिन का धन्यवाद', tts: 'जय श्री श्याम! आज के सुंदर दिन के लिए बाबा का धन्यवाद।', sub: 'Jai Shree Shyam! Aaj ke sundar din ke liye Baba ka dhanyavaad.' },
+      { big: 'शुभ रात्रि', line: 'श्याम बाबा रक्षा करें', tts: 'श्याम बाबा रात भर आपके परिवार की रक्षा करें।', sub: 'Shyam Baba raat bhar aapke parivar ki raksha karein.' },
+      { big: 'अखंड ज्योत', line: 'बाबा की ज्योत, घर में उजाला', tts: 'श्याम बाबा की ज्योत से आपके घर में सदा उजाला रहे।', sub: 'Shyam Baba ki jyot se aapke ghar mein sada ujala rahe.' },
+      { big: 'खाटू नरेश', line: 'चैन की नींद, सुख की सुबह', tts: 'खाटू नरेश की कृपा से चैन की नींद और सुख की सुबह मिले।', sub: 'Khatu Naresh ki kripa se chain ki neend aur sukh ki subah mile.' },
+    ],
+    lines: [
+      { big: 'श्याम सुमिरन', line: 'सोने से पहले जय श्री श्याम', tts: 'सोने से पहले एक बार प्रेम से बोलिए, जय श्री श्याम।', sub: 'Sone se pehle ek baar prem se boliye, Jai Shree Shyam.' },
+      { big: 'चिंता छोड़िए', line: 'कल की चिंता श्याम पर छोड़िए', tts: 'कल की चिंता श्याम बाबा पर छोड़ दीजिए।', sub: 'Kal ki chinta Shyam Baba par chhod dijiye.' },
+      { big: 'बाबा का आभार', line: 'जो आज मिला, उसका आभार', tts: 'जो आज मिला, उसके लिए बाबा का आभार।', sub: 'Jo aaj mila, uske liye Baba ka aabhaar.' },
+      { big: 'शांत मन', line: 'श्याम नाम से मन को शांति', tts: 'श्याम नाम से मन को शांति मिलती है।', sub: 'Shyam naam se man ko shanti milti hai.' },
+      { big: 'परिवार पर कृपा', line: 'सब पर बाबा की छाया', tts: 'आपके पूरे परिवार पर बाबा श्याम की छाया बनी रहे।', sub: 'Aapke poore parivar par Baba Shyam ki chhaya bani rahe.' },
+      { big: 'हारे का सहारा', line: 'हर नई सुबह, नई उम्मीद', tts: 'हारे का सहारा श्याम बाबा हर नई सुबह नई उम्मीद देते हैं।', sub: 'Haare ka sahara Shyam Baba har nayi subah nayi ummeed dete hain.' },
+    ],
+    wish: ['शुभ रात्रि', 'जय श्री श्याम, बाबा की कृपा बनी रहे 🙏'],
+    desc: 'Shyam Baba (Khatu Shyam ji) ke sandhya darshan: din bhar ka dhanyavaad aur raat ki prarthana, Haare ka Sahara, Sheesh ke Dani',
+    hashtags: ['#KhatuShyam', '#JaiShreeShyam', '#ShyamBaba', '#ShubhRatri', '#KhatuShyamStatus'],
+    tags: ['Khatu Shyam sandhya darshan', 'Shyam Baba darshan', 'Shyam Baba night status', 'Jai Shree Shyam shubh ratri', 'श्याम बाबा संध्या दर्शन', 'खाटू श्याम दर्शन', 'शुभ रात्रि जय श्री श्याम', 'Khatu Shyam status'],
+  }),
+});
+
+/**
  * Festival SPECIALS of a daily darshan series (scripts/daily-darshan.mjs SPECIALS): extra status loops for one utsav,
  * built from the series' own picture bank, one fixed hook + title + 3 texts per variant (k = 0, 1, 2), so no two
  * variants share a title, a hook or a picture set. Same rules as the series (sati-temple rules on the Dadi series:
