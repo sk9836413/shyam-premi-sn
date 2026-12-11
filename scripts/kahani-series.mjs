@@ -34,8 +34,11 @@ export const KAHANI_UNTIL = '2026-12-10';
 // sits OUTSIDE the YouTube Shorts cap (day-plan.mjs `ownCap`; upload-guard.mjs kind 'katha', its own cap of 1), so it
 // never takes a planned Short's place. Same facts-job production and the same pronunciation / picture / deity gates.
 export const KATHA_FROM = '2026-12-12';
-export const KATHA_AT = '20:00'; // IST: followers online peak 19:30-21:30 (IG online_followers, 28 days to 11 Dec 2026)
-export const KATHA_ALT_AT = '18:00'; // when a planned Short has KATHA_AT itself (a 20:00 festival eve status; day-plan.mjs)
+// IST, 18:00 (owner, 11 Dec 2026: "6 baje rakh do jisse or jyda views aay jab active ho tab samne aay"): out before the
+// Instagram followers' online peak (19:30-21:30 IST; IG online_followers, 28 days to 11 Dec 2026), so it has early
+// views when most of them come online.
+export const KATHA_AT = '18:00';
+export const KATHA_ALT_AT = '18:30'; // when a planned Short has KATHA_AT itself (day-plan.mjs)
 export const KATHA_CUTOFF = '15:00'; // a missed evening-before run may still make the day's Reel until 15:00 IST
 const dayNo = (date) => Math.round(Date.parse(`${date}T00:00:00Z`) / 864e5);
 /** The series of a date's daily katha Short: 'kahani' or 'jab'. */

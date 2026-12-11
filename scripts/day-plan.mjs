@@ -408,7 +408,7 @@ export function planDay(date, inputs = {}) {
   addSeries(date, inputs, { wd, movie, override: ov }, cands, cap, rank);
   const ranked = cands.map((c, i) => ({ c, i })).sort((a, b) => rank(a.c) - rank(b.c) || a.i - b.i).map((x) => x.c);
   const kept = ranked.slice(0, cap);
-  // not at the same minute as a planned Short (a 20:00 festival eve status): 18:00 instead, between facts and evening
+  // not at the same minute as a planned Short: KATHA_ALT_AT (18:30) instead
   for (const c of own) kept.push(kept.some((k) => (k.at || AT[k.slot]) === c.at) ? { ...c, at: KATHA_ALT_AT } : c);
   const dropped = ranked.slice(cap).map((c) => c.slot);
   const long = longUpload(date, inputs, movie, ov);
