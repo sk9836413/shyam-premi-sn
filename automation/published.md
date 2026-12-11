@@ -618,3 +618,4 @@
 - 2026-12-11-evening-rani-sati-dadi-jhunjhunu-emotional | claim: 2026-12-11 evening by run 48719002644.1 at 2026-12-11T06:14:51.077Z
 - 2026-12-11-evening-rani-sati-dadi-jhunjhunu-emotional | youtube: https://youtube.com/shorts/CbjP8czBu7o (public at 2026-12-11T13:30:00.000Z) | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-11T13:30:00.000Z | animated 2/3
 - 2026-12-12-statusday-happy-vivah-panchami-advance | claim: 2026-12-12 statusday by run 48719002644.1 at 2026-12-11T06:20:24.642Z
+- 2026-12-12-statusday-happy-vivah-panchami-advance | youtube: https://youtube.com/shorts/n4jGkz08f3c (public at 2026-12-12T02:00:00.000Z) | status variant, made 11 Dec 11:50 IST | social: fb: https://www.facebook.com/reel/1831842644761202 (scheduled 2026-12-12T02:00:00.000Z) | ig: pending 2026-12-12T02:00:00.000Z
