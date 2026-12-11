@@ -195,13 +195,16 @@
    "reply": "महादेव की कृपा आप और आपके परिवार पर सदा बनी रहे। हर हर महादेव 🙏",
    "source": "template",
    "replyId": "18462437593193765"
+  },
+  "ig:18114062083933760": {
+   "at": "2026-12-11T03:44:25.106Z",
+   "action": "replied",
+   "reply": "Baba Shyam ka aashirwad sada aapke saath rahe. Haare ka sahara, Baba Shyam hamara 🙏",
+   "source": "template",
+   "replyId": "18588966856072210"
   }
  },
  "recent": [
-  {
-   "text": "Aapka aabhaar 🙏",
-   "at": "2026-12-02T03:44:30.288Z"
-  },
   {
    "text": "हारे का सहारा, बाबा श्याम हमारा 🙏 बाबा श्याम आपको सदा प्रसन्न रखें।",
    "at": "2026-12-03T13:17:38.538Z"
@@ -273,15 +276,14 @@
   {
    "text": "महादेव की कृपा आप और आपके परिवार पर सदा बनी रहे। हर हर महादेव 🙏",
    "at": "2026-12-10T03:44:16.441Z"
+  },
+  {
+   "text": "Baba Shyam ka aashirwad sada aapke saath rahe. Haare ka sahara, Baba Shyam hamara 🙏",
+   "at": "2026-12-11T03:44:25.106Z"
   }
  ],
  "flags": [],
  "daily": {
-  "2026-12-03": {
-   "yt": 0,
-   "fb": 0,
-   "ig": 1
-  },
   "2026-12-04": {
    "yt": 0,
    "fb": 0,
@@ -316,7 +318,12 @@
    "yt": 0,
    "fb": 0,
    "ig": 1
+  },
+  "2026-12-11": {
+   "yt": 0,
+   "fb": 0,
+   "ig": 1
   }
  },
- "lastRun": "2026-12-10T03:44:16.442Z"
+ "lastRun": "2026-12-11T03:44:25.106Z"
 }
