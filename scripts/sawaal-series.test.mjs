@@ -150,7 +150,7 @@ describe('the day plan, the facts job and the reports', () => {
     assert.equal(seriesState('.', {}).on, false);
     assert.equal(seriesState('.', { SAWAAL: 'on' }).on, true);
     const off = loadInputs('.');
-    off.sawaal = { ...off.sawaal, on: false };
+    off.sawaal = { ...off.sawaal, on: false, logged: new Set() }; // (a logged one counts even when off: 11 Dec 2026 went out)
     const i = on();
     for (const d of ['2026-12-11', '2026-12-12', '2026-12-14', '2026-12-16', '2026-12-20']) {
       const a = planDay(d, off).uploads, b = planDay(d, i).uploads;

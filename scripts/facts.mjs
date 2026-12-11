@@ -39,6 +39,7 @@ import { align, cer, nameOccurrences, norm, RULES } from '../music/bhajan-batch.
 import { seriesState } from './ramayan-series.mjs';
 import { fileFor as kahaniFile, kahaniBrief, KAHANI_3D_FROM, KAHANI_AT, KAHANI_SLOT, PLAYLIST as KAHANI_PLAYLIST, seriesState as kahaniState, slugFor as kahaniSlug, KATHA_CUTOFF } from './kahani-series.mjs';
 import { CHARS, CHAR_SLOTS, charBrief, fileFor as charFile, KICKER as CHAR_KICKER, loadSeries as loadCharSeries, seriesState as charState, slugFor as charSlug } from './char-series.mjs';
+import { trendLine } from './trend-words.mjs';
 import { fileFor as jabFile, jabBrief, JAB_AT, JAB_SLOT, PLAYLIST as JAB_PLAYLIST, seriesState as jabState, slugFor as jabSlug } from './jab-series.mjs';
 import { buildSpec as sawaalSpec, fileFor as sawaalFile, loadSeries as sawaalItems, SAWAAL_AT, SAWAAL_CUTOFF, SAWAAL_SKIPS, SAWAAL_SLOT, seriesState as sawaalState, slugFor as sawaalSlug } from './sawaal-series.mjs';
 
@@ -459,7 +460,9 @@ export function withTask(d) {
       `(read its angle, citation, sources and notes), variant "${d.variant}", art "${d.art}". Follow automation/STORY.md section "Facts Shorts" exactly (and section 2 for accuracy, "Spoken style" ` +
       `for every tts): verify every fact with WebSearch/WebFetch (2 URLs per fact, at least one not Wikipedia or a blog; a heritage.iitk.ac.in verse page shows WebFetch only its title, so read it with \`node scripts/ramayan-series.mjs verse <url>\`), label folk versions in the narration, never invent numbers or events. ` +
       `Write ${file} with slug ${slug}, make \`node scripts/validate.mjs <that file>\` pass, and change nothing else.`;
-  return { ...d, file, slug, task };
+  // what people search right now (scripts/trend-words.mjs; owner, 11 Dec 2026: trending words on YouTube, Instagram, Facebook)
+  const words = d.release && /^\d{4}-\d{2}-\d{2}$/.test(d.release) ? trendLine(d.series || 'facts', d.release) : '';
+  return { ...d, file, slug, task: words ? `${task} ${words}` : task };
 }
 
 /** One-line instructions for the facts job's prompt when the day's Short is a Ramayan series item. */

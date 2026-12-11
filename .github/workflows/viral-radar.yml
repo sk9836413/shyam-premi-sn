@@ -65,6 +65,24 @@ jobs:
         with:
           node-version: 22
 
+      # Daily trend research (scripts/trend-signals.mjs -> automation/trends/<IST date>.md): what people search on YouTube
+      # and Google right now, read by every writer (scripts/trend-words.mjs via facts.mjs withTask; STORY.md section 1).
+      # It ran only in daily.yml's "morning" slot job, which stopped after 8 Dec 2026, so it runs here now: every morning,
+      # in the cloud, whatever RADAR says (a file already there for today is kept). Free endpoints; a failure changes
+      # nothing else (owner, 11 Dec 2026: "trending keyword ... social media ke lie bhi lagao").
+      - name: Trend research
+        continue-on-error: true
+        timeout-minutes: 10
+        run: |
+          d=$(TZ=Asia/Kolkata date +%F)
+          node scripts/trend-signals.mjs --date "$d" | tee -a "$GITHUB_STEP_SUMMARY"
+          git config user.name "shyam-premi-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add automation/trends
+          git diff --cached --quiet && exit 0
+          git commit -qm "Trend research $d"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; git rebase --abort 2>/dev/null; sleep $((i * 10)); done
+
       - name: Due?
         id: due
         run: node scripts/viral-radar.mjs due --mode "$MODE" ${FORCE:+--force} | tee -a "$GITHUB_STEP_SUMMARY"

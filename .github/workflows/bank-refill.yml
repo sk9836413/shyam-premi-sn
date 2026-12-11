@@ -1,0 +1,94 @@
+# Story bank refill (owner, 11 Dec 2026: "aage ki kahaniya research is pc band hone ke bad bhi hota h na"): the daily
+# series Shorts (kahani, jab, Gopal Kaka, Chintu, Bhakt ka Sawaal) each use the next item of their bank file. Every
+# morning this checks the banks (seconds, no Claude); when one has less than 15 days of items left, Claude researches and
+# appends 30 new items (scripts/bank-refill.mjs brief), the script verifies them (old items untouched, 20-40 new ones,
+# nothing repeated across banks, the series' own checker) and the series tests run, and only then is the bank committed.
+# One bank per run, the most urgent first; the next one the next morning. Nothing runs on the owner's PC.
+#
+#   by hand: gh workflow run bank-refill.yml -R sk9836413/shyam-premi-sn -f series=chintu
+# Repo variable REFILL=off stops it.
+name: Story bank refill
+
+on:
+  schedule:
+    - cron: '50 2 * * *'  # 08:20 IST
+  workflow_dispatch:
+    inputs:
+      series:
+        description: auto (the most urgent bank under 15 days, if any) or one bank to refill now
+        type: choice
+        options: [auto, kaka, chintu, kahani, jab, sawaal]
+        default: auto
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bank-refill
+  cancel-in-progress: false
+
+jobs:
+  refill:
+    if: vars.REFILL != 'off'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Which bank is low?
+        id: due
+        run: node scripts/bank-refill.mjs due --series "${{ inputs.series || 'auto' }}" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the bank as it is
+        if: steps.due.outputs.series != ''
+        run: node scripts/bank-refill.mjs snapshot "${{ steps.due.outputs.series }}"
+
+      - name: Claude researches and writes the new items
+        if: steps.due.outputs.series != ''
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          claude_args: |
+            --max-turns 200
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(node scripts/bank-refill.mjs:*),Bash(node scripts/char-series.mjs:*),Bash(node scripts/kahani-series.mjs:*),Bash(node scripts/jab-series.mjs:*),Bash(node scripts/sawaal-series.mjs:*)"
+          prompt: |
+            ${{ steps.due.outputs.brief }}
+
+      - name: Verify and test
+        id: verify
+        if: steps.due.outputs.series != ''
+        run: |
+          s="${{ steps.due.outputs.series }}"
+          case "$s" in kaka|chintu) t=scripts/char-series.test.mjs ;; *) t="scripts/$s-series.test.mjs" ;; esac
+          if node scripts/bank-refill.mjs verify "$s" | tee -a "$GITHUB_STEP_SUMMARY" && node --test --test-reporter=dot "$t" scripts/day-plan.test.mjs; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "The refill did not pass: nothing is committed (the bank stays as it was)." | tee -a "$GITHUB_STEP_SUMMARY"
+            git checkout -- automation
+            exit 1
+          fi
+
+      - name: Commit the bank
+        if: steps.verify.outputs.ok == 'true'
+        run: |
+          s="${{ steps.due.outputs.series }}"
+          f=$(node scripts/bank-refill.mjs file "$s")
+          other=$(git status --porcelain | grep -v -F " $f" || true)
+          [ -n "$other" ] && { echo "Other changes, not committed:"; echo "$other"; }
+          git config user.name "shyam-premi-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$f"
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -qm "Story bank refill: $s (+$(( $(node scripts/bank-refill.mjs count "$s") - ${{ steps.due.outputs.before }} )) items)"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; git rebase --abort 2>/dev/null; sleep $((i * 10)); done

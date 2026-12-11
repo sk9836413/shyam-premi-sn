@@ -200,8 +200,10 @@ describe('the 8-Shorts cap (from 25 Nov 2026)', () => {
     // 7 Dec 2026 the "Jab... Pauranik Katha" Short takes 08:00 every day (Kailash / POV retired; owner, 5 Dec 2026); both
     // stop after 10 Dec 2026 (owner, 10 Dec 2026: the Khatu Shyam ji status loops of daily-darshan.mjs, outside this plan)
     assert.ok(['jab', 'kahani'].every((s) => slots(planDay('2026-12-10', inputs)).includes(s)));
-    assert.deepEqual(at(planDay('2026-12-11', inputs)), ['morning 06:00', 'facts 17:00', 'evening 19:00']);
-    assert.deepEqual(at(planDay('2026-12-15', inputs)), ['morning 06:00', 'kalyug 14:30', 'facts 17:00', 'evening 19:00']);
+    // (+ the first Bhakt ka Sawaal Short, logged on 11 Dec 2026: SAWAAL=on from then, 15:30)
+    assert.deepEqual(at(planDay('2026-12-11', inputs)), ['morning 06:00', 'sawaal 15:30', 'facts 17:00', 'evening 19:00']);
+    // (+ the daily katha Short, jab on 15 Dec, and Gopal Kaka / Chintu: own caps from 12 Dec 2026)
+    assert.deepEqual(at(planDay('2026-12-15', inputs)), ['morning 06:00', 'kaka 12:00', 'kalyug 14:30', 'facts 17:00', 'jab 18:00', 'evening 19:00', 'chintu 20:30']);
   });
   test('big festival (Makar Sankranti, Fri 15 Jan 2027): 00:30 + 07:30 status, Ramayan 17:00, darshan 19:00; no morning Short', () => {
     const p = planDay('2027-01-15', realInputs());

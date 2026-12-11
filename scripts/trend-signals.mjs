@@ -65,6 +65,10 @@ const GENERIC = ['mandir', 'ki katha', 'ka itihas', 'मंदिर', 'की �
 // Searched generic phrases for the bhajan videos' titles (YouTube Studio search terms, 13 Nov 2026; scripts/bhakti-seo.mjs).
 // Never seed other channels' names (Shyam Sangeet Studio, Ganesh Youth Association...): only the generic intent.
 const BHAKTI = ['bhakti geet', `shyam bhajan ${DATE.slice(0, 4)}`, 'shyam baba song', 'shyam sangeet', 'krishna mantra', 'krishna bhajan', 'भक्ति गीत', 'श्याम भजन', 'कृष्ण मंत्र'];
+// The story series' own searches (owner, 11 Dec 2026: kahani, jab, Gopal Kaka, Chintu; scripts/trend-words.mjs reads them).
+const STORY = ['laddu gopal', 'laddu gopal ki kahani', 'krishna bhakt ki kahani', 'bhakt aur bhagwan ki kahani', 'pauranik katha',
+  'dharmik kahani', 'moral story in hindi', 'bachon ki kahani', 'gita updesh', 'ramayan ki kahani', 'mahabharat ki kahani',
+  'लड्डू गोपाल', 'भक्त की कहानी', 'पौराणिक कथा', 'धार्मिक कहानी', 'बच्चों की कहानी'];
 const DEITIES = [
   { key: 'hanuman', roman: 'hanuman ji' }, { key: 'shiv', roman: 'shiv ji' }, { key: 'ganesh', roman: 'ganesh ji' },
   { key: 'krishna', roman: 'krishna' }, { key: 'lakshmi', roman: 'lakshmi ji' }, { key: 'durga', roman: 'durga maa' },
@@ -145,7 +149,7 @@ function seenLastWeek() {
 
 // ---------- Google Trends ----------
 const DEVOTIONAL = /\b(mandir|temple|puja|pooja|vrat|ekadashi|diwali|deepawali|dhanteras|chhath|govardhan|bhai dooj|katha|aarti|bhagwan|mata|devi|shiv|mahadev|hanuman|ganesh|krishna|ram lalla|lakshmi|durga|shani|sai baba|shyam|khatu|jayanti|purnima|amavasya|navratri|tulsi|kartik|guru nanak|festival|tyohar|parv|muhurat|panchang|janmotsav|darshan|ayodhya|vrindavan|kedarnath|tirupati)\b|मंदिर|पूजा|व्रत|एकादशी|दिवाली|धनतेरस|छठ|गोवर्धन|भाई दूज|कथा|आरती|भगवान|माता|देवी|शिव|हनुमान|गणेश|कृष्ण|लक्ष्मी|दुर्गा|शनि|श्याम|खाटू|जयंती|पूर्णिमा|अमावस्या|त्योहार|तुलसी/i;
-const OFFTOPIC = /\b(bjp|congress|aap|modi|yogi|rahul|gandhi|election|chunav|vote|voter|rally|controvers\w*|vivad|vivaad|riot|danga|court|arrest|police|stampede|bhagdad|accident|hadsa|death|died|maut|murder|scam|fraud|mosque|masjid|gyanvapi|waqf|protest|ban|boycott|cricket|vs|ipl|match|movie|film|box office|stock|share price|sensex|gold rate|silver rate|horoscope|rashifal|lottery)\b/i;
+const OFFTOPIC = /\b(bjp|congress|aap|modi|yogi|rahul|gandhi|election|chunav|vote|voter|rally|controvers\w*|vivad|vivaad|riot|danga|court|arrest|police|stampede|bhagdad|accident|hadsa|death|died|maut|murder|scam|fraud|mosque|masjid|gyanvapi|waqf|protest|ban|boycott|cricket|vs|ipl|match|movie|film|box office|stock|share price|sensex|gold rate|silver rate|horoscope|rashifal|lottery)\b|चुनाव|भाजपा|कांग्रेस|परिसीमन|विवाद|गिरफ्तार|पुलिस|हादसा|मौत|हत्या|सुरक्षा बढ़ाई|लालू|राबड़ी|मोदी|योगी|राहुल|मैच|फिल्म|बॉक्स ऑफिस/i;
 async function trendsIN() {
   const xml = await text('https://trends.google.com/trending/rss?geo=IN');
   const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, item]) => {
@@ -430,6 +434,7 @@ async function main() {
     [`Festivals (${DATE} to ${addDays(DATE, 14)})`, [...festSeeds, ...festSeeds.map(deva).filter(Boolean)]],
     ['Deities', DEITIES.flatMap((d) => [d.roman, `${d.roman} ki katha`, `${d.key} mandir`, deva(`${d.roman} ki katha`), deva(`${d.key} mandir`)]).filter(Boolean)],
     ['Generic', GENERIC],
+    ['Story series (kahani, jab, Gopal Kaka, Chintu)', STORY],
     ['Bhajan and bhakti geet (generic searched phrases)', BHAKTI],
     ['Temples (mandir-series.md)', temps.map((t) => t.name.toLowerCase())],
   ];
