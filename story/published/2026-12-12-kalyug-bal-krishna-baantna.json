@@ -1,0 +1,153 @@
+{
+  "format": "kalyug",
+  "series": "kalyug-ke-bhagwan",
+  "series_title": "Kalyug ke Bhagwan",
+  "slug": "2026-12-12-kalyug-bal-krishna-baantna",
+  "release": "2026-12-12",
+  "publish_at": "14:30",
+  "lead": "bal-krishna",
+  "deity": "Bal Krishna",
+  "topic": "baant kar khana",
+  "title": "Bal Krishna aur baant kar khana",
+  "title_dev": "बाल कृष्ण और बाँटकर खाना",
+  "summary": "Kalyug ke Bhagwan: Chintu apna tiffin kisi ko nahi deta tha. Bal Krishna ne makhan ki katha se sikhaya: baantne se khushi badhti hai",
+  "lesson": "Jo mile, dost ke saath baant kar khao; baantne se khushi doguni hoti hai",
+  "source": "Shrimad Bhagavat (Dashama Skandha) aur lok-kathaon mein Bal Krishna ki makhan chori ki prasiddh katha: kehte hain, Kanha makhan apne gwal-bal doston ke saath baant kar khate the.",
+  "facts": [
+    {
+      "claim": "Bal Krishna ki makhan chori ki katha prasiddh hai; Yashoda maiya unhein pyar se 'Makhan chor' kehti thin",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Krishna",
+        "https://www.britannica.com/topic/Krishna-Hindu-deity"
+      ]
+    },
+    {
+      "claim": "Katha ke anusar Kanha makhan akele nahi khate the, apne gwal-bal doston ko bhi baant dete the (kehte hain)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Krishna",
+        "https://www.britannica.com/topic/Krishna-Hindu-deity"
+      ]
+    }
+  ],
+  "music": "playful",
+  "cast": [
+    "bal-krishna",
+    "chintu"
+  ],
+  "names": [
+    "कृष्ण",
+    "चिंटू",
+    "यशोदा",
+    "माखन",
+    "कान्हा"
+  ],
+  "scenes": [
+    {
+      "prompt": "A sunny school playground in India, a ten-year-old boy Chintu sits alone on a bench hugging his lunch tiffin box close, looking a little sulky, other children play far away in the background, warm afternoon light, medium shot",
+      "cast": [
+        "chintu"
+      ],
+      "motion": "in",
+      "animate": "the boy hugs his tiffin box and looks sideways, a soft breeze moves the leaves of the tree above him",
+      "lines": [
+        {
+          "who": "chintu",
+          "tts": "ये मेरा टिफिन है, मैं किसी को नहीं दूँगा!",
+          "sub": "Ye mera tiffin hai, main kisi ko nahi dunga!"
+        },
+        {
+          "who": "chintu",
+          "tts": "फिर भी मुझे अकेलापन क्यों लग रहा है?",
+          "sub": "Phir bhi mujhe akelapan kyun lag raha hai?",
+          "mood": "emotional"
+        }
+      ]
+    },
+    {
+      "prompt": "The same sunny school playground bench, little Bal Krishna sits beside the boy Chintu inside a soft golden glow, smiling and holding a small clay pot of white butter, a surprised ten-year-old boy Chintu holds his tiffin box and looks at him, warm afternoon light, medium shot",
+      "cast": [
+        "bal-krishna",
+        "chintu"
+      ],
+      "motion": "in",
+      "animate": "a soft golden glow shimmers around little Krishna and tiny sparkles float in the air, the peacock feather on his crown sways gently",
+      "lines": [
+        {
+          "who": "bal-krishna",
+          "tts": "अरे चिंटू, अकेले-अकेले खाने में क्या मज़ा?",
+          "sub": "Arre Chintu, akele-akele khane mein kya maza?"
+        },
+        {
+          "who": "chintu",
+          "tts": "कान्हा? आप यहाँ स्कूल में?",
+          "sub": "Kanha? Aap yahan school mein?"
+        },
+        {
+          "who": "bal-krishna",
+          "tts": "हाँ! आओ, तुम्हें मेरे माखन की कहानी सुनाऊँ।",
+          "sub": "Haan! Aao, tumhein mere makhan ki kahani sunaun."
+        }
+      ]
+    },
+    {
+      "prompt": "A green village in Vrindavan with trees and a cow shed, little Bal Krishna sits under a tree with a group of cheerful village cowherd children, sharing butter from a clay pot with all of them, everyone laughing, soft storybook flashback, warm sunlight",
+      "cast": [
+        "bal-krishna"
+      ],
+      "motion": "pan",
+      "animate": "the children laugh and reach for the butter, leaves sway in a gentle breeze",
+      "lines": [
+        {
+          "who": "bal-krishna",
+          "tts": "कहते हैं, मैं माखन अकेले नहीं खाता था।",
+          "sub": "Kehte hain, main makhan akele nahi khata tha."
+        },
+        {
+          "who": "bal-krishna",
+          "tts": "मेरे सारे ग्वाल-बाल दोस्त भी साथ खाते थे।",
+          "sub": "Mere saare gwal-bal dost bhi saath khate the."
+        },
+        {
+          "who": "bal-krishna",
+          "tts": "सब हँसते थे, और माखन का स्वाद दोगुना हो जाता था।",
+          "sub": "Sab hanste the, aur makhan ka swaad dogunaa ho jata tha."
+        }
+      ]
+    },
+    {
+      "prompt": "The sunny school playground, a happy ten-year-old boy Chintu sits on the bench sharing his tiffin with two smiling classmates, little Bal Krishna sits beside them happily, everyone laughing, warm afternoon light, medium shot",
+      "cast": [
+        "bal-krishna",
+        "chintu"
+      ],
+      "motion": "in",
+      "lines": [
+        {
+          "who": "chintu",
+          "tts": "तो मैं अपना टिफिन दोस्तों को दे दूँ?",
+          "sub": "To main apna tiffin doston ko de doon?"
+        },
+        {
+          "who": "bal-krishna",
+          "tts": "थोड़ा-थोड़ा बाँटो। देखना, दोस्ती भी बढ़ेगी।",
+          "sub": "Thoda-thoda baanto. Dekhna, dosti bhi badhegi."
+        },
+        {
+          "who": "chintu",
+          "tts": "थैंक यू कान्हा! अब सब मेरे दोस्त हैं।",
+          "sub": "Thank you Kanha! Ab sab mere dost hain."
+        }
+      ]
+    }
+  ],
+  "endcard": {
+    "who": "bal-krishna",
+    "tts": "बाँटने से खुशी बढ़ती है! ऐसी और कहानियों के लिए सब्सक्राइब करो।",
+    "sub": "Baantne se khushi badhti hai! Aisi aur kahaniyon ke liye Subscribe karo."
+  },
+  "youtube_title": "Bal Krishna ne sikhaya baant kar khana | बाल कृष्ण ने सिखाया #Shorts",
+  "youtube_description": "Kalyug ke Bhagwan: Chintu apna tiffin kisi ko nahi deta tha, to Bal Krishna ne makhan ki katha se sikhaya: baantne se khushi badhti hai.\nKatha: Bal Krishna ki makhan chori ki prasiddh katha (Shrimad Bhagavat aur lok-kathayein); kehte hain Kanha makhan apne gwal-bal doston ke saath baant kar khate the.\nबाल कृष्ण ने सिखाया: बाँटकर खाओ, खुशी दोगुनी होगी।\nChitra, awaaz aur animation AI se banaye gaye hain (sanketik).\nJai Shri Krishna 🙏\nAchhi lage to Like, Share aur Subscribe karein · Shyam Premi SN\n#BalKrishna #Kanha #KalyugKeBhagwan #KidsStories #Shorts",
+  "youtube_tags": "Bal Krishna, बाल कृष्ण, Kanha cartoon, Kalyug ke Bhagwan, baant kar khana, sharing story for kids, Makhan chor, कान्हा की कहानी, Krishna moral story Hindi, kids moral story Hindi",
+  "instagram_caption": "Tiffin baantna seekha Bal Krishna se 🙏\nKalyug ke Bhagwan.\nJai Shri Krishna!\nAchhi lage to Like, Share aur Follow karein\n#BalKrishna #Kanha #KalyugKeBhagwan #KidsStories",
+  "facebook_caption": "जय श्री कृष्ण 🙏 क्या आपके बच्चे भी अपना खाना दोस्तों के साथ बाँटते हैं?\nबाल कृष्ण ने माखन की कथा से सिखाया कि बाँटने से खुशी बढ़ती है (कहते हैं)।\nKalyug ke Bhagwan: Chintu aur Bal Krishna ki kahani.\n#BalKrishna #JaiShriKrishna #Kanha"
+}
