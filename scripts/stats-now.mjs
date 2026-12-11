@@ -1,7 +1,10 @@
 #!/usr/bin/env node
 // Shyam Premi SN numbers on demand, as markdown (the stats-now workflow writes it to the run's job summary):
 // YouTube (subscribers, views, uploads of the last 48 h, per-day views / watch minutes / subscribers from YouTube
-// Analytics, which lags 2-3 days) and the Facebook Page / Instagram followers. Read-only; counts only.
+// Analytics, which lags 2-3 days) and the Facebook Page / Instagram followers, plus the Instagram Reels of the last
+// 48 h (likes, comments; views/reach only with the instagram_manage_insights permission) marked normal or trial
+// (owner, 11 Dec 2026: Reels stuck at 100-150 views -> the daily Trial Reels test, scripts/meta.mjs dailyTrial).
+// Read-only; counts only.
 //   node scripts/stats-now.mjs [--what all|youtube|social] [--date YYYY-MM-DD] [--days 7]
 // Env (this repo's secrets): YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN; META_PAGE_ID, META_PAGE_TOKEN, IG_USER_ID.
 // A missing secret becomes an "owner step" line; an API error a "failed" line. Node built-ins only.
@@ -24,6 +27,28 @@ export function addDays(date, n) {
   const d = new Date(`${date}T00:00:00Z`);
   d.setUTCDate(d.getUTCDate() + n);
   return d.toISOString().slice(0, 10);
+}
+
+/** Instagram permalinks the queue published as Trial Reels: Map(reel id -> "trial (SS_PERFORMANCE[, daily test])"),
+ *  read from automation/published.md lines "- <slug> | instagram: <url> (trial reel, <strategy>[, daily test])". */
+export function trialLinks(published = '') {
+  const out = new Map();
+  for (const m of String(published).matchAll(/instagram: https:\/\/www\.instagram\.com\/reel\/([\w-]+)\/?\s*\(trial reel, ([A-Z_]+)(, daily test)?\)/g))
+    out.set(m[1], `trial (${m[2]}${m[3] ? ', daily test' : ''})`);
+  return out;
+}
+const reelId = (permalink) => (/\/reel\/([\w-]+)/.exec(String(permalink || '')) || [])[1] || '';
+const istShort = (iso) => new Date(Date.parse(iso) + 5.5 * 3600e3).toISOString().slice(5, 16).replace('T', ' ');
+
+/** Table rows for Reels (newest first): [IST time, kind, views, reach, likes, comments, first caption line]. */
+export function reelRows(media, trials = new Map(), insights = new Map()) {
+  return [...media]
+    .sort((a, b) => Date.parse(b.timestamp) - Date.parse(a.timestamp))
+    .map((m) => {
+      const ins = insights.get(m.id) || {};
+      const line = String(m.caption || '').split(/\r?\n/).find((l) => l.trim()) || '';
+      return [istShort(m.timestamp), trials.get(reelId(m.permalink)) || 'normal', ins.views ?? '-', ins.reach ?? '-', m.like_count ?? '-', m.comments_count ?? '-', line.trim().slice(0, 60)];
+    });
 }
 
 /** Section names for a `what` input; throws on an unknown one. */
@@ -96,7 +121,35 @@ async function social() {
       rows.push(['Instagram', '', 'failed', err.message]);
     }
   } else rows.push(['Instagram', '', 'n/a', 'IG_USER_ID not set']);
-  return `#### Facebook / Instagram\n\n${mdTable(['Platform', 'Account', 'Followers', 'Other'], rows)}`;
+  const parts = [`#### Facebook / Instagram\n\n${mdTable(['Platform', 'Account', 'Followers', 'Other'], rows)}`];
+  if (ig) parts.push(await igReels(ig, token).catch((err) => `**Instagram Reels, last 48 h:** failed (${String(err.message).slice(0, 200)})`));
+  return parts.join('\n\n');
+}
+
+// Instagram Reels of the last 48 h, normal vs trial (the daily Trial Reels test, 11 Dec 2026). Graph v27.0 like
+// scripts/meta.mjs (media insights "views" replaced plays/impressions). Insights are asked for until the first refusal.
+async function igReels(ig, token) {
+  const G = 'https://graph.facebook.com/v27.0/';
+  const since = Date.now() - 48 * 3600e3;
+  const { data = [] } = await getJson(`${G}${ig}/media?fields=id,caption,timestamp,permalink,media_product_type,like_count,comments_count&limit=40`, token);
+  const reels = data.filter((m) => m.media_product_type === 'REELS' && Date.parse(m.timestamp) >= since);
+  const insights = new Map();
+  let refused = '';
+  for (const m of reels) {
+    try {
+      const r = await getJson(`${G}${m.id}/insights?metric=views,reach`, token);
+      insights.set(m.id, Object.fromEntries((r.data || []).map((x) => [x.name, x.values?.[0]?.value ?? x.total_value?.value])));
+    } catch (err) {
+      refused = err.message;
+      break;
+    }
+  }
+  const published = fs.existsSync('automation/published.md') ? fs.readFileSync('automation/published.md', 'utf8') : '';
+  const table = mdTable(['Published (IST)', 'Kind', 'Views', 'Reach', 'Likes', 'Comments', 'Caption'], reelRows(reels, trialLinks(published), insights));
+  const note = refused
+    ? `\n\n${ownerStep(`views/reach need the Meta token with instagram_manage_insights (Instagram answered: ${refused.slice(0, 120)}); until then read a Reel's views in the Instagram app`)}`
+    : '';
+  return `**Instagram Reels, last 48 h** (${reels.length}; trial = non-followers first; trial Reels may be missing here until Instagram shares them with the followers)\n\n${table}${note}`;
 }
 
 export async function report({ what = 'all', date, days = 7 } = {}) {
