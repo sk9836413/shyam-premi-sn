@@ -18,6 +18,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+// the daily katha Short from 12 Dec 2026, alternating with the kahani series (kahani-series.mjs KATHA_FROM)
+import { isKatha, KATHA_AT, kathaDay } from './kahani-series.mjs';
 
 export const SERIES_FILE = 'automation/jab-series.json';
 export const PLAYLIST = 'Jab... | Pauranik Katha ke Bade Pal';
@@ -88,21 +90,25 @@ export function jabCandidate(date, inputs = {}, ctx = {}) {
   if (!k) return null;
   const low = k.left > 0 && k.left < LOW_WATER ? `; only ${k.left} items left, add more to ${SERIES_FILE}` : '';
   const what = `"Jab..." Pauranik Katha series Short${k.next ? ` (next: ${k.next.n}/${k.total} ${k.next.id})` : ''}, ${JAB_AT}, made the evening before by the facts job (${SERIES_FILE}, STORY.md section 14${low})`;
-  if (k.logged?.has(date)) return { slot: JAB_SLOT, kind: 'jab', logged: true, at: JAB_AT, what };
-  if (!k.on || !(k.left > 0) || date < JAB_FROM || date > JAB_UNTIL || ctx.movie || ctx.override) return null;
+  const katha = isKatha(JAB_SLOT, date);
+  const sWhat = `"Jab..." Pauranik Katha daily katha Short (YouTube + Instagram + Facebook; outside the Shorts cap, its own cap of 1)${k.next ? ` (next: ${k.next.n}/${k.total} ${k.next.id})` : ''}, ${KATHA_AT}, made the evening before by the facts job (${SERIES_FILE}, STORY.md section 14${low})`;
+  if (k.logged?.has(date)) return katha ? { slot: JAB_SLOT, kind: 'jab', ownCap: true, logged: true, at: KATHA_AT, what: sWhat } : { slot: JAB_SLOT, kind: 'jab', logged: true, at: JAB_AT, what };
+  if (!k.on || !(k.left > 0) || date < JAB_FROM || ctx.movie || ctx.override) return null;
+  if (katha) return kathaDay('jab', date, inputs.kahani) ? { slot: JAB_SLOT, kind: 'jab', ownCap: true, rank: JAB_RANK, at: KATHA_AT, what: sWhat } : null;
+  if (date > JAB_UNTIL) return null;
   return { slot: JAB_SLOT, kind: 'jab', rank: JAB_RANK, at: JAB_AT, what };
 }
 
-/** One-line instructions for the facts job's prompt when the Short is a jab item. */
-export function jabBrief(it, total, release) {
+/** One-line instructions for the facts job's prompt when the Short is a jab item. `at`: its public time (IST). */
+export function jabBrief(it, total, release, at = JAB_AT) {
   return `JAB SERIES: this Short is "${KICKER(it.n)}" (item ${it.n}/${total} of ${SERIES_FILE}, id ${it.id}), NOT a topic of ` +
     `automation/facts-topics.json and NOT a facts variant. Follow automation/STORY.md section 14 "Jab... Pauranik Katha" ` +
     `instead of the facts sections: re-check the item's moment and source with WebSearch/WebFetch (2 URLs, one not Wikipedia or a blog; ` +
     `if the sources do not support the item, write nothing and say why), then tell it in the pinned beats (hook word for word, setup, ` +
     `tension, payoff, source word for word, end card with the item's question). Write ${fileFor(release, it)} ` +
     `with slug ${slugFor(release, it)}, "format": "facts", "series": "jab", "variant": "jab", "slot": "jab", "art": "cinematic", "topic": "${it.id}", ` +
-    `"publish_at": "${JAB_AT}", playlist "${PLAYLIST}"; make \`node scripts/validate.mjs <that file>\` pass. ` +
-    'The sample scripts/fixtures/jab-sample.json (item 1) shows the shape.';
+    `"publish_at": "${at}", playlist "${PLAYLIST}"; make \`node scripts/validate.mjs <that file>\` pass. ` +
+    `The sample scripts/fixtures/jab-sample.json (item 1) shows the shape.`;
 }
 
 /** Problems of the series file (empty = OK). */

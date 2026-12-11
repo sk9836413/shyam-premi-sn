@@ -37,7 +37,7 @@ import { pathToFileURL } from 'node:url';
 import { addDays, istToday, loadInputs, planDay, weekday } from './day-plan.mjs';
 import { align, cer, nameOccurrences, norm, RULES } from '../music/bhajan-batch.mjs';
 import { seriesState } from './ramayan-series.mjs';
-import { fileFor as kahaniFile, kahaniBrief, KAHANI_3D_FROM, KAHANI_AT, KAHANI_SLOT, PLAYLIST as KAHANI_PLAYLIST, seriesState as kahaniState, slugFor as kahaniSlug } from './kahani-series.mjs';
+import { fileFor as kahaniFile, kahaniBrief, KAHANI_3D_FROM, KAHANI_AT, KAHANI_SLOT, PLAYLIST as KAHANI_PLAYLIST, seriesState as kahaniState, slugFor as kahaniSlug, KATHA_CUTOFF } from './kahani-series.mjs';
 import { fileFor as jabFile, jabBrief, JAB_AT, JAB_SLOT, PLAYLIST as JAB_PLAYLIST, seriesState as jabState, slugFor as jabSlug } from './jab-series.mjs';
 import { buildSpec as sawaalSpec, fileFor as sawaalFile, loadSeries as sawaalItems, SAWAAL_AT, SAWAAL_CUTOFF, SAWAAL_SKIPS, SAWAAL_SLOT, seriesState as sawaalState, slugFor as sawaalSlug } from './sawaal-series.mjs';
 
@@ -325,9 +325,12 @@ export function factsDue({ root = '.', today = istToday(), now = Date.now(), inp
   for (const day of [today, addDays(today, 1)]) {
     const plan = planDay(day, inputs).uploads;
     const cands = [];
-    for (const [slot, js] of Object.entries(JOB_SLOTS)) {
-      if (day === today && hm >= js.cutoff) continue;
+    for (const [slot, js0] of Object.entries(JOB_SLOTS)) {
       const up = plan.find((u) => u.slot === slot);
+      // the daily katha Short (kahani / jab from 12 Dec 2026, kahani-series.mjs KATHA_FROM): its own
+      // public time (the plan's) and a later same-day cutoff
+      const js = up?.ownCap ? { ...js0, at: up.at, cutoff: KATHA_CUTOFF } : js0;
+      if (day === today && hm >= js.cutoff) continue;
       if (!up) { why.push(`${day}: no ${slot} slot`); continue; }
       if (new RegExp(`^${day} \\| ${slot} \\|`, 'm').test(log)) { why.push(`${day}: ${slot} already scheduled`); continue; }
       const f = files.find((x) => x.startsWith(`${day}-`) && fileSlot(x, day) === slot);
@@ -350,8 +353,9 @@ export function factsDue({ root = '.', today = istToday(), now = Date.now(), inp
         if (skips >= JAB_SKIPS) { why.push(`${day}: the jab Short failed the pronunciation gate ${skips} times`); continue; }
         if (!st.next) { why.push(`${day}: the jab series is complete`); continue; }
         if (kept) return redated(kept, day, skips);
-        return withTask({ mode: 'write', slot, release: day, publish_at: JAB_AT, topic: st.next.id, variant: 'jab', art: 'cinematic', series: 'jab',
-          item: st.next.n, total: st.total, file: jabFile(day, st.next), slug: jabSlug(day, st.next), brief: jabBrief(st.next, st.total, day), skips, gpu });
+        const at = up.ownCap ? up.at : JAB_AT;
+        return withTask({ mode: 'write', slot, release: day, publish_at: at, topic: st.next.id, variant: 'jab', art: 'cinematic', series: 'jab',
+          item: st.next.n, total: st.total, file: jabFile(day, st.next), slug: jabSlug(day, st.next), brief: jabBrief(st.next, st.total, day, at), skips, gpu });
       }
       if (kah) {
         // Bhakt aur Bhagwan Ki Kahani: the next item of automation/kahani-series.json, in order. A day whose Short failed
@@ -359,8 +363,9 @@ export function factsDue({ root = '.', today = istToday(), now = Date.now(), inp
         if (skips >= KAHANI_SKIPS) { why.push(`${day}: the kahani Short failed the pronunciation gate ${skips} times`); continue; }
         if (!st.next) { why.push(`${day}: the kahani series is complete`); continue; }
         if (kept) return redated(kept, day, skips);
-        return withTask({ mode: 'write', slot, release: day, publish_at: KAHANI_AT, topic: st.next.id, variant: 'kahani', art: day < KAHANI_3D_FROM ? 'illustrated' : '3d', series: 'kahani',
-          item: st.next.n, total: st.total, file: kahaniFile(day, st.next), slug: kahaniSlug(day, st.next), brief: kahaniBrief(st.next, st.total, day), skips, gpu });
+        const at = up.ownCap ? up.at : KAHANI_AT;
+        return withTask({ mode: 'write', slot, release: day, publish_at: at, topic: st.next.id, variant: 'kahani', art: day < KAHANI_3D_FROM ? 'illustrated' : '3d', series: 'kahani',
+          item: st.next.n, total: st.total, file: kahaniFile(day, st.next), slug: kahaniSlug(day, st.next), brief: kahaniBrief(st.next, st.total, day, at), skips, gpu });
       }
       if (slot === SAWAAL_SLOT) {
         // Bhakt ka Sawaal: the next item of automation/sawaal-bank.json, in order. Its spec is BUILT from the bank (no writer:

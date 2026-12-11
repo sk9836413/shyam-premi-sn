@@ -203,11 +203,13 @@ describe('the 8-Shorts cap (from 25 Nov 2026)', () => {
   });
   test('big festival (Makar Sankranti, Fri 15 Jan 2027): 00:30 + 07:30 status, Ramayan 17:00, darshan 19:00; no morning Short', () => {
     const p = planDay('2027-01-15', realInputs());
-    assert.deepEqual(at(p), ['status 00:30', 'statusday 07:30', 'facts 17:00', 'evening 19:00']);
+    // + the daily katha Short, kahani today (from 12 Dec 2026, its own cap outside the Shorts cap; kahani-series.mjs KATHA_FROM)
+    assert.deepEqual(at(p), ['status 00:30', 'statusday 07:30', 'facts 17:00', 'evening 19:00', 'kahani 20:00']);
     assert.ok(p.uploads.filter((u) => u.kind === 'status').every((u) => u.festival === 'makar-sankranti'));
     assert.ok(!slots(p).includes('morning'));
     // and the evening before (14 Jan, Lohri, a Thursday): Lohri status + festival-morning darshan + Ramayan + darshan + Makar eve
-    assert.deepEqual(slots(planDay('2027-01-14', realInputs())), ['status', 'morning', 'facts', 'evening', 'eve']);
+    // (+ the daily katha Short, jab today, moved to 18:00 because the Makar eve status has 20:00)
+    assert.deepEqual(slots(planDay('2027-01-14', realInputs())), ['status', 'morning', 'facts', 'jab', 'evening', 'eve']);
   });
   test('a Chhath-like override day (a Kailash Thursday): only the override bhajan Shorts, the festival status and nothing off-theme', () => {
     const ov = { days: { '2026-12-10': { slots: { morning: { kind: 'bhajan', title: 'Geet A', day: 'kharna' }, evening: { kind: 'bhajan', title: 'Geet B', day: 'sandhya', at: '19:00' } } } } };

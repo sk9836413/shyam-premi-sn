@@ -11,6 +11,7 @@ import { CURE, DEMEAN, estimateSeconds, PROVEN, PSEUDO, STUDIO, WEAK } from './f
 import { ERA, normText, NUM, SCI } from './ramayan-rules.mjs';
 import { BAIT_ASK, kahaniVisualProblems } from './kahani-rules.mjs';
 import { JAB_AT, KICKER, PLAYLIST, slugFor } from './jab-series.mjs';
+import { kathaTimes } from './kahani-series.mjs';
 
 export const DEVANAGARI = /[ऀ-ॿ]/;
 export const LENGTH = [40, 62]; // seconds: the "जब…" winners run 43-63 s
@@ -35,7 +36,9 @@ export function checkJabSpec(s, items = []) {
   need(s.format === 'facts' && s.series === 'jab' && s.variant === 'jab' && s.slot === 'jab', 'format "facts", series "jab", variant "jab", slot "jab"');
   need(s.art === 'cinematic', 'art: "cinematic" (the series is an epic, cinematic moment)');
   need(/^\d{4}-\d{2}-\d{2}$/.test(s.release || '') && s.slug === slugFor(s.release, it), `slug: exactly "${s.release}-${it.id}"`);
-  need(s.publish_at === JAB_AT, `publish_at: "${JAB_AT}"`);
+  // the daily katha Short from 12 Dec 2026 (kahani-series.mjs KATHA_FROM): its own time (20:00, or 18:00)
+  const times = kathaTimes('jab', String(s.release || ''), JAB_AT);
+  need(times.includes(s.publish_at), `publish_at: "${times.join('" or "')}"`);
   need(s.kicker === KICKER(it.n), `kicker: exactly "${KICKER(it.n)}"`);
   need(s.title && s.title.length <= 45 && !DEVANAGARI.test(s.title), 'title: Roman, max 45 characters (the title bar; e.g. the item title)');
   need(s.playlist === PLAYLIST, `playlist: "${PLAYLIST}"`);

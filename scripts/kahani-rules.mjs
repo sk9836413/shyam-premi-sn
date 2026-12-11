@@ -16,7 +16,7 @@
 import fs from 'node:fs';
 import { CURE, DEMEAN, estimateSeconds, PROVEN, PSEUDO, STUDIO, WEAK } from './facts.mjs';
 import { ERA, normText, NUM, SCI, visualProblems } from './ramayan-rules.mjs';
-import { KAHANI_3D_FROM, KAHANI_AT, KICKER, PLAYLIST, slugFor } from './kahani-series.mjs';
+import { KAHANI_3D_FROM, KAHANI_AT, KICKER, PLAYLIST, slugFor, kathaTimes } from './kahani-series.mjs';
 import { castProblems } from './speakers.mjs';
 
 export const DEVANAGARI = /[ऀ-ॿ]/;
@@ -68,7 +68,9 @@ export function checkKahaniSpec(s, items = []) {
   if (legacy) need(/no text/i.test(s.style || '') && /hand[- ]drawn|illustrat/i.test(s.style || '') && !STUDIO.test(s.style || ''), 'style: "warm hand-drawn storybook illustration ... no text", never a studio name');
   else need(s.art === ART, 'art: "3d" (a soft 3D animated family-film look of our own design, 6 Dec 2026)');
   need(/^\d{4}-\d{2}-\d{2}$/.test(s.release || '') && s.slug === slugFor(s.release, it), `slug: exactly "${s.release}-${it.id}"`);
-  need(s.publish_at === KAHANI_AT, `publish_at: "${KAHANI_AT}"`);
+  // the daily katha Short from 12 Dec 2026 (kahani-series.mjs KATHA_FROM): its own time (20:00, or 18:00)
+  const times = kathaTimes('kahani', String(s.release || ''), KAHANI_AT);
+  need(times.includes(s.publish_at), `publish_at: "${times.join('" or "')}"`);
   need(s.kicker === KICKER(it.n), `kicker: exactly "${KICKER(it.n)}"`);
   need(s.title && s.title.length <= 45 && !DEVANAGARI.test(s.title), 'title: Roman, max 45 characters (the title bar; e.g. the item title)');
   need(s.playlist === PLAYLIST, `playlist: "${PLAYLIST}"`);

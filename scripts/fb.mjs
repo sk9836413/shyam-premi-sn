@@ -76,7 +76,9 @@ export const FB_MAX_REELS = 3;
 // Which Shorts get those places, best first (YouTube medians, 9 Dec 2026: festival status 122, day status next, owner
 // footage 36-47, jab 67 for its best, then the rest). A day-status Short in the morning slot (kind daystatus) counts as
 // statusday. Slots not listed (anything new) come last.
-export const FB_RANK = ['status', 'eve', 'statusday', 'owner', 'jab', 'shyamdaily', 'facts', 'sawaal', 'shyamsandhya', 'shyamkripa', 'shyamvachan', 'bhajan', 'movie', 'kahani', 'ranisati',
+// 11 Dec 2026 (owner: "dono jagah le aao"): the daily katha Short (kahani or jab) ranks with jab (kahani-series.mjs
+// KATHA_FROM; on Instagram these two are watched longest).
+export const FB_RANK = ['status', 'eve', 'statusday', 'owner', 'jab', 'kahani', 'shyamdaily', 'facts', 'sawaal', 'shyamsandhya', 'shyamkripa', 'shyamvachan', 'bhajan', 'movie', 'ranisati',
   'dhandhan', 'evening', 'morning', 'kalyug', 'noon', 'kailash', 'pov'];
 export const fbRank = (it) => {
   const key = it.kind === 'daystatus' ? 'statusday' : it.slot;
@@ -119,7 +121,8 @@ function shortsOf(date, inputs) {
   const place = (u) => pl.find((x) => x.date === date && x.slot === u.slot && x.festival.key === u.festival);
   const list = p.uploads.filter((u) => u.slot !== 'long').map((u) => {
     const x = u.kind === 'status' ? place(u) : null;
-    return { slot: u.slot, kind: u.kind || u.slot, ...(u.dawn ? { dawn: true, want: DAWN_FB[u.kind] || DAWN_FB.bhajan } : {}),
+    // the daily katha Short (kahani / jab from 12 Dec 2026) wants its own planned time, not the old 08:00 / 13:00 one
+    return { slot: u.slot, kind: u.kind || u.slot, ...(u.dawn ? { dawn: true, want: DAWN_FB[u.kind] || DAWN_FB.bhajan } : u.ownCap ? { want: u.at } : {}),
       ...(u.festival ? { festival: u.festival, festivalDate: x?.festival.date || null, tier: x?.tier } : {}) };
   });
   return { p, list };

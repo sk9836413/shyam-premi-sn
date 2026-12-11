@@ -97,7 +97,7 @@ import { DAY_THEMES } from './status-themes.mjs';
 import { loadMantras, mantraFor } from './mantra.mjs';
 import { addSeries, allSeriesInputs, morningFallback, seriesTables } from './series-plan.mjs';
 import { ramayanLogDates, seriesState } from './ramayan-series.mjs';
-import { KAHANI_AT, KAHANI_RANK, kahaniCandidate, kahaniLogDates, kahaniLongFor, kahaniShortsOf, seriesState as kahaniState } from './kahani-series.mjs';
+import { KAHANI_AT, KAHANI_RANK, kahaniCandidate, kahaniLogDates, kahaniLongFor, kahaniShortsOf, seriesState as kahaniState, KATHA_ALT_AT } from './kahani-series.mjs';
 import { JAB_AT, JAB_RANK, jabCandidate, jabLogDates, seriesState as jabState } from './jab-series.mjs';
 import { SAWAAL_AT, SAWAAL_ORDER, SAWAAL_RANK, sawaalCandidate, sawaalLogDates, seriesState as sawaalState } from './sawaal-series.mjs';
 
@@ -401,9 +401,15 @@ export function planDay(date, inputs = {}) {
   }
   const cap = capFor(date) + (inputs.extraDay && inputs.extraDay === date ? 1 : 0);
   const rank = (c) => (c.logged ? 0.5 : c.rank ?? PRIORITY[c.slot]);
+  // The daily katha Short (`ownCap`: kahani or jab from 12 Dec 2026, kahani-series.mjs KATHA_FROM) has its own cap of 1
+  // (upload-guard.mjs kind 'katha'), so it stays outside the YouTube Shorts cap and never takes a planned Short's place.
+  const own = cands.filter((c) => c.ownCap);
+  for (const c of own) cands.splice(cands.indexOf(c), 1);
   addSeries(date, inputs, { wd, movie, override: ov }, cands, cap, rank);
   const ranked = cands.map((c, i) => ({ c, i })).sort((a, b) => rank(a.c) - rank(b.c) || a.i - b.i).map((x) => x.c);
   const kept = ranked.slice(0, cap);
+  // not at the same minute as a planned Short (a 20:00 festival eve status): 18:00 instead, between facts and evening
+  for (const c of own) kept.push(kept.some((k) => (k.at || AT[k.slot]) === c.at) ? { ...c, at: KATHA_ALT_AT } : c);
   const dropped = ranked.slice(cap).map((c) => c.slot);
   const long = longUpload(date, inputs, movie, ov);
   let noLong = '';

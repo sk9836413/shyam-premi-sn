@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { checkSeries, doneNumbers, JAB_AT, JAB_FROM, JAB_UNTIL, jabCandidate, jabLogDates, loadSeries, nextItem, SERIES_FILE } from './jab-series.mjs';
+import { KATHA_ALT_AT, KATHA_AT } from './kahani-series.mjs';
 import { checkJabSpec, jabVisualProblems } from './jab-rules.mjs';
 import { loadInputs, planDay } from './day-plan.mjs';
 import { candidate, SERIES } from './series-plan.mjs';
@@ -127,7 +128,14 @@ describe('the day plan, the retired Kailash / POV slot and the facts job', () =>
     const i = on();
     // retired after JAB_UNTIL (owner, 10 Dec 2026): the Khatu Shyam ji status loops of daily-darshan.mjs took its place
     assert.equal(JAB_UNTIL, '2026-12-10');
-    for (const d of ['2026-12-11', '2026-12-12', '2027-01-14']) assert.ok(!planDay(d, i).uploads.some((u) => ['jab', 'kailash', 'pov'].includes(u.slot)), `${d}: no jab after JAB_UNTIL`);
+    // no 08:00 jab after JAB_UNTIL; from KATHA_FROM (owner, 11 Dec 2026) the daily katha Short on the jab days
+    for (const d of ['2026-12-11', '2026-12-12', '2026-12-14', '2027-01-15']) assert.ok(!planDay(d, i).uploads.some((u) => ['jab', 'kailash', 'pov'].includes(u.slot)), `${d}: no jab`);
+    for (const d of ['2026-12-13', '2026-12-15', '2027-01-14']) {
+      const ups = planDay(d, i).uploads;
+      const j = ups.find((u) => u.slot === 'jab');
+      assert.ok(j && j.ownCap === true && [KATHA_AT, KATHA_ALT_AT].includes(j.at), `${d}: the daily katha Short (jab)`);
+      assert.ok(!ups.some((u) => u.slot === 'kailash' || u.slot === 'pov'), d);
+    }
     assert.equal(jabCandidate('2026-12-11', { jab: { on: true, left: 5, logged: new Set(['2026-12-11']) } }).logged, true, 'a logged one still counts');
     for (const d of ['2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10']) {
       const p = planDay(d, i);

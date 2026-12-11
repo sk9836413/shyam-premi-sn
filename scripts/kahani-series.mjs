@@ -26,6 +26,25 @@ export const KAHANI_FROM = '2026-12-05';
 // The daily Short is RETIRED after KAHANI_UNTIL (owner, 10 Dec 2026: "Haan, badal do"; ~8 views a Short): the Khatu
 // Shyam ji status loop `shyamvachan` (scripts/daily-darshan.mjs) has 13:00. The weekly long episode is not touched.
 export const KAHANI_UNTIL = '2026-12-10';
+// THE DAILY KATHA SHORT from KATHA_FROM (owner, 11 Dec 2026: "dono jagah le aao", then "same youtube me bhi dalo na
+// chalne lage ga"). On Instagram the kahani / jab Reels are the ones people watch longest (avg watch 8.7 / 8.3 s vs
+// 2.5 s for the 17 s status loops; median ~115 views, most of the reach from non-followers; IG insights 19 Nov-11 Dec
+// 2026). So ONE kahani OR jab Short a day (kathaSeries: kahani on odd day numbers, from 12 Dec 2026, jab on even ones;
+// the other series takes the day when one has no items left) goes to YouTube, Instagram and Facebook at KATHA_AT. It
+// sits OUTSIDE the YouTube Shorts cap (day-plan.mjs `ownCap`; upload-guard.mjs kind 'katha', its own cap of 1), so it
+// never takes a planned Short's place. Same facts-job production and the same pronunciation / picture / deity gates.
+export const KATHA_FROM = '2026-12-12';
+export const KATHA_AT = '20:00'; // IST: followers online peak 19:30-21:30 (IG online_followers, 28 days to 11 Dec 2026)
+export const KATHA_ALT_AT = '18:00'; // when a planned Short has KATHA_AT itself (a 20:00 festival eve status; day-plan.mjs)
+export const KATHA_CUTOFF = '15:00'; // a missed evening-before run may still make the day's Reel until 15:00 IST
+const dayNo = (date) => Math.round(Date.parse(`${date}T00:00:00Z`) / 864e5);
+/** The series of a date's daily katha Short: 'kahani' or 'jab'. */
+export const kathaSeries = (date) => (dayNo(date) % 2 === 1 ? 'kahani' : 'jab');
+/** True when a Short of this slot and release day is the daily katha Short (own cap, KATHA_AT): kahani / jab after the
+ *  end of their own daily slots (KAHANI_UNTIL; jab-series.mjs JAB_UNTIL is the same day). */
+export const isKatha = (slot, date) => ['kahani', 'jab'].includes(slot) && date > KAHANI_UNTIL && date >= KATHA_FROM;
+/** Does `series` have the date's daily katha Short? `other` = the other series' planner state. */
+export const kathaDay = (series, date, other) => kathaSeries(date) === series || !(other?.on && other.left > 0);
 // Rank in the day plan: after the festival status Shorts, the day status, the evening darshan and the Ramayan Short
 // (3.5), before the Kailash / POV series (3.6 / 3.7), the pauranik facts Short, Kalyug and Dadi-Chhotu.
 export const KAHANI_RANK = 3.55;
@@ -105,13 +124,20 @@ export function kahaniCandidate(date, inputs = {}, ctx = {}) {
   if (!k) return null;
   const low = k.left > 0 && k.left < LOW_WATER ? `; only ${k.left} items left, add more to ${SERIES_FILE}` : '';
   const what = `Bhakt aur Bhagwan Ki Kahani series Short${k.next ? ` (next: ${k.next.n}/${k.total} ${k.next.id})` : ''}, ${KAHANI_AT}, made the evening before by the facts job (${SERIES_FILE}, STORY.md section 13${low})`;
-  if (k.logged?.has(date)) return { slot: KAHANI_SLOT, kind: 'kahani', logged: true, at: KAHANI_AT, what };
-  if (!k.on || !(k.left > 0) || date < KAHANI_FROM || date > KAHANI_UNTIL || ctx.movie || ctx.override) return null;
+  const katha = isKatha(KAHANI_SLOT, date);
+  const sWhat = `Bhakt aur Bhagwan Ki Kahani daily katha Short (YouTube + Instagram + Facebook; outside the Shorts cap, its own cap of 1)${k.next ? ` (next: ${k.next.n}/${k.total} ${k.next.id})` : ''}, ${KATHA_AT}, made the evening before by the facts job (${SERIES_FILE}, STORY.md section 13${low})`;
+  if (k.logged?.has(date)) return katha ? { slot: KAHANI_SLOT, kind: 'kahani', ownCap: true, logged: true, at: KATHA_AT, what: sWhat } : { slot: KAHANI_SLOT, kind: 'kahani', logged: true, at: KAHANI_AT, what };
+  if (!k.on || !(k.left > 0) || date < KAHANI_FROM || ctx.movie || ctx.override) return null;
+  if (katha) return kathaDay('kahani', date, inputs.jab) ? { slot: KAHANI_SLOT, kind: 'kahani', ownCap: true, rank: KAHANI_RANK, at: KATHA_AT, what: sWhat } : null;
+  if (date > KAHANI_UNTIL) return null;
   return { slot: KAHANI_SLOT, kind: 'kahani', rank: KAHANI_RANK, at: KAHANI_AT, what };
 }
 
-/** One-line instructions for the facts job's prompt when the Short is a kahani item. */
-export function kahaniBrief(it, total, release) {
+/** The public times a kahani / jab spec of `release` may have: KATHA_AT / KATHA_ALT_AT for the daily katha Short. */
+export const kathaTimes = (slot, release, at) => (isKatha(slot, release) ? [KATHA_AT, KATHA_ALT_AT] : [at]);
+
+/** One-line instructions for the facts job's prompt when the Short is a kahani item. `at`: its public time (IST). */
+export function kahaniBrief(it, total, release, at = KAHANI_AT) {
   return `KAHANI SERIES: this Short is "${KICKER(it.n)}" (item ${it.n}/${total} of ${SERIES_FILE}, id ${it.id}), NOT a topic of ` +
     `automation/facts-topics.json and NOT a facts variant. Follow automation/STORY.md section 13 "Bhakt aur Bhagwan Ki Kahani" ` +
     `instead of the facts sections: re-check the item's story and source with WebSearch/WebFetch (2 URLs, one not Wikipedia or a blog; ` +
@@ -120,7 +146,7 @@ export function kahaniBrief(it, total, release) {
     `PLAY (6 Dec 2026): "art": "3d", the fixed "characters" looks, "cast" voice types, a "speaker" on every scene (narrator for hook, ` +
     `source, sabak and end card; at least 2 bhakt lines and 1 Bhagwan line in their own words) and "chars" on every picture. Write ${fileFor(release, it)} ` +
     `with slug ${slugFor(release, it)}, "format": "facts", "series": "kahani", "variant": "kahani", "slot": "kahani", "topic": "${it.id}", ` +
-    `"publish_at": "${KAHANI_AT}", playlist "${PLAYLIST}"; make \`node scripts/validate.mjs <that file>\` pass. ` +
+    `"publish_at": "${at}", playlist "${PLAYLIST}"; make \`node scripts/validate.mjs <that file>\` pass. ` +
     `The sample scripts/fixtures/kahani-sample.json (item 1) shows the shape.`;
 }
 

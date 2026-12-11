@@ -34,6 +34,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { isKatha } from './kahani-series.mjs';
 
 export const CLAIM_TTL_MS = 2 * 3600e3;
 // YouTube Shorts per IST date: 3 (owner, 9 Nov 2026) until 24 Nov 2026, 8 from DAILY_CAP_FROM (owner, 24 Nov 2026: "8 ka
@@ -64,11 +65,19 @@ export const DARSHAN_CAP = 1;
 // Shorts cap like `owner`.
 export const VICHAR_SLOT = 'vichar';
 export const VICHAR_CAP = 1;
+// The daily katha Short (owner, 11 Dec 2026: "dono jagah le aao", "same youtube me bhi dalo"; kahani-series.mjs
+// KATHA_FROM): from 12 Dec 2026 the kahani / jab slots carry ONE Short a day (kahani or jab, alternating), with its own
+// cap of 1 outside the daily Shorts cap like `owner`. Before that day they were planned Shorts inside the cap.
+export const KATHA_SLOTS = ['kahani', 'jab'];
+export const KATHA_CAP = 1;
 
 /** Which cap a slot counts against: the 16:9 long video, the owner-footage Short, one daily darshan series (each its
- *  own kind = its slot), or a Short (every other vertical upload). */
-export const kindOf = (slot) => (slot === 'long' ? 'long' : slot === 'owner' ? 'owner' : slot === VICHAR_SLOT ? VICHAR_SLOT : DARSHAN_SLOTS.includes(slot) ? slot : 'short');
-const kindLabel = (kind) => (kind === 'long' ? 'long video' : kind === 'owner' ? 'owner-footage Short' : kind === VICHAR_SLOT ? 'vichar Short' : DARSHAN_SLOTS.includes(kind) ? `${kind} daily darshan Short` : 'Short');
+ *  own kind = its slot), the daily katha Short (kahani / jab from KATHA_FROM; `day` = the IST date), or a Short (every
+ *  other vertical upload). */
+export const kindOf = (slot, day = '') => (slot === 'long' ? 'long' : slot === 'owner' ? 'owner' : slot === VICHAR_SLOT ? VICHAR_SLOT
+  : DARSHAN_SLOTS.includes(slot) ? slot : KATHA_SLOTS.includes(slot) && isKatha(slot, String(day)) ? 'katha' : 'short');
+const kindLabel = (kind) => (kind === 'long' ? 'long video' : kind === 'owner' ? 'owner-footage Short' : kind === VICHAR_SLOT ? 'vichar Short'
+  : kind === 'katha' ? 'daily katha Short' : DARSHAN_SLOTS.includes(kind) ? `${kind} daily darshan Short` : 'Short');
 
 const esc = (s) => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
@@ -97,11 +106,12 @@ export function decide({ log = '', pub = '', day, slot, slug, run, now = Date.no
     if (key.startsWith(`${day} `) && !withheld(pub).has(s)) done.set(s, key.slice(day.length + 1)); // another slot of the day, uploading right now
   }
   // Daily cap per kind (scripts/day-plan.mjs): at most `cap` Shorts and `longCap` long videos go public per IST date.
-  const kind = kindOf(slot);
-  const max = kind === 'long' ? longCap : kind === 'owner' ? ownerCap : kind === VICHAR_SLOT ? VICHAR_CAP : DARSHAN_SLOTS.includes(kind) ? darshanCap : cap;
+  const kind = kindOf(slot, day);
+  const max = kind === 'long' ? longCap : kind === 'owner' ? ownerCap : kind === VICHAR_SLOT ? VICHAR_CAP : kind === 'katha' ? KATHA_CAP
+    : DARSHAN_SLOTS.includes(kind) ? darshanCap : cap;
   // (a Short's own slot never counts against it; a long video, owner Short or daily darshan Short already on YouTube
   // under another slug does: 1 a day)
-  for (const [s, sl] of done) if (s === slug || kindOf(sl) !== kind || (sl === slot && kind === 'short')) done.delete(s);
+  for (const [s, sl] of done) if (s === slug || kindOf(sl, day) !== kind || (sl === slot && kind === 'short')) done.delete(s);
   if (done.size >= max) {
     const what = kindLabel(kind);
     return { go: false, cap: true, kind, max, reason: `daily cap: ${day} already has ${done.size} YouTube ${what}${done.size === 1 ? '' : 's'} (${[...done.values()].sort().join(', ')}); max ${max} ${what}${max === 1 ? '' : 's'} a day` };

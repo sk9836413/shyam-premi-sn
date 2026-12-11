@@ -6,9 +6,13 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { checkSeries, doneNumbers, KAHANI_AT, KAHANI_FROM, KAHANI_UNTIL, kahaniCandidate, kahaniLogDates, loadSeries, nextItem, SERIES_FILE } from './kahani-series.mjs';
+import { checkSeries, doneNumbers, isKatha, KAHANI_AT, KAHANI_FROM, KAHANI_UNTIL, kahaniBrief, kahaniCandidate, kahaniLogDates, KATHA_AT, KATHA_FROM,
+  kathaSeries, loadSeries, nextItem, SERIES_FILE } from './kahani-series.mjs';
+import { jabBrief, jabCandidate } from './jab-series.mjs';
+import { decide, KATHA_CAP, kindOf } from './upload-guard.mjs';
+import { fbRank } from './fb.mjs';
 import { BAIT_ASK, checkKahaniSpec, kahaniVisualProblems } from './kahani-rules.mjs';
-import { loadInputs, planDay } from './day-plan.mjs';
+import { addDays, loadInputs, planDay } from './day-plan.mjs';
 import { factsDue, withTask } from './facts.mjs';
 
 const items = loadSeries('.');
@@ -149,7 +153,12 @@ describe('the day plan and the facts job', () => {
     const i = on();
     // the daily Short is retired after KAHANI_UNTIL (owner, 10 Dec 2026): shyamvachan (daily-darshan.mjs) has 13:00
     assert.equal(KAHANI_UNTIL, '2026-12-10');
-    for (const d of ['2026-12-11', '2026-12-12', '2027-01-15']) assert.ok(!planDay(d, i).uploads.some((u) => u.slot === 'kahani'), `${d}: no kahani after KAHANI_UNTIL`);
+    // no 13:00 kahani after KAHANI_UNTIL; from KATHA_FROM (owner, 11 Dec 2026) the daily katha Short on the kahani days
+    for (const d of ['2026-12-11', '2026-12-13', '2027-01-14']) assert.ok(!planDay(d, i).uploads.some((u) => u.slot === 'kahani'), `${d}: no kahani`);
+    for (const d of ['2026-12-12', '2026-12-14', '2027-01-15']) {
+      const k = planDay(d, i).uploads.find((u) => u.slot === 'kahani');
+      assert.ok(k && k.ownCap === true && k.at === KATHA_AT, `${d}: the daily katha Short (kahani)`);
+    }
     for (const d of ['2026-12-05', '2026-12-09', '2026-12-10']) {
       const p = planDay(d, i);
       const k = p.uploads.find((u) => u.slot === 'kahani');
@@ -220,5 +229,71 @@ describe('3D from 8 Dec 2026', () => {
     assert.deepEqual(checkKahaniSpec(old, items).filter((x) => /art|style|characters|cast|speaker|dialogue/.test(x)), []);
     const late = { ...old, release: KAHANI_3D_FROM };
     assert.ok(checkKahaniSpec(late, items).some((x) => /art: "3d"/.test(x)));
+  });
+});
+
+describe('the daily katha Short, kahani or jab (owner, 11 Dec 2026: "dono jagah le aao", "same youtube me bhi dalo")', () => {
+  const st = (left = 5) => ({ on: true, left, total: 26, done: 0, next: { n: 5, id: 'kahani-05-x' }, logged: new Set() });
+  test('one a day from KATHA_FROM, kahani and jab alternating; the other series takes the day when one is finished or off', () => {
+    assert.equal(KATHA_FROM, '2026-12-12');
+    assert.equal(kathaSeries('2026-12-12'), 'kahani');
+    assert.equal(kathaSeries('2026-12-13'), 'jab');
+    for (let k = 0; k < 60; k++) { const d = addDays('2026-12-12', k); assert.notEqual(kathaSeries(d), kathaSeries(addDays(d, 1)), d); }
+    assert.equal(isKatha('kahani', '2026-12-10'), false, 'the last 13:00 kahani day');
+    assert.equal(isKatha('jab', '2026-12-11'), false, 'nothing on 11 Dec');
+    assert.equal(isKatha('jab', '2026-12-12'), true);
+    assert.equal(isKatha('facts', '2026-12-12'), false);
+    assert.equal(kahaniCandidate('2026-12-11', { kahani: st(), jab: st() }), null);
+    assert.equal(kahaniCandidate('2026-12-13', { kahani: st(), jab: st() }), null, "jab's day");
+    assert.equal(jabCandidate('2026-12-12', { kahani: st(), jab: st() }), null, "kahani's day");
+    const k = kahaniCandidate('2026-12-12', { kahani: st(), jab: st() });
+    assert.ok(k.ownCap === true && k.at === KATHA_AT && /YouTube \+ Instagram \+ Facebook/.test(k.what));
+    assert.equal(kahaniCandidate('2026-12-13', { kahani: st(), jab: st(0) })?.ownCap, true, 'jab finished: kahani every day');
+    assert.equal(jabCandidate('2026-12-12', { jab: st(), kahani: { ...st(), on: false } })?.ownCap, true, 'KAHANI=off: jab every day');
+    assert.equal(kahaniCandidate('2026-12-12', { kahani: st(), jab: st() }, { movie: 'x' }), null, 'never on a movie day');
+    assert.equal(kahaniCandidate('2026-12-13', { kahani: { ...st(), logged: new Set(['2026-12-13']) }, jab: st() }).ownCap, true, 'a logged one still counts');
+  });
+  test('outside the YouTube Shorts cap: the same Shorts are planned and dropped with or without it', () => {
+    const i = loadInputs('.');
+    for (let k = 0; k < 45; k++) {
+      const d = addDays('2026-12-12', k);
+      const p = planDay(d, i);
+      const q = planDay(d, { ...i, kahani: { ...i.kahani, on: false }, jab: { ...i.jab, on: false } });
+      assert.ok(p.uploads.filter((u) => u.ownCap).length <= 1, d);
+      // (the weekly long kahani episode is left out: KAHANI=off stops it too)
+      const yt = (x) => x.uploads.filter((u) => !u.ownCap && u.slot !== 'long').map((u) => `${u.slot} ${u.at}`);
+      assert.deepEqual(yt(p), yt(q), d);
+      assert.deepEqual(p.dropped, q.dropped, d);
+      const s = p.uploads.find((u) => u.ownCap);
+      if (s) assert.ok(!p.uploads.some((u) => u !== s && u.at === s.at), `${d}: ${s.slot} not at the same minute as another Short`);
+    }
+  });
+  test('the writer brief carries its own time; Facebook ranks it with jab', () => {
+    const it = { n: 5, id: 'kahani-05-x' };
+    assert.match(kahaniBrief(it, 26, '2026-12-12', '20:00'), /"publish_at": "20:00"/);
+    assert.match(kahaniBrief(it, 26, '2026-12-09'), /"publish_at": "13:00"/);
+    assert.match(jabBrief({ n: 5, id: 'jab-05-x' }, 30, '2026-12-13', '18:00'), /"publish_at": "18:00"/);
+    assert.ok(fbRank({ slot: 'kahani' }) <= fbRank({ slot: 'jab' }) + 1 && fbRank({ slot: 'kahani' }) < fbRank({ slot: 'shyamdaily' }));
+  });
+  test('upload-guard: its own cap of 1 a day (kahani or jab), outside the Shorts cap; before 12 Dec 2026 a plain Short', () => {
+    const day = '2026-12-12';
+    assert.equal(kindOf('kahani', day), 'katha');
+    assert.equal(kindOf('jab', '2026-12-13'), 'katha');
+    assert.equal(kindOf('kahani', '2026-12-09'), 'short');
+    assert.equal(kindOf('kahani'), 'short');
+    assert.equal(KATHA_CAP, 1);
+    const yt = (slot, n) => `${day} | ${slot} | ${day}-${slot}-x${n} | Krishna | s\n`;
+    const pub = (slot, n) => `- ${day}-${slot}-x${n} | youtube: https://youtube.com/shorts/${n} (public at x)\n`;
+    // a full Shorts cap (cap 2 here) does not stop the katha Short ...
+    const log1 = yt('morning', 1) + yt('evening', 2);
+    const pub1 = pub('morning', 1) + pub('evening', 2);
+    assert.equal(decide({ log: log1, pub: pub1, day, slot: 'kahani', slug: `${day}-kahani-05-x`, cap: 2 }).go, true);
+    // ... nor does the katha Short count against the Shorts cap
+    const log2 = yt('morning', 1) + yt('kahani', 3);
+    const pub2 = pub('morning', 1) + pub('kahani', 3);
+    assert.equal(decide({ log: log2, pub: pub2, day, slot: 'evening', slug: `${day}-evening-x`, cap: 2 }).go, true);
+    // and a second one the same day (jab after a kahani) is over its own cap
+    const r = decide({ log: log2, pub: pub2, day, slot: 'jab', slug: `${day}-jab-05-x`, cap: 8 });
+    assert.ok(r.go === false && r.kind === 'katha' && r.max === 1, JSON.stringify(r));
   });
 });
