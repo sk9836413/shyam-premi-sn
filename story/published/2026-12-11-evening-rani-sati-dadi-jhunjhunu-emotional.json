@@ -1,0 +1,64 @@
+{
+  "slug": "2026-12-11-evening-rani-sati-dadi-jhunjhunu-emotional",
+  "title": "Rani Sati Dadi Darshan",
+  "kicker": "Jhunjhunu · Darshan",
+  "playlist": "Maa Durga aur Devi ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "hook_style": "emotional",
+  "temple": "rani-sati-dadi",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "hook": "Koi sath na de, Rani Sati Dadi hain",
+  "cover": "दादी साथ देती हैं",
+  "scenes": [
+    {
+      "prompt": "Close-up darshan of Rani Sati Dadi ji (Narayani Devi) in a dark quiet sanctum of the Jhunjhunu temple, a serene goddess murti in a red chunari with gold shringar and a silver trishul beside her, rows of small brass diyas glowing softly in the dark, centred face, warm golden light",
+      "tts": "जब कोई साथ न दे, तब रानी सती दादी साथ देती हैं।",
+      "sub": "Jab koi sath na de, tab Rani Sati Dadi sath deti hain.",
+      "motion": "in",
+      "deity": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the soft golden glow of the diyas gently pulses, a few marigold petals drift in the foreground",
+      "hero": true,
+      "real_image": "footage/rani-sati-dadi/owner-shringar-01.jpg"
+    },
+    {
+      "prompt": "A devotee woman in a simple saree sitting quietly with folded hands before the Rani Sati Dadi ji murti in a dark Jhunjhunu temple sanctum, rows of glowing brass diyas, red chunari, calm and peaceful mood",
+      "tts": "झुंझुनूं की दादी जी, कई परिवारों की कुल देवी हैं।",
+      "sub": "Jhunjhunu ki Dadi ji, kai parivaron ki kul devi hain (manyata).",
+      "motion": "out",
+      "animate": "the glow of the brass diyas gently flickers, soft marigold petals fall slowly, the devotee breathes calmly",
+      "mood": "emotional",
+      "video": "clips/1.mp4"
+    },
+    {
+      "prompt": "Rani Sati Dadi ji murti in a red chunari with a silver trishul, a single brass diya glowing in front, marigold garland, dark sanctum with soft golden light, front-facing darshan",
+      "tts": "दादी के दरबार में, हर थका मन हल्का हो जाता है।",
+      "sub": "Dadi ke darbar mein, har thaka man halka ho jata hai.",
+      "motion": "in",
+      "deity": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the soft golden glow gently pulses, a few petals drift in the foreground",
+      "mood": "emotional",
+      "video": "clips/2.mp4"
+    },
+    {
+      "endcard": true,
+      "tts": "लाइक, शेयर और सब्सक्राइब करें। जय रानी सती दादी!",
+      "sub": "Like, Share aur Subscribe karein · Shyam Premi SN. Jai Rani Sati Dadi!",
+      "motion": "out"
+    }
+  ],
+  "youtube_title": "Rani Sati Dadi Darshan, Jhunjhunu | जब कोई साथ न दे, दादी जी हैं 🙏 #Shorts",
+  "youtube_description": "Jab koi sath na de, tab Rani Sati Dadi ji ka sahara. Jhunjhunu (Rajasthan) ke Rani Sati Dadi Mandir ke darshan, Dadi ji Narayani Devi roop mein (manyata).\nरानी सती दादी जी के दर्शन, झुंझुनूं: जब कोई साथ न दे, तब दादी जी साथ देती हैं 🙏\nSati pratha Bharat mein kanoon (Sati Nivaran Adhiniyam 1987) dwara pratibandhit hai; yeh video sirf itihas aur aastha ki jaankari ke liye hai, is pratha ko badhava nahi deta.\nChitra AI dwara banaye gaye hain (sanketik).\nJai Shree Shyam 🙏\nVideo accha laga ho to Like, Share aur Subscribe karein.\n#RaniSatiDadi #Jhunjhunu #DadiJi #Bhakti\n\nAsli darshan chitra: Rani Sati Dadi ji ka shringar (channel owner ne bheja)",
+  "youtube_tags": "Rani Sati Dadi darshan, रानी सती दादी दर्शन, Rani Sati Dadi Jhunjhunu, झुंझुनूं रानी सती दादी, Narayani Devi, नारायणी देवी, Rani Sati Mandir, रानी सती मंदिर, Dadi ji darshan, दादी जी दर्शन, Jhunjhunu temple, Rajasthan temple darshan, kul devi",
+  "instagram_caption": "Jab koi sath na de, tab Dadi ji sath deti hain 🙏\nJhunjhunu ke Rani Sati Dadi Mandir ke darshan (chitra AI se banaye gaye hain, sanketik). Sati pratha kanoon (Sati Nivaran Adhiniyam 1987) dwara pratibandhit hai; yeh video sirf aastha ki jaankari ke liye hai.\nLike, Share aur Follow karein.\n#RaniSatiDadi #Jhunjhunu #DadiJi #Bhakti\n\nAsli darshan chitra: Rani Sati Dadi ji ka shringar (channel owner ne bheja)",
+  "facebook_caption": "जब कोई साथ न दे, तब दादी जी का सहारा 🙏 क्या कभी मुश्किल घड़ी में आपने अपनी कुल देवी को याद किया है?\nझुंझुनूं, राजस्थान के रानी सती दादी मंदिर के दर्शन।\nचित्र AI से बनाए गए हैं (सांकेतिक)।\n#RaniSatiDadi #Jhunjhunu #Bhakti\n\nAsli darshan chitra: Rani Sati Dadi ji ka shringar (channel owner ne bheja)",
+  "music": {
+    "id": "cc-veena-bhairavi-varnam-1",
+    "mood": "emotional",
+    "title": "Bhairavi varnam on veena (Pushpa Srivatsan), part 1",
+    "licence": "CC0 1.0 (excerpt, loudness-normalised; Internet Archive)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": false
+  }
+}
