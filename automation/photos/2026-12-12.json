@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-12",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "navagraha-alangudi",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/navagraha-alangudi/commons-alangudi-tamil-nadu-612801-india-panoram-5c3f57.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-12T01:00:00.000Z",
+      "igAt": "2026-12-12T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-12-1-1.jpg"
+      ],
+      "caption": "सुप्रभात 🙏 शनिवार की शुभ सुबह।\nआज आलंगुडी (तमिलनाडु) के आपत्सहायेश्वर मंदिर के दर्शन, जो नवग्रह स्थलों में गुरु का मंदिर माना जाता है।\nशांत मन से दिन की शुरुआत कीजिए।\nगुरु देव की कृपा से आपके घर में सुख-शांति बनी रहे।\nAapne kabhi Navagraha mandir ke darshan kiye hain, aur kaunsa mandir aapko sabse yaad hai?\n\n📷 Photo: Shankaran Murugan, CC BY 3.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Alangudi,_Tamil_Nadu_612801,_India_-_panoramio_(1).jpg\n\n#JaiShreeShyam #ShaniDev #Alangudi #Navagraha #Apatsahayesvarar",
+      "fbCaption": "सुप्रभात 🙏 शनिवार की सुबह। क्या आपने कभी नवग्रह मंदिरों के दर्शन किए हैं?\nतमिलनाडु के आलंगुडी में आपत्सहायेश्वर मंदिर है, जो गुरु के नवग्रह स्थल के रूप में जाना जाता है।\nआज सुबह इसी मंदिर के दर्शन।\n\n📷 Photo: Shankaran Murugan, CC BY 3.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Alangudi,_Tamil_Nadu_612801,_India_-_panoramio_(1).jpg\n\n#ShaniDev #Navagraha #Bhakti",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1637971878345776",
+        "scheduled": "2026-12-12T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-12T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": null,
+      "quote": 12,
+      "ai": true,
+      "bank": "brand/photo-bank/khatu/owner-20261201-74ce44-01.jpg",
+      "photos": [],
+      "source": "claude",
+      "fbAt": "2026-12-12T03:30:00.000Z",
+      "igAt": "2026-12-12T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-12-2-1.jpg"
+      ],
+      "caption": "आज का विचार 🪔\nदुख में सुमिरन सब करे, सुख में करे न कोय।\nजो सुख में सुमिरन करे, दुख काहे को होय॥ - संत कबीर\nMatlab: Bhagwan ko sirf dukh mein nahi, sukh mein bhi yaad karein.\nAap din ki shuruaat mein Shyam Baba ko kab yaad karte hain?\n\nChitra AI dwara banaya gaya hai (sanketik).\n\n#JaiShreeShyam #KhatuShyam #AajKaVichar #Kabir #KabirKeDohe",
+      "fbCaption": "आज का विचार 🪔 यह विचार आपको किस अनुभव की याद दिलाता है?\n“दुख में सुमिरन सब करे, सुख में करे न कोय। जो सुख में सुमिरन करे, दुख काहे को होय॥” — संत कबीर\nBhagwan ko sirf dukh mein nahi, sukh mein bhi yaad karein.\n\nChitra AI dwara banaya gaya hai (sanketik).\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1637971945012436",
+        "scheduled": "2026-12-12T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-12T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
