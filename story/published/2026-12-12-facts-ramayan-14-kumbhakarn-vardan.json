@@ -1,0 +1,97 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "illustrated",
+  "release": "2026-12-12",
+  "publish_at": "17:00",
+  "topic": "ramayan-14-kumbhakarn-vardan",
+  "slug": "2026-12-12-facts-ramayan-14-kumbhakarn-vardan",
+  "title": "Kumbhakarn ki neend",
+  "kicker": "Ramayan Tathya 14/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Ram",
+  "style": "warm hand-drawn illustration, clean outlines, soft sunset light, expressive faces, traditional Indian devotional art, no text, no letters, no writing",
+  "hook": "Kumbhakarn ne neend ka vardan kyon maanga?",
+  "cover": "कुंभकर्ण की नींद",
+  "cover_lines": [
+    "कुंभकर्ण ने",
+    "ब्रह्मा जी से",
+    "माँगी नींद!"
+  ],
+  "source": "Valmiki Ramayan, Uttar Kand, Sarga 10",
+  "deity": "Kumbhakarn / Brahma ji (Ramayan)",
+  "summary": "Ramayan Tathya 14/60: Valmiki Ramayan mein Kumbhakarn ne Brahma ji se anek varshon tak sone ka vardan maanga (Uttar Kand, Sarga 10)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of the mighty rakshasa Kumbhakarna, a huge regal figure with a strong calm face, heavy golden ornaments, a faint drowsy look, soft warm light, factual and dignified, never comic, no text",
+      "tts": "कुंभकर्ण ने ब्रह्मा जी से नींद का वरदान क्यों माँगा?",
+      "sub": "Kumbhakarn ne Brahma ji se neend ka vardan kyon maanga?",
+      "motion": "in",
+      "animate": "soft light glows gently around Kumbhakarna's face",
+      "video": "clips/0.mp4"
+    },
+    {
+      "beat": "fact",
+      "prompt": "four-faced Brahma ji seated on a lotus, in traditional form with white beard and saffron robes, appearing before the huge Kumbhakarna who sits in tapasya in a forest, soft golden light, respectful framing, no text",
+      "tts": "कुंभकर्ण की तपस्या से प्रसन्न होकर ब्रह्मा जी वरदान देने आए।",
+      "sub": "Kumbhakarn ki tapasya se prasann hokar Brahma ji vardan dene aaye.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Devi Saraswati in white sari with a veena, a soft radiant glow, gentle divine figure in the clouds with folded-hand devas beside her, traditional devotional art, respectful framing, no text",
+      "tts": "देवताओं की प्रार्थना पर देवी सरस्वती उसकी वाणी में आ बैठीं।",
+      "sub": "Devtaon ki prarthana par Devi Saraswati uski vaani mein aa baithin.",
+      "motion": "in",
+      "animate": "a soft glow drifts around Devi Saraswati"
+    },
+    {
+      "beat": "fact",
+      "prompt": "the huge Kumbhakarna with folded hands before Brahma ji on a lotus, speaking his wish, a quiet moonlit night scene, dignified and factual, soft sunset light, no text",
+      "tts": "तब कुंभकर्ण ने वरदान माँगा, मुझे अनेक वर्षों तक सोना है।",
+      "sub": "Tab Kumbhakarn ne vardan maanga, mujhe anek varshon tak sona hai.",
+      "motion": "out"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Uttar Kand, Sarga 10",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के उत्तरकांड में है।",
+      "sub": "Valmiki Ramayan, Uttar Kand, Sarga 10",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "a glowing brass diya beside an open palm-leaf manuscript and a folded-hand silhouette, serene devotional mood, soft divine light, no text, no letters, no writing",
+      "tts": "वरदान भी वही माँगो जो सच में कल्याण करे, जीभ पर संयम ज़रूरी है।",
+      "sub": "Vardan bhi wahi maango jo sach mein kalyan kare, jeebh par sanyam zaroori hai.",
+      "motion": "in",
+      "animate": "the diya flame flickers softly",
+      "video": "clips/5.mp4"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री राम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Shri Ram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Valmiki Ramayan, Uttara Kanda 7.10.36-45: Prajapati (Brahma) comes to grant Kumbhakarna a boon; the gods fold their hands and ask him not to give one (7.10.36-39). Brahma asks Saraswati to be in the Rakshasa's speech (7.10.43), she enters (7.10.44), and Kumbhakarna says: 'svaptum varshanyanekani devadeva mamepsitam', 'O god of gods, I wish to sleep for many years' (7.10.45). Verses read with scripts/ramayan-series.mjs verse on heritage.iitk.ac.in; the Sanskrit text on sanskritdocuments.org and the Shastri translation on wisdomlib.org give the same lines. Note: the text shows Brahma coming to grant the boon after the brothers' penance; the word 'pleased' is explicit in the verses for Vibhishan (7.10.34) and is the series item's wording for Kumbhakarna.",
+      "source": "Valmiki Ramayan, Uttar Kand, Sarga 10",
+      "sources": [
+        "https://heritage.iitk.ac.in/VRAM/7.10.45",
+        "https://sanskritdocuments.org/mirrors/ramayana/roman/7_uttarakanda_10.htm"
+      ]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 14/60: Kumbhakarn ki neend | रामायण तथ्य 14: कुंभकर्ण #Shorts",
+  "youtube_description": "Ramayan Tathya 14/60: Kumbhakarn ne Brahma ji se neend ka vardan kyon maanga?\nBrahma ji vardan dene aaye, Devi Saraswati ke uski vaani mein aa baithne par Kumbhakarn ne anek varshon tak sone ka vardan maanga.\nवाल्मीकि रामायण, उत्तरकांड: कुंभकर्ण का वरदान।\nSource: Valmiki Ramayan, Uttar Kand, Sarga 10\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Shri Ram 🙏\n#ramayan #facts #kumbhakarn #brahmaji",
+  "youtube_tags": "Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, वाल्मीकि रामायण, Kumbhakarn, कुंभकर्ण, Brahma ji, ब्रह्मा जी, Uttar Kand, उत्तरकांड, Ramayan Tathya",
+  "instagram_caption": "Kumbhakarn ne Brahma ji se neend ka vardan kyon maanga? Brahma ji vardan dene aaye, Devi Saraswati uski vaani mein aa baithin, aur Kumbhakarn ne anek varshon tak sone ka vardan maanga (Valmiki Ramayan, Uttar Kand, Sarga 10). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiShriRam #Kumbhakarn #RamayanFacts",
+  "facebook_caption": "जय श्री राम 🙏 क्या आप जानते थे कि वाल्मीकि रामायण में कुंभकर्ण ने ब्रह्मा जी से अनेक वर्षों तक सोने का वरदान माँगा था?\nवाल्मीकि रामायण, उत्तरकांड का प्रसंग।\nValmiki Ramayan, Uttar Kand, Sarga 10.\n#ShreeRam #JaiShreeRam #Bhakti"
+}

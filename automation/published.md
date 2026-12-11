@@ -623,3 +623,4 @@
 - 2026-12-12-kalyug-bal-krishna-baantna | youtube: https://youtube.com/shorts/CoJMFQaOxOM (public at 2026-12-12T09:00:00.000Z) | Kalyug ke Bhagwan (41.79 s, clips 2, lip-sync 8), made 11 Dec 12:31 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-12T09:00:00.000Z
 - 2026-12-11-shyamvachan-shyam-baba-anmol-vachan | instagram: https://www.instagram.com/reel/DgzMmqWx9ZO/
 - 2026-12-12-facts-ramayan-14-kumbhakarn-vardan | claim: 2026-12-12 facts by run 48719002644.1 at 2026-12-11T07:40:59.342Z
+- 2026-12-12-facts-ramayan-14-kumbhakarn-vardan | youtube: https://youtube.com/shorts/JT6iTMk86gM (public at 2026-12-12T11:30:00.000Z) | facts ramayan/illustrated, 34 s, made 11 Dec 13:11 IST | social: fb: https://www.facebook.com/reel/2100837277262741 (scheduled 2026-12-12T11:30:00.000Z) | ig: pending 2026-12-12T11:30:00.000Z
