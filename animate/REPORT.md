@@ -309,3 +309,19 @@ morning Shorts (~3.25 h): **~1.2 GPU-h/week saved**. Gate (`kalyug.py gate`): ne
   trunk into human lips), so he talks with a Wan talk clip (trunk and mouth corners move), not phoneme-accurate.
 - Artefacts: both scene clips pass the reject check (no flash/cut, no new colours); the renderer drops a failing clip.
 - Mahadev's portrait shows the moon and tilak; the Ganga stream, cobra and trishul are only in scene prompts.
+
+## 15. Wan2.2-S2V-14B lip-sync pilot (8-11 Dec 2026): NOT usable on the free Kaggle T4
+
+Goal: talking clips for the Kalyug cast from one portrait and a voice line, including Bal Ganesh (MuseTalk cannot
+lip-sync him, section 14). TEST ONLY, nothing uploaded. Workflow s2v-test.yml, kernel animate/kaggle/s2v_kernel.py
+(NF4 weights tolgacangoz/Wan2.2-S2V-14B-Diffusers, pinned diffusers fork), CPU keycheck first (s2v_keycheck.py).
+
+- Run 48733532395 (10 Dec): the model loaded, 0 clips (the pipe needs `prompt`; the LoRA loader needs
+  `transformer.config.image_dim`). Fixed in 6a3aa80.
+- Run 48741815799 (11 Dec, 13:36-14:35 IST, session 3,299 s): download 157 s, load 136 s, VRAM after load
+  [8.97, 1.65] GB, LoRA ok. **Every clip ran out of CUDA memory**: Chintu and Bal Ganesh at 80 and at 48 frames a chunk.
+  The baseline step: one CFG step at 48 frames took 618.6 s, so 40 steps for a 3 s clip would take ~412 minutes.
+- Verdict: a 14B audio-to-video model does not fit or run in time on a 16 GB T4 (T4 x2 does not pool memory for one
+  model). MuseTalk stays the lip-sync engine; Bal Ganesh keeps his Wan talk clip. Retry only on a bigger free GPU
+  (A100/L4-class), never at the cost of production Kaggle hours. The one-time schedule is removed; manual dispatch
+  stays for such a retry.

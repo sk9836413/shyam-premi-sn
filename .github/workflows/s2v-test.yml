@@ -17,14 +17,8 @@ on:
         description: 'Only check the weight names (CPU), no Kaggle session'
         type: boolean
         default: false
-  # One rerun after the weight-name fix (owner "Haan, kal chalao", 10 Dec 2026): 11 Dec 2026 inside the 11:45-15:30 IST
-  # pilot window. Several times because GitHub drops many scheduled runs; job gate lets only the first one through.
-  schedule:
-    - cron: '20 6 11 12 *'
-    - cron: '50 6 11 12 *'
-    - cron: '20 7 11 12 *'
-    - cron: '50 7 11 12 *'
-    - cron: '20 8 11 12 *'
+  # (the one-time 11 Dec 2026 schedule ran: run 48741815799, every clip CUDA out of memory on the T4; animate/REPORT.md
+  # section 15. Manual dispatch only.)
 
 permissions:
   contents: read
@@ -45,16 +39,8 @@ jobs:
     steps:
       - id: g
         run: |
-          go=true
-          if [ "${{ github.event_name }}" = schedule ]; then
-            day=$(date -u +%F)
-            # scheduled runs only on 11 Dec 2026, and only the first one of the day (a later one sees it and stops)
-            others=$(gh run list -R "$GITHUB_REPOSITORY" --workflow s2v-test.yml --created "$day" -L 50 --json databaseId,conclusion \
-              --jq "[.[] | select(.databaseId != $GITHUB_RUN_ID and .conclusion != \"cancelled\")] | length")
-            if [ "$day" != 2026-12-11 ] || [ "$others" != 0 ]; then go=false; fi
-            echo "scheduled run on $day, other runs today: $others, go=$go"
-          fi
-          echo "go=$go" >> "$GITHUB_OUTPUT"
+          # manual dispatch only since the 11 Dec 2026 run (the one-time schedule and its date check are gone)
+          echo "go=true" >> "$GITHUB_OUTPUT"
   keycheck:
     needs: gate
     if: ${{ needs.gate.outputs.go == 'true' }}
