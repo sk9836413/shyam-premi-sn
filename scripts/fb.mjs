@@ -70,15 +70,21 @@ import { SAMAGRI_LINE } from './amazon.mjs';
 // a 07:30 statusday, an 08:00 series Reel) and the later Reels keep clear of it once it is in published.md.
 export const REEL_AT = { owner: '07:15', status: '00:30', movie: '07:30', jab: '08:00', kahani: '13:00', kalyug: '14:30', kailash: '08:00', pov: '08:00', statusday: '07:30', morning: '10:30', noon: '15:00', facts: '17:00', bhajan: '19:45', eve: '20:00', evening: '20:30' };
 export const FB_TIMES = { photo: '06:30', long: '12:30', ...REEL_AT };
-export const GAP_MIN = 90; // minutes between two Facebook Reels (owner, 13 Nov 2026: "at least about 90 minutes")
-// Reels a day on Facebook (owner, 9 Dec 2026: "Haan, 2-3 daalo"); env SPS_FB_MAX_REELS overrides (0 = no cap).
-export const FB_MAX_REELS = 3;
+// minutes between two Facebook Reels: 90 (owner, 13 Nov 2026) until 11 Dec 2026; every Short is a Reel again from then
+// (FB_MAX_REELS below), ~13 a day at their YouTube times, some only 30 min apart (06:00 / 06:30 / 07:00 dawn Shorts)
+export const GAP_MIN = 30;
+/** The gap in use: GAP_MIN, or env SPS_FB_GAP_MIN (minutes). */
+export const gapMin = (env = process.env) => (env.SPS_FB_GAP_MIN && Number.isFinite(Number(env.SPS_FB_GAP_MIN)) ? Number(env.SPS_FB_GAP_MIN) : GAP_MIN);
+// Reels a day on Facebook: 3 (owner, 9 Dec 2026: "Haan, 2-3 daalo") until 11 Dec 2026; then NO CAP (owner, 11 Dec 2026:
+// "same count instagram facebook youtube chalu karo"): every Short goes to YouTube, Instagram and Facebook. 0 = no cap;
+// env SPS_FB_MAX_REELS overrides (e.g. 3 brings the cap back). FB_RANK still orders them when a cap is set.
+export const FB_MAX_REELS = 0;
 // Which Shorts get those places, best first (YouTube medians, 9 Dec 2026: festival status 122, day status next, owner
 // footage 36-47, jab 67 for its best, then the rest). A day-status Short in the morning slot (kind daystatus) counts as
 // statusday. Slots not listed (anything new) come last.
 // 11 Dec 2026 (owner: "dono jagah le aao"): the daily katha Short (kahani or jab) ranks with jab (kahani-series.mjs
 // KATHA_FROM; on Instagram these two are watched longest).
-export const FB_RANK = ['status', 'eve', 'statusday', 'owner', 'jab', 'kahani', 'shyamdaily', 'facts', 'sawaal', 'shyamsandhya', 'shyamkripa', 'shyamvachan', 'bhajan', 'movie', 'ranisati',
+export const FB_RANK = ['status', 'eve', 'statusday', 'owner', 'jab', 'kahani', 'kaka', 'chintu', 'shyamdaily', 'facts', 'sawaal', 'shyamsandhya', 'shyamkripa', 'shyamvachan', 'bhajan', 'movie', 'ranisati',
   'dhandhan', 'evening', 'morning', 'kalyug', 'noon', 'kailash', 'pov'];
 export const fbRank = (it) => {
   const key = it.kind === 'daystatus' ? 'statusday' : it.slot;
@@ -142,7 +148,7 @@ function placeTimes(items, fixed = []) {
     grid.sort((a, b) => Math.abs(a - want) - Math.abs(b - want) || a - b);
     const cands = [want, ...(ALT_AT[it.slot] || []).map(toMin), ...grid];
     const gap = (m) => Math.min(Infinity, ...taken.map((t) => Math.abs(t - m)));
-    const at = cands.find((m) => gap(m) >= GAP_MIN) ?? cands.reduce((best, m) => (gap(m) > gap(best) ? m : best), want);
+    const at = cands.find((m) => gap(m) >= gapMin()) ?? cands.reduce((best, m) => (gap(m) > gap(best) ? m : best), want);
     taken.push(at);
     it.at = fromMin(at);
   }
@@ -232,7 +238,7 @@ export function fbDecision({ date, slot, festivalDate = null, now = Date.now(), 
     }
   }
   const gapOf = (t) => Math.min(Infinity, ...others.map((o) => Math.abs(o - t)));
-  const free = (t) => gapOf(t) >= GAP_MIN * 60e3;
+  const free = (t) => gapOf(t) >= gapMin(env) * 60e3;
   const want = istAt(date, wantAt || v.at);
   const start = now + LEAD_MS;
   const target = Math.max(want, now);
@@ -247,9 +253,9 @@ export function fbDecision({ date, slot, festivalDate = null, now = Date.now(), 
   const cands = [want >= start ? want : now, ...grid];
   const t = cands.find(free) ?? cands.reduce((best, c) => (gapOf(c) > gapOf(best) ? c : best), cands[0]);
   const label = `${slot}${v.dawn ? ` (dawn ${v.kind === 'daystatus' ? 'day status' : 'bhajan'})` : ''}${v.adhoc ? ' (not in the plan)' : ''}`;
-  if (t < start) return { post: true, at: 'now', why: `${label}: ${v.at} IST has passed; posting now (${GAP_MIN} min clear of the other Reels)` };
+  if (t < start) return { post: true, at: 'now', why: `${label}: ${v.at} IST has passed; posting now (${gapMin(env)} min clear of the other Reels)` };
   const at = istStamp(t);
-  const moved = t === want ? '' : ` (planned ${wantAt || v.at}; moved to stay ${GAP_MIN} min from the other Reels${free(t) ? '' : ' as far as possible'})`;
+  const moved = t === want ? '' : ` (planned ${wantAt || v.at}; moved to stay ${gapMin(env)} min from the other Reels${free(t) ? '' : ' as far as possible'})`;
   return { post: true, at, why: `${label} Reel ${at.slice(11)} IST${at.slice(0, 10) === date ? '' : ` on ${at.slice(0, 10)}`}${moved}` };
 }
 

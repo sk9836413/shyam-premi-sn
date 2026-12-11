@@ -21,7 +21,11 @@ const synth = (list, o = {}) => ({
 });
 const vids = (d) => d.videos.map((v) => `${v.slot} ${v.at}`);
 const at = (date, hm) => istAt(date, hm);
-const NO_CAP = { SPS_FB_MAX_REELS: '0' }; // spacing tests written before the 3-a-day cap (9 Dec 2026)
+// These tests pin the placement mechanism at the 90-minute gap they were written for (owner, 13 Nov 2026); the
+// production gap is GAP_MIN (30 min from 11 Dec 2026, every Short on Facebook again) and is tested on its own below.
+process.env.SPS_FB_GAP_MIN = '90';
+const NO_CAP = { SPS_FB_MAX_REELS: '0', SPS_FB_GAP_MIN: '90' }; // spacing tests written before the 3-a-day cap (9 Dec 2026)
+const CAP3 = { SPS_FB_MAX_REELS: '3', SPS_FB_GAP_MIN: '90' }; // the 3-a-day cap (9-11 Dec 2026), still available by env
 
 describe('the Facebook day plan: every Short is a Facebook Reel, 90 min apart (owner, 13 Nov 2026)', () => {
   test('normal day: day-status Reel 06:00 (dawn, made the evening before; owner 16 Nov 2026), evening darshan 20:30, photo 06:30', () => {
@@ -480,37 +484,38 @@ describe('dawn uploads on Facebook', () => {
 
 // Owner, 9 Dec 2026 ("Haan, 2-3 daalo"): every Reel was public and published (scripts/fb-check.mjs) yet 40 Reels got
 // 24 plays, so Facebook gets at most 3 Reels a day, the best formats first.
-describe('Facebook: at most 3 Reels a day, best formats first (owner, 9 Dec 2026)', () => {
+describe('Facebook cap by env (SPS_FB_MAX_REELS=3, the 9-11 Dec 2026 rule): at most 3 Reels a day, best formats first', () => {
   const i = synth([]);
   const md = (date, slots) => slots.map((s, n) => [
     `- ${date}-${s}-x${n} | claim: ${date} ${s} by run ${n} at ${new Date(at(date, '06:00') + n * 3600e3).toISOString()}`,
     `- ${date}-${s}-x${n} | youtube: https://youtube.com/shorts/${n} | social: fb: https://www.facebook.com/reel/${n}`]).flat().join('\n');
-  test('the cap and the order are what the owner chose', () => {
-    assert.equal(FB_MAX_REELS, 3);
+  test('the default and the order (owner, 11 Dec 2026: "same count instagram facebook youtube chalu karo")', () => {
+    assert.equal(FB_MAX_REELS, 0, 'no cap: every Short is a Facebook Reel');
+    assert.equal(GAP_MIN, 30);
     assert.deepEqual(FB_RANK.slice(0, 5), ['status', 'eve', 'statusday', 'owner', 'jab']);
   });
   test('three Reels already on Facebook for the date: the fourth Short stays off Facebook (YouTube + Instagram only)', () => {
     const posted = fbPosted(md('2026-12-10', ['morning', 'jab', 'facts']));
     assert.equal(posted.length, 3);
-    const d = fbDecision({ date: '2026-12-10', slot: 'evening', now: at('2026-12-10', '12:00'), inputs: i, posted, env: {} });
+    const d = fbDecision({ date: '2026-12-10', slot: 'evening', now: at('2026-12-10', '12:00'), inputs: i, posted, env: CAP3 });
     assert.equal(d.post, false);
     assert.match(d.why, /already has 3 Reels/);
   });
   test('a weaker Short ready first waits for the better ones planned the same day', () => {
     const day = fbDay('2026-12-10', i).videos.map((v) => v.slot);
     const better = day.filter((s) => FB_RANK.indexOf(s) >= 0 && FB_RANK.indexOf(s) < FB_RANK.indexOf('evening'));
-    const d = fbDecision({ date: '2026-12-10', slot: 'evening', now: at('2026-12-09', '19:00'), inputs: i, posted: [], env: {} });
+    const d = fbDecision({ date: '2026-12-10', slot: 'evening', now: at('2026-12-09', '19:00'), inputs: i, posted: [], env: CAP3 });
     if (better.length >= 3) {
       assert.equal(d.post, false, d.why);
       assert.match(d.why, /kept for better formats/);
     } else assert.equal(d.post, true, `${day.join(', ')}: ${d.why}`);
-    const s = fbDecision({ date: '2026-12-10', slot: 'morning', now: at('2026-12-09', '19:00'), inputs: i, posted: [], env: {} });
+    const s = fbDecision({ date: '2026-12-10', slot: 'morning', now: at('2026-12-09', '19:00'), inputs: i, posted: [], env: CAP3 });
     assert.equal(s.post, true, s.why); // the day status is near the top
   });
   test('a better Reel whose time is over 3 h past and not on Facebook has failed: its place goes to the next one', () => {
     const plan = fbDay('2026-12-10', i).videos;
     const late = Math.max(...plan.map((v) => at('2026-12-10', v.at))) + 4 * 3600e3;
-    const d = fbDecision({ date: '2026-12-10', slot: 'evening', now: late, inputs: i, posted: [], env: {} });
+    const d = fbDecision({ date: '2026-12-10', slot: 'evening', now: late, inputs: i, posted: [], env: CAP3 });
     assert.equal(d.post, true, d.why);
   });
   test('SPS_FB_MAX_REELS=0 turns the cap off (every Short a Reel, as from 13 Nov to 9 Dec 2026)', () => {
