@@ -1,0 +1,150 @@
+{
+  "format": "facts",
+  "series": "kahani",
+  "variant": "kahani",
+  "slot": "kahani",
+  "art": "3d",
+  "release": "2026-12-12",
+  "publish_at": "18:00",
+  "topic": "kahani-05-dhanna-roti",
+  "slug": "2026-12-12-kahani-05-dhanna-roti",
+  "title": "Dhanna Bhagat ki Roti",
+  "kicker": "Bhakt Kahani 5",
+  "playlist": "Bhakt aur Bhagwan Ki Kahani",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "soft 3D animated family-film look of our own design, rounded friendly characters with big expressive eyes and gentle smiles, warm cinematic golden light, cozy traditional Indian village and temple setting, no text, no letters, no writing",
+  "hook": "Dhanna Jat aur Thakur ji ki roti",
+  "cover": "धन्ना भगत की रोटी",
+  "source": "Bhaktamal (Nabhadas ji), Dhanna Bhagat",
+  "deity": "Thakur ji / Dhanna Bhagat",
+  "summary": "Bhakt Kahani 5: Dhanna ne patthar ko Thakur ji maankar roti chadhayi, zid ki; Bhagwan prakat hue; sabak: atoot vishwas (Bhaktamal)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "warm close-up portrait of young Dhanna, a smiling village farmer boy in a turban, holding a cloth with a round roti and butter, hopeful shining eyes, golden morning light, no text",
+      "tts": "धन्ना जाट की ज़िद पर ठाकुर जी ने प्रकट होकर रोटी खाई!",
+      "sub": "Dhanna Jat ki zid par Thakur ji ne prakat hokar roti khayi!",
+      "motion": "in",
+      "animate": "a soft breeze moves the cloth and the golden light glows gently on his face",
+      "speaker": "narrator",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "bhakt",
+      "prompt": "young Dhanna standing at the edge of his field beside a well in a Rajasthani village, simple and cheerful, looking toward a pandit worshipping with a bell under a tree, no text",
+      "tts": "धन्ना एक भोला किसान था। उसने एक पंडित को ठाकुर जी की पूजा करते देखा।",
+      "sub": "Dhanna ek bhola kisaan tha. Usne ek pandit ko Thakur ji ki pooja karte dekha.",
+      "motion": "pan",
+      "speaker": "narrator",
+      "chars": ["bhakt", "saathi"]
+    },
+    {
+      "beat": "bhakt",
+      "speaker": "bhakt",
+      "chars": ["bhakt"],
+      "prompt": "young Dhanna with folded hands and a curious, eager face, standing near the well at sunset, no text",
+      "tts": "पंडित जी, मुझे भी एक ठाकुर जी दे दीजिए!",
+      "sub": "Pandit ji, mujhe bhi ek Thakur ji de dijiye!",
+      "motion": "in"
+    },
+    {
+      "beat": "bhog",
+      "prompt": "the tall pandit in a white dhoti and tilak handing a small plain round stone to young Dhanna, who receives it with both hands and a happy face, evening village light, no text",
+      "tts": "लोककथा के अनुसार, पंडित ने एक पत्थर दे दिया। धन्ना ने उसे सच में ठाकुर जी माना।",
+      "sub": "Lokkatha ke anusaar, pandit ne ek patthar de diya. Dhanna ne use sach mein Thakur ji maana.",
+      "motion": "in",
+      "animate": "Dhanna gently lifts the stone close to his heart and smiles",
+      "speaker": "narrator",
+      "chars": ["bhakt", "saathi"]
+    },
+    {
+      "beat": "bhog",
+      "prompt": "Dhanna kneeling before a small stone on a cloth, offering a roti with butter and a clay cup of buttermilk, a brass diya glowing beside it, simple village hut, no text",
+      "tts": "उसने रोटी और छाछ का भोग रखा। पर ठाकुर जी ने नहीं खाया।",
+      "sub": "Usne roti aur chhaachh ka bhog rakha. Par Thakur ji ne nahi khaya.",
+      "motion": "in",
+      "speaker": "narrator",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "pariksha",
+      "speaker": "bhakt",
+      "chars": ["bhakt"],
+      "prompt": "young Dhanna with tearful pleading eyes and folded hands before the stone and the untouched roti, dim hut lit by a small diya, no text",
+      "tts": "ठाकुर जी, जब तक आप नहीं खाओगे, मैं भी नहीं खाऊँगा!",
+      "sub": "Thakur ji, jab tak aap nahi khaoge, main bhi nahi khaunga!",
+      "motion": "out"
+    },
+    {
+      "beat": "payoff",
+      "reveal": true,
+      "prompt": "graceful dark-complexioned Krishna with a flute and a peacock feather, soft golden divine glow, sitting gently before young Dhanna and eating his roti, village hut filled with warm light, no text",
+      "tts": "कहते हैं, तब भगवान प्रकट हुए और धन्ना की रोटी खाई।",
+      "sub": "Kehte hain, tab Bhagwan prakat hue aur Dhanna ki roti khayi.",
+      "motion": "in",
+      "animate": "soft golden light spreads slowly and Krishna gently lifts a bite of roti",
+      "speaker": "narrator",
+      "chars": ["bhagwan", "bhakt"]
+    },
+    {
+      "beat": "payoff",
+      "speaker": "bhagwan",
+      "chars": ["bhagwan", "bhakt"],
+      "prompt": "dark-complexioned Krishna with a flute smiling kindly at joyful young Dhanna, an empty clay cup and cloth between them, warm glowing light, no text",
+      "tts": "धन्ना, तेरा प्रेम सच्चा है। तेरी रोटी बहुत मीठी है!",
+      "sub": "Dhanna, tera prem sachcha hai. Teri roti bahut meethi hai!",
+      "motion": "in"
+    },
+    {
+      "beat": "source",
+      "source_line": "Bhaktamal (Nabhadas ji), Dhanna Bhagat",
+      "prompt": "an old palm-leaf manuscript of devotional verses beside a brass diya and marigold flowers on a wooden desk, calm and devotional, no text, no letters, no writing",
+      "tts": "यह कथा नाभादास जी के भक्तमाल में धन्ना भगत की कथा के रूप में आती है।",
+      "sub": "Bhaktamal (Nabhadas ji), Dhanna Bhagat",
+      "motion": "out",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "sabak",
+      "moral": true,
+      "prompt": "a simple roti with butter on a cloth and a small stone shrine glowing softly with a diya and a single marigold, peaceful devotional still life, no text",
+      "tts": "सीख: भोले मन का अटूट विश्वास भगवान को भी प्रकट कर देता है।",
+      "sub": "Sabak: bhole mann ka atoot vishwas Bhagwan ko bhi prakat kar deta hai.",
+      "motion": "in",
+      "speaker": "narrator"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री कृष्ण! क्या आपने कभी भगवान पर ऐसा अटूट विश्वास महसूस किया है? ऐसी भक्त कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna! Kya aapne Bhagwan par aisa atoot vishwas kabhi mehsoos kiya? Like, Share aur Subscribe karein.",
+      "speaker": "narrator"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the tradition, Dhanna, a simple unlettered farmer, asked a pandit about the Thakur he worshipped and was handed an ordinary stone; he offered it roti and buttermilk, refused to eat until it was accepted, and the tradition says Bhagwan appeared and ate his offering. Nabhadas's Bhaktamal counts Dhanna among the disciples of Ramanand.",
+      "source": "Bhaktamal (Nabhadas ji), Dhanna Bhagat",
+      "sources": [
+        "https://www.asianage.com/opinion/oped/260718/mystic-mantra-a-childlike-devotion.html",
+        "https://en.wikipedia.org/wiki/Bhagat_Dhanna"
+      ]
+    }
+  ],
+  "youtube_title": "Dhanna Bhagat ki Roti aur Thakur ji | धन्ना भगत की रोटी | Bhakt Kahani 5 #Shorts",
+  "youtube_description": "Krishna bhakt ki kahani: Dhanna ne pandit se mile patthar ko Thakur ji maankar roti chadhayi. Kehte hain, uski zid par Bhagwan prakat hue.\nधन्ना भगत की रोटी: भोले मन का अटूट विश्वास भगवान को भी प्रकट कर देता है।\nSource: Bhaktamal (Nabhadas ji), Dhanna Bhagat\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi bhakt kathaon ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#bhakti #kahani #krishna #dhanna",
+  "youtube_tags": "Dhanna Bhagat ki roti, धन्ना भगत की रोटी, krishna bhakt ki kahani, कृष्ण भक्त की कहानी, Thakur ji ki roti, ठाकुर जी की रोटी, bhakt aur bhagwan ki kahani, भक्त और भगवान की कहानी, bhakti kahani, भक्ति कहानी, Bhaktamal, भक्तमाल",
+  "instagram_caption": "Krishna bhakt ki kahani: Dhanna Jat ki zid par Thakur ji ne prakat hokar roti khayi! Sabak: bhole mann ka atoot vishwas Bhagwan ko bhi prakat kar deta hai.\nJai Shri Krishna 🙏\n#Krishna #Bhakti #BhaktKahani #Dhanna",
+  "facebook_caption": "जय श्री कृष्ण 🙏 कृष्ण भक्त की कहानी: धन्ना भगत और ठाकुर जी की रोटी, यह भक्तमाल की कथा आपने सुनी है?\nपंडित से मिले पत्थर को धन्ना ने सच में ठाकुर जी माना, और कहते हैं भगवान प्रकट हुए।\nSabak: bhole mann ka atoot vishwas Bhagwan ko bhi prakat kar deta hai.\n#JaiShriKrishna #Bhakti #BhaktKahani",
+  "characters": {
+    "bhakt": "Dhanna, a rounded friendly young Rajasthani farmer with big kind eyes, a bright orange turban, simple white dhoti and kurta, dusty bare feet",
+    "bhagwan": "Shri Krishna, a graceful dark-complexioned divine youth with gentle eyes, a peacock feather in his crown, a flute, yellow dhoti, soft golden glow",
+    "saathi": "a tall thin village pandit with a round face, white dhoti, a red tilak on his forehead, a sacred thread and a small brass bell"
+  },
+  "cast": {
+    "bhakt": "male",
+    "bhagwan": "krishna",
+    "saathi": "old-male"
+  }
+}

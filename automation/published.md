@@ -645,3 +645,4 @@
 - 2026-12-12-morning-shanivar-shani-dev | youtube: https://youtube.com/shorts/ELodzYQT-k0 (public at 2026-12-12T00:30:00.000Z) | status variant, made 11 Dec 19:16 IST | social: fb: https://www.facebook.com/reel/1821054462500507 (scheduled 2026-12-12T00:30:00.000Z) | ig: pending 2026-12-12T00:30:00.000Z
 - 2026-12-11-shyamsandhya-khatu-shyam-sandhya-darshan | instagram: https://www.instagram.com/reel/Dg0Dd-OC83d/
 - 2026-12-12-kahani-05-dhanna-roti | claim: 2026-12-12 kahani by run 48811944383.1 at 2026-12-11T16:18:38.253Z
+- 2026-12-12-kahani-05-dhanna-roti | youtube: https://youtube.com/shorts/ww4tLIB-2Fg (public at 2026-12-12T12:30:00.000Z) | facts kahani/3d, 61 s, made 11 Dec 21:49 IST | social: fb: https://www.facebook.com/reel/1138442532228204 (scheduled 2026-12-12T12:30:00.000Z) | ig: pending 2026-12-12T12:30:00.000Z
