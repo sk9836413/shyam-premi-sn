@@ -630,3 +630,4 @@
 - 2026-12-11-facts-ramayan-13-hanuman-vani | instagram: https://www.instagram.com/reel/DgzoBTCgQsT/
 - 2026-12-12-shyamdaily-khatu-shyam-darshan | claim: 2026-12-12 shyamdaily by run 48790433054.1 at 2026-12-11T13:20:09.013Z
 - 2026-12-12-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/Wkp6XiE3Rxs (public at 2026-12-12T01:00:00.000Z) | daily darshan Short (shyamdaily), made 11 Dec 18:50 IST | social: fb: https://www.facebook.com/reel/2285167382049750 (scheduled 2026-12-12T01:00:00.000Z) | ig: pending 2026-12-12T01:00:00.000Z
+- 2026-12-12-shyamkripa-shyam-baba-kripa | claim: 2026-12-12 shyamkripa by run 48790433054.1 at 2026-12-11T13:21:35.333Z
