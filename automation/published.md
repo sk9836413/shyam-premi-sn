@@ -628,3 +628,4 @@
 - 2026-12-12-sawaal-02-kismat-ya-mehnat | youtube: https://youtube.com/shorts/wEN-Si3ESlc (public at 2026-12-12T10:00:00.000Z) | facts sawaal/cinematic, 32 s, made 11 Dec 13:23 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-12T10:00:00.000Z
 - 2026-12-11-sawaal-01-gussa | instagram: https://www.instagram.com/reel/DgzdskRBC8m/
 - 2026-12-11-facts-ramayan-13-hanuman-vani | instagram: https://www.instagram.com/reel/DgzoBTCgQsT/
+- 2026-12-12-shyamdaily-khatu-shyam-darshan | claim: 2026-12-12 shyamdaily by run 48790433054.1 at 2026-12-11T13:20:09.013Z
