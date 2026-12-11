@@ -612,3 +612,4 @@
 - 2026-12-10-evening-eklingji-udaipur-darshan | instagram: https://www.instagram.com/reel/DgxRCk2BDba/
 - 2026-12-11-morning-shukravar-lakshmi | instagram: https://www.instagram.com/reel/DgyciFKzgbL/
 - 2026-12-11-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/Dgyf5xFAwd_/
+- 2026-12-11-shyamkripa-shyam-baba-kripa | instagram: https://www.instagram.com/reel/Dgyja-ahqWh/
