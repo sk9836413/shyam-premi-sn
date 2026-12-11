@@ -134,6 +134,11 @@ def load(model_dir, rec, cfg):
     if cfg.get("lora", True):
         try:
             s = time.time()
+            # the Wan LoRA loader reads transformer.config.image_dim (I2V expansion), which the S2V config lacks:
+            # run 48733532395 (11 Dec 2026) failed with "'FrozenDict' object has no attribute 'image_dim'". None = no
+            # image cross-attention = the T2V LoRA is loaded as it is.
+            if "image_dim" not in pipe.transformer.config:
+                pipe.transformer.register_to_config(image_dim=None)
             pipe.load_lora_weights(LORA[0], weight_name=LORA[1], adapter_name="light")
             rec["lora"] = True
             rec["lora_s"] = round(time.time() - s)
@@ -202,7 +207,7 @@ def run(inp, cfg, T0, rec):
             s = time.time()
             try:
                 with torch.no_grad():
-                    fr = pipe(image=img, audio=wav, sampling_rate=sr, prompt_embeds=emb[j["id"]]["pos"].to("cuda:1"),
+                    fr = pipe(image=img, audio=wav, sampling_rate=sr, prompt=None, prompt_embeds=emb[j["id"]]["pos"].to("cuda:1"),
                               negative_prompt_embeds=emb[j["id"]]["neg"].to("cuda:1"), height=h, width=w,
                               num_frames_per_chunk=per_chunk, num_chunks=chunks, num_inference_steps=steps, guidance_scale=guidance,
                               generator=torch.Generator("cpu").manual_seed(int(j.get("seed", 42))), output_type="np").frames[0]
@@ -235,7 +240,8 @@ def run(inp, cfg, T0, rec):
             wav, sr = librosa.load(f"{inp}/{j['audio']}", sr=16000, mono=True)
             s = time.time()
             with torch.no_grad():
-                pipe(image=load_image(f"{inp}/{j['image']}").convert("RGB"), audio=wav, sampling_rate=sr,
+                # prompt has no default in the pinned pipeline (run 48733532395): None = use the prompt_embeds
+                pipe(image=load_image(f"{inp}/{j['image']}").convert("RGB"), audio=wav, sampling_rate=sr, prompt=None,
                      prompt_embeds=emb[j["id"]]["pos"].to("cuda:1"), negative_prompt_embeds=emb[j["id"]]["neg"].to("cuda:1"),
                      height=h, width=w, num_frames_per_chunk=48, num_chunks=1, num_inference_steps=1, guidance_scale=4.5, output_type="np")
             one = time.time() - s
