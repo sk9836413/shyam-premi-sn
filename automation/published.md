@@ -642,3 +642,4 @@
 - 2026-12-12-shyamsandhya-khatu-shyam-sandhya-darshan | youtube: https://youtube.com/shorts/xbxtI3IE7wc (public at 2026-12-12T15:30:00.000Z) | daily darshan Short (shyamsandhya), made 11 Dec 18:58 IST | social: fb: https://www.facebook.com/reel/2977850702614735 (scheduled 2026-12-12T15:30:00.000Z) | ig: pending 2026-12-12T15:30:00.000Z
 - 2026-12-11-evening-rani-sati-dadi-jhunjhunu-emotional | instagram: https://www.instagram.com/reel/Dgz10gsSsVg/
 - 2026-12-12-morning-shanivar-shani-dev | claim: 2026-12-12 morning by run 48790433054.1 at 2026-12-11T13:46:27.902Z
+- 2026-12-12-morning-shanivar-shani-dev | youtube: https://youtube.com/shorts/ELodzYQT-k0 (public at 2026-12-12T00:30:00.000Z) | status variant, made 11 Dec 19:16 IST | social: fb: https://www.facebook.com/reel/1821054462500507 (scheduled 2026-12-12T00:30:00.000Z) | ig: pending 2026-12-12T00:30:00.000Z
