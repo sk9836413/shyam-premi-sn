@@ -21,17 +21,18 @@
       "type": "video",
       "source": "2026-12-11-morning-shukravar-lakshmi",
       "fb": {
-        "claim": {
-          "run": "48715383762.1",
-          "at": "2026-12-11T04:44:30.237Z"
-        }
+        "id": "3805660006253584",
+        "at": "2026-12-11T04:44:49.496Z"
       },
       "ig": {
-        "claim": {
-          "run": "48715383762.1",
-          "at": "2026-12-11T04:44:30.237Z"
-        }
-      }
+        "id": "18139657753809467",
+        "at": "2026-12-11T04:45:32.056Z"
+      },
+      "seconds": {
+        "source": 18,
+        "story": 17.9
+      },
+      "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-11-video.mp4"
     }
   ]
 }
