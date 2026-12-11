@@ -237,3 +237,4 @@
 2026-12-12 | statusday | 2026-12-12-statusday-happy-vivah-panchami-advance | Vivah Panchami (Shri Ram-Sita Vivah) | status Short variant 3 "Happy Vivah Panchami Advance Status 2026 ✨" (12-20 s loop, download link), public 07:30 IST
 2026-12-12 | kalyug | 2026-12-12-kalyug-bal-krishna-baantna | Bal Krishna | Kalyug ke Bhagwan: Chintu apna tiffin kisi ko nahi deta tha. Bal Krishna ne makhan ki katha se sikhaya: baantne se khushi badhti hai
 2026-12-12 | facts | 2026-12-12-facts-ramayan-14-kumbhakarn-vardan | Kumbhakarn / Brahma ji (Ramayan) | Ramayan Tathya 14/60: Valmiki Ramayan mein Kumbhakarn ne Brahma ji se anek varshon tak sone ka vardan maanga (Uttar Kand, Sarga 10) (variant ramayan, art illustrated, 34 s)
+2026-12-12 | sawaal | 2026-12-12-sawaal-02-kismat-ya-mehnat | Shri Ram / Hanuman ji | Bhakt ka Sawaal 2: Sab kismat par chhod doon, kya ye sahi hai? (Shri Ramcharitmanas, Sundar Kand 51 (chaupai)) (variant sawaal, art cinematic, 32 s)

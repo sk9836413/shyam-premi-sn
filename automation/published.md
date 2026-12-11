@@ -625,3 +625,4 @@
 - 2026-12-12-facts-ramayan-14-kumbhakarn-vardan | claim: 2026-12-12 facts by run 48719002644.1 at 2026-12-11T07:40:59.342Z
 - 2026-12-12-facts-ramayan-14-kumbhakarn-vardan | youtube: https://youtube.com/shorts/JT6iTMk86gM (public at 2026-12-12T11:30:00.000Z) | facts ramayan/illustrated, 34 s, made 11 Dec 13:11 IST | social: fb: https://www.facebook.com/reel/2100837277262741 (scheduled 2026-12-12T11:30:00.000Z) | ig: pending 2026-12-12T11:30:00.000Z
 - 2026-12-12-sawaal-02-kismat-ya-mehnat | claim: 2026-12-12 sawaal by run 48738404806.1 at 2026-12-11T07:52:57.329Z
+- 2026-12-12-sawaal-02-kismat-ya-mehnat | youtube: https://youtube.com/shorts/wEN-Si3ESlc (public at 2026-12-12T10:00:00.000Z) | facts sawaal/cinematic, 32 s, made 11 Dec 13:23 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-12T10:00:00.000Z

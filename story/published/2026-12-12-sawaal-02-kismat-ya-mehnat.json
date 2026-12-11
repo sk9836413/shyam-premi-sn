@@ -1,0 +1,138 @@
+{
+  "format": "facts",
+  "series": "sawaal",
+  "variant": "sawaal",
+  "slot": "sawaal",
+  "art": "cinematic",
+  "release": "2026-12-12",
+  "publish_at": "15:30",
+  "topic": "sawaal-02-kismat-ya-mehnat",
+  "item": 2,
+  "total": 60,
+  "slug": "2026-12-12-sawaal-02-kismat-ya-mehnat",
+  "title": "Kismat ya mehnat",
+  "kicker": "Bhakt ka Sawaal",
+  "playlist": "Bhakt ka Sawaal",
+  "voice": "hm_omega",
+  "signoff": "Jai Siya Ram",
+  "bed": "devotional",
+  "style": "hyper-real cinematic devotional art, soft golden light, warm colours, gentle depth, traditional Indian setting, peaceful mood, no text, no letters, no writing",
+  "hook": "",
+  "cover": "किस्मत या मेहनत?",
+  "no_kaggle": true,
+  "no_bhajan": true,
+  "question": "सब किस्मत पर छोड़ दूँ, क्या ये सही है?",
+  "source": "Shri Ramcharitmanas, Sundar Kand 51 (chaupai)",
+  "source_hi": "श्रीरामचरितमानस, सुंदरकांड 51 (चौपाई)",
+  "deity": "Shri Ram / Hanuman ji",
+  "summary": "Bhakt ka Sawaal 2: Sab kismat par chhod doon, kya ye sahi hai? (Shri Ramcharitmanas, Sundar Kand 51 (chaupai))",
+  "shloka": {
+    "text": "कादर मन कहुँ एक अधारा। दैव दैव आलसी पुकारा।।",
+    "ref": "Shri Ramcharitmanas, Sundar Kand 51 (chaupai)",
+    "ref_hi": "श्रीरामचरितमानस, सुंदरकांड 51 (चौपाई)",
+    "sources": [
+      "https://heritage.iitk.ac.in/RCM/5.51",
+      "https://manas.gitasupersite.in/ramcharitmanas?tid=5&tid_1=11&tid_2=8&page=0%2C50"
+    ]
+  },
+  "scenes": [
+    {
+      "beat": "question",
+      "card": {
+        "kind": "question",
+        "label": "भक्त का सवाल",
+        "text": "सब किस्मत पर छोड़ दूँ, क्या ये सही है?"
+      },
+      "tts": "सब किस्मत पर छोड़ दूँ, क्या ये सही है?",
+      "sub": "Sab kismat par chhod doon, kya ye sahi hai?",
+      "prompt": "close-up portrait of Hanuman ji with a clean-shaven vanara face, no beard, saffron-orange complexion, golden crown, folded hands in devotion, soft golden light, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "verse",
+      "shloka": true,
+      "card": {
+        "kind": "verse",
+        "text": "कादर मन कहुँ एक अधारा।\nदैव दैव आलसी पुकारा।।",
+        "ref": "श्रीरामचरितमानस, सुंदरकांड 51 (चौपाई)"
+      },
+      "tts": "कादर मन कहुँ एक अधारा। दैव दैव आलसी पुकारा।।",
+      "tts_meaning": "श्रीरामचरितमानस, सुंदरकांड की चौपाई।",
+      "sub": "Shri Ramcharitmanas, Sundar Kand 51 (chaupai)",
+      "prompt": "Shri Ram with a dark blue-grey complexion, golden crown and bow, seated calmly on a rock in a forest at dawn, Hanuman ji with a clean-shaven vanara face, no beard, sitting at his feet with folded hands, no text",
+      "motion": "pan"
+    },
+    {
+      "beat": "meaning",
+      "card": {
+        "kind": "meaning",
+        "label": "मानस का जवाब",
+        "text": "डरपोक मन का एक ही सहारा होता है, भाग्य। आलसी इंसान ही बार-बार भाग्य-भाग्य पुकारता है।"
+      },
+      "tts": "मानस में तुलसीदास जी लिखते हैं। डरपोक मन का एक ही सहारा होता है, भाग्य। आलसी इंसान ही बार-बार भाग्य-भाग्य पुकारता है।",
+      "prompt": "a single brass diya glowing in a quiet home temple at dawn with marigold flowers, peaceful devotional mood, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 1,
+            "text": "जो काम हाथ में है, आज ही शुरू कीजिए।"
+          },
+          {
+            "n": 2,
+            "text": "भगवान को याद करके पूरी मेहनत कीजिए।"
+          }
+        ]
+      },
+      "tts": "पहला, जो काम हाथ में है, आज ही शुरू कीजिए। दूसरा, भगवान को याद करके पूरी मेहनत कीजिए।",
+      "prompt": "hands holding a wooden japa mala in prayer, soft morning light, a diya glowing in the background, close view, no text",
+      "motion": "out"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 3,
+            "text": "नतीजा प्रभु पर छोड़िए, कोशिश अपने हाथ में रखिए।"
+          }
+        ]
+      },
+      "tts": "और तीसरा, नतीजा प्रभु पर छोड़िए, कोशिश अपने हाथ में रखिए।",
+      "prompt": "a small Hanuman temple on a green hill at sunrise with a saffron flag fluttering, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "endcard": true,
+      "card": {
+        "kind": "end",
+        "text": "धीरे-धीरे ही सही, हर दिन थोड़ा बेहतर बनिए।",
+        "pill": "लाइक · शेयर · सब्सक्राइब 🙏"
+      },
+      "tts": "धीरे-धीरे ही सही, हर दिन थोड़ा बेहतर बनिए। जय सिया राम! ऐसे सवाल-जवाब के लिए सब्सक्राइब करें।",
+      "sub": "Jai Siya Ram"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Shri Ramcharitmanas, Sundar Kand 51 (chaupai): कादर मन कहुँ एक अधारा। दैव दैव आलसी पुकारा।।",
+      "source": "Shri Ramcharitmanas, Sundar Kand 51 (chaupai)",
+      "sources": [
+        "https://heritage.iitk.ac.in/RCM/5.51",
+        "https://manas.gitasupersite.in/ramcharitmanas?tid=5&tid_1=11&tid_2=8&page=0%2C50"
+      ]
+    }
+  ],
+  "youtube_title": "सब किस्मत पर छोड़ दूँ, क्या ये सही है? 🙏 मानस का जवाब | Bhakt ka Sawaal #Shorts",
+  "youtube_description": "सब किस्मत पर छोड़ दूँ, क्या ये सही है?\nश्रीरामचरितमानस का जवाब (श्रीरामचरितमानस, सुंदरकांड 51 (चौपाई)):\nकादर मन कहुँ एक अधारा।\nदैव दैव आलसी पुकारा।।\nडरपोक मन का एक ही सहारा होता है, भाग्य। आलसी इंसान ही बार-बार भाग्य-भाग्य पुकारता है।\nSource: Shri Ramcharitmanas, Sundar Kand 51 (chaupai) (https://heritage.iitk.ac.in/RCM/5.51)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAise hi sawaal-jawab ke liye Like, Share aur Subscribe karein. Jai Siya Ram 🙏\n#BhaktKaSawaal #Ramcharitmanas #Ram #Bhakti",
+  "youtube_tags": "Bhakt ka Sawaal, भक्त का सवाल, Kismat ya mehnat, किस्मत या मेहनत, Ramcharitmanas, रामचरितमानस, Tulsidas chaupai, तुलसीदास चौपाई, Manas ki chaupai, मानस की चौपाई, Ram bhakti, राम भक्ति",
+  "instagram_caption": "Sab kismat par chhod doon, kya ye sahi hai? Ramcharitmanas ka jawab (Shri Ramcharitmanas, Sundar Kand 51 (chaupai)).\nJai Siya Ram 🙏\n#BhaktKaSawaal #Ramcharitmanas #Ram #Bhakti",
+  "facebook_caption": "सब किस्मत पर छोड़ दूँ, क्या ये सही है? 🙏\nश्रीरामचरितमानस, सुंदरकांड 51 (चौपाई): डरपोक मन का एक ही सहारा होता है, भाग्य। आलसी इंसान ही बार-बार भाग्य-भाग्य पुकारता है।\n#JaiShreeRam #Ramcharitmanas #Bhakti"
+}
