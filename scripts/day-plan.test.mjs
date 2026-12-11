@@ -23,6 +23,8 @@ const synth = (list, o = {}) => ({
 });
 const slots = (p) => p.uploads.map((u) => u.slot);
 const shorts = (p) => p.uploads.filter((u) => u.slot !== 'long');
+// the Shorts the day's cap counts: not the own-cap ones (the daily katha Short, Gopal Kaka, Chintu; owner, 11 Dec 2026)
+const capped = (p) => shorts(p).filter((u) => !u.ownCap);
 const realInputs = () => {
   const prev = process.env.KALYUG;
   process.env.KALYUG = 'on';
@@ -42,7 +44,7 @@ describe('cap and priority', () => {
     const inputs = realInputs();
     for (let d = '2026-11-11'; d <= '2027-01-31'; d = addDays(d, 1)) {
       const p = planDay(d, inputs);
-      assert.ok(shorts(p).length <= capFor(d), `${d}: ${slots(p)}`);
+      assert.ok(capped(p).length <= capFor(d), `${d}: ${slots(p)}`);
       assert.ok(p.uploads.filter((u) => u.slot === 'long').length <= LONG_CAP, `${d}: ${slots(p)}`);
       assert.equal(new Set(slots(p)).size, p.uploads.length, `${d}: a slot twice`);
       assert.ok(!p.dropped.includes('long'), `${d}: long dropped`);
@@ -204,12 +206,13 @@ describe('the 8-Shorts cap (from 25 Nov 2026)', () => {
   test('big festival (Makar Sankranti, Fri 15 Jan 2027): 00:30 + 07:30 status, Ramayan 17:00, darshan 19:00; no morning Short', () => {
     const p = planDay('2027-01-15', realInputs());
     // + the daily katha Short, kahani today (from 12 Dec 2026, its own cap outside the Shorts cap; kahani-series.mjs KATHA_FROM)
-    assert.deepEqual(at(p), ['status 00:30', 'statusday 07:30', 'facts 17:00', 'kahani 18:00', 'evening 19:00']);
+    // + Gopal Kaka 12:00 and Chintu 20:30 (from 12 Dec 2026, own caps too; char-series.mjs)
+    assert.deepEqual(at(p), ['status 00:30', 'statusday 07:30', 'kaka 12:00', 'facts 17:00', 'kahani 18:00', 'evening 19:00', 'chintu 20:30']);
     assert.ok(p.uploads.filter((u) => u.kind === 'status').every((u) => u.festival === 'makar-sankranti'));
     assert.ok(!slots(p).includes('morning'));
     // and the evening before (14 Jan, Lohri, a Thursday): Lohri status + festival-morning darshan + Ramayan + darshan + Makar eve
-    // (+ the daily katha Short, jab today, 18:00)
-    assert.deepEqual(slots(planDay('2027-01-14', realInputs())), ['status', 'morning', 'facts', 'jab', 'evening', 'eve']);
+    // (+ the daily katha Short, jab today, 18:00; + Gopal Kaka and Chintu)
+    assert.deepEqual(slots(planDay('2027-01-14', realInputs())), ['status', 'morning', 'kaka', 'facts', 'jab', 'evening', 'eve', 'chintu']);
   });
   test('a Chhath-like override day (a Kailash Thursday): only the override bhajan Shorts, the festival status and nothing off-theme', () => {
     const ov = { days: { '2026-12-10': { slots: { morning: { kind: 'bhajan', title: 'Geet A', day: 'kharna' }, evening: { kind: 'bhajan', title: 'Geet B', day: 'sandhya', at: '19:00' } } } } };
@@ -241,7 +244,7 @@ describe('the 8-Shorts cap (from 25 Nov 2026)', () => {
       if (slots(p).includes('pov')) assert.ok(d <= '2026-12-06' && ([2, 5].includes(wd) || inputs.series.pov.tieIns.has(d)), d);
       // the cap is not a target: most days keep room; from 7 Dec 2026 the daily jab Short can fill it on a crowded
       // festival day (Wed 13 Jan 2027: 8), never more and nothing dropped (owner, 5 Dec 2026: "QUANTITY KAM MAT KARO")
-      assert.ok(shorts(p).length <= CAP, `${d}: ${slots(p)} (over the cap)`);
+      assert.ok(capped(p).length <= CAP, `${d}: ${slots(p)} (over the cap)`);
       assert.deepEqual(p.dropped, [], d);
     }
   });
@@ -418,7 +421,7 @@ describe('Chhath 2026 override (automation/chhath-2026.json)', () => {
     const inputs = realInputs();
     for (const [d, want] of [['2026-11-14', ['morning', 'evening']], ['2026-11-15', ['morning']], ['2026-11-16', ['morning', 'evening']]]) {
       const p = planDay(d, inputs);
-      assert.ok(shorts(p).length <= capFor(d), `${d}: ${slots(p)}`);
+      assert.ok(capped(p).length <= capFor(d), `${d}: ${slots(p)}`);
       for (const s of want) assert.equal(p.uploads.find((u) => u.slot === s)?.kind, 'bhajan', `${d} ${s}`);
       assert.match(p.uploads.find((u) => u.slot === 'long').what, /CHHATH OVERRIDE/);
     }

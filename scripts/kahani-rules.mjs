@@ -38,8 +38,8 @@ export const DIALOGUE_MIN = { bhakt: 2, bhagwan: 1 }; // lines each, so it plays
 // forms may use the child voice). Khatu Shyam (item 14): never drawn, Bhagwan need not speak.
 export const BHAGWAN_FOR = { krishna: ['krishna', 'bal-bhagwan'], vitthal: ['krishna', 'bal-bhagwan'], ram: ['bhagwan'], vishnu: ['bhagwan'],
   hanuman: ['bhagwan'], ganesh: ['ganesh', 'bal-bhagwan'], shiv: ['mahadev'], devi: ['devi'], khatu: ['krishna', 'bhagwan'] };
-const PROMISE = /जो\s+(भी|कोई)[^।!?]*(करेगा|करेगी|करेंगे)[^।!?]*(पूरी|पूरा|मिलेगा|मिलेगी|मिलेंगे)|मनोकामना\s+पूरी\s+होगी|guarantee/i;
-const ROLES = (() => { try { return JSON.parse(fs.readFileSync(new URL('../voice/gemini-voices.json', import.meta.url), 'utf8')).roles || {}; } catch { return {}; } })();
+export const PROMISE = /जो\s+(भी|कोई)[^।!?]*(करेगा|करेगी|करेंगे)[^।!?]*(पूरी|पूरा|मिलेगा|मिलेगी|मिलेंगे)|मनोकामना\s+पूरी\s+होगी|guarantee/i;
+export const ROLES = (() => { try { return JSON.parse(fs.readFileSync(new URL('../voice/gemini-voices.json', import.meta.url), 'utf8')).roles || {}; } catch { return {}; } })();
 const urls = (a) => (Array.isArray(a) ? a : []).filter((u) => /^https?:\/\/\S+$/.test(u));
 const itemText = (it) => [it.title, it.hook, it.hook_hi, it.story, it.source, it.source_hi, it.sabak, it.sabak_hi, it.question_hi].join(' ');
 

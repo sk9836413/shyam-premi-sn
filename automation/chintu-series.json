@@ -1,0 +1,864 @@
+{
+  "series": "chintu",
+  "title": "Chintu Ki Seekh",
+  "items": [
+    {
+      "n": 1,
+      "id": "chintu-01-sach-ka-rath",
+      "title": "Chintu ka Homework",
+      "hook": "Chintu ne kaha homework ho gaya, par sach kuch aur tha... phir Mummy ne sunayi ek rath ki kahani!",
+      "hook_hi": "चिंटू ने कहा होमवर्क हो गया, पर सच कुछ और था... फिर मम्मी ने सुनाई एक रथ की कहानी!",
+      "story": "Chintu wants to play in the winter sun, so he tells Mummy his homework is done and hides the notebook under his pillow. The next evening a note from his teacher arrives, and Chintu argues that it was 'only half a lie'. Mummy sits with him and tells how Yudhishthir's chariot, which always ran a little above the ground because he never lied, came down and touched the earth the moment he spoke a half-truth in the war. Chintu goes quiet, admits everything, finishes the homework and next morning tells his teacher the truth himself. Funny beat: he asks Mummy whether his school van will also touch the ground now, and Mummy laughs.",
+      "sabak": "Sabak: aadha jhooth bhi jhooth hi hota hai, sach hamesha poora bolo.",
+      "sabak_hi": "सीख: आधा झूठ भी झूठ ही होता है, सच हमेशा पूरा बोलो।",
+      "question_hi": "बचपन का कौन सा छोटा सा झूठ आपको आज भी याद है?",
+      "names": [
+        "चिंटू",
+        "युधिष्ठिर"
+      ],
+      "look": "Modern Indian home on a winter afternoon; Chintu's study corner with notebooks; a notebook hidden under a pillow; a teacher's note in a school diary; a cricket bat by the door. Katha pictures: the Kurukshetra battlefield far in the background (no gore), Yudhishthir in royal armour on a golden chariot gliding just above the ground, then its wheels touching the earth.",
+      "katha": {
+        "label": "scripture",
+        "deity": "none",
+        "what": "In the Mahabharat war (Drona Parva), Yudhishthir, known for never lying, says 'Ashwatthama is dead' and adds 'the elephant' so softly that it is not heard. His chariot, which had always stayed four fingers above the ground, comes down and touches the earth at that moment.",
+        "source": "Mahabharat, Drona Parva",
+        "source_hi": "ये प्रसंग महाभारत के द्रोण पर्व में आता है।",
+        "verify": "Yudhishthira chariot four fingers (angulas) above ground touched earth after Ashwatthama half-truth, Drona Parva (critical ed. 7.164)",
+        "sources": [
+          "https://www.ambuda.org/proofing/mahabharata-condensed-in-the-poet-s-own-words/354/revision/10464",
+          "https://sacred-texts.com/hin/m07/m07187.htm"
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "id": "chintu-02-makhan-baanta",
+      "title": "Tiffin ka Hissa",
+      "hook": "Chintu ne gajar ka halwa doston se chhupa liya... phir Mummy ne sunaya Kanha ke makhan ka kissa!",
+      "hook_hi": "चिंटू ने गाजर का हलवा दोस्तों से छुपा लिया... फिर मम्मी ने सुनाया कान्हा के माखन का किस्सा!",
+      "story": "Mummy packs Chintu's favourite winter gajar ka halwa, and at lunch he eats it hidden behind his bag while his friend Golu, who forgot his tiffin, just watches. At home he proudly says nobody even got to smell it. Mummy tells him how, in the Bhagavat, the gopis complained to Yashoda that little Kanha took butter and curd and shared it out, even to the monkeys; Kanha never ate his makhan alone. Chintu remembers Golu's hungry face; the next day he asks Mummy for an extra box and shares the halwa with Golu and two more friends. Funny beat: Chintu announces, 'Bas bandar ko nahi dunga,' and Mummy laughs.",
+      "sabak": "Sabak: baantkar khaane se swaad bhi badhta hai, aur dosti bhi.",
+      "sabak_hi": "सीख: बाँटकर खाने से खाने का स्वाद भी बढ़ता है, और दोस्ती भी।",
+      "question_hi": "बचपन में आपका टिफ़िन सबसे ज़्यादा किसके साथ बँटता था?",
+      "names": [
+        "चिंटू",
+        "कान्हा"
+      ],
+      "look": "School lunch break on a winter day; kids in sweaters on a bench; Chintu's steel tiffin with red gajar halwa; friend Golu with no lunch box. Katha pictures: a Gokul courtyard, little dark-complexioned Bal Krishna with a peacock feather sharing a pot of butter with his cowherd friends and a few cheeky monkeys; gopis smilingly complaining to Yashoda maiya.",
+      "katha": {
+        "label": "scripture",
+        "deity": "krishna",
+        "what": "In the Bhagavat (Skandh 10, chapter 8) the elder gopis complain to Yashoda that little Krishna steals their butter, curd and milk and shares it out even to the monkeys. In the popular telling his cowherd friends always get their share too.",
+        "source": "Shrimad Bhagavat Mahapuran, Skandh 10",
+        "source_hi": "ये बात श्रीमद् भागवत के दसवें स्कंध में आती है।",
+        "verify": "Srimad Bhagavatam 10.8.29 Krishna steals butter curd milk distributes to monkeys gopis complain to Yashoda",
+        "sources": [
+          "https://vedabase.io/en/library/sb/10/8/29/",
+          "https://www.vaniquotes.org/wiki/When_Krsna_was_sitting_before_mother_Yasoda,_all_the_elder_gopis_began_to_lodge_complaints_against_Him_so_that_Krsna_could_hear"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "id": "chintu-03-ganesh-chanda",
+      "title": "Hansi ka Sabak",
+      "hook": "Dost gira to Chintu zor se hansa... Mummy boli, Chanda Mama bhi aise hi hanse the!",
+      "hook_hi": "दोस्त गिरा तो चिंटू ज़ोर से हँसा... मम्मी बोलीं, चंदा मामा भी ऐसे ही हँसे थे!",
+      "story": "During the morning race on the dewy school ground, Chintu's classmate Monu slips and falls in the mud; Chintu laughs the loudest, the others join in, and Monu goes home upset. At home Chintu acts out the 'funny fall' for Mummy. Mummy tells him the tradition: after eating many modaks, Ganesh ji fell from his mouse, and the moon laughed at him; Ganesh ji, hurt, cursed the moon, and only later softened the curse, which is why, people say, the moon grows and shrinks. Chintu thinks of Monu's face; next day he helps Monu clean his shoes, says sorry, and they race again side by side. Funny beat: that evening Chintu looks up and says, 'Chanda Mama, main to sudhar gaya, aap bhi sudhar jaana.'",
+      "sabak": "Sabak: koi gire to us par hanso mat, use uthane ke liye haath badhao.",
+      "sabak_hi": "सीख: कोई गिरे तो उस पर हँसो मत, उसे उठाने के लिए हाथ बढ़ाओ।",
+      "question_hi": "जब आप सबके सामने गिरे थे, तब किसने आपको उठाया था?",
+      "names": [
+        "चिंटू",
+        "गणेश जी"
+      ],
+      "look": "School playground on a misty winter morning with dewy grass; kids in sweaters at a race; a boy fallen in the mud; home sofa in the evening. Katha pictures: Bal Ganesh with a plate of modaks riding his little mouse on a moonlit path, the startled mouse, the glowing moon laughing in the sky, then Ganesh ji speaking to the moon in soft divine light (gentle, never scary).",
+      "katha": {
+        "label": "parampara",
+        "deity": "ganesh",
+        "what": "A popular Ganesh Chaturthi tradition: after eating many modaks, Ganesh ji was riding home on his mouse when the mouse got startled and he fell; the moon saw it and laughed. Hurt by the mockery, Ganesh ji cursed the moon, and later softened the curse; tellings link this to the moon's waxing and waning and to not looking at the moon on Ganesh Chaturthi night.",
+        "source": "Parampara (Ganesh Chaturthi katha)",
+        "source_hi": "ये कथा गणेश चतुर्थी की परंपरा में सुनाई जाती है।",
+        "verify": "Ganesha fell from mouse moon laughed Ganesha cursed moon softened curse Ganesh Chaturthi moon sighting",
+        "sources": [
+          "https://www.outlookindia.com/brand-studio/ganesh-chaturthi-2026-mythological-stories-every-devotee-should-know",
+          "https://vedantu.com/stories/ganesha-curses-the-moon"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "id": "chintu-04-gita-pariksha",
+      "title": "Pariksha ka Darr",
+      "hook": "Paper se pehle Chintu ki neend ud gayi... tab Mummy ne sunayi Krishna ki woh baat, jo Arjun ne suni thi!",
+      "hook_hi": "पेपर से पहले चिंटू की नींद उड़ गई... तब मम्मी ने सुनाई कृष्ण की वो बात, जो अर्जुन ने सुनी थी!",
+      "story": "The night before his maths exam Chintu cannot sleep: 'Agar number kam aaye to? Sab hasenge.' He keeps rereading the same page. Mummy sits beside him and tells how, on the battlefield, Arjun was shaking with worry, and Shri Krishna told him in the Gita: your right is only to your work, never to its fruit. In simple words she says: you have done your revision, now give your best, and let the result come. Chintu sleeps peacefully, writes his paper calmly, and on the way home talks only about how many sums he solved properly. Funny beat: he tells his friend, 'Mera kaam padhna hai, phal ki chinta Mummy ki.'",
+      "sabak": "Sabak: apni mehnat poori karo, nateeje ki chinta mein darr mat paalo.",
+      "sabak_hi": "सीख: अपनी मेहनत पूरी करो, नतीजे की चिंता में डर मत पालो।",
+      "question_hi": "किसी इम्तिहान से पहले आपका डर किस बात से कम होता था?",
+      "names": [
+        "चिंटू",
+        "कृष्ण",
+        "अर्जुन"
+      ],
+      "look": "Chintu's bedroom on a winter night; a desk lamp, a maths book and a geometry box; a woollen blanket; Mummy sitting on the edge of the bed. Katha pictures: Kurukshetra at dawn, Shri Krishna (dark-complexioned, peacock feather, yellow pitambar) as charioteer speaking gently to a worried Arjun on the chariot, white horses, soft golden light.",
+      "katha": {
+        "label": "scripture",
+        "deity": "krishna",
+        "what": "On the battlefield of Kurukshetra Shri Krishna tells the worried Arjun (Bhagavad Gita 2.47): you have a right to your action alone, never to its fruits; do not make the result your motive, and do not hold on to inaction either.",
+        "source": "Shrimad Bhagavad Gita, Adhyay 2, Shlok 47",
+        "source_hi": "ये बात श्रीमद् भगवद् गीता के दूसरे अध्याय में है।",
+        "verify": "Bhagavad Gita 2.47 karmanye vadhikaraste ma phaleshu kadachana meaning",
+        "sources": [
+          "https://www.holy-bhagavad-gita.org/chapter/2/verse/47",
+          "https://vedabase.io/en/library/bg/2/47/"
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "id": "chintu-05-kevat-prem",
+      "title": "Didi se Badtameezi",
+      "hook": "Chintu ne ghar mein kaam karne wali didi se badtameezi ki... phir Mummy ne sunayi Kevat ki kahani!",
+      "hook_hi": "चिंटू ने घर में काम करने वाली दीदी से बदतमीज़ी की... फिर मम्मी ने सुनाई केवट की कहानी!",
+      "story": "Chintu throws his muddy socks on the floor, and when Kamla didi asks him to put them in the basket, he says rudely, 'Yeh to aapka kaam hai.' Kamla didi goes quiet, and Mummy notices. At night Mummy tells how Shri Ram, a prince, asked the boatman Kevat for his boat with love; Kevat said he would first wash Prabhu's feet, and Ram smiled and let him. On the far bank Ram wanted to pay him, and Sita ji took off her ring for the fare, but Kevat folded his hands and took nothing. Chintu understands that Prabhu Ram treated a boatman like family; next morning he picks up his socks himself, says sorry to Kamla didi and 'makes' her a cup of tea with Mummy's help. Funny beat: the tea has far too much sugar, and didi drinks it all with a big smile.",
+      "sabak": "Sabak: jo hamari madad karte hain, unki izzat karo, jaise Prabhu Ram ne Kevat ki ki.",
+      "sabak_hi": "सीख: जो हमारी मदद करते हैं, उनकी इज़्ज़त करो, जैसे प्रभु राम ने केवट की की।",
+      "question_hi": "आपके घर या मोहल्ले में किसकी मेहनत पर आपका ध्यान कम जाता है?",
+      "names": [
+        "चिंटू",
+        "केवट",
+        "राम"
+      ],
+      "look": "Modern Indian apartment on a winter morning; muddy socks on the floor; a laundry basket; a kind house-help didi in a simple salwar suit and cardigan. Katha pictures: the bank of the Ganga at dawn, a wooden boat, Kevat a humble boatman washing Shri Ram's feet in a wooden basin, Shri Ram (dark-complexioned, simple forest clothes) smiling, Sita ji and Lakshman ji beside him, a small shining ring.",
+      "katha": {
+        "label": "scripture",
+        "deity": "ram",
+        "what": "In the Ramcharitmanas (Ayodhya Kand), the boatman Kevat agrees to take Shri Ram across the Ganga only after washing his feet; Ram smiles and lets him. On the far bank Sita ji takes off her ring to pay the fare, but Kevat refuses to take anything.",
+        "source": "Shri Ramcharitmanas, Ayodhya Kand",
+        "source_hi": "ये प्रसंग श्री रामचरितमानस के अयोध्या कांड में है।",
+        "verify": "Ramcharitmanas Ayodhya Kand doha 99-102 Kevat 'magi nav na kevatu ana', washes Ram's feet, Sita 'mani mudari', Kevat takes nothing",
+        "sources": [
+          "https://sanskritdocuments.org/doc_z_otherlang_hindi/manas2_i.html",
+          "https://www.dailyexcelsior.com/ram-on-his-way-to-jungle/"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "id": "chintu-06-arjun-nishana",
+      "title": "Mobile ya Padhai",
+      "hook": "Chintu ki kitaab khuli thi, par nazar mobile par... Mummy ne poochha, Arjun ko ped par kya dikha tha?",
+      "hook_hi": "चिंटू की किताब खुली थी, पर नज़र मोबाइल पर... मम्मी ने पूछा, अर्जुन को पेड़ पर क्या दिखा था?",
+      "story": "Chintu is doing his science homework with a mobile game paused beside the book, checking it every two minutes; after an hour only two lines are done. Mummy asks him a riddle: when guru Drona put a bird on a treetop and asked his students what they saw, what did Arjun say? Then she tells him: the others saw the tree, the guru and their brothers; Arjun said he saw only the bird, and when asked again, only its head (the popular telling says its eye), and only he was allowed to shoot. Chintu puts the phone in the other room, 'aims' at one chapter and finishes it in twenty minutes. Funny beat: he tells Mummy that today his 'bird' is the science chapter and the mobile is 'the whole tree'.",
+      "sabak": "Sabak: jo kaam kar rahe ho, nazar bas usi par rakho, baaki sab baad mein.",
+      "sabak_hi": "सीख: जो काम कर रहे हो, नज़र बस उसी पर रखो, बाक़ी सब बाद में।",
+      "question_hi": "काम के वक़्त आपका ध्यान सबसे ज़्यादा कौन सी चीज़ भटकाती है?",
+      "names": [
+        "चिंटू",
+        "अर्जुन"
+      ],
+      "look": "Chintu's study table in the evening; an open science book; a glowing mobile phone with a game paused; a wall clock. Katha pictures: an ancient gurukul training ground, guru Drona in white with a bow, young princes in a line with bows, a wooden bird on a high tree branch, young Arjun focused with his bow drawn, soft morning light.",
+      "katha": {
+        "label": "scripture",
+        "deity": "none",
+        "what": "In the Mahabharat (Adi Parva), guru Drona tests his students with a bird placed on a treetop. The others say they see the tree, the guru and their brothers; Arjun says he sees only the bird, and then only its head, and Drona lets him shoot. The popular telling says 'only the bird's eye'.",
+        "source": "Mahabharat, Adi Parva",
+        "source_hi": "ये कथा महाभारत के आदि पर्व में आती है।",
+        "verify": "Drona bird test Arjuna sees only the bird then only its head, Mahabharata Adi Parva (Sambhava Parva) Ganguli section 135",
+        "sources": [
+          "https://sacred-texts.com/hin/m01/m01136.htm",
+          "https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc4128.html"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "id": "chintu-07-anna-ka-maan",
+      "title": "Thaali mein Chhoda Khana",
+      "hook": "Chintu ne aadhi thaali kachre mein daal di... Mummy ne bataya, ek rishi ko anna mein kya dikha tha!",
+      "hook_hi": "चिंटू ने आधी थाली कचरे में डाल दी... मम्मी ने बताया, एक ऋषि को अन्न में क्या दिखा था!",
+      "story": "Chintu takes a big helping of rajma-chawal, eats half and scrapes the rest into the dustbin because his cartoon is starting. Mummy doesn't shout; she sits him down and tells how, in the Upanishad, young Bhrigu asked his father Varun, 'What is Brahm?', and after deep thought first understood that anna, food, is Brahm, because every living being is born from food and lives by food; and the Upanishad says it is a vow never to waste food. Mummy also counts on her fingers how many hands, from the farmer to the shopkeeper, bring one plate to the table. Chintu feels sorry, starts taking only as much as he can eat, and keeps leftover rotis for the cow at the corner. Funny beat: he starts a 'saaf thaali club' and makes Mummy its first member.",
+      "sabak": "Sabak: thaali mein utna hi lo, jitna kha sako, anna ko kabhi mat phenko.",
+      "sabak_hi": "सीख: थाली में उतना ही लो, जितना खा सको, अन्न को कभी मत फेंको।",
+      "question_hi": "आपके घर में बचा हुआ खाना किस काम आता है?",
+      "names": [
+        "चिंटू",
+        "भृगु"
+      ],
+      "look": "Indian dining table at dinner in winter; a steel plate with half-eaten rajma-chawal; a dustbin; a TV glowing in the background; next morning a cow at the street corner eating rotis. Katha pictures: a serene ancient ashram, the young sage Bhrigu in deep thought under a tree, his father Varun as a calm radiant elder sage, golden fields of grain and simple food offerings.",
+      "katha": {
+        "label": "scripture",
+        "deity": "none",
+        "what": "In the Taittiriya Upanishad (Bhriguvalli), young Bhrigu asks his father Varun what Brahm is; after tapas he first understands that food (anna) is Brahm, since beings are born from food and live by it. The Upanishad then gives the vow: do not abandon (waste) food; make food plentiful.",
+        "source": "Taittiriya Upanishad, Bhriguvalli",
+        "source_hi": "ये बात तैत्तिरीय उपनिषद में आती है।",
+        "verify": "Taittiriya Upanishad Bhriguvalli Bhrigu Varuni 'annam brahmeti vyajanat'; 'annam na parichakshita tad vratam' (do not abandon food, that is the vow)",
+        "sources": [
+          "https://www.wisdomlib.org/hinduism/book/the-taittiriya-upanishad/d/doc79856.html",
+          "https://www.esamskriti.com/essays/textfile/31_867_1866.txt"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "id": "chintu-08-damodar-rassi",
+      "title": "Cricket Chhod Doon?",
+      "hook": "Baar-baar zero par out hokar Chintu ne bat phenk diya... tab Mummy ne sunayi Yashoda Maiya ki rassi ki kahani!",
+      "hook_hi": "बार-बार ज़ीरो पर आउट होकर चिंटू ने बैट फेंक दिया... तब मम्मी ने सुनाई यशोदा मैया की रस्सी की कहानी!",
+      "story": "Chintu gets out for zero yet again in the colony's winter cricket match, throws his bat down and says he is quitting cricket forever. Mummy tells him the Damodar leela: when naughty little Kanha broke a butter pot, Yashoda maiya tried to tie him with a rope, but it was always two fingers short; she joined rope after rope, and it was still two fingers short. Seeing his mother tired and sweating but not giving up, Kanha let himself be tied. Mummy says: keep trying with your whole heart, and the 'two fingers' will come. Chintu practises every evening with Mummy bowling (badly, the funny beat), and a week later hits his first boundary and runs to hug her.",
+      "sabak": "Sabak: haar ke baad bhi koshish mat chhodo, sachchi mehnat kabhi bekaar nahi jaati.",
+      "sabak_hi": "सीख: हार के बाद भी कोशिश मत छोड़ो, सच्ची मेहनत कभी बेकार नहीं जाती।",
+      "question_hi": "आपने कौन सा काम बार-बार हारकर भी आख़िर सीख ही लिया?",
+      "names": [
+        "चिंटू",
+        "यशोदा",
+        "कान्हा"
+      ],
+      "look": "Colony ground on a winter afternoon; kids playing cricket in sweaters; Chintu throwing down his bat; later Mummy bowling clumsily in her saree in the evening light. Katha pictures: a Gokul courtyard, a broken butter pot, Yashoda maiya joining many ropes, little dark-complexioned Bal Krishna beside a wooden mortar (okhal), smiling gopis.",
+      "katha": {
+        "label": "scripture",
+        "deity": "krishna",
+        "what": "In the Bhagavat (Skandh 10, chapter 9), Yashoda tries to tie naughty little Krishna with a rope, but it is always two fingers too short, however many ropes she joins. Seeing his mother tired and perspiring from the effort, Krishna lets himself be bound, and so he is called Damodar.",
+        "source": "Shrimad Bhagavat Mahapuran, Skandh 10",
+        "source_hi": "ये लीला श्रीमद् भागवत के दसवें स्कंध में है।",
+        "verify": "Srimad Bhagavatam 10.9.15-18 Damodara rope two fingers short Yashoda tired perspiring Krishna agreed to be bound",
+        "sources": [
+          "https://vedabase.io/en/library/sb/10/9/15/",
+          "https://vaniquotes.org/wiki/Category:Srimad-Bhagavatam,_Canto_10_Chapter_09_-_Mother_Yasoda_Binds_Lord_Lord_Krsna"
+        ]
+      }
+    },
+    {
+      "n": 9,
+      "id": "chintu-09-yudhishthir-kutta",
+      "title": "Gali ka Pilla",
+      "hook": "Chintu ne kaanpte pille ko bhaga diya... Mummy boli, ek raja ne kutte ke liye swarg bhi thukra diya tha!",
+      "hook_hi": "चिंटू ने काँपते पिल्ले को भगा दिया... मम्मी बोलीं, एक राजा ने कुत्ते के लिए स्वर्ग भी ठुकरा दिया था!",
+      "story": "A shivering stray puppy follows Chintu home from tuition, and he shoos it away from the gate, saying it is dirty. Mummy tells how, at the end of the Mahabharat, Yudhishthir walked up the mountains with a dog that had followed him all the way. When Indra came in his chariot to take him to heaven, he said the dog could not come, and Yudhishthir refused to leave his faithful companion behind. Then the dog showed his true form: he was Dharma himself. Chintu runs out with an old sack and a bowl of milk, makes a warm corner by the gate and names the puppy Tommy. Funny beat: Chintu asks whether Tommy might also be a god in disguise, and Mummy says, 'Usse kam bhi nahi.'",
+      "sabak": "Sabak: bezubaan bhi pyaar samajhte hain, unhe dutkaaro mat, sahara do.",
+      "sabak_hi": "सीख: बेज़ुबान भी प्यार समझते हैं, उन्हें दुत्कारो मत, सहारा दो।",
+      "question_hi": "आपकी गली के किस जानवर से आपकी पक्की दोस्ती है?",
+      "names": [
+        "चिंटू",
+        "युधिष्ठिर"
+      ],
+      "look": "Colony lane on a cold winter evening; a tiny shivering brown stray puppy at the gate; Chintu with his tuition bag; later a warm corner with a jute sack and a bowl of milk. Katha pictures: a snowy Himalayan path, Yudhishthir in simple ascetic clothes with a loyal dog, Indra's glowing chariot in the clouds, the dog turning into Dharma dev in soft divine light.",
+      "katha": {
+        "label": "scripture",
+        "deity": "none",
+        "what": "In the Mahabharat (Mahaprasthanik Parva), a dog follows Yudhishthir to the end of his last journey. Indra comes to take Yudhishthir to heaven but will not take the dog; Yudhishthir refuses to abandon the faithful dog. The dog then reveals himself as Dharma.",
+        "source": "Mahabharat, Mahaprasthanik Parva",
+        "source_hi": "ये प्रसंग महाभारत के महाप्रस्थानिक पर्व में आता है।",
+        "verify": "Mahaprasthanika Parva Yudhishthira refuses to abandon the dog, Indra's chariot, dog revealed as Dharma",
+        "sources": [
+          "https://sacred-texts.com/hin/m17/m17003.htm",
+          "https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc826646.html"
+        ]
+      }
+    },
+    {
+      "n": 10,
+      "id": "chintu-10-ram-ka-dhairya",
+      "title": "Chintu ka Gussa",
+      "hook": "Ek na sunkar Chintu ne darwaza patak diya... Mummy boli, Ram ji ne raaj chhootne par bhi gussa nahi kiya!",
+      "hook_hi": "एक ना सुनकर चिंटू ने दरवाज़ा पटक दिया... मम्मी बोलीं, राम जी ने राज छूटने पर भी गुस्सा नहीं किया!",
+      "story": "Mummy says no to one more hour of cartoons on a school night, and Chintu shouts, throws his pillow and slams the door. When he calms down, Mummy tells how Shri Ram was to be crowned king the very next morning, but Kaikeyi told him he must go to the forest instead. Valmiki says the people around him could not see even the smallest change on his face; he stayed calm and agreed to go. Chintu feels ashamed, picks up the pillow, says sorry and makes a 'gussa thermometer' card: when it rises, he will drink water and count to ten. Funny beat: the first time he uses it he drinks so much water that he has to run to the bathroom.",
+      "sabak": "Sabak: na sunkar bhi shaant rehna, sabse badi bahaduri hai.",
+      "sabak_hi": "सीख: ना सुनकर भी शांत रहना, सबसे बड़ी बहादुरी है।",
+      "question_hi": "गुस्सा आने पर आप ख़ुद को शांत कैसे करते हैं?",
+      "names": [
+        "चिंटू",
+        "राम",
+        "कैकेयी"
+      ],
+      "look": "Chintu's room at night; a thrown pillow; a slammed door; a TV remote on the sofa; later a handmade 'anger thermometer' card and a glass of water. Katha pictures: an Ayodhya palace chamber, Shri Ram (dark-complexioned, royal clothes) listening calmly with folded hands, a stern Kaikeyi, a worried Lakshman in the background, warm lamp light.",
+      "katha": {
+        "label": "scripture",
+        "deity": "ram",
+        "what": "In the Valmiki Ramayan (Ayodhya Kand, sarga 19), Shri Ram, who was about to be crowned, hears from Kaikeyi that he must go to the forest instead. He stays calm and agrees, and those around him could not see even the slightest change on his face.",
+        "source": "Valmiki Ramayan, Ayodhya Kand",
+        "source_hi": "ये बात वाल्मीकि रामायण के अयोध्या कांड में है।",
+        "verify": "Valmiki Ramayana Ayodhya Kanda sarga 19 verse 36 no change seen on Rama's face on hearing of exile",
+        "sources": [
+          "https://www.valmikiramayan.net/utf8/ayodhya/sarga19/ayodhya_19_prose.htm",
+          "https://vedapath.app/en/ramayana/ayodhya-kanda/19"
+        ]
+      }
+    },
+    {
+      "n": 11,
+      "id": "chintu-11-hanuman-mainak",
+      "title": "Bas Paanch Minute Aur",
+      "hook": "Thand ki subah Chintu bola, bas paanch minute aur!... Mummy ne sunaya Hanuman ji aur Mainak parvat ka kissa!",
+      "hook_hi": "ठंड की सुबह चिंटू बोला, बस पाँच मिनट और!... मम्मी ने सुनाया हनुमान जी और मैनाक पर्वत का किस्सा!",
+      "story": "Every winter morning Chintu pulls the blanket over his head: 'Bas paanch minute aur!' Today he misses the school van and Mummy has to drop him on her scooter; in the evening he also leaves his school project half done to lie down. Mummy tells how, as Hanuman ji flew over the sea to Lanka, the Mainak mountain rose from the water and asked him to rest; Hanuman ji touched it with respect, bowed and said he could not rest until Shri Ram's work was done. Chintu finishes the project before bed, sets his alarm and sticks a Hanuman ji sticker on the clock. Funny beat: next morning he jumps out of bed shouting 'Jai Bajrangbali!' and wakes up the whole building.",
+      "sabak": "Sabak: pehle kaam poora karo, aaraam uske baad.",
+      "sabak_hi": "सीख: पहले काम पूरा करो, आराम उसके बाद।",
+      "question_hi": "सर्दियों में सुबह जल्दी उठने के लिए आप क्या करते हैं?",
+      "names": [
+        "चिंटू",
+        "हनुमान जी",
+        "मैनाक"
+      ],
+      "look": "Chintu's bedroom on a dark foggy winter morning; a thick blanket; an alarm clock; the school van leaving outside; Mummy on a scooter. Katha pictures: Hanuman ji (clean-shaven vanara face, no beard) flying over the blue ocean, a golden mountain rising from the waves, Hanuman ji touching it respectfully with folded hands and flying on.",
+      "katha": {
+        "label": "scripture",
+        "deity": "hanuman",
+        "what": "In the Ramcharitmanas (Sundar Kand), as Hanuman ji flies across the sea, the Mainak mountain rises to give him rest. Hanuman ji touches it, bows and says he cannot rest until Shri Ram's work is done ('राम काजु कीन्हें बिनु मोहि कहाँ बिश्राम'). The Valmiki Ramayan (Sundara Kanda, sarga 1) tells the same meeting.",
+        "source": "Shri Ramcharitmanas, Sundar Kand",
+        "source_hi": "ये प्रसंग श्री रामचरितमानस के सुंदर कांड में है।",
+        "verify": "Ramcharitmanas Sundar Kand doha 1 Mainak 'ram kaju kinhen binu mohi kahan bishram'; Valmiki Sundara Kanda sarga 1 Mainaka offers rest",
+        "sources": [
+          "https://sanskritdocuments.org/doc_z_otherlang_hindi/manas5_i.html",
+          "https://sanskritdocuments.org/sites/valmikiramayan/sundara/sarga1/sundara_1_prose.htm"
+        ]
+      }
+    },
+    {
+      "n": 12,
+      "id": "chintu-12-karna-chandan",
+      "title": "Purana Sweater",
+      "hook": "Daan ke liye Chintu ne sirf phata sweater diya... tab Mummy ne sunaya daanveer Karn ka kissa!",
+      "hook_hi": "दान के लिए चिंटू ने सिर्फ़ फटा स्वेटर दिया... तब मम्मी ने सुनाया दानवीर कर्ण का किस्सा!",
+      "story": "The colony is collecting warm clothes for children who sleep in the cold, and Chintu hides his good old jacket, which no longer fits him, and puts only a torn sweater in the bag. Mummy tells a lokkatha: on a rainy day Shri Krishna and Arjun, in disguise, asked Yudhishthir and then Karn for dry sandalwood for a yagya; Yudhishthir could find none, but Karn broke the sandalwood doors of his own palace and gave them. Krishna explained that Yudhishthir would also have given if asked, but giving came to Karn's mind on its own. Chintu takes out the good jacket, a cap and his old gloves, and folds them neatly himself. Funny beat: he also tries to donate Papa's favourite muffler, and Mummy stops him, laughing.",
+      "sabak": "Sabak: sachcha daan woh hai, jo apni achhi cheez se, khule dil se kiya jaaye.",
+      "sabak_hi": "सीख: सच्चा दान वो है, जो अपनी अच्छी चीज़ से, खुले दिल से किया जाए।",
+      "question_hi": "इस सर्दी आप अपना कौन सा गरम कपड़ा किसी ज़रूरतमंद को देना चाहेंगे?",
+      "names": [
+        "चिंटू",
+        "कर्ण"
+      ],
+      "look": "Colony donation drive on a winter evening; a table with bags of old sweaters and blankets; Chintu holding a torn sweater; a good red jacket in his cupboard. Katha pictures: heavy rain over an ancient city, two Brahmins (Krishna and Arjun in disguise) at a palace gate, Karn in royal clothes having his carved sandalwood doors taken down and stacked, a pile of fragrant wood (no violence).",
+      "katha": {
+        "label": "lokkatha",
+        "deity": "krishna",
+        "what": "A popular lokkatha about Karn's generosity: on a rainy day Shri Krishna and Arjun, disguised as Brahmins, ask Yudhishthir for dry sandalwood for a yagya, and he cannot find any. Karn breaks up the sandalwood doors and furniture of his own palace to give it. Krishna explains to Arjun that the thought of giving came to Karn on its own.",
+        "source": "Lokkatha (Mahabharat parampara)",
+        "source_hi": "ये महाभारत से जुड़ी एक लोककथा है।",
+        "verify": "Karna daanveer folk tale rain dry sandalwood Krishna Arjuna disguised as brahmins Yudhishthira could not give Karna broke sandalwood doors",
+        "sources": [
+          "https://uk.finance.yahoo.com/news/little-known-story-of-karnas-generosity-051105250.html",
+          "https://www.hindu-blog.com/2019/08/story-why-karna-is-daanveer-and-not.html"
+        ]
+      }
+    },
+    {
+      "n": 13,
+      "id": "chintu-13-ganesh-vyas",
+      "title": "Jaldi Jaldi Homework",
+      "hook": "Chintu ne bina samjhe homework utaar diya... Mummy boli, Ganesh ji ne likhne se pehle kaun si shart maani thi?",
+      "hook_hi": "चिंटू ने बिना समझे होमवर्क उतार दिया... मम्मी बोलीं, गणेश जी ने लिखने से पहले कौन सी शर्त मानी थी?",
+      "story": "To finish fast and go out to play, Chintu copies answers from a guidebook into his notebook without reading them; next day the teacher asks him to explain one, and he cannot. At home Mummy tells the tradition of how the Mahabharat was written: Ved Vyas ji asked Ganesh ji to be his scribe; Ganesh ji's condition was that Vyas ji must never stop dictating, and Vyas ji's condition was that Ganesh ji must understand every verse before writing it down. Mummy says even Ganesh ji, the god of wisdom, wrote only what he understood. Chintu reads the chapter again and explains each answer to Mummy first, and is surprised how much faster it goes. Funny beat: he dictates to Mummy like Vyas ji, and she pretends to break her pencil and keep going, like Ganesh ji in the story.",
+      "sabak": "Sabak: pehle samjho, phir kaam karo, tabhi padhai apni banti hai.",
+      "sabak_hi": "सीख: पहले समझो, फिर काम करो, तभी पढ़ाई अपनी बनती है।",
+      "question_hi": "स्कूल का कौन सा पाठ आपको आज तक अच्छे से याद है?",
+      "names": [
+        "चिंटू",
+        "गणेश जी",
+        "वेद व्यास"
+      ],
+      "look": "Chintu's study table; a thick guidebook; a notebook filled in a hurry; a classroom where the teacher asks a question. Katha pictures: a Himalayan cave in soft light, sage Ved Vyas with a long white beard dictating, Ganesh ji writing on palm leaves with a stylus, stacks of scrolls around them.",
+      "katha": {
+        "label": "parampara",
+        "deity": "ganesh",
+        "what": "A tradition linked to the opening of the Mahabharat says Ved Vyas asked Ganesh ji to write it down. Ganesh ji agreed on condition that Vyas ji dictate without a pause; Vyas ji agreed but asked that Ganesh ji first understand every verse before writing it. Popular tellings add that when his stylus broke, Ganesh ji broke off his tusk to keep writing.",
+        "source": "Parampara (Mahabharat, Adi Parva)",
+        "source_hi": "ये बात महाभारत से जुड़ी परंपरा में सुनाई जाती है।",
+        "verify": "Ganesha scribe of Mahabharata, condition Vyasa must not pause, Vyasa's counter-condition Ganesha must understand every verse before writing",
+        "sources": [
+          "https://www.amarchitrakatha.com/?p=25195",
+          "https://ca.finance.yahoo.com/news/incredible-story-of-how-a-god-physically-wrote-the-entire-mahabharata-054310839.html"
+        ]
+      }
+    },
+    {
+      "n": 14,
+      "id": "chintu-14-prahlad-nidar",
+      "title": "Andhere ka Darr",
+      "hook": "Batti gayi aur Chintu darr se kaanp gaya... tab Mummy ne sunayi nanhe Prahlad ki nidarta ki kahani!",
+      "hook_hi": "बत्ती गई और चिंटू डर से काँप गया... तब मम्मी ने सुनाई नन्हे प्रह्लाद की निडरता की कहानी!",
+      "story": "On a winter evening the power goes off, the house goes dark, and Chintu clings to Mummy, refusing even to go to the next room for the torch. Mummy lights a diya and tells him about little Prahlad: his father Hiranyakashipu tried to harm him in many ways, with elephants, snakes and even by throwing him from a mountain, but Prahlad stayed fearless because he kept remembering Bhagwan Vishnu. Mummy says fear grows small when we remember that Bhagwan is with us, and the dark room is the same room as in the day. Chintu takes the diya, walks into the next room saying 'Narayan, Narayan', brings back the torch and laughs at himself. Funny beat: when the lights come back, he complains that the darkness ended just as he became brave.",
+      "sabak": "Sabak: darr lage to Bhagwan ko yaad karo, aur ek kadam aage badhao.",
+      "sabak_hi": "सीख: डर लगे तो भगवान को याद करो, और एक क़दम आगे बढ़ाओ।",
+      "question_hi": "बचपन में आपको किस चीज़ से सबसे ज़्यादा डर लगता था?",
+      "names": [
+        "चिंटू",
+        "प्रह्लाद",
+        "विष्णु"
+      ],
+      "look": "Indian home during a winter-evening power cut; darkness; a small diya lighting Mummy's and Chintu's faces; a torch in the next room. Katha pictures: young Prahlad sitting calmly with folded hands, a big elephant stopping gently before him, snakes turning away, a rocky mountain in the background, soft blue divine light (no violence shown).",
+      "katha": {
+        "label": "scripture",
+        "deity": "vishnu",
+        "what": "In the Bhagavat (Skandh 7, chapter 5), the asura king Hiranyakashipu tries to harm his young son Prahlad in many ways, with elephants, poisonous snakes, poison and by throwing him from a mountain peak, but Prahlad is not harmed and stays fearless, absorbed in remembering Bhagwan Vishnu.",
+        "source": "Shrimad Bhagavat Mahapuran, Skandh 7",
+        "source_hi": "ये कथा श्रीमद् भागवत के सातवें स्कंध में है।",
+        "verify": "Srimad Bhagavatam 7.5.43-44 Prahlada thrown under elephants, snakes, poison, from mountain, not harmed",
+        "sources": [
+          "https://vedabase.io/en/library/sb/7/5/",
+          "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana/d/doc1128374.html"
+        ]
+      }
+    },
+    {
+      "n": 15,
+      "id": "chintu-15-angad-pair",
+      "title": "Doston ka Dabaav",
+      "hook": "Doston ne kaha darpok, to Chintu galat kaam mein shaamil ho gaya... Mummy ne sunaya Angad ke pair ka kissa!",
+      "hook_hi": "दोस्तों ने कहा डरपोक, तो चिंटू ग़लत काम में शामिल हो गया... मम्मी ने सुनाया अंगद के पैर का किस्सा!",
+      "story": "For fun, Chintu's friends keep ringing the doorbell of the old Dadaji next door and running away; they call Chintu 'darpok' until he does it too, and the old man limps to the door again and again in the cold. Chintu feels bad and tells Mummy. She tells how Angad, sent by Shri Ram to Ravan's court, planted his foot and said that if anyone could move it, Ram would turn back; Ravan's mightiest warriors tried with all their strength and could not move it at all. Mummy says: when you know something is wrong, let your 'no' stand firm like Angad's foot. Next day, when the friends start again, Chintu firmly says no and instead goes to say sorry to Dadaji, who gives him a toffee; two of the friends quietly follow him. Funny beat: Chintu practises his 'Angad stance' in front of the mirror.",
+      "sabak": "Sabak: galat baat par na kehna seekho, aur us na par Angad ki tarah date raho.",
+      "sabak_hi": "सीख: ग़लत बात पर ना कहना सीखो, और उस ना पर अंगद की तरह डटे रहो।",
+      "question_hi": "दोस्तों के कहने पर आपने कौन सा काम किया, जिस पर बाद में पछतावा हुआ?",
+      "names": [
+        "चिंटू",
+        "अंगद",
+        "रावण"
+      ],
+      "look": "Colony lane on a winter afternoon; a group of boys running from a gate with a doorbell; an old neighbour Dadaji in a shawl with a walking stick at his door. Katha pictures: Ravan's golden court, Angad (young vanara prince, clean-shaven vanara face, no beard) standing with one foot firmly planted, Ravan's warriors straining to lift it, Ravan watching from his throne.",
+      "katha": {
+        "label": "scripture",
+        "deity": "ram",
+        "what": "In the Ramcharitmanas (Lanka Kand), Angad, sent by Shri Ram to Ravan's court, plants his foot and says that if anyone can move it, Ram will turn back ('जौं मम चरन सकसि सठ टारी'). Ravan's warriors, led by Meghnad, try hard but cannot move it; when Ravan himself rises to grab it, Angad tells him to hold Shri Ram's feet instead.",
+        "source": "Shri Ramcharitmanas, Lanka Kand",
+        "source_hi": "ये प्रसंग श्री रामचरितमानस के लंका कांड में है।",
+        "verify": "Ramcharitmanas Lanka Kand doha 34 Angad 'jaun mam charan sakasi sath tari', warriors cannot move his foot",
+        "sources": [
+          "https://sanskritdocuments.org/doc_z_otherlang_hindi/manas6_i.html",
+          "https://kids.baps.org/storytime/angadsunshakeablestance.htm"
+        ]
+      }
+    },
+    {
+      "n": 16,
+      "id": "chintu-16-shravan-seva",
+      "title": "Dadaji ki Baat",
+      "hook": "Chintu ne Dadaji ki baat hansi mein uda di... tab Mummy ne sunayi Shravan Kumar ki seva ki kahani!",
+      "hook_hi": "चिंटू ने दादाजी की बात हँसी में उड़ा दी... तब मम्मी ने सुनाई श्रवण कुमार की सेवा की कहानी!",
+      "story": "Dadaji has come to stay for the winter. He asks Chintu to help him find the news on TV and read out a letter, but Chintu, busy with a game, rolls his eyes: 'Aapko kuch nahi aata, Dadaji.' Dadaji goes quiet. Mummy tells him what Raja Dashrath remembers in the Valmiki Ramayan: a young boy who lived only to serve his blind old parents and went out at night to fetch water for them; tradition calls him Shravan Kumar and says he carried them on pilgrimage in a kaavad on his shoulders. Mummy tells only the seva part, gently. Chintu goes to Dadaji, says sorry, teaches him to video-call his old friend, and in return learns Dadaji's old riddles. Funny beat: Dadaji beats Chintu at every riddle, and Chintu admits, 'Dadaji ko sab aata hai.'",
+      "sabak": "Sabak: badon se pyaar se baat karo, unki seva hi sabse bada aashirwaad hai.",
+      "sabak_hi": "सीख: बड़ों से प्यार से बात करो, उनकी सेवा ही सबसे बड़ा आशीर्वाद है।",
+      "question_hi": "अपने दादा-दादी या नाना-नानी की कौन सी बात आपको सबसे ज़्यादा याद आती है?",
+      "names": [
+        "चिंटू",
+        "श्रवण कुमार"
+      ],
+      "look": "Living room in winter; Dadaji, an elderly grandfather in a woollen cap and shawl with spectacles, holding a letter; Chintu on the sofa with a tablet; later the two video-calling and laughing. Katha pictures: a forest path by the Saryu at dusk, young Shravan carrying his old blind parents in two baskets on a kaavad across his shoulders, a clay water pot, gentle evening light.",
+      "katha": {
+        "label": "parampara",
+        "deity": "none",
+        "what": "In the Valmiki Ramayan (Ayodhya Kand, sargas 63-64), Raja Dashrath recalls a young ascetic who lived to serve his blind old parents and went at night to the Saryu to fetch water for them. The name Shravan Kumar and the kaavad pilgrimage on his shoulders come from later tradition.",
+        "source": "Valmiki Ramayan, Ayodhya Kand + parampara",
+        "source_hi": "सेवा की बात वाल्मीकि रामायण में है, श्रवण नाम और काँवड़ की बात परंपरा की है।",
+        "verify": "Valmiki Ramayana Ayodhya Kanda sarga 63-64 hermit boy fetching water for blind parents (name not in Valmiki); Shravan Kumar kaavad tradition",
+        "sources": [
+          "https://www.valmikiramayan.net/utf8/ayodhya/sarga64/ayodhyaitrans64.htm",
+          "https://kids.baps.org/storytime/shravan.htm"
+        ]
+      }
+    },
+    {
+      "n": 17,
+      "id": "chintu-17-brahma-maafi",
+      "title": "Sorry Bolna Mushkil?",
+      "hook": "Galti Chintu ki thi, par maafi maangne mein sharm aayi... Mummy boli, Brahma ji ne bhi maafi maangi thi!",
+      "hook_hi": "ग़लती चिंटू की थी, पर माफ़ी माँगने में शर्म आई... मम्मी बोलीं, ब्रह्मा जी ने भी माफ़ी माँगी थी!",
+      "story": "Chintu borrows his friend Aarav's new remote-control car, breaks its wheel, then blames Aarav for giving him 'a weak car' and refuses to say sorry; the two stop talking. Mummy tells how Brahma ji, wanting to test little Krishna, hid away the calves and the cowherd boys; Krishna himself became every one of them, and life in Vrindavan went on as before for a whole year. When Brahma ji saw this, he understood his mistake, bowed at Krishna's feet and asked forgiveness with folded hands. Mummy says: if even Brahma ji can say sorry, so can Chintu. Chintu goes to Aarav, says sorry, and they fix the wheel together with glue and tape. Funny beat: the car now runs a little crooked, and they name it 'Sorry Express'.",
+      "sabak": "Sabak: maafi maangne se koi chhota nahi hota, dil bada hota hai.",
+      "sabak_hi": "सीख: माफ़ी माँगने से कोई छोटा नहीं होता, दिल बड़ा होता है।",
+      "question_hi": "किसी अपने से माफ़ी माँगना आपके लिए आसान है या मुश्किल?",
+      "names": [
+        "चिंटू",
+        "ब्रह्मा जी",
+        "कृष्ण"
+      ],
+      "look": "Colony park in winter; a red remote-control car with a broken wheel; two boys sulking on opposite benches; later the two fixing it with glue and tape. Katha pictures: Vrindavan meadows, little dark-complexioned Bal Krishna with calves and cowherd boys, four-headed Brahma ji on a lotus bowing with folded hands before Bal Krishna, soft golden light.",
+      "katha": {
+        "label": "scripture",
+        "deity": "krishna",
+        "what": "In the Bhagavat (Skandh 10, chapters 13-14), Brahma ji, wanting to see Krishna's power, takes away the calves and cowherd boys. Krishna expands himself into all of them, and Vrindavan goes on as before for a year. Seeing this, Brahma ji realises his mistake, bows, prays to Krishna and begs his forgiveness.",
+        "source": "Shrimad Bhagavat Mahapuran, Skandh 10",
+        "source_hi": "ये प्रसंग श्रीमद् भागवत के दसवें स्कंध में है।",
+        "verify": "Srimad Bhagavatam 10.13-10.14 Brahma steals calves and cowherd boys, Krishna expands as them for a year, Brahma prays and begs forgiveness",
+        "sources": [
+          "https://vedabase.net/sb/10/14/summary.htm",
+          "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana/d/doc1128879.html"
+        ]
+      }
+    },
+    {
+      "n": 18,
+      "id": "chintu-18-ram-bharat-khel",
+      "title": "Haar Gaya to Rona",
+      "hook": "Chhoti behen se haarkar Chintu ne ludo ulat diya... tab Mummy ne sunayi Bharat ji ki ek pyaari yaad!",
+      "hook_hi": "छोटी बहन से हारकर चिंटू ने लूडो उलट दिया... तब मम्मी ने सुनाई भरत जी की एक प्यारी याद!",
+      "story": "In the winter holidays Chintu plays ludo with his little cousin Pihu; when she wins, he flips the board and says she cheated, and Pihu bursts into tears. Mummy tells him what Bharat said about his elder brother in the Ramcharitmanas: 'Bhaiya never got annoyed with me in play, and even when I lost, he made me win.' Mummy explains that Shri Ram, the eldest and the strongest, was happiest when his little brothers were happy. Chintu picks up the pieces, says sorry to Pihu and plays again, cheering for her every time she rolls a six. Funny beat: Pihu wins again, Chintu pretends to faint on the carpet, and both laugh.",
+      "sabak": "Sabak: chhoton ko jeet ki khushi dena, apni jeet se bhi badi jeet hai.",
+      "sabak_hi": "सीख: छोटों को जीत की ख़ुशी देना, अपनी जीत से भी बड़ी जीत है।",
+      "question_hi": "बचपन में कौन था, जो खेल में आपको जानबूझकर जिता देता था?",
+      "names": [
+        "चिंटू",
+        "भरत",
+        "राम"
+      ],
+      "look": "Cosy living room in the winter holidays; a ludo board flipped on the carpet, tokens scattered; a little girl cousin of about six in tears; later both laughing on the carpet. Katha pictures: an Ayodhya palace garden, the princes Ram and Bharat as small boys playing with a ball, little Ram (dark-complexioned) letting Bharat win and clapping for him, warm sunlight.",
+      "katha": {
+        "label": "scripture",
+        "deity": "ram",
+        "what": "In the Ramcharitmanas (Ayodhya Kand), Bharat, speaking at Chitrakoot, remembers his elder brother: he never saw Ram annoyed with him in play, and even when he lost, Prabhu made him win ('खेलत खुनिस न कबहूँ देखी', 'हारेहुँ खेल जितावहिं मोही').",
+        "source": "Shri Ramcharitmanas, Ayodhya Kand",
+        "source_hi": "ये बात श्री रामचरितमानस के अयोध्या कांड में भरत जी कहते हैं।",
+        "verify": "Ramcharitmanas Ayodhya Kand before doha 260, Bharat: 'khelat khunis na kabahun dekhi', 'harehun khel jitavahin mohi'",
+        "sources": [
+          "https://sanskritdocuments.org/doc_z_otherlang_hindi/manas2_i.html",
+          "https://dn790006.ca.archive.org/0/items/tulsi-ramcharitmanas/Tulsi-Ramcharitmanas.pdf"
+        ]
+      }
+    },
+    {
+      "n": 19,
+      "id": "chintu-19-krishna-seva",
+      "title": "Chintu ka Kamra",
+      "hook": "Chintu bola, safai mera kaam nahi... Mummy ne bataya, yagya mein Shri Krishna ne kaun sa kaam chuna tha!",
+      "hook_hi": "चिंटू बोला, सफ़ाई मेरा काम नहीं... मम्मी ने बताया, यज्ञ में श्री कृष्ण ने कौन सा काम चुना था!",
+      "story": "Chintu's room looks as if a storm hit it: clothes on the chair, crayons on the floor, his dinner plate under the bed. When Mummy asks him to tidy up, he says, 'Yeh mera kaam nahi.' Mummy tells how at Yudhishthir's great Rajasuya yagya everyone took a duty: Bhim the kitchen, Duryodhan the treasury, Karn the gifts, and Shri Krishna himself took the work of washing the feet of the guests who arrived. Mummy says no work is small, and keeping our own things clean is our own seva. Chintu cleans his room, puts his plate in the sink and even dusts the little mandir shelf. Funny beat: under the bed he finds three lost socks and an old chocolate and declares it 'khazana'.",
+      "sabak": "Sabak: koi bhi kaam chhota nahi hota, apni cheezon ki safai khud karo.",
+      "sabak_hi": "सीख: कोई भी काम छोटा नहीं होता, अपनी चीज़ों की सफ़ाई ख़ुद करो।",
+      "question_hi": "बचपन में घर का कौन सा काम आप सबसे ख़ुशी से करते थे?",
+      "names": [
+        "चिंटू",
+        "श्री कृष्ण",
+        "युधिष्ठिर"
+      ],
+      "look": "A messy kid's bedroom on a winter Sunday: clothes on a chair, crayons on the floor, a plate under the bed, a small home-mandir shelf; later neat and shining. Katha pictures: a grand ancient yagya hall with fire altars and arriving guests, Shri Krishna (dark-complexioned, peacock feather, yellow pitambar) humbly washing a guest's feet from a golden pot, the Pandavs busy with their duties.",
+      "katha": {
+        "label": "scripture",
+        "deity": "krishna",
+        "what": "At Yudhishthir's Rajasuya yagya, the Bhagavat (Skandh 10, chapter 75) says each relative took a duty: Bhim the kitchen, Duryodhan the treasury, Karn the gifts, and Shri Krishna washed the feet of the arriving guests. The Mahabharat (Sabha Parva) also says Krishna, of his own will, washed the feet of the Brahmins.",
+        "source": "Shrimad Bhagavat, Skandh 10; Mahabharat, Sabha Parva",
+        "source_hi": "ये प्रसंग श्रीमद् भागवत और महाभारत के सभा पर्व में आता है।",
+        "verify": "Srimad Bhagavatam 10.75.4-7 Rajasuya duties, Krishna washed the feet of the guests; Mahabharata Sabha Parva Krishna washing the feet of the Brahmanas",
+        "sources": [
+          "https://vedabase.io/en/library/sb/10/75/advanced-view/",
+          "https://digi.ub.uni-heidelberg.de/diglit/mackenzie1913/0312"
+        ]
+      }
+    },
+    {
+      "n": 20,
+      "id": "chintu-20-ram-ka-shukriya",
+      "title": "Shukriya Kehna",
+      "hook": "Chintu ko lagta tha dhanyavaad bolna zaroori nahi... Mummy ne bataya, Ram ji ne Hanuman ji se kya kaha tha!",
+      "hook_hi": "चिंटू को लगता था धन्यवाद बोलना ज़रूरी नहीं... मम्मी ने बताया, राम जी ने हनुमान जी से क्या कहा था!",
+      "story": "As the year ends, Mummy asks Chintu whom he would like to thank, and he shrugs: 'Sab apna kaam hi to karte hain.' He grabs his lunch box without a word and jumps off the school van without looking at the driver uncle. Mummy tells how, when Hanuman ji returned with news of Sita ji, Shri Ram said in the Ramcharitmanas: 'Hanuman, no god, man or sage has done me such good as you; how can I ever repay you?' Mummy says if Prabhu Ram could say thank you so humbly, we must too. Chintu makes small shukriya cards for the van driver uncle, the school guard, the canteen aunty and Mummy. Funny beat: he makes one for his bicycle too, 'for not falling even once this year'.",
+      "sabak": "Sabak: madad chhoti ho ya badi, shukriya dil se kaho.",
+      "sabak_hi": "सीख: मदद छोटी हो या बड़ी, शुक्रिया दिल से कहो।",
+      "question_hi": "इस साल किसकी मदद के लिए आप दिल से शुक्रगुज़ार हैं?",
+      "names": [
+        "चिंटू",
+        "राम",
+        "हनुमान जी"
+      ],
+      "look": "A winter morning school van with a friendly driver uncle; a school guard at the gate; a canteen aunty; Chintu at home making colourful handmade cards with crayons. Katha pictures: Shri Ram (dark-complexioned) lovingly embracing a humble Hanuman ji (clean-shaven vanara face, no beard) on a forest hillside, Lakshman ji and the vanaras watching with joy.",
+      "katha": {
+        "label": "scripture",
+        "deity": "ram",
+        "what": "In the Ramcharitmanas (Sundar Kand), when Hanuman ji returns with Sita ji's news, Shri Ram tells him that no god, human or sage has been such a benefactor to him, and that he can never repay this help ('सुनु कपि तोहि समान उपकारी', 'प्रति उपकार करौं का तोरा').",
+        "source": "Shri Ramcharitmanas, Sundar Kand",
+        "source_hi": "ये प्रसंग श्री रामचरितमानस के सुंदर कांड में है।",
+        "verify": "Ramcharitmanas Sundar Kand between doha 31 and 32, 'sunu kapi tohi saman upkari', 'prati upkar karaun ka tora'",
+        "sources": [
+          "https://sanskritdocuments.org/doc_z_otherlang_hindi/manas5_i.html",
+          "https://www.bhaktibharat.com/granth/shri-ramcharitmanas-sundar-kand-pad-32"
+        ]
+      }
+    },
+    {
+      "n": 21,
+      "id": "chintu-21-jambavan-yaad",
+      "title": "Manch ka Darr",
+      "hook": "Manch par bolne se pehle Chintu bola, mujhse nahi hoga... tab Mummy ne sunaya Jamvant aur Hanuman ji ka kissa!",
+      "hook_hi": "मंच पर बोलने से पहले चिंटू बोला, मुझसे नहीं होगा... तब मम्मी ने सुनाया जामवंत और हनुमान जी का किस्सा!",
+      "story": "Chintu has been chosen to recite a poem at the school's annual function, but the night before he says, 'Mujhse nahi hoga, sab mujh par hasenge.' Mummy tells how the vanaras stood at the edge of the sea and no one believed he could leap across to Lanka, while Hanuman ji sat quietly. Then Jamvant reminded him who he was and how strong and fast he was, and Hanuman ji rose, grew huge and got ready to leap. Mummy says, 'Aaj main tumhari Jamvant hoon,' and reminds Chintu how well he recites at home. Chintu practises once more, and on stage he looks at Mummy in the front row and recites without a single mistake. Funny beat: at home he jumps off the sofa shouting 'Jai Shri Ram!' like Hanuman ji, and Mummy catches the cushion.",
+      "sabak": "Sabak: apni taakat ko pehchano, tum jitna sochte ho, usse zyada kar sakte ho.",
+      "sabak_hi": "सीख: अपनी ताक़त को पहचानो, तुम जितना सोचते हो, उससे ज़्यादा कर सकते हो।",
+      "question_hi": "जब आप हार मानने वाले थे, तब किसने आपको आपकी ताक़त याद दिलाई?",
+      "names": [
+        "चिंटू",
+        "जामवंत",
+        "हनुमान जी"
+      ],
+      "look": "School annual function in winter; a stage decorated with marigolds and a mic; parents in the audience; Chintu nervous backstage, then reciting confidently. Katha pictures: a seashore with the vast blue ocean, old wise Jamvant (a kindly elder bear king) speaking to a quiet seated Hanuman ji (clean-shaven vanara face, no beard), then Hanuman ji rising and growing tall while the vanaras cheer.",
+      "katha": {
+        "label": "scripture",
+        "deity": "hanuman",
+        "what": "In the Valmiki Ramayan (Kishkindha Kand, sarga 66), when the vanaras doubt that anyone can cross the sea, Jambavan (Jamvant) reminds the silent Hanuman of his birth, his strength and his speed. Inspired, Hanuman rises, enlarges his body and gets ready to leap.",
+        "source": "Valmiki Ramayan, Kishkindha Kand",
+        "source_hi": "ये प्रसंग वाल्मीकि रामायण के किष्किंधा कांड में है।",
+        "verify": "Valmiki Ramayana Kishkindha Kanda sarga 66-67 Jambavan reminds Hanuman of his strength, Hanuman enlarges his body to leap",
+        "sources": [
+          "https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm",
+          "https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424556.html"
+        ]
+      }
+    },
+    {
+      "n": 22,
+      "id": "chintu-22-ram-vachan",
+      "title": "Vaada Toota",
+      "hook": "Chintu ne dost se vaada kiya, phir bhool gaya... Mummy ne bataya, praan jaaye par vachan na jaaye ka matlab!",
+      "hook_hi": "चिंटू ने दोस्त से वादा किया, फिर भूल गया... मम्मी ने बताया, प्राण जाए पर वचन न जाए का मतलब!",
+      "story": "At the start of the new year Chintu promises his friend Golu that he will help him finish his science model on Sunday. On Sunday a cousin invites him for a video-game afternoon and he forgets; Golu waits all day and finishes alone, sad. Mummy tells him how Raja Dashrath said, 'Raghukul reet sada chali aayi, praan jaaye par vachan na jaaye': in Raghu's family a word once given is kept even at the cost of life; and how Shri Ram went to the forest so that his father's word would not be broken. Chintu goes to Golu, says sorry and helps him paint the model the next evening. Funny beat: he starts a small promise chart, and the first promise on it is 'Mummy ki baat pehli baar mein sunna', which Mummy proudly pins on the fridge.",
+      "sabak": "Sabak: vaada soch-samajhkar karo, aur jo vaada kiya, use nibhao.",
+      "sabak_hi": "सीख: वादा सोच-समझकर करो, और जो वादा किया, उसे निभाओ।",
+      "question_hi": "किसी का निभाया कौन सा वादा आप कभी नहीं भूले?",
+      "names": [
+        "चिंटू",
+        "राम",
+        "दशरथ"
+      ],
+      "look": "A winter Sunday at a friend's home; a half-made science model of the solar system; a sad friend Golu; a video-game screen at a cousin's house; later a promise chart on the fridge. Katha pictures: an Ayodhya palace chamber with old Raja Dashrath in grief, then Shri Ram (dark-complexioned) in simple forest clothes leaving Ayodhya with Sita ji and Lakshman ji while the citizens watch.",
+      "katha": {
+        "label": "scripture",
+        "deity": "ram",
+        "what": "In the Ramcharitmanas (Ayodhya Kand), Raja Dashrath says it has always been the way of Raghu's family that life may go but a promise must not ('रघुकुल रीति सदा चलि आई। प्रान जाहुँ बरु बचनु न जाई'). Shri Ram goes to the forest to keep his father's word, and in the Valmiki Ramayan he refuses to return even when Bharat begs him.",
+        "source": "Shri Ramcharitmanas, Ayodhya Kand",
+        "source_hi": "ये बात श्री रामचरितमानस के अयोध्या कांड में आती है।",
+        "verify": "Ramcharitmanas Ayodhya Kand after doha 27 'raghukul reeti sada chali aai, pran jahun baru bachanu na jai'; Valmiki Ayodhya Kanda Rama keeps father's word at Chitrakoot",
+        "sources": [
+          "https://sanskritdocuments.org/doc_z_otherlang_hindi/manas2_i.html",
+          "https://www.dailyexcelsior.com/ram-sticks-to-his-word/"
+        ]
+      }
+    },
+    {
+      "n": 23,
+      "id": "chintu-23-sudama-toofan",
+      "title": "Dost Peeche Reh Gaya",
+      "hook": "Kohre mein dost peeche chhoot gaya, Chintu aage bhaag gaya... Mummy ne sunayi Krishna-Sudama ki toofani raat!",
+      "hook_hi": "कोहरे में दोस्त पीछे छूट गया, चिंटू आगे भाग गया... मम्मी ने सुनाई कृष्ण-सुदामा की तूफ़ानी रात!",
+      "story": "Walking back from tuition on a foggy evening, Chintu races ahead with the other boys and leaves his friend Bunty, who has a sprained ankle, to limp home alone; Bunty's mother calls, worried. Mummy tells him what Sudama remembered in the Bhagavat: as students at guru Sandipani's ashram, he and Krishna went into the forest to bring firewood; a fierce storm came with wind and rain, it grew dark, and the two friends held each other's hands and wandered together, until their guru found them. Chintu goes to Bunty's house with Mummy, carries his school bag and promises to walk at his pace. Funny beat: the next day the whole gang walks slowly beside Bunty 'like a royal procession'.",
+      "sabak": "Sabak: sachcha dost wahi hai, jo mushkil mein haath na chhode.",
+      "sabak_hi": "सीख: सच्चा दोस्त वही है, जो मुश्किल में हाथ न छोड़े।",
+      "question_hi": "मुश्किल वक़्त में किस दोस्त ने आपका हाथ थामे रखा?",
+      "names": [
+        "चिंटू",
+        "कृष्ण",
+        "सुदामा"
+      ],
+      "look": "Foggy winter evening street; boys with school bags running ahead; a boy with a bandaged ankle limping behind; street lamps glowing in the fog. Katha pictures: a dark forest in a storm with wind and rain, young Krishna (dark-complexioned) and young Sudama as gurukul students in simple dhotis holding hands and carrying bundles of firewood, then guru Sandipani finding them at sunrise.",
+      "katha": {
+        "label": "scripture",
+        "deity": "krishna",
+        "what": "In the Bhagavat (Skandh 10, chapter 80), Sudama recalls that at guru Sandipani's ashram the guru's wife sent them to bring firewood; an unseasonal storm with wind and rain struck the forest, and in the dark the two friends held each other's hands and wandered in distress. Their guru later came looking for them and found them.",
+        "source": "Shrimad Bhagavat Mahapuran, Skandh 10",
+        "source_hi": "ये बात श्रीमद् भागवत के दसवें स्कंध में सुदामा जी याद करते हैं।",
+        "verify": "Srimad Bhagavatam 10.80.35-41 Krishna and Sudama fetch firewood, unseasonal storm, holding hands in the forest, Sandipani finds them",
+        "sources": [
+          "https://vedabase.io/en/library/sb/10/80/38/",
+          "https://sanskrit-lexicon.uni-koeln.de/scans/PEScan/PEScanpdf/pg_430.pdf"
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "id": "chintu-24-naya-dost",
+      "title": "Naya Dost",
+      "hook": "Naye ladke ko Chintu ki team ne khel mein nahi liya... tab Mummy ne sunaya Kanha ke van-bhoj ka kissa!",
+      "hook_hi": "नए लड़के को चिंटू की टीम ने खेल में नहीं लिया... तब मम्मी ने सुनाया कान्हा के वन-भोज का किस्सा!",
+      "story": "A new boy, Raghav, has moved into the colony from another state; he speaks a little differently and stands alone at the edge of the ground every evening. Chintu's gang says, 'Team full hai,' and Chintu goes along with them. Mummy tells how, in the Bhagavat, little Kanha took his cowherd friends for a meal on the Yamuna bank: he sat in the middle, all the boys sat around him in circles, everyone facing him, sharing their food and jokes, and nobody was left out. Mummy says Kanha's circle always had room for one more. Next evening Chintu makes Raghav his batting partner, and the gang discovers that Raghav bowls brilliantly. Funny beat: Raghav teaches everyone a word from his language, and they all say it hilariously wrong.",
+      "sabak": "Sabak: apne ghere mein sabke liye jagah banao, koi akela na chhoote.",
+      "sabak_hi": "सीख: अपने घेरे में सबके लिए जगह बनाओ, कोई अकेला न छूटे।",
+      "question_hi": "किसी नई जगह पर आपसे सबसे पहले किसने दोस्ती की थी?",
+      "names": [
+        "चिंटू",
+        "कान्हा"
+      ],
+      "look": "Colony cricket ground on a winter evening; a new boy standing alone at the edge holding a ball; kids in sweaters; later the new boy bowling while everyone cheers. Katha pictures: the Yamuna bank with lotus flowers and soft sand, little dark-complexioned Krishna with a peacock feather sitting in the middle, cowherd boys sitting around him in circles sharing food on leaves and flowers, calves grazing nearby.",
+      "katha": {
+        "label": "scripture",
+        "deity": "krishna",
+        "what": "In the Bhagavat (Skandh 10, chapter 13), Krishna takes his cowherd friends for a meal on the Yamuna bank; he sits in the middle and the boys sit around him in circles, all facing him, showing each other what they brought from home, tasting each other's food and making each other laugh.",
+        "source": "Shrimad Bhagavat Mahapuran, Skandh 10",
+        "source_hi": "ये प्रसंग श्रीमद् भागवत के दसवें स्कंध में है।",
+        "verify": "Srimad Bhagavatam 10.13.7-11 Krishna seated in the centre, cowherd boys in circles around him sharing lunch on the Yamuna bank",
+        "sources": [
+          "https://vedabase.io/en/library/sb/10/13/11/",
+          "https://shlokam.org/bhagavatam/canto-10-chapter-13.htm"
+        ]
+      }
+    },
+    {
+      "n": 25,
+      "id": "chintu-25-gajendra-pukar",
+      "title": "Kam Number Chhupaye",
+      "hook": "Chintu ne kam number wali copy bag mein chhupa di... tab Mummy ne sunayi Gajendra haathi ki pukaar ki kahani!",
+      "hook_hi": "चिंटू ने कम नंबर वाली कॉपी बैग में छुपा दी... तब मम्मी ने सुनाई गजेंद्र हाथी की पुकार की कहानी!",
+      "story": "Chintu scores badly in a maths test and hides the paper deep in his bag; he tries the hard sums alone at night, gets more and more confused and grumpy. Mummy finds the paper, isn't angry, and tells how in the Bhagavat a mighty elephant king, Gajendra, was caught by a crocodile in a lake; he pulled with all his strength for a very long time, and even his herd could not free him. When his strength ran out, he lifted a lotus in his trunk and called out to Bhagwan, and Bhagwan Vishnu came on Garud and pulled him out. Mummy says asking for help is not weakness. Chintu shows her the paper, they solve the sums together, and next day he asks his teacher to explain the hardest ones. Funny beat: he draws a little elephant holding a lotus in his maths notebook as his 'help sign'.",
+      "sabak": "Sabak: mushkil mein madad maangna kamzori nahi, samajhdaari hai.",
+      "sabak_hi": "सीख: मुश्किल में मदद माँगना कमज़ोरी नहीं, समझदारी है।",
+      "question_hi": "किसी मुश्किल में मदद माँगने में आपको कभी झिझक हुई है?",
+      "names": [
+        "चिंटू",
+        "गजेंद्र",
+        "विष्णु"
+      ],
+      "look": "Chintu's room at night; a maths test paper with red marks hidden in a school bag; crumpled rough sheets; later Mummy and Chintu solving sums together at the dining table. Katha pictures: a lotus lake in a forest, a mighty elephant held in the water by a crocodile, the elephant raising a lotus in his trunk to the sky, Bhagwan Vishnu (dark blue, four arms, yellow pitambar) arriving on Garud in golden light (no gore).",
+      "katha": {
+        "label": "scripture",
+        "deity": "vishnu",
+        "what": "In the Bhagavat (Skandh 8, chapters 2-3), the elephant king Gajendra is seized by a crocodile in a lake; he struggles for a very long time and his herd cannot free him. When his strength fails, he prays to Bhagwan, lifting a lotus with his trunk, and Bhagwan Vishnu comes on Garud and pulls him out of the water.",
+        "source": "Shrimad Bhagavat Mahapuran, Skandh 8",
+        "source_hi": "ये कथा श्रीमद् भागवत के आठवें स्कंध में है।",
+        "verify": "Srimad Bhagavatam 8.2-8.3 Gajendra seized by crocodile, long struggle, prayer with lotus in trunk, Vishnu arrives on Garuda",
+        "sources": [
+          "https://vedabase.net/sb/8/2/summary.htm",
+          "https://vedabase.io/en/library/sb/8/3/33/"
+        ]
+      }
+    },
+    {
+      "n": 26,
+      "id": "chintu-26-gilahri-seva",
+      "title": "Mere Akele se Kya Hoga?",
+      "hook": "Chintu bola, mere akele se kya hoga?... tab Mummy ne sunayi nanhi gilahri aur Ram ji ki kahani!",
+      "hook_hi": "चिंटू बोला, मेरे अकेले से क्या होगा?... तब मम्मी ने सुनाई नन्ही गिलहरी और राम जी की कहानी!",
+      "story": "On Sunday morning the colony has a cleanliness drive in the park, but Chintu stays under his blanket: 'Itna bada park, mere akele se kya hoga?' Mummy tells the lokkatha of the setu: while the vanaras carried huge rocks to build the bridge to Lanka, a tiny squirrel kept rolling in the sand and shaking it onto the bridge; some laughed, but Shri Ram lifted her lovingly and stroked her back, and people say the stripes on a squirrel's back are the marks of his fingers. Mummy says every small hand counts. Chintu runs to the park with gloves and a bag, picks up wrappers and plants a sapling with the other kids. Funny beat: a real squirrel runs past, and Chintu salutes it.",
+      "sabak": "Sabak: chhota haath bhi bada kaam kar sakta hai, bas shuruaat karo.",
+      "sabak_hi": "सीख: छोटा हाथ भी बड़ा काम कर सकता है, बस शुरुआत करो।",
+      "question_hi": "आपकी कौन सी छोटी सी मदद ने किसी का बड़ा काम आसान किया?",
+      "names": [
+        "चिंटू",
+        "राम"
+      ],
+      "look": "Colony park on a sunny winter Sunday; kids and parents with gloves and bags picking up litter and planting saplings; earlier Chintu under a blanket. Katha pictures: the seashore, vanaras carrying huge stones for the bridge, a tiny striped squirrel rolling in the sand, Shri Ram (dark-complexioned) holding the squirrel gently on his palm and stroking its back.",
+      "katha": {
+        "label": "lokkatha",
+        "deity": "ram",
+        "what": "A popular lokkatha of the Ram setu: while the vanaras carry huge rocks, a little squirrel keeps rolling in the sand and shaking it onto the bridge; some mock her, but Shri Ram lifts her lovingly and strokes her back, and the tradition says the stripes on the Indian palm squirrel are the marks of his fingers. It is a folk telling, not a scene of the Valmiki Ramayan.",
+        "source": "Lokkatha (Ram setu parampara)",
+        "source_hi": "ये रामायण से जुड़ी एक प्यारी लोककथा है।",
+        "verify": "Rama squirrel Ram setu folk legend rolled in sand, Rama stroked her back, stripes on Indian palm squirrel",
+        "sources": [
+          "https://organiser.org/2011/05/01/46732/general/rdf30435d/",
+          "https://www.indianetzone.com/rama_squirrel_indian_legend"
+        ]
+      }
+    },
+    {
+      "n": 27,
+      "id": "chintu-27-surasa-buddhi",
+      "title": "Jhagda ya Samajhdaari",
+      "hook": "Bade ladke ne Chintu ki topi chheeni, Chintu ladne chala... Mummy ne sunaya Hanuman ji aur Surasa ka kissa!",
+      "hook_hi": "बड़े लड़के ने चिंटू की टोपी छीनी, चिंटू लड़ने चला... मम्मी ने सुनाया हनुमान जी और सुरसा का किस्सा!",
+      "story": "At the bus stop a bigger boy snatches Chintu's woollen cap and teases him, and Chintu comes home with clenched fists, planning to punch him tomorrow. Mummy tells how, on the way to Lanka, Hanuman ji met Surasa, who blocked his path and said he must enter her mouth. As she made her mouth bigger and bigger, Hanuman ji grew bigger too; then he suddenly became tiny, went into her mouth and came out at once, and Surasa, pleased, blessed him as a treasure of strength and wisdom. Mummy says the smart way often wins where fighting fails. Next day Chintu stands near the conductor, calmly asks for his cap in front of everyone, and when the boy refuses, tells the teacher on duty; the boy returns the cap and later even says sorry. Funny beat: Chintu tells Mummy he 'became tiny like Hanuman ji', meaning he kept his temper tiny.",
+      "sabak": "Sabak: har baar ladaai nahi, samajhdaari se raasta nikaalo, aur zaroorat ho to badon ko batao.",
+      "sabak_hi": "सीख: हर बार लड़ाई नहीं, समझदारी से रास्ता निकालो, और ज़रूरत हो तो बड़ों को बताओ।",
+      "question_hi": "किसी झगड़े को आपने कभी समझदारी से कैसे सुलझाया?",
+      "names": [
+        "चिंटू",
+        "हनुमान जी",
+        "सुरसा"
+      ],
+      "look": "School bus stop on a foggy winter morning; kids in sweaters and woollen caps; a taller boy holding Chintu's blue woollen cap; a bus conductor and a teacher on duty. Katha pictures: the open sky over the ocean, the giant sea-being Surasa with a huge mouth (mythic, not scary), Hanuman ji (clean-shaven vanara face, no beard) growing big, then flying out tiny as a thumb, Surasa smiling and blessing him.",
+      "katha": {
+        "label": "scripture",
+        "deity": "hanuman",
+        "what": "In the Ramcharitmanas and the Valmiki Ramayan (Sundar Kand), Surasa, sent by the devtas to test Hanuman ji, blocks his way. As she widens her mouth, he grows bigger; then he becomes tiny, enters her mouth and comes out. Pleased, she blesses him as a treasure of strength and wisdom.",
+        "source": "Shri Ramcharitmanas, Sundar Kand",
+        "source_hi": "ये प्रसंग श्री रामचरितमानस के सुंदर कांड में है।",
+        "verify": "Ramcharitmanas Sundar Kand doha 2 Surasa 'ati laghu roop pavansut linha', blessing 'bal buddhi nidhan'; Valmiki Sundara Kanda sarga 1 Surasa thumb-sized",
+        "sources": [
+          "https://sanskritdocuments.org/doc_z_otherlang_hindi/manas5_i.html",
+          "https://www.greenmesg.org/bharatavarsha/scriptures/itihasas/valmiki_ramayana/sundara_kanda/southern_sea_to_lanka-hanuman_encountering_surasa.php"
+        ]
+      }
+    },
+    {
+      "n": 28,
+      "id": "chintu-28-duryodhan-irshya",
+      "title": "Dost ki Badi Patang",
+      "hook": "Dost ki nayi patang dekh Chintu jal-bhun gaya... Mummy ne bataya, irshya ne Duryodhan ka kya haal kiya tha!",
+      "hook_hi": "दोस्त की नई पतंग देख चिंटू जल-भुन गया... मम्मी ने बताया, ईर्ष्या ने दुर्योधन का क्या हाल किया था!",
+      "story": "Before Sankranti, Golu shows off a huge new kite and a shiny charkhi; suddenly Chintu's own kite looks small, and he secretly hopes Golu's kite gets cut. He sulks all day and doesn't even fly his own kite. Mummy tells how Duryodhan visited the Pandavs' beautiful hall at Indraprastha and could not bear their happiness; he went home burning with jealousy, unable to enjoy anything, and that jealousy pushed him towards the game of dice and, later, the great war. Mummy says jealousy burns the one who keeps it. Chintu goes to Golu, says, 'Teri patang sach mein mast hai,' and they fly kites together, Chintu holding the charkhi. Funny beat: Chintu's small kite climbs higher than the big one, and for a minute Golu is the one who sulks, until they both laugh.",
+      "sabak": "Sabak: doosre ki khushi mein khush raho, irshya apna hi dil jalaati hai.",
+      "sabak_hi": "सीख: दूसरे की ख़ुशी में ख़ुश रहो, ईर्ष्या अपना ही दिल जलाती है।",
+      "question_hi": "किसी दोस्त की कामयाबी पर आप सच में ख़ुश कब हुए थे?",
+      "names": [
+        "चिंटू",
+        "दुर्योधन"
+      ],
+      "look": "Colony rooftops before Makar Sankranti; a clear winter sky full of colourful kites; friend Golu with a big shiny new kite and charkhi; Chintu sulking with a small kite; later both flying together. Katha pictures: a magnificent ancient hall of crystal floors and pillars at Indraprastha, Duryodhan in royal clothes looking around with an envious frown, then brooding in his own palace beside Shakuni (no mocking, no violence).",
+      "katha": {
+        "label": "scripture",
+        "deity": "none",
+        "what": "In the Mahabharat (Sabha Parva), after seeing the Pandavs' magnificent hall and prosperity at Indraprastha, Duryodhan returns home consumed by jealousy; he tells Shakuni he cannot bear their good fortune, and this envy leads to the game of dice.",
+        "source": "Mahabharat, Sabha Parva",
+        "source_hi": "ये प्रसंग महाभारत के सभा पर्व में आता है।",
+        "verify": "Mahabharata Sabha Parva Duryodhana consumed by jealousy of the Pandavas' prosperity after the Maya sabha, confesses to Shakuni, dice game",
+        "sources": [
+          "https://www.ibiblio.org/sripedia/ebooks/mb/m02/m02047.htm",
+          "https://vedabase.io/en/library/mbk/1/18/"
+        ]
+      }
+    },
+    {
+      "n": 29,
+      "id": "chintu-29-krishna-ped",
+      "title": "Ped ki Tahni",
+      "hook": "Chintu ne khel-khel mein ped ki tahni tod di... Mummy ne bataya, Kanha ne pedon ke baare mein kya kaha tha!",
+      "hook_hi": "चिंटू ने खेल-खेल में पेड़ की टहनी तोड़ दी... मम्मी ने बताया, कान्हा ने पेड़ों के बारे में क्या कहा था!",
+      "story": "In the park Chintu breaks a branch off a young neem tree to use as a sword and pulls off its leaves while playing. Mummy, sitting on a bench in the winter sun, tells how in the Bhagavat Kanha, walking with his friends, pointed to the trees and said: look at these trees, they live only for others; they bear wind, rain, heat and cold themselves and protect us, giving shade, flowers, fruits, leaves and wood, and no one who comes to them goes away disappointed. Chintu looks at the broken neem and feels sad; he ties the branch gently with a strip of cloth, waters the tree and makes a little sign that says 'मुझे मत तोड़ो'. Funny beat: from then on he says 'shukriya, ped ji' every time he sits in its shade, and Mummy joins in.",
+      "sabak": "Sabak: ped humein sab kuch dete hain, unhe chot nahi, pyaar do.",
+      "sabak_hi": "सीख: पेड़ हमें सब कुछ देते हैं, उन्हें चोट नहीं, प्यार दो।",
+      "question_hi": "आपके घर या गली में कौन सा पेड़ आपको सबसे प्यारा है?",
+      "names": [
+        "चिंटू",
+        "कान्हा"
+      ],
+      "look": "City park in winter sun; a young neem tree with a broken branch; Chintu holding a stick like a sword; Mummy on a bench; later Chintu tying the branch with a cloth strip and watering it, a small handmade sign. Katha pictures: a Vrindavan forest, little dark-complexioned Krishna with a peacock feather pointing at big leafy trees for his cowherd friends, cows resting in the shade, flowers and fruits on the branches.",
+      "katha": {
+        "label": "scripture",
+        "deity": "krishna",
+        "what": "In the Bhagavat (Skandh 10, chapter 22), Krishna points out the trees to his cowherd friends: their lives are devoted entirely to others; they bear wind, rain, heat and snow themselves and protect others, giving leaves, flowers, fruits, shade, roots, bark and wood, so that no one who comes to them goes away disappointed.",
+        "source": "Shrimad Bhagavat Mahapuran, Skandh 10",
+        "source_hi": "ये बात श्रीमद् भागवत के दसवें स्कंध में श्री कृष्ण कहते हैं।",
+        "verify": "Srimad Bhagavatam 10.22.31-35 Krishna praises the trees that live for others, no one goes away disappointed",
+        "sources": [
+          "https://vedabase.io/en/library/sb/10/22/31-32/",
+          "https://greenmesg.org/bharatavarsha/scriptures/puranas/srimad_bhagavatam/krishna/vrindavana-krishna_praising_trees.php"
+        ]
+      }
+    },
+    {
+      "n": 30,
+      "id": "chintu-30-arjun-kirat",
+      "title": "Chintu ka Ghamand",
+      "hook": "Patang jeetkar Chintu bola, mujhse achha koi nahi!... tab Mummy ne sunaya Arjun aur ek shikari ka kissa!",
+      "hook_hi": "पतंग जीतकर चिंटू बोला, मुझसे अच्छा कोई नहीं!... तब मम्मी ने सुनाया अर्जुन और एक शिकारी का किस्सा!",
+      "story": "Chintu wins the colony kite contest and won't stop bragging: 'Main champion hoon, tum sab bekaar ho.' The next day Pari, a quiet little girl from the next building, cuts his kite in the very first round, and Chintu sulks. Mummy tells how Arjun, the greatest archer, was doing tapasya in the forest when a hunter (a Kirat) shot the same boar as him; they fought, and Arjun could not defeat him at all. When Arjun humbly worshipped Mahadev with a garland, he saw that garland on the hunter's head: the hunter was Mahadev himself, who was pleased and blessed him with the Pashupat astra. Mummy says pride closes the door to learning and humility opens it. Chintu congratulates Pari and asks her to teach him her trick, and they fly kites together. Funny beat: Chintu calls her 'Guru ji' all evening.",
+      "sabak": "Sabak: jeet par ghamand mat karo, har kisi se seekhne ka mann rakho.",
+      "sabak_hi": "सीख: जीत पर घमंड मत करो, हर किसी से सीखने का मन रखो।",
+      "question_hi": "किसने आपको कुछ ऐसा सिखाया, जिसकी आपने उससे कभी उम्मीद नहीं की थी?",
+      "names": [
+        "चिंटू",
+        "अर्जुन",
+        "महादेव"
+      ],
+      "look": "Colony terrace kite contest around Makar Sankranti; colourful kites; a small trophy; Chintu bragging; a quiet little girl from the next building cutting his kite. Katha pictures: a Himalayan forest, Arjun in ascetic clothes with his bow, a wild boar, a tall hunter with a bow who is Mahadev in disguise (ash-blue skin, matted hair), Arjun bowing with a flower garland, then Mahadev revealed in a soft divine glow giving his blessing.",
+      "katha": {
+        "label": "scripture",
+        "deity": "shiv",
+        "what": "In the Mahabharat (Vana Parva), while Arjun does tapasya, Mahadev comes as a Kirat (hunter); both shoot the same boar, and in the fight that follows Arjun cannot defeat him. When Arjun worships Mahadev, he sees his offered garland on the hunter's head, recognises Mahadev and bows; pleased, Mahadev gives him the Pashupat astra.",
+        "source": "Mahabharat, Vana Parva (Kairat Parva)",
+        "source_hi": "ये प्रसंग महाभारत के वन पर्व में आता है।",
+        "verify": "Mahabharata Vana Parva Kairata Parva Arjuna fights Shiva as Kirata over the boar, garland on the Kirata's head, Pashupata",
+        "sources": [
+          "https://sacred-texts.com/hin/m03/m03039.htm",
+          "https://www.wisdomlib.org/hinduism/book/the-mahabharata-third-book/d/doc7315.html"
+        ]
+      }
+    }
+  ]
+}

@@ -412,7 +412,7 @@ describe('lead time (owner, 1 Dec 2026: festival and Ekadashi status 2-3 days ea
       if (ownStatusday) assert.ok(!planned, `${p.date}: the festival's own statusday wins`);
       else if (!planned) assert.ok(day.dropped?.length || placements(festivals).some((x) => x.lead && x.date === p.date && x !== p), `${p.date} ${p.festival.key}: planned`);
       if (!own && !placements(festivals).some((x) => x.date === p.date && x.countdown)) assert.ok(day.uploads.some((u) => u.kind === 'daystatus'), `${p.date}: still the day status`);
-      assert.ok(day.uploads.filter((u) => u.slot !== 'long').length <= 8, `${p.date}: within the cap`);
+      assert.ok(day.uploads.filter((u) => u.slot !== 'long' && !u.ownCap).length <= 8, `${p.date}: within the cap`);
     }
   });
 });

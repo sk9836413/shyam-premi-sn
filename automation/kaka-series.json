@@ -1,0 +1,546 @@
+{
+  "series": "kaka",
+  "title": "Gopal Kaka Ki Seva",
+  "items": [
+    {
+      "n": 1,
+      "id": "kaka-01-thand-ki-shawl",
+      "title": "Kaka ki Shawl",
+      "hook": "Kadakti thand mein Gopal Kaka ne apni shawl utaar di... aur Kaki dekhti reh gayin!",
+      "hook_hi": "कड़कती ठंड में गोपाल काका ने अपनी शॉल उतार दी... और काकी देखती रह गईं!",
+      "story": "On a foggy winter morning Gopal Kaka wakes Laddu Gopal, wraps him in the tiny woollen shawl Kaki knitted and chats with him like a grandchild: 'Lalla, aaj bahut thand hai.' On the way to the village pond he meets an old traveller shivering by the road with no warm cloth. Kaka hesitates for a moment, remembers the little shawl he just gave his Thakur ji, and puts his own shawl around the man's shoulders. He comes home shivering and Kaki scolds him lovingly ('Ab khud kaanpo!'), then pulls out the old quilt she had been saving and hands him hot ginger tea. Kaka smiles at Laddu Gopal: 'Tune apni shawl pehni, maine tere ek bande ko pehna di.'",
+      "sabak": "Sabak: jo pyaar hum Bhagwan ko dete hain, wahi kisi thithurte insaan ko bhi dein.",
+      "sabak_hi": "सीख: जो प्यार हम भगवान को देते हैं, वही किसी ठिठुरते इंसान को भी दें।",
+      "question_hi": "इस ठंड में आपके आस-पास किसे एक गरम कपड़े की ज़रूरत है?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Indian village in deep winter, thick morning fog; Kaka's small mud-brick house with a courtyard and a tulsi plant; a tiny wooden home mandir with Laddu Gopal in a little hand-knitted woollen shawl; a misty path to the village pond; an old traveller with a cloth bundle; a patched quilt and a steaming glass of ginger tea.",
+      "deity": "krishna"
+    },
+    {
+      "n": 2,
+      "id": "kaka-02-chashma-kahan",
+      "title": "Kaka ka Chashma",
+      "hook": "Gopal Kaka ka chashma kho gaya... aur dhoondh ke laaya ek nanha sa bachcha! Kaun tha woh?",
+      "hook_hi": "गोपाल काका का चश्मा खो गया... और ढूँढ के लाया एक नन्हा सा बच्चा! कौन था वो?",
+      "story": "Gopal Kaka cannot find his round spectacles, so he cannot tie Laddu Gopal's tiny crown straight. He searches under the cot, in the grain drum and even in the cowshed while Kaki laughs at him. For a moment he wants to blame Bholu, the naughty boy next door, then stops himself: 'Bina dekhe kisi pe ilzaam? Na, Lalla naraz ho jayega.' A little dark boy with a peacock feather tucked in his hair appears at the door, giggles and points at Kaka's head: the spectacles were pushed up on his own forehead all along. Kaka turns to thank him with a laddoo, but the lane is empty; Kaki says it must be some village child, and Kaka just smiles at Laddu Gopal (told as a gentle story moment, never as a real event).",
+      "sabak": "Sabak: cheez kho jaaye to sabr rakho, bina dekhe kisi par ilzaam mat lagao.",
+      "sabak_hi": "सीख: चीज़ खो जाए तो सब्र रखो, बिना देखे किसी पर इल्ज़ाम मत लगाओ।",
+      "question_hi": "आपकी कौन सी चीज़ अक्सर आपके पास ही रखी होती है, फिर भी खो जाती है?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Kaka's cosy village home in soft winter morning light; round gold-rimmed spectacles pushed up on his forehead; a charpai with a striped durrie, a tin grain drum, the little home mandir with Laddu Gopal and his tiny crown; a small dark-complexioned village boy with a peacock feather in his hair at the doorway; then an empty sunny lane.",
+      "deity": "krishna"
+    },
+    {
+      "n": 3,
+      "id": "kaka-03-raat-ka-musafir",
+      "title": "Raat ka Musafir",
+      "hook": "Ghar mein sirf do roti, aur darwaze par bhookha musafir... Gopal Kaka ne kya kiya?",
+      "hook_hi": "घर में सिर्फ़ दो रोटी, और दरवाज़े पर भूखा मुसाफ़िर... गोपाल काका ने क्या किया?",
+      "story": "On a cold, foggy night only two rotis and a little saag are left after Laddu Gopal's evening bhog. A tired traveller knocks to ask the way and a glass of water, but his hungry eyes say more. Gopal Kaka quietly puts his own roti on a plate for him, and Kaki, pretending to grumble about 'Kaka ki aadat', slides her roti onto the plate too. The traveller eats, blesses them and leaves at dawn; on the frosty doorstep they find a single peacock feather, and Kaki laughs that their Lalla must have sent a guest to check on them (told as a gentle story moment, never as a real event). The two share the leftover gud and sit in the sun, happier than after any feast.",
+      "sabak": "Sabak: bhookhe mehmaan ko khilana, Thakur ji ko bhog lagane jaisa hi hai.",
+      "sabak_hi": "सीख: भूखे मेहमान को खिलाना, ठाकुर जी को भोग लगाने जैसा ही है।",
+      "question_hi": "आपके घर आए किसी मेहमान की कौन सी बात आज भी याद है?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Winter night in the village; a lantern-lit courtyard; a clay chulha with dying embers; a small brass plate with two rotis and green saag; a tired traveller with a cloth bundle and a wooden staff; next morning a frosty doorstep with a single peacock feather; Laddu Gopal in the little home mandir.",
+      "deity": "krishna"
+    },
+    {
+      "n": 4,
+      "id": "kaka-04-haat-ka-batua",
+      "title": "Haat ka Batua",
+      "hook": "Gopal Kaka ko haat mein paison se bhara batua mila... phir unhone kya kiya?",
+      "hook_hi": "गोपाल काका को हाट में पैसों से भरा बटुआ मिला... फिर उन्होंने क्या किया?",
+      "story": "At the weekly haat, Gopal Kaka finds a fat leather purse lying near the vegetable heaps. Kaki jokes, 'Lagta hai Lalla ne tumhare naye chashme ka intezaam kar diya!' Kaka laughs: 'Mera Lalla kisi aur ke paison ka chashma nahi pehnata.' He waits at the same stall for hours in the cold, asking every passer-by, until a worried young farmer comes running: the money was for his mother's medicine and next season's seeds. Kaka hands it back without taking a rupee and only asks him to buy his mother something sweet. That evening he tells Laddu Gopal, 'Aaj tere Baba ne tera naam rakh liya.'",
+      "sabak": "Sabak: jo hamara nahi, use lautane mein hi sachchi khushi hai.",
+      "sabak_hi": "सीख: जो हमारा नहीं, उसे लौटाने में ही सच्ची ख़ुशी है।",
+      "question_hi": "क्या कभी किसी ने आपकी खोई हुई चीज़ ईमानदारी से लौटाई है?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "A busy winter village haat (weekly market) with heaps of vegetables, jaggery and peanut stalls; a brown leather purse on the dusty ground; Kaka waiting on a jute sack beside a stall, wrapped in his shawl; a worried young farmer running up; golden afternoon light.",
+      "deity": "krishna"
+    },
+    {
+      "n": 5,
+      "id": "kaka-05-bakri-aur-tulsi",
+      "title": "Bakri ne Kha Li Tulsi",
+      "hook": "Padosi ki bakri ne Gopal Kaka ki tulsi kha li... Kaki gusse mein, par Kaka hans rahe the!",
+      "hook_hi": "पड़ोसी की बकरी ने गोपाल काका की तुलसी खा ली... काकी गुस्से में, पर काका हँस रहे थे!",
+      "story": "Every morning Gopal Kaka puts one tulsi leaf on Laddu Gopal's bhog, but today neighbour Bhola's goat has jumped the fence and eaten half the plant. Kaki is furious and wants to go and give Bhola a piece of her mind; Bhola, embarrassed, starts defending his goat. Kaka just laughs: 'Bakri ko kya pata, tulsi kiski hai?' He takes rope and bamboo and helps Bhola mend his goat pen instead of fighting. Next morning Bhola arrives with a fresh tulsi sapling and a lota of goat milk, and Kaka offers the first leaf of the new plant to Laddu Gopal while Kaki and Bhola's wife share tea.",
+      "sabak": "Sabak: chhoti galti par jhagda nahi, maafi aur madad se rishte bachte hain.",
+      "sabak_hi": "सीख: छोटी गलती पर झगड़ा नहीं, माफ़ी और मदद से रिश्ते बचते हैं।",
+      "question_hi": "किसी पड़ोसी से हुई छोटी नाराज़गी आपने कैसे ख़त्म की थी?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Village courtyard on a sunny winter morning; a half-eaten tulsi plant in a clay tulsi chaura; a cheeky white goat; a broken bamboo fence; neighbour Bhola, a middle-aged villager in a woollen cap; Kaka tying a goat pen with rope; a fresh tulsi sapling in a clay pot; Laddu Gopal's bhog plate with a tulsi leaf.",
+      "deity": "krishna"
+    },
+    {
+      "n": 6,
+      "id": "kaka-06-garam-paani",
+      "title": "Lalla ka Garam Paani",
+      "hook": "Gopal Kaka Laddu Gopal ke liye paani garam karte hain... par us subah woh paani kahin aur gaya!",
+      "hook_hi": "गोपाल काका लड्डू गोपाल के लिए पानी गरम करते हैं... पर उस सुबह वो पानी कहीं और गया!",
+      "story": "Every winter morning Gopal Kaka warms water on the chulha so his Lalla's bath is never cold, and Kaki teases, 'Apne liye kabhi paani garam kiya?' One morning he hears that old Amma, who lives alone at the end of the lane, has no wood for her chulha and is shivering. Kaka carries the pot of warm water and a clay pan of glowing embers to her hut and lights her fire. He comes back and warms a second pot for Laddu Gopal, a little late, and says while bathing him, 'Aaj der ho gayi Lalla, teri ek Amma ko pehle garmi pahunchani thi.' Kaki, quietly touched, starts sending Amma a bundle of wood every day.",
+      "sabak": "Sabak: jis pyaar se Thakur ji ki seva karte ho, usi pyaar se buzurgon ki bhi karo.",
+      "sabak_hi": "सीख: जिस प्यार से ठाकुर जी की सेवा करते हो, उसी प्यार से बुज़ुर्गों की भी करो।",
+      "question_hi": "आपके मोहल्ले में कौन से बुज़ुर्ग अकेले रहते हैं?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Misty winter dawn; Kaka's clay chulha with a steaming brass pot; Laddu Gopal's small brass bathing bowl; a frail old village woman in a thin shawl beside a cold chulha in her small hut; Kaka carrying the pot and a clay pan of glowing embers; Kaki with a bundle of firewood.",
+      "deity": "krishna"
+    },
+    {
+      "n": 7,
+      "id": "kaka-07-toota-diya",
+      "title": "Toota Peetal ka Diya",
+      "hook": "Gopal Kaka ka purana peetal ka diya toot gaya... phir Laddu Gopal ki aarti kaise hui?",
+      "hook_hi": "गोपाल काका का पुराना पीतल का दीया टूट गया... फिर लड्डू गोपाल की आरती कैसे हुई?",
+      "story": "Just before the evening aarti, Gopal Kaka's old brass diya, a gift from his mother, slips from his hand and breaks, and Kaka sits down heartbroken. Kaki says they can buy a new one at next week's haat, but the aarti is now. Little Munni, the potter's daughter, has seen it all from the gate; she runs home and comes back with a small clay diya she made herself, a little crooked. Kaka lights it with great joy and does the aarti while Munni rings the bell, and Kaki laughs that the crooked diya shines brighter than the brass one ever did. Kaka tells Laddu Gopal, 'Tujhe roshni chahiye thi, sona nahi.'",
+      "sabak": "Sabak: Bhagwan ko keemti cheez nahi, sachcha bhaav chahiye.",
+      "sabak_hi": "सीख: भगवान को क़ीमती चीज़ नहीं, सच्चा भाव चाहिए।",
+      "question_hi": "आपकी पूजा की कौन सी चीज़ आपको सबसे प्यारी है, और क्यों?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Winter evening in the courtyard at dusk; a broken old brass diya on the floor; Kaka's small home mandir with Laddu Gopal; a little village girl (the potter's daughter) holding a small crooked handmade clay diya; a brass bell; warm flame light on everyone's faces.",
+      "deity": "krishna"
+    },
+    {
+      "n": 8,
+      "id": "kaka-08-kaki-ka-janamdin",
+      "title": "Kaki ka Janamdin",
+      "hook": "Kaki ke janamdin par Gopal Kaka ne khud kheer banayi... aur poora ghar hans pada!",
+      "hook_hi": "काकी के जन्मदिन पर गोपाल काका ने ख़ुद खीर बनाई... और पूरा घर हँस पड़ा!",
+      "story": "Gopal Kaka remembers it is Kaki's birthday and secretly asks Laddu Gopal for advice: 'Lalla, tere Baba ko khana banana nahi aata.' He decides to make kheer himself: he adds far too much sugar, the milk boils over, the cat steals a sip and Kaka gets soot on his white moustache. Kaki catches him in the kitchen and laughs till she cries. He offers the first spoon of kheer to Laddu Gopal for Kaki's long life, then gives her a string of marigolds and a small bangle box. Kaki tastes the kheer and says it is the sweetest she has ever had, because a whole lifetime of his care is in it.",
+      "sabak": "Sabak: pyaar bade tohfon mein nahi, chhoti-chhoti koshishon mein dikhta hai.",
+      "sabak_hi": "सीख: प्यार बड़े तोहफ़ों में नहीं, छोटी-छोटी कोशिशों में दिखता है।",
+      "question_hi": "आपके घर में किसकी छोटी सी कोशिश आपको सबसे प्यारी लगती है?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Kaka's village kitchen in the morning; a clay chulha; a brass pot of kheer boiling over; a curious tabby cat; soot on Kaka's white moustache; a string of marigold flowers; a small decorated bangle box; Kaki laughing in her yellow saree; a little bowl of kheer before Laddu Gopal.",
+      "deity": "krishna"
+    },
+    {
+      "n": 9,
+      "id": "kaka-09-pille-ka-bistar",
+      "title": "Pille ka Bistar",
+      "hook": "Thand mein kaanpta ek pilla, aur Gopal Kaka ki bori... Kaki boli, ab yeh bhi?",
+      "hook_hi": "ठंड में काँपता एक पिल्ला, और गोपाल काका की बोरी... काकी बोलीं, अब ये भी?",
+      "story": "On a freezing night Gopal Kaka hears a puppy crying by the haystack. He makes it a bed of jute sacks and straw in a corner of the cowshed and feeds it a roti soaked in warm milk. Kaki grumbles, 'Ek Lalla kam tha jo yeh bhi aa gaya?', but later that night she is the one checking on it with a lantern. A few nights later the puppy barks and barks at midnight and wakes them: the calf has slipped its rope and is wandering towards the open well, and Kaka ties it back in time. Kaki names the puppy Makhan and keeps a roti aside for him every day after Laddu Gopal's bhog.",
+      "sabak": "Sabak: bezubaan ki madad karo, woh bhi apna pyaar zaroor lautata hai.",
+      "sabak_hi": "सीख: बेज़ुबान की मदद करो, वो भी अपना प्यार ज़रूर लौटाता है।",
+      "question_hi": "आपने किसी बेज़ुबान जानवर की मदद कब की थी?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Cold foggy village night; a haystack; a small shivering brown puppy; a cowshed corner with jute sacks and straw; a lantern; a white cow and a little calf; an old stone well at the edge of the courtyard; Kaki in a shawl with a lantern.",
+      "deity": "krishna"
+    },
+    {
+      "n": 10,
+      "id": "kaka-10-bus-late-hai",
+      "title": "Bus Late Hai",
+      "hook": "Mele ki bus ghanton der se aayi... aur Gopal Kaka ne wahan bhi seva dhoondh li!",
+      "hook_hi": "मेले की बस घंटों देर से आई... और गोपाल काका ने वहाँ भी सेवा ढूँढ ली!",
+      "story": "Gopal Kaka and Kaki are going to the town fair to buy Laddu Gopal a new winter poshak; Laddu Gopal rides in a little embroidered bag on Kaka's lap. The bus is hours late in the fog, and everyone at the stand is grumbling and quarrelling. Kaka gets annoyed for a moment, then says, 'Lalla, tu bhi intezaar kar raha hai, to main bhi kar leta hoon.' He shares his peanuts with a crying child, carries an old woman's heavy basket to the shade and starts a bhajan that others slowly join, while Kaki pretends to be embarrassed. When the bus finally comes, the whole stand is smiling, and they make sure the old woman gets the front seat.",
+      "sabak": "Sabak: intezaar mein gussa nahi, us waqt ko kisi ki madad mein lagao.",
+      "sabak_hi": "सीख: इंतज़ार में गुस्सा नहीं, उस वक़्त को किसी की मदद में लगाओ।",
+      "question_hi": "लंबे इंतज़ार में आपका मन किस बात से शांत होता है?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "A small foggy rural bus stand with a tin shed and a tea stall; waiting villagers in shawls; Laddu Gopal peeking out of a little embroidered cloth bag on Kaka's lap; a crying child with peanuts; an old woman with a heavy basket; an old colourful rural bus arriving through the fog.",
+      "deity": "krishna"
+    },
+    {
+      "n": 11,
+      "id": "kaka-11-seth-ki-gaadi",
+      "title": "Seth ji ki Gaadi",
+      "hook": "Amir Seth ji ki gaadi keechad mein phansi, aur madad ko aaye Gopal Kaka ke bail!",
+      "hook_hi": "अमीर सेठ जी की गाड़ी कीचड़ में फँसी, और मदद को आए गोपाल काका के बैल!",
+      "story": "A rich seth from town visits the village and proudly talks about the big silver murti and the grand bhog in his haveli; looking at Kaka's tiny Laddu Gopal and plain gud-roti bhog, he smiles, 'Itne chhote Thakur ji?' Gopal Kaka only folds his hands: 'Thakur ji chhote nahi hain seth ji, mera ghar chhota hai.' Kaki starts a cheeky reply, but Kaka hushes her with a smile. That evening, after winter rain, the seth's car gets stuck in a muddy ditch and no tractor is nearby. Kaka brings his two old bullocks and a thick rope, and with the village boys pulls the car out, refusing any money. The seth, humbled, sits on Kaka's charpai, eats the same gud-roti and says it tastes like his mother's kitchen.",
+      "sabak": "Sabak: dhan se nahi, namrata aur madad se insaan bada banta hai.",
+      "sabak_hi": "सीख: धन से नहीं, नम्रता और मदद से इंसान बड़ा बनता है।",
+      "question_hi": "किसी घमंड भरी बात का जवाब आप प्यार से कैसे देते हैं?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Village lane after winter rain; a shiny car stuck in a muddy ditch beside a mustard field; a well-dressed plump seth in a silk kurta with a gold watch; Kaka with two old white bullocks and a thick rope; village boys pushing; later a charpai in Kaka's courtyard with a plate of gud and roti; Laddu Gopal's simple mandir.",
+      "deity": "krishna"
+    },
+    {
+      "n": 12,
+      "id": "kaka-12-gauri-gaay",
+      "title": "Gauri Gaay Bimaar",
+      "hook": "Gopal Kaka ki Gauri gaay ne khana chhod diya... poori raat Kaka uske paas kyon baithe rahe?",
+      "hook_hi": "गोपाल काका की गौरी गाय ने खाना छोड़ दिया... पूरी रात काका उसके पास क्यों बैठे रहे?",
+      "story": "On a cold evening Gauri, Gopal Kaka's old cow, stops eating and lies down shivering. Kaka does not only pray and wait: he sends a boy running to call the animal doctor from the next village, covers Gauri with his own blanket and lights a small safe fire nearby. The doctor gives medicine and says she needs warmth and care through the night. Kaka sits beside her all night, humming softly and telling Laddu Gopal, 'Tera naam Gopal hai, gaayon ka khayal rakhna.' Kaki brings tea and stays too, teasing that he loves Gauri more than her. By morning, with the medicine and their care, Gauri slowly stands up and nuzzles Kaka's hand.",
+      "sabak": "Sabak: bharosa bhi rakho aur ilaaj bhi karao, seva mein dono zaroori hain.",
+      "sabak_hi": "सीख: भरोसा भी रखो और इलाज भी कराओ, सेवा में दोनों ज़रूरी हैं।",
+      "question_hi": "बीमारी के वक़्त आपकी सबसे ज़्यादा देखभाल किसने की थी?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Cowshed on a cold winter night; an old white cow named Gauri lying on straw under Kaka's blanket; a small safe fire in a clay pot; a lantern; a village animal doctor with a medicine bag; Kaki with a steaming glass of tea; dawn light as the cow stands up.",
+      "deity": "krishna"
+    },
+    {
+      "n": 13,
+      "id": "kaka-13-bin-poochhe-phool",
+      "title": "Bin Poochhe Phool",
+      "hook": "Laddu Gopal ki maala ke liye Gopal Kaka ne phool tode... phir woh maafi maangne kyon gaye?",
+      "hook_hi": "लड्डू गोपाल की माला के लिए गोपाल काका ने फूल तोड़े... फिर वो माफ़ी माँगने क्यों गए?",
+      "story": "The marigolds in Gopal Kaka's own pot are finished, so one winter morning he plucks some from the big garden of the mukhiya's house without asking, thinking, 'Thakur ji ke liye hi to hai.' While stringing the garland he feels uneasy, and in his heart he hears his Lalla ask, 'Baba, poochha tha?' Kaka walks back with the garland, tells the mukhiya's wife the truth and asks her forgiveness. She is moved, tells him to take flowers from her garden every morning and even comes to see his little mandir. Kaki jokes that now Lalla's garland has a permanent supplier.",
+      "sabak": "Sabak: Bhagwan ke liye bhi, bina poochhe kisi ki cheez lena theek nahi.",
+      "sabak_hi": "सीख: भगवान के लिए भी, बिना पूछे किसी की चीज़ लेना ठीक नहीं।",
+      "question_hi": "क्या आपने कभी किसी छोटी गलती पर ख़ुद जाकर माफ़ी माँगी है?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Sunny winter morning; a big village house with a garden full of orange and yellow marigolds; Kaka with a small cane basket of flowers; Kaka stringing a garland on his veranda; Laddu Gopal in the home mandir; the kind lady of the big house in a shawl at her gate.",
+      "deity": "krishna"
+    },
+    {
+      "n": 14,
+      "id": "kaka-14-laddoo-chor-toli",
+      "title": "Laddoo Chor Toli",
+      "hook": "Laddu Gopal ke bhog ke laddoo gayab! Gopal Kaka ne chor pakde... phir kya hua?",
+      "hook_hi": "लड्डू गोपाल के भोग के लड्डू ग़ायब! गोपाल काका ने चोर पकड़े... फिर क्या हुआ?",
+      "story": "Kaki makes besan laddoos for Laddu Gopal's bhog and puts them on the windowsill to cool; by noon three are missing. Gopal Kaka sets a funny trap, a bell on a string, and soon catches a gang of village kids giggling under the window with sugar on their faces. The kids freeze, waiting for a scolding. Kaka laughs, sits them down, offers the bhog to Laddu Gopal first and then shares the laddoos with them: 'Lalla bhi makhan churata tha, tum to uske dost nikle.' He gently tells them to ask next time, and the kids happily promise to help Kaki sweep the courtyard in return.",
+      "sabak": "Sabak: bachchon ko daant se nahi, pyaar se sikhao.",
+      "sabak_hi": "सीख: बच्चों को डाँट से नहीं, प्यार से सिखाओ।",
+      "question_hi": "बचपन में आपकी सबसे प्यारी शरारत कौन सी थी?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Kaka's village home on a bright winter afternoon; a plate of golden besan laddoos on a windowsill; a small bell tied to a string; four giggling village kids (two boys, two girls) in sweaters with sugar on their faces; Kaka on a charpai sharing laddoos; Laddu Gopal's mandir with a bhog plate.",
+      "deity": "krishna"
+    },
+    {
+      "n": 15,
+      "id": "kaka-15-doodh-mein-paani",
+      "title": "Doodh mein Paani Nahi",
+      "hook": "'Kaka, doodh mein thoda paani mila do, kisi ko pata nahi chalega'... Gopal Kaka ne kya jawab diya?",
+      "hook_hi": "दूध में थोड़ा पानी मिला दो काका, किसी को पता नहीं चलेगा... गोपाल काका ने क्या जवाब दिया?",
+      "story": "Every morning Gopal Kaka sells a little of Gauri's milk to a few homes, but in the cold she gives less. Young Raju, who helps him, whispers, 'Thoda paani mila do Kaka, sab karte hain, kisi ko pata nahi chalega.' Kaka points at the little mandir: 'Ek ko to pata chalega, jo har subah mera doodh sabse pehle peeta hai.' He gives honest measures, earns less, and simply tells his customers that there is less milk this week. One family's old grandfather, who needs pure milk, sends his thanks, and Raju, impressed, starts helping Kaka for free in the mornings. Kaki laughs that Kaka's honesty is thicker than his milk.",
+      "sabak": "Sabak: koi dekhe ya na dekhe, imaandari mat chhodo.",
+      "sabak_hi": "सीख: कोई देखे या न देखे, ईमानदारी मत छोड़ो।",
+      "question_hi": "जब कोई नहीं देख रहा होता, तब भी आप कौन सा सही काम करते हैं?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Early foggy winter morning; the cowshed with Gauri the white cow; a brass milk can and a measuring lota; a village helper boy of about sixteen in a muffler; Kaka on his old bicycle delivering milk through a foggy lane; the little mandir where the first cup of milk is offered to Laddu Gopal.",
+      "deity": "krishna"
+    },
+    {
+      "n": 16,
+      "id": "kaka-16-kaka-ka-gussa",
+      "title": "Kaka ko Gussa Aaya",
+      "hook": "Hamesha hansne wale Gopal Kaka ek bachche par chilla pade... phir unhone jo kiya, sabka dil jeet liya.",
+      "hook_hi": "हमेशा हँसने वाले गोपाल काका एक बच्चे पर चिल्ला पड़े... फिर उन्होंने जो किया, सबका दिल जीत लिया।",
+      "story": "A boy playing cricket in the lane hits the ball onto Gopal Kaka's veranda and breaks the clay pot of the tulsi he had just repotted for Thakur ji. Tired and cold, Kaka shouts at him angrily, and the boy runs away crying. That evening Kaka cannot sing the aarti properly; even Laddu Gopal seems quiet to him. He walks to the boy's house with a handful of gud, says sorry in front of everyone and asks the boy to help him plant the tulsi in a new pot. Kaki teases that the old man has finally learnt what she always says: sorry is the strongest word.",
+      "sabak": "Sabak: galti badon se bhi hoti hai, maafi maangne mein umar nahi dekhi jaati.",
+      "sabak_hi": "सीख: गलती बड़ों से भी होती है, माफ़ी माँगने में उम्र नहीं देखी जाती।",
+      "question_hi": "आपने आख़िरी बार किसी छोटे से माफ़ी कब माँगी थी?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Village lane with kids playing cricket with a taped ball in winter afternoon light; Kaka's veranda with a broken clay pot and spilled soil around a tulsi plant; a small boy of about eight with a bat; evening aarti at the little mandir; Kaka at the boy's door holding gud; a new clay pot.",
+      "deity": "krishna"
+    },
+    {
+      "n": 17,
+      "id": "kaka-17-achanak-mehmaan",
+      "title": "Achanak Aaye Mehmaan",
+      "hook": "Ghar mein mutthi bhar chawal, aur aa gaye das mehmaan! Gopal Kaka ne kya jugaad kiya?",
+      "hook_hi": "घर में मुट्ठी भर चावल, और आ गए दस मेहमान! गोपाल काका ने क्या जुगाड़ किया?",
+      "story": "On a winter evening Kaki's brother arrives with his whole family, unannounced, and there is only a little rice and dal in the house. Kaki panics; Gopal Kaka laughs, 'Lalla ne mehmaan bheje hain, to intezaam bhi wahi karwayega.' He walks to the neighbours, not to beg, but to invite them too: 'Aaj sab saath mein khichdi khayenge.' One brings vegetables, another brings ghee, another brings potatoes to roast in the fire, and a big pot of khichdi bubbles on a wood fire in the courtyard. Everyone eats together on mats after offering the first bowl to Laddu Gopal, and the night turns into a little village feast.",
+      "sabak": "Sabak: mil-baantkar khaane se kami bhi poori hoti hai, aur khushi doguni.",
+      "sabak_hi": "सीख: मिल-बाँटकर खाने से कमी भी पूरी होती है, और ख़ुशी दोगुनी।",
+      "question_hi": "आपके घर की सबसे यादगार मिल-जुलकर खाई दावत कौन सी थी?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Winter evening in Kaka's courtyard; relatives arriving with bags and small kids; a huge brass pot of khichdi on a wood fire; neighbours bringing baskets of vegetables, a tin of ghee and potatoes; potatoes roasting in the embers; everyone on jute mats; a small bowl before Laddu Gopal.",
+      "deity": "krishna"
+    },
+    {
+      "n": 18,
+      "id": "kaka-18-cycle-puncture",
+      "title": "Cycle ki Puncture",
+      "hook": "Mandir jaate hue Gopal Kaka ki cycle puncture ho gayi... tabhi ek nanha bachcha dhakka lagane aaya!",
+      "hook_hi": "मंदिर जाते हुए गोपाल काका की साइकिल पंचर हो गई... तभी एक नन्हा बच्चा धक्का लगाने आया!",
+      "story": "Gopal Kaka is cycling to the village temple fair with a basket of til laddoos Kaki made for the prasad when his tyre goes flat on a lonely road. The slope is steep, he is tired, and for a moment he wants to turn back home. Then he says, 'Chal Lalla, dheere-dheere hi sahi,' and starts pushing. A small dark boy with a peacock feather in his hair appears and pushes from behind, chattering and giggling all the way up the hill; at the top, when Kaka turns to give him a laddoo, nobody is there (told as a gentle story moment, never as a real event). Kaka reaches the fair on time, and Kaki later teases that he found a free mechanic.",
+      "sabak": "Sabak: thakaan mein bhi himmat mat haaro, dheere-dheere hi sahi, chalte raho.",
+      "sabak_hi": "सीख: थकान में भी हिम्मत मत हारो, धीरे-धीरे ही सही, चलते रहो।",
+      "question_hi": "जब आप थककर हार मानने वाले थे, तब किसने आपका साथ दिया?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "A quiet village road on a winter afternoon climbing a gentle hill between yellow mustard fields; Kaka's old black bicycle with a flat tyre and a basket of til laddoos wrapped in red cloth; a small dark-complexioned village boy with a peacock feather in his hair pushing from behind (seen mostly from behind, in soft glow); an empty road at the top of the hill.",
+      "deity": "krishna"
+    },
+    {
+      "n": 19,
+      "id": "kaka-19-alaav-ke-paas",
+      "title": "Alaav ke Paas",
+      "hook": "Thandi raat, alaav ki aag, aur akele baithe Dinu Chacha... Gopal Kaka ne unhe kya diya?",
+      "hook_hi": "ठंडी रात, अलाव की आग, और अकेले बैठे दीनू चाचा... गोपाल काका ने उन्हें क्या दिया?",
+      "story": "On a winter night the village gathers around a bonfire; Gopal Kaka roasts peanuts and sweet potatoes and tells the children stories of Bal Krishna. He notices old Dinu Chacha sitting alone at a distance, quiet since his sons moved to the city. Kaka walks over with a handful of hot peanuts, brings him to the fire and asks him to tell the children how the village's first well was dug. The children love it, and Kaki makes everyone laugh by declaring that Dinu Chacha tells stories better than Kaka. Dinu Chacha laughs for the first time in months and promises to come every night, and Kaka tells Laddu Gopal at bedtime that today's best bhog was that laugh.",
+      "sabak": "Sabak: kisi akele ko apne ghere mein bula lena bhi badi seva hai.",
+      "sabak_hi": "सीख: किसी अकेले को अपने घेरे में बुला लेना भी बड़ी सेवा है।",
+      "question_hi": "आपके आस-पास कौन है, जिसे थोड़ी बातचीत की ज़रूरत है?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Winter night in the village square; a crackling bonfire (alaav); villagers wrapped in blankets; children sitting around Kaka; peanuts and sweet potatoes roasting in the embers; an old lonely man in a brown blanket and woollen cap sitting apart; stars and mist overhead.",
+      "deity": "krishna"
+    },
+    {
+      "n": 20,
+      "id": "kaka-20-pehalwan-ki-taakat",
+      "title": "Pehalwan ki Taakat",
+      "hook": "Gaon ke pehalwan ne Gopal Kaka ko lalkaara... par Kaka ne jo maanga, sunkar sab hans pade!",
+      "hook_hi": "गाँव के पहलवान ने गोपाल काका को ललकारा... पर काका ने जो माँगा, सुनकर सब हँस पड़े!",
+      "story": "Young wrestler Sheru is proud of his muscles and keeps showing off at the akhara; he teases thin Gopal Kaka, 'Kaka, haath milao, dekhein kisme dum hai!' Kaka laughs and accepts a different challenge: 'Taakat dikhani hai to Ramkali Amma ka gehun ka bora chakki tak pahuncha do, aur school ki giri diwar ki eentein jod do.' Sheru, not wanting to lose face in front of everyone, does it all. Amma blesses him with her hand on his head and the school children cheer, and Sheru finds that blessing sweeter than any trophy. That evening Kaka tells Laddu Gopal, 'Lalla, asli pehalwan woh hai jo doosron ka bojh uthaye,' and Kaki adds that Kaka's tongue is the strongest muscle in the village.",
+      "sabak": "Sabak: asli taakat woh hai, jo doosron ka bojh halka kare.",
+      "sabak_hi": "सीख: असली ताक़त वो है, जो दूसरों का बोझ हल्का करे।",
+      "question_hi": "आपकी कौन सी ताक़त किसी और के काम आ सकती है?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Village akhara with red earth in winter sun; a young muscular wrestler in a vest and dhoti; Kaka laughing with his hands on his hips; an old village woman with a big sack of wheat; a flour mill (chakki); a village school with a fallen low brick wall; cheering schoolchildren.",
+      "deity": "krishna"
+    },
+    {
+      "n": 21,
+      "id": "kaka-21-mele-mein-munna",
+      "title": "Mele mein Khoya Munna",
+      "hook": "Mele ki bheed mein rota hua ek nanha bachcha mila... Gopal Kaka ne uski maa ko kaise dhoondha?",
+      "hook_hi": "मेले की भीड़ में रोता हुआ एक नन्हा बच्चा मिला... गोपाल काका ने उसकी माँ को कैसे ढूँढा?",
+      "story": "At the winter fair Gopal Kaka and Kaki are choosing a tiny woollen cap for Laddu Gopal when they find a little boy crying, lost in the crowd. Kaka picks him up, buys him a jalebi so he stops crying, and learns only that his name is Munna and his mother wears a red shawl. Kaka climbs onto a stall bench with Munna on his shoulders and sings a loud bhajan so the whole fair turns to look, while Kaki laughs at his 'performance'. The mother hears, comes running and hugs her child. Kaka puts the little woollen cap on Munna's head instead and buys another one for Laddu Gopal, saying, 'Aaj Lalla ne apni topi apne dost ko de di.'",
+      "sabak": "Sabak: bheed mein koi akela dikhe, to rukkar uska haath thaamo.",
+      "sabak_hi": "सीख: भीड़ में कोई अकेला दिखे, तो रुककर उसका हाथ थामो।",
+      "question_hi": "क्या आप बचपन में कभी किसी मेले या बाज़ार में खो गए थे?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "A colourful winter village fair (mela) with a giant wheel, balloons and a jalebi stall; crowds in shawls; a crying boy of about four; Kaka carrying him on his shoulders and singing from a wooden bench; a mother in a red shawl running towards them; tiny woollen caps on a stall.",
+      "deity": "krishna"
+    },
+    {
+      "n": 22,
+      "id": "kaka-22-bhog-mein-der",
+      "title": "Bhog mein Der",
+      "hook": "Pehli baar Gopal Kaka Laddu Gopal ka bhog lagana bhool gaye... aur Kaki muskura rahi thi!",
+      "hook_hi": "पहली बार गोपाल काका लड्डू गोपाल का भोग लगाना भूल गए... और काकी मुस्कुरा रही थीं!",
+      "story": "A cold wind blows the thatch off a poor neighbour's hut, and Gopal Kaka spends the whole morning with the village men tying it back before the night dew. He comes home in the afternoon, suddenly remembers he never offered the midday bhog, and is upset with himself. Kaki smiles: she had offered it on his behalf and told Laddu Gopal, 'Tera Baba aaj tere hi kaam mein laga hai.' Kaka looks at the bhog plate and sees one small piece of roti broken off; Kaki shrugs, 'Shayad koi chooha... ya koi aur,' and both laugh (told as a gentle story moment, never as a real event). Kaka bows: 'Aaj seva bhi hui aur bhog bhi.'",
+      "sabak": "Sabak: zarooratmand ki madad karna bhi, Bhagwan ki seva hi hai.",
+      "sabak_hi": "सीख: ज़रूरतमंद की मदद करना भी, भगवान की सेवा ही है।",
+      "question_hi": "आपके हिसाब से सबसे बड़ी सेवा कौन सी है?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Windy winter morning; a poor neighbour's mud hut with its thatch blown off; Kaka and village men tying straw with ropes from a bamboo ladder; Kaka's home in the afternoon; Laddu Gopal's mandir with a bhog plate of roti, dal and gud with one small piece of roti missing; Kaki smiling.",
+      "deity": "krishna"
+    },
+    {
+      "n": 23,
+      "id": "kaka-23-kaka-ki-rasoi",
+      "title": "Kaki Bimaar, Kaka Rasoi Mein",
+      "hook": "Kaki ko sardi lag gayi, aur rasoi sambhali Gopal Kaka ne... jali roti ka kya hua?",
+      "hook_hi": "काकी को सर्दी लग गई, और रसोई सँभाली गोपाल काका ने... जली रोटी का क्या हुआ?",
+      "story": "Kaki catches a bad cold and the doctor tells her to rest for three days, so Gopal Kaka takes over the kitchen. His rotis come out in funny shapes, one burns completely, and the dal is far too salty; Kaki laughs and coughs at the same time. Kaka keeps the best roti for Laddu Gopal's bhog, gives Kaki the next best and quietly eats the burnt one himself. He gives her the doctor's medicine on time, makes ginger-tulsi kadha and sits by her bed telling Laddu Gopal stories loud enough for her to hear. On the third day Kaki is up again and declares Kaka's burnt roti the tastiest of all, 'kyunki usme seva ka namak tha'.",
+      "sabak": "Sabak: ghar walon ki seva bhi, Thakur ji ki hi seva hai.",
+      "sabak_hi": "सीख: घर वालों की सेवा भी, ठाकुर जी की ही सेवा है।",
+      "question_hi": "बीमारी में आपको किसके हाथ का खाना सबसे अच्छा लगता है?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Kaka's small kitchen with a smoky clay chulha; rotis in funny shapes and one burnt roti; a pot of dal; a steaming glass of kadha with tulsi leaves; Kaki resting on a charpai under a quilt with a woollen scarf around her head; medicine on a stool; Laddu Gopal's mandir in the corner.",
+      "deity": "krishna"
+    },
+    {
+      "n": 24,
+      "id": "kaka-24-chaandi-ki-bansuri",
+      "title": "Chaandi ki Bansuri",
+      "hook": "Gopal Kaka Laddu Gopal ki chaandi ki bansuri ke liye paise jod rahe the... phir kya hua?",
+      "hook_hi": "गोपाल काका लड्डू गोपाल की चाँदी की बाँसुरी के लिए पैसे जोड़ रहे थे... फिर क्या हुआ?",
+      "story": "For months Gopal Kaka has been saving coins in a clay gullak to buy a little silver flute for Laddu Gopal. On the day he sets out to buy it, he finds Gudiya, a bright girl from the village, crying outside the school because she cannot pay her exam fee or buy her books, and her father is away for work. Kaka quietly pays for her fee and books with his savings. At home he carves a small bamboo flute himself and places it in Laddu Gopal's hand; Kaki teases, 'Chaandi ki jagah baans?' That night Kaka dreams of his Lalla happily playing the bamboo flute (told as Kaka's dream), and wakes up smiling.",
+      "sabak": "Sabak: kisi bachche ki padhai sanwaarna, chaandi ke chadhave se bhi bada hai.",
+      "sabak_hi": "सीख: किसी बच्चे की पढ़ाई सँवारना, चाँदी के चढ़ावे से भी बड़ा है।",
+      "question_hi": "बचपन में किसने आपकी पढ़ाई में सबसे ज़्यादा मदद की थी?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "A clay gullak (piggy bank) full of coins; a small village jeweller's shop with a tiny silver flute in a glass case; a village girl of about twelve with a school bag in tears outside a rural school; Kaka carving a bamboo flute with a small knife on his veranda; Laddu Gopal holding a tiny bamboo flute; dreamy moonlight.",
+      "deity": "krishna"
+    },
+    {
+      "n": 25,
+      "id": "kaka-25-sabko-shukriya",
+      "title": "Sabko Shukriya",
+      "hook": "Gopal Kaka ne apne bailon ko bhi dhanyavaad kaha... Kaki boli, yeh kya naya shauk hai?",
+      "hook_hi": "गोपाल काका ने अपने बैलों को भी धन्यवाद कहा... काकी बोलीं, ये क्या नया शौक़ है?",
+      "story": "The mustard fields bloom yellow and Gopal Kaka's small field gives a good crop this winter. Instead of taking the credit, Kaka goes around thanking everyone: the bullocks with lumps of gud, the old well with a small diya, the neighbour who lent his plough, the boy who scared the birds away, and last of all Laddu Gopal with the first mustard flowers. Kaki laughs, 'Agli baar khet ke choohon ko bhi shukriya bol dena!' Kaka laughs back that the rats did leave some for them, so they deserve it too. That evening the neighbour, touched by the thanks, offers to help Kaka sow the next crop.",
+      "sabak": "Sabak: jo kuch bhi mila, usme sabka haath hai, isliye sabka shukriya karo.",
+      "sabak_hi": "सीख: जो कुछ भी मिला, उसमें सबका हाथ है, इसलिए सबका शुक्रिया करो।",
+      "question_hi": "आज आप किस एक इंसान को दिल से धन्यवाद कहना चाहेंगे?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Bright yellow mustard fields in winter sun; Kaka feeding lumps of jaggery to two white bullocks; an old village well with a small diya on its edge; a neighbour with a wooden plough; a boy with a tin can scaring birds; Laddu Gopal decorated with mustard flowers in the home mandir.",
+      "deity": "krishna"
+    },
+    {
+      "n": 26,
+      "id": "kaka-26-kaka-ko-inaam",
+      "title": "Kaka ko Inaam",
+      "hook": "Panchayat ne Gopal Kaka ko inaam diya... par manch par Kaka ne jo kiya, sab dekhte reh gaye!",
+      "hook_hi": "पंचायत ने गोपाल काका को इनाम दिया... पर मंच पर काका ने जो किया, सब देखते रह गए!",
+      "story": "At the winter village gathering, the panchayat honours Gopal Kaka with a shawl and a certificate for caring for the cows and the stray animals of the village. On the stage Kaka calls up Kaki, who cooks the extra rotis every day, and Raju, who carries the fodder, and puts the new shawl on Kaki's shoulders. Everyone claps; Kaki blushes and scolds him in a whisper that the microphone carries to the whole village, and everybody laughs. At home Kaka places the certificate at Laddu Gopal's feet: 'Kaam tera, naam mera? Na Lalla.'",
+      "sabak": "Sabak: taareef mile to apne saathiyon ko bhi aage rakho.",
+      "sabak_hi": "सीख: तारीफ़ मिले तो अपने साथियों को भी आगे रखो।",
+      "question_hi": "आपकी कामयाबी में किसका साथ सबसे बड़ा था?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Village panchayat gathering on a winter afternoon; a small stage decorated with marigold garlands; a microphone; villagers sitting on durries; a folded new shawl and a framed certificate; Kaki blushing in her yellow saree; young helper Raju; later the certificate at Laddu Gopal's feet in the home mandir.",
+      "deity": "krishna"
+    },
+    {
+      "n": 27,
+      "id": "kaka-27-namak-zyada",
+      "title": "Kaki ki Nayi Sabzi",
+      "hook": "Kaki ki nayi sabzi mein namak zyada tha... ab Gopal Kaka jhooth bolein ya sach?",
+      "hook_hi": "काकी की नई सब्ज़ी में नमक ज़्यादा था... अब गोपाल काका झूठ बोलें या सच?",
+      "story": "Kaki tries a new winter recipe of sarson ka saag, proudly offers a little to Laddu Gopal and then serves Gopal Kaka. It is far too salty. Kaka is in a funny fix: he looks at Laddu Gopal for help, coughs, and drinks three glasses of water while Kaki waits for praise. Then he says gently and honestly, 'Swaad bahut achha hai, bas namak thoda zyada hai. Kal saath mein banayein?' Kaki first pretends to be offended, then tastes it herself and bursts out laughing. The next day they cook it together, and Kaka offers a fresh bowl to Laddu Gopal: 'Lalla, kal wala maaf karna.'",
+      "sabak": "Sabak: sach bolo, par itne pyaar se ki sunne waale ka dil na dukhe.",
+      "sabak_hi": "सीख: सच बोलो, पर इतने प्यार से कि सुनने वाले का दिल न दुखे।",
+      "question_hi": "किसी अपने को सच बताना आपके लिए कब सबसे मुश्किल था?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Kaka's courtyard kitchen at lunchtime in winter; a bowl of green sarson ka saag with makki ki roti and a lump of white butter; three empty brass glasses of water; Kaka with watery eyes and a funny expression; Kaki with her hands on her hips; Laddu Gopal's small bhog bowl.",
+      "deity": "krishna"
+    },
+    {
+      "n": 28,
+      "id": "kaka-28-til-gud-mithas",
+      "title": "Til Gud ki Mithas",
+      "hook": "Kaki ne til-gud ke laddoo banaye, aur Gopal Kaka sabse pehle kise dene gaye?",
+      "hook_hi": "काकी ने तिल-गुड़ के लड्डू बनाए, और गोपाल काका सबसे पहले किसे देने गए?",
+      "story": "As kite season begins, Kaki makes til-gud laddoos, and Gopal Kaka keeps 'checking the taste' until she slaps his hand away. After offering the first laddoo to Laddu Gopal, Kaka sets out with a basket, but not to his friends first: he goes to the postman, the sweeper, the bus conductor and the school watchman, the people nobody remembers. Last of all he stops at the house of Hariya, with whom he quarrelled long ago over a field boundary, and holds out a laddoo: 'Til-gud lo, meetha bolo.' Hariya, surprised, hugs him. Kaki says the basket came back empty, but Kaka's heart came back full.",
+      "sabak": "Sabak: mithaas baanto, aur purani kadwaahat bhool jaao.",
+      "sabak_hi": "सीख: मिठास बाँटो, और पुरानी कड़वाहट भूल जाओ।",
+      "question_hi": "इस बार आप किस रूठे हुए अपने का मुँह मीठा कराना चाहेंगे?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Winter afternoon in Kaka's courtyard; Kaki rolling golden til-gud laddoos on a big brass plate; a woven basket covered with a red cloth; a village postman with a khaki bag; a sweeper with a broom; a bus conductor; a school watchman; an old neighbour at his gate; the first kites appearing in the sky.",
+      "deity": "krishna"
+    },
+    {
+      "n": 29,
+      "id": "kaka-29-patang-kabootar",
+      "title": "Patang aur Kabootar",
+      "hook": "Patang ki dor mein ulajh gaya ek kabootar... Gopal Kaka ne bachchon se kaun sa vaada liya?",
+      "hook_hi": "पतंग की डोर में उलझ गया एक कबूतर... गोपाल काका ने बच्चों से कौन सा वादा लिया?",
+      "story": "The village kids are flying kites from the rooftops ahead of Sankranti. A pigeon gets tangled in a sharp kite string and falls into Gopal Kaka's courtyard with a hurt wing. Kaka gently cuts the string, Kaki brings turmeric paste and a soft cloth, and they keep the pigeon in a straw basket near Laddu Gopal's mandir, feeding it grain. When the kids come asking for their kite, Kaka shows them the pigeon and they go quiet. He doesn't scold; he asks them to use plain cotton string and to keep their kites down early in the morning and at dusk, when birds fly home. A few days later the pigeon flies off from the rooftop while the kids cheer.",
+      "sabak": "Sabak: hamari khushi mein kisi bezubaan ko chot nahi lagni chahiye.",
+      "sabak_hi": "सीख: हमारी ख़ुशी में किसी बेज़ुबान को चोट नहीं लगनी चाहिए।",
+      "question_hi": "पतंग उड़ाते हुए आप पंछियों का ध्यान कैसे रखते हैं?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Village rooftops with colourful kites in a clear winter sky; a grey pigeon tangled in kite string in Kaka's courtyard; Kaka with small scissors; Kaki with a bowl of turmeric paste and a soft cloth; a straw-lined basket near the little mandir with Laddu Gopal; kids with kites and a reel of plain cotton thread; the pigeon flying off at sunset.",
+      "deity": "krishna"
+    },
+    {
+      "n": 30,
+      "id": "kaka-30-kaka-ka-bhajan",
+      "title": "Kaka ka Besura Bhajan",
+      "hook": "Gopal Kaka ka bhajan sur mein nahi tha... phir bhi ek nanha bachcha kyon naachne laga?",
+      "hook_hi": "गोपाल काका का भजन सुर में नहीं था... फिर भी एक नन्हा बच्चा क्यों नाचने लगा?",
+      "story": "At the village evening kirtan, a group from town sings beautifully with harmonium and tabla, and Gopal Kaka, who always sings off-key, sits quietly at the back. Kaki teases him, 'Aaj mat gaana, warna sab bhaag jayenge!' Back home at night, Kaka takes Laddu Gopal on his lap and sings his old village bhajan for him, off-key but full of love, clapping slowly. From the kitchen door Kaki sees the small shadow of a child dancing on the wall near the lamp, and then it is gone; she smiles and says nothing (told as a gentle story moment, never as a real event). The next morning, Kaki herself asks Kaka to sing for Lalla again.",
+      "sabak": "Sabak: Bhagwan sur nahi, dil ki pukaar sunte hain.",
+      "sabak_hi": "सीख: भगवान सुर नहीं, दिल की पुकार सुनते हैं।",
+      "question_hi": "कौन सा भजन आप दिल से गुनगुनाते हैं, चाहे सुर में हो या नहीं?",
+      "names": [
+        "गोपाल काका",
+        "लड्डू गोपाल",
+        "काकी"
+      ],
+      "look": "Village temple courtyard on a winter evening with a kirtan group playing harmonium, tabla and dholak; Kaka in his shawl at the back; then Kaka's dim home at night with an oil lamp; Kaka with Laddu Gopal on his lap, singing and clapping; the soft shadow of a small dancing child on the mud wall; Kaki peeping from the kitchen door.",
+      "deity": "krishna"
+    }
+  ]
+}

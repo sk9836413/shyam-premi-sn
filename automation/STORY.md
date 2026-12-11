@@ -1467,3 +1467,73 @@ day's facts / Ramayan Short (`JOB_SLOTS.sawaal.last`). Facebook: right after `fa
 
 **Judge it** (growth.md rows `sawaal gita` / `sawaal manas`) over its first 14 days against the facts / Ramayan Short
 (18 avg views, 23 Nov-6 Dec 2026).
+
+## 16. Our own characters: "Gopal Kaka Ki Seva" (slot `kaka` 12:00) and "Chintu Ki Seekh" (slot `chintu` 20:30) (job `facts`; owner, 11 Dec 2026)
+
+Owner, 11 Dec 2026: "kyo na ek khud ka bhakt character banay usse story bhi banway or count +1 kar de", then "Dono bna
+do 2 video kar do". Two **recurring characters of our own**, one Short each every day from 12 Dec 2026 (YouTube,
+Instagram, Facebook; outside the Shorts cap, each its own cap of 1; `scripts/char-series.mjs`). The point is that viewers
+**recognise them**: the same face, clothes, name and voice in every episode. Never another channel's character, name,
+catchphrase, look or format; nothing copied from any creator.
+
+**The characters (fixed; `node scripts/char-series.mjs show <kaka|chintu> <n>` prints the item with them):**
+- **Gopal Kaka** (`kaka`): a cheerful thin village man of about seventy who serves his small **Laddu Gopal** murti like his
+  own child (wakes him, feeds him bhog, talks to him; says "लाला", "ठाकुर जी"). **Kaki**, his wife, teases him warmly. A
+  gentle, funny-warm, very human bhakt: his goodness and faith carry the story. Sometimes a **leela** as a story moment
+  (a mysterious little boy in yellow helps and is gone; the bhog plate is found touched), never claimed as a real event.
+  `characters` = `{"bhakt": <Gopal Kaka>, "saathi": <Kaki>, "bhagwan": <Laddu Gopal>}` and `cast` =
+  `{"bhakt": "old-male", "saathi": "old-female", "bhagwan": "bal-bhagwan"}`, EXACTLY as the show command prints them.
+- **Chintu** (`chintu`): the same ten-year-old schoolboy and his **Mummy** as "Kalyug ke Bhagwan". A real modern kid
+  problem (homework lie, anger, phone, sharing, exam fear ...), Mummy tells **one well-known katha moment** that answers
+  it (the item's `katha`), Chintu changes. `characters` = `{"bhakt": <Chintu>, "saathi": <Mummy>}` (+ `"bhagwan"`: the
+  look of the katha's Bhagwan when the item's `katha.deity` is not "none", the picture rules below) and `cast` =
+  `{"bhakt": "child", "saathi": "female", "bhagwan": <fits katha.deity: krishna | bhagwan (Ram, Vishnu, Hanuman ji) |
+  mahadev | devi | ganesh>}`; with Bal forms never give the Bhagwan a line in the child's voice (two speakers never share
+  a voice: `scripts/speakers.mjs`).
+
+**The lists:** `automation/kaka-series.json` and `automation/chintu-series.json` (30 items each to start: `hook` /
+`hook_hi`, `story` = the outline to dramatise, `sabak` / `sabak_hi`, `question_hi`, `names`, `look`; Chintu's items add
+`katha` {label, deity, what, source, source_hi, verify, sources}). `node scripts/char-series.mjs check` checks them; worked
+in order; add items at the end (the plan warns when fewer than 7 are left).
+
+**When the job's prompt says "CHARACTER SERIES"**, follow this section. Gopal Kaka: it is OUR story, so no WebSearch is
+needed; tell the item's outline as a warm little play, add small human details, invent no numbers. Chintu: first check
+the katha moment and its source (WebSearch / WebFetch, 2 URLs, at least one not Wikipedia, a blog or a video site;
+the job refuses a Chintu Short written without one); tell only what the sources tell, a lokkatha as a lokkatha.
+
+**Beats (pinned, `"beat"` on every scene), 8-14 scenes with the end card, 50-88 s:**
+- Gopal Kaka: `hook` (1; the item's `hook_hi` / `hook` word for word over a warm close-up of Kaka, `chars` ["bhakt"]) ->
+  `ghar` (1-2; Kaka's morning seva / home) -> `mushkil` (1-3; the problem) -> `bharosa` (1-2; Kaka's choice from faith) ->
+  `leela` (1-2; the warm resolution; the first has `"reveal": true`) -> `sabak` (1; `"moral": true`, the item's `sabak_hi`
+  / `sabak` word for word) -> the end card.
+- Chintu: `hook` (1; close-up of Chintu) -> `ghar` (1-2) -> `mushkil` (1-2; the kid problem) -> `katha` (1-3; Mummy tells
+  the moment, pictures of the katha) -> `source` (1; `"source_line"` = `katha.source`, sub the same line, tts =
+  `katha.source_hi` word for word) -> `badlav` (1-2; Chintu changes; the first has `"reveal": true`) -> `sabak` -> the end card.
+- The end card (`"endcard": true`, no prompt): a jaikara (Kaka: जय श्री कृष्ण), the item's `question_hi` word for word,
+  the like, share and subscribe ask. A plain question: never "comment karein", "... likhein", "type karo".
+- The hook, source, sabak and end card are the **narrator's**. Dialogue: Kaka at least **2 lines** of his own; Chintu
+  at least **2** and Mummy at least **2**. Short natural lines (Kaka: "उठो लाला, देखो कितनी ठंड है, पहले गरम दूध पी लो!";
+  Kaki: "बस करो, लाला से ज़्यादा तो तुम बोलते हो!"; Chintu: "मम्मी, बस एक बार झूठ बोला था..."). A speaking character is in
+  its own picture (`chars`). Laddu Gopal may speak (gentle, playful, within the story). Nobody promises the viewer anything.
+
+**Fields:** as section 13 (the kahani Short) with: file `story/facts/<release>-<item id>.json`, slug `<release>-<item id>`,
+`"series"` = `"variant"` = `"slot"` = `"kaka"` or `"chintu"`, `"topic": "<item id>"`, `"publish_at"` as the job says
+(12:00 / 20:30), `"art": "3d"` and the 3D `style` of section 13, `"kicker": "Gopal Kaka Kahani <n>"` / `"Chintu Kahani <n>"`,
+`"playlist": "Gopal Kaka Ki Seva"` / `"Chintu Ki Seekh"`, `"title"` (the item title), `cover`, `deity` (Kaka: "Laddu Gopal
+(Shri Krishna)"), `summary`. `youtube_title`: **`<Roman, the name first> | <देवनागरी> | <kicker> #Shorts`** (Roman part
+max 48), e.g. "Gopal Kaka ki Shawl | गोपाल काका की शॉल | Gopal Kaka Kahani 1 #Shorts". `youtube_description`: 2-3
+Hinglish lines, a Devanagari line, Kaka: `Ye ek kalpanik kahani hai.` / Chintu: `Source: <katha.source>`, `Chitra AI
+dwara banaye gaye hain (sanketik). Awaaz AI se.`, the like/share/subscribe line, then `#bhakti #kahani` + `#gopalkaka` /
+`#chintukiseekh` + 1-2 subject tags. Chintu: `"source"` = `katha.source` and `facts` (the katha moment, 2 URLs); Kaka:
+no `source`, no `facts`. Instagram and Facebook captions as for every Short.
+
+**Hard rules (`scripts/char-rules.mjs`, run by `node scripts/validate.mjs`):** the characters and cast exactly the
+series'; the word-for-word lines; Gopal Kaka's story is never "sachchi ghatna" / "true story"; no number the item does
+not have; no cure, money or wealth miracles, no "scientific proof"; respect (Kaki's teasing is loving; nobody is
+humiliated, hit or mocked); no comment bait; no politics; **no Khatu Shyam ji / Barbarik** in these series; the picture
+rules of section 13 (Shri Krishna, Laddu Gopal, Shri Ram dark-complexioned; Hanuman ji clean-shaven; no text; no studio
+look). Modern objects are fine in Chintu's home (school bag, mobile phone), not in a katha picture.
+
+**QA (automatic, never loosened):** the Whisper name gate and the narration CER, the picture gate; validate with
+`node scripts/validate.mjs <file>`. Do not render, upload, commit or push.
+

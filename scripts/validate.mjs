@@ -26,6 +26,7 @@ const PLAYLISTS = ['Khatu Shyam ji ki Kathayein', 'Shiv ji ki Kathayein', 'Hanum
   'Ramayan Ke Rochak Tathya', // the Ramayan series (owner, 24 Nov 2026; STORY.md section 11)
   'Bhakt aur Bhagwan Ki Kahani', // the bhakt katha series (owner, 4 Dec 2026; STORY.md section 13)
   'Jab... | Pauranik Katha ke Bade Pal', // the "जब…" moment series (owner, 5 Dec 2026; STORY.md section 14)
+  'Gopal Kaka Ki Seva', 'Chintu Ki Seekh', // our own recurring characters (owner, 11 Dec 2026; STORY.md section 16)
   'Bhakt ka Sawaal', // a devotee's question, the Gita / Manas answer (owner, 9 Dec 2026; STORY.md section 15)
   // deity / festival playlists for search (1 Dec 2026): the daily Dadi darshan series and the Khatu Phalgun mela
   'Rani Sati Dadi ji ke Darshan', 'Dhandhan Dadi ji ke Darshan', 'Khatu Shyam Phalgun Mela'];
@@ -37,6 +38,7 @@ const PLAYLISTS = ['Khatu Shyam ji ki Kathayein', 'Shiv ji ki Kathayein', 'Hanum
 const NAMES = new RegExp('\\b(' + [
   'khatu', 'shyam', 'barbarik', 'moravi', 'shiv', 'shiva', 'mahadev', 'bholenath', 'shankar', 'neelkanth', 'hanuman', 'bajrang',
   'balaji', 'sankat ?mochan', 'ganesh', 'ganpati', 'ganesha', 'vinayak', 'gajanan', 'vishnu', 'narayan', 'hari', 'krishna',
+  'chintu', 'kaka', // our own characters (STORY.md section 16): their Shorts are named after them
   'kanha', 'kanhaiya', 'govind', 'gopal', 'bihari', 'radha', 'ram', 'rama', 'raghunath', 'sita', 'lakshman', 'lakshmi',
   'durga', 'maa', 'mata', 'devi', 'ambe', 'kali', 'santoshi', 'saraswati', 'parvati', 'gauri', 'shani', 'surya', 'sai',
   'ganga', 'yamuna', 'tulsi', 'dhanvantari', 'kuber', 'yamraj', 'chhathi', 'gajendra', 'markandeya', 'prahlad', 'narsimha',
@@ -281,6 +283,12 @@ if (s.format === 'facts') {
     const { checkJabSpec } = await import('./jab-rules.mjs');
     const { loadSeries } = await import('./jab-series.mjs');
     for (const p of checkJabSpec(s, loadSeries('.'))) problems.push(p);
+  } else if (['kaka', 'chintu'].includes(s.series)) {
+    // Gopal Kaka / Chintu (STORY.md section 16; scripts/char-rules.mjs): the fixed characters and voices, the item's hook,
+    // sabak and question word for word, the beats, the visual rules, fiction said as fiction, the katha sourced.
+    const { checkCharSpec } = await import('./char-rules.mjs');
+    const { loadSeries } = await import('./char-series.mjs');
+    for (const p of checkCharSpec(s, loadSeries(s.series, '.'))) problems.push(p);
   } else if (s.series === 'kahani') {
     // Bhakt aur Bhagwan Ki Kahani (STORY.md section 13; scripts/kahani-rules.mjs): the item's hook, source line and sabak
     // word for word, the beats, the question on the end card, no comment bait, no invented numbers, the visual rules.

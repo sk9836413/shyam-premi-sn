@@ -40,6 +40,7 @@ export function feedFormat(slug, spec, title = '') {
   if (/#facts/i.test(t) || /^facts/.test(f)) return 'facts';
   if (f === 'movie' || /Amar Katha Part|\bPart \d/i.test(t)) return 'movie';
   if (/^sawaal/.test(f)) return 'sawaal'; // Bhakt ka Sawaal (a Gita / Manas verse Short, not a katha)
+  if (/^(kaka|chintu)\b/.test(f)) return f.split(' ')[0]; // our own characters (char-series.mjs): their own rows
   if (/\b(Geet|Song|Bhajan)\b|भजन/i.test(t) || /bhajan/i.test(f)) return 'bhajan';
   if (/\b(Katha|Kahani)\b|कथा|कहानी/i.test(t)) return 'katha';
   if (/^noon/.test(f) || /-noon-/.test(slug)) return 'dadi-chhotu';

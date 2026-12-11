@@ -38,6 +38,7 @@ import { addDays, istToday, loadInputs, planDay, weekday } from './day-plan.mjs'
 import { align, cer, nameOccurrences, norm, RULES } from '../music/bhajan-batch.mjs';
 import { seriesState } from './ramayan-series.mjs';
 import { fileFor as kahaniFile, kahaniBrief, KAHANI_3D_FROM, KAHANI_AT, KAHANI_SLOT, PLAYLIST as KAHANI_PLAYLIST, seriesState as kahaniState, slugFor as kahaniSlug, KATHA_CUTOFF } from './kahani-series.mjs';
+import { CHARS, CHAR_SLOTS, charBrief, fileFor as charFile, KICKER as CHAR_KICKER, loadSeries as loadCharSeries, seriesState as charState, slugFor as charSlug } from './char-series.mjs';
 import { fileFor as jabFile, jabBrief, JAB_AT, JAB_SLOT, PLAYLIST as JAB_PLAYLIST, seriesState as jabState, slugFor as jabSlug } from './jab-series.mjs';
 import { buildSpec as sawaalSpec, fileFor as sawaalFile, loadSeries as sawaalItems, SAWAAL_AT, SAWAAL_CUTOFF, SAWAAL_SKIPS, SAWAAL_SLOT, seriesState as sawaalState, slugFor as sawaalSlug } from './sawaal-series.mjs';
 
@@ -171,7 +172,7 @@ export function factsHistory(root = '.') {
     if (!/^\d{4}-\d{2}-\d{2}-.+\.json$/.test(f)) continue;
     try {
       const s = JSON.parse(read(path.join(dir, f)));
-      if (s.series === 'kahani' || s.series === 'jab' || s.series === 'sawaal') continue; // Kahani / Jab... / Bhakt ka Sawaal: own slots and series, not facts Shorts
+      if (s.series === 'kahani' || s.series === 'jab' || s.series === 'sawaal' || CHAR_SLOTS.includes(s.series)) continue; // Kahani / Jab... / Bhakt ka Sawaal: own slots and series, not facts Shorts
       const i = out.findIndex((x) => x.slug === s.slug);
       const row = { date: s.release, slug: s.slug, topic: s.topic, variant: s.variant, art: s.art };
       if (i >= 0) out[i] = { ...out[i], ...row }; else out.push(row);
@@ -274,17 +275,22 @@ export const inKaggleWindow = (hm) => KAGGLE_WINDOWS.some(([a, b]) => hm >= a &&
 // Bhakt ka Sawaal (owner, 9 Dec 2026; scripts/sawaal-series.mjs): `last` = made after the other fresh slots of the day
 // (production first: its spec needs no writer, only Workers AI pictures and the voice).
 export const JOB_SLOTS = { [JAB_SLOT]: { at: JAB_AT, cutoff: '05:00' }, facts: { at: PUBLISH_AT, cutoff: '14:00' }, [KAHANI_SLOT]: { at: KAHANI_AT, cutoff: '10:00' },
-  [SAWAAL_SLOT]: { at: SAWAAL_AT, cutoff: SAWAAL_CUTOFF, last: true } };
+  [SAWAAL_SLOT]: { at: SAWAAL_AT, cutoff: SAWAAL_CUTOFF, last: true },
+  // the two character series (scripts/char-series.mjs; owner, 11 Dec 2026): made after every other fresh slot of the day
+  // (tier 2), so a new series never delays the established Shorts
+  ...Object.fromEntries(CHAR_SLOTS.map((c) => [c, { at: CHARS[c].at, cutoff: CHARS[c].cutoff, tier: 2 }])) };
+const tierOf = (js) => js.tier ?? (js.last ? 1 : 0);
+export const CHAR_SKIPS = 2; // pronunciation-gate skips of a day's character Short before the job leaves that day alone
 export const KAHANI_SKIPS = 2; // pronunciation-gate skips of a day's kahani Short before the job leaves that day alone
 export const JAB_SKIPS = 2; // the same for a day's jab Short
 /** The job slot a spec file of a day belongs to: `<day>-kahani-*` kahani, `<day>-jab-*` jab, `<day>-sawaal-*` sawaal,
  *  every other file facts. */
 export const fileSlot = (file, day) => (file.startsWith(`${day}-kahani-`) ? KAHANI_SLOT : file.startsWith(`${day}-jab-`) ? JAB_SLOT
-  : file.startsWith(`${day}-sawaal-`) ? SAWAAL_SLOT : 'facts');
+  : file.startsWith(`${day}-sawaal-`) ? SAWAAL_SLOT : CHAR_SLOTS.find((c) => file.startsWith(`${day}-${c}-`)) || 'facts');
 /** How often the Short of `day`'s `slot` failed the pronunciation gate (published.md "- <slug> | skipped: " lines; the
  *  slugs are <day>-jab-*, <day>-kahani-* and <day>-facts-*). */
 export const slotSkips = (pub, day, slot) => {
-  const pre = slot === JAB_SLOT ? 'jab' : slot === KAHANI_SLOT ? 'kahani' : slot === SAWAAL_SLOT ? 'sawaal' : 'facts';
+  const pre = slot === JAB_SLOT ? 'jab' : slot === KAHANI_SLOT ? 'kahani' : slot === SAWAAL_SLOT ? 'sawaal' : CHAR_SLOTS.includes(slot) ? slot : 'facts';
   return (pub.match(new RegExp(`^- ${day}-${pre}-\\S+ \\| skipped: `, 'gm')) || []).length;
 };
 
@@ -329,21 +335,22 @@ export function factsDue({ root = '.', today = istToday(), now = Date.now(), inp
       const up = plan.find((u) => u.slot === slot);
       // the daily katha Short (kahani / jab from 12 Dec 2026, kahani-series.mjs KATHA_FROM): its own
       // public time (the plan's) and a later same-day cutoff
-      const js = up?.ownCap ? { ...js0, at: up.at, cutoff: KATHA_CUTOFF } : js0;
+      // (a character Short: its own `cutoff` from the plan)
+      const js = up?.ownCap ? { ...js0, at: up.at, cutoff: up.cutoff || KATHA_CUTOFF } : js0;
       if (day === today && hm >= js.cutoff) continue;
       if (!up) { why.push(`${day}: no ${slot} slot`); continue; }
       if (new RegExp(`^${day} \\| ${slot} \\|`, 'm').test(log)) { why.push(`${day}: ${slot} already scheduled`); continue; }
       const f = files.find((x) => x.startsWith(`${day}-`) && fileSlot(x, day) === slot);
       // the series state counts spec files from the planned day on: a kept spec of an earlier day is not "made"
       const st = slot === JAB_SLOT ? jabState(root, undefined, day) : slot === KAHANI_SLOT ? kahaniState(root, undefined, day)
-        : slot === SAWAAL_SLOT ? sawaalState(root, undefined, day) : up.kind === 'ramayan' ? seriesState(root, undefined, day) : null;
+        : slot === SAWAAL_SLOT ? sawaalState(root, undefined, day) : CHAR_SLOTS.includes(slot) ? charState(slot, root, undefined, day) : up.kind === 'ramayan' ? seriesState(root, undefined, day) : null;
       const kept = !f && st?.next ? keptFor(st.next.id, day) : undefined;
       cands.push({ slot, js, up, skips: slotSkips(pub, day, slot), f, st, kept, ahead: hasPics(f || kept) });
     }
     // a slot that failed the gate never blocks the others; then a Short with pictures already made (kept after the
     // picture gate); then the earliest public time (the tightest cutoff) first
     // (a `last` slot, the Bhakt ka Sawaal Short, comes after the other fresh slots of the day)
-    cands.sort((a, b) => a.skips - b.skips || Number(b.ahead) - Number(a.ahead) || Number(Boolean(a.js.last)) - Number(Boolean(b.js.last)) || a.js.at.localeCompare(b.js.at));
+    cands.sort((a, b) => a.skips - b.skips || Number(b.ahead) - Number(a.ahead) || tierOf(a.js) - tierOf(b.js) || a.js.at.localeCompare(b.js.at));
     for (const { slot, up, skips, f, st, kept } of cands) {
       const kah = slot === KAHANI_SLOT;
       if (f) return { ...info(path.posix.join(SPEC_DIR, f)), skips, gpu };
@@ -366,6 +373,15 @@ export function factsDue({ root = '.', today = istToday(), now = Date.now(), inp
         const at = up.ownCap ? up.at : KAHANI_AT;
         return withTask({ mode: 'write', slot, release: day, publish_at: at, topic: st.next.id, variant: 'kahani', art: day < KAHANI_3D_FROM ? 'illustrated' : '3d', series: 'kahani',
           item: st.next.n, total: st.total, file: kahaniFile(day, st.next), slug: kahaniSlug(day, st.next), brief: kahaniBrief(st.next, st.total, day, at), skips, gpu });
+      }
+      if (CHAR_SLOTS.includes(slot)) {
+        // Gopal Kaka / Chintu (scripts/char-series.mjs): the next item of the series file, in order; the plan's time. A day
+        // whose Short failed the pronunciation gate CHAR_SKIPS times is left alone (the gate never loosens).
+        if (skips >= CHAR_SKIPS) { why.push(`${day}: the ${slot} Short failed the pronunciation gate ${skips} times`); continue; }
+        if (!st.next) { why.push(`${day}: the ${slot} series is complete`); continue; }
+        if (kept) return redated(kept, day, skips);
+        return withTask({ mode: 'write', slot, release: day, publish_at: up.at, topic: st.next.id, variant: slot, art: '3d', series: slot,
+          item: st.next.n, total: st.total, file: charFile(day, st.next), slug: charSlug(day, st.next), brief: charBrief(slot, st.next, st.total, day, up.at), skips, gpu });
       }
       if (slot === SAWAAL_SLOT) {
         // Bhakt ka Sawaal: the next item of automation/sawaal-bank.json, in order. Its spec is BUILT from the bank (no writer:
@@ -420,7 +436,14 @@ export function redateSpec(from, to, root = '.') {
 export function withTask(d) {
   const file = d.file || `${SPEC_DIR}/${d.release}-${d.topic}.json`;
   const slug = d.slug || `${d.release}-facts-${d.topic}`;
-  const task = d.series === 'jab'
+  const c = CHARS[d.series];
+  const task = c
+    ? `Write the next "${c.playlist}" character-series Short of Shyam Premi SN (made by the facts engine). Its release day (IST) is ${d.release}, public at ${d.publish_at}. ` +
+      `Item ${d.item}/${d.total} of ${c.file} (id "${d.topic}"; \`node scripts/char-series.mjs show ${d.series} ${d.item}\` prints it with the fixed characters and cast), art "3d", kicker "${CHAR_KICKER(d.series, d.item)}". ` +
+      `Follow automation/STORY.md section 16 "Our own characters" exactly (and "Spoken style" for every tts): the characters and cast exactly as given, the item's hook, sabak and question word for word` +
+      (c.web ? `; verify the katha moment and its source with WebSearch/WebFetch (2 URLs, at least one not Wikipedia or a blog), tell only what the source tells, say a folk story is a folk story` : `; it is our own story (say so in the description), never told as a true event`) +
+      `, never invent numbers or names. Write ${file} with slug ${slug}, playlist "${c.playlist}", make \`node scripts/validate.mjs <that file>\` pass, and change nothing else.`
+    : d.series === 'jab'
     ? `Write the next "Jab... Pauranik Katha" series Short of Shyam Premi SN (made by the facts engine). Its release day (IST) is ${d.release}, public at ${d.publish_at}. ` +
       `Item ${d.item}/${d.total} of automation/jab-series.json (id "${d.topic}"): read the whole item (hook, story, source, question, names, look, verify), art "${d.art}". ` +
       `Follow automation/STORY.md section 14 "Jab... Pauranik Katha" exactly (and section 2 for accuracy, "Spoken style" for every tts): verify the moment and its source with WebSearch/WebFetch ` +
@@ -819,6 +842,10 @@ function main() {
     }
     if (spec.series === 'sawaal') { // Bhakt ka Sawaal (scripts/sawaal-rules.mjs)
       import('./sawaal-rules.mjs').then(({ checkSawaalSpec }) => done(checkSawaalSpec(spec, sawaalItems('.'))));
+      return;
+    }
+    if (CHARS[spec.series]) { // Gopal Kaka / Chintu (scripts/char-rules.mjs)
+      import('./char-rules.mjs').then(({ checkCharSpec }) => done(checkCharSpec(spec, loadCharSeries(spec.series, '.'))));
       return;
     }
     if (spec.series === 'kahani') { // Bhakt aur Bhagwan Ki Kahani (scripts/kahani-rules.mjs)

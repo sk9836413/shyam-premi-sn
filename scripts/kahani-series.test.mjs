@@ -259,12 +259,13 @@ describe('the daily katha Short, kahani or jab (owner, 11 Dec 2026: "dono jagah 
       const d = addDays('2026-12-12', k);
       const p = planDay(d, i);
       const q = planDay(d, { ...i, kahani: { ...i.kahani, on: false }, jab: { ...i.jab, on: false } });
-      assert.ok(p.uploads.filter((u) => u.ownCap).length <= 1, d);
+      const katha = (u) => ['kahani', 'jab'].includes(u.slot) && u.ownCap; // (Gopal Kaka / Chintu have own caps too: char-series.mjs)
+      assert.ok(p.uploads.filter(katha).length <= 1, d);
       // (the weekly long kahani episode is left out: KAHANI=off stops it too)
       const yt = (x) => x.uploads.filter((u) => !u.ownCap && u.slot !== 'long').map((u) => `${u.slot} ${u.at}`);
       assert.deepEqual(yt(p), yt(q), d);
       assert.deepEqual(p.dropped, q.dropped, d);
-      const s = p.uploads.find((u) => u.ownCap);
+      const s = p.uploads.find(katha);
       if (s) assert.ok(!p.uploads.some((u) => u !== s && u.at === s.at), `${d}: ${s.slot} not at the same minute as another Short`);
     }
   });

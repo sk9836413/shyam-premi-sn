@@ -99,6 +99,7 @@ import { addSeries, allSeriesInputs, morningFallback, seriesTables } from './ser
 import { ramayanLogDates, seriesState } from './ramayan-series.mjs';
 import { KAHANI_AT, KAHANI_RANK, kahaniCandidate, kahaniLogDates, kahaniLongFor, kahaniShortsOf, seriesState as kahaniState, KATHA_ALT_AT } from './kahani-series.mjs';
 import { JAB_AT, JAB_RANK, jabCandidate, jabLogDates, seriesState as jabState } from './jab-series.mjs';
+import { CHARS, CHAR_SLOTS, charCandidate, charInputs } from './char-series.mjs';
 import { SAWAAL_AT, SAWAAL_ORDER, SAWAAL_RANK, sawaalCandidate, sawaalLogDates, seriesState as sawaalState } from './sawaal-series.mjs';
 
 const WEEKDAY = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
@@ -135,7 +136,8 @@ export const RAMAYAN_RANK = 3.5;
 export const JUKEBOXES = { chhath: { festival: 'chhath', bank: 'chhath' } };
 export const JUKEBOX_MIN_SONGS = 4;
 export const JUKEBOX_MIN_SECONDS = 100;
-export const AT = { status: '00:30', movie: '07:00', jab: JAB_AT, kahani: KAHANI_AT, kalyug: '14:30', sawaal: SAWAAL_AT, statusday: STATUSDAY_AT, morning: 'on render, ~10:30', long: '12:30', noon: '15:00', facts: '17:00', evening: '19:00', bhajan: '19:45', eve: '20:00' };
+export const AT = { status: '00:30', movie: '07:00', jab: JAB_AT, kahani: KAHANI_AT, kalyug: '14:30', sawaal: SAWAAL_AT, statusday: STATUSDAY_AT, morning: 'on render, ~10:30', long: '12:30', noon: '15:00', facts: '17:00', evening: '19:00', bhajan: '19:45', eve: '20:00',
+  kaka: CHARS.kaka.at, chintu: CHARS.chintu.at };
 // owner, 16 Nov 2026: movie > festival status > day status > darshan > Kailash / POV (series-plan.mjs 3.6 / 3.7) > facts
 export const PRIORITY = { movie: 0, status: 1, eve: 1, statusday: 1, morning: 2, evening: 3, kahani: KAHANI_RANK, jab: JAB_RANK, facts: 3.8, sawaal: SAWAAL_RANK, kalyug: 4, noon: 5, bhajan: 6 };
 // Dawn uploads (see the header): times and the long-video kinds that go out at dawn instead of 12:30. The day status
@@ -153,7 +155,7 @@ export function bhajanAt(slot, o = {}) {
   return { at, dawn: isDawnAt(at) };
 }
 // Time order of the slots (a tie-breaker: the plan is sorted by publish time, an "on render" morning counts as ~10:30)
-const ORDER = { status: 0, movie: 1, jab: 2.4, statusday: 3, morning: 4, long: 5, kahani: 5.5, noon: 6, kalyug: 5.8, sawaal: SAWAAL_ORDER, facts: 6.5, evening: 7, bhajan: 7.5, eve: 8 };
+const ORDER = { status: 0, movie: 1, jab: 2.4, statusday: 3, morning: 4, long: 5, kahani: 5.5, noon: 6, kalyug: 5.8, sawaal: SAWAAL_ORDER, facts: 6.5, evening: 7, bhajan: 7.5, eve: 8, kaka: 5.1, chintu: 8.5 };
 // Date-scoped override (automation/chhath-2026.json, owner 13 Nov 2026: Chhath bhajan Shorts 13-16 Nov and every upload
 // of those dates Chhath themed): `slots.<slot>` turns that slot into a bhajan Short (kind "bhajan", scripts/bhajan-short.mjs;
 // the extra `bhajan` slot only fits on EXTRA_UPLOAD_DAY), `long` replaces the long video's subject. Other dates: untouched.
@@ -207,6 +209,7 @@ export function loadInputs(root = '.') {
     kahani: { ...kahaniState(root), logged: kahaniLogDates(log), shorts: kahaniShortsOf(log) }, // Bhakt aur Bhagwan Ki Kahani (KAHANI=off pauses it)
     jab: { ...jabState(root), logged: jabLogDates(log) }, // Jab... Pauranik Katha (JAB=off pauses it)
     sawaal: { ...sawaalState(root), logged: sawaalLogDates(log) }, // Bhakt ka Sawaal (only with SAWAAL=on)
+    chars: charInputs(root, log), // Gopal Kaka / Chintu character series (KAKA=off / CHINTU=off pause one)
     library: bhajanLibrary(root) };
 }
 
@@ -386,6 +389,9 @@ export function planDay(date, inputs = {}) {
   // the cap; never on a movie or override day; a logged one counts first.
   const sawaal = sawaalCandidate(date, inputs, { wd, movie, override: ov });
   if (sawaal) cands.push(sawaal);
+  // Our own recurring characters (owner, 11 Dec 2026; scripts/char-series.mjs): Gopal Kaka 12:00 and Chintu 20:30 every
+  // day from CHAR_FROM, each outside the cap with its own cap of 1 (ownCap); never on a movie or override day.
+  for (const ch of CHAR_SLOTS) { const x = charCandidate(ch, date, inputs, { wd, movie, override: ov }); if (x) cands.push(x); }
   if (ram) cands.push(ram);
   else if (inputs.factsLogged?.has(date) || factsOn) {
     cands.push({ slot: 'facts', kind: 'facts', logged: Boolean(inputs.factsLogged?.has(date)), what: 'pauranik facts / rahasya Short (17:00, made the evening before; scripts/facts.mjs, STORY.md "Facts Shorts")' });
@@ -408,8 +414,8 @@ export function planDay(date, inputs = {}) {
   addSeries(date, inputs, { wd, movie, override: ov }, cands, cap, rank);
   const ranked = cands.map((c, i) => ({ c, i })).sort((a, b) => rank(a.c) - rank(b.c) || a.i - b.i).map((x) => x.c);
   const kept = ranked.slice(0, cap);
-  // not at the same minute as a planned Short: KATHA_ALT_AT (18:30) instead
-  for (const c of own) kept.push(kept.some((k) => (k.at || AT[k.slot]) === c.at) ? { ...c, at: KATHA_ALT_AT } : c);
+  // not at the same minute as a planned Short: its `alt` time (the katha Short KATHA_ALT_AT, 18:30) instead
+  for (const c of own) kept.push(kept.some((k) => (k.at || AT[k.slot]) === c.at) ? { ...c, at: c.alt || KATHA_ALT_AT } : c);
   const dropped = ranked.slice(cap).map((c) => c.slot);
   const long = longUpload(date, inputs, movie, ov);
   let noLong = '';
