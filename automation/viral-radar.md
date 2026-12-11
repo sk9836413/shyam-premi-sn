@@ -10,6 +10,45 @@ Which devotional Shorts are TRULY viral in India each week, and why (scripts/vir
 - Ideas go into the banks as "status": "idea" with a citation to verify (`node scripts/topic-banks.mjs promote`).
   Our own words only: titles and scripts of other channels are never copied.
 
+## Week of 2026-12-11
+
+Runs: 2026-12-05 daily, 2026-12-06 daily, 2026-12-07 sweep, 2026-12-08 daily, 2026-12-09 daily, 2026-12-10 daily, 2026-12-11 daily; quota used 2389 units (cap 900/day).
+
+### Top 10 truly viral references
+
+| # | Title | Channel | Views | x median | Age | Length | Hook | Format | Deity | Art / cover |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | [Monkey Hanuman bhakt 🙏 #monkey #hanuman #fyp #shorts](https://youtube.com/shorts/r_UwjaYvmmo) | Maya Manch iG | 12.1 L | 1335.2 | 1.7 d | 16 s | strange visual ("X क्या कर रहे हैं? 😱") | other | hanuman | real-photo: wide temple shot, monkey in red cloth beside a s |
+| 2 | [🌼🙏यही चमत्कार है खाटूश्याम बाबा का कृपा देखे श्यामबाबा की🙏 #shyam #](https://youtube.com/shorts/NLXNCrcIGF0) | Manish Kirar | 14.9 L | 1091.6 | 6.7 d | 12 s | संत / लोक देवता चमत्कार | other | khatu | real-photo: CCTV-style road still, red circle on a man, murt |
+| 3 | [जय दुर्गा मैया 🙏😭🥺 #sorts #jaimatadi #viralvideo #maadurga](https://youtube.com/shorts/gebCjbWDbqo) | Manish bhakti shorts  | 5.0 L | 1047 | 7 d | 11 s | name / plain | other | devi | cinematic: two crowned goddess figures underwater, bubbles,  |
+| 4 | [Jab Zid Pe Aa Gayi Parvati l Hanuman Ansh l Parvati Full Song l Shiv P](https://youtube.com/shorts/qFj6FWVVl_4) | Bhaktiadda214 | 20.1 L | 951.2 | 5 d | 11 s | जब… | loop | shiv | cinematic: woman cooking on a clay stove in a palace kitchen |
+| 5 | [har har Mahadev 🪷🧿📿🙏 #status #shorts](https://youtube.com/shorts/8aIF-kMoOZA) | Mahadev Power shorts | 5.4 L | 877.9 | 6.1 d | 10 s | emotional-motivational line | veer | shiv | real-photo: woman in red at a giant Shiva statue, crowd arou |
+| 6 | [राधा कृष्ण की रासलीला में पहुँचे महादेव / Radha Krishna Bhajan](https://youtube.com/shorts/Vn2bdrQrH4E) | Krishna Mahagatha | 10.0 L | 826.7 | 3.6 d | 22 s | फिर … ने जो किया… | kailash | shiv | cinematic: two bridal-costume figures, 2-line Hindi text ban |
+| 7 | [राधा की तमन्ना है, कान्हा मुझे मिल जाए ❤️  Radha Krishna Bhajan  Origi](https://youtube.com/shorts/heCuzgjEhSY) | 🌸vrindavan stories 🌸 | 8.9 L | 780.2 | 2.1 d | 11 s | emotional-motivational line | loop | krishna | cinematic: Krishna and Radha in a snowy forest, soft light,  |
+| 8 | [#जय# श्री #राम #जय #बालाजी #महाराज# जी #राम# राम #](https://youtube.com/shorts/BQyDYs61NkM) | Deepa Dubey 00 | 11.2 L | 752.1 | 1.5 d | 13 s | name / plain | other | hanuman | real-photo: face-cam bottom third, two monkeys before a lit  |
+| 9 | [🚩 / Ram Ji Ki Anguthi Ki Khoj / Jai Shri Ram #hanuman #jaishreeram](https://youtube.com/shorts/HsSbxtDjiTw) | BHAKTI MARG CG | 9.9 L | 736 | 5.6 d | 19 s | name / plain | katha | ram | cinematic: Ram with bow and Hanuman walking on a cloudy beac |
+| 10 | [Mahabharat ke in prernadayak dohon mein chhipa he Dharm karm Satya aur](https://youtube.com/shorts/Zrc1_OZyMhI) | Tasty Bites...😋 | 12.0 L | 718 | 6.6 d | 35 s | emotional-motivational line | other | krishna | illustrated: Krishna Vishwaroop, many faces behind, no text |
+
+### What's working
+
+- 156 truly viral devotional Shorts in 7 days (>= 100k or 30k in 3 days, >= 5x their channel's median).
+- Hooks: name / plain 103, emotional-motivational line 12, other question 10, रहस्य / secret 9.
+- Formats: other 73, katha 34, facts 22, loop 15; deities: krishna 44, ram 35, shiv 23, devi 21.
+- Art: cinematic 21, real-photo 13, illustrated 7, cartoon-3d 4; length: <=30 s 105, 121-180 s 22, 31-60 s 18, 61-120 s 11.
+- Best: "Monkey Hanuman bhakt 🙏 #monkey #hanuman #fyp #shorts" 12.1 L (1335.2x, strange visual ("X क्या कर रहे हैं? 😱")); "🌼🙏यही चमत्कार है खाटूश्याम बाबा का कृपा देखे श्यामबाबा की�" 14.9 L (1091.6x, संत / लोक देवता चमत्कार); "जय दुर्गा मैया 🙏😭🥺 #sorts #jaimatadi #viralvideo #maadurg" 5.0 L (1047x, name / plain).
+- New ideas in the banks (status "idea", citation to verify): facts:radar-parijat-satyabhama, facts:radar-ravan-shiv-stuti, facts:radar-kamdhenu-vishwamitra, kailash:radar-narmada-shiv-vardan, pov:radar-makhan-chori-maafi, facts:radar-ekadashi-devi-janm, facts:radar-mahakal-ujjain-raja, facts:radar-bojh-uthate-bhagwan, kailash:radar-ganesh-murti-jal, pov:radar-roop-nahi-bhaav, facts:radar-datta-mahur-raat, facts:radar-arjun-yudhishthir-talwar, facts:radar-brahma-sarovar-kyun, kailash:radar-sawan-pehli-kanwar, pov:radar-thali-jootha-anna, facts:radar-gandhari-patti, facts:radar-agastya-divya-baan, kailash:radar-kailash-pehli-chai, pov:radar-pehla-dhanyavad, facts:radar-kali-jeebh-kyun, facts:radar-khatu-mala-kyun, facts:radar-hanuman-seena-kyun, kailash:radar-chaupar-shiv-parvati, pov:radar-janmashtami-jaagran, facts:radar-shiv-shankh-jal, facts:radar-hanuman-sita-chudamani, facts:radar-vrindavan-bansi-kuan, kailash:radar-kulfi-ganesh-gayab, pov:radar-akele-raat-rona, facts:radar-ravan-naabhi-amrit, facts:radar-hanuman-moti-todkar, kailash:radar-mahadev-krishna-bhajan, pov:radar-jeev-mein-hari.
+
+### Consistently strong channels (median >= 40k: style to learn from, not outliers)
+
+- @itsakshaya: "Radha Shows Krishna a MAGIC TRICK! 🪄😂 Kanha Gets SHOCKED! " 8.3 L (channel median 3.9 L)
+- Jagdish Ghanchi Official: "राम आयेंगे😊🚩जय श्री राम🚩जय हनुमान🚩|| ​⁠ @Jagdish23 || #s" 3.4 L (channel median 1.6 L)
+- Priyansh Shukla: "जब भगवान वराह और महादेव के बीच हुआ प्रलयंकारी युद्ध! 😱 #fac" 17.9 L (channel median 7.3 L)
+- HINDU-SANATAN-70: "भारत के 5 ऐसे रहस्य जिनका जवाब आज तक विज्ञान नहीं दे पाया!#A" 5.3 L (channel median 2.9 L)
+- Kaalchakra Edits: "कर्ण के वध के बाद क्यों टूट गए अर्जुन? | Kaalchakra Edits | " 2.9 L (channel median 2.8 L)
+- GITAM RIT700: "द्रौपदी पर कीचक का हमला।✨️🕉🙏#mahabharat #sanatandharma #sh" 1.9 L (channel median 47k)
+- Nirmal Mahato Verse: "गुरु द्रोणाचार्य का असली रूप और भयंकर क्रोध! 😡🔥 | महाभारत " 1.6 L (channel median 1.4 L)
+- khatu shyam manona dham: "Mere Pyare Baba Ka Jannam Din Aa Gaya l 🙏🚩 #shyam #birthda" 1.1 L (channel median 15.2 L)
+
 ## Week of 2026-12-10
 
 Runs: 2026-12-04 daily, 2026-12-05 daily, 2026-12-06 daily, 2026-12-07 sweep, 2026-12-08 daily, 2026-12-09 daily, 2026-12-10 daily; quota used 2389 units (cap 900/day).

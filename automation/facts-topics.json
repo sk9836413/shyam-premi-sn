@@ -6560,6 +6560,64 @@
     "added": "2026-12-10"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-ravan-naabhi-amrit",
+   "p": 2,
+   "deity": "ram",
+   "name": "Ravan ki naabhi (amrit)",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "variant_only": "kyun",
+   "hook": "Ravan ki naabhi mein kya chhupa tha?",
+   "hook_hi": "रावण की नाभि में क्या छुपा था?",
+   "angle": "Valmiki Ramayan (Yuddha Kanda) and the Ramcharitmanas Lanka Kand tell how Ram's arrows struck Ravan yet he rose again; Vibhishan is said to have pointed to the navel as the place of his amrit. Check the Yuddha Kanda and Lanka Kand text for the navel telling before saying it, and say what the text says, nothing more.",
+   "cite": {
+    "work": "TODO: verify (Valmiki Ramayan, Yuddha Kanda: Ravan vadh; Ramcharitmanas Lanka Kand)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "ravan vadh",
+    "ram ravan yuddh"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-11",
+    "refs": [
+     "https://www.youtube.com/watch?v=3s6fZxHRzw0"
+    ],
+    "added": "2026-12-11"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-hanuman-moti-todkar",
+   "p": 2,
+   "deity": "hanuman",
+   "name": "Hanuman (moti)",
+   "playlist": "Hanuman ji ki Kathayein",
+   "label": "tradition",
+   "variant_only": "kyun",
+   "hook": "Hanuman ne moti todkar kya dhoonda?",
+   "hook_hi": "हनुमान जी ने मोती तोड़कर क्या ढूँढा?",
+   "angle": "Lok-katha: the pearls of the mala that Sita ji gave Hanuman ji were broken one by one, and the telling says he looked in each for Ram's name. This is a folk telling: say 'lok mein kaha jaata hai' and check Sundar Kand or Ramcharitmanas before naming any granth.",
+   "cite": {
+    "work": "TODO: verify (folk telling: find a printed source in Sundar Kand or Ramcharitmanas, or keep it as tradition only)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "Hanuman moti",
+    "Sita mala"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-11",
+    "refs": [
+     "https://youtube.com/shorts/BQyDYs61NkM"
+    ],
+    "added": "2026-12-11"
+   },
+   "status": "idea"
   }
  ]
 }
