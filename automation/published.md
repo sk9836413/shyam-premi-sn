@@ -611,3 +611,4 @@
 - 2026-12-11-sawaal-01-gussa | youtube: https://youtube.com/shorts/K2HNF2qybXA (public at 2026-12-11T10:00:00.000Z) | facts sawaal/cinematic, 38 s, made 10 Dec 18:58 IST | social: fb: https://www.facebook.com/reel/2085256298817998 (scheduled 2026-12-11T10:00:00.000Z) | ig: pending 2026-12-11T10:00:00.000Z
 - 2026-12-10-evening-eklingji-udaipur-darshan | instagram: https://www.instagram.com/reel/DgxRCk2BDba/
 - 2026-12-11-morning-shukravar-lakshmi | instagram: https://www.instagram.com/reel/DgyciFKzgbL/
+- 2026-12-11-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/Dgyf5xFAwd_/
