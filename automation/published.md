@@ -614,3 +614,4 @@
 - 2026-12-11-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/Dgyf5xFAwd_/
 - 2026-12-11-shyamkripa-shyam-baba-kripa | instagram: https://www.instagram.com/reel/Dgyja-ahqWh/
 - 2026-12-11-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/DgyttzjBbQj/
+- 2026-12-11-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/Dgy7Xn1g8Oi/
