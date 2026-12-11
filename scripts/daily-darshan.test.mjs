@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { KHATU_SLOTS, SERIES_FROM } from './daily-darshan.mjs';
+import { KHATU_SLOTS, SERIES_FROM, picName, recentPictureSets } from './daily-darshan.mjs';
 import { AI_PICS_LINE, DARSHAN_SUB_PILL, commentPillFor, subPillFor, DAILY_DARSHAN_AT, DAILY_DARSHAN_FROM, LEAD_MIN, NOTICE_HEADING, REAL_PICS_LINE, SERIES, SPECIALS, addNotice, buildSpec, dueSeries, itemsTsv, mixedPicsLine, realPhotosFor, specialFor } from './daily-darshan.mjs';
 import { fbSubject, fbVideoCaption } from './fb.mjs';
 import { kindOf } from './upload-guard.mjs';
@@ -319,5 +319,51 @@ describe('festival specials (Rani Sati Dadi Vivah Utsav, owner 1 Dec 2026)', () 
     assert.deepEqual(fbSubject(buildSpec('ranisati', '2026-12-03')).tags, ['#RaniSatiDadi', '#JaiDadiMaa', '#Jhunjhunu']);
     assert.deepEqual(fbSubject(buildSpec('dhandhan', '2026-12-03')).tags, ['#TidaGelaDadi', '#DhandhanDham', '#DhandhanwaliDadi']);
     assert.equal(fbSubject(buildSpec('shyamdaily', '2026-12-03')).kind, 'khatu');
+  });
+});
+
+describe('Dadi series: no exact picture trio twice (Instagram hid the repeats, owner 11 Dec 2026)', () => {
+  const names = (s) => s.scenes.map((x) => picName(x.image || x.real_still));
+  const key = (s) => [...names(s)].sort().join('|');
+  test('the 1-11 Dec history: tomorrow is a new trio and shares no picture with today (spec passes the history)', () => {
+    for (const slot of ['ranisati', 'dhandhan']) {
+      const recent = recentPictureSets(slot, '2026-12-12');
+      assert.equal(recent[0].date, '2026-12-11');
+      assert.ok(recent.length >= 10, `${slot}: ${recent.length} days of history`);
+      const s = buildSpec(slot, '2026-12-12', { recent });
+      assert.ok(!recent.some((r) => [...new Set(r.pics)].sort().join('|') === key(s)), `${slot}: ${names(s)} was used before`);
+      assert.equal(names(s).filter((x) => recent[0].pics.includes(x)).length, 0, `${slot}: shares a picture with 11 Dec`);
+      assert.equal(new Set(names(s)).size, 3);
+    }
+  });
+  test('60 days in a row: no trio within 30 days of itself, a new frame 0 every day, at most one picture of the day before', () => {
+    for (const slot of ['ranisati', 'dhandhan']) {
+      const recent = [];
+      let d = '2027-01-01';
+      for (let i = 0; i < 60; i++) {
+        const s = buildSpec(slot, d, { recent: [...recent] });
+        const n = names(s);
+        assert.equal(new Set(n).size, 3, `${slot} ${d}`);
+        if (recent[0]) {
+          assert.notEqual(n[0], recent[0].pics[0], `${slot} ${d}: same frame 0 as the day before`);
+          assert.ok(n.filter((x) => recent[0].pics.includes(x)).length <= 1, `${slot} ${d}: ${n} / ${recent[0].pics}`);
+        }
+        const k = key(s);
+        const last = recent.findIndex((r) => [...new Set(r.pics)].sort().join('|') === k);
+        assert.ok(last < 0 || last >= 29, `${slot} ${d}: ${n} repeats the trio of ${last + 1} days before`);
+        if (slot === 'ranisati') assert.match(s.scenes[0].image, /footage\/rani-sati-dadi\/owner-shringar-0[12]\.jpg$/);
+        else assert.match(s.scenes[0].image, /brand\/photo-bank\/dhandhan-sati-dadi\/(shrine-niche-close|dark-two-shrines-kalash|two-red-trishuls)\.jpg$/);
+        assert.ok(s.scenes.slice(1).every((x) => /brand\/photo-bank\//.test(x.image)));
+        recent.unshift({ date: d, pics: n });
+        d = new Date(Date.parse(`${d}T00:00:00Z`) + 864e5).toISOString().slice(0, 10);
+      }
+    }
+  });
+  test('no history = the plain day rotation (unchanged)', () => {
+    for (const slot of ['ranisati', 'dhandhan']) {
+      for (const d of DAYS) assert.deepEqual(names(buildSpec(slot, d, { recent: [] })), names(buildSpec(slot, d, { recent: [] })));
+    }
+    const s = buildSpec('dhandhan', '2026-12-04', { recent: [] });
+    assert.deepEqual(names(s), ['dark-two-shrines-kalash', 'chunari-gota-thali', 'dark-sanctum-kalash']); // what 4 Dec got
   });
 });

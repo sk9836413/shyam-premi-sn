@@ -188,7 +188,7 @@ export function ownerBankFor(bank, root = ROOT) {
   });
 }
 
-export function picturesFor(t, n, { stills, real = [], own = [] } = {}) {
+export function picturesFor(t, n, { stills, real = [], own = [], recent = [] } = {}) {
   if (t.real === 'shyam') {
     const list = stills || shyamStills({ face: false });
     // face stills interleaved by shringar (safed / gulab / ...), so a day mostly gets one of each; the rest = darbar / jyot
@@ -205,18 +205,82 @@ export function picturesFor(t, n, { stills, real = [], own = [] } = {}) {
   }
   const { rest } = t.pictures;
   const lead = [...t.pictures.lead, ...own];
-  const out = [lead[n % lead.length], rest[(2 * n) % rest.length], rest[(2 * n + 1) % rest.length]].map((p) => ({ kind: 'bank', ...p }));
   // frame 0 = a real photo when the temple has them (two or more: every day, rotating; one: every other day, so two
   // consecutive days never open on the same picture); the other two stay the AI bank's (labelled by number)
-  if (real.length >= 2 || (real.length === 1 && n % 2 === 0)) out[0] = { kind: 'real', ...real[n % real.length] };
-  return out;
+  const realLead = real.length >= 2 || (real.length === 1 && n % 2 === 0);
+  const firsts = realLead ? real.map((p) => ({ kind: 'real', ...p })) : lead.map((p) => ({ kind: 'bank', ...p }));
+  const f0 = n % firsts.length;
+  const out = [firsts[f0], ...[rest[(2 * n) % rest.length], rest[(2 * n + 1) % rest.length]].map((p) => ({ kind: 'bank', ...p }))];
+  if (!recent?.length) return out;
+  return freshTrio(out, firsts, f0, rest, recent);
+}
+
+/**
+ * Instagram stops showing a Reel whose three pictures are exactly an earlier Reel's (owner, 11 Dec 2026: the Dadi
+ * Reels got 2-9 views; Dhandhan fell from ~70 to ~8 on 4 Dec, the day its 3-day rotation first repeated 1 Dec's trio,
+ * Rani Sati from ~125 to ~8 on 9 Dec, the first exact repeat of 3 Dec; days sharing two of three pictures kept their
+ * reach). recent = the series' earlier days, newest first ({ pics: [picture names] }, recentPictureSets). Among every
+ * frame-0 picture x pair of the others, the trio chosen: does not open on the day before's frame 0, then is not a set
+ * used within the window (else the one used longest ago), then shares the fewest pictures with the day before, then
+ * overlaps least with the last 14 days, then is closest to the day's own rotation (no history = the rotation as it was).
+ * With today's banks that is ~30 days (Rani Sati: 2 real photos x 15 pairs) and ~45 days (Dhandhan) between repeats.
+ */
+export const picName = (p) => (p ? path.posix.basename(String(p).replace(/\\/g, '/')).replace(/\.(jpe?g|png|webp)$/i, '') : '');
+const nameOf = (p) => (p.kind === 'real' ? p.name : picName(p.file));
+const less = (a, b) => {
+  for (let k = 0; k < a.length; k++) if (a[k] !== b[k]) return a[k] < b[k];
+  return false;
+};
+function freshTrio(fallback, firsts, f0, rest, recent) {
+  const R = rest.length;
+  const prev = new Set(recent[0]?.pics || []);
+  const sets = recent.map((r) => [...new Set(r.pics)].sort().join('|'));
+  const near = recent.slice(0, 14).map((r) => new Set(r.pics));
+  const a0 = fallback[1] ? rest.indexOf(rest.find((p) => p.file === fallback[1].file)) : 0;
+  const b0 = fallback[2] ? rest.indexOf(rest.find((p) => p.file === fallback[2].file)) : 1;
+  const p0 = a0 * (R - 1) + (b0 > a0 ? b0 - 1 : b0);
+  let best = null;
+  let rank = 0;
+  for (let df = 0; df < firsts.length; df++) {
+    const first = firsts[(f0 + df) % firsts.length];
+    for (let dp = 0; dp < R * (R - 1); dp++, rank++) {
+      const p = (p0 + dp) % (R * (R - 1));
+      const i = Math.floor(p / (R - 1));
+      const j = p % (R - 1) >= i ? (p % (R - 1)) + 1 : p % (R - 1);
+      const trio = [first, { kind: 'bank', ...rest[i] }, { kind: 'bank', ...rest[j] }];
+      const names = trio.map(nameOf);
+      const key = [...names].sort().join('|');
+      const used = sets.indexOf(key);
+      const score = [firsts.length > 1 && names[0] === recent[0]?.pics[0] ? 1 : 0, used < 0 ? 0 : sets.length - used,
+        names.filter((x) => prev.has(x)).length, Math.max(0, ...near.map((s) => names.filter((x) => s.has(x)).length)), rank];
+      if (!best || less(score, best.score)) best = { trio, score };
+    }
+  }
+  return best ? best.trio : fallback;
+}
+
+/** The picture names each earlier day of a series used (story/published/<date>-<slot>-*.json), newest first, `days` back. */
+export function recentPictureSets(slot, date, { root = ROOT, days = 120 } = {}) {
+  const dir = path.join(root, 'story', 'published');
+  if (!fs.existsSync(dir)) return [];
+  const from = new Date(Date.parse(`${date}T00:00:00Z`) - days * 864e5).toISOString().slice(0, 10);
+  const re = new RegExp(`^(\\d{4}-\\d{2}-\\d{2})-${slot}-.+\\.json$`);
+  return fs.readdirSync(dir).map((f) => [f, re.exec(f)?.[1]]).filter(([, d]) => d && d < date && d >= from)
+    .sort((a, b) => b[1].localeCompare(a[1]) || a[0].localeCompare(b[0]))
+    .flatMap(([f, d]) => {
+      try {
+        const s = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+        const pics = (s.scenes || []).map((x) => picName(x.image || x.real_still)).filter(Boolean);
+        return pics.length ? [{ date: d, pics }] : [];
+      } catch { return []; }
+    });
 }
 
 /**
  * The status-loop spec of one series on one day. outDir = the folder the spec is written to (bank picture paths are
  * relative to it, as story/render-story.mjs resolves scene.image). stills = the real Khatu stills (tests).
  */
-export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily-darshan', 'work'), stills, real, own, root = ROOT } = {}) {
+export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily-darshan', 'work'), stills, real, own, recent, root = ROOT } = {}) {
   const sp = specialFor(slot, date);
   if (sp) return buildSpecial(sp, { outDir, root });
   const t = DAILY_THEMES[SERIES[slot]];
@@ -226,7 +290,10 @@ export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily
   const h = t.hooks[n % t.hooks.length];
   const hook = { hi: h.hi, say: noEmoji(h.hi).replace(/:/g, ',').replace(/!?$/, '!'), roman: h.roman };
   const texts = [t.lead[n % t.lead.length], t.lines[(2 * n) % t.lines.length], t.lines[(2 * n + 1) % t.lines.length]];
-  const pics = picturesFor(t, n, { stills, real: t.real ? [] : real ?? realPhotosFor(t.temple, root), own: t.real ? [] : own ?? ownerBankFor(t.bank, root) });
+  // the Dadi series: never the exact picture trio of an earlier day (freshTrio; `spec` passes the series' history,
+  // recentPictureSets; Khatu's real stills keep their rotation)
+  const pics = picturesFor(t, n, { stills, real: t.real ? [] : real ?? realPhotosFor(t.temple, root), own: t.real ? [] : own ?? ownerBankFor(t.bank, root),
+    recent: t.real ? [] : recent || [] });
   const motions = ['in', 'pan', 'out'];
   const scenes = pics.map((p, i) => {
     const sc = { ...texts[i], motion: motions[i], hold: STATUS_HOLD };
@@ -365,7 +432,7 @@ function main() {
   }
   if (cmd === 'spec') {
     const out = path.resolve(opt('--out'));
-    const spec = buildSpec(opt('--slot'), opt('--day'), { outDir: path.dirname(out) });
+    const spec = buildSpec(opt('--slot'), opt('--day'), { outDir: path.dirname(out), recent: recentPictureSets(opt('--slot'), opt('--day')) });
     fs.mkdirSync(path.dirname(out), { recursive: true });
     fs.writeFileSync(out, `${JSON.stringify(spec, null, 2)}\n`);
     console.log(JSON.stringify({ file: out, slug: spec.slug, title: spec.youtube_title, pictures: spec.scenes.map((s) => s.real_still || s.image) }));
