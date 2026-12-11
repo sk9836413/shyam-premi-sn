@@ -24,6 +24,15 @@ const SERIES_FIT = {
   facts: /rahasya|kyu|kyon|kaise|katha|ramayan|mahabharat|mandir|itihas|रहस्य|क्यों|कैसे|कथा|रामायण|इतिहास/i,
 };
 
+// What each series' writer should see first among the fitting phrases.
+const PREFER = {
+  kaka: /laddu|gopal|seva|krishna bhakt|लड्डू|गोपाल|सेवा/i,
+  chintu: /bach|kids|moral|seekh|story|ramayan|mahabharat|gita|बच्च|सीख|रामायण|महाभारत|गीता/i,
+  kahani: /bhakt|भक्त/i,
+  jab: /pauranik|ramayan|mahabharat|puran|पौराणिक|रामायण|महाभारत/i,
+  facts: /rahasya|kyu|kyon|itihas|रहस्य|क्यों|इतिहास/i,
+};
+
 /** The newest trend file on or before `day` (YYYY-MM-DD), at most MAX_AGE days old: { file, date } or null. */
 export function trendFile(day, root = '.') {
   const dir = path.join(root, 'automation/trends');
@@ -58,9 +67,15 @@ export function trendLine(series, day, root = '.') {
   if (!tf) return '';
   const p = parseTrends(fs.readFileSync(path.join(root, tf.file), 'utf8'));
   const fit = SERIES_FIT[series] || SERIES_FIT.facts;
+  const pref = PREFER[series] || PREFER.facts;
   const seen = new Set();
   const pick = (list, n) => list.filter((x) => x && !seen.has(x.toLowerCase()) && seen.add(x.toLowerCase())).slice(0, n);
-  const story = pick([...p.story.filter((x) => fit.test(x))], 8);
+  // story-like phrases first (kahani / katha / seva / bhakt / seekh), at most 2 per seed (same first two words)
+  const STORYLIKE = /kahani|kahaniy|katha|kathay|seva|bhakt|seekh|moral|story|कहानी|कथा|सेवा|भक्त|सीख/i;
+  const perSeed = new Map();
+  const story = pick(p.story.filter((x) => fit.test(x) && !/\b(song|dj|ringtone|status|kapde|dress|shringar|aarti|bhajan)\b|भजन|आरती|गाना/i.test(x))
+    .sort((a, b) => Number(pref.test(b)) - Number(pref.test(a)) || Number(STORYLIKE.test(b)) - Number(STORYLIKE.test(a)))
+    .filter((x) => { const k = x.toLowerCase().split(/\s+/).slice(0, 2).join(' '); const n = (perSeed.get(k) || 0) + 1; perSeed.set(k, n); return n <= 2; }), 8);
   const rec = pick(p.recommended.filter((r) => fit.test(`${r.roman} ${r.dev}`)).map((r) => (r.dev ? `${r.roman} / ${r.dev}` : r.roman)), 4);
   const rising = pick(p.rising.filter((x) => fit.test(x)), 4);
   const all = [...story, ...rec, ...rising];
