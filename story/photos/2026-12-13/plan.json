@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-13",
+  "weekday": "Ravivar",
+  "festival": null,
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-12-13T01:00:00.000Z",
+      "igAt": "2026-12-13T03:43:00.000Z",
+      "kind": "darshan",
+      "temple": "gangotri",
+      "templeName": "Gangotri Dham, Uttarakhand",
+      "category": "other",
+      "photos": [
+        {
+          "file": "footage/gangotri/commons-gangotri-temple-2007-15915f.jpg",
+          "credit": "Photo: envybalki, CC BY 2.0, via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Gangotri_temple_2007.jpg",
+          "licence": "CC BY 2.0",
+          "author": "envybalki",
+          "title": "File:Gangotri temple 2007.jpg"
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    },
+    {
+      "n": 2,
+      "fbAt": "2026-12-13T03:30:00.000Z",
+      "igAt": "2026-12-13T05:13:00.000Z",
+      "kind": "vichar",
+      "quote": 13,
+      "quoteText": {
+        "dev": "परहित सरिस धरम नहिं भाई।\nपर पीड़ा सम नहिं अधमाई॥",
+        "source": "रामचरितमानस (उत्तरकांड)",
+        "roman": "Parhit saris dharam nahin bhai",
+        "meaning": "Doosron ki bhalai jaisa koi dharm nahi, aur doosron ko dukh dene jaisa koi paap nahi."
+      },
+      "temple": "shyam-baba-pandal-darshan",
+      "templeName": "Shyam Baba asli darshan (pandal)",
+      "pandal": true,
+      "photos": [
+        {
+          "file": "footage/shyam-baba-pandal-darshan/safed-shringar-03.jpg",
+          "credit": "Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi",
+          "url": "",
+          "licence": "own",
+          "author": "Shyam Premi SN",
+          "title": "",
+          "focus": {
+            "x": 0.5,
+            "y": 0.45
+          },
+          "size": [
+            1080,
+            1920
+          ]
+        }
+      ],
+      "write": [
+        "caption",
+        "hashtags"
+      ]
+    }
+  ]
+}

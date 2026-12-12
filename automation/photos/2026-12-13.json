@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-13",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "gangotri",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/gangotri/commons-gangotri-temple-2007-15915f.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-13T01:00:00.000Z",
+      "igAt": "2026-12-13T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-13-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Jai Maa Gange, Har Har Mahadev.\nAaj ravivar ki subah Gangotri Dham ke darshan.\nमान्यता है कि Mahadev ki jataon se hokar Maa Ganga dharti par utri aur yahin unka udgam mana jata hai.\nHimalaya ki godh mein basa yeh dham char dham yatra ka ek pavitra padav hai.\nAapne Gangotri Dham ke darshan kab kiye the?\n\n📷 Photo: envybalki, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Gangotri_temple_2007.jpg\n\n#Gangotri #GangotriDham #MaaGanga #HarHarMahadev #Mahadev",
+      "fbCaption": "सुप्रभात 🙏 हर हर महादेव। क्या आपने कभी गंगोत्री धाम के दर्शन किए हैं?\nमान्यता है कि महादेव की जटाओं से होकर माँ गंगा धरती पर उतरीं।\nहिमालय की गोद में बसा यह पावन धाम चार धाम का एक पड़ाव है।\n\n📷 Photo: envybalki, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Gangotri_temple_2007.jpg\n\n#Mahadev #HarHarMahadev #Gangotri",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1639150741561223",
+        "scheduled": "2026-12-13T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-13T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": "shyam-baba-pandal-darshan",
+      "quote": 13,
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/shyam-baba-pandal-darshan/safed-shringar-03.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-13T03:30:00.000Z",
+      "igAt": "2026-12-13T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-13-2-1.jpg"
+      ],
+      "caption": "Aaj ka vichar 🪔\n\"परहित सरिस धरम नहिं भाई।\nपर पीड़ा सम नहिं अधमाई॥\"\n- रामचरितमानस (उत्तरकांड)\nMatlab: doosron ki bhalai jaisa koi dharm nahi, aur doosron ko dukh dene jaisa koi paap nahi.\nShyam Baba ke asli darshan, pandal ki sajavat.\nAaj aapne kisi ki kya madad ki?\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#JaiShreeShyam #KhatuShyam #AajKaVichar #Suvichar #Ramcharitmanas",
+      "fbCaption": "आज का विचार 🪔 इस विचार की कौन सी बात आज आपके मन को छू गई?\n“परहित सरिस धरम नहिं भाई। पर पीड़ा सम नहिं अधमाई॥” — रामचरितमानस (उत्तरकांड)\nDoosron ki bhalai jaisa koi dharm nahi, aur doosron ko dukh dene jaisa koi paap nahi.\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1639150804894550",
+        "scheduled": "2026-12-13T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-13T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
