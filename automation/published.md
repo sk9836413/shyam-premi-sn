@@ -653,3 +653,4 @@
 - 2026-12-12-shyamkripa-shyam-baba-kripa | instagram: https://www.instagram.com/reel/Dg1IIQaBVSV/
 - 2026-12-12-statusday-happy-vivah-panchami-advance | instagram: https://www.instagram.com/reel/Dg1LkIdpF8C/
 - 2026-12-12-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/Dg1SgSWtWau/
+- 2026-12-12-long-kahani-04-sudama-chawal | claim: 2026-12-12 long by run 48926739240.1 at 2026-12-12T04:34:46.888Z
