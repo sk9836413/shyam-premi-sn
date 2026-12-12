@@ -6618,6 +6618,92 @@
     "added": "2026-12-11"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-devi-solah-shringar",
+   "p": 2,
+   "deity": "devi",
+   "name": "Maa Durga",
+   "playlist": "Maa Durga aur Devi ki Kathayein",
+   "label": "tradition",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Maa ko solah shringar kyon?",
+   "hook_hi": "माँ को सोलह श्रृंगार क्यों?",
+   "angle": "Why the murti is dressed and jewelled: the sixteen shringar (vastra, mukut, bindi, kajal, bangles, mehndi) is temple and home tradition, not one shloka. Say 'parampara kehti hai', and check a puja manual or the Devi Mahatmya before naming any item.",
+   "cite": {
+    "work": "TODO: verify (tradition: Durga puja shringar practice; check a puja manual)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "solah shringar",
+    "maa durga"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-12",
+    "refs": [
+     "https://youtube.com/shorts/HrSxUnapgJY"
+    ],
+    "added": "2026-12-12"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-maa-tara-mahavidya",
+   "p": 2,
+   "deity": "devi",
+   "name": "Maa Tara",
+   "playlist": "Maa Durga aur Devi ki Kathayein",
+   "label": "scripture",
+   "hook": "Maa Tara kaun? Mahavidya ka raaz",
+   "hook_hi": "माँ तारा कौन? महाविद्या का रहस्य",
+   "angle": "The ten Mahavidyas named in the Devi Bhagavata or a tantra text (Kali, Tara, Shodashi, Bhuvaneshvari and the rest): Tara's place in the list and what the text says of her form. Read the list order and Tara's name in the text itself before voicing it.",
+   "cite": {
+    "work": "TODO: verify (likely Devi Bhagavata Purana or a Mahavidya text)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "maa tara",
+    "mahavidya"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-12",
+    "refs": [
+     "https://youtube.com/shorts/Jkbh16oe_Nc"
+    ],
+    "added": "2026-12-12"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-swayambhu-murti",
+   "p": 2,
+   "deity": "devi",
+   "name": "Swayambhu murti",
+   "playlist": "Mandir Itihas",
+   "label": "tradition",
+   "hook": "Swayambhu murti ka raaz kya hai?",
+   "hook_hi": "स्वयंभू मूर्ति का रहस्य क्या है?",
+   "angle": "A murti the temple calls swayambhu (found in the earth, not carved by hands): tell it as the temple's own tradition ('mandir ki parampara kehti hai'), never as a miracle promise. Check the temple's history page or a regional gazetteer for the place and name before telling.",
+   "cite": {
+    "work": "TODO: verify (temple tradition: the temple's own history or a regional gazetteer)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "swayambhu murti",
+    "mandir itihas"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-12",
+    "refs": [
+     "https://youtube.com/shorts/KH8xh_YnLfk"
+    ],
+    "added": "2026-12-12"
+   },
+   "status": "idea"
   }
  ]
 }

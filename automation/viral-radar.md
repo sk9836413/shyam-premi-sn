@@ -10,6 +10,45 @@ Which devotional Shorts are TRULY viral in India each week, and why (scripts/vir
 - Ideas go into the banks as "status": "idea" with a citation to verify (`node scripts/topic-banks.mjs promote`).
   Our own words only: titles and scripts of other channels are never copied.
 
+## Week of 2026-12-12
+
+Runs: 2026-12-06 daily, 2026-12-07 sweep, 2026-12-08 daily, 2026-12-09 daily, 2026-12-10 daily, 2026-12-11 daily, 2026-12-12 daily; quota used 2389 units (cap 900/day).
+
+### Top 10 truly viral references
+
+| # | Title | Channel | Views | x median | Age | Length | Hook | Format | Deity | Art / cover |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | [कांच के वस्त्र पहने माँ दुर्गा की अद्भुत मूर्ति#maa#maadurga#matarani#](https://youtube.com/shorts/HrSxUnapgJY) | BhaktiBits | 3.5 L | 1595.6 | 6.7 d | 19 s | name / plain | darshan | devi | murti-darshan: close-up of ivory murti face and jewelled blo |
+| 2 | [Monkey Hanuman bhakt 🙏 #monkey #hanuman #fyp #shorts](https://youtube.com/shorts/r_UwjaYvmmo) | Maya Manch iG | 12.1 L | 1335.2 | 1.7 d | 16 s | strange visual ("X क्या कर रहे हैं? 😱") | other | hanuman | real-photo: wide temple shot, monkey in red cloth beside a s |
+| 3 | [🌼🙏यही चमत्कार है खाटूश्याम बाबा का कृपा देखे श्यामबाबा की🙏 #shyam #](https://youtube.com/shorts/NLXNCrcIGF0) | Manish Kirar | 14.9 L | 1091.6 | 6.7 d | 12 s | संत / लोक देवता चमत्कार | other | khatu | real-photo: CCTV-style road still, red circle on a man, murt |
+| 4 | [जय दुर्गा मैया 🙏😭🥺 #sorts #jaimatadi #viralvideo #maadurga](https://youtube.com/shorts/gebCjbWDbqo) | Manish bhakti shorts  | 5.0 L | 1047 | 7 d | 11 s | name / plain | other | devi | cinematic: two crowned goddess figures underwater, bubbles,  |
+| 5 | [Jab Zid Pe Aa Gayi Parvati l Hanuman Ansh l Parvati Full Song l Shiv P](https://youtube.com/shorts/qFj6FWVVl_4) | Bhaktiadda214 | 20.1 L | 951.2 | 5 d | 11 s | जब… | loop | shiv | cinematic: woman cooking on a clay stove in a palace kitchen |
+| 6 | [कांच के वस्त्र पहने माँ दुर्गा की अद्भुत मूर्ति#maa#maadurga#matarani#](https://youtube.com/shorts/jL7c3udbrHY) | BhaktiBits | 2.1 L | 942.8 | 5.8 d | 16 s | name / plain | darshan | devi | murti-darshan: full statue in jewelled lehenga on a plate of |
+| 7 | [har har Mahadev 🪷🧿📿🙏 #status #shorts](https://youtube.com/shorts/8aIF-kMoOZA) | Mahadev Power shorts | 5.4 L | 877.9 | 6.1 d | 10 s | emotional-motivational line | veer | shiv | real-photo: woman in red at a giant Shiva statue, crowd arou |
+| 8 | [राधा कृष्ण की रासलीला में पहुँचे महादेव / Radha Krishna Bhajan](https://youtube.com/shorts/Vn2bdrQrH4E) | Krishna Mahagatha | 10.0 L | 826.7 | 3.6 d | 22 s | फिर … ने जो किया… | kailash | shiv | cinematic: two bridal-costume figures, 2-line Hindi text ban |
+| 9 | [#जय# श्री #राम #जय #बालाजी #महाराज# जी #राम# राम #](https://youtube.com/shorts/BQyDYs61NkM) | Deepa Dubey 00 | 11.2 L | 752.1 | 1.5 d | 13 s | name / plain | other | hanuman | real-photo: face-cam bottom third, two monkeys before a lit  |
+| 10 | [🚩 / Ram Ji Ki Anguthi Ki Khoj / Jai Shri Ram #hanuman #jaishreeram](https://youtube.com/shorts/HsSbxtDjiTw) | BHAKTI MARG CG | 9.9 L | 736 | 5.6 d | 19 s | name / plain | katha | ram | cinematic: Ram with bow and Hanuman walking on a cloudy beac |
+
+### What's working
+
+- 142 truly viral devotional Shorts in 7 days (>= 100k or 30k in 3 days, >= 5x their channel's median).
+- Hooks: name / plain 88, other question 10, emotional-motivational line 9, रहस्य / secret 8.
+- Formats: other 69, katha 26, facts 22, loop 9; deities: devi 36, ram 25, krishna 25, shiv 23.
+- Art: cinematic 22, real-photo 15, illustrated 7, murti-darshan 5; length: <=30 s 84, 121-180 s 25, 31-60 s 22, 61-120 s 11.
+- Best: "कांच के वस्त्र पहने माँ दुर्गा की अद्भुत मूर्ति#maa#maadurga" 3.5 L (1595.6x, name / plain); "Monkey Hanuman bhakt 🙏 #monkey #hanuman #fyp #shorts" 12.1 L (1335.2x, strange visual ("X क्या कर रहे हैं? 😱")); "🌼🙏यही चमत्कार है खाटूश्याम बाबा का कृपा देखे श्यामबाबा की�" 14.9 L (1091.6x, संत / लोक देवता चमत्कार).
+- New ideas in the banks (status "idea", citation to verify): facts:radar-ekadashi-devi-janm, facts:radar-mahakal-ujjain-raja, facts:radar-bojh-uthate-bhagwan, kailash:radar-ganesh-murti-jal, pov:radar-roop-nahi-bhaav, facts:radar-datta-mahur-raat, facts:radar-arjun-yudhishthir-talwar, facts:radar-brahma-sarovar-kyun, kailash:radar-sawan-pehli-kanwar, pov:radar-thali-jootha-anna, facts:radar-gandhari-patti, facts:radar-agastya-divya-baan, kailash:radar-kailash-pehli-chai, pov:radar-pehla-dhanyavad, facts:radar-kali-jeebh-kyun, facts:radar-khatu-mala-kyun, facts:radar-hanuman-seena-kyun, kailash:radar-chaupar-shiv-parvati, pov:radar-janmashtami-jaagran, facts:radar-shiv-shankh-jal, facts:radar-hanuman-sita-chudamani, facts:radar-vrindavan-bansi-kuan, kailash:radar-kulfi-ganesh-gayab, pov:radar-akele-raat-rona, facts:radar-ravan-naabhi-amrit, facts:radar-hanuman-moti-todkar, kailash:radar-mahadev-krishna-bhajan, pov:radar-jeev-mein-hari, facts:radar-devi-solah-shringar, facts:radar-maa-tara-mahavidya, facts:radar-swayambhu-murti, kailash:radar-haldi-pehredaar, pov:radar-nadi-phool-kinara.
+
+### Consistently strong channels (median >= 40k: style to learn from, not outliers)
+
+- Priyansh Shukla: "जब भगवान वराह और महादेव के बीच हुआ प्रलयंकारी युद्ध! 😱 #fac" 17.9 L (channel median 7.3 L)
+- HINDU-SANATAN-70: "भारत के 5 ऐसे रहस्य जिनका जवाब आज तक विज्ञान नहीं दे पाया!#A" 5.3 L (channel median 2.9 L)
+- Kaalchakra Edits: "कर्ण के वध के बाद क्यों टूट गए अर्जुन? | Kaalchakra Edits | " 2.9 L (channel median 2.8 L)
+- GITAM RIT700: "द्रौपदी पर कीचक का हमला।✨️🕉🙏#mahabharat #sanatandharma #sh" 1.9 L (channel median 47k)
+- Nirmal Mahato Verse: "गुरु द्रोणाचार्य का असली रूप और भयंकर क्रोध! 😡🔥 | महाभारत " 1.6 L (channel median 1.4 L)
+- khatu shyam manona dham: "Mere Pyare Baba Ka Jannam Din Aa Gaya l 🙏🚩 #shyam #birthda" 1.1 L (channel median 15.2 L)
+- CG Hindi Fact: "मां खुड़िया रानी मंदिर का रहस्य! 450 सीढ़ियां नीचे छिपा है म" 77k (channel median 46k)
+- FactJunction : "😱 काठमांडू के काल भैरव मंदिर का रहस्य! इस विशाल प्रतिमा को " 47k (channel median 92k)
+
 ## Week of 2026-12-11
 
 Runs: 2026-12-05 daily, 2026-12-06 daily, 2026-12-07 sweep, 2026-12-08 daily, 2026-12-09 daily, 2026-12-10 daily, 2026-12-11 daily; quota used 2389 units (cap 900/day).
