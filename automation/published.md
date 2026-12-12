@@ -651,3 +651,4 @@
 - 2026-12-12-morning-shanivar-shani-dev | instagram: https://www.instagram.com/reel/Dg1BUE6hPOm/
 - 2026-12-12-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/Dg1EskLz7fS/
 - 2026-12-12-shyamkripa-shyam-baba-kripa | instagram: https://www.instagram.com/reel/Dg1IIQaBVSV/
+- 2026-12-12-statusday-happy-vivah-panchami-advance | instagram: https://www.instagram.com/reel/Dg1LkIdpF8C/
