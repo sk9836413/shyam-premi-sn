@@ -662,3 +662,4 @@
 - 2026-12-13-morning-ravivar-surya-dev | claim: 2026-12-13 morning by run 48935000368.1 at 2026-12-12T05:44:52.876Z
 - 2026-12-13-morning-ravivar-surya-dev | youtube: https://youtube.com/shorts/ZUZSFpbRmdA (public at 2026-12-13T00:30:00.000Z) | status variant, made 12 Dec 11:15 IST | social: fb: https://www.facebook.com/reel/1886144862399052 (scheduled 2026-12-13T00:30:00.000Z) | ig: pending 2026-12-13T00:30:00.000Z
 - 2026-12-12-chintu-01-sach-ka-rath | skipped: pronunciation gate (only 1 name position(s) checked (needs 2: the narration names the deity)) 12 Dec 11:40 IST
+- 2026-12-12-shyamvachan-shyam-baba-anmol-vachan | instagram: https://www.instagram.com/reel/Dg1xaDIz5cH/
