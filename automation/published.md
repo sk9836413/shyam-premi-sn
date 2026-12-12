@@ -688,3 +688,4 @@
 - 2026-12-13-sawaal-03-result-ka-darr | youtube: https://youtube.com/shorts/K7qTPNzyb54 (public at 2026-12-13T10:00:00.000Z) | facts sawaal/cinematic, 40 s, made 12 Dec 19:29 IST | social: fb: https://www.facebook.com/reel/1965462958161809 (scheduled 2026-12-13T10:00:00.000Z) | ig: pending 2026-12-13T10:00:00.000Z
 - 2026-12-13-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 12 Dec 20:00 IST
 - 2026-12-13-chintu-01-sach-ka-rath | skipped: pronunciation gate (only 1 name position(s) checked (needs 2: the narration names the deity)) 12 Dec 20:27 IST
+- 2026-12-13-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 12 Dec 20:52 IST
