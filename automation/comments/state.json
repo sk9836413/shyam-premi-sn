@@ -216,13 +216,23 @@
    "reply": "आपके घर-आँगन में बाबा श्याम की कृपा बनी रहे। जय श्री श्याम 🙏",
    "source": "template",
    "replyId": "Ugz9pvbvIlE432DvUEh4AaABAg.AeH_WMsWGjIAeIsNNUNNsl"
+  },
+  "yt:UgyJVTmA_TxcRiXAiPt4AaABAg": {
+   "at": "2026-12-12T13:17:17.567Z",
+   "action": "replied",
+   "reply": "आप और आपके परिवार पर बाबा श्याम की कृपा बरसती रहे। हारे का सहारा, बाबा श्याम हमारा 🙏",
+   "source": "template",
+   "replyId": "UgyJVTmA_TxcRiXAiPt4AaABAg.AeJQ6mGZ-xYAeJtvsU5QHS"
+  },
+  "ig:18353556808285903": {
+   "at": "2026-12-12T13:17:35.026Z",
+   "action": "replied",
+   "reply": "Baba Shyam ki kripa se aapka har din mangalmay ho. Haare ka sahara, Baba Shyam hamara 🙏",
+   "source": "template",
+   "replyId": "18657178957016968"
   }
  },
  "recent": [
-  {
-   "text": "Baba Shyam aapke ghar mein sukh-shanti banaye rakhein. Jai Shree Shyam 🙏",
-   "at": "2026-12-04T13:17:13.167Z"
-  },
   {
    "text": "आपके घर-आँगन में बाबा श्याम की कृपा बनी रहे। हारे का सहारा, बाबा श्याम हमारा 🙏",
    "at": "2026-12-04T13:17:31.665Z"
@@ -298,6 +308,14 @@
   {
    "text": "आपके घर-आँगन में बाबा श्याम की कृपा बनी रहे। जय श्री श्याम 🙏",
    "at": "2026-12-12T03:44:28.068Z"
+  },
+  {
+   "text": "आप और आपके परिवार पर बाबा श्याम की कृपा बरसती रहे। हारे का सहारा, बाबा श्याम हमारा 🙏",
+   "at": "2026-12-12T13:17:17.567Z"
+  },
+  {
+   "text": "Baba Shyam ki kripa se aapka har din mangalmay ho. Haare ka sahara, Baba Shyam hamara 🙏",
+   "at": "2026-12-12T13:17:35.026Z"
   }
  ],
  "flags": [],
@@ -338,10 +356,10 @@
    "ig": 2
   },
   "2026-12-12": {
-   "yt": 1,
+   "yt": 2,
    "fb": 0,
-   "ig": 0
+   "ig": 1
   }
  },
- "lastRun": "2026-12-12T03:44:28.068Z"
+ "lastRun": "2026-12-12T13:17:35.026Z"
 }
