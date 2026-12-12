@@ -657,3 +657,4 @@
 - 2026-12-12-long-kahani-04-sudama-chawal | facebook: https://www.facebook.com/388779648425633/videos/1519536380075970 (scheduled 2026-12-12T07:00:00.000Z)
 - 2026-12-12-long-kahani-04-sudama-chawal | youtube: https://youtu.be/sFNXBj-Ux_E (public at 12:30 IST) | long 11:01, 94 scenes, render 18 min, 0 neurons
 - 2026-12-12-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/Dg1gKq9Cct_/
+- 2026-12-12-evening-kaila-devi-karauli-darshan | claim: 2026-12-12 evening by run 48935000368.1 at 2026-12-12T05:28:25.835Z
