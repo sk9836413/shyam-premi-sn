@@ -684,3 +684,4 @@
 - 2026-12-12-evening-kaila-devi-karauli-darshan | instagram: https://www.instagram.com/reel/Dg2ahunAajJ/
 - 2026-12-13-jab-05-krishna-pratigya-bhishma | claim: 2026-12-13 jab by run 48979844591.1 at 2026-12-12T13:46:49.228Z
 - 2026-12-13-jab-05-krishna-pratigya-bhishma | youtube: https://youtube.com/shorts/wJTtqaGErNk (public at 2026-12-13T12:30:00.000Z) | facts jab/cinematic, 50 s, made 12 Dec 19:17 IST | social: fb: https://www.facebook.com/reel/1484437647153318 (scheduled 2026-12-13T12:30:00.000Z) | ig: pending 2026-12-13T12:30:00.000Z
+- 2026-12-13-sawaal-03-result-ka-darr | claim: 2026-12-13 sawaal by run 48981629310.1 at 2026-12-12T13:59:37.388Z
