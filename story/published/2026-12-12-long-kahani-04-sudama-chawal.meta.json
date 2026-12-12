@@ -1,0 +1,85 @@
+{
+  "slug": "2026-12-12-long-kahani-04-sudama-chawal",
+  "seconds": 661.8,
+  "scenes": 94,
+  "chapters": [
+    {
+      "title": "Bhajan",
+      "start": 0
+    },
+    {
+      "title": "Sudama aur Krishna",
+      "start": 25
+    },
+    {
+      "title": "Sudama ka Ghar",
+      "start": 42.57
+    },
+    {
+      "title": "Patni ka Aagrah",
+      "start": 124.5
+    },
+    {
+      "title": "Dwarka ki Raah",
+      "start": 203.67
+    },
+    {
+      "title": "Krishna ka Swagat",
+      "start": 273.37
+    },
+    {
+      "title": "Mutthi Bhar Chawal",
+      "start": 363.4
+    },
+    {
+      "title": "Mahal ki Vapsi",
+      "start": 445.23
+    },
+    {
+      "title": "Sabak aur Jaikara",
+      "start": 528.3
+    },
+    {
+      "title": "Bhajan: Hare Krishna Ki Dhun",
+      "start": 602.77
+    }
+  ],
+  "images": 18,
+  "images_generated": 0,
+  "neurons": 0,
+  "render_seconds": 1098,
+  "real_photos": 0,
+  "ref_photos": 0,
+  "thumbnail_variants": {
+    "winner": "b",
+    "scores": [
+      {
+        "kind": "a",
+        "score": 74,
+        "contrast": 0.748,
+        "face": 0.36
+      },
+      {
+        "kind": "b",
+        "score": 82,
+        "contrast": 0.845,
+        "face": 0.39
+      }
+    ]
+  },
+  "bhajan": {
+    "id": "bhajan-2026w46-09-krishna",
+    "intro": [
+      0,
+      25
+    ],
+    "katha": [
+      25,
+      602.17
+    ],
+    "outro": [
+      602.77,
+      661.77
+    ]
+  }
+}

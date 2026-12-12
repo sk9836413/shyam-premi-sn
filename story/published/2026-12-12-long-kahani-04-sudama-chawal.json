@@ -1,0 +1,1000 @@
+{
+  "slug": "2026-12-12-long-kahani-04-sudama-chawal",
+  "format": "long",
+  "series": "kahani",
+  "topic": "kahani-04-sudama-chawal",
+  "art": "3d",
+  "title": "Sudama ke Chawal ki Poori Kahani",
+  "kicker": "Bhakt Kahani 4",
+  "playlist": "Bhakt aur Bhagwan Ki Kahani",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "style": "soft 3D animated family-film look of our own design, rounded friendly characters with big expressive eyes and gentle smiles, warm cinematic golden light, cozy traditional Indian village and palace setting, wide scene with the main subject in the middle, no text, no letters, no writing",
+  "hook": "Sudama ke chawal: poori kahani",
+  "source": "Shrimad Bhagavat Mahapuran, Skandh 10, Adhyay 80-81",
+  "deity": "Shri Krishna / Sudama",
+  "summary": "Bhakt Kahani 4 poori kahani: gareeb Sudama dost Shri Krishna ke liye chivda lekar Dwarka gaye; Krishna ne mutthi bhar prem se khaya (Bhagavat Mahapuran)",
+  "characters": {
+    "bhakt": "Sudama, a thin gentle poor Brahmin with big kind eyes, a short grey-streaked beard, worn white dhoti and shoulder cloth, a small cloth bundle in hand",
+    "bhagwan": "Shri Krishna, a graceful dark-complexioned king in yellow silk dhoti and golden crown with a peacock feather, big shining eyes, soft golden divine glow",
+    "saathi": "Sudama's wife, a slim kind village woman in a patched orange saree, hair in a bun, gentle worried eyes"
+  },
+  "cast": {
+    "bhakt": "old-male",
+    "bhagwan": "krishna",
+    "saathi": "female"
+  },
+  "thumbnail": {
+    "image": 1,
+    "focus": "center",
+    "text": "Sudama ke Chawal",
+    "hi": "सुदामा के चावल की कहानी"
+  },
+  "images": [
+    {
+      "prompt": "warm close-up portrait of thin Sudama, smiling gently with love, holding a small cloth bundle of flattened rice to his chest, soft golden light, no text, no letters",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "warm close-up of dark-complexioned Shri Krishna smiling with joy, a handful of flattened rice in his hand, thin Sudama beside him with happy tears, golden palace light, no text, no letters",
+      "chars": [
+        "bhagwan",
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "a tiny worn village hut at dusk, thin Sudama and his wife standing together by the door, an empty clay pot beside them, warm lamp light, no text, no letters",
+      "chars": [
+        "bhakt",
+        "saathi"
+      ]
+    },
+    {
+      "prompt": "a peaceful forest ashram of a sage with a huge banyan tree, a thatched hut, a glowing diya and two friendly schoolboys sitting together, soft morning light, no text, no letters",
+      "chars": []
+    },
+    {
+      "prompt": "Sudama's wife tying a few handfuls of flattened rice into an old cloth and handing the bundle to thin Sudama at the hut door, soft dawn light, no text, no letters",
+      "chars": [
+        "saathi",
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "thin Sudama walking a long dusty road toward a distant golden city, holding the cloth bundle close, a little shy and worried, warm cinematic light, no text, no letters",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "thin Sudama standing at the edge of the grand golden city of Dwarka, looking up at the shining palaces, humble and amazed, warm evening light, no text, no letters",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "dark-complexioned Shri Krishna rising from a royal bed in a palace chamber and hurrying with open arms to embrace thin Sudama, soft divine glow, no text, no letters",
+      "chars": [
+        "bhagwan",
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "dark-complexioned Shri Krishna washing thin Sudama's feet with his own hands in a brass basin, a queen gently fanning Sudama with a whisk, palace folk watching in wonder, no text, no letters",
+      "chars": [
+        "bhagwan",
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "dark-complexioned Shri Krishna and thin Sudama sitting side by side holding hands and smiling, remembering old days, soft lamp light in a palace hall, no text, no letters",
+      "chars": [
+        "bhagwan",
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "thin Sudama hiding the cloth bundle behind his back, ashamed, lowering his eyes in the palace hall while dark-complexioned Shri Krishna smiles warmly at him, no text, no letters",
+      "chars": [
+        "bhakt",
+        "bhagwan"
+      ]
+    },
+    {
+      "prompt": "dark-complexioned Shri Krishna lovingly taking the cloth bundle from thin Sudama's hands with a knowing smile, soft golden glow, no text, no letters",
+      "chars": [
+        "bhagwan",
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "a gentle queen Rukmini softly holding dark-complexioned Shri Krishna's hand as he reaches into the bundle again, thin Sudama watching with folded hands, palace light, no text, no letters",
+      "chars": [
+        "bhagwan",
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "thin Sudama resting peacefully at night in a beautiful palace guest chamber, a glowing lamp beside him, a calm happy smile, soft moonlight through the window, no text, no letters",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "thin Sudama leaving the palace gate at sunrise with folded hands, looking back thoughtfully, warm golden morning light, no text, no letters",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "thin Sudama standing before grand new palaces where his old hut was, his wife in fine jewels smiling at the gate, singers and musicians welcoming him, warm sunrise light, no text, no letters",
+      "chars": [
+        "bhakt",
+        "saathi"
+      ]
+    },
+    {
+      "prompt": "thin Sudama sitting calmly in prayer with folded hands beside a brass diya and a tulsi plant in his peaceful new home, soft warm light, no text, no letters",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "a grand ancient palm-leaf manuscript beside a brass diya and marigold flowers on a wooden stand, warm soft light, devotional still life, no text, no letters, no writing",
+      "chars": []
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Sudama aur Krishna",
+      "scenes": [
+        {
+          "img": 0,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "जब श्री कृष्ण ने सुदामा के मुट्ठी भर चावल प्रेम से खाए!",
+          "sub": "Jab Shri Krishna ne Sudama ke mutthi bhar chawal prem se khaye!"
+        },
+        {
+          "img": 1,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "यह है सुदामा और श्री कृष्ण की पूरी कहानी। एक गरीब दोस्त, और मुट्ठी भर चिवड़ा।",
+          "sub": "Yeh hai Sudama aur Shri Krishna ki poori kahani. Ek gareeb dost, aur mutthi bhar chivda."
+        },
+        {
+          "img": 5,
+          "focus": "bottom",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "इस कहानी में जानिए, द्वारका पहुँचकर सुदामा के साथ क्या हुआ।",
+          "sub": "Is kahani mein jaaniye, Dwarka pahunchkar Sudama ke saath kya hua."
+        }
+      ]
+    },
+    {
+      "title": "Sudama ka Ghar",
+      "scenes": [
+        {
+          "img": 2,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "सुदामा एक ब्राह्मण थे। श्री कृष्ण के बचपन के दोस्त।",
+          "sub": "Sudama ek Brahmin the. Shri Krishna ke bachpan ke dost."
+        },
+        {
+          "img": 3,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "दोनों ने गुरु संदीपनि के आश्रम में साथ पढ़ाई की थी।",
+          "sub": "Dono ne Guru Sandipani ke ashram mein saath padhai ki thi."
+        },
+        {
+          "img": 3,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "वहीं से दोनों की गहरी दोस्ती शुरू हुई।",
+          "sub": "Wahin se dono ki gehri dosti shuru hui."
+        },
+        {
+          "img": 3,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "गुरुकुल के वे दिन सादे थे, पर दोस्ती सच्ची थी। श्री कृष्ण और सुदामा का साथ अटूट था।",
+          "sub": "Gurukul ke woh din saade the, par dosti sachchi thi. Shri Krishna aur Sudama ka saath atoot tha."
+        },
+        {
+          "img": 3,
+          "focus": "center",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "समय के साथ दोनों के रास्ते अलग हुए। श्री कृष्ण द्वारका के राजा बने, और सुदामा अपने गाँव में रहे।",
+          "sub": "Samay ke saath dono ke raaste alag hue. Shri Krishna Dwarka ke raja bane, aur Sudama apne gaanv mein rahe."
+        },
+        {
+          "img": 3,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "आश्रम की कुटिया, बरगद की छाँव, और गुरु की सीख। वे दिन दोनों के दिल में बसे रहे।",
+          "sub": "Ashram ki kutiya, bargad ki chhaanv, aur guru ki seekh. Woh din dono ke dil mein base rahe."
+        },
+        {
+          "img": 2,
+          "focus": "bottom",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "समय बीता। सुदामा का घर बसा, पर घर में गरीबी साथ रही।",
+          "sub": "Samay beeta. Sudama ka ghar basa, par ghar mein gareebi saath rahi."
+        },
+        {
+          "img": 2,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "वे भगवान की भक्ति में मगन रहते थे। जो अपने आप मिल जाता, उसी में संतोष करते।",
+          "sub": "Woh Bhagwan ki bhakti mein magan rahte the. Jo apne aap mil jaata, usi mein santosh karte."
+        },
+        {
+          "img": 0,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "सुदामा ने कभी किसी से कुछ नहीं माँगा। न धन की चाह थी, न किसी और चीज़ की।",
+          "sub": "Sudama ne kabhi kisi se kuchh nahin maanga. Na dhan ki chaah thi, na kisi aur cheez ki."
+        },
+        {
+          "img": 2,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "bhakt",
+          "tts": "जो मिल जाए, वही प्रभु का प्रसाद है। मैं इसी में खुश हूँ।",
+          "sub": "Jo mil jaaye, wahi Prabhu ka prasad hai. Main isi mein khush hoon."
+        },
+        {
+          "img": 0,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "तंगी में भी उनके होंठों पर प्रभु का नाम रहता था। मन में कोई शिकायत नहीं थी।",
+          "sub": "Tangi mein bhi unke honthon par Prabhu ka naam rehta tha. Man mein koi shikayat nahin thi."
+        },
+        {
+          "img": 2,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "saathi",
+          "tts": "पर आज घर में पकाने को कुछ भी नहीं है।",
+          "sub": "Par aaj ghar mein pakane ko kuchh bhi nahin hai."
+        },
+        {
+          "img": 2,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "उस दिन घर में अन्न का एक दाना नहीं था। तब सुदामा की पत्नी ने एक बात कही। सुनिए आगे।",
+          "sub": "Us din ghar mein ann ka ek daana nahin tha. Tab Sudama ki patni ne ek baat kahi. Suniye aage.",
+          "teaser": true
+        }
+      ]
+    },
+    {
+      "title": "Patni ka Aagrah",
+      "scenes": [
+        {
+          "img": 4,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "saathi",
+          "tts": "आप अपने मित्र श्री कृष्ण के पास द्वारका जाइए। उनसे थोड़ी मदद माँग लीजिए।",
+          "sub": "Aap apne mitra Shri Krishna ke paas Dwarka jaaiye. Unse thodi madad maang lijiye."
+        },
+        {
+          "img": 4,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "bhakt",
+          "tts": "अरे, मैं कैसे माँगूँ? मुझे तो माँगना आता ही नहीं।",
+          "sub": "Arre, main kaise maangoon? Mujhe toh maangna aata hi nahin."
+        },
+        {
+          "img": 4,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "saathi",
+          "tts": "आप बस जाइए। अपने मित्र से मिल आइए।",
+          "sub": "Aap bas jaaiye. Apne mitra se mil aaiye."
+        },
+        {
+          "img": 2,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "पत्नी ने बार-बार कहा। आख़िर सुदामा मान गए।",
+          "sub": "Patni ne baar-baar kaha. Aakhir Sudama maan gaye."
+        },
+        {
+          "img": 0,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "सुदामा पहले हिचके थे। पर पत्नी की बात सुनकर दोस्त से मिलने का मन भी जाग उठा।",
+          "sub": "Sudama pehle hichke the. Par patni ki baat sunkar dost se milne ka man bhi jaag utha."
+        },
+        {
+          "img": 0,
+          "focus": "center",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "सुदामा ने सोचा, श्री कृष्ण के दर्शन होंगे। इससे बड़ा सौभाग्य क्या होगा!",
+          "sub": "Sudama ne socha, Shri Krishna ke darshan honge. Isse bada saubhagya kya hoga!"
+        },
+        {
+          "img": 0,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "bhakt",
+          "tts": "चलो, कुछ माँगने न सही, अपने कृष्ण को देखने तो चलूँ।",
+          "sub": "Chalo, kuchh maangne na sahi, apne Krishna ko dekhne toh chaloon."
+        },
+        {
+          "img": 0,
+          "focus": "bottom",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "उनके मन में बार-बार श्री कृष्ण की प्यारी मुस्कान घूम रही थी।",
+          "sub": "Unke man mein baar-baar Shri Krishna ki pyaari muskaan ghoom rahi thi."
+        },
+        {
+          "img": 4,
+          "focus": "center",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "लेकिन खाली हाथ कैसे जाएँ? पत्नी ने कहीं से कुछ मुट्ठी चिवड़ा माँगा।",
+          "sub": "Lekin khaali haath kaise jaayein? Patni ne kahin se kuchh mutthi chivda maanga."
+        },
+        {
+          "img": 4,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "saathi",
+          "tts": "पड़ोस में जितना मिला, उतना ले आई हूँ। बस इतना ही है, पर प्रेम से लाई हूँ।",
+          "sub": "Padosh mein jitna mila, utna le aayi hoon. Bas itna hi hai, par prem se laayi hoon."
+        },
+        {
+          "img": 4,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "saathi",
+          "tts": "लीजिए, यही हमारी तरफ़ से है। इसे अपने मित्र को भेंट कर दीजिए।",
+          "sub": "Leejiye, yahi hamaari taraf se hai. Ise apne mitra ko bhent kar deejiye."
+        },
+        {
+          "img": 5,
+          "focus": "bottom",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "सुदामा ने पत्नी को प्रणाम किया। फिर पोटली लेकर घर से निकल पड़े।",
+          "sub": "Sudama ne patni ko pranam kiya. Phir potli lekar ghar se nikal pade."
+        },
+        {
+          "img": 5,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "सुदामा ने चिवड़ा कपड़े में बाँधा और चल पड़े। आगे देखिए, द्वारका में उनके साथ क्या हुआ।",
+          "sub": "Sudama ne chivda kapde mein baandha aur chal pade. Aage dekhiye, Dwarka mein unke saath kya hua.",
+          "teaser": true
+        }
+      ]
+    },
+    {
+      "title": "Dwarka ki Raah",
+      "scenes": [
+        {
+          "img": 5,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "रास्ता लंबा था। धूल भरे पाँव, और सीने से लगी चिवड़े की पोटली।",
+          "sub": "Raasta lamba tha. Dhool bhare paanv, aur seene se lagi chivde ki potli."
+        },
+        {
+          "img": 5,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "bhakt",
+          "tts": "हे प्रभु, इतनी दूर आ गया। पता नहीं, मित्र मुझे पहचानेंगे भी या नहीं।",
+          "sub": "He Prabhu, itni door aa gaya. Pata nahin, mitra mujhe pehchaanenge bhi ya nahin."
+        },
+        {
+          "img": 5,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "पर उनके मन में बस कृष्ण से मिलने की खुशी थी।",
+          "sub": "Par unke man mein bas Krishna se milne ki khushi thi."
+        },
+        {
+          "img": 5,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "दिन ढलते रहे, पर सुदामा के क़दम नहीं रुके।",
+          "sub": "Din dhalte rahe, par Sudama ke kadam nahin ruke."
+        },
+        {
+          "img": 6,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "आख़िर सुदामा द्वारका पहुँच गए। सामने चमकता हुआ बड़ा नगर था।",
+          "sub": "Aakhir Sudama Dwarka pahunch gaye. Saamne chamakta hua bada nagar tha."
+        },
+        {
+          "img": 6,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "ऊँचे महल, चौड़ी गलियाँ, और हर तरफ़ खुशहाली। सुदामा की आँखें खुली की खुली रह गईं।",
+          "sub": "Unche mahal, chaudi galiyaan, aur har taraf khushhaali. Sudama ki aankhen khuli ki khuli reh gayeen."
+        },
+        {
+          "img": 6,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "bhakt",
+          "tts": "कहाँ मैं फटे कपड़ों वाला गरीब, और कहाँ यह राजा का नगर!",
+          "sub": "Kahan main phate kapdon wala gareeb, aur kahan yeh raja ka nagar!"
+        },
+        {
+          "img": 6,
+          "focus": "center",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "फिर भी मित्र से मिलने की चाह उन्हें आगे खींचती रही। उन्होंने पोटली और कसकर थाम ली।",
+          "sub": "Phir bhi mitra se milne ki chaah unhein aage kheenchti rahi. Unhone potli aur kaskar thaam li."
+        },
+        {
+          "img": 6,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "सुदामा रुक्मिणी जी के महल के पास पहुँचे।",
+          "sub": "Sudama Rukmini ji ke mahal ke paas pahunche."
+        },
+        {
+          "img": 6,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "वह महल बहुत सुंदर था। सुदामा सकुचाते हुए, धीरे-धीरे आगे बढ़े।",
+          "sub": "Woh mahal bahut sundar tha. Sudama sakuchate hue, dheere-dheere aage badhe."
+        },
+        {
+          "img": 6,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "उसी समय श्री कृष्ण ने दूर से अपने मित्र को आते देख लिया।",
+          "sub": "Usi samay Shri Krishna ne door se apne mitra ko aate dekh liya."
+        },
+        {
+          "img": 7,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "और फिर जो हुआ, उसे देखकर पूरा महल हैरान रह गया। देखिए आगे।",
+          "sub": "Aur phir jo hua, use dekhkar poora mahal hairaan reh gaya. Dekhiye aage.",
+          "teaser": true
+        }
+      ]
+    },
+    {
+      "title": "Krishna ka Swagat",
+      "scenes": [
+        {
+          "img": 7,
+          "focus": "top",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "श्री कृष्ण फौरन अपने पलंग से उठ खड़े हुए। चेहरे पर बड़ी खुशी थी।",
+          "sub": "Shri Krishna fauran apne palang se uth khade hue. Chehre par badi khushi thi."
+        },
+        {
+          "img": 7,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "bhagwan",
+          "tts": "मेरे मित्र! मेरे सुदामा! आज कितने दिनों बाद मिले हो!",
+          "sub": "Mere mitra! Mere Sudama! Aaj kitne dinon baad mile ho!",
+          "mood": "excitement"
+        },
+        {
+          "img": 7,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "उन्होंने सुदामा को अपनी बाँहों में भर लिया। सुदामा की आँखें भर आईं।",
+          "sub": "Unhone Sudama ko apni baahon mein bhar liya. Sudama ki aankhen bhar aayeen.",
+          "mood": "emotional"
+        },
+        {
+          "img": 7,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "bhakt",
+          "tts": "प्रभु, आप मुझे इतने प्रेम से गले लगा रहे हैं? मैं तो बहुत छोटा हूँ।",
+          "sub": "Prabhu, aap mujhe itne prem se gale laga rahe hain? Main toh bahut chhota hoon."
+        },
+        {
+          "img": 8,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "श्री कृष्ण ने सुदामा को अपने पलंग पर बैठाया। फिर अपने हाथों से उनके पैर धोए।",
+          "sub": "Shri Krishna ne Sudama ko apne palang par baithaya. Phir apne haathon se unke pair dhoye."
+        },
+        {
+          "img": 8,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "और उस जल को अपने सिर पर छिड़क लिया। सोचो, राजा होकर दोस्त के पाँव धो रहे हैं!",
+          "sub": "Aur us jal ko apne sir par chhidak liya. Socho, raja hokar dost ke paanv dho rahe hain!"
+        },
+        {
+          "img": 8,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "फिर धूप, दीप और तरह-तरह की भेंटों से सुदामा का सम्मान किया।",
+          "sub": "Phir dhoop, deep aur tarah-tarah ki bhenton se Sudama ka samman kiya."
+        },
+        {
+          "img": 8,
+          "focus": "center",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "रुक्मिणी जी पास खड़ी होकर, चँवर से सुदामा को हवा करने लगीं।",
+          "sub": "Rukmini ji paas khadi hokar, chanwar se Sudama ko hawa karne lageen."
+        },
+        {
+          "img": 8,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "महल के लोग हैरान थे। इतने साधारण कपड़ों वाले ब्राह्मण का ऐसा सम्मान!",
+          "sub": "Mahal ke log hairaan the. Itne saadhaaran kapdon wale Brahmin ka aisa samman!"
+        },
+        {
+          "img": 9,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "फिर श्री कृष्ण ने मित्र का हाथ थाम लिया। दोनों पुरानी बातें करने लगे।",
+          "sub": "Phir Shri Krishna ne mitra ka haath thaam liya. Dono purani baatein karne lage."
+        },
+        {
+          "img": 9,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "bhagwan",
+          "tts": "सुदामा, याद है? गुरु संदीपनि के आश्रम के वे दिन कितने प्यारे थे!",
+          "sub": "Sudama, yaad hai? Guru Sandipani ke ashram ke woh din kitne pyaare the!"
+        },
+        {
+          "img": 9,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "bhakt",
+          "tts": "हाँ कृष्ण, वे दिन भूलता नहीं। आपने हमेशा मुझे अपना मित्र ही माना।",
+          "sub": "Haan Krishna, woh din bhoolta nahin. Aapne hamesha mujhe apna mitra hi maana."
+        },
+        {
+          "img": 9,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "दोनों हँसते रहे, बातें करते रहे। पूरे महल में प्रेम ही प्रेम फैल गया।",
+          "sub": "Dono hanste rahe, baatein karte rahe. Poore mahal mein prem hi prem phail gaya."
+        },
+        {
+          "img": 9,
+          "focus": "center",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "सुदामा को लगा, जैसे समय थम गया हो। थकान और तंगी, सब कुछ भूल गए।",
+          "sub": "Sudama ko laga, jaise samay tham gaya ho. Thakaan aur tangi, sab kuchh bhool gaye."
+        }
+      ]
+    },
+    {
+      "title": "Mutthi Bhar Chawal",
+      "scenes": [
+        {
+          "img": 9,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "तभी श्री कृष्ण ने मुस्कुराकर एक सवाल पूछा। उसी से कहानी का मोड़ आया।",
+          "sub": "Tabhi Shri Krishna ne muskurakar ek sawaal poochha. Usi se kahani ka mod aaya.",
+          "teaser": true
+        },
+        {
+          "img": 10,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "bhagwan",
+          "tts": "मित्र, भाभी ने मेरे लिए घर से कुछ भेजा होगा ना? मुझे भी दिखाओ।",
+          "sub": "Mitra, bhabhi ne mere liye ghar se kuchh bheja hoga na? Mujhe bhi dikhao."
+        },
+        {
+          "img": 10,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "bhagwan",
+          "tts": "प्रेम से कोई मुझे पत्ता, फूल या जल भी दे, तो मैं उसे खुशी से अपनाता हूँ।",
+          "sub": "Prem se koi mujhe patta, phool ya jal bhi de, toh main use khushi se apnata hoon."
+        },
+        {
+          "img": 10,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "सुदामा का मन सकुचा गया। इतने बड़े राजा को यह साधारण चिवड़ा कैसे दें?",
+          "sub": "Sudama ka man sakucha gaya. Itne bade raja ko yeh saadhaaran chivda kaise dein?"
+        },
+        {
+          "img": 10,
+          "focus": "center",
+          "motion": "panl",
+          "speaker": "bhakt",
+          "tts": "नहीं, नहीं! यह तो बहुत मामूली है। मैं इसे कैसे दूँ?",
+          "sub": "Nahin, nahin! Yeh toh bahut maamooli hai. Main ise kaise doon?"
+        },
+        {
+          "img": 10,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "उन्होंने पोटली पीछे छिपा ली। नज़रें नीची कर लीं।",
+          "sub": "Unhone potli peechhe chhipa li. Nazarein neechi kar leen."
+        },
+        {
+          "img": 11,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "पर श्री कृष्ण तो हर दिल की बात जानते हैं। वे समझ गए कि सुदामा क्यों आए हैं।",
+          "sub": "Par Shri Krishna toh har dil ki baat jaante hain. Woh samajh gaye ki Sudama kyon aaye hain."
+        },
+        {
+          "img": 11,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "bhagwan",
+          "tts": "अच्छा! तो यह छिपाकर रखा है? यह तो मेरी सबसे प्यारी भेंट है!",
+          "sub": "Accha! Toh yeh chhipakar rakha hai? Yeh toh meri sabse pyaari bhent hai!"
+        },
+        {
+          "img": 11,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "और श्री कृष्ण ने प्रेम से वह पोटली खींच ली।",
+          "sub": "Aur Shri Krishna ne prem se woh potli kheench li."
+        },
+        {
+          "img": 1,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "पोटली खोली, और मुट्ठी भर चिवड़ा मुँह में रख लिया।",
+          "sub": "Potli kholi, aur mutthi bhar chivda munh mein rakh liya."
+        },
+        {
+          "img": 1,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "bhagwan",
+          "tts": "वाह! कितना स्वादिष्ट! इसमें तो सुदामा का सारा प्रेम भरा है!",
+          "sub": "Wah! Kitna swaadisht! Isme toh Sudama ka saara prem bhara hai!",
+          "mood": "excitement"
+        },
+        {
+          "img": 1,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "सुदामा बस देखते रह गए। उनकी आँखों में खुशी के आँसू थे।",
+          "sub": "Sudama bas dekhte reh gaye. Unki aankhon mein khushi ke aansoo the.",
+          "mood": "emotional"
+        },
+        {
+          "img": 12,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "श्री कृष्ण ने दूसरी मुट्ठी उठानी चाही। तभी… आगे देखिए, क्या हुआ।",
+          "sub": "Shri Krishna ne doosri mutthi uthani chaahi. Tabhi... aage dekhiye, kya hua.",
+          "teaser": true
+        },
+        {
+          "img": 12,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "रुक्मिणी जी ने उनका हाथ थाम लिया। वे उन्हें रोकने लगीं।",
+          "sub": "Rukmini ji ne unka haath thaam liya. Woh unhein rokne lageen."
+        }
+      ]
+    },
+    {
+      "title": "Mahal ki Vapsi",
+      "scenes": [
+        {
+          "img": 13,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "उस रात सुदामा श्री कृष्ण के महल में ही रुके।",
+          "sub": "Us raat Sudama Shri Krishna ke mahal mein hi ruke."
+        },
+        {
+          "img": 13,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "उन्हें लगा, जैसे वे सीधे भगवान के धाम में पहुँच गए हों।",
+          "sub": "Unhein laga, jaise woh seedhe Bhagwan ke dham mein pahunch gaye hon."
+        },
+        {
+          "img": 13,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "bhakt",
+          "tts": "मैंने तो कुछ माँगा भी नहीं, फिर भी प्रभु ने मुझे अपना बना लिया।",
+          "sub": "Maine toh kuchh maanga bhi nahin, phir bhi Prabhu ne mujhe apna bana liya."
+        },
+        {
+          "img": 13,
+          "focus": "center",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "उस रात सुदामा ने मन ही मन धन्यवाद किया। मन में कोई माँग नहीं थी, बस शांति थी।",
+          "sub": "Us raat Sudama ne man hi man dhanyavaad kiya. Man mein koi maang nahin thi, bas shaanti thi."
+        },
+        {
+          "img": 13,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "श्री कृष्ण के प्रेम की छाँव में उन्हें गहरी नींद आई।",
+          "sub": "Shri Krishna ke prem ki chhaanv mein unhein gehri neend aayi."
+        },
+        {
+          "img": 14,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "सुबह हुई। सुदामा ने कृष्ण से विदा ली और घर की ओर चल पड़े।",
+          "sub": "Subah hui. Sudama ne Krishna se vida li aur ghar ki or chal pade."
+        },
+        {
+          "img": 14,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "रास्ते भर वे यही सोचते रहे, कृष्ण ने मेरा कितना मान किया।",
+          "sub": "Raaste bhar woh yahi sochte rahe, Krishna ne mera kitna maan kiya."
+        },
+        {
+          "img": 14,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "bhakt",
+          "tts": "मैंने कुछ भी नहीं माँगा। पर कृष्ण का प्रेम ही मेरा सबसे बड़ा धन है।",
+          "sub": "Maine kuchh bhi nahin maanga. Par Krishna ka prem hi mera sabse bada dhan hai."
+        },
+        {
+          "img": 14,
+          "focus": "center",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "पर सुदामा को क्या पता था, घर पर एक और अचरज उनकी राह देख रहा है।",
+          "sub": "Par Sudama ko kya pata tha, ghar par ek aur acharaj unki raah dekh raha hai.",
+          "teaser": true
+        },
+        {
+          "img": 15,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "जब वे अपने गाँव पहुँचे, तो टूटी झोपड़ी कहीं दिखी ही नहीं।",
+          "sub": "Jab woh apne gaanv pahunche, toh tooti jhopdi kahin dikhi hi nahin."
+        },
+        {
+          "img": 15,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "उसकी जगह सुंदर महल खड़े थे। गाने-बजाने वाले लोग उनका स्वागत कर रहे थे।",
+          "sub": "Uski jagah sundar mahal khade the. Gaane-bajaane wale log unka swagat kar rahe the."
+        },
+        {
+          "img": 15,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "saathi",
+          "tts": "आइए, स्वामी! यह सब श्री कृष्ण की कृपा से हुआ है।",
+          "sub": "Aaiye, Swami! Yeh sab Shri Krishna ki kripa se hua hai."
+        },
+        {
+          "img": 15,
+          "focus": "center",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "सुदामा की पत्नी सुंदर गहनों से सजी, प्रेम और आदर से उन्हें लेने आईं।",
+          "sub": "Sudama ki patni sundar gehnon se saji, prem aur aadar se unhein lene aayeen."
+        },
+        {
+          "img": 15,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "bhakt",
+          "tts": "यह सब कृष्ण की कृपा है। मैंने तो बस मुट्ठी भर चिवड़ा दिया था।",
+          "sub": "Yeh sab Krishna ki kripa hai. Maine toh bas mutthi bhar chivda diya tha."
+        }
+      ]
+    },
+    {
+      "title": "Sabak aur Jaikara",
+      "scenes": [
+        {
+          "img": 16,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "इसके बाद सुदामा के पास बहुत धन था, पर मन में लालच नहीं आया।",
+          "sub": "Iske baad Sudama ke paas bahut dhan tha, par man mein laalach nahin aaya."
+        },
+        {
+          "img": 16,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "वे हर दिन बस श्री कृष्ण का नाम और उनके गुण गाते रहे।",
+          "sub": "Woh har din bas Shri Krishna ka naam aur unke gun gaate rahe."
+        },
+        {
+          "img": 16,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "कथा के अनुसार, उनका मन हर मोह से छूट गया, और उन्हें भगवान का धाम मिला।",
+          "sub": "Katha ke anusar, unka man har moh se chhoot gaya, aur unhein Bhagwan ka dham mila."
+        },
+        {
+          "img": 16,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "वे धन के बीच रहकर भी, मन से सीधे-सादे ही बने रहे।",
+          "sub": "Woh dhan ke beech rehkar bhi, man se seedhe-saade hi bane rahe."
+        },
+        {
+          "img": 11,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "आज भी सुदामा और कृष्ण की दोस्ती, सच्ची मित्रता की मिसाल मानी जाती है।",
+          "sub": "Aaj bhi Sudama aur Krishna ki dosti, sachchi mitrata ki misaal maani jaati hai."
+        },
+        {
+          "img": 1,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "सोचो, श्री कृष्ण को भेंट की कीमत नहीं चाहिए थी। उन्हें बस सुदामा का प्रेम प्यारा था।",
+          "sub": "Socho, Shri Krishna ko bhent ki keemat nahin chahiye thi. Unhein bas Sudama ka prem pyaara tha."
+        },
+        {
+          "img": 12,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "रुक्मिणी जी का स्नेह भी इस कथा का सुंदर हिस्सा है। उन्होंने भी सुदामा का पूरा आदर किया।",
+          "sub": "Rukmini ji ka sneh bhi is katha ka sundar hissa hai. Unhone bhi Sudama ka poora aadar kiya."
+        },
+        {
+          "img": 17,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "इस कथा में प्रेम की एक सुंदर सीख छिपी है, है ना? जो मन से दिया जाए, वही सबसे क़ीमती है।",
+          "sub": "Is katha mein prem ki ek sundar seekh chhipi hai, hai na? Jo man se diya jaaye, wahi sabse keemti hai."
+        },
+        {
+          "img": 17,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "यह कथा श्रीमद्भागवत महापुराण के दशम स्कंध में है।",
+          "sub": "Shrimad Bhagavat Mahapuran, Skandh 10, Adhyay 80-81"
+        },
+        {
+          "img": 16,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "सीख: सच्ची दोस्ती में दिया छोटा उपहार भी अनमोल होता है।",
+          "sub": "Sabak: sachchi dosti mein diya chhota uphaar bhi anmol hota hai.",
+          "moral": true
+        },
+        {
+          "endcard": true,
+          "speaker": "narrator",
+          "tts": "जय श्री कृष्ण! आपके जीवन में सुदामा जैसा सच्चा दोस्त कौन है? ऐसी भक्त कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+          "sub": "Jai Shri Krishna! Aapke jeevan mein Sudama jaisa sachcha dost kaun hai? Like, Share, Subscribe karein."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Bhagavata Purana (10.80), Sudama was a poor brahmin and a friend of Krishna who studied with him under Sandipani; unable to find food, his wife urged him to visit Krishna in Dwarka, and she begged a few handfuls of flattened rice as a gift. Krishna saw him from afar, rose from Rukmini's bed, embraced him, washed his feet himself and Rukmini fanned him while the palace folk were astonished.",
+      "source": "Shrimad Bhagavat Mahapuran, Skandh 10, Adhyay 80-81",
+      "sources": [
+        "https://vedabase.net/sb/10/80/summary.htm",
+        "https://www.hindupedia.com/en/Sud%C4%81ma"
+      ]
+    },
+    {
+      "claim": "In chapter 81, Krishna asked what gift Sudama had brought, Sudama was ashamed of the flattened rice, Krishna seized the bundle and ate a handful with pleasure, and Rukmini stopped him from taking a second. Sudama stayed the night, set off home the next morning and found palaces in place of his hut, his wife in celestial jewels welcoming him; he lived detached, praising Krishna.",
+      "source": "Shrimad Bhagavat Mahapuran, Skandh 10, Adhyay 80-81",
+      "sources": [
+        "https://vedabase.net/sb/10/81/summary.htm",
+        "https://en.wikipedia.org/wiki/Sudama"
+      ]
+    }
+  ],
+  "youtube_title": "Sudama ke Chawal aur Shri Krishna | सुदामा के चावल | Bhakt Kahani 4 (Poori Kahani)",
+  "youtube_description": "Poori kahani: gareeb Sudama apne dost Shri Krishna ke liye mutthi bhar chivda lekar Dwarka gaye. Shri Krishna ne use kaise apnaya?\nIs katha mein Sudama ki dosti, patni ka aagrah, Dwarka ka swagat aur ghar ki vapsi sab hai.\nसुदामा के चावल की पूरी कहानी: सच्ची दोस्ती में दिया छोटा उपहार भी अनमोल होता है।\nSource: Shrimad Bhagavat Mahapuran, Skandh 10, Adhyay 80-81\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi bhakt kathaon ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#bhakti #kahani #krishna #sudama\n\nभजन: मौलिक रचना, AI द्वारा गाया गया (ACE-Step)",
+  "youtube_tags": "Sudama ke chawal, सुदामा के चावल, Krishna Sudama dosti, कृष्ण सुदामा की दोस्ती, Sudama charitra, सुदामा चरित्र, bhakt aur bhagwan ki kahani, भक्त और भगवान की कहानी, Krishna Sudama poori kahani, कृष्ण सुदामा की पूरी कहानी, bhakti kahani, भक्ति कहानी",
+  "music": {
+    "id": "cc-sitar-room-harmonium",
+    "mood": "emotional",
+    "title": "Sitar with harmonium drone",
+    "licence": "original arrangement of CC0 / public-domain-dedicated recordings (Shyam Premi SN, music/build-library.mjs)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": true
+  },
+  "bhajan": {
+    "id": "bhajan-2026w46-09-krishna",
+    "title": "Hare Krishna Ki Dhun",
+    "title_hi": "हरे कृष्ण की धुन",
+    "deity": "krishna",
+    "mood": "bhaavuk",
+    "festival": null,
+    "match": "deity",
+    "mode": "long",
+    "licence": "original, generated by ACE-Step 1.5 (MIT)",
+    "model": "ACE-Step 1.5 (acestep-v15-turbo DiT fp32 + acestep-5Hz-lm-1.7B)",
+    "singer": "AI (ACE-Step 1.5), no real singer cloned",
+    "intro": 25,
+    "from": 0,
+    "outro_start": 602.77,
+    "seconds": 59,
+    "narration": true
+  }
+}

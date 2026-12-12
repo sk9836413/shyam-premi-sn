@@ -246,3 +246,4 @@
 2026-12-12 | shyamsandhya | 2026-12-12-shyamsandhya-khatu-shyam-sandhya-darshan | Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani) | Daily darshan status Short "Shyam Baba Sandhya Darshan Status" (12-20 s loop, real pandal stills, download link), public 21:00 IST2026-12-12T21:00
 2026-12-12 | morning | 2026-12-12-morning-shanivar-shani-dev | Shani Dev | Day status Short "Shani Dev Status" (12-20 s loop, download link), public 06:00 IST
 2026-12-12 | kahani | 2026-12-12-kahani-05-dhanna-roti | Thakur ji / Dhanna Bhagat | Bhakt Kahani 5: Dhanna ne patthar ko Thakur ji maankar roti chadhayi, zid ki; Bhagwan prakat hue; sabak: atoot vishwas (Bhaktamal) (variant kahani, art 3d, 61 s)
+2026-12-12 | long | 2026-12-12-long-kahani-04-sudama-chawal | Shri Krishna / Sudama | Bhakt Kahani 4 poori kahani: gareeb Sudama dost Shri Krishna ke liye chivda lekar Dwarka gaye; Krishna ne mutthi bhar prem se khaya (Bhagavat Mahapuran)
