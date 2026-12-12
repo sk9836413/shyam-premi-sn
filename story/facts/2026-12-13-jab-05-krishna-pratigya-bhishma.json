@@ -1,0 +1,108 @@
+{
+  "format": "facts",
+  "series": "jab",
+  "variant": "jab",
+  "slot": "jab",
+  "art": "cinematic",
+  "release": "2026-12-13",
+  "publish_at": "18:00",
+  "topic": "jab-05-krishna-pratigya-bhishma",
+  "slug": "2026-12-13-jab-05-krishna-pratigya-bhishma",
+  "title": "Jab Shri Krishna ne apni pratigya tod di",
+  "kicker": "Pauranik Katha 5",
+  "playlist": "Jab... | Pauranik Katha ke Bade Pal",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "hyper-real cinematic epic, golden hour light, rich colours, dramatic depth, traditional Indian setting, no text, no letters, no writing",
+  "hook": "Shri Krishna ka vachan aur Bhishma",
+  "cover": "श्रीकृष्ण कूद पड़े",
+  "source": "Mahabharat, Bhishma Parva",
+  "deity": "Shri Krishna / Bhishma",
+  "summary": "Pauranik Katha 5: Arjun ke halke yuddh par Shri Krishna rath se kood pade, Bhishma ne unka swagat kiya, Arjun ne unhe roka (Mahabharat, Bhishma Parva)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of dark-complexioned Shri Krishna with a peacock feather and yellow pitambar, eyes blazing, leaping down from a chariot on a dusty Kurukshetra battlefield at noon, a chariot wheel raised in his hand, no text",
+      "tts": "जब शस्त्र न उठाने का वचन देकर भी श्रीकृष्ण रथ से कूद पड़े!",
+      "sub": "Jab shastra na uthane ka vachan dekar bhi Shri Krishna rath se kood pade!",
+      "motion": "in",
+      "animate": "dust drifts across the battlefield and the banners sway gently"
+    },
+    {
+      "beat": "setup",
+      "prompt": "Kurukshetra battlefield at noon, a white-horse chariot with dark-complexioned Shri Krishna holding the reins and Arjun in armour beside him, vast armies as distant silhouettes, banners and dust, no text",
+      "tts": "कुरुक्षेत्र का युद्ध चल रहा था। श्रीकृष्ण ने वचन दिया था कि वे शस्त्र नहीं उठाएँगे। वे बस अर्जुन के सारथी थे।",
+      "sub": "Kurukshetra ka yuddh chal raha tha. Shri Krishna ne vachan diya tha ki ve shastra nahi uthayenge. Ve bas Arjun ke saarthi the.",
+      "motion": "pan"
+    },
+    {
+      "beat": "tension",
+      "prompt": "Bhishma, a white-bearded elder warrior in white, standing tall in his chariot with his great bow drawn, arrows flying over a distant Pandav army silhouette, dusty battlefield, no blood, no text",
+      "tts": "भीष्म के बाण पांडव सेना पर भारी पड़ रहे थे। सेना बिखरने लगी।",
+      "sub": "Bhishma ke baan Pandav sena par bhaari pad rahe the. Sena bikharne lagi.",
+      "motion": "in",
+      "animate": "arrows streak slowly across the sky and dust swirls over the field"
+    },
+    {
+      "beat": "tension",
+      "prompt": "Arjun in armour sitting in the chariot with a troubled face, his bow held low, looking toward Bhishma with love and hesitation, dark-complexioned Shri Krishna beside him watching with a stern face, no text",
+      "tts": "पर अर्जुन अपने पितामह के प्रेम में, हल्के हाथ से लड़ रहे थे।",
+      "sub": "Par Arjun apne pitamah ke prem mein, halke haath se lad rahe the.",
+      "motion": "in"
+    },
+    {
+      "beat": "tension",
+      "prompt": "dark-complexioned Shri Krishna in yellow pitambar with a peacock feather leaping down from the chariot and running across the dusty battlefield toward Bhishma, a chariot wheel raised in his hand, Arjun's chariot behind him, no blood, no text",
+      "tts": "और फिर… श्रीकृष्ण रथ से कूद पड़े! पहिया उठाए, वे भीष्म की ओर दौड़े।",
+      "sub": "Aur phir... Shri Krishna rath se kood pade! Pahiya uthaye, ve Bhishma ki or daude.",
+      "motion": "in",
+      "mood": "excitement"
+    },
+    {
+      "beat": "payoff",
+      "reveal": true,
+      "prompt": "Bhishma, a white-bearded elder warrior in white, lowering his bow and opening his arms in welcome toward the charging dark-complexioned Shri Krishna, calm devoted face, golden light, dusty battlefield, no blood, no text",
+      "tts": "भीष्म ने धनुष नीचे रख दिया। और खुली बाँहों से श्रीकृष्ण का स्वागत किया।",
+      "sub": "Bhishma ne dhanush neeche rakh diya. Aur khuli baahon se Shri Krishna ka swagat kiya.",
+      "motion": "out",
+      "animate": "golden light glows softly around Bhishma and the dust drifts slowly"
+    },
+    {
+      "beat": "payoff",
+      "prompt": "Arjun running up and holding back dark-complexioned Shri Krishna with both arms on the battlefield, Shri Krishna with a stern face, Bhishma standing calm in the background, golden light, no blood, no text",
+      "tts": "अर्जुन दौड़कर आए और श्रीकृष्ण को रोक लिया। बोले, वचन टूट जाएगा। मैं पूरी ताकत से लड़ूँगा। श्रीकृष्ण रथ पर लौट आए।",
+      "sub": "Arjun ne Shri Krishna ko rok liya. Bole, vachan toot jayega. Main poori taakat se ladunga. Krishna rath par laut aaye.",
+      "motion": "in",
+      "mood": "emotional"
+    },
+    {
+      "beat": "source",
+      "source_line": "Mahabharat, Bhishma Parva",
+      "prompt": "a calm Kurukshetra field at dawn with a lone chariot wheel resting on the earth, soft mist and warm golden light, devotional and peaceful, no text, no letters, no writing",
+      "tts": "यह प्रसंग महाभारत के भीष्म पर्व में आता है।",
+      "sub": "Mahabharat, Bhishma Parva",
+      "motion": "out"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री कृष्ण! भक्त के लिए भगवान अपना वचन भी तोड़ दें, ऐसी और कौन सी कथा आप जानते हैं? ऐसी कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna! Bhakt ke liye Bhagwan vachan bhi tod den, aisi aur kaun si katha jaante hain? Like, Share, Subscribe."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Bhishma Parva, angry that Arjun fights Bhishma softly, Shri Krishna leaves the chariot and charges at Bhishma (the text names a chariot wheel; a parallel passage a whip); Bhishma drops his bow and welcomes him with open arms; Arjun holds Krishna back and reminds him of his promise not to fight, and Krishna returns to the chariot.",
+      "source": "Mahabharat, Bhishma Parva",
+      "sources": [
+        "https://franpritchett.com/00routesdata/bce_299_200/mahabharata/krishnathreat/krishnathreat.html",
+        "https://en.wikipedia.org/wiki/Bhishma_Parva"
+      ]
+    }
+  ],
+  "youtube_title": "Jab Shri Krishna rath se kood pade 😱 | जब श्रीकृष्ण रथ से कूद पड़े | Pauranik Katha 5 #Shorts",
+  "youtube_description": "Pauranik katha video: Shri Krishna ne shastra na uthane ka vachan diya tha, phir bhi wo rath se kood pade. Kyun?\nBhishma ne unka swagat kiya aur Arjun ne unhe roka.\nजब श्रीकृष्ण रथ से कूद पड़े: भीष्म पर्व की कथा।\nSource: Mahabharat, Bhishma Parva\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi pauranik kathaon ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#bhakti #katha #krishna #pauranikkatha",
+  "youtube_tags": "Shri Krishna Bhishma katha, श्रीकृष्ण भीष्म कथा, Krishna pratigya, कृष्ण प्रतिज्ञा, Mahabharat katha, महाभारत कथा, Bhishma Parva, भीष्म पर्व, pauranik katha video, पौराणिक कथा, Arjun Krishna Bhishma, अर्जुन कृष्ण भीष्म",
+  "instagram_caption": "Pauranik katha video: Jab Shri Krishna shastra na uthane ka vachan dekar bhi rath se kood pade! Bhishma ne swagat kiya, Arjun ne roka (Mahabharat, Bhishma Parva).\nJai Shri Krishna 🙏\n#Krishna #Mahabharat #PauranikKatha #Bhakti",
+  "facebook_caption": "जय श्री कृष्ण 🙏 पौराणिक कथा वीडियो: क्या भगवान अपने भक्त के लिए वचन तोड़ सकते हैं?\nमहाभारत के भीष्म पर्व की कथा: शस्त्र न उठाने का वचन देकर भी श्रीकृष्ण रथ से कूद पड़े, भीष्म ने खुली बाँहों से स्वागत किया और अर्जुन ने उन्हें रोक लिया।\n#ShreeKrishna #JaiShreeKrishna #Bhakti"
+}
