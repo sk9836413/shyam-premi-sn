@@ -21,17 +21,18 @@
       "type": "video",
       "source": "2026-12-12-statusday-happy-vivah-panchami-advance",
       "fb": {
-        "claim": {
-          "run": "48932306124.1",
-          "at": "2026-12-12T04:44:23.724Z"
-        }
+        "id": "1620466966512415",
+        "at": "2026-12-12T04:44:46.261Z"
       },
       "ig": {
-        "claim": {
-          "run": "48932306124.1",
-          "at": "2026-12-12T04:44:23.724Z"
-        }
-      }
+        "id": "18099447566155327",
+        "at": "2026-12-12T04:45:41.328Z"
+      },
+      "seconds": {
+        "source": 17,
+        "story": 17.2
+      },
+      "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-12-video.mp4"
     }
   ]
 }
