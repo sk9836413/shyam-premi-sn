@@ -652,3 +652,4 @@
 - 2026-12-12-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/Dg1EskLz7fS/
 - 2026-12-12-shyamkripa-shyam-baba-kripa | instagram: https://www.instagram.com/reel/Dg1IIQaBVSV/
 - 2026-12-12-statusday-happy-vivah-panchami-advance | instagram: https://www.instagram.com/reel/Dg1LkIdpF8C/
+- 2026-12-12-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/Dg1SgSWtWau/
