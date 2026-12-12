@@ -660,3 +660,4 @@
 - 2026-12-12-evening-kaila-devi-karauli-darshan | claim: 2026-12-12 evening by run 48935000368.1 at 2026-12-12T05:28:25.835Z
 - 2026-12-12-evening-kaila-devi-karauli-darshan | youtube: https://youtube.com/shorts/zEidPRafjEo (public at 2026-12-12T13:30:00.000Z) | social: fb: https://www.facebook.com/reel/1843436073473740 (scheduled 2026-12-12T13:00:00.000Z) | ig: pending 2026-12-12T13:30:00.000Z
 - 2026-12-13-morning-ravivar-surya-dev | claim: 2026-12-13 morning by run 48935000368.1 at 2026-12-12T05:44:52.876Z
+- 2026-12-13-morning-ravivar-surya-dev | youtube: https://youtube.com/shorts/ZUZSFpbRmdA (public at 2026-12-13T00:30:00.000Z) | status variant, made 12 Dec 11:15 IST | social: fb: https://www.facebook.com/reel/1886144862399052 (scheduled 2026-12-13T00:30:00.000Z) | ig: pending 2026-12-13T00:30:00.000Z
