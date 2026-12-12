@@ -1,0 +1,88 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "cinematic",
+  "release": "2026-12-13",
+  "publish_at": "17:00",
+  "topic": "ramayan-15-sita-ayonija",
+  "slug": "2026-12-13-facts-ramayan-15-sita-ayonija",
+  "title": "Mata Sita kahan mili",
+  "kicker": "Ramayan Tathya 15/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Siyaram",
+  "style": "cinematic devotional film still, soft golden dawn light, shallow depth of field, rich warm colours, traditional Indian setting, no text, no letters, no writing",
+  "hook": "Mata Sita Raja Janak ko kahan mili thin?",
+  "cover": "माता सीता कहाँ मिलीं",
+  "cover_lines": ["माता सीता", "राजा जनक को", "कहाँ मिली थीं?"],
+  "source": "Valmiki Ramayan, Bal Kand, Sarga 66",
+  "deity": "Mata Sita / Raja Janak (Ramayan)",
+  "summary": "Ramayan Tathya 15/60: Valmiki Ramayan mein Raja Janak ne swayam bataya ki yagya ki bhoomi jotte samay hal ki nok se Mata Sita prakat hui (Bal Kand, Sarga 66)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Mata Sita as a serene young girl in simple traditional dress with a small gold necklace, soft golden dawn light, gentle calm face, respectful modest framing, no text",
+      "tts": "माता सीता राजा जनक को कहाँ मिली थीं?",
+      "sub": "Mata Sita Raja Janak ko kahan mili thin?",
+      "motion": "in",
+      "animate": "soft golden light glows gently around her face"
+    },
+    {
+      "beat": "fact",
+      "prompt": "wise royal Raja Janak in simple saffron robes and a modest crown, speaking calmly before sages in a hall of Mithila, warm cinematic light, dignified and respectful, no text",
+      "tts": "राजा जनक ने स्वयं बताया, यज्ञ की भूमि जोतते समय हल की नोक से एक कन्या प्रकट हुई।",
+      "sub": "Raja Janak ne swayam bataya, yagya ki bhoomi jotte samay hal ki nok se ek kanya prakat hui.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "a ploughed furrow in a sacred field at dawn, a wooden plough and a soft glowing light rising from the freshly turned earth, a baby girl shown only as a gentle radiance, traditional devotional feel, respectful framing, no text",
+      "tts": "वे सीता नाम से प्रसिद्ध हुईं।",
+      "sub": "Woh Sita naam se prasiddh hui.",
+      "motion": "in",
+      "animate": "a soft glow rises gently from the furrow"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Raja Janak lovingly holding a baby girl wrapped in a soft cloth beside a ploughed sacrificial field, tender golden light, traditional dress, respectful modest framing, no text",
+      "tts": "धरती से प्रकट होने के कारण जनक जी ने उन्हें अयोनिजा कहा।",
+      "sub": "Dharti se prakat hone ke kaaran Janak ji ne unhe Ayonija kaha.",
+      "motion": "out"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Bal Kand, Sarga 66",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के बालकांड में है।",
+      "sub": "Valmiki Ramayan, Bal Kand, Sarga 66",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "a glowing brass diya on fertile green earth beside an open palm-leaf manuscript, serene devotional mood, soft divine light, no text, no letters, no writing",
+      "tts": "धरती जैसी सहनशीलता ही माता सीता की पहचान है।",
+      "sub": "Dharti jaisi sahansheelta hi Mata Sita ki pehchaan hai.",
+      "motion": "in",
+      "animate": "the diya flame flickers softly"
+    },
+    {
+      "endcard": true,
+      "tts": "जय सियाराम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Siyaram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Valmiki Ramayana, Bala Kanda 1.66.13-14: Raja Janaka tells Vishwamitra and the princes that while he was ploughing the sacrificial ground, a girl was raised by the plough's blade and, found while he cleared the field, became well known by the name Sita (1.66.13). In 1.66.14 he says she arose from the earth, grew up as his daughter, and calls her 'ayonija', not born from a womb. Verses read with scripts/ramayan-series.mjs verse on heritage.iitk.ac.in; the prose translation on sanskritdocuments.org (Sarga 66) gives the same account ('non-uterine birth as she surfaced from the surface of the earth'). Note: some scholars regard the furrow account as a later addition to the epic; the narration only says what Raja Janak himself tells in this Sarga.",
+      "source": "Valmiki Ramayan, Bal Kand, Sarga 66",
+      "sources": ["https://heritage.iitk.ac.in/VRAM/1.66.13", "https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga66/bala_66_prose.htm"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 15/60: Mata Sita kahan mili | रामायण तथ्य 15: माता सीता #Shorts",
+  "youtube_description": "Ramayan Tathya 15/60: Mata Sita Raja Janak ko kahan mili thin?\nValmiki Ramayan mein Raja Janak ne swayam bataya, yagya ki bhoomi jotte samay hal ki nok se ek kanya prakat hui, jo Sita naam se prasiddh hui.\nवाल्मीकि रामायण, बालकांड: माता सीता का प्राकट्य।\nSource: Valmiki Ramayan, Bal Kand, Sarga 66\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Siyaram 🙏\n#ramayan #facts #matasita #janak",
+  "youtube_tags": "Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, वाल्मीकि रामायण, Mata Sita, माता सीता, Raja Janak, राजा जनक, Bal Kand, बालकांड, Ramayan Tathya",
+  "instagram_caption": "Mata Sita Raja Janak ko kahan mili thin? Raja Janak ne swayam bataya, yagya ki bhoomi jotte samay hal ki nok se ek kanya prakat hui, jo Sita naam se prasiddh hui (Valmiki Ramayan, Bal Kand, Sarga 66). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiSiyaram #MataSita #RamayanFacts",
+  "facebook_caption": "जय सियाराम 🙏 क्या आप जानते थे कि राजा जनक ने स्वयं बताया, यज्ञ की भूमि जोतते समय हल की नोक से एक कन्या प्रकट हुई, वे सीता कहलाईं?\nवाल्मीकि रामायण, बालकांड का प्रसंग।\nValmiki Ramayan, Bal Kand, Sarga 66.\n#ShreeRam #JaiSiyaram #Bhakti"
+}
