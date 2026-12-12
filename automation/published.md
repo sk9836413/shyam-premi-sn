@@ -664,3 +664,4 @@
 - 2026-12-12-chintu-01-sach-ka-rath | skipped: pronunciation gate (only 1 name position(s) checked (needs 2: the narration names the deity)) 12 Dec 11:40 IST
 - 2026-12-12-shyamvachan-shyam-baba-anmol-vachan | instagram: https://www.instagram.com/reel/Dg1xaDIz5cH/
 - 2026-12-12-kalyug-bal-krishna-baantna | instagram: https://www.instagram.com/reel/Dg17oL3NhzD/
+- 2026-12-12-sawaal-02-kismat-ya-mehnat | instagram: https://www.instagram.com/reel/Dg2CfugB39G/
