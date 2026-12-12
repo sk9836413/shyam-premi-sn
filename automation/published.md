@@ -668,3 +668,4 @@
 - 2026-12-12-facts-ramayan-14-kumbhakarn-vardan | instagram: https://www.instagram.com/reel/Dg2MzDZgK4d/
 - 2026-12-12-kahani-05-dhanna-roti | instagram: https://www.instagram.com/reel/Dg2TsN9BNDx/
 - 2026-12-13-shyamdaily-khatu-shyam-darshan | claim: 2026-12-13 shyamdaily by run 48978754691.1 at 2026-12-12T13:18:35.487Z
+- 2026-12-13-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/AdqvD3QSi9M (public at 2026-12-13T01:00:00.000Z) | daily darshan Short (shyamdaily), made 12 Dec 18:48 IST | social: fb: https://www.facebook.com/reel/991383160406761 (scheduled 2026-12-13T01:00:00.000Z) | ig: pending 2026-12-13T01:00:00.000Z
