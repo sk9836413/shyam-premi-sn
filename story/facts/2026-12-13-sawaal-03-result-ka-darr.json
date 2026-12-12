@@ -1,0 +1,138 @@
+{
+  "format": "facts",
+  "series": "sawaal",
+  "variant": "sawaal",
+  "slot": "sawaal",
+  "art": "cinematic",
+  "release": "2026-12-13",
+  "publish_at": "15:30",
+  "topic": "sawaal-03-result-ka-darr",
+  "item": 3,
+  "total": 60,
+  "slug": "2026-12-13-sawaal-03-result-ka-darr",
+  "title": "Result ka darr",
+  "kicker": "Bhakt ka Sawaal",
+  "playlist": "Bhakt ka Sawaal",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "hyper-real cinematic devotional art, soft golden light, warm colours, gentle depth, traditional Indian setting, peaceful mood, no text, no letters, no writing",
+  "hook": "",
+  "cover": "रिज़ल्ट का डर?",
+  "no_kaggle": true,
+  "no_bhajan": true,
+  "question": "रिज़ल्ट का डर सताता है, क्या करूँ?",
+  "source": "Bhagavad Gita 2.47",
+  "source_hi": "श्रीमद्भगवद्गीता 2.47",
+  "deity": "Shri Krishna / Arjun",
+  "summary": "Bhakt ka Sawaal 3: Result ka darr satata hai, kya karun? (Bhagavad Gita 2.47)",
+  "shloka": {
+    "text": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन। मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि।।",
+    "ref": "Bhagavad Gita 2.47",
+    "ref_hi": "श्रीमद्भगवद्गीता 2.47",
+    "sources": [
+      "https://heritage.iitk.ac.in/SBG/2.47",
+      "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=2&field_nsutra_value=47"
+    ]
+  },
+  "scenes": [
+    {
+      "beat": "question",
+      "card": {
+        "kind": "question",
+        "label": "भक्त का सवाल",
+        "text": "रिज़ल्ट का डर सताता है, क्या करूँ?"
+      },
+      "tts": "रिज़ल्ट का डर सताता है, क्या करूँ?",
+      "sub": "Result ka darr satata hai, kya karun?",
+      "prompt": "close-up portrait of dark-complexioned Shri Krishna holding a bamboo flute, peacock feather crown, yellow pitambar, kind eyes, soft morning light, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "verse",
+      "shloka": true,
+      "card": {
+        "kind": "verse",
+        "text": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि।।",
+        "ref": "श्रीमद्भगवद्गीता 2.47"
+      },
+      "tts": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन। मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि।।",
+      "tts_meaning": "श्रीमद्भगवद्गीता, अध्याय दो, श्लोक सैंतालीस।",
+      "sub": "Bhagavad Gita 2.47",
+      "prompt": "dark-complexioned Shri Krishna with a peacock feather and yellow pitambar gently teaching Arjun, a noble Pandava warrior in golden armour who listens with folded hands, in a golden chariot with white horses, Kurukshetra at dawn, armies as distant silhouettes, no text",
+      "motion": "pan"
+    },
+    {
+      "beat": "meaning",
+      "card": {
+        "kind": "meaning",
+        "label": "गीता का जवाब",
+        "text": "तुम्हारा अधिकार सिर्फ़ कर्म करने में है, फल में नहीं। फल की चिंता छोड़ो, पर कर्म करना भी मत छोड़ो।"
+      },
+      "tts": "गीता में कृष्ण अर्जुन से कहते हैं। तुम्हारा अधिकार सिर्फ़ कर्म करने में है, फल में नहीं। फल की चिंता छोड़ो, पर कर्म करना भी मत छोड़ो।",
+      "prompt": "the Yamuna river bank at sunrise, a bamboo flute and a peacock feather resting on a stone, gentle mist, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 1,
+            "text": "आज की पढ़ाई का लक्ष्य छोटा और साफ़ रखिए।"
+          },
+          {
+            "n": 2,
+            "text": "बार-बार नतीजा सोचने के बजाय अगला पाठ पढ़िए।"
+          }
+        ]
+      },
+      "tts": "पहला, आज की पढ़ाई का लक्ष्य छोटा और साफ़ रखिए। दूसरा, बार-बार नतीजा सोचने के बजाय अगला पाठ पढ़िए।",
+      "prompt": "an Indian family lighting a diya together in a home temple in the evening, seen from behind, warm light, peaceful, no text",
+      "motion": "out"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 3,
+            "text": "पढ़ाई से पहले दो मिनट प्रभु को याद कीजिए।"
+          }
+        ]
+      },
+      "tts": "और तीसरा, पढ़ाई से पहले दो मिनट प्रभु को याद कीजिए।",
+      "prompt": "silhouette of a chariot with white horses against a golden sunrise over the open plain of Kurukshetra, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "endcard": true,
+      "card": {
+        "kind": "end",
+        "text": "मन हल्का रखिए और प्रभु पर भरोसा रखिए।",
+        "pill": "लाइक · शेयर · सब्सक्राइब 🙏"
+      },
+      "tts": "मन हल्का रखिए और प्रभु पर भरोसा रखिए। जय श्री कृष्ण! ऐसे सवाल-जवाब के लिए सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Bhagavad Gita 2.47: कर्मण्येवाधिकारस्ते मा फलेषु कदाचन। मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि।।",
+      "source": "Bhagavad Gita 2.47",
+      "sources": [
+        "https://heritage.iitk.ac.in/SBG/2.47",
+        "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=2&field_nsutra_value=47"
+      ]
+    }
+  ],
+  "youtube_title": "रिज़ल्ट का डर सताता है, क्या करूँ? 🙏 गीता का जवाब | Bhakt ka Sawaal #Shorts",
+  "youtube_description": "रिज़ल्ट का डर सताता है, क्या करूँ?\nश्रीमद्भगवद्गीता का जवाब (श्रीमद्भगवद्गीता 2.47):\nकर्मण्येवाधिकारस्ते मा फलेषु कदाचन।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि।।\nतुम्हारा अधिकार सिर्फ़ कर्म करने में है, फल में नहीं। फल की चिंता छोड़ो, पर कर्म करना भी मत छोड़ो।\nSource: Bhagavad Gita 2.47 (https://heritage.iitk.ac.in/SBG/2.47)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAise hi sawaal-jawab ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#BhaktKaSawaal #BhagavadGita #Krishna #Bhakti",
+  "youtube_tags": "Bhakt ka Sawaal, भक्त का सवाल, Result ka darr, रिज़ल्ट का डर, Gita gyan, गीता ज्ञान, Bhagavad Gita 2.47, श्रीमद्भगवद्गीता, Krishna updesh, कृष्ण उपदेश, Gita shlok, गीता श्लोक",
+  "instagram_caption": "Result ka darr satata hai, kya karun? Bhagavad Gita ka jawab (Bhagavad Gita 2.47).\nJai Shri Krishna 🙏\n#BhaktKaSawaal #BhagavadGita #Krishna #Bhakti",
+  "facebook_caption": "रिज़ल्ट का डर सताता है, क्या करूँ? 🙏\nश्रीमद्भगवद्गीता 2.47: तुम्हारा अधिकार सिर्फ़ कर्म करने में है, फल में नहीं। फल की चिंता छोड़ो, पर कर्म करना भी मत छोड़ो।\n#JaiShreeKrishna #BhagavadGita #Bhakti"
+}
