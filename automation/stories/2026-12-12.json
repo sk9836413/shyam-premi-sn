@@ -15,6 +15,23 @@
         "recovered": true,
         "at": "2026-12-12T03:44:06.480Z"
       }
+    },
+    {
+      "key": "video",
+      "type": "video",
+      "source": "2026-12-12-statusday-happy-vivah-panchami-advance",
+      "fb": {
+        "claim": {
+          "run": "48932306124.1",
+          "at": "2026-12-12T04:44:23.724Z"
+        }
+      },
+      "ig": {
+        "claim": {
+          "run": "48932306124.1",
+          "at": "2026-12-12T04:44:23.724Z"
+        }
+      }
     }
   ]
 }
