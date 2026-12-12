@@ -682,3 +682,4 @@
 - 2026-12-13-facts-ramayan-15-sita-ayonija | claim: 2026-12-13 facts by run 48978754691.1 at 2026-12-12T13:27:54.833Z
 - 2026-12-13-facts-ramayan-15-sita-ayonija | youtube: https://youtube.com/shorts/7Iw55rCwI_4 (public at 2026-12-13T11:30:00.000Z) | facts ramayan/cinematic, 32 s, made 12 Dec 18:58 IST | social: fb: https://www.facebook.com/reel/1157766037038560 (scheduled 2026-12-13T11:30:00.000Z) | ig: pending 2026-12-13T11:30:00.000Z
 - 2026-12-12-evening-kaila-devi-karauli-darshan | instagram: https://www.instagram.com/reel/Dg2ahunAajJ/
+- 2026-12-13-jab-05-krishna-pratigya-bhishma | claim: 2026-12-13 jab by run 48979844591.1 at 2026-12-12T13:46:49.228Z
