@@ -648,3 +648,4 @@
 - 2026-12-12-kahani-05-dhanna-roti | youtube: https://youtube.com/shorts/ww4tLIB-2Fg (public at 2026-12-12T12:30:00.000Z) | facts kahani/3d, 61 s, made 11 Dec 21:49 IST | social: fb: https://www.facebook.com/reel/1138442532228204 (scheduled 2026-12-12T12:30:00.000Z) | ig: pending 2026-12-12T12:30:00.000Z
 - 2026-12-12-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 11 Dec 22:29 IST
 - 2026-12-12-chintu-01-sach-ka-rath | skipped: pronunciation gate (only 1 name position(s) checked (needs 2: the narration names the deity)) 11 Dec 23:16 IST
+- 2026-12-12-morning-shanivar-shani-dev | instagram: https://www.instagram.com/reel/Dg1BUE6hPOm/
