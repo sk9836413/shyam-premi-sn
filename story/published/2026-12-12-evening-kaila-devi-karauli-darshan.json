@@ -1,0 +1,63 @@
+{
+  "slug": "2026-12-12-evening-kaila-devi-karauli-darshan",
+  "title": "Kaila Devi Mandir Darshan",
+  "kicker": "Karauli · Maa ka dham",
+  "playlist": "Maa Durga aur Devi ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "temple": "kaila-devi",
+  "hook": "Kaila Devi: Krishna ki behen kaun?",
+  "cover": "कैला देवी दर्शन",
+  "scenes": [
+    {
+      "prompt": "Close-up darshan of Maa Kaila Devi murti at Kaila Devi temple, a goddess in a red chunri with a silver crown and lotus garlands, brass diyas glowing behind, front-facing, symmetrical, serene",
+      "tts": "कैला देवी माँ के दर्शन। योगमाया कौन थीं?",
+      "sub": "Kaila Devi Maa ke darshan. Yogmaya kaun thin?",
+      "motion": "in",
+      "deity": true,
+      "hero": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the diya glow softly pulses, a few marigold petals lie still in the foreground"
+    },
+    {
+      "prompt": "Kaila Devi temple near Karauli, Rajasthan, white marble temple with a wide courtyard, a quiet river and dry Aravalli hills behind, warm evening light, no text",
+      "tts": "करौली, राजस्थान में, कालीसिल नदी के पास, कैला देवी धाम।",
+      "sub": "Karauli, Rajasthan mein, Kalisil nadi ke paas, Kaila Devi dham.",
+      "motion": "out",
+      "animate": "soft golden light shifts slowly on the temple, thin clouds drift gently, the river water ripples softly"
+    },
+    {
+      "prompt": "Yashoda's newborn daughter Yogmaya as a radiant divine light of Maa Durga above a small cradle in a Gokul house, soft golden glow, calm and gentle, no weapons, no text",
+      "tts": "मान्यता है, माँ योगमाया ही कैला देवी हैं।",
+      "sub": "Manyata hai, Maa Yogmaya hi Kaila Devi hain.",
+      "motion": "pan",
+      "animate": "the diya flames flicker softly, the golden light gently pulses around the cradle"
+    },
+    {
+      "prompt": "Evening aarti at a Devi temple: a devotee holds a brass aarti thali with a lit diya, red hibiscus flowers and a red chunri beside, soft golden glow, calm devotion, no text",
+      "tts": "बेटा, माँ के आगे एक दीया जलाओ। जय माता दी!",
+      "sub": "Beta, Maa ke aage ek diya jalao. Jai Mata Di!",
+      "motion": "in",
+      "animate": "the diya flame flickers softly, a thin line of incense smoke rises, red flowers rest gently on the thali"
+    },
+    {
+      "endcard": true,
+      "tts": "जय माता दी! दर्शन अच्छे लगें तो लाइक, शेयर और सब्सक्राइब करें। जय कैला देवी!",
+      "sub": "Jai Mata Di! Darshan achhe lagein to Like, Share aur Subscribe karein. Jai Kaila Devi!"
+    }
+  ],
+  "youtube_title": "Kaila Devi Mandir Darshan, Karauli | कैला देवी मंदिर दर्शन #Shorts",
+  "youtube_description": "Kaila Devi Mandir ke darshan: Karauli, Rajasthan mein Kalisil nadi ke paas Maa ka dham. Manyata hai ki Kaila Devi Maa Yogmaya ka roop hain.\nकैला देवी मंदिर दर्शन, करौली।\nJai Mata Di 🙏\nChitra AI dwara banaye gaye hain (sanketik).\nJai Shree Shyam 🙏\nVideo achha laga ho to Like, Share aur Subscribe karein.\n#KailaDevi #Karauli #JaiMataDi #Rajasthan",
+  "youtube_tags": "Kaila Devi Mandir, कैला देवी मंदिर, Kaila Devi temple Karauli, कैला देवी मंदिर करौली, Kaila Devi darshan, कैला देवी दर्शन, Kaila Devi Maa, कैला माता, Karauli, करौली, Yogmaya, योगमाया, Jai Mata Di",
+  "instagram_caption": "Kaila Devi Mandir ke darshan 🙏 Karauli, Rajasthan mein Kalisil nadi ke paas Maa ka dham (manyata: Maa Yogmaya ka roop). Jai Mata Di!\n#KailaDevi #Karauli #JaiMataDi #Rajasthan #MataRani\nVideo achha laga ho to Like, Share aur Follow karein.",
+  "facebook_caption": "जय माता दी 🙏 क्या आपने कभी करौली के कैला देवी मंदिर के दर्शन किए हैं?\nराजस्थान में कालीसिल नदी के पास माँ का धाम, मान्यता है कि कैला देवी माँ योगमाया का रूप हैं।\n#JaiMataDi #KailaDevi #Karauli",
+  "music": {
+    "id": "cc-sitar-tune-tambura",
+    "mood": "calm",
+    "title": "Sitar tune with tambura",
+    "licence": "original arrangement of CC0 / public-domain-dedicated recordings (Shyam Premi SN, music/build-library.mjs)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": true
+  }
+}
