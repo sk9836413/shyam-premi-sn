@@ -695,3 +695,4 @@
 - 2026-12-13-shyamkripa-shyam-baba-kripa | instagram: https://www.instagram.com/reel/Dg3s7DgBStY/
 - 2026-12-13-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/Dg33OQPBxU1/
 - 2026-12-13-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/Dg4E9Mvzt7Z/
+- 2026-12-13-evening-somnath-jyotirlinga-emotional | claim: 2026-12-13 evening by run 49070510443.1 at 2026-12-13T05:36:02.670Z
