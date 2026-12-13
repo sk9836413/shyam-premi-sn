@@ -714,3 +714,4 @@
 - 2026-12-14-ranisati-rani-sati-dadi-darshan | claim: 2026-12-14 ranisati by run 49114295905.1 at 2026-12-13T13:22:21.158Z
 - 2026-12-14-ranisati-rani-sati-dadi-darshan | youtube: https://youtube.com/shorts/nt583o88w1o (public at 2026-12-14T03:00:00.000Z) | daily darshan Short (ranisati), made 13 Dec 18:52 IST | social: fb: https://www.facebook.com/reel/1882822846270352 (scheduled 2026-12-14T03:00:00.000Z) | ig: pending 2026-12-14T03:00:00.000Z
 - 2026-12-14-dhandhan-tida-gela-dadi-darshan | claim: 2026-12-14 dhandhan by run 49114295905.1 at 2026-12-13T13:24:18.497Z
+- 2026-12-14-dhandhan-tida-gela-dadi-darshan | youtube: https://youtube.com/shorts/CEldI58dJBc (public at 2026-12-14T05:00:00.000Z) | daily darshan Short (dhandhan), made 13 Dec 18:54 IST | social: fb: https://www.facebook.com/reel/1916144939382632 (scheduled 2026-12-14T04:30:00.000Z) | ig: pending 2026-12-14T05:00:00.000Z
