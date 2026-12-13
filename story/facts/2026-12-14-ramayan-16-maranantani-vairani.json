@@ -1,0 +1,88 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "illustrated",
+  "release": "2026-12-14",
+  "publish_at": "17:00",
+  "topic": "ramayan-16-maranantani-vairani",
+  "slug": "2026-12-14-facts-ramayan-16-maranantani-vairani",
+  "title": "Vair maran tak",
+  "kicker": "Ramayan Tathya 16/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Ram",
+  "style": "traditional Indian devotional illustration, painted storybook style, soft golden dusk light, rich warm colours, no text, no letters, no writing",
+  "hook": "Ravan ke sanskar par Shri Ram ne kya kaha?",
+  "cover": "वैर मरण तक ही",
+  "cover_lines": ["रावण के अंतिम", "संस्कार पर राम ने", "क्या कहा?"],
+  "source": "Valmiki Ramayan, Yuddha Kand, Sarga 112",
+  "deity": "Shri Ram / Vibhishan (Ramayan)",
+  "summary": "Ramayan Tathya 16/60: Shri Ram ne Vibhishan se kaha, vair maran tak hi rehta hai, aur Ravan ka vidhi se antim sanskar karne ko kaha (Yuddha Kand, Sarga 112)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of dark blue-complexioned Shri Ram with a bow, yellow pitambar, golden mukut, calm compassionate face at dusk on the battlefield of Lanka, respectful framing, no text",
+      "tts": "रावण के अंतिम संस्कार पर श्री राम ने विभीषण से क्या कहा?",
+      "sub": "Ravan ke antim sanskar par Shri Ram ne Vibhishan se kya kaha?",
+      "motion": "in",
+      "animate": "soft golden light glows gently around his face"
+    },
+    {
+      "beat": "fact",
+      "prompt": "dark blue-complexioned Shri Ram in yellow pitambar and golden mukut speaking gently to Vibhishan in royal dress, the quiet Lanka battlefield at dusk with soft light and petals, dignified and respectful, no text",
+      "tts": "युद्ध के बाद श्री राम ने विभीषण से कहा, वैर मरण तक ही रहता है।",
+      "sub": "Yuddh ke baad Shri Ram ne Vibhishan se kaha, vair maran tak hi rehta hai.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Vibhishan in royal dress with folded hands standing beside a prepared funeral pyre of sandalwood and flowers, soft evening light, solemn and respectful, no gore, no text",
+      "tts": "अब हमारा प्रयोजन पूरा हुआ। इनका विधि से अंतिम संस्कार करो।",
+      "sub": "Ab hamara prayojan poora hua. Iska vidhi se antim sanskar karo.",
+      "motion": "in",
+      "animate": "the flames of the lamps flicker softly"
+    },
+    {
+      "beat": "fact",
+      "prompt": "dark blue-complexioned Shri Ram with a gentle compassionate look resting a hand on Vibhishan's shoulder, golden dusk light, respectful, no text",
+      "tts": "यह जैसे तुम्हारे भाई हैं, वैसे ही मेरे भी।",
+      "sub": "Yeh jaise tumhare bhai hain, waise hi mere bhi.",
+      "motion": "out"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Yuddha Kand, Sarga 112",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के युद्धकांड में है।",
+      "sub": "Valmiki Ramayan, Yuddha Kand, Sarga 112",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "a glowing brass diya beside an open palm-leaf manuscript and a few white flowers, serene devotional mood, soft divine light, no text, no letters, no writing",
+      "tts": "बड़प्पन यही है कि शत्रुता को जीवन के साथ ही छोड़ दिया जाए।",
+      "sub": "Badappan yahi hai ki shatruta ko jeevan ke saath hi chhod diya jaaye.",
+      "motion": "in",
+      "animate": "the diya flame flickers softly"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री राम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Shri Ram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Valmiki Ramayana, Yuddha Kanda 6.112.25 (heritage.iitk.ac.in numbering): after Vibhishana asks permission to perform the rites for his departed brother (6.112.24), Rama says there is no use of enmity after death (maranantani vairani), that the purpose is accomplished, that his last rites should be carried out, and that Ravana is as much Rama's relation as Vibhishana's. Verse read with scripts/ramayan-series.mjs verse (Rashtriya Sanskrita Vidyapeetham translation: 'There is no use of enmity after death. You may carry out his last rites. That way I am also your relation.'). The sanskritdocuments.org prose translation (the same passage, numbered Sarga 111 there) renders it 'Hostilities end with death. Let his funeral rites be performed. He is even as good mine also, as yours.'",
+      "source": "Valmiki Ramayan, Yuddha Kand, Sarga 112",
+      "sources": ["https://heritage.iitk.ac.in/VRAM/6.112.25", "https://sanskritdocuments.org/sites/valmikiramayan/yuddha/sarga111/yuddha_111_prose.htm"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 16/60: Vair maran tak | रामायण तथ्य 16: वैर मरण तक #Shorts",
+  "youtube_description": "Ramayan Tathya 16/60: Ravan ke antim sanskar par Shri Ram ne Vibhishan se kya kaha?\nValmiki Ramayan mein Shri Ram ne Vibhishan se kaha, vair maran tak hi rehta hai, aur Ravan ka vidhi se antim sanskar karne ko kaha.\nवाल्मीकि रामायण, युद्धकांड: वैर मरण तक ही रहता है।\nSource: Valmiki Ramayan, Yuddha Kand, Sarga 112\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Shri Ram 🙏\n#ramayan #facts #shriram #vibhishan",
+  "youtube_tags": "Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, वाल्मीकि रामायण, Shri Ram, श्री राम, Vibhishan, विभीषण, Yuddha Kand, युद्धकांड, Ramayan Tathya",
+  "instagram_caption": "Ravan ke antim sanskar par Shri Ram ne Vibhishan se kya kaha? Shri Ram ne kaha, vair maran tak hi rehta hai, aur vidhi se antim sanskar karne ko kaha (Valmiki Ramayan, Yuddha Kand, Sarga 112). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiShriRam #ShriRam #RamayanFacts",
+  "facebook_caption": "जय श्री राम 🙏 क्या आप जानते थे कि युद्ध के बाद श्री राम ने विभीषण से कहा, वैर मरण तक ही रहता है, और रावण का विधि से अंतिम संस्कार करने को कहा?\nवाल्मीकि रामायण, युद्धकांड का प्रसंग।\nValmiki Ramayan, Yuddha Kand, Sarga 112.\n#ShreeRam #JaiShriRam #Bhakti"
+}
