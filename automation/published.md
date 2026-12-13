@@ -704,3 +704,4 @@
 - 2026-12-14-status-ram-sita-vivah-trial | instagram trial reel (SS_PERFORMANCE) of 2026-12-14-status-ram-sita-vivah, made 13 Dec 11:23 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-14T03:30:00.000Z
 - 2026-12-13-chintu-01-sach-ka-rath | skipped: pronunciation gate (only 1 name position(s) checked (needs 2: the narration names the deity)) 13 Dec 12:02 IST
 - 2026-12-13-shyamvachan-shyam-baba-anmol-vachan | instagram: https://www.instagram.com/reel/Dg4WHzdyX2P/
+- 2026-12-13-sawaal-03-result-ka-darr | instagram: https://www.instagram.com/reel/Dg4nSz2ieGy/
