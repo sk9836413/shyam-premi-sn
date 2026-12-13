@@ -708,3 +708,4 @@
 - 2026-12-13-facts-ramayan-15-sita-ayonija | instagram: https://www.instagram.com/reel/Dg4xloVv7j8/
 - 2026-12-13-jab-05-krishna-pratigya-bhishma | instagram: https://www.instagram.com/reel/Dg44g-0hUhq/
 - 2026-12-14-shyamdaily-khatu-shyam-darshan | claim: 2026-12-14 shyamdaily by run 49114295905.1 at 2026-12-13T13:18:49.984Z
+- 2026-12-14-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/Dm3DXGp84NY (public at 2026-12-14T01:00:00.000Z) | daily darshan Short (shyamdaily), made 13 Dec 18:49 IST | social: fb: https://www.facebook.com/reel/1481482590126334 (scheduled 2026-12-14T01:00:00.000Z) | ig: pending 2026-12-14T01:00:00.000Z
