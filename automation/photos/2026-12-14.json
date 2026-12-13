@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-14",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "baidyanath-dham",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/baidyanath-dham/commons-baidyanath-temple-and-temple-complex-deo-9e687a.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-14T01:00:00.000Z",
+      "igAt": "2026-12-14T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-14-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Somvar ki subah Mahadev ke naam.\nबैद्यनाथ धाम, देवघर (झारखंड) बारह ज्योतिर्लिंगों में गिना जाता है.\nMahadev ka naam lekar din shuru karein, mann ko shanti milti hai.\nHar Har Mahadev.\nAapne Baidyanath Dham ke darshan kabhi kiye hain?\n\n📷 Photo: Pinakpani, CC BY 4.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Baidyanath_temple_and_temple_complex,_Deoghar_02.jpg\n\n#HarHarMahadev #Mahadev #BaidyanathDham #Deoghar #Jyotirlinga",
+      "fbCaption": "सुप्रभात 🙏 हर हर महादेव। क्या आपने कभी बैद्यनाथ धाम, देवघर के दर्शन किए हैं?\nझारखंड के देवघर का बैद्यनाथ धाम बारह ज्योतिर्लिंगों में गिना जाता है।\nसोमवार की सुबह महादेव के नाम से शुरू करें।\n\n📷 Photo: Pinakpani, CC BY 4.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Baidyanath_temple_and_temple_complex,_Deoghar_02.jpg\n\n#Mahadev #HarHarMahadev #BaidyanathDham",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1640306094779021",
+        "scheduled": "2026-12-14T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-14T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": "shyam-baba-pandal-darshan",
+      "quote": 14,
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/shyam-baba-pandal-darshan/gulab-shringar-02.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-14T03:30:00.000Z",
+      "igAt": "2026-12-14T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-14-2-1.jpg"
+      ],
+      "caption": "Aaj ka vichar 🪔\nअनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते।\nतेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्॥\n- श्रीमद्भगवद्गीता 9.22\nMatlab: jo poore mann se Bhagwan ko yaad karte hain, unki zaroorton ka dhyan Bhagwan swayam rakhte hain.\nAapko Bhagwan par bharosa kab sabse zyada mehsoos hua?\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#JaiShreeShyam #KhatuShyam #AajKaVichar #Geeta #Suvichar",
+      "fbCaption": "आज का विचार 🪔 आज आप इस विचार को अपने जीवन में कैसे उतारेंगे?\n“अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते। तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्॥” — श्रीमद्भगवद्गीता 9.22\nJo poore mann se Bhagwan ko yaad karte hain, unki zaroorton ka dhyan Bhagwan swayam rakhte hain.\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1640306131445684",
+        "scheduled": "2026-12-14T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-14T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
