@@ -1,0 +1,160 @@
+{
+  "format": "facts",
+  "series": "kahani",
+  "variant": "kahani",
+  "slot": "kahani",
+  "art": "3d",
+  "release": "2026-12-14",
+  "publish_at": "18:00",
+  "topic": "kahani-06-namdev-doodh",
+  "slug": "2026-12-14-kahani-06-namdev-doodh",
+  "title": "Namdev ka Doodh",
+  "kicker": "Bhakt Kahani 6",
+  "playlist": "Bhakt aur Bhagwan Ki Kahani",
+  "voice": "hm_omega",
+  "signoff": "Jai Vitthal",
+  "bed": "devotional",
+  "style": "soft 3D animated family-film look of our own design, rounded friendly characters with big expressive eyes and gentle smiles, warm cinematic golden light, cozy traditional Indian village and temple setting, no text, no letters, no writing",
+  "hook": "Nanhe Namdev aur Vitthal ji ka doodh",
+  "cover": "नामदेव का दूध",
+  "source": "Varkari sant parampara (Sant Namdev)",
+  "deity": "Vitthal / Sant Namdev",
+  "summary": "Bhakt Kahani 6: bachche Namdev doodh lekar Vitthal ke mandir gaye aur zid ki; kehte hain Vitthal ne doodh piya; sabak: nishchhal prem (Varkari sant parampara)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "warm close-up portrait of little Namdev, a small boy in a cap with a determined sweet face and shining eyes, holding a small brass bowl of milk, soft temple light, no text",
+      "tts": "नन्हे नामदेव की ज़िद पर विट्ठल ने दूध पिया!",
+      "sub": "Nanhe Namdev ki zid par Vitthal ne doodh piya!",
+      "motion": "in",
+      "animate": "the boy blinks softly and the milk in the bowl ripples gently",
+      "speaker": "narrator",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "bhakt",
+      "prompt": "a cozy Maharashtrian village home, little Namdev in a cap standing beside his father who holds a small brass bowl of milk, warm morning light, no text",
+      "tts": "कहते हैं, नामदेव के पिता रोज़ विट्ठल को दूध चढ़ाते थे।",
+      "sub": "Kehte hain, Namdev ke pita roz Vitthal ko doodh chadhate the.",
+      "motion": "pan",
+      "speaker": "narrator",
+      "chars": ["bhakt", "saathi"]
+    },
+    {
+      "beat": "bhakt",
+      "prompt": "the father handing the small brass bowl of milk to little Namdev with a gentle smile, warm village light, no text",
+      "tts": "बेटा, आज तुम जाओ। विट्ठल को दूध चढ़ा आओ।",
+      "sub": "Beta, aaj tum jao. Vitthal ko doodh chadha aao.",
+      "motion": "in",
+      "speaker": "saathi",
+      "chars": ["saathi", "bhakt"]
+    },
+    {
+      "beat": "bhog",
+      "prompt": "little Namdev carrying the brass bowl with both hands into the Pandharpur temple sanctum, a dark-complexioned Vitthal standing on a brick with hands on hips, tall conical crown, soft golden glow, no text",
+      "tts": "नामदेव मंदिर पहुँचे। विट्ठल के आगे दूध रखा, और हाथ जोड़कर बैठ गए।",
+      "sub": "Namdev mandir pahunche. Vitthal ke aage doodh rakha, aur haath jodkar baith gaye.",
+      "motion": "in",
+      "animate": "the golden glow around Vitthal pulses softly and the diya flame flickers",
+      "speaker": "narrator",
+      "chars": ["bhakt", "bhagwan"]
+    },
+    {
+      "beat": "bhog",
+      "prompt": "little Namdev kneeling before the dark-complexioned Vitthal statue on a brick, offering the bowl of milk with folded hands and pleading eyes, temple lamps glowing, no text",
+      "tts": "विट्ठल, पी लो ना! जब तक आप नहीं पिओगे, मैं यहीं बैठा रहूँगा!",
+      "sub": "Vitthal, pee lo na! Jab tak aap nahi piyoge, main yahin baitha rahunga!",
+      "motion": "in",
+      "speaker": "bhakt",
+      "chars": ["bhakt", "bhagwan"]
+    },
+    {
+      "beat": "pariksha",
+      "prompt": "little Namdev sitting alone in the quiet temple with tear-filled eyes, the milk bowl still full in front of the deity, evening light through stone pillars, no text",
+      "tts": "समय बीतता गया। दूध वैसा ही रखा था, और नामदेव की आँखें भर आईं।",
+      "sub": "Samay beetta gaya. Doodh waisa hi rakha tha, aur Namdev ki aankhen bhar aayin.",
+      "motion": "out",
+      "mood": "emotional",
+      "speaker": "narrator",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "pariksha",
+      "prompt": "little Namdev with folded hands and teary eyes looking up toward the deity, soft candlelight, no text",
+      "tts": "क्या आप मुझसे नाराज़ हो? मैं तो आपके लिए लाया हूँ!",
+      "sub": "Kya aap mujhse naraaz ho? Main to aapke liye laaya hoon!",
+      "motion": "in",
+      "speaker": "bhakt",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "payoff",
+      "reveal": true,
+      "prompt": "the dark-complexioned Vitthal, graceful and divine with a soft glow, standing on his brick and smiling kindly at little Namdev, the milk bowl in front, golden light filling the sanctum, no text",
+      "tts": "रोओ मत, नामदेव। लाओ, मैं पीता हूँ।",
+      "sub": "Roo mat, Namdev. Lao, main peeta hoon.",
+      "motion": "in",
+      "animate": "a warm golden light spreads slowly across the sanctum",
+      "speaker": "bhagwan",
+      "chars": ["bhagwan", "bhakt"]
+    },
+    {
+      "beat": "payoff",
+      "prompt": "little Namdev smiling through happy tears as the bowl of milk is empty, the dark-complexioned Vitthal glowing gently beside him, no text",
+      "tts": "कहते हैं, विट्ठल ने सारा दूध पी लिया। नामदेव का चेहरा खिल उठा!",
+      "sub": "Kehte hain, Vitthal ne saara doodh pee liya. Namdev ka chehra khil utha!",
+      "motion": "in",
+      "speaker": "narrator",
+      "chars": ["bhagwan", "bhakt"]
+    },
+    {
+      "beat": "source",
+      "source_line": "Varkari sant parampara (Sant Namdev)",
+      "prompt": "the Pandharpur temple seen from afar at sunrise with devotees walking with flags and offerings, calm and devotional, no text, no letters, no writing",
+      "tts": "यह कथा पंढरपुर की वारकरी संत परंपरा में सुनाई जाती है।",
+      "sub": "Varkari sant parampara (Sant Namdev)",
+      "motion": "out",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "sabak",
+      "moral": true,
+      "prompt": "a small brass bowl of milk and a single marigold beside a glowing diya on a stone step, soft warm light, peaceful devotional still life, no text",
+      "tts": "सीख: बच्चे जैसा निश्छल प्रेम भगवान तक सबसे जल्दी पहुँचता है।",
+      "sub": "Sabak: bachche jaisa nishchhal prem Bhagwan tak sabse jaldi pahunchta hai.",
+      "motion": "in",
+      "speaker": "narrator"
+    },
+    {
+      "endcard": true,
+      "tts": "जय विट्ठल! बचपन में आपने पहली बार भगवान को भोग कब लगाया था? ऐसी भक्त कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Vitthal! Bachpan mein aapne pehli baar Bhagwan ko bhog kab lagaya tha? Like, Share, Subscribe karein.",
+      "speaker": "narrator"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Varkari tradition, the child Namdev took milk to offer to Vitthal and refused to leave until the deity drank it, and the tradition says the deity did. Sources differ: some tell it of Vitthal at Pandharpur, others of Keshavraj; it is devotional tradition, not documented history.",
+      "source": "Varkari sant parampara (Sant Namdev)",
+      "sources": [
+        "https://www.tribuneindia.com/news/archive/lifestyle/remembering-sant-namdev-485658",
+        "https://en.wikipedia.org/wiki/Namdev"
+      ]
+    }
+  ],
+  "youtube_title": "Nanhe Namdev aur Vitthal ji ka Doodh | नामदेव और विट्ठल की कथा | Bhakt Kahani 6 #Shorts",
+  "youtube_description": "Ek dharmik kahani: nanhe Namdev doodh lekar Vitthal ke mandir gaye aur zid pakad li. Kehte hain, Vitthal ne doodh piya.\nVarkari parampara ki yeh katha ek lokkatha ki tarah sunayi jaati hai, itihaas ki tarah nahi.\nनामदेव का दूध: बच्चे जैसा निश्छल प्रेम भगवान तक सबसे जल्दी पहुँचता है।\nSource: Varkari sant parampara (Sant Namdev)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi bhakt kathaon ke liye Like, Share aur Subscribe karein. Jai Vitthal 🙏\n#bhakti #kahani #vitthal #namdev",
+  "youtube_tags": "Namdev ka doodh, नामदेव का दूध, Vitthal ji ki katha, विट्ठल की कथा, dharmik kahani, धार्मिक कहानी, bhakt aur bhagwan ki kahani, भक्त और भगवान की कहानी, bhakti kahani, भक्ति कहानी, Sant Namdev, संत नामदेव, Pandharpur, पंढरपुर",
+  "instagram_caption": "Ek dharmik kahani: nanhe Namdev ki zid par Vitthal ne doodh piya! Varkari parampara ki katha: bachche jaisa nishchhal prem Bhagwan tak sabse jaldi pahunchta hai.\nJai Vitthal 🙏\n#Vitthal #Namdev #Bhakti #BhaktKahani",
+  "facebook_caption": "जय विट्ठल 🙏 बचपन में आपने पहली बार भगवान को भोग कब लगाया था?\nएक धार्मिक कहानी: नन्हे नामदेव दूध लेकर विट्ठल के मंदिर गए और ज़िद पकड़ ली। कहते हैं, विट्ठल ने दूध पिया।\nSabak: bachche jaisa nishchhal prem Bhagwan tak sabse jaldi pahunchta hai.\n#JaiVitthal #Bhakti #BhaktKahani",
+  "characters": {
+    "bhakt": "little Namdev, a small round-faced Maharashtrian boy with big shining eyes, a simple white cap, plain cream dhoti and a small brass bowl of milk",
+    "bhagwan": "Vitthal (Vithoba), dark-complexioned, standing on a brick with hands on hips, tall conical crown, gentle smile, soft golden divine glow",
+    "saathi": "Namdev's father, a kind middle-aged Maharashtrian man with a black moustache, white turban, simple dhoti and a warm smile"
+  },
+  "cast": {
+    "bhakt": "child",
+    "bhagwan": "krishna",
+    "saathi": "male"
+  }
+}
