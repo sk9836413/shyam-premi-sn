@@ -1,0 +1,733 @@
+{
+ "date": "2026-12-13",
+ "mode": "daily",
+ "queries": [
+  "रहस्य मंदिर",
+  "गरुड़ पुराण"
+ ],
+ "thresholds": {
+  "views": 100000,
+  "fastViews": 30000,
+  "fastDays": 3,
+  "multiple": 5,
+  "minShorts": 3,
+  "strongMedian": 40000,
+  "maxSeconds": 180
+ },
+ "quota": {
+  "searches": 2,
+  "list_calls": 34,
+  "units": 234,
+  "cap": 900
+ },
+ "counts": {
+  "found": 100,
+  "shorts": 96,
+  "over_threshold": 17,
+  "viral": 12,
+  "strong": 1,
+  "likely_reuploads": 2
+ },
+ "viral": [
+  {
+   "id": "tASeJGvvOkU",
+   "url": "https://youtube.com/shorts/tASeJGvvOkU",
+   "title": "माँ लिलोरी स्थान का रहस्य  जब माँ ने खुद को नदी में डुबो लिया!  कतरास, धनबाद",
+   "channel": "Divya Rahasya",
+   "channelId": "UCbaFI_F7wZ4gj0EXj1v5FzA",
+   "published": "2026-12-05T22:00:10Z",
+   "ageDays": 7.2,
+   "seconds": 91,
+   "views": 174043,
+   "likes": 4424,
+   "thumb": "https://i.ytimg.com/vi/tASeJGvvOkU/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 571,
+   "median": 117,
+   "n_shorts": 29,
+   "multiple": 1487.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "tiny channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "jab",
+     "rahasya"
+    ],
+    "hook": "jab",
+    "format": "facts",
+    "deity": "devi",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "jab",
+    "hooks": [
+     "jab",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "devi",
+    "topic": "Lilori Maa sthan, nadi ki katha",
+    "cover_style": "real temple photo, red shrine + waterfall, title band + jab line",
+    "art_style": "real-photo",
+    "why": "Jab-hook on a local goddess secret with a real place photo; 1,487x is off a tiny channel median, so a one-off lottery, not a repeatable pattern",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "Zly5BgipfZw",
+   "url": "https://youtube.com/shorts/Zly5BgipfZw",
+   "title": "मरने के बाद पहली रात आत्मा कहाँ होती है? 😱 गरुड़ पुराण का रहस्य",
+   "channel": "The Artificial Lens",
+   "channelId": "UCDJBEYOHSDSIU75GFqQhUDw",
+   "published": "2026-12-08T12:45:09Z",
+   "ageDays": 4.6,
+   "seconds": 162,
+   "views": 273135,
+   "likes": 6465,
+   "thumb": "https://i.ytimg.com/vi/Zly5BgipfZw/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 1130,
+   "median": 1383,
+   "n_shorts": 20,
+   "multiple": 197.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "vishnu",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "vishnu",
+    "topic": "Garud Puran: pehli raat aatma kahan",
+    "cover_style": "flat 2D cartoon, man offers to glowing soul, sun, one caption, no title band",
+    "art_style": "illustrated",
+    "why": "Afterlife question carries 197x on 273k views; the cover has no headline, so the title does all the hooking",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "r2b5t6eiGxM",
+   "url": "https://youtube.com/shorts/r2b5t6eiGxM",
+   "title": "काशी के गौरी केदारेश्वर मंदिर का रहस्य! 😱🔱 #Kashi #Mahadev #Shorts",
+   "channel": "The Mystic Bharat",
+   "channelId": "UCIT-fUonweoIIJUInRFJOzA",
+   "published": "2026-12-09T13:32:07Z",
+   "ageDays": 3.6,
+   "seconds": 149,
+   "views": 534731,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/r2b5t6eiGxM/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 14800,
+   "median": 4890,
+   "n_shorts": 29,
+   "multiple": 109.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "shiv",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "topic": "Kashi Gauri Kedareshwar mandir ka rahasya",
+    "cover_style": "Nandi statue + temple, 2 red-white text bands, bee swarm on the right",
+    "art_style": "cinematic",
+    "why": "Big red-white rahasya band on a famous temple photo; 109x on 535k views is the strongest Shiv signal this week",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "LSDrhl3YDC4",
+   "url": "https://youtube.com/shorts/LSDrhl3YDC4",
+   "title": "गरुड़ पुराण: शादी के 4 रहस्य! आपका पार्टनर किस नंबर का है? 😱 | Garud Puran #shorts",
+   "channel": "Ansune Prasang",
+   "channelId": "UCsF_v16jpP_CGhpOAVQ3aRQ",
+   "published": "2026-12-10T13:45:26Z",
+   "ageDays": 2.6,
+   "seconds": 139,
+   "views": 97316,
+   "likes": 5278,
+   "thumb": "https://i.ytimg.com/vi/LSDrhl3YDC4/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 1580,
+   "median": 1351.5,
+   "n_shorts": 18,
+   "multiple": 72,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "rahasya",
+     "question"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "vishnu",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "listicle",
+    "hooks": [
+     "listicle",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "vishnu",
+    "topic": "Garud Puran: shaadi ke 4 prakar, partner kaunsa",
+    "cover_style": "cartoon couple in mandap, 3 text bands (question + subtitle), channel frame",
+    "art_style": "illustrated",
+    "why": "Numbered listicle plus a 'which partner are you' question is relatable; flat cartoon reads well at phone size",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "DHPCHhfL12w",
+   "url": "https://youtube.com/shorts/DHPCHhfL12w",
+   "title": "मृत्यु के बाद यमदूत आत्मा को लेने क्यों आते हैं? 😱 | गरुड़ पुराण का रहस्य #shorts  #shantipath",
+   "channel": "Shanti Path",
+   "channelId": "UCBCarLUINIAuHTOgcCDTkyA",
+   "published": "2026-12-10T17:06:13Z",
+   "ageDays": 2.4,
+   "seconds": 36,
+   "views": 81596,
+   "likes": 1021,
+   "thumb": "https://i.ytimg.com/vi/DHPCHhfL12w/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 659,
+   "median": 1584,
+   "n_shorts": 29,
+   "multiple": 51.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "tiny channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "kyon",
+     "rahasya",
+     "question"
+    ],
+    "hook": "kyon",
+    "format": "facts",
+    "deity": "vishnu",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "vishnu",
+    "topic": "Yamdoot aatma lene kyon aate",
+    "cover_style": "deathbed family + yamdoots and glowing soul, one centred text band, dark gold",
+    "art_style": "cinematic",
+    "why": "Kyon-question with one clean title band; 51x on a 36s Short: short, direct, one question",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "pXNMvn8UDGM",
+   "url": "https://youtube.com/shorts/pXNMvn8UDGM",
+   "title": "मृत्यु के बाद आत्मा कहाँ जाती है? 😱 गरुड़ पुराण और गीता का रहस्य | Garud puran|Geeta gyan| #shorts",
+   "channel": "The Vedic Sanatani",
+   "channelId": "UCZLh9A0MYvGMiydKeNYswBg",
+   "published": "2026-12-10T09:09:43Z",
+   "ageDays": 2.8,
+   "seconds": 11,
+   "views": 33966,
+   "likes": 374,
+   "thumb": "https://i.ytimg.com/vi/pXNMvn8UDGM/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 2120,
+   "median": 1093,
+   "n_shorts": 29,
+   "multiple": 31.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "hook": "rahasya",
+    "format": "gita",
+    "deity": "vishnu",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question",
+     "rahasya"
+    ],
+    "format": "gita",
+    "deity": "vishnu",
+    "topic": "Mrityu ke baad aatma kahan, Gita",
+    "cover_style": "close-up sadhu face + glowing soul orb, no text",
+    "art_style": "cinematic",
+    "why": "11s Gita-tagged Short with no cover text still hits 31x: the afterlife question alone draws views",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "nB7iMP6JIDQ",
+   "url": "https://youtube.com/shorts/nB7iMP6JIDQ",
+   "title": "वैतरणी नदी पार करने के लिए गाय की पूँछ का सहारा क्यों लिया जाता है?",
+   "channel": "Hindi Vartalap",
+   "channelId": "UCgN1Zlikq-c44qAbCr2oiXA",
+   "published": "2026-12-11T09:30:13Z",
+   "ageDays": 1.8,
+   "seconds": 132,
+   "views": 82350,
+   "likes": 4171,
+   "thumb": "https://i.ytimg.com/vi/nB7iMP6JIDQ/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 26100,
+   "median": 2834,
+   "n_shorts": 29,
+   "multiple": 29.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "hook": "kyon",
+    "format": "facts",
+    "deity": "other",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "vishnu",
+    "topic": "Vaitarani: gau ki poonchh kyon",
+    "cover_style": "painted cow in red river + lightning, 2 text bands (question + subtitle)",
+    "art_style": "cinematic",
+    "why": "'X hi kyon?' question over a striking painted Yamlok scene; 29x on 82k views",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "u7hDBPEnVAg",
+   "url": "https://youtube.com/shorts/u7hDBPEnVAg",
+   "title": "दक्षिणेश्वर काली मंदिर का रहस्य 😱 | रामकृष्ण परमहंस को कैसे हुए माँ काली के दर्शन? 🙏 #Shorts #facts",
+   "channel": "AI Bhakti001",
+   "channelId": "UCmLLYVmc76wS5rrrXUUzKsA",
+   "published": "2026-12-10T13:51:51Z",
+   "ageDays": 2.6,
+   "seconds": 178,
+   "views": 46742,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/u7hDBPEnVAg/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 4810,
+   "median": 1908,
+   "n_shorts": 29,
+   "multiple": 24.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "hook": "rahasya",
+    "format": "darshan",
+    "deity": "krishna",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "format": "katha",
+    "deity": "devi",
+    "topic": "Dakshineshwar Kali, Ramakrishna ko darshan",
+    "cover_style": "centred black Kali murti, flower garland, diyas, no text",
+    "art_style": "murti-darshan",
+    "why": "Murti-only cover with no text at 24.5x on 47k views; the title carries the rahasya; deity is Kali (devi), not Krishna as the rule read it",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "tnyTHlqmano",
+   "url": "https://youtube.com/shorts/tnyTHlqmano",
+   "title": "पाकिस्तान में माता का रहस्यमयी मंदिर! 😱 | हिंगलाज माता शक्तिपीठ का पूरा रहस्य",
+   "channel": "Dev Bhakti Katha",
+   "channelId": "UCkTlwwCGigCyfO6JxGHsD8Q",
+   "published": "2026-12-10T01:57:04Z",
+   "ageDays": 3.1,
+   "seconds": 167,
+   "views": 109540,
+   "likes": 1663,
+   "thumb": "https://i.ytimg.com/vi/tnyTHlqmano/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 32700,
+   "median": 5839,
+   "n_shorts": 29,
+   "multiple": 18.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "devi",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "devi",
+    "topic": "Hinglaj Mata, Pakistan ka shakti sthal",
+    "cover_style": "AI goddess portrait + cave temple photo, Pakistan flag, 3 text bands",
+    "art_style": "cinematic",
+    "why": "Place-secret plus a flag in the cover gets 18.8x; we keep only temple facts, and the Sati legend of this Shakti peeth stays out",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "pHd1tkWxZPw",
+   "url": "https://youtube.com/shorts/pHd1tkWxZPw",
+   "title": "यमराज ने ख़ुद किसके पैर धोए? 32 भुजाओं वाले यमराज का दूसरा रूप | गरुड़ पुराण Part-4 Yamraj Ka Roop",
+   "channel": "Granth Ras",
+   "channelId": "UCbLCrBdE7lJ8S2dm--BfMHg",
+   "published": "2026-12-06T00:33:19Z",
+   "ageDays": 7.1,
+   "seconds": 99,
+   "views": 107821,
+   "likes": 2643,
+   "thumb": "https://i.ytimg.com/vi/pHd1tkWxZPw/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 3160,
+   "median": 8100,
+   "n_shorts": 23,
+   "multiple": 13.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "series",
+     "listicle",
+     "rahasya",
+     "question"
+    ],
+    "hook": "series",
+    "format": "series",
+    "deity": "vishnu",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "series",
+    "hooks": [
+     "series",
+     "question"
+    ],
+    "format": "series",
+    "deity": "vishnu",
+    "topic": "Yamraj ne kiske paanv dhoye (Garud Puran Part 4)",
+    "cover_style": "gold palace: Yamraj washing a sage's feet, 1 text band (question)",
+    "art_style": "illustrated",
+    "why": "Part-N series plus a question title, 13x: Garud Puran works as a numbered series",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "VC8gz3rZC1U",
+   "url": "https://youtube.com/shorts/VC8gz3rZC1U",
+   "title": "मृत्यु से ठीक पहले दिखने वाले 3 रहस्यमयी संकेत  | Garud Puran Myestry",
+   "channel": "Bhagwan._.Tales4",
+   "channelId": "UCOhWy7C_qSHeTFibY3j5dSw",
+   "published": "2026-12-09T03:30:25Z",
+   "ageDays": 4,
+   "seconds": 31,
+   "views": 249262,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/VC8gz3rZC1U/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 2090,
+   "median": 25343,
+   "n_shorts": 25,
+   "multiple": 9.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "vishnu",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "listicle",
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "vishnu",
+    "topic": "Maut se pehle 3 sanket",
+    "cover_style": "village courtyard, family around cot, ghost figure, no text",
+    "art_style": "illustrated",
+    "why": "3-sign listicle, 31s, 9.8x on 249k views; 'signs before death' is fear-adjacent, so we would frame it as karma, never omens",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "kZ6hXMsQYLE",
+   "url": "https://youtube.com/shorts/kZ6hXMsQYLE",
+   "title": "20 दिसंबर 2026 को खुलेगा वैकुंठ द्वार!जानिए श्री रंगनाथ जी मंदिर का रहस्य 🌺 #shorts#vrindavan #like",
+   "channel": "Sheikhar Sharma",
+   "channelId": "UCnFjpQsosufPm6Qtj2ZgXWQ",
+   "published": "2026-12-07T16:20:50Z",
+   "ageDays": 5.5,
+   "seconds": 180,
+   "views": 132995,
+   "likes": 6092,
+   "thumb": "https://i.ytimg.com/vi/kZ6hXMsQYLE/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 9410,
+   "median": 16728,
+   "n_shorts": 29,
+   "multiple": 8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "krishna",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "darshan",
+    "deity": "vishnu",
+    "topic": "Vaikunth dwar, Srirangam Ranganath mandir",
+    "cover_style": "Vishnu murti close, 2 text bands (date headline + rahasya)",
+    "art_style": "murti-darshan",
+    "why": "Festival-date headline on a murti photo at 8x on 133k views; the date-led cover is seasonal, the murti + rahasya band is the reusable part",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  }
+ ],
+ "strong": [
+  {
+   "id": "RJSvCI-fKxA",
+   "url": "https://youtube.com/shorts/RJSvCI-fKxA",
+   "title": "केदारनाथ से भी ऊँचा तुंगनाथ का रहस्य 🤯🚩 #mysterious #shorts #sanatan",
+   "channel": "Ankur Uncovers",
+   "channelId": "UCjbFh-qkzBK7ZBsbJUBAgIw",
+   "published": "2026-12-12T02:30:28Z",
+   "ageDays": 1.1,
+   "seconds": 42,
+   "views": 138858,
+   "likes": 2424,
+   "thumb": "https://i.ytimg.com/vi/RJSvCI-fKxA/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 7170,
+   "median": 78036.5,
+   "n_shorts": 30,
+   "multiple": 1.8,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "1.8x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "other",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "topic": "Tungnath, Kedarnath se upar",
+    "cover_style": "Tungnath temple on a hill, big headline band, tiny skyscraper in clouds",
+    "art_style": "real-photo",
+    "why": "Strong-channel item at only 1.8x, so not a viral outlier; the scale-comparison cover is the style to learn from. Tungnath is a Shiv temple, not 'other'",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  }
+ ],
+ "near": [
+  {
+   "id": "511-9M_WDx0",
+   "url": "https://youtube.com/shorts/511-9M_WDx0",
+   "title": "मरते इंसान को पलंग से उतारकर ज़मीन पर क्यों लिटाते हैं? गरुड़ पुराण #shorts",
+   "channel": "Tantra Gatha | तंत्र गाथा",
+   "views": 679986,
+   "multiple": 29.8,
+   "why_not": []
+  },
+  {
+   "id": "bQpLRjXhyVE",
+   "url": "https://youtube.com/shorts/bQpLRjXhyVE",
+   "title": "क्या ये पेंटिंग है या पत्थर? 🤔 | बेलूर मंदिर का रहस्य #art #sculpture #india",
+   "channel": "PRIVEDAM",
+   "views": 147551,
+   "multiple": 122.4,
+   "why_not": []
+  }
+ ],
+ "reuploads": [
+  {
+   "id": "KLouzasyPjU",
+   "url": "https://youtube.com/shorts/KLouzasyPjU",
+   "title": "श्मशान से लौटते समय पीछे मुड़कर क्यों नहीं देखते? | Garud Puran Myestry",
+   "channel": "Bhagwan._.Tales4",
+   "views": 652782,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "3PRFo_ylhxs",
+   "url": "https://youtube.com/shorts/3PRFo_ylhxs",
+   "title": "तिरुपति मंदिर के 5 रहस्य, जिन्हें जानकर हैरान रह जाएंगे! 🔱#shorts #trending #viral",
+   "channel": "Unknown India 🇮🇳",
+   "views": 116292,
+   "signals": [
+    "random topics",
+    "spammy title"
+   ]
+  }
+ ],
+ "ideas_added": [
+  "facts:radar-yamdoot-roop",
+  "facts:radar-vaikunth-dwar-srirangam",
+  "facts:radar-dakshineshwar-maa-sunti",
+  "kailash:radar-tilak-dhula",
+  "pov:radar-ghar-mandir-kona"
+ ],
+ "analysis_problems": []
+}

@@ -6704,6 +6704,94 @@
     "added": "2026-12-12"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-yamdoot-roop",
+   "p": 2,
+   "deity": "vishnu",
+   "name": "Yamdoot ke roop",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "kind": "garuda",
+   "variant_only": "kyun",
+   "hook": "Yamdoot kis roop mein aate?",
+   "hook_hi": "यमदूत किस रूप में आते हैं?",
+   "angle": "Garuda Purana ke Yamlok varnan mein Yamdoot ka roop aur unka kaam: pehle karm ka hisaab, phir Yamlok ka raasta. Ant mein sat-karm aur naam-jap ka sandesh, dar nahi. Text se check karna.",
+   "cite": {
+    "work": "TODO: verify (Garuda Purana, Yamlok / Preta Kand)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "yamdoot",
+    "garud puran"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-13",
+    "refs": [
+     "https://www.youtube.com/watch?v=DHPCHhfL12w"
+    ],
+    "added": "2026-12-13"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-vaikunth-dwar-srirangam",
+   "p": 2,
+   "deity": "vishnu",
+   "name": "Srirangam ka Vaikunth dwar",
+   "playlist": "Prasiddh Mandir",
+   "label": "tradition",
+   "variant_only": "kyun",
+   "hook": "Vaikunth dwar Srirangam mein kyun?",
+   "hook_hi": "श्रीरंगम में वैकुंठ द्वार क्यों?",
+   "angle": "Srirangam ke Ranganathaswamy mandir mein Vaikunth Ekadashi par uttar dwar kholne ki parampara: kehte hain ki us din darshan ka bhaav Vaikunth jaisa hota hai. Parampara ke roop mein kaho, chamatkar ka vaada nahi.",
+   "cite": {
+    "work": "TODO: verify (Srirangam Ranganathaswamy mandir, Vaikunth Ekadashi parampara)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "vaikunth dwar",
+    "srirangam"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-13",
+    "refs": [
+     "https://www.youtube.com/watch?v=kZ6hXMsQYLE"
+    ],
+    "added": "2026-12-13"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-dakshineshwar-maa-sunti",
+   "p": 2,
+   "deity": "devi",
+   "name": "Dakshineshwar ki Maa Kali",
+   "playlist": "Maa Durga aur Devi ki Kathayein",
+   "label": "tradition",
+   "variant_only": "kyun",
+   "hook": "Dakshineshwar ki Maa sunti hain?",
+   "hook_hi": "दक्षिणेश्वर की माँ, सुनती हैं?",
+   "angle": "Dakshineshwar Kali mandir aur sant Ramakrishna Paramahansa ki parampara: bhav aur bhakti se darshan ki baat, Ramakrishna ke upadesh (Kathamrita) se check karke kaho. Koi chamatkar ka vaada nahi, sirf bhakti ki baat.",
+   "cite": {
+    "work": "TODO: verify (Shri Ramakrishna Kathamrita, Dakshineshwar parampara)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "dakshineshwar kali",
+    "ramakrishna"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-13",
+    "refs": [
+     "https://www.youtube.com/watch?v=u7hDBPEnVAg"
+    ],
+    "added": "2026-12-13"
+   },
+   "status": "idea"
   }
  ]
 }
