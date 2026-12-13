@@ -1,0 +1,78 @@
+{
+  "slug": "2026-12-13-evening-somnath-jyotirlinga-emotional",
+  "title": "Somnath Mahadev Darshan",
+  "kicker": "Somnath · Gujarat",
+  "playlist": "Shiv ji ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "hook_style": "emotional",
+  "temple": "somnath",
+  "hook": "Sab chhod dein, Mahadev nahi",
+  "cover": "सोमनाथ महादेव",
+  "scenes": [
+    {
+      "prompt": "Close-up of a dark stone Shivling of Mahadev with white ash tripund, a bilva leaf garland and marigold flowers, in a dark sanctum lit only by many small brass diyas, deep shadows, warm golden glow, centred",
+      "tts": "सब साथ छोड़ दें… पर महादेव नहीं छोड़ते।",
+      "sub": "Sab saath chhod dein… par Mahadev nahi chhodte.",
+      "mood": "emotional",
+      "motion": "in",
+      "deity": true,
+      "hero": true,
+      "animate": "a very slow gentle camera push-in, the Shivling stays still and serene, the diya flames flicker softly and the warm golden glow gently pulses"
+    },
+    {
+      "prompt": "Somnath Jyotirlinga temple at Prabhas Patan, Gujarat, tall temple tower by the sea in soft warm evening light",
+      "real": true,
+      "tts": "सोमनाथ, प्रभास पाटन। पहला ज्योतिर्लिंग, मान्यता है।",
+      "sub": "Somnath, Prabhas Patan. Pehla Jyotirlinga, manyata hai.",
+      "motion": "pan",
+      "animate": "the warm evening light gently shifts over the stone, a few birds drift slowly in the sky",
+      "real_image": "footage/somnath/commons-aerial-view-of-somnath-temple-01-prabhas-01ec47.jpg"
+    },
+    {
+      "prompt": "A devotee man with folded hands and closed eyes sitting before a brass diya and a small Shivling in a dark temple, soft golden light on his face, tears of relief, quiet and peaceful, small diyas glowing around",
+      "tts": "थके मन से बस एक दीया जलाओ… और ओम नमः शिवाय कहो।",
+      "sub": "Thake man se bas ek diya jalao… aur Om Namah Shivaya kaho.",
+      "mood": "emotional",
+      "motion": "in",
+      "animate": "the diya flames flicker softly, a thin line of incense smoke rises slowly, the man breathes gently"
+    },
+    {
+      "endcard": true,
+      "tts": "हर हर महादेव। अच्छा लगा तो लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें। जय सोमनाथ महादेव!",
+      "sub": "Har Har Mahadev. Achha laga to Like, Share aur Shyam Premi SN ko Subscribe karein. Jai Somnath Mahadev!"
+    }
+  ],
+  "youtube_title": "Sab Chhode Somnath Mahadev Darshan | सब छोड़ें, सोमनाथ महादेव #Shorts",
+  "youtube_description": "Somnath Jyotirlinga Darshan, Prabhas Patan (Gujarat): jab koi saath na de, Mahadev ka sahara. Manyata hai ki yeh barah Jyotirlingon mein pehla hai.\nसोमनाथ ज्योतिर्लिंग दर्शन, प्रभास पाटन। जब कोई साथ न दे, तब महादेव का सहारा 🙏\nॐ नमः शिवाय, हर हर महादेव।\nJai Shree Shyam 🙏\nPehla aur teesra drishya AI se bani sanketik chitra hain; mandir ki tasveer Wikimedia Commons se hai.\nVideo pasand aaye to like, share aur subscribe karein.\n#Somnath #Mahadev #HarHarMahadev #Jyotirlinga\n\nPhoto: Ambuj.Saxena at English Wikipedia, Public Domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Somanath_from_the_beach_edit.jpg)\n\nभजन: मौलिक रचना, AI द्वारा गाया गया (ACE-Step)\n\nPhoto: Ms Sarah Welch, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:%22Aerial_view_of_Somnath_temple_01,_Prabhas_Patan_Gujarat.jpg)",
+  "youtube_tags": "Somnath Jyotirlinga, सोमनाथ ज्योतिर्लिंग, Somnath Mahadev Darshan, सोमनाथ महादेव दर्शन, Somnath temple Gujarat, Prabhas Patan, प्रभास पाटन, Har Har Mahadev, हर हर महादेव, Om Namah Shivaya, ॐ नमः शिवाय, Mahadev, Jyotirlinga darshan, Shiv ji",
+  "instagram_caption": "Sab saath chhod dein… par Mahadev nahi chhodte 🙏 Somnath Jyotirlinga, Prabhas Patan.\nThake man se ek diya jalaiye, Om Namah Shivaya kahiye.\nHar Har Mahadev.\nVideo achha lage to like, share aur follow karein.\n#Somnath #HarHarMahadev #Jyotirlinga #Mahadev #OmNamahShivaya\n\nPhoto: Ambuj.Saxena at English Wikipedia, Public Domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Somanath_from_the_beach_edit.jpg)\n\nभजन: मौलिक रचना, AI द्वारा गाया गया (ACE-Step)\n\nPhoto: Ms Sarah Welch, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:%22Aerial_view_of_Somnath_temple_01,_Prabhas_Patan_Gujarat.jpg)",
+  "facebook_caption": "हर हर महादेव 🙏 जब मन थक जाए, तब आप किस शिव मंदिर में जाकर सुकून पाते हैं?\nसोमनाथ ज्योतिर्लिंग, प्रभास पाटन (गुजरात) के दर्शन। मान्यता है कि यह बारह ज्योतिर्लिंगों में पहला है।\n#Mahadev #HarHarMahadev #Somnath\n\nPhoto: Ms Sarah Welch, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:%22Aerial_view_of_Somnath_temple_01,_Prabhas_Patan_Gujarat.jpg)",
+  "music": {
+    "id": "cc-eastern-loop-shruti",
+    "mood": "calm",
+    "title": "Eastern instrumental loop with shruti",
+    "licence": "original arrangement of CC0 / public-domain-dedicated recordings (Shyam Premi SN, music/build-library.mjs)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": true
+  },
+  "bhajan": {
+    "id": "bhajan-2026w46-12-shiv",
+    "title": "Bhole Teri Sharan",
+    "title_hi": "भोले तेरी शरण",
+    "deity": "shiv",
+    "mood": "bhaavuk",
+    "festival": null,
+    "match": "deity",
+    "mode": "outro",
+    "licence": "original, generated by ACE-Step 1.5 (MIT)",
+    "model": "ACE-Step 1.5 (acestep-v15-turbo DiT fp32 + acestep-5Hz-lm-1.7B)",
+    "singer": "AI (ACE-Step 1.5), no real singer cloned",
+    "from": 0,
+    "start": 22.87,
+    "seconds": 12,
+    "narration": true
+  }
+}
