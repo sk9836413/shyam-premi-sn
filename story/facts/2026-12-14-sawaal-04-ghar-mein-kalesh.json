@@ -1,0 +1,138 @@
+{
+  "format": "facts",
+  "series": "sawaal",
+  "variant": "sawaal",
+  "slot": "sawaal",
+  "art": "cinematic",
+  "release": "2026-12-14",
+  "publish_at": "15:30",
+  "topic": "sawaal-04-ghar-mein-kalesh",
+  "item": 4,
+  "total": 60,
+  "slug": "2026-12-14-sawaal-04-ghar-mein-kalesh",
+  "title": "Ghar mein kalesh",
+  "kicker": "Bhakt ka Sawaal",
+  "playlist": "Bhakt ka Sawaal",
+  "voice": "hm_omega",
+  "signoff": "Jai Siya Ram",
+  "bed": "devotional",
+  "style": "hyper-real cinematic devotional art, soft golden light, warm colours, gentle depth, traditional Indian setting, peaceful mood, no text, no letters, no writing",
+  "hook": "",
+  "cover": "घर में कलेश?",
+  "no_kaggle": true,
+  "no_bhajan": true,
+  "question": "घर में रोज़ कलेश होता है, क्या करूँ?",
+  "source": "Shri Ramcharitmanas, Sundar Kand 40 (chaupai)",
+  "source_hi": "श्रीरामचरितमानस, सुंदरकांड 40 (चौपाई)",
+  "deity": "Shri Ram / Hanuman ji",
+  "summary": "Bhakt ka Sawaal 4: Ghar mein roz kalesh hota hai, kya karun? (Shri Ramcharitmanas, Sundar Kand 40 (chaupai))",
+  "shloka": {
+    "text": "जहाँ सुमति तहँ संपति नाना। जहाँ कुमति तहँ बिपति निदाना।।",
+    "ref": "Shri Ramcharitmanas, Sundar Kand 40 (chaupai)",
+    "ref_hi": "श्रीरामचरितमानस, सुंदरकांड 40 (चौपाई)",
+    "sources": [
+      "https://heritage.iitk.ac.in/RCM/5.40",
+      "https://manas.gitasupersite.in/ramcharitmanas?tid=5&tid_1=11&tid_2=8&page=0%2C39"
+    ]
+  },
+  "scenes": [
+    {
+      "beat": "question",
+      "card": {
+        "kind": "question",
+        "label": "भक्त का सवाल",
+        "text": "घर में रोज़ कलेश होता है, क्या करूँ?"
+      },
+      "tts": "घर में रोज़ कलेश होता है, क्या करूँ?",
+      "sub": "Ghar mein roz kalesh hota hai, kya karun?",
+      "prompt": "close-up portrait of Hanuman ji with a clean-shaven vanara face, no beard, saffron-orange complexion, golden crown, folded hands in devotion, soft golden light, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "verse",
+      "shloka": true,
+      "card": {
+        "kind": "verse",
+        "text": "जहाँ सुमति तहँ संपति नाना।\nजहाँ कुमति तहँ बिपति निदाना।।",
+        "ref": "श्रीरामचरितमानस, सुंदरकांड 40 (चौपाई)"
+      },
+      "tts": "जहाँ सुमति तहँ संपति नाना। जहाँ कुमति तहँ बिपति निदाना।।",
+      "tts_meaning": "श्रीरामचरितमानस, सुंदरकांड की चौपाई।",
+      "sub": "Shri Ramcharitmanas, Sundar Kand 40 (chaupai)",
+      "prompt": "Shri Ram with a dark blue-grey complexion, golden crown and bow, seated calmly on a rock in a forest at dawn, Hanuman ji with a clean-shaven vanara face, no beard, sitting at his feet with folded hands, no text",
+      "motion": "pan"
+    },
+    {
+      "beat": "meaning",
+      "card": {
+        "kind": "meaning",
+        "label": "मानस का जवाब",
+        "text": "जहाँ अच्छी समझ होती है, वहाँ तरह-तरह की खुशहाली होती है। जहाँ बुरी समझ है, वहाँ अंत में विपत्ति आती है।"
+      },
+      "tts": "मानस में तुलसीदास जी लिखते हैं। जहाँ अच्छी समझ होती है, वहाँ तरह-तरह की खुशहाली होती है। जहाँ बुरी समझ है, वहाँ अंत में विपत्ति आती है।",
+      "prompt": "the Saryu river at Ayodhya at sunrise with temple spires on the bank and floating diyas, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 1,
+            "text": "बहस बढ़े तो उस वक्त चुप रहिए, बाद में शांति से बात कीजिए।"
+          },
+          {
+            "n": 2,
+            "text": "दिन में एक बार पूरा परिवार साथ बैठकर खाना खाए।"
+          }
+        ]
+      },
+      "tts": "पहला, बहस बढ़े तो उस वक्त चुप रहिए, बाद में शांति से बात कीजिए। दूसरा, दिन में एक बार पूरा परिवार साथ बैठकर खाना खाए।",
+      "prompt": "an elderly woman and her grandson offering flowers at a small village temple at sunrise, seen from behind, peaceful, no text",
+      "motion": "out"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 3,
+            "text": "शाम को घर में मिलकर दीया जलाइए और भजन कीजिए।"
+          }
+        ]
+      },
+      "tts": "और तीसरा, शाम को घर में मिलकर दीया जलाइए और भजन कीजिए।",
+      "prompt": "a small Hanuman temple on a green hill at sunrise with a saffron flag fluttering, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "endcard": true,
+      "card": {
+        "kind": "end",
+        "text": "आप अकेले नहीं हैं, प्रभु का नाम साथ रखिए।",
+        "pill": "लाइक · शेयर · सब्सक्राइब 🙏"
+      },
+      "tts": "आप अकेले नहीं हैं, प्रभु का नाम साथ रखिए। जय सिया राम! ऐसे सवाल-जवाब के लिए सब्सक्राइब करें।",
+      "sub": "Jai Siya Ram"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Shri Ramcharitmanas, Sundar Kand 40 (chaupai): जहाँ सुमति तहँ संपति नाना। जहाँ कुमति तहँ बिपति निदाना।।",
+      "source": "Shri Ramcharitmanas, Sundar Kand 40 (chaupai)",
+      "sources": [
+        "https://heritage.iitk.ac.in/RCM/5.40",
+        "https://manas.gitasupersite.in/ramcharitmanas?tid=5&tid_1=11&tid_2=8&page=0%2C39"
+      ]
+    }
+  ],
+  "youtube_title": "घर में रोज़ कलेश होता है, क्या करूँ? 🙏 मानस का जवाब | Bhakt ka Sawaal #Shorts",
+  "youtube_description": "घर में रोज़ कलेश होता है, क्या करूँ?\nश्रीरामचरितमानस का जवाब (श्रीरामचरितमानस, सुंदरकांड 40 (चौपाई)):\nजहाँ सुमति तहँ संपति नाना।\nजहाँ कुमति तहँ बिपति निदाना।।\nजहाँ अच्छी समझ होती है, वहाँ तरह-तरह की खुशहाली होती है। जहाँ बुरी समझ है, वहाँ अंत में विपत्ति आती है।\nSource: Shri Ramcharitmanas, Sundar Kand 40 (chaupai) (https://heritage.iitk.ac.in/RCM/5.40)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAise hi sawaal-jawab ke liye Like, Share aur Subscribe karein. Jai Siya Ram 🙏\n#BhaktKaSawaal #Ramcharitmanas #Ram #Bhakti",
+  "youtube_tags": "Bhakt ka Sawaal, भक्त का सवाल, Ghar mein kalesh, घर में कलेश, Ramcharitmanas, रामचरितमानस, Tulsidas chaupai, तुलसीदास चौपाई, Manas ki chaupai, मानस की चौपाई, Ram bhakti, राम भक्ति",
+  "instagram_caption": "Ghar mein roz kalesh hota hai, kya karun? Ramcharitmanas ka jawab (Shri Ramcharitmanas, Sundar Kand 40 (chaupai)).\nJai Siya Ram 🙏\n#BhaktKaSawaal #Ramcharitmanas #Ram #Bhakti",
+  "facebook_caption": "घर में रोज़ कलेश होता है, क्या करूँ? 🙏\nश्रीरामचरितमानस, सुंदरकांड 40 (चौपाई): जहाँ अच्छी समझ होती है, वहाँ तरह-तरह की खुशहाली होती है। जहाँ बुरी समझ है, वहाँ अंत में विपत्ति आती है।\n#JaiShreeRam #Ramcharitmanas #Bhakti"
+}
