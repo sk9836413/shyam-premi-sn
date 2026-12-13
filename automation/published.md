@@ -720,3 +720,4 @@
 - 2026-12-14-shyamsandhya-khatu-shyam-sandhya-darshan | claim: 2026-12-14 shyamsandhya by run 49114295905.1 at 2026-12-13T13:27:40.603Z
 - 2026-12-14-shyamsandhya-khatu-shyam-sandhya-darshan | youtube: https://youtube.com/shorts/55aJCxj-THs (public at 2026-12-14T15:30:00.000Z) | daily darshan Short (shyamsandhya), made 13 Dec 18:58 IST | social: fb: https://www.facebook.com/reel/2338610976991082 (scheduled 2026-12-14T15:30:00.000Z) | ig: pending 2026-12-14T15:30:00.000Z
 - 2026-12-13-evening-somnath-jyotirlinga-emotional | instagram: https://www.instagram.com/reel/Dg4_Uooz5Bx/
+- 2026-12-14-facts-ramayan-16-maranantani-vairani | claim: 2026-12-14 facts by run 49114295905.1 at 2026-12-13T13:59:40.861Z
