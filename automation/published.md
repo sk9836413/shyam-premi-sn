@@ -718,3 +718,4 @@
 - 2026-12-14-shyamvachan-shyam-baba-anmol-vachan | claim: 2026-12-14 shyamvachan by run 49114295905.1 at 2026-12-13T13:25:56.425Z
 - 2026-12-14-shyamvachan-shyam-baba-anmol-vachan | youtube: https://youtube.com/shorts/mTlcuUXjIqE (public at 2026-12-14T07:30:00.000Z) | daily darshan Short (shyamvachan), made 13 Dec 18:56 IST | social: fb: https://www.facebook.com/reel/2484507732079590 (scheduled 2026-12-14T07:30:00.000Z) | ig: pending 2026-12-14T07:30:00.000Z
 - 2026-12-14-shyamsandhya-khatu-shyam-sandhya-darshan | claim: 2026-12-14 shyamsandhya by run 49114295905.1 at 2026-12-13T13:27:40.603Z
+- 2026-12-14-shyamsandhya-khatu-shyam-sandhya-darshan | youtube: https://youtube.com/shorts/55aJCxj-THs (public at 2026-12-14T15:30:00.000Z) | daily darshan Short (shyamsandhya), made 13 Dec 18:58 IST | social: fb: https://www.facebook.com/reel/2338610976991082 (scheduled 2026-12-14T15:30:00.000Z) | ig: pending 2026-12-14T15:30:00.000Z
