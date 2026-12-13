@@ -701,3 +701,4 @@
 - 2026-12-13-eve-vivah-panchami | youtube: https://youtube.com/shorts/gcOSOUYDe-c (public at 2026-12-13T14:30:00.000Z) | status variant, made 13 Dec 11:20 IST | social: fb: https://www.facebook.com/reel/1201126802249726 (scheduled 2026-12-13T14:30:00.000Z) | ig: pending 2026-12-13T14:30:00.000Z
 - 2026-12-14-status-ram-sita-vivah | claim: 2026-12-14 status by run 49070510443.1 at 2026-12-13T05:51:48.395Z
 - 2026-12-14-status-ram-sita-vivah | youtube: https://youtube.com/shorts/GFiUC75snAg (public at 2026-12-13T19:00:00.000Z) | status variant, made 13 Dec 11:22 IST | social: fb: https://www.facebook.com/reel/1042803591426160 (scheduled 2026-12-13T19:00:00.000Z) | ig: pending 2026-12-13T19:00:00.000Z
+- 2026-12-14-status-ram-sita-vivah-trial | instagram trial reel (SS_PERFORMANCE) of 2026-12-14-status-ram-sita-vivah, made 13 Dec 11:23 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-14T03:30:00.000Z
