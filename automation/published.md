@@ -707,3 +707,4 @@
 - 2026-12-13-sawaal-03-result-ka-darr | instagram: https://www.instagram.com/reel/Dg4nSz2ieGy/
 - 2026-12-13-facts-ramayan-15-sita-ayonija | instagram: https://www.instagram.com/reel/Dg4xloVv7j8/
 - 2026-12-13-jab-05-krishna-pratigya-bhishma | instagram: https://www.instagram.com/reel/Dg44g-0hUhq/
+- 2026-12-14-shyamdaily-khatu-shyam-darshan | claim: 2026-12-14 shyamdaily by run 49114295905.1 at 2026-12-13T13:18:49.984Z
