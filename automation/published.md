@@ -706,3 +706,4 @@
 - 2026-12-13-shyamvachan-shyam-baba-anmol-vachan | instagram: https://www.instagram.com/reel/Dg4WHzdyX2P/
 - 2026-12-13-sawaal-03-result-ka-darr | instagram: https://www.instagram.com/reel/Dg4nSz2ieGy/
 - 2026-12-13-facts-ramayan-15-sita-ayonija | instagram: https://www.instagram.com/reel/Dg4xloVv7j8/
+- 2026-12-13-jab-05-krishna-pratigya-bhishma | instagram: https://www.instagram.com/reel/Dg44g-0hUhq/
