@@ -699,3 +699,4 @@
 - 2026-12-13-evening-somnath-jyotirlinga-emotional | youtube: https://youtube.com/shorts/CrcCkEAnAIw (public at 2026-12-13T13:30:00.000Z) | social: fb: https://www.facebook.com/reel/1850024816305037 (scheduled 2026-12-13T13:00:00.000Z) | ig: pending 2026-12-13T13:30:00.000Z
 - 2026-12-13-eve-vivah-panchami | claim: 2026-12-13 eve by run 49070510443.1 at 2026-12-13T05:50:26.637Z
 - 2026-12-13-eve-vivah-panchami | youtube: https://youtube.com/shorts/gcOSOUYDe-c (public at 2026-12-13T14:30:00.000Z) | status variant, made 13 Dec 11:20 IST | social: fb: https://www.facebook.com/reel/1201126802249726 (scheduled 2026-12-13T14:30:00.000Z) | ig: pending 2026-12-13T14:30:00.000Z
+- 2026-12-14-status-ram-sita-vivah | claim: 2026-12-14 status by run 49070510443.1 at 2026-12-13T05:51:48.395Z
