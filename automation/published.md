@@ -710,3 +710,4 @@
 - 2026-12-14-shyamdaily-khatu-shyam-darshan | claim: 2026-12-14 shyamdaily by run 49114295905.1 at 2026-12-13T13:18:49.984Z
 - 2026-12-14-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/Dm3DXGp84NY (public at 2026-12-14T01:00:00.000Z) | daily darshan Short (shyamdaily), made 13 Dec 18:49 IST | social: fb: https://www.facebook.com/reel/1481482590126334 (scheduled 2026-12-14T01:00:00.000Z) | ig: pending 2026-12-14T01:00:00.000Z
 - 2026-12-14-shyamkripa-shyam-baba-kripa | claim: 2026-12-14 shyamkripa by run 49114295905.1 at 2026-12-13T13:20:24.678Z
+- 2026-12-14-shyamkripa-shyam-baba-kripa | youtube: https://youtube.com/shorts/rZ94y6RN_ak (public at 2026-12-14T01:30:00.000Z) | daily darshan Short (shyamkripa), made 13 Dec 18:50 IST | social: fb: https://www.facebook.com/reel/1844834450089131 (scheduled 2026-12-14T01:30:00.000Z) | ig: pending 2026-12-14T01:30:00.000Z

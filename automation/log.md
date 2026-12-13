@@ -262,3 +262,4 @@
 2026-12-13 | eve | 2026-12-13-eve-vivah-panchami | Vivah Panchami (Shri Ram-Sita Vivah) | status Short variant 1 "Happy Vivah Panchami Status 2026 ✨" (12-20 s loop, download link), public 20:00 IST
 2026-12-14 | status | 2026-12-14-status-ram-sita-vivah | Vivah Panchami (Shri Ram-Sita Vivah) | status Short variant 2 "Happy Ram Sita Vivah Status 2026 ✨" (12-20 s loop, download link), public 00:30 IST
 2026-12-14 | shyamdaily | 2026-12-14-shyamdaily-khatu-shyam-darshan | Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani) | Daily darshan status Short "Shyam Baba Status" (12-20 s loop, real pandal stills, download link), public 06:30 IST2026-12-14T06:30
+2026-12-14 | shyamkripa | 2026-12-14-shyamkripa-shyam-baba-kripa | Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani) | Daily darshan status Short "Khatu Wale Shyam Status" (12-20 s loop, real pandal stills, download link), public 07:00 IST2026-12-14T07:00
