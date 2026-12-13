@@ -691,3 +691,4 @@
 - 2026-12-13-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 12 Dec 20:52 IST
 - 2026-12-12-shyamsandhya-khatu-shyam-sandhya-darshan | instagram: https://www.instagram.com/reel/Dg2oQlSB-fi/
 - 2026-12-13-morning-ravivar-surya-dev | instagram: https://www.instagram.com/reel/Dg3mD9uCVlY/
+- 2026-12-13-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/Dg3pfkCTCkI/
