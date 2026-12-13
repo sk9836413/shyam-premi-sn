@@ -727,3 +727,4 @@
 - 2026-12-13-eve-vivah-panchami | instagram: https://www.instagram.com/reel/Dg5GL-1hZhG/
 - 2026-12-14-sawaal-04-ghar-mein-kalesh | claim: 2026-12-14 sawaal by run 49118639136.1 at 2026-12-13T14:39:37.680Z
 - 2026-12-14-sawaal-04-ghar-mein-kalesh | youtube: https://youtube.com/shorts/MR421W9gEHI (public at 2026-12-14T10:00:00.000Z) | facts sawaal/cinematic, 38 s, made 13 Dec 20:09 IST | social: fb: https://www.facebook.com/reel/3037142593320076 (scheduled 2026-12-14T10:00:00.000Z) | ig: pending 2026-12-14T10:00:00.000Z
+- 2026-12-14-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 13 Dec 20:41 IST
