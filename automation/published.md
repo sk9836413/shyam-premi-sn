@@ -692,3 +692,4 @@
 - 2026-12-12-shyamsandhya-khatu-shyam-sandhya-darshan | instagram: https://www.instagram.com/reel/Dg2oQlSB-fi/
 - 2026-12-13-morning-ravivar-surya-dev | instagram: https://www.instagram.com/reel/Dg3mD9uCVlY/
 - 2026-12-13-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/Dg3pfkCTCkI/
+- 2026-12-13-shyamkripa-shyam-baba-kripa | instagram: https://www.instagram.com/reel/Dg3s7DgBStY/
