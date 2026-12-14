@@ -747,3 +747,4 @@
 - 2026-12-14-shyamvachan-shyam-baba-anmol-vachan | instagram: https://www.instagram.com/reel/Dg666qws5MK/
 - 2026-12-14-sawaal-04-ghar-mein-kalesh | instagram: https://www.instagram.com/reel/Dg7MFQCR152/
 - 2026-12-14-facts-ramayan-16-maranantani-vairani | instagram: https://www.instagram.com/reel/Dg7WY81iRl9/
+- 2026-12-14-kahani-06-namdev-doodh | instagram: https://www.instagram.com/reel/Dg7dQB3yBH6/
