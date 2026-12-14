@@ -690,7 +690,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         # The evening Short is made hours early, so YouTube publishes it at 19:00 IST (straight away if later); the Wednesday
         # noon Short at 15:00 IST, so the day's 3 uploads are spread out (morning ~10:30, 15:00, 19:00).
-        run: node scripts/youtube.mjs upload --video "story/today/out/$SLUG.mp4" --scenes story/today/scenes.json ${{ steps.date.outputs.slot == 'evening' && '--publish-at 19:00' || steps.date.outputs.slot == 'noon' && '--publish-at 15:00' || '' }} | tee "$RUNNER_TEMP/yt.json"
+        run: node scripts/youtube.mjs upload --video "story/today/out/$SLUG.mp4" --scenes story/today/scenes.json --kind "${{ steps.date.outputs.slot }}" ${{ steps.date.outputs.slot == 'evening' && '--publish-at 19:00' || steps.date.outputs.slot == 'noon' && '--publish-at 15:00' || '' }} | tee "$RUNNER_TEMP/yt.json"
 
       - name: Instagram and Facebook (Graph API, Make fallback)
         id: make

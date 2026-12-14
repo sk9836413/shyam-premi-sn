@@ -4,7 +4,8 @@
 //   node scripts/youtube.mjs auth [--client <client_secret.json>]   one-time, on the PC (pick the Shyam Premi SN channel)
 //   node scripts/youtube.mjs check
 //   node scripts/youtube.mjs find --title "<youtube_title>" [--hours 36]   read-only: the same title among recent uploads
-//   node scripts/youtube.mjs upload --video <mp4> --scenes story/today/scenes.json [--publish-at 19:00 | 2026-11-06T06:00] [--dry-run] [--allow-duplicate]
+//   node scripts/youtube.mjs upload --video <mp4> --scenes story/today/scenes.json [--publish-at 19:00 | 2026-11-06T06:00] [--kind evening] [--dry-run] [--allow-duplicate]
+//        (Instagram-first kinds, YT_MORNING_AT below, go public on YouTube at the next morning time instead of --publish-at)
 //   node scripts/youtube.mjs upload --long --video <mp4> --scenes story/long/scenes.json --meta <out/slug.json>
 //        [--thumbnail <jpg>] [--publish-at 15:00]   regular video, chapters from --meta, scheduled at that IST time
 //   node scripts/youtube.mjs withhold --id <videoId>   takes back a SCHEDULED upload before it goes public (a remake
@@ -400,6 +401,34 @@ function coverFrame(video) {
   return r.status === 0 && fs.existsSync(out) && fs.statSync(out).size < 2e6 ? out : null;
 }
 
+// Instagram-first formats (owner, 14 Dec 2026; YouTube 12-13 Dec: day/devotional status Shorts public 06:00-13:00 IST
+// averaged ~70 views, the same channel's 18:00-21:00 IST Shorts 0-12, while on Instagram the evening Sandhya Darshan,
+// Sawaal, katha and Ramayan Reels got the best reach). Facebook and Instagram keep their evening times; on YouTube these
+// go public at the NEXT morning time below instead (today if that time is still over 15 minutes away). Spread 30 min
+// apart around the fixed morning uploads (06:00 status, 06:30/07:00 daily darshan, 07:15 owner, 07:30 statusday,
+// 08:00 Kailash / POV, 08:30 Rani Sati, 10:30 Dhandhan / festival-morning darshan). Key: --kind, else the spec's
+// slot, else its series, else the file name's prefix ("2026-12-13-evening-..." -> evening).
+export const YT_MORNING_AT = { shyamsandhya: '09:00', evening: '09:30', sawaal: '10:00', kahani: '11:00', ramayan: '11:30', jab: '12:00' };
+
+export function ytKind(spec = {}, file = '', kind) {
+  if (kind) return String(kind);
+  if (spec.slot) return String(spec.slot);
+  if (spec.series) return String(spec.series);
+  const m = path.basename(String(file)).match(/^\d{4}-\d{2}-\d{2}-([a-z]+)-/);
+  return m ? m[1] : '';
+}
+
+/** The ISO publishAt for an Instagram-first kind (next morning slot, IST), or null when the kind keeps its own time. */
+export function ytMorningAt(kind, now = Date.now()) {
+  const hm = YT_MORNING_AT[kind];
+  if (!hm) return null;
+  const [h, m] = hm.split(':').map(Number);
+  const ist = new Date(now + 5.5 * 3600e3);
+  let at = Date.UTC(ist.getUTCFullYear(), ist.getUTCMonth(), ist.getUTCDate(), h, m) - 5.5 * 3600e3;
+  if (at - now <= 15 * 60e3) at += 24 * 3600e3;
+  return new Date(at).toISOString();
+}
+
 async function main() {
   const command = args[0];
   if (command === 'auth') return auth(option('--client') ?? DEFAULT_CLIENT);
@@ -416,7 +445,8 @@ async function main() {
     const long = args.includes('--long');
     if (long && !option('--meta')) throw new Error('--long needs --meta <out/slug.json> for the chapters');
     const meta = metaFromScenes(scenes, option('--meta'));
-    const opts = { long, publishAt: publishAt(option('--publish-at')) };
+    const morning = long ? null : ytMorningAt(ytKind(JSON.parse(fs.readFileSync(scenes, 'utf8')), scenes, option('--kind')));
+    const opts = { long, publishAt: morning || publishAt(option('--publish-at')) };
     if (args.includes('--dry-run')) return { status: 'dry-run', ...meta, ...opts };
     if (!args.includes('--allow-duplicate')) {
       let dup = null;

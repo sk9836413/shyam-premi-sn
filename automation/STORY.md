@@ -56,6 +56,12 @@ Publish times stay spread (00:30 status, 05:30-06:00 dawn, 07:00 movie, 07:30 st
 festival-morning darshan, 14:30 Kalyug, 15:00 Dadi-Chhotu, 17:00 facts / Ramayan, 19:00 darshan, 20:00 eve status: never
 two in the same minute, at least 30 min apart; Facebook Reels 90 min apart, `scripts/fb.mjs`).
 
+**YouTube morning for Instagram-first formats (owner, 14 Dec 2026).** On YouTube, status Shorts public 06:00-13:00 IST
+got ~70 views each (12-13 Dec) while 18:00-21:00 IST Shorts got 0-12; on Instagram the evening Sandhya Darshan, Sawaal,
+katha and Ramayan Reels reached the most people. So Facebook and Instagram keep the times above, and YouTube publishes
+these at the NEXT morning instead (`scripts/youtube.mjs` `YT_MORNING_AT`): Sandhya Darshan 09:00, evening darshan 09:30,
+Sawaal 10:00, Kahani 11:00, Ramayan 11:30, katha (`jab`) 12:00. Nothing to do when writing; the upload sets it.
+
 **Resource guards for the 8-Shorts day** (`scripts/resource-budget.mjs`; a Short over budget still goes out, in the
 simpler form, never a skipped festival status or evening darshan):
 - **Workers AI FLUX** (10,000 free neurons a day, reset 05:30 IST, ~326 per image): the evening darshan and the festival
