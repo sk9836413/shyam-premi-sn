@@ -14,6 +14,7 @@ Data API lifetime views: younger videos have had less time, so compare "views pe
 | 2026-11-23 | 51 | 8784 | 159 |
 | 2026-11-30 | 52 | 10500 | 189 |
 | 2026-12-07 | 64 | 15176 | 248 |
+| 2026-12-14 | 81 | 19040 | 320 |
 
 ## Facts review 2026-11-25
 
@@ -55,6 +56,112 @@ upload hour, so this is a tie-breaker about when the audience is awake and searc
 ## Daily darshan series
 
 Three EXTRA Shorts a day from 1 Dec 2026 (owner, 30 Nov 2026; scripts/daily-darshan.mjs): Khatu Shyam ji 06:30 (real pandal stills), Rani Sati Dadi 08:30 and Dhandhan / Tida Gela Dadi 10:30 IST (AI picture banks). Missed (caught up the same day) or failed Shorts are listed here, newest first.
+
+## Daily darshan series
+
+Three EXTRA Shorts a day from 1 Dec 2026 (owner, 30 Nov 2026; scripts/daily-darshan.mjs): Khatu Shyam ji 06:30 (real pandal stills), Rani Sati Dadi 08:30 and Dhandhan / Tida Gela Dadi 10:30 IST (AI picture banks). Missed (caught up the same day) or failed Shorts are listed here, newest first.
+
+## Week of 2026-12-14
+
+| Window | Dates | Uploads | Shorts | Avg views/Short | Avg views/Short/day of age | Shorts with <=15 views | Best Short |
+|---|---|---|---|---|---|---|---|
+| Before (3-6 a day) | 2026-11-02 to 2026-11-08 (7 d) | 0 (0/day) | 0 | 0 | 0 | 0 | - |
+| After (max 3 a day) | 2026-11-10 to 2026-11-16 (7 d) | 6 (0.9/day) | 5 | 16 | 0.6 | 2 | 32: Chhathi Maiya Status 2026 / छठी मैया स्टेटस वीडियो #Shorts |
+| Last 7 days | 2026-12-07 to 2026-12-13 (7 d) | 73 (10.4/day) | 72 | 44.5 | 17.9 | 24 | 317: Shyam Baba Jyot Darshan Status / श्याम बाबा ज्योत दर्शन स्टे |
+
+- Average views per Short, after vs before: **n/a** (16 vs 0).
+
+By format, videos public 2026-11-30 to 2026-12-13 (facts variant / art / length, loop vs veer and the evening hook A/B are rows of their own):
+
+| Format | Videos | Avg views | Avg views/day of age | Best |
+|---|---|---|---|---|
+| festival status | 12 | 197.3 | 24.6 | 479: Ravi Pradosh Vrat Status 2026 🙏 / रवि प्रदोष व्रत |
+| shyamvachan | 3 | 136 | 82.7 | 186: Shyam Baba Anmol Vachan Status / श्याम बाबा अनमोल  |
+| shyamdaily | 12 | 125.3 | 23 | 419: Khatu Naresh Status / खाटू नरेश स्टेटस वीडियो #Sho |
+| shyamsandhya | 3 | 106.3 | 42.3 | 317: Shyam Baba Jyot Darshan Status / श्याम बाबा ज्योत  |
+| time test: statusday 22:20 | 1 | 97 | 7.8 | 97: Dadi ji Vivah Utsav Status 🙏 / रानी सती दादी विवा |
+| time test: statusday 07:30 | 1 | 87 | 41.7 | 87: Happy Vivah Panchami Advance Status 2026 ✨ / विवाह |
+| long | 1 | 79 | 42.1 | 79: Sudama ke Chawal aur Shri Krishna / सुदामा के चावल |
+| evening darshan (name hook) | 7 | 68.4 | 7.7 | 318: Jeen Mata Mandir Darshan, Sikar / जीण माता मंदिर द |
+| shyamkripa | 3 | 65.7 | 44 | 111: Shyam Baba Kripa Status / श्याम बाबा कृपा स्टेटस व |
+| morning darshan | 4 | 63.5 | 6.8 | 112: Kaal Bhairav Mandir Ujjain Darshan / काल भैरव मंदि |
+| dhandhan | 12 | 55.7 | 11.7 | 171: Jai Dhandhan wali Dadi Status / जय धांधन वाली दादी |
+| ranisati | 13 | 54.2 | 11.4 | 162: Rani Sati Dadi Status / रानी सती दादी स्टेटस वीडिय |
+| day status | 10 | 53 | 16.3 | 113: Shani Dev Status / शनि देव स्टेटस वीडियो #Shorts |
+| sawaal manas | 1 | 45 | 25.7 | 45: सब किस्मत पर छोड़ दूँ, क्या ये सही है? 🙏 मानस का  |
+| evening darshan (emotional hook) | 7 | 27.9 | 4.4 | 104: Jab koi na sune: Shakambhari Mata Sakrai Darshan / |
+| noon | 2 | 23 | 3.9 | 31: Pushkar Brahma Mandir ki Kahani / पुष्कर ब्रह्मा म |
+| kailash | 1 | 21 | 1.9 | 21: 😱 बर्फ़ीले तूफ़ान में भी नंदी नहीं हिले! फिर महाद |
+| facts art illustrated | 8 | 20.6 | 3 | 43: Ramayan Tathya 6/60: Ek baan, saat ped / रामायण तथ |
+| facts ramayan | 15 | 17.5 | 2.8 | 43: Ramayan Tathya 6/60: Ek baan, saat ped / रामायण तथ |
+| facts 45-65 s | 15 | 17.5 | 2.8 | 43: Ramayan Tathya 6/60: Ek baan, saat ped / रामायण तथ |
+| vichar | 6 | 16 | 2.4 | 25: Jaki rahi bhavna jaisi, Prabhu murat dekhi tin tai |
+| facts art cinematic | 7 | 14 | 2.5 | 28: Ramayan Tathya 3/60: Ravan naam kisne diya? / रामा |
+| sawaal gita | 2 | 6 | 2.5 | 11: गुस्सा बहुत आता है, क्या करूँ? 🙏 गीता का जवाब / B |
+| other | 1 | 5 | 0.4 | 5: 30 November 2026 |
+| jab | 5 | 4.6 | 1.1 | 8: Jab Karn ne kavach-kundal daan kiye 😱 / जब कर्ण न |
+| kahani | 6 | 4 | 0.8 | 13: Karmabai ki Khichdi aur Jagannath ji / करमाबाई की  |
+| kalyug | 1 | 2 | 1.1 | 2: Bal Krishna ne sikhaya baant kar khana / बाल कृष्ण |
+
+### Retention (Shorts feed): the last 30 public Shorts, YouTube Analytics to 2026-12-14
+
+"Kept at N s" = audienceWatchRatio at that second (share of views still watching; replays push it above 100%). Relative
+retention 1.0 = like other YouTube videos of that length. "Viewed vs swiped away" is not in the API: see Studio.
+
+| Format | Shorts (with curve) | Avg length | Avg views | Avg % viewed | Kept at 0 s | Kept at 3 s | Drop in first 3 s | End (>100 = replays) | Rel. retention at 3 s | Search % | Shorts feed % | Likes+comments+shares /100 views | Shares | Subs gained |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| darshan | 3 (0) | 29.7 s | 0 | - | - | - | - | - | - | - | - | - | 0 | 0 |
+| status | 20 (0) | 18.3 s | 0 | - | - | - | - | - | - | - | - | - | 0 | 0 |
+| katha | 2 (0) | 64.5 s | 0 | - | - | - | - | - | - | - | - | - | 0 | 0 |
+| facts | 2 (0) | 33.5 s | 0 | - | - | - | - | - | - | - | - | - | 0 | 0 |
+| sawaal | 2 (0) | 37 s | 0 | - | - | - | - | - | - | - | - | - | 0 | 0 |
+| kalyug | 1 (0) | 42 s | 0 | - | - | - | - | - | - | - | - | - | 0 | 0 |
+
+### Shorts of the last 7 days (2026-12-07 to 2026-12-13, YouTube Analytics to 2026-12-14)
+
+| Short | Format | Length | Views | Engaged views | Avg % viewed | Shorts feed % | Search % |
+|---|---|---|---|---|---|---|---|
+| Khatu Naresh Sandhya Darshan Status / खाटू नरेश संध्या  | status | 18 s | 0 | - | - | - | - |
+| Happy Vivah Panchami Status 2026 ✨ / विवाह पंचमी स्टेटस | status | 18 s | 0 | - | - | - | - |
+| Sab Chhode Somnath Mahadev Darshan / सब छोड़ें, सोमनाथ  | darshan | 35 s | 0 | - | - | - | - |
+| Jab Shri Krishna rath se kood pade 😱 / जब श्रीकृष्ण रथ | katha | 67 s | 0 | - | - | - | - |
+| Ramayan Tathya 15/60: Mata Sita kahan mili / रामायण तथ् | facts | 32 s | 0 | - | - | - | - |
+| रिज़ल्ट का डर सताता है, क्या करूँ? 🙏 गीता का जवाब / Bh | sawaal | 41 s | 0 | - | - | - | - |
+| Shyam Bhakti Suvichar Status / श्याम भक्ति सुविचार स्टे | status | 19 s | 0 | - | - | - | - |
+| Teda Gela Dadi Status / टीडा गेला दादी स्टेटस वीडियो | status | 18 s | 0 | - | - | - | - |
+| Rani Sati Dadi Status / रानी सती दादी स्टेटस वीडियो | status | 18 s | 0 | - | - | - | - |
+| Shyam Baba Kripa Status / श्याम बाबा कृपा स्टेटस वीडियो | status | 18 s | 0 | - | - | - | - |
+| Khatu Shyam Status / खाटू श्याम स्टेटस वीडियो | status | 18 s | 0 | - | - | - | - |
+| Surya Dev Status / सूर्य देव स्टेटस वीडियो | status | 19 s | 0 | - | - | - | - |
+| Shyam Baba Sandhya Darshan Status / श्याम बाबा संध्या द | status | 20 s | 0 | - | - | - | - |
+| Kaila Devi Mandir Darshan, Karauli / कैला देवी मंदिर दर | darshan | 24 s | 0 | - | - | - | - |
+| Dhanna Bhagat ki Roti aur Thakur ji / धन्ना भगत की रोटी | katha | 62 s | 0 | - | - | - | - |
+| Ramayan Tathya 14/60: Kumbhakarn ki neend / रामायण तथ्य | facts | 35 s | 0 | - | - | - | - |
+| सब किस्मत पर छोड़ दूँ, क्या ये सही है? 🙏 मानस का जवाब  | sawaal | 33 s | 0 | - | - | - | - |
+| Bal Krishna ne sikhaya baant kar khana / बाल कृष्ण ने स | kalyug | 42 s | 0 | - | - | - | - |
+| Shyam Baba Anmol Vachan Status / श्याम बाबा अनमोल वचन स | status | 18 s | 0 | - | - | - | - |
+| Teda Gila Dadi Dhandhan Status / टीडा गेला दादी धांधन स | status | 18 s | 0 | - | - | - | - |
+| Dadi Maa Jhunjhunu wali Status / दादी माँ झुंझुनूं वाली | status | 19 s | 0 | - | - | - | - |
+| Happy Vivah Panchami Advance Status 2026 ✨ / विवाह पंचम | status | 18 s | 0 | - | - | - | - |
+| Shyam Baba Mehar Status / श्याम बाबा मेहर स्टेटस वीडियो | status | 18 s | 0 | - | - | - | - |
+| Sheesh ke Dani Shyam Baba Status / शीश के दानी श्याम बा | status | 18 s | 0 | - | - | - | - |
+| Shani Dev Status / शनि देव स्टेटस वीडियो | status | 18 s | 0 | - | - | - | - |
+
+- Totals: 0 views, - engaged views; average % viewed - (mean of the Shorts).
+- Top 3 by Shorts feed share (at least 10 views): none yet.
+- **Viewed vs swiped away** is not in the YouTube Analytics API: owner, please send the Studio number (Content -> the Short -> Analytics -> Engagement) for the top 3 above.
+- **Instagram / Facebook insights** are not available through the API (the token lacks the insights permission): owner, please send a screenshot of Instagram Insights (Reels: watch time, sends/reach, likes/reach of the top 3) and the Facebook Professional Dashboard (Reels plays, last 7 days).
+
+### What's working outside (viral radar, last 7 days; automation/viral-radar.md)
+
+- 146 truly viral devotional Shorts in 7 days (>= 100k or 30k in 3 days, >= 5x their channel's median).
+- Hooks: name / plain 84, other question 12, रहस्य / secret 11, emotional-motivational line 7.
+- Formats: other 63, facts 29, katha 26, loop 9; deities: devi 33, krishna 25, ram 24, shiv 23.
+- Art: cinematic 23, real-photo 16, illustrated 11, murti-darshan 7; length: <=30 s 80, 121-180 s 29, 31-60 s 24, 61-120 s 13.
+- Best: "कांच के वस्त्र पहने माँ दुर्गा की अद्भुत मूर्ति#maa#maadurga" 3.5 L (1595.6x, name / plain); "माँ लिलोरी स्थान का रहस्य  जब माँ ने खुद को नदी में डुबो लिय" 1.7 L (1487.5x, जब…); "Monkey Hanuman bhakt 🙏 #monkey #hanuman #fyp #shorts" 12.1 L (1335.2x, strange visual ("X क्या कर रहे हैं? 😱")).
+- New ideas in the banks (status "idea", citation to verify): facts:radar-datta-mahur-raat, facts:radar-arjun-yudhishthir-talwar, facts:radar-brahma-sarovar-kyun, kailash:radar-sawan-pehli-kanwar, pov:radar-thali-jootha-anna, facts:radar-gandhari-patti, facts:radar-agastya-divya-baan, kailash:radar-kailash-pehli-chai, pov:radar-pehla-dhanyavad, facts:radar-kali-jeebh-kyun, facts:radar-khatu-mala-kyun, facts:radar-hanuman-seena-kyun, kailash:radar-chaupar-shiv-parvati, pov:radar-janmashtami-jaagran, facts:radar-shiv-shankh-jal, facts:radar-hanuman-sita-chudamani, facts:radar-vrindavan-bansi-kuan, kailash:radar-kulfi-ganesh-gayab, pov:radar-akele-raat-rona, facts:radar-ravan-naabhi-amrit, facts:radar-hanuman-moti-todkar, kailash:radar-mahadev-krishna-bhajan, pov:radar-jeev-mein-hari, facts:radar-devi-solah-shringar, facts:radar-maa-tara-mahavidya, facts:radar-swayambhu-murti, kailash:radar-haldi-pehredaar, pov:radar-nadi-phool-kinara, facts:radar-yamdoot-roop, facts:radar-vaikunth-dwar-srirangam, facts:radar-dakshineshwar-maa-sunti, kailash:radar-tilak-dhula, pov:radar-ghar-mandir-kona.
+
+- Subscribers: **81** (+38 since 2026-11-09), +17 since 2026-12-07.
 
 ## Week of 2026-12-07
 
