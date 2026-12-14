@@ -1,0 +1,138 @@
+{
+  "format": "facts",
+  "series": "sawaal",
+  "variant": "sawaal",
+  "slot": "sawaal",
+  "art": "cinematic",
+  "release": "2026-12-15",
+  "publish_at": "15:30",
+  "topic": "sawaal-05-puja-mein-mann",
+  "item": 5,
+  "total": 60,
+  "slug": "2026-12-15-sawaal-05-puja-mein-mann",
+  "title": "Pooja mein mann",
+  "kicker": "Bhakt ka Sawaal",
+  "playlist": "Bhakt ka Sawaal",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "hyper-real cinematic devotional art, soft golden light, warm colours, gentle depth, traditional Indian setting, peaceful mood, no text, no letters, no writing",
+  "hook": "",
+  "cover": "पूजा में मन भटके?",
+  "no_kaggle": true,
+  "no_bhajan": true,
+  "question": "पूजा में मन भटकता है, क्या करूँ?",
+  "source": "Bhagavad Gita 6.26",
+  "source_hi": "श्रीमद्भगवद्गीता 6.26",
+  "deity": "Shri Krishna / Arjun",
+  "summary": "Bhakt ka Sawaal 5: Pooja mein mann bhatakta hai, kya karun? (Bhagavad Gita 6.26)",
+  "shloka": {
+    "text": "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम्। ततस्ततो नियम्यैतदात्मन्येव वशं नयेत्।।",
+    "ref": "Bhagavad Gita 6.26",
+    "ref_hi": "श्रीमद्भगवद्गीता 6.26",
+    "sources": [
+      "https://heritage.iitk.ac.in/SBG/6.26",
+      "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=6&field_nsutra_value=26"
+    ]
+  },
+  "scenes": [
+    {
+      "beat": "question",
+      "card": {
+        "kind": "question",
+        "label": "भक्त का सवाल",
+        "text": "पूजा में मन भटकता है, क्या करूँ?"
+      },
+      "tts": "पूजा में मन भटकता है, क्या करूँ?",
+      "sub": "Pooja mein mann bhatakta hai, kya karun?",
+      "prompt": "close-up portrait of dark-complexioned Shri Krishna with a peacock feather in his crown, raising his right hand in blessing, warm golden light, serene expression, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "verse",
+      "shloka": true,
+      "card": {
+        "kind": "verse",
+        "text": "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम्।\nततस्ततो नियम्यैतदात्मन्येव वशं नयेत्।।",
+        "ref": "श्रीमद्भगवद्गीता 6.26"
+      },
+      "tts": "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम्। ततस्ततो नियम्यैतदात्मन्येव वशं नयेत्।।",
+      "tts_meaning": "श्रीमद्भगवद्गीता, अध्याय छह, श्लोक छब्बीस।",
+      "sub": "Bhagavad Gita 6.26",
+      "prompt": "dark-complexioned Shri Krishna with a peacock feather and yellow pitambar gently teaching Arjun, a noble Pandava warrior in golden armour who listens with folded hands, in a golden chariot with white horses, Kurukshetra at dawn, armies as distant silhouettes, no text",
+      "motion": "pan"
+    },
+    {
+      "beat": "meaning",
+      "card": {
+        "kind": "meaning",
+        "label": "गीता का जवाब",
+        "text": "यह चंचल मन जहाँ-जहाँ भागे, वहाँ-वहाँ से उसे लौटाकर फिर भगवान में लगाओ।"
+      },
+      "tts": "गीता में कृष्ण अर्जुन से कहते हैं। यह चंचल मन जहाँ-जहाँ भागे, वहाँ-वहाँ से उसे लौटाकर फिर भगवान में लगाओ।",
+      "prompt": "a single brass diya glowing in a quiet home temple at dawn, marigold flowers and a bamboo flute on a wooden altar, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 1,
+            "text": "पूजा का समय और जगह रोज़ एक ही रखिए।"
+          },
+          {
+            "n": 2,
+            "text": "मन भटके तो खुद को डाँटिए मत, धीरे से वापस लाइए।"
+          }
+        ]
+      },
+      "tts": "पहला, पूजा का समय और जगह रोज़ एक ही रखिए। दूसरा, मन भटके तो खुद को डाँटिए मत, धीरे से वापस लाइए।",
+      "prompt": "a student studying calmly at a wooden desk by a window at sunrise, a small diya and a pot of marigold flowers nearby, peaceful, no text",
+      "motion": "out"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 3,
+            "text": "पाँच मिनट से शुरू कीजिए, फिर समय बढ़ाइए।"
+          }
+        ]
+      },
+      "tts": "और तीसरा, पाँच मिनट से शुरू कीजिए, फिर समय बढ़ाइए।",
+      "prompt": "silhouette of a chariot with white horses against a golden sunrise over the open plain of Kurukshetra, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "endcard": true,
+      "card": {
+        "kind": "end",
+        "text": "हर दिन की छोटी कोशिश ही सच्ची भक्ति है।",
+        "pill": "लाइक · शेयर · सब्सक्राइब 🙏"
+      },
+      "tts": "हर दिन की छोटी कोशिश ही सच्ची भक्ति है। जय श्री कृष्ण! ऐसे सवाल-जवाब के लिए सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Bhagavad Gita 6.26: यतो यतो निश्चरति मनश्चञ्चलमस्थिरम्। ततस्ततो नियम्यैतदात्मन्येव वशं नयेत्।।",
+      "source": "Bhagavad Gita 6.26",
+      "sources": [
+        "https://heritage.iitk.ac.in/SBG/6.26",
+        "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=6&field_nsutra_value=26"
+      ]
+    }
+  ],
+  "youtube_title": "पूजा में मन भटकता है, क्या करूँ? 🙏 गीता का जवाब | Bhakt ka Sawaal #Shorts",
+  "youtube_description": "पूजा में मन भटकता है, क्या करूँ?\nश्रीमद्भगवद्गीता का जवाब (श्रीमद्भगवद्गीता 6.26):\nयतो यतो निश्चरति मनश्चञ्चलमस्थिरम्।\nततस्ततो नियम्यैतदात्मन्येव वशं नयेत्।।\nयह चंचल मन जहाँ-जहाँ भागे, वहाँ-वहाँ से उसे लौटाकर फिर भगवान में लगाओ।\nSource: Bhagavad Gita 6.26 (https://heritage.iitk.ac.in/SBG/6.26)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAise hi sawaal-jawab ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#BhaktKaSawaal #BhagavadGita #Krishna #Bhakti",
+  "youtube_tags": "Bhakt ka Sawaal, भक्त का सवाल, Pooja mein mann, पूजा में मन, Gita gyan, गीता ज्ञान, Bhagavad Gita 6.26, श्रीमद्भगवद्गीता, Krishna updesh, कृष्ण उपदेश, Gita shlok, गीता श्लोक",
+  "instagram_caption": "Pooja mein mann bhatakta hai, kya karun? Bhagavad Gita ka jawab (Bhagavad Gita 6.26).\nJai Shri Krishna 🙏\n#BhaktKaSawaal #BhagavadGita #Krishna #Bhakti",
+  "facebook_caption": "पूजा में मन भटकता है, क्या करूँ? 🙏\nश्रीमद्भगवद्गीता 6.26: यह चंचल मन जहाँ-जहाँ भागे, वहाँ-वहाँ से उसे लौटाकर फिर भगवान में लगाओ।\n#JaiShreeKrishna #BhagavadGita #Bhakti"
+}
