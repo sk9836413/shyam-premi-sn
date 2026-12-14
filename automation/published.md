@@ -735,3 +735,4 @@
 - 2026-12-14-shyamkripa-shyam-baba-kripa | instagram: https://www.instagram.com/reel/Dg6RvgzvGpl/
 - 2026-12-14-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/Dg6cBG4ug5i/
 - 2026-12-14-status-ram-sita-vivah-trial | instagram: https://www.instagram.com/reel/Dg6fj1fAnTm/ (trial reel, SS_PERFORMANCE)
+- 2026-12-14-morning-janaki-mandir-janakpur | claim: 2026-12-14 morning by run 49207324921.1 at 2026-12-14T04:01:29.421Z
