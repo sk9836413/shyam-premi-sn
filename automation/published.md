@@ -741,3 +741,4 @@
 - 2026-12-14-dhandhan-tida-gela-dadi-darshan | instagram: error POST /17841461312171290/media: An unknown error has occurred. (code 1)
 - 2026-12-14-evening-kamakhya-devi-guwahati-darshan | claim: 2026-12-14 evening by run 49217730357.1 at 2026-12-14T05:28:39.035Z
 - 2026-12-14-evening-kamakhya-devi-guwahati-darshan | youtube: https://youtube.com/shorts/jqiW5QOMGyM (public at 2026-12-14T13:30:00.000Z) | social: fb: error upload failed: Request processing failed | ig: pending 2026-12-14T13:30:00.000Z
+- 2026-12-15-morning-mangalvar-salasar-balaji | claim: 2026-12-15 morning by run 49217730357.1 at 2026-12-14T05:49:34.144Z
