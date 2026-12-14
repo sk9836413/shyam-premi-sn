@@ -742,3 +742,4 @@
 - 2026-12-14-evening-kamakhya-devi-guwahati-darshan | claim: 2026-12-14 evening by run 49217730357.1 at 2026-12-14T05:28:39.035Z
 - 2026-12-14-evening-kamakhya-devi-guwahati-darshan | youtube: https://youtube.com/shorts/jqiW5QOMGyM (public at 2026-12-14T13:30:00.000Z) | social: fb: error upload failed: Request processing failed | ig: pending 2026-12-14T13:30:00.000Z
 - 2026-12-15-morning-mangalvar-salasar-balaji | claim: 2026-12-15 morning by run 49217730357.1 at 2026-12-14T05:49:34.144Z
+- 2026-12-15-morning-mangalvar-salasar-balaji | youtube: https://youtube.com/shorts/IJy3-09sC3s (public at 2026-12-15T00:30:00.000Z) | status variant, made 14 Dec 11:21 IST | social: fb: error upload failed: Request processing failed | ig: pending 2026-12-15T00:30:00.000Z
