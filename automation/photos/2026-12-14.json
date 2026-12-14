@@ -54,7 +54,8 @@
       },
       "ig": {
         "pending": "2026-12-14T05:13:00.000Z"
-      }
+      },
+      "igAttempts": 1
     }
   ],
   "neurons": 0
