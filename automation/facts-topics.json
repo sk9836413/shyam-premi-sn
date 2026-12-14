@@ -6792,6 +6792,96 @@
     "added": "2026-12-13"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-shurpanakha-panchvati",
+   "p": 2,
+   "deity": "ram",
+   "name": "Shurpanakha Panchvati mein",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Shurpanakha Panchvati kyon pahunchi?",
+   "hook_hi": "शूर्पणखा पंचवटी में क्यों पहुँची?",
+   "angle": "Valmiki Ramayan, Aranya Kand: Shurpanakha, Ravan's sister, comes to Panchvati, sees Ram and asks him to marry her; Ram sends her on to Lakshman, and the scene turns harsh. Tell the sequence in calm words, no depiction of violence. The reference's '10000 years of tapasya' claim is not confirmed here: do not use it unless the text confirms it.",
+   "cite": {
+    "work": "TODO: verify (Valmiki Ramayan, Aranya Kand, sarg 16-17)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "Shurpanakha",
+    "Panchvati Ram"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-14",
+    "refs": [
+     "https://www.youtube.com/shorts/vB6WNR6TRIM"
+    ],
+    "added": "2026-12-14"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-shiv-bhoot-gan-kaun",
+   "p": 2,
+   "deity": "shiv",
+   "name": "Shiv ji ke gan",
+   "playlist": "Shiv ji ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Shiv ji ke bhoot-gan kaun hain?",
+   "hook_hi": "शिव जी के भूत-गण कौन हैं?",
+   "angle": "Puranic description of Shiv's ganas (attendants): Nandi is the best-known gan; the Shiva Purana lists the others with their roles. Tell it as a respectful list of attendants, never as a fright story, and do not mock the ghosts. Check the exact text before naming any gan.",
+   "cite": {
+    "work": "TODO: verify (Shiva Purana, the gan list; Nandi's role)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "Shiv ji ke gan",
+    "Mahadev bhoot"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-14",
+    "refs": [
+     "https://www.youtube.com/shorts/08ghAlibDHg"
+    ],
+    "added": "2026-12-14"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-meghnad-indrajit-naam",
+   "p": 2,
+   "deity": "ram",
+   "name": "Meghnad ka naam Indrajit",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Meghnad ka naam Indrajit kyon pada?",
+   "hook_hi": "मेघनाद का नाम इंद्रजीत क्यों पड़ा?",
+   "angle": "Valmiki Ramayan, Uttara Kand: Meghnad is named Indrajit after he defeats Indra; Brahma intervenes and the name is given. Tell it as the text says, a few calm lines, no battle gore. The name's meaning is in the text: check the exact sarg before saying it on screen.",
+   "cite": {
+    "work": "TODO: verify (Valmiki Ramayan, Uttara Kand, the Indrajit sarg)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "Meghnad Indrajit",
+    "Ramayan naam"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-14",
+    "refs": [
+     "https://www.youtube.com/shorts/nngf-orMgZc"
+    ],
+    "added": "2026-12-14"
+   },
+   "status": "idea"
   }
  ]
 }

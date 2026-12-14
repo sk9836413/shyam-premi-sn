@@ -1,0 +1,3575 @@
+{
+ "date": "2026-12-14",
+ "mode": "sweep",
+ "queries": [
+  "विवाह पंचमी",
+  "गीता जयंती",
+  "रामायण",
+  "खाटू श्याम",
+  "महादेव",
+  "हनुमान",
+  "श्री कृष्ण",
+  "राधा कृष्ण"
+ ],
+ "thresholds": {
+  "views": 100000,
+  "fastViews": 30000,
+  "fastDays": 3,
+  "multiple": 5,
+  "minShorts": 3,
+  "strongMedian": 40000,
+  "maxSeconds": 180
+ },
+ "quota": {
+  "searches": 8,
+  "list_calls": 64,
+  "units": 864,
+  "cap": 900
+ },
+ "counts": {
+  "found": 390,
+  "shorts": 370,
+  "over_threshold": 293,
+  "viral": 59,
+  "strong": 5,
+  "likely_reuploads": 48
+ },
+ "viral": [
+  {
+   "id": "ZgXzQzt3pMA",
+   "url": "https://youtube.com/shorts/ZgXzQzt3pMA",
+   "title": "14 Mala ka New Year Special Shringar! #khatushyam #shyambaba #shringar #khatushyamji #khatu",
+   "channel": "Manishflowers99",
+   "channelId": "UClYUeHJNpkKTtnslHxOLCIw",
+   "published": "2026-12-10T07:00:29Z",
+   "ageDays": 3.9,
+   "seconds": 23,
+   "views": 2253719,
+   "likes": 13701,
+   "thumb": "https://i.ytimg.com/vi/ZgXzQzt3pMA/hqdefault.jpg",
+   "query": "खाटू श्याम",
+   "subs": 1720,
+   "median": 1140,
+   "n_shorts": 29,
+   "multiple": 1976.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle"
+    ],
+    "hook": "listicle",
+    "format": "darshan",
+    "deity": "khatu",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "listicle",
+    "hooks": [
+     "listicle"
+    ],
+    "format": "darshan",
+    "deity": "khatu",
+    "topic": "Khatu shringar mala, shop promo",
+    "cover_style": "shopkeeper holding a giant pink flower garland, 2 text bands, shop phone number",
+    "art_style": "real-photo",
+    "why": "Shop ad with a count (14 malas) in the title; views come from the shringar search, not a story, so only the count idea is worth copying",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "Vn2bdrQrH4E",
+   "url": "https://youtube.com/shorts/Vn2bdrQrH4E",
+   "title": "राधा कृष्ण की रासलीला में पहुँचे महादेव | Radha Krishna Bhajan",
+   "channel": "Krishna Mahagatha",
+   "channelId": "UCm4kdYPTT0O0aqzwJ9Kv1LA",
+   "published": "2026-12-07T12:30:22Z",
+   "ageDays": 6.6,
+   "seconds": 22,
+   "views": 1981379,
+   "likes": 37120,
+   "thumb": "https://i.ytimg.com/vi/Vn2bdrQrH4E/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 38400,
+   "median": 1209,
+   "n_shorts": 29,
+   "multiple": 1638.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "loop",
+    "deity": "shiv",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "phir-jo-kiya",
+    "hooks": [
+     "phir-jo-kiya",
+     "strange-visual"
+    ],
+    "format": "loop",
+    "deity": "krishna",
+    "topic": "Shiv arrives at the Radha-Krishna raas (bhajan)",
+    "cover_style": "bridal-dressed women in a festive night set, 2 Hindi text lines (stopped, still went), 😍 emoji",
+    "art_style": "cinematic",
+    "why": "The 'फिर भी' turn (stopped, still went) plus a cross-deity surprise; the bhajan loop holds the watch time",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "s5I2Tuvoztw",
+   "url": "https://youtube.com/shorts/s5I2Tuvoztw",
+   "title": "❤️ जोड़ी हो तो ऐसी हो🌹🦚🌿ll Radheshyam bhakti geet 🦚#radheradhe #bhakti #ytshorts #shorts",
+   "channel": "Divya sangm bhagti",
+   "channelId": "UCfju7wK1XiRxwXmtEbTVBQw",
+   "published": "2026-12-09T02:15:25Z",
+   "ageDays": 5.1,
+   "seconds": 11,
+   "views": 1417561,
+   "likes": 5549,
+   "thumb": "https://i.ytimg.com/vi/s5I2Tuvoztw/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 3230,
+   "median": 1155,
+   "n_shorts": 29,
+   "multiple": 1227.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "vishnu",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "loop",
+    "deity": "krishna",
+    "topic": "Radha-Krishna couple in snow, bhakti geet",
+    "cover_style": "Radha kneeling in a red lehenga, blue-painted Krishna standing in snow, no text",
+    "art_style": "real-photo",
+    "why": "Couple-love bhajan with no text; the pull is the song and the 'jodi' word, not a question hook",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "vvHwA5EAFlU",
+   "url": "https://youtube.com/shorts/vvHwA5EAFlU",
+   "title": "😍Shiv Parvati Ka Pyaar ❤️ | Mahadev Status 🪱 #shorts #vural #trending #youtubeshorts #viralshorts",
+   "channel": "bhajan devotional bhajan",
+   "channelId": "UCK7MmQbvWinSfYXtPbjvWHg",
+   "published": "2026-12-09T07:15:26Z",
+   "ageDays": 4.9,
+   "seconds": 11,
+   "views": 1664488,
+   "likes": 12437,
+   "thumb": "https://i.ytimg.com/vi/vvHwA5EAFlU/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 21000,
+   "median": 1767,
+   "n_shorts": 30,
+   "multiple": 942,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "kailash",
+    "deity": "shiv",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "shiv",
+    "topic": "Shiv and Parvati asleep together, love status",
+    "cover_style": "Shiv and Parvati asleep on a stone at night, rose petals, no text",
+    "art_style": "cinematic",
+    "why": "Romantic status clip with no question or line; the cover carries the mood alone (AI-looking cinematic)",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "cajQ9ykNCp0",
+   "url": "https://youtube.com/shorts/cajQ9ykNCp0",
+   "title": "jodi radhe seyam jasi 🧿 radha krishna #love #jodi#bhakti #reelsindia #viralshorts #youtubeshorts I",
+   "channel": "~ JAGAT BHAKTI ॥",
+   "channelId": "UCOaqXL9mkEohOiNEZiMCDiQ",
+   "published": "2026-12-12T02:49:32Z",
+   "ageDays": 2,
+   "seconds": 10,
+   "views": 1584069,
+   "likes": 7882,
+   "thumb": "https://i.ytimg.com/vi/cajQ9ykNCp0/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 9960,
+   "median": 3212,
+   "n_shorts": 29,
+   "multiple": 493.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name",
+     "strange-visual"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "topic": "Radha-Krishna jodi reel with a startled baby Krishna cover",
+    "cover_style": "baby Krishna with a startled open-mouthed face in a tree with grapes, no text",
+    "art_style": "cartoon-3d",
+    "why": "The cover (startled baby Krishna) does the work; the title is about a jodi, so cover and title do not match",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "jCmGbwNznbQ",
+   "url": "https://youtube.com/shorts/jCmGbwNznbQ",
+   "title": "🐍 गौरा की रजाई में सो रहा था वासुकी 😱😂 | महादेव भी रह गए हैरान! | Shiv Parvati Comedy",
+   "channel": "BHAKT SATYAM VLOGGER",
+   "channelId": "UC0MWETDZiBaRVPgtGTMlcqA",
+   "published": "2026-12-08T22:33:11Z",
+   "ageDays": 5.2,
+   "seconds": 38,
+   "views": 523226,
+   "likes": 5221,
+   "thumb": "https://i.ytimg.com/vi/jCmGbwNznbQ/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 29600,
+   "median": 1539,
+   "n_shorts": 30,
+   "multiple": 340,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "kailash",
+    "deity": "shiv",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "strange-visual",
+    "hooks": [
+     "strange-visual",
+     "name"
+    ],
+    "format": "kailash",
+    "deity": "shiv",
+    "topic": "Vasuki the snake hidden in Parvati's quilt (comedy)",
+    "cover_style": "Parvati pointing at a large cobra coiled in her quilt, no text",
+    "art_style": "cinematic",
+    "why": "One odd scene (a cobra in a quilt) raises the question by itself; our bank already has vasuki-chhupa-diya, so do not repeat it",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "4ckmB7udywQ",
+   "url": "https://youtube.com/shorts/4ckmB7udywQ",
+   "title": "कैलाश में दो-दो पार्वती देखकर घबराए महादेव 😱😂 | Mahadev Ki Do Parvati | Shiv Parvati Comedy",
+   "channel": "BHAKT SATYAM VLOGGER",
+   "channelId": "UC0MWETDZiBaRVPgtGTMlcqA",
+   "published": "2026-12-11T06:32:29Z",
+   "ageDays": 2.9,
+   "seconds": 41,
+   "views": 510651,
+   "likes": 5036,
+   "thumb": "https://i.ytimg.com/vi/4ckmB7udywQ/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 29600,
+   "median": 1539,
+   "n_shorts": 30,
+   "multiple": 331.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "kailash",
+    "deity": "shiv",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "strange-visual",
+    "hooks": [
+     "strange-visual",
+     "kyon"
+    ],
+    "format": "kailash",
+    "deity": "shiv",
+    "topic": "Two Parvatis at Kailash, Mahadev startled",
+    "cover_style": "Shiv crowned on a throne, Parvati in red beside him, mountains behind; no visible twin, the twist is in the title",
+    "art_style": "cinematic",
+    "why": "The twin idea lives in the title only; the cover is a plain couple scene, so the title carries the hook",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "fZ8siaw3nrM",
+   "url": "https://youtube.com/shorts/fZ8siaw3nrM",
+   "title": "🔱😱 पार्वती ने पकड़ा डमरू चोर! भूत महादेव की भांग भी पी गए 😂🔱 #Mahadev #Shorts#viral#shiv",
+   "channel": "@ bhole ka bhagat",
+   "channelId": "UCusFHWxm1_tIGd56E5Hb0hA",
+   "published": "2026-12-07T02:16:53Z",
+   "ageDays": 7.1,
+   "seconds": 11,
+   "views": 667490,
+   "likes": 2470,
+   "thumb": "https://i.ytimg.com/vi/fZ8siaw3nrM/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 11600,
+   "median": 2026.5,
+   "n_shorts": 30,
+   "multiple": 329.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "kailash",
+    "deity": "shiv",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "strange-visual",
+    "hooks": [
+     "strange-visual"
+    ],
+    "format": "kailash",
+    "deity": "shiv",
+    "topic": "Parvati catches a damru thief, ghost crowd",
+    "cover_style": "dim stone hall with torches, ghoul figures with trishuls, Parvati in red, Shiv in tiger print at the side",
+    "art_style": "cinematic",
+    "why": "An odd crowd of ghouls beside Parvati raises the question; the bhang (intoxication) line is outside our kailash rules",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "BlAKbhmrki8",
+   "url": "https://youtube.com/shorts/BlAKbhmrki8",
+   "title": "51 Mala ka Bhavya Shringar for khatu shyam #khatushyam #shyambaba #shringar #khatushyamji #khatu",
+   "channel": "Manishflowers99",
+   "channelId": "UClYUeHJNpkKTtnslHxOLCIw",
+   "published": "2026-12-08T07:15:58Z",
+   "ageDays": 5.9,
+   "seconds": 21,
+   "views": 319629,
+   "likes": 2815,
+   "thumb": "https://i.ytimg.com/vi/BlAKbhmrki8/hqdefault.jpg",
+   "query": "खाटू श्याम",
+   "subs": 1720,
+   "median": 1019.5,
+   "n_shorts": 28,
+   "multiple": 313.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle"
+    ],
+    "hook": "listicle",
+    "format": "darshan",
+    "deity": "khatu",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "listicle",
+    "hooks": [
+     "listicle"
+    ],
+    "format": "darshan",
+    "deity": "khatu",
+    "topic": "Khatu shringar, 51 mala shop promo",
+    "cover_style": "shopkeeper holding a red flower garland, 2 text lines, shop phone number",
+    "art_style": "real-photo",
+    "why": "Same shop channel as the 14-mala clip with a bigger count; a shop promo with no story",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "vB6WNR6TRIM",
+   "url": "https://youtube.com/shorts/vB6WNR6TRIM",
+   "title": "शूर्पणखा कौन थी शूर्पणखा ने राम को पाने के लिए 10000 वर्षो तक की तपस्या #facts",
+   "channel": "@SanataniGyankund",
+   "channelId": "UCpmthFMkAZGVj_mzQv72GPQ",
+   "published": "2026-12-07T13:50:33Z",
+   "ageDays": 6.6,
+   "seconds": 150,
+   "views": 925113,
+   "likes": 26334,
+   "thumb": "https://i.ytimg.com/vi/vB6WNR6TRIM/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 20400,
+   "median": 3259,
+   "n_shorts": 30,
+   "multiple": 283.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "question"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "other",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "ram",
+    "topic": "Shurpanakha's identity and her tapasya for Ram",
+    "cover_style": "Shurpanakha peeking from behind a tree, Ram-Sita-Lakshman walking in a forest, Hindi text band at the top",
+    "art_style": "cinematic",
+    "why": "Identity question ('कौन थी?') over an AI forest scene; a 150 s facts Short works, and a Shurpanakha angle is not in our bank yet",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "dIeo1Z8eA8g",
+   "url": "https://youtube.com/shorts/dIeo1Z8eA8g",
+   "title": "पाँच पांडव असल में कौन थे? इंद्र को महादेव ने कौन-सा श्राप दिया?",
+   "channel": "Hindi Vartalap",
+   "channelId": "UCgN1Zlikq-c44qAbCr2oiXA",
+   "published": "2026-12-09T09:30:05Z",
+   "ageDays": 4.8,
+   "seconds": 168,
+   "views": 737070,
+   "likes": 24482,
+   "thumb": "https://i.ytimg.com/vi/dIeo1Z8eA8g/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 26100,
+   "median": 2834,
+   "n_shorts": 29,
+   "multiple": 260.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "shiv",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "strange-visual",
+    "hooks": [
+     "strange-visual",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "mahabharat",
+    "topic": "Pandavs as Indras in a cave, Shiv's curse on Indra",
+    "cover_style": "2 text bands, a man and Draupadi before a cave with five seated figures and a glow above",
+    "art_style": "illustrated",
+    "why": "A question title plus a cave of five seated figures (four 'Indras') raises the question; a 168 s facts Short with two hooks",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "oJePRH0-adw",
+   "url": "https://youtube.com/shorts/oJePRH0-adw",
+   "title": "भगवान श्री कृष्ण ने अपनी बंसी से बनाया था ये कुआ 😮 #vrindavan #youtubeshorts #foryou #viral #shorts",
+   "channel": "gautam singh ",
+   "channelId": "UC9xn6IY9GdE7pCn9gsHpFuw",
+   "published": "2026-12-07T02:26:24Z",
+   "ageDays": 7.1,
+   "seconds": 8,
+   "views": 1398710,
+   "likes": 9589,
+   "thumb": "https://i.ytimg.com/vi/oJePRH0-adw/hqdefault.jpg",
+   "query": "श्री कृष्ण",
+   "subs": 58800,
+   "median": 8783,
+   "n_shorts": 30,
+   "multiple": 159.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "lmRvOvUAPDk",
+   "url": "https://youtube.com/shorts/lmRvOvUAPDk",
+   "title": "radhe Krishna #shorts#funny #radhakrishna#radha",
+   "channel": "view channel",
+   "channelId": "UCAEgGqelHfzlm3L7o5nuwBw",
+   "published": "2026-12-08T12:51:14Z",
+   "ageDays": 5.6,
+   "seconds": 11,
+   "views": 1472490,
+   "likes": 5254,
+   "thumb": "https://i.ytimg.com/vi/lmRvOvUAPDk/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 3930,
+   "median": 9286.5,
+   "n_shorts": 26,
+   "multiple": 158.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "OvYHu5AjKso",
+   "url": "https://youtube.com/shorts/OvYHu5AjKso",
+   "title": "tu radha meri mia shyam tera yejodi na pabe jamane me 9600❤️💞❤️#radhaandkrishna#radha#krishna",
+   "channel": "PKkumar2.0",
+   "channelId": "UCLBRvMFmnCtSKRlAj7sS3qg",
+   "published": "2026-12-12T16:10:30Z",
+   "ageDays": 1.5,
+   "seconds": 10,
+   "views": 4807814,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/OvYHu5AjKso/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 16800,
+   "median": 37559,
+   "n_shorts": 29,
+   "multiple": 128,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "r2b5t6eiGxM",
+   "url": "https://youtube.com/shorts/r2b5t6eiGxM",
+   "title": "काशी के गौरी केदारेश्वर मंदिर का रहस्य! 😱🔱 #Kashi #Mahadev #Shorts",
+   "channel": "The Mystic Bharat",
+   "channelId": "UCIT-fUonweoIIJUInRFJOzA",
+   "published": "2026-12-09T13:32:07Z",
+   "ageDays": 4.6,
+   "seconds": 149,
+   "views": 588752,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/r2b5t6eiGxM/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 14800,
+   "median": 4890,
+   "n_shorts": 29,
+   "multiple": 120.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "shiv",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "FzrxceVAmLY",
+   "url": "https://youtube.com/shorts/FzrxceVAmLY",
+   "title": "🌹🙏खाटूश्याम बाबा आपकीकृपासे बहुत बड़ी दुर्घटना होने से जान बची🙏🌹#shreekhatushyam #lakhadatar #shyam🙏",
+   "channel": "Manish Kirar",
+   "channelId": "UC4W2hWglZgMx2a7-MnfXePw",
+   "published": "2026-12-10T04:00:12Z",
+   "ageDays": 4,
+   "seconds": 9,
+   "views": 122125,
+   "likes": 917,
+   "thumb": "https://i.ytimg.com/vi/FzrxceVAmLY/hqdefault.jpg",
+   "query": "खाटू श्याम",
+   "subs": 2290,
+   "median": 1403,
+   "n_shorts": 30,
+   "multiple": 87,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "khatu",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "khatu",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "rbEKGHwekd4",
+   "url": "https://youtube.com/shorts/rbEKGHwekd4",
+   "title": "Tu Radha meri mai shyam Tera 💞❤️‍🔥ye jodi na pabe jamane🔥💖#radhakrishna #radha #krishna AA🥀670",
+   "channel": "JAGAN TV",
+   "channelId": "UCe0BeQSU2b2iVERekUjEJEw",
+   "published": "2026-12-11T02:09:22Z",
+   "ageDays": 3.1,
+   "seconds": 20,
+   "views": 4973232,
+   "likes": 20669,
+   "thumb": "https://i.ytimg.com/vi/rbEKGHwekd4/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 8110,
+   "median": 58323,
+   "n_shorts": 29,
+   "multiple": 85.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "EWRJ1X64x9E",
+   "url": "https://youtube.com/shorts/EWRJ1X64x9E",
+   "title": "महादेव की साड़ी पहनकर फैशन करने लगे भूतगण 😂 माता पार्वती हुईं नाराज़! 😱 #shorts",
+   "channel": "Angel Chhavi",
+   "channelId": "UCC40EFsOAgWsWaZtaNEA4Jw",
+   "published": "2026-12-07T05:38:46Z",
+   "ageDays": 6.9,
+   "seconds": 21,
+   "views": 2743286,
+   "likes": 17829,
+   "thumb": "https://i.ytimg.com/vi/EWRJ1X64x9E/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 6760,
+   "median": 32165,
+   "n_shorts": 29,
+   "multiple": 85.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "views far beyond subscribers"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "kailash",
+    "deity": "shiv",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "kailash",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "2G1RAp-eiBY",
+   "url": "https://youtube.com/shorts/2G1RAp-eiBY",
+   "title": "आसमान की सैर करने चले थे कान्हा,  जमीन पर आ गिरे! 😅🎈HariOmSatSat #Trending#RadhaKrishna #FunnyShorts",
+   "channel": "KRISHN_BHAJAN_ HARI OM SATSAT",
+   "channelId": "UCuGF_KTEdZe_a-f3XIJoI3w",
+   "published": "2026-12-12T07:38:47Z",
+   "ageDays": 1.8,
+   "seconds": 21,
+   "views": 2697494,
+   "likes": 23085,
+   "thumb": "https://i.ytimg.com/vi/2G1RAp-eiBY/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 32500,
+   "median": 39781,
+   "n_shorts": 30,
+   "multiple": 67.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "PHCo0Vqh_P4",
+   "url": "https://youtube.com/shorts/PHCo0Vqh_P4",
+   "title": "राधा रानी ने झूले को कान्हा  की बैलगाड़ी बना दिया 😂🎡 hariomsatsat#trending#radhakrishna#funnyshorts",
+   "channel": "KRISHN_BHAJAN_ HARI OM SATSAT",
+   "channelId": "UCuGF_KTEdZe_a-f3XIJoI3w",
+   "published": "2026-12-08T02:39:03Z",
+   "ageDays": 6,
+   "seconds": 11,
+   "views": 2068293,
+   "likes": 10291,
+   "thumb": "https://i.ytimg.com/vi/PHCo0Vqh_P4/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 32500,
+   "median": 38813,
+   "n_shorts": 29,
+   "multiple": 53.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "3r20TyW6Uks",
+   "url": "https://youtube.com/shorts/3r20TyW6Uks",
+   "title": "Radha💞Krishna #trending #viral #video #shorts #bhakti #song #status #radhakrishna #new #love #yt",
+   "channel": "Youtubeshwari",
+   "channelId": "UCCtlpbTSMWgoiJjfZHZKV1A",
+   "published": "2026-12-08T07:11:51Z",
+   "ageDays": 5.9,
+   "seconds": 11,
+   "views": 1924046,
+   "likes": 9128,
+   "thumb": "https://i.ytimg.com/vi/3r20TyW6Uks/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 12500,
+   "median": 37046,
+   "n_shorts": 29,
+   "multiple": 51.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "loop",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "loop",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "PDSYKkUPdFk",
+   "url": "https://youtube.com/shorts/PDSYKkUPdFk",
+   "title": "खाटू श्याम बाबा का अद्भुत चमत्कार जय खाटू श्याम बाबा 🙏🙏#viral #video #youtube #trending #facebook",
+   "channel": "All Types Reaction Video",
+   "channelId": "UC1ZvjQ1jaAK2d_R2HOFhz0Q",
+   "published": "2026-12-09T12:30:20Z",
+   "ageDays": 4.6,
+   "seconds": 10,
+   "views": 457695,
+   "likes": 10929,
+   "thumb": "https://i.ytimg.com/vi/PDSYKkUPdFk/hqdefault.jpg",
+   "query": "खाटू श्याम",
+   "subs": 30300,
+   "median": 9306,
+   "n_shorts": 29,
+   "multiple": 49.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "chamatkar"
+    ],
+    "hook": "chamatkar",
+    "format": "other",
+    "deity": "khatu",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "chamatkar",
+    "hooks": [
+     "chamatkar"
+    ],
+    "format": "other",
+    "deity": "khatu",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "ARPtYv-12dE",
+   "url": "https://youtube.com/shorts/ARPtYv-12dE",
+   "title": "राम के छूने से सरोवर गंदा हुआ, शबरी के छूने से शुद्ध! 🙏 | शबरी कथा भाग 7 #shorts",
+   "channel": "deva.toontales",
+   "channelId": "UCWJXhH-8tQdZjV8UMvJwtEg",
+   "published": "2026-12-07T11:02:32Z",
+   "ageDays": 6.7,
+   "seconds": 139,
+   "views": 1488828,
+   "likes": 62436,
+   "thumb": "https://i.ytimg.com/vi/ARPtYv-12dE/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 101000,
+   "median": 33115,
+   "n_shorts": 29,
+   "multiple": 45,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "series",
+     "listicle"
+    ],
+    "hook": "series",
+    "format": "series",
+    "deity": "other",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "series",
+    "hooks": [
+     "series",
+     "listicle"
+    ],
+    "format": "series",
+    "deity": "other",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "bKhXKm_3A6c",
+   "url": "https://youtube.com/shorts/bKhXKm_3A6c",
+   "title": "🕉️ क्या बिना कुछ माँगे भी भक्ति होती है? 🔱| महादेव और नंदी की कहानी mahadev ki kahani #mahadev #yt",
+   "channel": "VedRahasya   8m",
+   "channelId": "UCJ4fWdHR7gm5a5EgJJYmVdA",
+   "published": "2026-12-09T03:26:10Z",
+   "ageDays": 5,
+   "seconds": 136,
+   "views": 357283,
+   "likes": 14563,
+   "thumb": "https://i.ytimg.com/vi/bKhXKm_3A6c/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 26700,
+   "median": 8239,
+   "n_shorts": 30,
+   "multiple": 43.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "shiv",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "gyGilev7jUc",
+   "url": "https://youtube.com/shorts/gyGilev7jUc",
+   "title": "राम आयेंगे😊🚩जय श्री राम🚩जय हनुमान🚩|| ​⁠ @Jagdish23 || #shorts",
+   "channel": "Jagdish Ghanchi Official",
+   "channelId": "UCSFjs7mas4CoEML3Jg4maEA",
+   "published": "2026-12-11T12:52:27Z",
+   "ageDays": 2.6,
+   "seconds": 20,
+   "views": 7180385,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/gyGilev7jUc/hqdefault.jpg",
+   "query": "हनुमान",
+   "subs": 11200000,
+   "median": 171429.5,
+   "n_shorts": 30,
+   "multiple": 41.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "hanuman",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "hanuman",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "8l2j58rIyvM",
+   "url": "https://youtube.com/shorts/8l2j58rIyvM",
+   "title": "🌹Radha ki tamnna 🙏🏻#radhakrishna #status#krishnastatus#ytshorts #bhajan#bhakti#song#viral#like #song",
+   "channel": "AyushiBhakti Bliss",
+   "channelId": "UCKMG9HIZQFMQBASamS5nIKQ",
+   "published": "2026-12-08T12:05:16Z",
+   "ageDays": 5.7,
+   "seconds": 13,
+   "views": 1250806,
+   "likes": 6074,
+   "thumb": "https://i.ytimg.com/vi/8l2j58rIyvM/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 8020,
+   "median": 31226,
+   "n_shorts": 29,
+   "multiple": 40.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "loop",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "loop",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "I5IKwG-BW_Y",
+   "url": "https://youtube.com/shorts/I5IKwG-BW_Y",
+   "title": "Hanuman Bhakt 🚩 Aur Ravan Bhoot Ka Muqabla 👻😱 ￼#jai #hanumanji #bhootcomedy #bajrangbali #shorts",
+   "channel": "AR Bhakt 01",
+   "channelId": "UC6VQOFaSVgQxtAWlvjxKYpw",
+   "published": "2026-12-07T09:40:10Z",
+   "ageDays": 6.8,
+   "seconds": 61,
+   "views": 4800590,
+   "likes": 53928,
+   "thumb": "https://i.ytimg.com/vi/I5IKwG-BW_Y/hqdefault.jpg",
+   "query": "हनुमान",
+   "subs": 80800,
+   "median": 124559,
+   "n_shorts": 29,
+   "multiple": 38.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "hanuman",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "hanuman",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "-rmYApOKqUc",
+   "url": "https://youtube.com/shorts/-rmYApOKqUc",
+   "title": "❤️ पार्वती की एक चीख से टूट गया महादेव का ध्यान! फिर जो हुआ...",
+   "channel": "Ladoo Toons & Funtasia ",
+   "channelId": "UCAXFzNEzgLwNmLemmPBH0_Q",
+   "published": "2026-12-10T11:08:07Z",
+   "ageDays": 3.7,
+   "seconds": 58,
+   "views": 938844,
+   "likes": 16037,
+   "thumb": "https://i.ytimg.com/vi/-rmYApOKqUc/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 64500,
+   "median": 26543.5,
+   "n_shorts": 30,
+   "multiple": 35.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "phir-jo-kiya"
+    ],
+    "hook": "phir-jo-kiya",
+    "format": "kailash",
+    "deity": "shiv",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "phir-jo-kiya",
+    "hooks": [
+     "phir-jo-kiya"
+    ],
+    "format": "kailash",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "aJLD1x22gRA",
+   "url": "https://youtube.com/shorts/aJLD1x22gRA",
+   "title": "Hanuman Challenges the Sun God | Shrimad Ramayan | #shrimadramayan #shriram",
+   "channel": "Ramayan - Shri Ram Aayenge",
+   "channelId": "UCOp48yPUhL2rwaYyZYXe48Q",
+   "published": "2026-12-08T06:30:11Z",
+   "ageDays": 5.9,
+   "seconds": 60,
+   "views": 417788,
+   "likes": 7536,
+   "thumb": "https://i.ytimg.com/vi/aJLD1x22gRA/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 19100,
+   "median": 12653,
+   "n_shorts": 30,
+   "multiple": 33,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "hanuman",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "hanuman",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "AzGr6tDNpYo",
+   "url": "https://youtube.com/shorts/AzGr6tDNpYo",
+   "title": "श्री कृष्ण जी की शक्ति 🙏🏻#premmandir #vrindavan #radhakrishna #shorts",
+   "channel": "vrindavanbhaktidham9861",
+   "channelId": "UCvc7F_4inpFcs81EYLn6Z2g",
+   "published": "2026-12-09T01:23:06Z",
+   "ageDays": 5.1,
+   "seconds": 16,
+   "views": 268378,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/AzGr6tDNpYo/hqdefault.jpg",
+   "query": "श्री कृष्ण",
+   "subs": 6500,
+   "median": 9492.5,
+   "n_shorts": 30,
+   "multiple": 28.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "zv1VBN-qFio",
+   "url": "https://youtube.com/shorts/zv1VBN-qFio",
+   "title": "श्री कृष्ण और राधा जी नृत्य करती हुई 🥰 #premmandir #vrindavan #radhakrishna",
+   "channel": "vrindavanbhaktidham9861",
+   "channelId": "UCvc7F_4inpFcs81EYLn6Z2g",
+   "published": "2026-12-07T12:29:22Z",
+   "ageDays": 6.6,
+   "seconds": 15,
+   "views": 253466,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/zv1VBN-qFio/hqdefault.jpg",
+   "query": "श्री कृष्ण",
+   "subs": 6500,
+   "median": 9492.5,
+   "n_shorts": 30,
+   "multiple": 26.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "hKdDBDapL74",
+   "url": "https://youtube.com/shorts/hKdDBDapL74",
+   "title": "🦋Radha💞Krishna🦋 #trending #viral #video #bhakti #radhakrishna #radheradhe #status #love #song #new",
+   "channel": "Youtubeshwari",
+   "channelId": "UCCtlpbTSMWgoiJjfZHZKV1A",
+   "published": "2026-12-12T03:49:04Z",
+   "ageDays": 2,
+   "seconds": 14,
+   "views": 836459,
+   "likes": 7433,
+   "thumb": "https://i.ytimg.com/vi/hKdDBDapL74/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 12500,
+   "median": 37046,
+   "n_shorts": 29,
+   "multiple": 22.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "loop",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "loop",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "ghtN_LksIYE",
+   "url": "https://youtube.com/shorts/ghtN_LksIYE",
+   "title": "महादेव के जल से क्यों घबरा रही हैं बुरी शक्तियाँ? शिवकाल का धाम में सामने आया चौंकाने वाला दृश्य!",
+   "channel": "Shiv Kalka Dham Trust (Regd.)",
+   "channelId": "UC1M6SKtuEt-W4R67MFMo08w",
+   "published": "2026-12-08T04:49:56Z",
+   "ageDays": 6,
+   "seconds": 35,
+   "views": 2754671,
+   "likes": 11644,
+   "thumb": "https://i.ytimg.com/vi/ghtN_LksIYE/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 51300,
+   "median": 128005.5,
+   "n_shorts": 14,
+   "multiple": 21.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "hook": "kyon",
+    "format": "facts",
+    "deity": "shiv",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "7gq-RAGRvyE",
+   "url": "https://youtube.com/shorts/7gq-RAGRvyE",
+   "title": "🔥Radha ki tamnna🙏🏻#radhakrishna #status#krishnastatus#ytshorts #bhajan#bhakti#song#viral#like #song",
+   "channel": "AyushiBhakti Bliss",
+   "channelId": "UCKMG9HIZQFMQBASamS5nIKQ",
+   "published": "2026-12-12T06:20:11Z",
+   "ageDays": 1.9,
+   "seconds": 13,
+   "views": 704242,
+   "likes": 3223,
+   "thumb": "https://i.ytimg.com/vi/7gq-RAGRvyE/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 8020,
+   "median": 33670.5,
+   "n_shorts": 30,
+   "multiple": 20.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "loop",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "loop",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "JZ3zftsI8ZE",
+   "url": "https://youtube.com/shorts/JZ3zftsI8ZE",
+   "title": "सच्ची मित्रता और भक्तवत्सल भगवान श्री कृष्ण के प्रेम की अद्भुत कथा!❤️#radhakrishna#indreshji#shorts",
+   "channel": "Krishn Bhaktipath ",
+   "channelId": "UC-XpsEyQe8VR-6-7EtGep4Q",
+   "published": "2026-12-12T12:42:03Z",
+   "ageDays": 1.6,
+   "seconds": 174,
+   "views": 203941,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/JZ3zftsI8ZE/hqdefault.jpg",
+   "query": "श्री कृष्ण",
+   "subs": 15200,
+   "median": 10024,
+   "n_shorts": 30,
+   "multiple": 20.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "krishna",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "Fu-9Xze1lnU",
+   "url": "https://youtube.com/shorts/Fu-9Xze1lnU",
+   "title": "श्री कृष्ण जी ने एक ऊंगली पर उठाया गोवर्धन पर्वत #premmandir #vrindavan #radhakrishna",
+   "channel": "vrindavanbhaktidham9861",
+   "channelId": "UCvc7F_4inpFcs81EYLn6Z2g",
+   "published": "2026-12-09T12:30:01Z",
+   "ageDays": 4.6,
+   "seconds": 15,
+   "views": 189737,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/Fu-9Xze1lnU/hqdefault.jpg",
+   "query": "श्री कृष्ण",
+   "subs": 6500,
+   "median": 9492.5,
+   "n_shorts": 30,
+   "multiple": 20,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "6MWiLtkf7UI",
+   "url": "https://youtube.com/shorts/6MWiLtkf7UI",
+   "title": "महादेव ने बदल दी घर की सजावट 😂 माता पार्वती ने गण को जड़ दिया थप्पड़! 🔱 #shorts",
+   "channel": "Angel Chhavi",
+   "channelId": "UCC40EFsOAgWsWaZtaNEA4Jw",
+   "published": "2026-12-07T03:40:31Z",
+   "ageDays": 7,
+   "seconds": 11,
+   "views": 638286,
+   "likes": 3133,
+   "thumb": "https://i.ytimg.com/vi/6MWiLtkf7UI/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 6760,
+   "median": 32165,
+   "n_shorts": 29,
+   "multiple": 19.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "kailash",
+    "deity": "shiv",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "kailash",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "2mvgarsnoIY",
+   "url": "https://youtube.com/shorts/2mvgarsnoIY",
+   "title": "जिस जल को भक्त मानते हैं महादेव का प्रसाद, उसी जल से क्यों घबरा रहे हैं प्रेत-मसान?#youtubeshorts",
+   "channel": "Shiv Kalka Dham Trust (Regd.)",
+   "channelId": "UC1M6SKtuEt-W4R67MFMo08w",
+   "published": "2026-12-10T04:24:44Z",
+   "ageDays": 4,
+   "seconds": 64,
+   "views": 2646852,
+   "likes": 17123,
+   "thumb": "https://i.ytimg.com/vi/2mvgarsnoIY/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 51300,
+   "median": 134707,
+   "n_shorts": 15,
+   "multiple": 19.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "hook": "kyon",
+    "format": "facts",
+    "deity": "shiv",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "oT-KWWmCAFo",
+   "url": "https://youtube.com/shorts/oT-KWWmCAFo",
+   "title": "👍🤸💝  Tu Radha meri mia shyam Tera ye jodi na pabe jamane me 💞❤️💞 #radhakrishnan #Radha #Krishna 670",
+   "channel": "VfxFun Tv",
+   "channelId": "UCxzOhaQ9JGeeIkRQMEBzG4g",
+   "published": "2026-12-08T12:51:44Z",
+   "ageDays": 5.6,
+   "seconds": 21,
+   "views": 5350854,
+   "likes": 24458,
+   "thumb": "https://i.ytimg.com/vi/oT-KWWmCAFo/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 70000,
+   "median": 275616,
+   "n_shorts": 29,
+   "multiple": 19.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "RinjUFkKe8Y",
+   "url": "https://youtube.com/shorts/RinjUFkKe8Y",
+   "title": "जोड़ी हो तो अहसी हो 🥰 #laddugopal #radhakrishna #viral #krishna #bhakti #bhajan #ytshorts",
+   "channel": "Creator Amit Bhakti ",
+   "channelId": "UCKULn_2VGDtFLxnQkKx0paA",
+   "published": "2026-12-08T10:24:07Z",
+   "ageDays": 5.7,
+   "seconds": 10,
+   "views": 4764604,
+   "likes": 21744,
+   "thumb": "https://i.ytimg.com/vi/RinjUFkKe8Y/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 50400,
+   "median": 248906,
+   "n_shorts": 30,
+   "multiple": 19.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "loop",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "loop",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "0DM3MPGmVQY",
+   "url": "https://youtube.com/shorts/0DM3MPGmVQY",
+   "title": "श्री कृष्ण ने अपनी बंसी से बनाया था ये कुआ 😮 #vrindavan #youtubeshorts #foryou #viral #shorts",
+   "channel": "gautam singh ",
+   "channelId": "UC9xn6IY9GdE7pCn9gsHpFuw",
+   "published": "2026-12-08T07:38:10Z",
+   "ageDays": 5.8,
+   "seconds": 10,
+   "views": 153781,
+   "likes": 914,
+   "thumb": "https://i.ytimg.com/vi/0DM3MPGmVQY/hqdefault.jpg",
+   "query": "श्री कृष्ण",
+   "subs": 58800,
+   "median": 8783,
+   "n_shorts": 30,
+   "multiple": 17.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "qpopGNtjXVA",
+   "url": "https://youtube.com/shorts/qpopGNtjXVA",
+   "title": "श्री कृष्णा और कालिया नाग का बड़ा रहस्य 😮#premmandir #vrindavan #radhakrishna",
+   "channel": "vrindavanbhaktidham9861",
+   "channelId": "UCvc7F_4inpFcs81EYLn6Z2g",
+   "published": "2026-12-07T09:29:50Z",
+   "ageDays": 6.8,
+   "seconds": 15,
+   "views": 148672,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/qpopGNtjXVA/hqdefault.jpg",
+   "query": "श्री कृष्ण",
+   "subs": 6500,
+   "median": 9492.5,
+   "n_shorts": 30,
+   "multiple": 15.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "MWs09itCzSE",
+   "url": "https://youtube.com/shorts/MWs09itCzSE",
+   "title": "A divine moment of Radha Krishna 🪬✨ #radhakrishna #sanatandharma #krishna",
+   "channel": "deva.toontales",
+   "channelId": "UCWJXhH-8tQdZjV8UMvJwtEg",
+   "published": "2026-12-11T00:41:42Z",
+   "ageDays": 3.1,
+   "seconds": 170,
+   "views": 469633,
+   "likes": 16225,
+   "thumb": "https://i.ytimg.com/vi/MWs09itCzSE/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 101000,
+   "median": 33115,
+   "n_shorts": 29,
+   "multiple": 14.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "R1x8JslSLA4",
+   "url": "https://youtube.com/shorts/R1x8JslSLA4",
+   "title": "Radha's Fainting Prank on Krishna! 😂😱 Poor Kanha! ❤️ #Shorts",
+   "channel": "@itsakshaya",
+   "channelId": "UCf4ThPtfVtZKNeuy2qYgLIw",
+   "published": "2026-12-10T13:49:32Z",
+   "ageDays": 3.6,
+   "seconds": 40,
+   "views": 4544253,
+   "likes": 58546,
+   "thumb": "https://i.ytimg.com/vi/R1x8JslSLA4/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 209000,
+   "median": 391597,
+   "n_shorts": 30,
+   "multiple": 11.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "Yjz6DFrEwhU",
+   "url": "https://youtube.com/shorts/Yjz6DFrEwhU",
+   "title": "जब एक रहस्यमयी शक्ति ने ब्रह्मांड से महादेव का नाम मिटा दिया 😱🔱 कौन थी वो 'शून्य' शक्ति? | सनातन कथा",
+   "channel": "Sanatan Katha",
+   "channelId": "UCJcEIsAhlv2UblyvX-PvHyg",
+   "published": "2026-12-12T13:40:03Z",
+   "ageDays": 1.6,
+   "seconds": 176,
+   "views": 529696,
+   "likes": 21965,
+   "thumb": "https://i.ytimg.com/vi/Yjz6DFrEwhU/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 83700,
+   "median": 47070.5,
+   "n_shorts": 30,
+   "multiple": 11.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "jab",
+     "rahasya",
+     "question"
+    ],
+    "hook": "jab",
+    "format": "facts",
+    "deity": "shiv",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "jab",
+    "hooks": [
+     "jab",
+     "rahasya",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "6ub0dAiTNXg",
+   "url": "https://youtube.com/shorts/6ub0dAiTNXg",
+   "title": "खाटू श्याम बाबा का श्री कृष्णा के चरणों में अपने शीश का त्याग 🚩🙏#viral #video #youtube #facebook",
+   "channel": "All Types Reaction Video",
+   "channelId": "UC1ZvjQ1jaAK2d_R2HOFhz0Q",
+   "published": "2026-12-11T12:30:35Z",
+   "ageDays": 2.6,
+   "seconds": 10,
+   "views": 94044,
+   "likes": 3222,
+   "thumb": "https://i.ytimg.com/vi/6ub0dAiTNXg/hqdefault.jpg",
+   "query": "खाटू श्याम",
+   "subs": 30300,
+   "median": 9306,
+   "n_shorts": 29,
+   "multiple": 10.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "khatu",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "khatu",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "I4y6VTmZ05g",
+   "url": "https://youtube.com/shorts/I4y6VTmZ05g",
+   "title": "रावण, कुंभकर्ण और मेघनाद भी नहीं उठा पाए हनुमान जी की विशाल गदा! 😱🚩 #hanuman #hanumanji",
+   "channel": "Bhondu Bhagat",
+   "channelId": "UCFPOmHGC7nX03WhFLLUgrhg",
+   "published": "2026-12-07T03:48:16Z",
+   "ageDays": 7,
+   "seconds": 21,
+   "views": 344508,
+   "likes": 2257,
+   "thumb": "https://i.ytimg.com/vi/I4y6VTmZ05g/hqdefault.jpg",
+   "query": "हनुमान",
+   "subs": 7020,
+   "median": 35315,
+   "n_shorts": 29,
+   "multiple": 9.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "hanuman",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "hanuman",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "q2Fs4qvyKmQ",
+   "url": "https://youtube.com/shorts/q2Fs4qvyKmQ",
+   "title": "Jab Zid Pe Aa Gayi Parvati 🔱| Parvati Full Song | Hanuman Ansh | Shiv Parvati Bhajan #hanumanansh",
+   "channel": "Krishna Marg",
+   "channelId": "UCqg9_pXnLbu6_rMmS4iL1dA",
+   "published": "2026-12-11T11:30:03Z",
+   "ageDays": 2.7,
+   "seconds": 30,
+   "views": 336432,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/q2Fs4qvyKmQ/hqdefault.jpg",
+   "query": "हनुमान",
+   "subs": 69800,
+   "median": 35643,
+   "n_shorts": 30,
+   "multiple": 9.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "jab"
+    ],
+    "hook": "jab",
+    "format": "loop",
+    "deity": "hanuman",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "jab",
+    "hooks": [
+     "jab"
+    ],
+    "format": "loop",
+    "deity": "hanuman",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "ND5E9ylaX8U",
+   "url": "https://youtube.com/shorts/ND5E9ylaX8U",
+   "title": "जोड़ी हो तो अहसी हो 🥰 राधे श्याम 💕 # #laddugopal #love #viral #shorts #video #krishna #radhakrishna",
+   "channel": "Creator Amit Bhakti ",
+   "channelId": "UCKULn_2VGDtFLxnQkKx0paA",
+   "published": "2026-12-10T02:30:58Z",
+   "ageDays": 4.1,
+   "seconds": 10,
+   "views": 2326554,
+   "likes": 8819,
+   "thumb": "https://i.ytimg.com/vi/ND5E9ylaX8U/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 50400,
+   "median": 248906,
+   "n_shorts": 30,
+   "multiple": 9.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "n87cBCGm_uQ",
+   "url": "https://youtube.com/shorts/n87cBCGm_uQ",
+   "title": "🙏 सीने मे राम जी ! #hanuman #ramayana #shortvideo",
+   "channel": "Divine_Savi",
+   "channelId": "UCIuaKOn35uyM7mB0tbpWa6Q",
+   "published": "2026-12-09T04:05:55Z",
+   "ageDays": 5,
+   "seconds": 11,
+   "views": 825603,
+   "likes": 4471,
+   "thumb": "https://i.ytimg.com/vi/n87cBCGm_uQ/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 32100,
+   "median": 92687,
+   "n_shorts": 29,
+   "multiple": 8.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "hanuman",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "hanuman",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "HMDn6QgOxms",
+   "url": "https://youtube.com/shorts/HMDn6QgOxms",
+   "title": "माखन लीला करते हुए भगवान श्री कृष्ण 🙏#vrindavan #premmandir #youtubeshorts  #makhanchor #foryou",
+   "channel": "Shri Hit Utkarsh Pandey Ji Maharaj ",
+   "channelId": "UCwDBWrYAPrC4UteLo135gmw",
+   "published": "2026-12-13T04:25:31Z",
+   "ageDays": 1,
+   "seconds": 11,
+   "views": 190464,
+   "likes": 1133,
+   "thumb": "https://i.ytimg.com/vi/HMDn6QgOxms/hqdefault.jpg",
+   "query": "श्री कृष्ण",
+   "subs": 6200,
+   "median": 26391.5,
+   "n_shorts": 30,
+   "multiple": 7.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "48F52cGnj1Y",
+   "url": "https://youtube.com/shorts/48F52cGnj1Y",
+   "title": "राम नाम की शक्ति के आगे हर शक्ति हार गई! 🚩 | जय श्री राम ❤️ #raam",
+   "channel": "Factorial xyz",
+   "channelId": "UC_ySFz0XNyK1s16XGu4fxmg",
+   "published": "2026-12-09T08:21:30Z",
+   "ageDays": 4.8,
+   "seconds": 173,
+   "views": 1929748,
+   "likes": 88381,
+   "thumb": "https://i.ytimg.com/vi/48F52cGnj1Y/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 1140000,
+   "median": 271751,
+   "n_shorts": 29,
+   "multiple": 7.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "ram",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "NWXjZZfifvk",
+   "url": "https://youtube.com/shorts/NWXjZZfifvk",
+   "title": "भगवान राम भी हनुमान जी का कर्ज़ नहीं चुका पाए 😭 | Hanuman Katha #shorts",
+   "channel": "deva.toontales",
+   "channelId": "UCWJXhH-8tQdZjV8UMvJwtEg",
+   "published": "2026-12-09T15:23:48Z",
+   "ageDays": 4.5,
+   "seconds": 159,
+   "views": 229386,
+   "likes": 14952,
+   "thumb": "https://i.ytimg.com/vi/NWXjZZfifvk/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 101000,
+   "median": 33115,
+   "n_shorts": 29,
+   "multiple": 6.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "katha",
+    "deity": "hanuman",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "hanuman",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "5kKx6lqW2x8",
+   "url": "https://youtube.com/shorts/5kKx6lqW2x8",
+   "title": "Ranbir Ate Beef🤮 on RAMAYANA Sets #shorts #ramayan",
+   "channel": "OG POCKET",
+   "channelId": "UC3dkZlt7Hv3CmcWZrjxiEeA",
+   "published": "2026-12-10T00:30:00Z",
+   "ageDays": 4.1,
+   "seconds": 47,
+   "views": 1386984,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/5kKx6lqW2x8/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 141000,
+   "median": 203946,
+   "n_shorts": 30,
+   "multiple": 6.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "ram",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "lpE1YnknEog",
+   "url": "https://youtube.com/shorts/lpE1YnknEog",
+   "title": "#radheradhe #krishna #radha #radhakrishna",
+   "channel": "Neelam",
+   "channelId": "UCC5Vh1BsRh4Y9wshmI7xAIQ",
+   "published": "2026-12-07T03:03:53Z",
+   "ageDays": 7,
+   "seconds": 11,
+   "views": 625066,
+   "likes": 2626,
+   "thumb": "https://i.ytimg.com/vi/lpE1YnknEog/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 3760,
+   "median": 96726.5,
+   "n_shorts": 30,
+   "multiple": 6.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "n1O5q0OAYLk",
+   "url": "https://youtube.com/shorts/n1O5q0OAYLk",
+   "title": "Krishna Keeps Teasing Radha in the Kitchen! 😂❤️ | Radha Krishna Comedy #Shorts",
+   "channel": "@itsakshaya",
+   "channelId": "UCf4ThPtfVtZKNeuy2qYgLIw",
+   "published": "2026-12-12T12:56:17Z",
+   "ageDays": 1.6,
+   "seconds": 36,
+   "views": 2286867,
+   "likes": 32620,
+   "thumb": "https://i.ytimg.com/vi/n1O5q0OAYLk/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 209000,
+   "median": 391597,
+   "n_shorts": 30,
+   "multiple": 5.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "Ng1OlAvnbzE",
+   "url": "https://youtube.com/shorts/Ng1OlAvnbzE",
+   "title": "\"अब तेरा अंत निश्चित है शिशुपाल!\" 🌀 श्री कृष्ण के सुदर्शन चक्र का प्रहार 🔥 #shorts #mahabharat",
+   "channel": "Nirmal Mahato Verse",
+   "channelId": "UC1OmI4HbfKrzo-APVSGpWkQ",
+   "published": "2026-12-10T12:46:40Z",
+   "ageDays": 3.6,
+   "seconds": 44,
+   "views": 790289,
+   "likes": 14318,
+   "thumb": "https://i.ytimg.com/vi/Ng1OlAvnbzE/hqdefault.jpg",
+   "query": "श्री कृष्ण",
+   "subs": 10600,
+   "median": 136850.5,
+   "n_shorts": 30,
+   "multiple": 5.8,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "darshan",
+    "deity": "krishna",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "darshan",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "S49FxAfb_fo",
+   "url": "https://youtube.com/shorts/S49FxAfb_fo",
+   "title": "कृष्ण के असली माता-पिता का सच जानकर भावुक हुईं राधा!",
+   "channel": "RadhaKrishn Hindi Shorts",
+   "channelId": "UCOGl2LVUANOvdBXCJLijfvw",
+   "published": "2026-12-11T07:30:06Z",
+   "ageDays": 2.8,
+   "seconds": 55,
+   "views": 852585,
+   "likes": 18773,
+   "thumb": "https://i.ytimg.com/vi/S49FxAfb_fo/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 18700,
+   "median": 148528.5,
+   "n_shorts": 30,
+   "multiple": 5.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "uNYH8rlr0TU",
+   "url": "https://youtube.com/shorts/uNYH8rlr0TU",
+   "title": "When Radha Asks Krishna for Money! 😂💸 | Radha Krishna Comedy #Shorts",
+   "channel": "@itsakshaya",
+   "channelId": "UCf4ThPtfVtZKNeuy2qYgLIw",
+   "published": "2026-12-11T13:34:09Z",
+   "ageDays": 2.6,
+   "seconds": 16,
+   "views": 2152702,
+   "likes": 26212,
+   "thumb": "https://i.ytimg.com/vi/uNYH8rlr0TU/hqdefault.jpg",
+   "query": "राधा कृष्ण",
+   "subs": 209000,
+   "median": 391597,
+   "n_shorts": 30,
+   "multiple": 5.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "jab"
+    ],
+    "hook": "jab",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "jab",
+    "hooks": [
+     "jab"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  }
+ ],
+ "strong": [
+  {
+   "id": "wdMNsfkVFAs",
+   "url": "https://youtube.com/shorts/wdMNsfkVFAs",
+   "title": "Krishna Tries to Impress Radha… But Her Reaction! 😂❤️ | Radha Krishna #Shorts",
+   "channel": "@itsakshaya",
+   "channelId": "UCf4ThPtfVtZKNeuy2qYgLIw",
+   "published": "2026-12-09T13:13:43Z",
+   "ageDays": 4.6,
+   "seconds": 21,
+   "views": 1433383,
+   "likes": 27353,
+   "thumb": "https://i.ytimg.com/vi/wdMNsfkVFAs/hqdefault.jpg",
+   "query": "श्री कृष्ण",
+   "subs": 209000,
+   "median": 391597,
+   "n_shorts": 30,
+   "multiple": 3.7,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "3.7x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "topic": "Krishna tries to impress Radha, her reaction (skit)",
+    "cover_style": "laughing Radha with a hand over her mouth, Krishna in blue face paint leaning in, no text",
+    "art_style": "real-photo",
+    "why": "Comic cosplay skit; the reaction shot is the hook, and the channel is established (strong, multiple 3.7x)",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "08ghAlibDHg",
+   "url": "https://youtube.com/shorts/08ghAlibDHg",
+   "title": "ये साधारण जल नहीं, महादेव का प्रसाद है! जल पीते ही प्रेतों का हुआ बुरा हाल।#youtubeshorts #shorts",
+   "channel": "Shiv Kalka Dham Trust (Regd.)",
+   "channelId": "UC1M6SKtuEt-W4R67MFMo08w",
+   "published": "2026-12-08T17:09:27Z",
+   "ageDays": 5.4,
+   "seconds": 36,
+   "views": 615431,
+   "likes": 3623,
+   "thumb": "https://i.ytimg.com/vi/08ghAlibDHg/hqdefault.jpg",
+   "query": "महादेव",
+   "subs": 51300,
+   "median": 137939,
+   "n_shorts": 14,
+   "multiple": 4.5,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "4.5x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "shiv",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "chamatkar",
+    "hooks": [
+     "chamatkar",
+     "strange-visual"
+    ],
+    "format": "other",
+    "deity": "shiv",
+    "topic": "Mahadev's prasad water, ghosts harmed (miracle claim)",
+    "cover_style": "yellow-clad man offering water to two women in a corridor, Hindi text card over the frame",
+    "art_style": "real-photo",
+    "why": "Miracle claim (water harms ghosts) is a claim we do not make; the clip itself is real-life, from a strong channel (4.5x)",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "f58-92fQDJY",
+   "url": "https://youtube.com/shorts/f58-92fQDJY",
+   "title": "भगवान राम का पहला वध एक स्त्री थी???😱 ताड़का वध Part 1 | Ramayan #shorts",
+   "channel": "Dharma wars ",
+   "channelId": "UCD8i3MZI6gb_o3sDvxkdVMQ",
+   "published": "2026-12-12T03:00:11Z",
+   "ageDays": 2,
+   "seconds": 180,
+   "views": 410650,
+   "likes": 10794,
+   "thumb": "https://i.ytimg.com/vi/f58-92fQDJY/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 11300,
+   "median": 959903,
+   "n_shorts": 2,
+   "multiple": 0.4,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "only 2 other Shorts on the channel (needs 3 for a median)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "series",
+     "question"
+    ],
+    "hook": "series",
+    "format": "series",
+    "deity": "ram",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "series",
+    "hooks": [
+     "series",
+     "question"
+    ],
+    "format": "series",
+    "deity": "ram",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "cCf_PP6ARTE",
+   "url": "https://youtube.com/shorts/cCf_PP6ARTE",
+   "title": "श्री कृष्ण जी ने अपनी बंशी से बनाया था ये कुहा 🦚🌸",
+   "channel": "Yogendra Vrindavan 🦚",
+   "channelId": "UCHoo-JrmpFHkQyGwMdyLwEg",
+   "published": "2026-12-11T14:06:15Z",
+   "ageDays": 2.6,
+   "seconds": 8,
+   "views": 290073,
+   "likes": 1484,
+   "thumb": "https://i.ytimg.com/vi/cCf_PP6ARTE/hqdefault.jpg",
+   "query": "श्री कृष्ण",
+   "subs": 65600,
+   "median": 74086.5,
+   "n_shorts": 30,
+   "multiple": 3.9,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "3.9x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "FPtRzXEuMxA",
+   "url": "https://youtube.com/shorts/FPtRzXEuMxA",
+   "title": "🤔Kya Tute Gas Stove Se Hanuman Ji Ban Sakte Hain..?😱 #experiment #hanuman #hanumanchalisa #shorts",
+   "channel": "Artist Shintu Mourya",
+   "channelId": "UCYWgOM1eAcBdQH83Tlp5wNg",
+   "published": "2026-12-12T12:57:30Z",
+   "ageDays": 1.6,
+   "seconds": 22,
+   "views": 286587,
+   "likes": 3487,
+   "thumb": "https://i.ytimg.com/vi/FPtRzXEuMxA/hqdefault.jpg",
+   "query": "हनुमान",
+   "subs": 14700000,
+   "median": 770196,
+   "n_shorts": 30,
+   "multiple": 0.4,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "0.4x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "hanuman",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question"
+    ],
+    "format": "facts",
+    "deity": "hanuman",
+    "by": "rules"
+   }
+  }
+ ],
+ "near": [
+  {
+   "id": "0f2SMiwo4rg",
+   "url": "https://youtube.com/shorts/0f2SMiwo4rg",
+   "title": "99% लोग नहीं जानते श्री कृष्ण के इस गुप्त नाम का रहस्य 🙏 | Natkhat Laddu Gopal #short #krishnamantra",
+   "channel": "नटखट लड्डू गोपाल",
+   "views": 2088687,
+   "multiple": 288.4,
+   "why_not": []
+  },
+  {
+   "id": "zoshP_6pENE",
+   "url": "https://youtube.com/shorts/zoshP_6pENE",
+   "title": "श्रीकृष्ण  का ऐसा विराट रूप कभी नहीं देखा होगा! 😱🙏 | Krishna Vishwaroop",
+   "channel": "Anjali Ahiwale",
+   "views": 1370700,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "g4h5UW2nD_8",
+   "url": "https://youtube.com/shorts/g4h5UW2nD_8",
+   "title": "Khatu Shyam Baba 🙏 Khatu Shyam Baba ka video#uditkumar109",
+   "channel": "dhanjiBishop Karma",
+   "views": 1232116,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "BPeWBDuvSJw",
+   "url": "https://youtube.com/shorts/BPeWBDuvSJw",
+   "title": "जब चूहों ने तोड़ा महादेव का ध्यान, फिर जो हुआ 😂 | शिव-पार्वती",
+   "channel": "Fact Ziya ",
+   "views": 1084263,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "cobxhVcVM_8",
+   "url": "https://youtube.com/shorts/cobxhVcVM_8",
+   "title": "Ramayan ka real jatayu 😰 | Gaurav Siddh | #shorts",
+   "channel": "Gaurav Siddh",
+   "views": 1027889,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "O5BDbpVj8Sg",
+   "url": "https://youtube.com/shorts/O5BDbpVj8Sg",
+   "title": "हनुमान जी #bageshwardham #bageshwardhamsarkar",
+   "channel": "mr amit kumar 123",
+   "views": 1022396,
+   "multiple": 804.4,
+   "why_not": []
+  },
+  {
+   "id": "FCx_z1coRk0",
+   "url": "https://youtube.com/shorts/FCx_z1coRk0",
+   "title": "दो-दो पार्वती को देखकर उलझ गए महादेव! 😲 आखिर असली पार्वती कौन थी? 🔱",
+   "channel": "Fact Ziya ",
+   "views": 987839,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "yQJUa5dwR30",
+   "url": "https://youtube.com/shorts/yQJUa5dwR30",
+   "title": "संकटमोचन🚩हनुमान🙏अष्टक ll Sankat mochan🌸hanuman🌼Aastak l HARIHARAN GULSAN KUMAR  #hanuman​​​​​​​​",
+   "channel": "jyotu_vishal_sharma",
+   "views": 955960,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  }
+ ],
+ "reuploads": [
+  {
+   "id": "W866_zFHMeg",
+   "url": "https://youtube.com/shorts/W866_zFHMeg",
+   "title": "jay shree Krishna 🙏 Good night 🌉 #bhakti #night #laddu #shortvideo #trending  #newreel #yt #ytviral",
+   "channel": "Creator Amit Bhakti ",
+   "views": 17986241,
+   "signals": [
+    "views far beyond subscribers",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "flppPl2t3OQ",
+   "url": "https://youtube.com/shorts/flppPl2t3OQ",
+   "title": "Love between Hanuman & Ram is most perfect example between a god and devotee. #hanuman #bajrangbali",
+   "channel": "Pandit Karkacharya",
+   "views": 12830928,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "KX3HPp3W6BY",
+   "url": "https://youtube.com/shorts/KX3HPp3W6BY",
+   "title": "Radha Krishna ❤️✨ A Love Beyond Eternity | राधे राधे 🙏 #shorts",
+   "channel": "Divine Tales",
+   "views": 3423072,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel",
+    "random topics"
+   ]
+  },
+  {
+   "id": "Lwp6W5OYq1w",
+   "url": "https://youtube.com/shorts/Lwp6W5OYq1w",
+   "title": "मेरा कर दो बेड़ा पार हनुमत बजरंगी #HanumanJi #trendingshorts #sanatandharma #hanuman",
+   "channel": "Mann ki bhakti ",
+   "views": 3145138,
+   "signals": [
+    "views far beyond subscribers",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "RPpAG2tWiaE",
+   "url": "https://youtube.com/shorts/RPpAG2tWiaE",
+   "title": "Lakshman Cuts Shurpanakha’s Nose 😲🚩 | Ramayan Part 2 #aishorts #trendingshorts #viralshorts #trend",
+   "channel": "Divya AI Bhakti akku ",
+   "views": 3039412,
+   "signals": [
+    "tiny channel",
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "a8U_udj-4Fc",
+   "url": "https://youtube.com/shorts/a8U_udj-4Fc",
+   "title": "राधा के बुलबुले फूटे तो कान्हा ने दिखाया जादू! #shorts #radhakrishna #radha #krishna",
+   "channel": "Kids P for Play ",
+   "views": 3026709,
+   "signals": [
+    "views far beyond subscribers",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "oTtwqQ0GHOo",
+   "url": "https://youtube.com/shorts/oTtwqQ0GHOo",
+   "title": "राधा की तमन्ना #radhakrishna #status #krishnastatus #ytshorts #bhajan #bhakti#song#viral#like#shorts",
+   "channel": "जागरण मंच ",
+   "views": 2835599,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "yQVS4F2QmW8",
+   "url": "https://youtube.com/shorts/yQVS4F2QmW8",
+   "title": "श्री हनुमान चालीसा 🙏 | नई भक्ति प्रस्तुति | Hanuman Chalisa | Jai Bajrangbali 🚩 #short",
+   "channel": "Thakur Ji Varanasi ",
+   "views": 2559060,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "Ngbb3xPYms8",
+   "url": "https://youtube.com/shorts/Ngbb3xPYms8",
+   "title": "जय श्री राम ❤️🙏।",
+   "channel": "Reetu ki duniya🔱🕉️",
+   "views": 2100774,
+   "signals": [
+    "views far beyond subscribers",
+    "random topics"
+   ]
+  },
+  {
+   "id": "WQhSzWCZ5dE",
+   "url": "https://youtube.com/shorts/WQhSzWCZ5dE",
+   "title": "बाबा खाटू श्याम जी 🙏❤️ #ytshorts #viral #viralvideo #viralshorts #trending #explore #yt #shorts",
+   "channel": "vivek_1994",
+   "views": 1874015,
+   "signals": [
+    "views far beyond subscribers",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "drAiHalX_vU",
+   "url": "https://youtube.com/shorts/drAiHalX_vU",
+   "title": "Tu Radha meri mia shyam Tera ye jodi na pabe jamane me 💞❤️💞 #radhakrishna #radha #krishna 670",
+   "channel": "Dreamland Tv",
+   "views": 1826269,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "S6Inn4_J61E",
+   "url": "https://youtube.com/shorts/S6Inn4_J61E",
+   "title": "Did You Know the Story of Hanuman and the Sun? ☀️#hanuman #shorts #shortsfeed",
+   "channel": "GP's World ",
+   "views": 1719768,
+   "signals": [
+    "views far beyond subscribers",
+    "random topics"
+   ]
+  },
+  {
+   "id": "EfSfWTAFMBQ",
+   "url": "https://youtube.com/shorts/EfSfWTAFMBQ",
+   "title": "जोड़ी हो तो अहसी हो 🦚 राधे राधे ❤️ #radhakrishna #laddugopal #laddu #bhakti #viral #reels #shorts",
+   "channel": "Bhajan Vines",
+   "views": 1448748,
+   "signals": [
+    "views far beyond subscribers",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "3XAW53ebQoM",
+   "url": "https://youtube.com/shorts/3XAW53ebQoM",
+   "title": "जोड़ी हो तो ऐसी होKrishna की अनोखी जोड़ी #Shorts #radhakrishna",
+   "channel": "Radha Krishna Ai",
+   "views": 1433218,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "5nqCCCSpz04",
+   "url": "https://youtube.com/shorts/5nqCCCSpz04",
+   "title": "Tu Radha meri mia shyam Tera ye jodi na pabe jamane me 💞❤️💞 #radhakrishna #radha #krishna 670",
+   "channel": "Dreamland Tv",
+   "views": 1396836,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "r_UwjaYvmmo",
+   "url": "https://youtube.com/shorts/r_UwjaYvmmo",
+   "title": "Monkey Hanuman bhakt 🙏 #monkey #hanuman #fyp #shorts",
+   "channel": "Maya Manch iG",
+   "views": 1288092,
+   "signals": [
+    "views far beyond subscribers",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "2lTAhsK1NbA",
+   "url": "https://youtube.com/shorts/2lTAhsK1NbA",
+   "title": "#radhakrishna #status",
+   "channel": "B Divine",
+   "views": 1280339,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "MiiKw4Atk-w",
+   "url": "https://youtube.com/shorts/MiiKw4Atk-w",
+   "title": "भाई भाई में संबंध कैसा होना चाहिए -🙏जय श्री राम🙏",
+   "channel": "Umesh kumar sahu",
+   "views": 1075460,
+   "signals": [
+    "views far beyond subscribers",
+    "random topics"
+   ]
+  },
+  {
+   "id": "B5pnYxMOsa4",
+   "url": "https://youtube.com/shorts/B5pnYxMOsa4",
+   "title": "राधा की तमन्ना #radhakrishna #status #krishnastatus #ytshorts #bhajan #bhakti#song#viral#like#shorts",
+   "channel": "जागरण मंच ",
+   "views": 1041574,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "RGuIBqwC1T4",
+   "url": "https://youtube.com/shorts/RGuIBqwC1T4",
+   "title": "😱 Radha Krishna Ki Sweet Nok-Jhok 😂❤️ Aur Demons Ki Zabardast Dhulai! 🔥 #shorts #viral 👍",
+   "channel": "GOD GAMER 79",
+   "views": 1027029,
+   "signals": [
+    "views far beyond subscribers",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "SEXjRru4YAI",
+   "url": "https://youtube.com/shorts/SEXjRru4YAI",
+   "title": "The FAKE Krishna Who Told Shri Krishna to Give Up His Chakra | Bhagavata Purana 10.66",
+   "channel": "Scientific Monk",
+   "views": 988123,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "ogbp9oEBgrQ",
+   "url": "https://youtube.com/shorts/ogbp9oEBgrQ",
+   "title": "एक हनुमान भक्त की कहानी 🚩🙏🏼जय हनुमान जी 🚩🚩#jaihanumanji #viralshorts #shortvideo",
+   "channel": "AmanYT",
+   "views": 941107,
+   "signals": [
+    "tiny channel",
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "KTJ5K2lgCf0",
+   "url": "https://youtube.com/shorts/KTJ5K2lgCf0",
+   "title": "राधा कृष्ण की लीला 🙏🌹🙏🌹",
+   "channel": "Shambhavi r vlog",
+   "views": 924867,
+   "signals": [
+    "views far beyond subscribers",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "8KB1Ah1KHoo",
+   "url": "https://youtube.com/shorts/8KB1Ah1KHoo",
+   "title": "krishna radha 😍😍",
+   "channel": "God Is With You",
+   "views": 832477,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "N4fVALgE7JM",
+   "url": "https://youtube.com/shorts/N4fVALgE7JM",
+   "title": "🙏 Jay Hanuman Gyan gun Sagar  Shri Hanuman chalisa#trending #viral #youtubeshorts # Anamikarajvlog",
+   "channel": "Anamika Raj vlogs",
+   "views": 821357,
+   "signals": [
+    "spammy title",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "6ZXC-lUtaHM",
+   "url": "https://youtube.com/shorts/6ZXC-lUtaHM",
+   "title": "साक्षात महादेव जी आए मिलने 🧿💕🔱 #harharmahadev #premanandji #bhajanmarg #babaji #viral #shortvideo",
+   "channel": "Mk Ultimate shorts",
+   "views": 759961,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "vY9joynmVEo",
+   "url": "https://youtube.com/shorts/vY9joynmVEo",
+   "title": "जा पर कृपा राम की होई 🙏 | जय श्रीराम 🚩 | Hanuman Ji Bhakti Status #shorts",
+   "channel": "Divya Jyot Darshan ",
+   "views": 742792,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "pomSxAmoMz0",
+   "url": "https://youtube.com/shorts/pomSxAmoMz0",
+   "title": "रामायण की वो 2 सीख जो आपकी जिंदगी बदल देंगी! 🙏🚩 #ramayan #hanuman #shorts #ytshorts",
+   "channel": "Kumar Ayush Shorts",
+   "views": 721097,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "5XuzaQxMm1I",
+   "url": "https://youtube.com/shorts/5XuzaQxMm1I",
+   "title": "श्री कृष्ण जी ने अपनी वंशी से बनाया था ये कुहा#vrindavan #viralvideo #radheradhe 🦚🦚",
+   "channel": "Gaurav brajwasi",
+   "views": 714968,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "ZGXPWCQ8Y7M",
+   "url": "https://youtube.com/shorts/ZGXPWCQ8Y7M",
+   "title": "Privacy ❌️ Wife's Questions 😭😔 | Radha Krishna Shorts | #trending #shorts #comedy #funny #krishna",
+   "channel": "Pooja Priyank Kaushal ",
+   "views": 651200,
+   "signals": [
+    "views far beyond subscribers",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "1jEqXNYtpSc",
+   "url": "https://youtube.com/shorts/1jEqXNYtpSc",
+   "title": "🔱 शुभ सोमवार 🙏 भोलेनाथ की कृपा आप सभी पर बनी रहे | ॐ नमः शिवाय ❤️ हर हर महादेव",
+   "channel": "The Sanatan Story Book",
+   "views": 645704,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "WRPoOCByTeg",
+   "url": "https://youtube.com/shorts/WRPoOCByTeg",
+   "title": "Mahadev Parvati prem status || Short 🕉️#shorts #explore #trending",
+   "channel": "Photo vlogs maker",
+   "views": 635702,
+   "signals": [
+    "spammy title",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "GBkFmWSwVgE",
+   "url": "https://youtube.com/shorts/GBkFmWSwVgE",
+   "title": "​\"किराए के घर से थक चुके हो? हनुमान जी का ये 35 दिन का गुप्त नियम बदल देगा किस्मत #trending #shorts",
+   "channel": "kanchan kasera ",
+   "views": 608094,
+   "signals": [
+    "views far beyond subscribers",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "ep_R4NaM01U",
+   "url": "https://youtube.com/shorts/ep_R4NaM01U",
+   "title": "☝🏻महादेव के भक्त हो? तो महादेव के 4 शक्तिशाली मंत्र पता होने चाहिए#premanandjimaharaj#shorts#viral",
+   "channel": "    Premanand Marg",
+   "views": 573797,
+   "signals": [
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "c9VDKbZCVZQ",
+   "url": "https://youtube.com/shorts/c9VDKbZCVZQ",
+   "title": "रामायण का रहस्य: झूठा दही और रावण की मृत्यु 😱 #Shorts #motivation #motivationalstatus",
+   "channel": "Manish bhai ki duniya",
+   "views": 564124,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "Ai7akLvRwHU",
+   "url": "https://youtube.com/shorts/Ai7akLvRwHU",
+   "title": "देखिए इस कुए को श्री कृष्ण ने अपनी बंसी से बनाया था 😮 #vrindavan #youtubeshorts #foryou #shorts",
+   "channel": "Gaurav brajwasi",
+   "views": 528780,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "La6O5oujJVY",
+   "url": "https://youtube.com/shorts/La6O5oujJVY",
+   "title": "भगवान श्री कृष्ण ने अपनी वासरी से बनाया है ये कुआँ #shorts #viral #vrindavan",
+   "channel": "Gaurav brajwasi",
+   "views": 525217,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "NSSSxAUYaY0",
+   "url": "https://youtube.com/shorts/NSSSxAUYaY0",
+   "title": "हनुमान चालीसा सम्पूर्ण |Hanuman Chalisa Lyrics Complete|He Bajrangbali hanuman #hanuman",
+   "channel": "Thakur Ji Varanasi ",
+   "views": 521181,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "49jrmT60h48",
+   "url": "https://youtube.com/shorts/49jrmT60h48",
+   "title": "बंदरों के रूप में आए हनुमान जी 🚩#jayshreeram#bhaktishorts#reactionvideo #shorts #viral #foryou#",
+   "channel": "Yt vlog raja ",
+   "views": 484560,
+   "signals": [
+    "spammy title",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "DRW9tX0q2Ow",
+   "url": "https://youtube.com/shorts/DRW9tX0q2Ow",
+   "title": "RAMAYAN RAVAN VS JATAYU | THE EPIC BATTLE #ramayan #jaishreeram #jatayu #animation #viral #fyp",
+   "channel": "Animation Lovers",
+   "views": 385353,
+   "signals": [
+    "tiny channel",
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "TY1WXXMbWSc",
+   "url": "https://youtube.com/shorts/TY1WXXMbWSc",
+   "title": "🙏 हे यशोदानंदन नंद के नंदन | श्री कृष्ण भक्ति पद | राधे राधे 🌸#viral#trendingshorts#radheradhe",
+   "channel": "प्रभु वाणी ",
+   "views": 295940,
+   "signals": [
+    "tiny channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "TpWn2i7xaAA",
+   "url": "https://youtube.com/shorts/TpWn2i7xaAA",
+   "title": "हेलीकॉप्टर से जाकर दूध से अभिषेक किए महादेव जी का 😱🙏 #herhermhadev #bhaktishorts #viralshorts #god",
+   "channel": "Yt vlog raja ",
+   "views": 293111,
+   "signals": [
+    "spammy title",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "04_kkacx5XY",
+   "url": "https://youtube.com/shorts/04_kkacx5XY",
+   "title": "😂 रामायण में ऐसा सवाल किसने पूछा? जवाब सुनकर हंसी नहीं रुकेगी 🤣 #shorts #comedy #funny #viral #fyp",
+   "channel": "Funny Toon Hub ⭐",
+   "views": 232090,
+   "signals": [
+    "spammy title",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "3gC0GCVn0Rc",
+   "url": "https://youtube.com/shorts/3gC0GCVn0Rc",
+   "title": "🚩🌺 विवाह पंचमी 2026 ❤️ जनकपुर धाम 🙏 श्रीराम-जानकी विवाह महोत्सव 🇳🇵 जय मिथिला! 🚩",
+   "channel": "RK vidya",
+   "views": 219858,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "AUH_LuViBrc",
+   "url": "https://youtube.com/shorts/AUH_LuViBrc",
+   "title": "putna vadh Vrindavan Prem Mandir Jay Shri Krishna 👹🥰#shortsfeed #viral #youtubeshorts",
+   "channel": "ramu chahar vlog",
+   "views": 202281,
+   "signals": [
+    "spammy title",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "NVEWiXTx-VA",
+   "url": "https://youtube.com/shorts/NVEWiXTx-VA",
+   "title": "तू बुलाता रहे मैं खाटू आता रहूं 🙏 | खाटूश्याम भजन #khatushyam #gyaniguruji #shorts #bhakti #trending",
+   "channel": "GYANI GURU JI",
+   "views": 147981,
+   "signals": [
+    "tiny channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "K6rS_wi3XXM",
+   "url": "https://youtube.com/shorts/K6rS_wi3XXM",
+   "title": "श्री कृष्ण का ज्ञान!पति कैसे करोड़पति बने?#motivation #krishna #shorts #viral #reels #youtube #ज्ञान",
+   "channel": "Rivi ki duniya🧿😘",
+   "views": 112168,
+   "signals": [
+    "random topics",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "3BHqpH6SiQ8",
+   "url": "https://youtube.com/shorts/3BHqpH6SiQ8",
+   "title": "🙏 हारे का सहारा बाबा श्याम हमारा ❤️ | Khatu Shyam Ji #shorts",
+   "channel": "ZYRON MOHIT",
+   "views": 38607,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "IaNffaa0oF8",
+   "url": "https://youtube.com/shorts/IaNffaa0oF8",
+   "title": "l महादेव और माता पार्वती का भावुक संवाद l🙏किसी की बेटियाँ बिगड़े बेटों को सुधारने की मशीन नहीं हैं!",
+   "channel": "Raj kumar Raj",
+   "views": 729539,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "BOrofrWcnVc",
+   "url": "https://youtube.com/shorts/BOrofrWcnVc",
+   "title": "जय श्री राम 🙏#hanuman #hiadugol #hindu#siyaram#devotional#hanuman #bhakti #ramayan #sanatani",
+   "channel": "Poonm kumari ",
+   "views": 968291,
+   "signals": [
+    "views far beyond subscribers",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "JK0hg3-6XxU",
+   "url": "https://youtube.com/shorts/JK0hg3-6XxU",
+   "title": "खाटू श्याम बाबा के दिव्य कमल के दर्शन 🙏🚩#viral #video #youtube #facebook",
+   "channel": "All Types Reaction Video",
+   "views": 1792534,
+   "signals": [
+    "spammy title",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "dybmL30AaIU",
+   "url": "https://youtube.com/shorts/dybmL30AaIU",
+   "title": "शिव जी का क्रोध🙏।। हर 💞 हर 💞 महादेव 🙏।।#bhakti#status#virall#sort#video🌺🔱🕉️👏🚩🙏",
+   "channel": "Rahul&Raja short video🥀👏",
+   "views": 422016,
+   "signals": [
+    "spammy title",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "nngf-orMgZc",
+   "url": "https://youtube.com/shorts/nngf-orMgZc",
+   "title": "रामायण के बाद हनुमान जी का क्या हुआ?#shorts #hanuman #akshatguptapodcast #ramayan",
+   "channel": "Hindu IQ",
+   "views": 522545,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "_dpoyLDz_NE",
+   "url": "https://youtube.com/shorts/_dpoyLDz_NE",
+   "title": "महादेव प्रसन्न होकर अर्जुन को पशुपति अस्त्र दिए l🔥🙏🔥#कृष्ण #महाभारत #krishna #krishnastatus #shorts",
+   "channel": "Bhakti Drishayam 6.o",
+   "views": 449882,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "E8MhSB5-XYE",
+   "url": "https://youtube.com/shorts/E8MhSB5-XYE",
+   "title": "🙏 सीने मे राम! #hanuman #ramayan #shortvideo",
+   "channel": "Divine_Savi",
+   "views": 432612,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  }
+ ],
+ "ideas_added": [
+  "facts:radar-shurpanakha-panchvati",
+  "facts:radar-shiv-bhoot-gan-kaun",
+  "facts:radar-meghnad-indrajit-naam",
+  "kailash:radar-parvati-hamshakl-kailash",
+  "pov:radar-jodi-samman-bhakti"
+ ],
+ "analysis_problems": []
+}
