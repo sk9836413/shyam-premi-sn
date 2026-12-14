@@ -750,3 +750,4 @@
 - 2026-12-14-kahani-06-namdev-doodh | instagram: https://www.instagram.com/reel/Dg7dQB3yBH6/
 - 2026-12-15-shyamdaily-khatu-shyam-darshan | claim: 2026-12-15 shyamdaily by run 49295106141.1 at 2026-12-14T13:18:33.341Z
 - 2026-12-15-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/fTSDLy_b6JM (public at 2026-12-15T01:00:00.000Z) | daily darshan Short (shyamdaily), made 14 Dec 18:48 IST | social: fb: https://www.facebook.com/reel/2966168220417228 (scheduled 2026-12-15T01:00:00.000Z) | ig: pending 2026-12-15T01:00:00.000Z
+- 2026-12-15-shyamkripa-shyam-baba-kripa | claim: 2026-12-15 shyamkripa by run 49295106141.1 at 2026-12-14T13:21:16.389Z
