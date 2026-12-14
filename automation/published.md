@@ -762,3 +762,4 @@
 - 2026-12-15-shyamsandhya-khatu-shyam-sandhya-darshan | youtube: https://youtube.com/shorts/KAXrAit22Ao (public at 2026-12-15T03:30:00.000Z) | daily darshan Short (shyamsandhya), made 14 Dec 18:58 IST | social: fb: https://www.facebook.com/reel/1821175892504133 (scheduled 2026-12-15T15:30:00.000Z) | ig: pending 2026-12-15T15:30:00.000Z
 - 2026-12-14-evening-kamakhya-devi-guwahati-darshan | instagram: https://www.instagram.com/reel/Dg7kH30iJUB/
 - 2026-12-15-facts-ramayan-17-angad-charan | claim: 2026-12-15 facts by run 49295106141.1 at 2026-12-14T13:56:43.653Z
+- 2026-12-15-facts-ramayan-17-angad-charan | youtube: https://youtube.com/shorts/oVQiEYZhfUQ (public at 2026-12-15T06:00:00.000Z) | facts ramayan/cinematic, 33 s, made 14 Dec 19:27 IST | social: fb: https://www.facebook.com/reel/1886370175878848 (scheduled 2026-12-15T11:30:00.000Z) | ig: pending 2026-12-15T11:30:00.000Z

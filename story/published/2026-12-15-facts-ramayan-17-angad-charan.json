@@ -1,0 +1,88 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "cinematic",
+  "release": "2026-12-15",
+  "publish_at": "17:00",
+  "topic": "ramayan-17-angad-charan",
+  "slug": "2026-12-15-facts-ramayan-17-angad-charan",
+  "title": "Angad ji ka pair",
+  "kicker": "Ramayan Tathya 17/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Ram",
+  "style": "hyper-real cinematic epic devotional film still, golden divine light, deep rich colours, traditional Indian setting, no text, no letters, no writing",
+  "hook": "Angad ji ka pair koi kyon nahi hila saka?",
+  "cover": "अंगद जी का पैर",
+  "cover_lines": ["अंगद जी का पैर", "कोई क्यों नहीं", "हिला सका?"],
+  "source": "Shri Ramcharitmanas, Lanka Kand, Doha 34-35",
+  "deity": "Angad ji (Ramcharitmanas)",
+  "summary": "Ramayan Tathya 17/60: Angad ji ka pair Ravan ki sabha mein koi hila nahi saka; unhone Shri Ram ke charan pakadne ko kaha (Lanka Kand, Doha 34-35)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Angad ji, a strong vanara prince with a golden armlet and mukut, clean-shaven vanara face, no beard, firm determined eyes, standing in a grand royal court of Lanka in golden light, respectful framing, no text",
+      "tts": "रावण की सभा में अंगद जी का पैर कोई क्यों नहीं हिला सका?",
+      "sub": "Ravan ki sabha mein Angad ji ka pair koi kyon nahi hila saka?",
+      "motion": "in",
+      "animate": "golden light shimmers softly around his face"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Angad ji, a vanara prince with golden armlet and mukut, clean-shaven vanara face, no beard, standing firmly with one foot planted on the floor in the middle of Ravan's grand court, courtiers watching, golden light, dignified, no text",
+      "tts": "रामचरितमानस में अंगद जी रावण की सभा में पैर जमाकर खड़े हो गए।",
+      "sub": "Ramcharitmanas mein Angad ji Ravan ki sabha mein pair jamaakar khade ho gaye.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "mighty warriors of Lanka in armour bending and straining to lift the planted foot of Angad ji, who stands calm and unmoved, dust and golden light in the grand court, no gore, no text",
+      "tts": "बड़े बड़े योद्धा उठे, पर कोई उनका पैर हिला नहीं सका।",
+      "sub": "Bade bade yoddha uthe, par koi unka pair hila nahi saka.",
+      "motion": "in",
+      "animate": "dust drifts softly in the shafts of light"
+    },
+    {
+      "beat": "fact",
+      "prompt": "regal Ravan with a crown, stepping forward in his court toward the planted foot of Angad ji, who gestures gently with an open hand toward the distance, dramatic golden light, factual and dignified, no text",
+      "tts": "जब रावण खुद पैर पकड़ने आया, तो अंगद जी बोले, मेरे नहीं, श्री राम के चरण पकड़ो।",
+      "sub": "Jab Ravan khud pair pakadne aaya, to Angad ji bole, mere nahi, Shri Ram ke charan pakdo.",
+      "motion": "out"
+    },
+    {
+      "beat": "source",
+      "source_line": "Shri Ramcharitmanas, Lanka Kand, Doha 34-35",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग रामचरितमानस के लंकाकांड में है।",
+      "sub": "Shri Ramcharitmanas, Lanka Kand, Doha 34-35",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "a glowing brass diya beside an open palm-leaf manuscript and a few white flowers, serene devotional mood, soft divine light, no text, no letters, no writing",
+      "tts": "जिसके पीछे प्रभु का बल हो, उसका संकल्प कोई हिला नहीं सकता।",
+      "sub": "Jiske peechhe Prabhu ka bal ho, uska sankalp koi hila nahi sakta.",
+      "motion": "in",
+      "animate": "the diya flame flickers softly"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री राम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Shri Ram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Shri Ramcharitmanas, Lanka Kand (heritage.iitk.ac.in RCM 6.34-6.35, verse text read with scripts/ramayan-series.mjs verse): Angad, remembering Ram's might, plants his foot in the middle of the assembly (samujhi Ram pratap kapi kopa, sabha majh pan kari pad ropa) and challenges Ravan's court; Indrajit and many warriors rise and strain but the foot does not move and they sit down with bowed heads (6.34, doha 34 ka-kha). Ravan himself then rises; Angad says to hold Ram's feet, since holding his own cannot save Ravan (mam pad gahen na tor ubara), and Ravan turns back ashamed (6.35). The ramcharit.in English translation of the Lanka Kand gives the same: 'Fool, why do you not go and clasp Sri Rama's feet?' and 'You cannot be saved by clinging to my feet.'",
+      "source": "Shri Ramcharitmanas, Lanka Kand, Doha 34-35",
+      "sources": ["https://heritage.iitk.ac.in/RCM/6.35", "https://www.ramcharit.in/ramcharitmanas-lanka-kand-in-english-transliteration-meaning-translation/"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 17/60: Angad ji ka pair | रामायण तथ्य 17: अंगद जी का पैर #Shorts",
+  "youtube_description": "Ramayan Tathya 17/60: Ravan ki sabha mein Angad ji ka pair koi kyon nahi hila saka?\nRamcharitmanas mein Angad ji ne sabha mein pair jamaaya, koi yoddha use hila nahi saka, aur Ravan ko Shri Ram ke charan pakadne ko kaha.\nरामचरितमानस, लंकाकांड: अंगद जी का अडिग चरण।\nSource: Shri Ramcharitmanas, Lanka Kand, Doha 34-35\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Shri Ram 🙏\n#ramayan #facts #angad #ramcharitmanas",
+  "youtube_tags": "Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Ramcharitmanas, रामचरितमानस, Angad, अंगद, Lanka Kand, लंकाकांड, Ramayan Tathya",
+  "instagram_caption": "Ravan ki sabha mein Angad ji ka pair koi kyon nahi hila saka? Ramcharitmanas mein bade bade yoddha uthe, par koi pair hila nahi saka, aur Angad ji ne kaha, mere nahi, Shri Ram ke charan pakdo (Lanka Kand, Doha 34-35). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiShriRam #Angad #RamayanFacts",
+  "facebook_caption": "जय श्री राम 🙏 क्या आप जानते थे कि रावण की सभा में अंगद जी का पैर कोई योद्धा हिला नहीं सका?\nरामचरितमानस, लंकाकांड का प्रसंग।\nShri Ramcharitmanas, Lanka Kand, Doha 34-35.\n#ShreeRam #JaiShriRam #Bhakti"
+}
