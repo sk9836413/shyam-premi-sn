@@ -731,3 +731,4 @@
 - 2026-12-13-shyamsandhya-khatu-shyam-sandhya-darshan | instagram: https://www.instagram.com/reel/Dg5NDaHBkWt/
 - 2026-12-14-chintu-01-sach-ka-rath | skipped: pronunciation gate (only 1 name position(s) checked (needs 2: the narration names the deity)) 13 Dec 21:04 IST
 - 2026-12-14-status-ram-sita-vivah | instagram: https://www.instagram.com/reel/Dg5lFZoMO9M/
+- 2026-12-14-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/Dg6OSMuB3pc/
