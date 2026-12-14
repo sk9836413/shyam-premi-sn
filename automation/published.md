@@ -764,3 +764,4 @@
 - 2026-12-15-facts-ramayan-17-angad-charan | claim: 2026-12-15 facts by run 49295106141.1 at 2026-12-14T13:56:43.653Z
 - 2026-12-15-facts-ramayan-17-angad-charan | youtube: https://youtube.com/shorts/oVQiEYZhfUQ (public at 2026-12-15T06:00:00.000Z) | facts ramayan/cinematic, 33 s, made 14 Dec 19:27 IST | social: fb: https://www.facebook.com/reel/1886370175878848 (scheduled 2026-12-15T11:30:00.000Z) | ig: pending 2026-12-15T11:30:00.000Z
 - 2026-12-15-jab-06-draupadi-laaj | claim: 2026-12-15 jab by run 49302847946.1 at 2026-12-14T14:13:45.569Z
+- 2026-12-15-jab-06-draupadi-laaj | youtube: https://youtube.com/shorts/hXQiBIYoTF8 (public at 2026-12-15T06:30:00.000Z) | facts jab/cinematic, 45 s, made 14 Dec 19:44 IST | social: fb: https://www.facebook.com/reel/1714510933433520 (scheduled 2026-12-15T12:30:00.000Z) | ig: pending 2026-12-15T12:30:00.000Z

@@ -1,0 +1,99 @@
+{
+  "format": "facts",
+  "series": "jab",
+  "variant": "jab",
+  "slot": "jab",
+  "art": "cinematic",
+  "release": "2026-12-15",
+  "publish_at": "18:00",
+  "topic": "jab-06-draupadi-laaj",
+  "slug": "2026-12-15-jab-06-draupadi-laaj",
+  "title": "Jab bhari sabha mein Draupadi ki laaj bachi",
+  "kicker": "Pauranik Katha 6",
+  "playlist": "Jab... | Pauranik Katha ke Bade Pal",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "hyper-real cinematic epic, golden hour light, rich colours, dramatic depth, traditional Indian setting, no text, no letters, no writing",
+  "hook": "Draupadi ki pukaar",
+  "cover": "द्रौपदी की पुकार",
+  "source": "Mahabharat, Sabha Parva (Dyut Parva)",
+  "deity": "Shri Krishna / Draupadi",
+  "summary": "Pauranik Katha 6: bhari sabha mein Draupadi ne Govind ko pukara aur kapda badhta gaya; parampara ise Shri Krishna ki kripa kehti hai (Mahabharat, Sabha Parva)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Draupadi's face, fully covered in a long flowing saree, hands folded, eyes closed in prayer, tears of devotion, a grand palace hall blurred behind her, divine blue light falling from above, no text",
+      "tts": "जब भरी सभा में सब चुप थे, तब द्रौपदी की पुकार सुनी गई!",
+      "sub": "Jab bhari sabha mein sab chup the, tab Draupadi ki pukaar suni gayi!",
+      "motion": "in",
+      "animate": "soft blue light shimmers gently above her and the lamp flames flicker"
+    },
+    {
+      "beat": "setup",
+      "prompt": "a grand Kuru palace hall with tall pillars and lamps, Yudhishthir sitting with a bowed head near the dice board, silent elders sitting in rows, evening light, respectful and solemn, no violence, no text",
+      "tts": "जुए में युधिष्ठिर सब कुछ हार चुके थे। द्रौपदी को कौरवों की सभा में लाया गया।",
+      "sub": "Jue mein Yudhishthir sab kuchh haar chuke the. Draupadi ko Kauravon ki sabha mein laya gaya.",
+      "motion": "pan"
+    },
+    {
+      "beat": "tension",
+      "prompt": "Draupadi standing dignified in the palace hall, fully covered in a long saree, hands folded, silent elders with lowered eyes around her, nobody touching her, a heavy and tense mood, no violence, no text",
+      "tts": "बड़े-बड़े लोग बैठे थे, पर सब चुप। दुःशासन उनकी साड़ी खींचने लगा।",
+      "sub": "Bade-bade log baithe the, par sab chup. Duhshasan unki saree kheenchne laga.",
+      "motion": "in"
+    },
+    {
+      "beat": "tension",
+      "prompt": "Draupadi with folded hands raised in prayer, eyes closed, fully covered in a long saree, a soft divine blue glow gathering above her head, the palace hall dim around her, no text",
+      "tts": "तब द्रौपदी ने हाथ जोड़ लिए। उन्होंने पुकारा, गोविंद! श्रीकृष्ण!",
+      "sub": "Tab Draupadi ne haath jod liye. Unhone pukara, Govind! Shri Krishna!",
+      "motion": "in",
+      "animate": "the blue glow above her pulses softly and her saree end sways gently"
+    },
+    {
+      "beat": "payoff",
+      "reveal": true,
+      "prompt": "endless colourful silk cloth flowing like a river and piling up in a great heap on the palace floor around Draupadi who stands untouched with folded hands, fully covered, divine blue light from above, dark-complexioned Shri Krishna in a faint glowing form in the sky, no violence, no text",
+      "tts": "और फिर… कपड़ा बढ़ता ही गया। परत पर परत, रंग-बिरंगा, ढेर लग गया।",
+      "sub": "Aur phir... kapda badhta hi gaya. Parat par parat, rang-birangaa, dher lag gaya.",
+      "motion": "out",
+      "animate": "colourful cloth ripples and flows slowly like a river while golden light glows above"
+    },
+    {
+      "beat": "payoff",
+      "prompt": "a heap of colourful cloth on the palace floor, the elders of the hall looking on in silent astonishment, Draupadi serene with folded hands in the centre, soft golden light, no violence, no text",
+      "tts": "दुःशासन थककर बैठ गया। सभा के सब लोग देखते रह गए।",
+      "sub": "Duhshasan thakkar baith gaya. Sabha ke sab log dekhte reh gaye.",
+      "motion": "in"
+    },
+    {
+      "beat": "source",
+      "source_line": "Mahabharat, Sabha Parva (Dyut Parva)",
+      "prompt": "a calm grand palace hall at dusk with tall pillars, glowing oil lamps and soft blue light, devotional and peaceful, no people, no text, no letters, no writing",
+      "tts": "यह प्रसंग महाभारत के सभा पर्व में आता है।",
+      "sub": "Mahabharat, Sabha Parva (Dyut Parva)",
+      "motion": "out"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री कृष्ण! मुश्किल वक्त में आप सबसे पहले भगवान का कौन सा नाम लेते हैं? ऐसी कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna! Mushkil vakt mein aap sabse pehle Bhagwan ka kaun sa naam lete hain? Like, Share aur Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Sabha Parva, after the dice game, Draupadi is brought into the Kuru assembly, Duhshasan pulls at her cloth, she calls on Krishna (Govinda), and her garments keep appearing (the epic text credits Dharma; popular tradition tells it as Shri Krishna's grace); Duhshasan tires and sits down.",
+      "source": "Mahabharat, Sabha Parva (Dyut Parva)",
+      "sources": [
+        "https://www.gutenberg.org/cache/epub/7965/pg7965.html",
+        "https://www.ebsco.com/research-starters/religion-and-philosophy/draupadi"
+      ]
+    }
+  ],
+  "youtube_title": "Jab Draupadi ki pukaar suni gayi 😱 | जब द्रौपदी की पुकार सुनी गई | Pauranik Katha 6 #Shorts",
+  "youtube_description": "Pauranik katha: bhari sabha mein sab chup the, tab Draupadi ne Govind ko pukara.\nKapda badhta gaya, parat par parat. Parampara ise Shri Krishna ki kripa kehti hai.\nजब भरी सभा में द्रौपदी की पुकार सुनी गई: द्रौपदी और श्रीकृष्ण की कथा।\nSource: Mahabharat, Sabha Parva (Dyut Parva)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi pauranik kathaon ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#bhakti #katha #krishna #pauranikkatha",
+  "youtube_tags": "Draupadi ki katha, द्रौपदी की कथा, Draupadi Krishna, द्रौपदी श्रीकृष्ण, Mahabharat katha, महाभारत कथा, Sabha Parva, सभा पर्व, pauranik katha, पौराणिक कथा, Krishna ki kripa, कृष्ण की कृपा",
+  "instagram_caption": "Pauranik katha: jab bhari sabha mein sab chup the, tab Draupadi ki pukaar suni gayi! Parampara ise Shri Krishna ki kripa kehti hai (Mahabharat, Sabha Parva).\nJai Shri Krishna 🙏\n#Krishna #Mahabharat #PauranikKatha #Bhakti",
+  "facebook_caption": "जय श्री कृष्ण 🙏 जब भरी सभा में सब चुप थे, तब द्रौपदी ने किसे पुकारा था, जानते हैं?\nमहाभारत के सभा पर्व का प्रसंग: कपड़ा बढ़ता गया, और परंपरा इसे श्रीकृष्ण की कृपा कहती है।\n#ShreeKrishna #JaiShreeKrishna #Bhakti"
+}
