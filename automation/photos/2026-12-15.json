@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-15",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "sankat-mochan-varanasi",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/sankat-mochan-varanasi/commons-sankat-mochan-temple-in-varanasi-8527226-6afed2.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-15T01:00:00.000Z",
+      "igAt": "2026-12-15T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-15-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Mangalvar ki subah Hanuman ji ke naam.\nसंकट मोचन हनुमान मंदिर, वाराणसी (काशी) के दर्शन.\nMangalvar ko bahut se bhakt Bajrangbali ka smaran karte hain.\nJai Bajrangbali.\nAap Mangalvar ko Hanuman ji ke darshan ya path kaise karte hain?\n\n📷 Photo: Matt Zimmerman, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Sankat_Mochan_Temple_in_Varanasi_(8527226316).jpg\n\n#JaiBajrangbali #Hanuman #SankatMochan #Varanasi #Kashi",
+      "fbCaption": "सुप्रभात 🙏 जय बजरंगबली। क्या आपने कभी वाराणसी के संकट मोचन हनुमान मंदिर के दर्शन किए हैं?\nमंगलवार की सुबह हनुमान जी के दर्शन के साथ।\nबजरंगबली का नाम लेकर दिन शुरू करें।\n\n📷 Photo: Matt Zimmerman, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Sankat_Mochan_Temple_in_Varanasi_(8527226316).jpg\n\n#Hanuman #JaiBajrangbali #SankatMochan",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1641432091333088",
+        "scheduled": "2026-12-15T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-15T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": "shyam-baba-pandal-darshan",
+      "quote": 15,
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/shyam-baba-pandal-darshan/pandal-darbar-03.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-15T03:30:00.000Z",
+      "igAt": "2026-12-15T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-15-2-1.jpg"
+      ],
+      "caption": "Aaj ka vichar 🪔\nसाईं इतना दीजिए, जा मे कुटुम समाय।\nमैं भी भूखा न रहूं, साधु न भूखा जाय॥\n- संत कबीर\nMatlab: bas itna mile ki parivaar chal sake aur ghar aaya koi bhookha na jaye. Santosh hi sukh hai.\nAapke liye 'kaafi hona' kya hota hai?\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#JaiShreeShyam #KhatuShyam #AajKaVichar #KabirKeDohe #Suvichar",
+      "fbCaption": "आज का विचार 🪔 यह विचार आपको किस अनुभव की याद दिलाता है?\n“साईं इतना दीजिए, जा मे कुटुम समाय। मैं भी भूखा न रहूं, साधु न भूखा जाय॥” — संत कबीर\nBas itna mile ki parivaar chal sake aur ghar aaya koi bhookha na jaye. Santosh hi sukh hai.\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1641432134666417",
+        "scheduled": "2026-12-15T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-15T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
