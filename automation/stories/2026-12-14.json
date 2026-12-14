@@ -21,20 +21,14 @@
       "type": "video",
       "source": "2026-12-14-status-ram-sita-vivah",
       "fb": {
-        "attempts": 1,
+        "attempts": 2,
         "error": "video story upload: Request processing failed",
-        "claim": {
-          "run": "49217730357.1",
-          "at": "2026-12-14T05:13:32.646Z"
-        }
+        "gaveUp": true
       },
       "ig": {
-        "attempts": 1,
+        "attempts": 2,
         "error": "POST /17841461312171290/media: An unknown error has occurred. (code 1)",
-        "claim": {
-          "run": "49217730357.1",
-          "at": "2026-12-14T05:13:32.646Z"
-        }
+        "gaveUp": true
       },
       "seconds": {
         "source": 17,
