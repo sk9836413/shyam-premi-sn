@@ -739,3 +739,4 @@
 - 2026-12-14-morning-janaki-mandir-janakpur | youtube: https://youtube.com/shorts/McYuTakx-SE | social: fb: error upload failed: Request processing failed | ig: error upload failed: Request processing failed
 - 2026-12-14-dhandhan-tida-gela-dadi-darshan | instagram: error POST /17841461312171290/media: An unknown error has occurred. (code 1)
 - 2026-12-14-dhandhan-tida-gela-dadi-darshan | instagram: error POST /17841461312171290/media: An unknown error has occurred. (code 1)
+- 2026-12-14-evening-kamakhya-devi-guwahati-darshan | claim: 2026-12-14 evening by run 49217730357.1 at 2026-12-14T05:28:39.035Z
