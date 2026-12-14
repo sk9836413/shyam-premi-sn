@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-14-evening-kamakhya-devi-guwahati-darshan",
+  "title": "Kamakhya Devi Mandir Darshan",
+  "kicker": "Guwahati · Shaktipeeth",
+  "playlist": "Maa Durga aur Devi ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "temple": "kamakhya",
+  "hook": "Kamakhya Devi: Nilachal ki Maa?",
+  "cover": "कामाख्या देवी दर्शन",
+  "scenes": [
+    {
+      "prompt": "Close-up darshan of Maa Kamakhya Devi as a goddess murti in a red chunri with a golden crown and red hibiscus garlands, brass diyas glowing behind, front-facing, symmetrical, serene",
+      "tts": "कामाख्या देवी माँ के दर्शन। नीलाचल पर्वत की माँ।",
+      "sub": "Kamakhya Devi Maa ke darshan. Nilachal parvat ki Maa.",
+      "motion": "in",
+      "deity": true,
+      "hero": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the diya glow softly pulses, a few hibiscus petals lie still in the foreground"
+    },
+    {
+      "prompt": "Kamakhya temple on Nilachal Hill, Guwahati, Assam, the temple with its beehive-shaped shikhar, soft morning light, green hill, no text",
+      "tts": "असम के गुवाहाटी में, नीलाचल पहाड़ी पर, कामाख्या धाम।",
+      "sub": "Assam ke Guwahati mein, Nilachal pahadi par, Kamakhya dham.",
+      "motion": "out",
+      "real": true,
+      "animate": "soft golden light shifts slowly on the temple, thin clouds drift gently over the green hill",
+      "real_image": "footage/kamakhya/commons-kamakhya-adhisthana-5bd6b3.jpg"
+    },
+    {
+      "prompt": "Goddess Sati Devi shown as a radiant divine light of Maa Shakti glowing over a green hill with soft golden clouds, calm and gentle, no weapons, no text",
+      "tts": "मान्यता है, यह इक्यावन शक्तिपीठों में एक प्रमुख पीठ है।",
+      "sub": "Manyata hai, yeh ikyavan Shaktipeethon mein ek pramukh peeth hai.",
+      "motion": "pan",
+      "animate": "the golden light gently pulses, thin clouds drift slowly over the hill"
+    },
+    {
+      "prompt": "Evening aarti at a Devi temple: a devotee holds a brass aarti thali with a lit diya, red hibiscus flowers and a red chunri beside, soft golden glow, calm devotion, no text",
+      "tts": "बेटा, माँ के आगे एक दीया जलाओ। जय माँ कामाख्या!",
+      "sub": "Beta, Maa ke aage ek diya jalao. Jai Maa Kamakhya!",
+      "motion": "in",
+      "animate": "the diya flame flickers softly, a thin line of incense smoke rises, red flowers rest gently on the thali"
+    },
+    {
+      "endcard": true,
+      "tts": "जय माता दी! दर्शन अच्छे लगें तो लाइक, शेयर और सब्सक्राइब करें। जय कामाख्या देवी!",
+      "sub": "Jai Mata Di! Darshan achhe lagein to Like, Share aur Subscribe karein. Jai Kamakhya Devi!"
+    }
+  ],
+  "youtube_title": "Kamakhya Temple Darshan, Guwahati | कामाख्या मंदिर दर्शन #Shorts",
+  "youtube_description": "Kamakhya Devi Mandir ke darshan: Guwahati, Assam ki Nilachal pahadi par Maa ka dham. Manyata hai ki yeh Shaktipeethon mein ek pramukh peeth hai.\nकामाख्या देवी मंदिर दर्शन, गुवाहाटी।\nJai Mata Di 🙏\nChitra AI dwara banaye gaye hain (sanketik).\nJai Shree Shyam 🙏\nVideo achha laga ho to Like, Share aur Subscribe karein.\n#KamakhyaDevi #Guwahati #JaiMataDi #Assam\n\nPhoto: lensnmatter, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kamakhya-adhisthana.jpg)",
+  "youtube_tags": "Kamakhya temple, कामाख्या मंदिर, Kamakhya Devi Mandir, कामाख्या देवी मंदिर, Kamakhya temple Guwahati, कामाख्या मंदिर गुवाहाटी, Kamakhya darshan, कामाख्या दर्शन, Nilachal, नीलाचल, Shaktipeeth, शक्तिपीठ, Jai Mata Di",
+  "instagram_caption": "Kamakhya Devi Mandir ke darshan 🙏 Guwahati ki Nilachal pahadi par Maa ka dham (manyata: Shaktipeeth). Jai Mata Di!\n#KamakhyaDevi #Guwahati #JaiMataDi #Assam #MataRani\nVideo achha laga ho to Like, Share aur Follow karein.\n\nPhoto: lensnmatter, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kamakhya-adhisthana.jpg)",
+  "facebook_caption": "जय माता दी 🙏 क्या आपने कभी गुवाहाटी के कामाख्या देवी मंदिर के दर्शन किए हैं?\nअसम में नीलाचल पहाड़ी पर माँ का धाम, मान्यता है कि यह प्रमुख शक्तिपीठों में है।\n#JaiMataDi #KamakhyaDevi #Guwahati\n\nPhoto: lensnmatter, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kamakhya-adhisthana.jpg)",
+  "music": {
+    "id": "cc-veena-kiravani-alapana-2",
+    "mood": "calm",
+    "title": "Veena alapana in Kiravani (L. Ramakrishnan), part 2",
+    "licence": "Public Domain Dedication (excerpt, loudness-normalised; Internet Archive)",
+    "licence_url": "https://creativecommons.org/licenses/publicdomain/",
+    "attribution": null,
+    "reused": true
+  }
+}
