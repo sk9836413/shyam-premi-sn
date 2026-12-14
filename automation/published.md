@@ -733,3 +733,4 @@
 - 2026-12-14-status-ram-sita-vivah | instagram: https://www.instagram.com/reel/Dg5lFZoMO9M/
 - 2026-12-14-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/Dg6OSMuB3pc/
 - 2026-12-14-shyamkripa-shyam-baba-kripa | instagram: https://www.instagram.com/reel/Dg6RvgzvGpl/
+- 2026-12-14-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/Dg6cBG4ug5i/
