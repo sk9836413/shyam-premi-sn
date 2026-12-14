@@ -1,0 +1,61 @@
+{
+  "slug": "2026-12-14-morning-janaki-mandir-janakpur",
+  "title": "Janaki Mandir Janakpur Darshan",
+  "kicker": "Vivah Panchami",
+  "playlist": "Tyohar aur Vrat Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "hook": "Janaki Mandir: Ram-Sita Vivah kahan?",
+  "cover": "जानकी मंदिर जनकपुर",
+  "scenes": [
+    {
+      "prompt": "Close-up of the marble murti of Shri Ram and Mata Sita standing together in a temple sanctum, garlands of marigold, brass diyas glowing, devotional darshan, front-facing, symmetrical",
+      "tts": "जानकी मंदिर, जनकपुर! कहते हैं, यहीं हुआ था राम-सीता का विवाह।",
+      "sub": "Janaki Mandir, Janakpur! Kehte hain, yahin hua tha Ram-Sita ka vivah.",
+      "motion": "in",
+      "deity": true,
+      "animate": "a very slow gentle camera push-in, the faces stay still and serene, the diya flames flicker softly, a few marigold petals drift in the foreground"
+    },
+    {
+      "prompt": "A grand white palace-style temple with domes and arched windows in the ancient land of Mithila at golden dawn, a calm courtyard, soft mist, no people close to the camera",
+      "tts": "जनकपुर, मिथिला की धरती। मान्यता है, यहाँ राजा जनक का राज था।",
+      "sub": "Janakpur, Mithila ki dharti. Manyata hai, yahan Raja Janak ka raj tha.",
+      "motion": "pan",
+      "animate": "soft morning mist drifts slowly across the courtyard and the flags on the domes sway gently"
+    },
+    {
+      "prompt": "A traditional Indian wedding mandap decorated with marigold garlands and mango leaves, a kalash, sacred fire and brass diyas, warm festive light, no people",
+      "tts": "विवाह पंचमी पर यहाँ राम-सीता विवाह का उत्सव मनता है।",
+      "sub": "Vivah Panchami par yahan Ram-Sita vivah ka utsav manta hai.",
+      "motion": "out",
+      "animate": "the sacred fire flickers softly, smoke curls upward and marigold garlands sway slightly"
+    },
+    {
+      "prompt": "Devotees' hands offering a brass aarti thali with diyas and flowers before a temple murti of Shri Ram and Mata Sita, warm glowing light, devotional mood",
+      "tts": "मंदिर में मंगल गीत गूँजते हैं। सोचो… कितना सुंदर भाव, है ना?",
+      "sub": "Mandir mein mangal geet goonjte hain. Socho… kitna sundar bhaav, hai na?",
+      "motion": "in",
+      "mood": "emotional"
+    },
+    {
+      "endcard": true,
+      "tts": "जय सियाराम! दर्शन अच्छा लगा हो तो लाइक, शेयर और सब्सक्राइब करें। जय जानकी मैया!",
+      "sub": "Jai Siyaram! Darshan achha laga ho to Like, Share aur Subscribe karein. Jai Janaki Maiya!"
+    }
+  ],
+  "youtube_title": "Janaki Mandir Janakpur Darshan | जानकी मंदिर जनकपुर दर्शन #Shorts",
+  "youtube_description": "Janaki Mandir, Janakpur (Mithila): manyata hai ki yahin Shri Ram aur Mata Sita ka vivah hua tha. Vivah Panchami par yahan utsav manaya jata hai. Parampara ke anusar.\nजानकी मंदिर जनकपुर के दर्शन, विवाह पंचमी विशेष।\nसियावर रामचंद्र की जय! जय जानकी मैया!\nJai Shree Shyam 🙏\n#JanakiMandir #Janakpur #VivahPanchami #JaiSiyaRam\nVideo AI se bani chitra-kala (illustration) hai.\nDarshan achha laga ho to Like, Share aur Subscribe karein 🙏",
+  "youtube_tags": "Janaki Mandir Janakpur, जानकी मंदिर जनकपुर, Janakpur Dham, जनकपुर धाम, Vivah Panchami, विवाह पंचमी, Ram Sita Vivah, राम सीता विवाह, Mata Sita, माता सीता, Jai Siyaram, जय सियाराम, Mithila, मिथिला",
+  "instagram_caption": "Janaki Mandir, Janakpur 🙏 Manyata hai yahin hua tha Ram-Sita ka vivah.\nVivah Panchami par Jai Siyaram!\nDarshan achha laga ho to Like, Share aur Follow karein.\n#JanakiMandir #Janakpur #VivahPanchami #JaiSiyaRam #Bhakti",
+  "facebook_caption": "जय सियाराम 🙏 क्या आपने कभी जनकपुर के जानकी मंदिर के दर्शन किए हैं?\nमान्यता है कि मिथिला के जनकपुर में राम-सीता का विवाह हुआ था।\nVivah Panchami par Janaki Mandir ke darshan.\n#VivahPanchami #JaiSiyaRam #Bhakti",
+  "music": {
+    "id": "cc-shruti-swarmandal",
+    "mood": "calm",
+    "title": "Shruti box and swarmandal",
+    "licence": "original arrangement of CC0 / public-domain-dedicated recordings (Shyam Premi SN, music/build-library.mjs)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": true
+  }
+}
