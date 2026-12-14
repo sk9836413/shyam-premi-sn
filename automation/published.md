@@ -768,3 +768,4 @@
 - 2026-12-15-sawaal-05-puja-mein-mann | claim: 2026-12-15 sawaal by run 49306306156.1 at 2026-12-14T14:36:27.440Z
 - 2026-12-15-sawaal-05-puja-mein-mann | youtube: https://youtube.com/shorts/DCJmxCXGVUo (public at 2026-12-15T04:30:00.000Z) | facts sawaal/cinematic, 38 s, made 14 Dec 20:06 IST | social: fb: https://www.facebook.com/reel/4690497231166568 (scheduled 2026-12-15T10:00:00.000Z) | ig: pending 2026-12-15T10:00:00.000Z
 - 2026-12-15-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 14 Dec 20:37 IST
+- 2026-12-14-shyamsandhya-khatu-shyam-sandhya-darshan | instagram: https://www.instagram.com/reel/Dg7x2cfRJJ_/
