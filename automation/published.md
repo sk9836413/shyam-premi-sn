@@ -770,3 +770,4 @@
 - 2026-12-15-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 14 Dec 20:37 IST
 - 2026-12-14-shyamsandhya-khatu-shyam-sandhya-darshan | instagram: https://www.instagram.com/reel/Dg7x2cfRJJ_/
 - 2026-12-15-chintu-01-sach-ka-rath | skipped: pronunciation gate (only 1 name position(s) checked (needs 2: the narration names the deity)) 14 Dec 21:01 IST
+- 2026-12-15-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 14 Dec 21:47 IST
