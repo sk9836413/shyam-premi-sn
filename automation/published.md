@@ -758,3 +758,4 @@
 - 2026-12-15-dhandhan-tida-gela-dadi-darshan | youtube: https://youtube.com/shorts/zRTXnnX13ao (public at 2026-12-15T05:00:00.000Z) | daily darshan Short (dhandhan), made 14 Dec 18:55 IST | social: fb: https://www.facebook.com/reel/1163089209804245 (scheduled 2026-12-15T05:00:00.000Z) | ig: pending 2026-12-15T05:00:00.000Z
 - 2026-12-15-shyamvachan-shyam-baba-anmol-vachan | claim: 2026-12-15 shyamvachan by run 49295106141.1 at 2026-12-14T13:26:27.518Z
 - 2026-12-15-shyamvachan-shyam-baba-anmol-vachan | youtube: https://youtube.com/shorts/S2uBZjd3yDo (public at 2026-12-15T07:30:00.000Z) | daily darshan Short (shyamvachan), made 14 Dec 18:56 IST | social: fb: https://www.facebook.com/reel/1974457737265753 (scheduled 2026-12-15T07:30:00.000Z) | ig: pending 2026-12-15T07:30:00.000Z
+- 2026-12-15-shyamsandhya-khatu-shyam-sandhya-darshan | claim: 2026-12-15 shyamsandhya by run 49295106141.1 at 2026-12-14T13:28:02.554Z
