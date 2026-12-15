@@ -777,3 +777,4 @@
 - 2026-12-15-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/Dg9A0SvoEAT/
 - 2026-12-15-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/Dg9Oi5wBQBM/
 - 2026-12-15-evening-vaishno-devi-emotional | claim: 2026-12-15 evening by run 49469201477.1 at 2026-12-15T05:30:44.988Z
+- 2026-12-15-evening-vaishno-devi-emotional | youtube: https://youtube.com/shorts/4KKLUfMh3oc (public at 2026-12-16T04:00:00.000Z) | social: fb: https://www.facebook.com/reel/1936558154375594 (scheduled 2026-12-15T13:00:00.000Z) | ig: pending 2026-12-15T13:30:00.000Z

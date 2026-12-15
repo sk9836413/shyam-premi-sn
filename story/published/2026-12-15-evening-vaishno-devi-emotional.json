@@ -1,0 +1,70 @@
+{
+  "slug": "2026-12-15-evening-vaishno-devi-emotional",
+  "title": "Maa Vaishno Devi Darshan",
+  "kicker": "Mangalvar · Mata Rani",
+  "playlist": "Maa Durga aur Devi ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "hook_style": "emotional",
+  "temple": "vaishno-devi",
+  "hook": "Koi na sune, to Maa Vaishno sunti hain",
+  "cover": "माँ वैष्णो देवी",
+  "scenes": [
+    {
+      "prompt": "Close-up of Maa Vaishno Devi, a serene goddess in red and gold with a crown and garlands of red roses, seated in a dark cave sanctum lit only by many small brass diyas, warm golden glow, face in the centre, symmetrical front view",
+      "tts": "जब कोई न सुने, तब माँ वैष्णो सुनती हैं।",
+      "sub": "Jab koi na sune, tab Maa Vaishno sunti hain.",
+      "motion": "in",
+      "deity": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the diya flames flicker softly and a little incense smoke drifts",
+      "real_image": "footage/vaishno-devi/commons-maa-vaishno-devi-3-fb22f3.jpg"
+    },
+    {
+      "prompt": "Dark Trikuta mountain at dusk above the town of Katra, a long path of tiny glowing lights climbing the hill toward the shrine, a soft golden glow in the sky, no people close up",
+      "tts": "त्रिकुट पर्वत पर, कटरा से ऊपर, माँ का भवन है।",
+      "sub": "Trikuta parvat par, Katra se upar, Maa ka bhawan hai.",
+      "motion": "out",
+      "real": true,
+      "animate": "tiny lights glimmer softly along the path and thin clouds drift slowly over the mountain",
+      "real_image": "footage/vaishno-devi/commons-maa-vaishno-devi-3-fb22f3.jpg"
+    },
+    {
+      "prompt": "Maa Vaishno Devi shrine inside a cave sanctum, three sacred stone forms (pindis) decorated with red cloth and marigold garlands, brass diyas glowing, devotees' folded hands in silhouette at the edge, dark warm atmosphere",
+      "tts": "मान्यता है, गुफा में तीन पिंडियाँ हैं। भक्त सिर झुकाते हैं।",
+      "sub": "Manyata hai, gufa mein teen pindiyan hain. Bhakt sir jhukate hain.",
+      "motion": "in",
+      "deity": true,
+      "animate": "the diya flames flicker softly, marigold petals drift down slowly in the background, the glow gently pulses"
+    },
+    {
+      "prompt": "Maa Vaishno Devi blessing with a raised hand, red and gold dress, lion beside her, soft golden light from many diyas in a dark sanctum, serene face in the middle",
+      "tts": "थक गए हो? बस एक बार पुकारो… माँ पास हैं।",
+      "sub": "Thak gaye ho? Bas ek baar pukaro… Maa paas hain.",
+      "mood": "emotional",
+      "motion": "in",
+      "deity": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the soft golden glow gently pulses, a few petals drift in the foreground"
+    },
+    {
+      "endcard": true,
+      "tts": "जय माता दी! अच्छा लगे तो लाइक करें, शेयर करें और सब्सक्राइब करें। जय माँ वैष्णो देवी!",
+      "sub": "Jai Mata Di! Achha lage to Like, Share aur Subscribe karein. Jai Maa Vaishno Devi!",
+      "motion": "out"
+    }
+  ],
+  "youtube_title": "Vaishno Devi Dham Darshan, Maa Sunti Hain | वैष्णो देवी धाम दर्शन #Shorts",
+  "youtube_description": "Maa Vaishno Devi, Katra (Trikuta parvat) ka divya darshan. Manyata hai ki bhawan ki gufa mein teen pindiyan hain. Jab koi na sune, tab Maa sunti hain.\nमाँ वैष्णो देवी दर्शन, त्रिकुट पर्वत, कटरा।\nजय माता दी 🙏\nChitra AI dwara banaye gaye hain (sanketik). Asli tasveer Wikimedia Commons se, credit ke saath.\nJai Shree Shyam 🙏\n#VaishnoDevi #JaiMataDi #MataRani #Katra\nVideo achha lage to like, share aur Shyam Premi SN ko subscribe karein.\n\nPhoto: Erdeepakjangra, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Maa_Vaishno_Devi_3.jpg)",
+  "youtube_tags": "Vaishno Devi darshan, वैष्णो देवी दर्शन, Maa Vaishno Devi, माँ वैष्णो देवी, Vaishno Devi Dham, वैष्णो देवी धाम, Katra, कटरा, Trikuta parvat, Jai Mata Di, जय माता दी, Mata Rani, माता रानी",
+  "instagram_caption": "Jab koi na sune, tab Maa sunti hain 🙏 Maa Vaishno Devi, Trikuta parvat, Katra.\nJai Mata Di! Video achha lage to follow karein.\n#VaishnoDevi #JaiMataDi #MataRani #Katra #Bhakti\n\nPhoto: Erdeepakjangra, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Maa_Vaishno_Devi_3.jpg)",
+  "facebook_caption": "जय माता दी 🙏 क्या कभी ऐसा हुआ कि किसी ने न सुना, और माँ के आगे मन हल्का हो गया?\nत्रिकुट पर्वत, कटरा में माँ वैष्णो देवी के दर्शन।\n#VaishnoDevi #JaiMataDi #MataRani\n\nPhoto: Erdeepakjangra, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Maa_Vaishno_Devi_3.jpg)",
+  "music": {
+    "id": "cc-guitar-raga-impro",
+    "mood": "calm",
+    "title": "Indian-style guitar improvisation",
+    "licence": "CC0 1.0 (excerpt, loudness-normalised; Freesound)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": true
+  }
+}
