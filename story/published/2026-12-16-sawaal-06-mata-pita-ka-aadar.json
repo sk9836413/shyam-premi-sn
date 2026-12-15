@@ -1,0 +1,138 @@
+{
+  "format": "facts",
+  "series": "sawaal",
+  "variant": "sawaal",
+  "slot": "sawaal",
+  "art": "cinematic",
+  "release": "2026-12-16",
+  "publish_at": "15:30",
+  "topic": "sawaal-06-mata-pita-ka-aadar",
+  "item": 6,
+  "total": 60,
+  "slug": "2026-12-16-sawaal-06-mata-pita-ka-aadar",
+  "title": "Mata-pita ka aadar",
+  "kicker": "Bhakt ka Sawaal",
+  "playlist": "Bhakt ka Sawaal",
+  "voice": "hm_omega",
+  "signoff": "Jai Siya Ram",
+  "bed": "devotional",
+  "style": "hyper-real cinematic devotional art, soft golden light, warm colours, gentle depth, traditional Indian setting, peaceful mood, no text, no letters, no writing",
+  "hook": "",
+  "cover": "माता-पिता का आदर",
+  "no_kaggle": true,
+  "no_bhajan": true,
+  "question": "माता-पिता का आदर कैसे करूँ?",
+  "source": "Shri Ramcharitmanas, Baal Kand 205 (chaupai)",
+  "source_hi": "श्रीरामचरितमानस, बालकांड 205 (चौपाई)",
+  "deity": "Shri Ram / Hanuman ji",
+  "summary": "Bhakt ka Sawaal 6: Mata-pita ka aadar kaise karun? (Shri Ramcharitmanas, Baal Kand 205 (chaupai))",
+  "shloka": {
+    "text": "प्रातकाल उठि कै रघुनाथा। मातु पिता गुरु नावहिं माथा।।",
+    "ref": "Shri Ramcharitmanas, Baal Kand 205 (chaupai)",
+    "ref_hi": "श्रीरामचरितमानस, बालकांड 205 (चौपाई)",
+    "sources": [
+      "https://heritage.iitk.ac.in/RCM/1.205",
+      "https://manas.gitasupersite.in/ramcharitmanas?tid=1&tid_1=11&tid_2=8&page=0%2C204"
+    ]
+  },
+  "scenes": [
+    {
+      "beat": "question",
+      "card": {
+        "kind": "question",
+        "label": "भक्त का सवाल",
+        "text": "माता-पिता का आदर कैसे करूँ?"
+      },
+      "tts": "माता-पिता का आदर कैसे करूँ?",
+      "sub": "Mata-pita ka aadar kaise karun?",
+      "prompt": "close-up portrait of Hanuman ji with a clean-shaven vanara face, no beard, saffron-orange complexion, golden crown, folded hands in devotion, soft golden light, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "verse",
+      "shloka": true,
+      "card": {
+        "kind": "verse",
+        "text": "प्रातकाल उठि कै रघुनाथा।\nमातु पिता गुरु नावहिं माथा।।",
+        "ref": "श्रीरामचरितमानस, बालकांड 205 (चौपाई)"
+      },
+      "tts": "प्रातकाल उठि कै रघुनाथा। मातु पिता गुरु नावहिं माथा।।",
+      "tts_meaning": "श्रीरामचरितमानस, बालकांड की चौपाई।",
+      "sub": "Shri Ramcharitmanas, Baal Kand 205 (chaupai)",
+      "prompt": "Shri Ram with a dark blue-grey complexion, golden crown and bow, seated calmly on a rock in a forest at dawn, Hanuman ji with a clean-shaven vanara face, no beard, sitting at his feet with folded hands, no text",
+      "motion": "pan"
+    },
+    {
+      "beat": "meaning",
+      "card": {
+        "kind": "meaning",
+        "label": "मानस का जवाब",
+        "text": "प्रभु राम खुद सुबह उठकर सबसे पहले माता, पिता और गुरु को सिर झुकाकर प्रणाम करते थे।"
+      },
+      "tts": "मानस में तुलसीदास जी लिखते हैं। प्रभु राम खुद सुबह उठकर सबसे पहले माता, पिता और गुरु को सिर झुकाकर प्रणाम करते थे।",
+      "prompt": "an ancient stone temple at sunrise with a saffron flag on its spire, soft golden light, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 1,
+            "text": "सुबह उठकर माता-पिता के पैर छूकर प्रणाम कीजिए।"
+          },
+          {
+            "n": 2,
+            "text": "दिन में एक बार उनसे प्यार से हाल पूछिए।"
+          }
+        ]
+      },
+      "tts": "पहला, सुबह उठकर माता-पिता के पैर छूकर प्रणाम कीजिए। दूसरा, दिन में एक बार उनसे प्यार से हाल पूछिए।",
+      "prompt": "a young Indian devotee sitting peacefully with folded hands and closed eyes before a small home altar at sunrise, seen from the side, soft warm light, no text",
+      "motion": "out"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 3,
+            "text": "उनकी बात पूरी सुनिए, बीच में मत टोकिए।"
+          }
+        ]
+      },
+      "tts": "और तीसरा, उनकी बात पूरी सुनिए, बीच में मत टोकिए।",
+      "prompt": "a small Hanuman temple on a green hill at sunrise with a saffron flag fluttering, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "endcard": true,
+      "card": {
+        "kind": "end",
+        "text": "छोटा-सा कदम आज से शुरू कीजिए, प्रभु साथ हैं।",
+        "pill": "लाइक · शेयर · सब्सक्राइब 🙏"
+      },
+      "tts": "छोटा-सा कदम आज से शुरू कीजिए, प्रभु साथ हैं। जय सिया राम! ऐसे सवाल-जवाब के लिए सब्सक्राइब करें।",
+      "sub": "Jai Siya Ram"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Shri Ramcharitmanas, Baal Kand 205 (chaupai): प्रातकाल उठि कै रघुनाथा। मातु पिता गुरु नावहिं माथा।।",
+      "source": "Shri Ramcharitmanas, Baal Kand 205 (chaupai)",
+      "sources": [
+        "https://heritage.iitk.ac.in/RCM/1.205",
+        "https://manas.gitasupersite.in/ramcharitmanas?tid=1&tid_1=11&tid_2=8&page=0%2C204"
+      ]
+    }
+  ],
+  "youtube_title": "माता-पिता का आदर कैसे करूँ? 🙏 मानस का जवाब | Bhakt ka Sawaal #Shorts",
+  "youtube_description": "माता-पिता का आदर कैसे करूँ?\nश्रीरामचरितमानस का जवाब (श्रीरामचरितमानस, बालकांड 205 (चौपाई)):\nप्रातकाल उठि कै रघुनाथा।\nमातु पिता गुरु नावहिं माथा।।\nप्रभु राम खुद सुबह उठकर सबसे पहले माता, पिता और गुरु को सिर झुकाकर प्रणाम करते थे।\nSource: Shri Ramcharitmanas, Baal Kand 205 (chaupai) (https://heritage.iitk.ac.in/RCM/1.205)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAise hi sawaal-jawab ke liye Like, Share aur Subscribe karein. Jai Siya Ram 🙏\n#BhaktKaSawaal #Ramcharitmanas #Ram #Bhakti",
+  "youtube_tags": "Bhakt ka Sawaal, भक्त का सवाल, Mata-pita ka aadar, माता-पिता का आदर, Ramcharitmanas, रामचरितमानस, Tulsidas chaupai, तुलसीदास चौपाई, Manas ki chaupai, मानस की चौपाई, Ram bhakti, राम भक्ति",
+  "instagram_caption": "Mata-pita ka aadar kaise karun? Ramcharitmanas ka jawab (Shri Ramcharitmanas, Baal Kand 205 (chaupai)).\nJai Siya Ram 🙏\n#BhaktKaSawaal #Ramcharitmanas #Ram #Bhakti",
+  "facebook_caption": "माता-पिता का आदर कैसे करूँ? 🙏\nश्रीरामचरितमानस, बालकांड 205 (चौपाई): प्रभु राम खुद सुबह उठकर सबसे पहले माता, पिता और गुरु को सिर झुकाकर प्रणाम करते थे।\n#JaiShreeRam #Ramcharitmanas #Bhakti"
+}

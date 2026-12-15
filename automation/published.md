@@ -802,3 +802,4 @@
 - 2026-12-16-kahani-07-ganesh-kuber-bhoj | claim: 2026-12-16 kahani by run 49554748294.1 at 2026-12-15T14:54:59.814Z
 - 2026-12-16-kahani-07-ganesh-kuber-bhoj | youtube: https://youtube.com/shorts/pofM9fuRxqE (public at 2026-12-16T05:30:00.000Z) | facts kahani/3d, 71 s, made 15 Dec 20:25 IST | social: fb: https://www.facebook.com/reel/1216941867344740 (scheduled 2026-12-16T12:30:00.000Z) | ig: pending 2026-12-16T12:30:00.000Z
 - 2026-12-16-sawaal-06-mata-pita-ka-aadar | claim: 2026-12-16 sawaal by run 49569006975.1 at 2026-12-15T15:12:24.698Z
+- 2026-12-16-sawaal-06-mata-pita-ka-aadar | youtube: https://youtube.com/shorts/8dARLJf_Ts8 (public at 2026-12-16T04:30:00.000Z) | facts sawaal/cinematic, 39 s, made 15 Dec 20:42 IST | social: fb: https://www.facebook.com/reel/1420582133259529 (scheduled 2026-12-16T10:00:00.000Z) | ig: pending 2026-12-16T10:00:00.000Z
