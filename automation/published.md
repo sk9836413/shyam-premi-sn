@@ -787,3 +787,4 @@
 - 2026-12-15-jab-06-draupadi-laaj | instagram: https://www.instagram.com/reel/Dg-CC3hN_NR/
 - 2026-12-16-shyamdaily-khatu-shyam-darshan | claim: 2026-12-16 shyamdaily by run 49548928356.1 at 2026-12-15T13:18:06.897Z
 - 2026-12-16-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/HRM2LHPpoPU (public at 2026-12-16T01:00:00.000Z) | daily darshan Short (shyamdaily), made 15 Dec 18:48 IST | social: fb: https://www.facebook.com/reel/2152805838709581 (scheduled 2026-12-16T01:00:00.000Z) | ig: pending 2026-12-16T01:00:00.000Z
+- 2026-12-16-shyamkripa-shyam-baba-kripa | claim: 2026-12-16 shyamkripa by run 49548928356.1 at 2026-12-15T13:19:13.245Z
