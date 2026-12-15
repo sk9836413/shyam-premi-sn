@@ -772,3 +772,4 @@
 - 2026-12-15-chintu-01-sach-ka-rath | skipped: pronunciation gate (only 1 name position(s) checked (needs 2: the narration names the deity)) 14 Dec 21:01 IST
 - 2026-12-15-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 14 Dec 21:47 IST
 - 2026-12-15-morning-mangalvar-salasar-balaji | instagram: https://www.instagram.com/reel/Dg8vpa4BUKl/
+- 2026-12-15-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/Dg8zFSIh2CE/
