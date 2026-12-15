@@ -774,3 +774,4 @@
 - 2026-12-15-morning-mangalvar-salasar-balaji | instagram: https://www.instagram.com/reel/Dg8vpa4BUKl/
 - 2026-12-15-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/Dg8zFSIh2CE/
 - 2026-12-15-shyamkripa-shyam-baba-kripa | instagram: https://www.instagram.com/reel/Dg82g3nhM2x/
+- 2026-12-15-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/Dg9A0SvoEAT/
