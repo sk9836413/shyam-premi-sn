@@ -799,3 +799,4 @@
 - 2026-12-16-shyamsandhya-khatu-shyam-sandhya-darshan | youtube: https://youtube.com/shorts/Hf6CMI4TNKg (public at 2026-12-16T03:30:00.000Z) | daily darshan Short (shyamsandhya), made 15 Dec 18:54 IST | social: fb: https://www.facebook.com/reel/1036739912824963 (scheduled 2026-12-16T15:30:00.000Z) | ig: pending 2026-12-16T15:30:00.000Z
 - 2026-12-15-evening-vaishno-devi-emotional | instagram: https://www.instagram.com/reel/Dg-I6SFPxMY/
 - 2026-12-16-facts-ramayan-18-hanuman-rishi-shaap | skipped: pronunciation gate (names not heard right: scene 7 श्याम->शाम) 15 Dec 19:16 IST
+- 2026-12-16-kahani-07-ganesh-kuber-bhoj | claim: 2026-12-16 kahani by run 49554748294.1 at 2026-12-15T14:54:59.814Z
