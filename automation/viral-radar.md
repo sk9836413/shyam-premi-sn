@@ -10,6 +10,45 @@ Which devotional Shorts are TRULY viral in India each week, and why (scripts/vir
 - Ideas go into the banks as "status": "idea" with a citation to verify (`node scripts/topic-banks.mjs promote`).
   Our own words only: titles and scripts of other channels are never copied.
 
+## Week of 2026-12-16
+
+Runs: 2026-12-10 daily, 2026-12-11 daily, 2026-12-12 daily, 2026-12-13 daily, 2026-12-14 sweep, 2026-12-15 daily, 2026-12-16 daily; quota used 2368 units (cap 900/day).
+
+### Top 10 truly viral references
+
+| # | Title | Channel | Views | x median | Age | Length | Hook | Format | Deity | Art / cover |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | [Mahadev is too busy with work #mahadev #funnyvideo](https://youtube.com/shorts/sWeqanbo4bU) | Poonam Sharma | 16.6 L | 2979.4 | 7 d | 12 s | strange visual ("X क्या कर रहे हैं? 😱") | other | shiv | real-photo: Shiv-costume actor with open laptop, side crops, |
+| 2 | [14 Mala ka New Year Special Shringar! #khatushyam #shyambaba #shringar](https://youtube.com/shorts/ZgXzQzt3pMA) | Manishflowers99 | 22.5 L | 1976.9 | 3.9 d | 23 s | listicle | darshan | khatu | real-photo: shopkeeper holding a giant pink flower garland,  |
+| 3 | [🚩 जय बजरंगबली 🙏 / हनुमान जी की भक्ति में छिपी है हर संकट से लड़ने की](https://youtube.com/shorts/56xl80ghIQY) | RudraKapi 🔱 | 9.2 L | 1688.3 | 5.8 d | 8 s | emotional-motivational line | veer | hanuman | real-photo: real murti photo, monkey touching the red statue |
+| 4 | [राधा कृष्ण की रासलीला में पहुँचे महादेव / Radha Krishna Bhajan](https://youtube.com/shorts/Vn2bdrQrH4E) | Krishna Mahagatha | 19.8 L | 1638.9 | 6.6 d | 22 s | फिर … ने जो किया… | loop | krishna | cinematic: bridal-dressed women in a festive night set, 2 Hi |
+| 5 | [कांच के वस्त्र पहने माँ दुर्गा की अद्भुत मूर्ति#maa#maadurga#matarani#](https://youtube.com/shorts/HrSxUnapgJY) | BhaktiBits | 3.5 L | 1595.6 | 6.7 d | 19 s | name / plain | darshan | devi | murti-darshan: close-up of ivory murti face and jewelled blo |
+| 6 | [माँ लिलोरी स्थान का रहस्य  जब माँ ने खुद को नदी में डुबो लिया!  कतरास,](https://youtube.com/shorts/tASeJGvvOkU) | Divya Rahasya | 1.7 L | 1487.5 | 7.2 d | 91 s | जब… | facts | devi | real-photo: real temple photo, red shrine + waterfall, title |
+| 7 | [Monkey Hanuman bhakt 🙏 #monkey #hanuman #fyp #shorts](https://youtube.com/shorts/r_UwjaYvmmo) | Maya Manch iG | 12.1 L | 1335.2 | 1.7 d | 16 s | strange visual ("X क्या कर रहे हैं? 😱") | other | hanuman | real-photo: wide temple shot, monkey in red cloth beside a s |
+| 8 | [Jab Zid Pe Aa Gayi Parvati / Parvati Full Song / #Hanuman Ansh / #Shiv](https://youtube.com/shorts/xUsjugq5SJw) | Toon Joy AI Bakhti  | 15.8 L | 1232.1 | 0.8 d | 21 s | जब… | kailash | shiv | cartoon-3d: two chubby cartoon kids in a helicopter cockpit, |
+| 9 | [❤️ जोड़ी हो तो ऐसी हो🌹🦚🌿ll Radheshyam bhakti geet 🦚#radheradhe #bh](https://youtube.com/shorts/s5I2Tuvoztw) | Divya sangm bhagti | 14.2 L | 1227.3 | 5.1 d | 11 s | name / plain | loop | krishna | real-photo: Radha kneeling in a red lehenga, blue-painted Kr |
+| 10 | [पैर फिसला और मौत सामने थी… लेकिन महादेव ने बचा लिया! 🥺🔱 / Shrikhand ](https://youtube.com/shorts/hLneUGV0Swo) | Solotraveler_jeet | 21.4 L | 1191.3 | 3.9 d | 20 s | संत / लोक देवता चमत्कार | other | shiv | real-photo: tiny figure on a snow slope, Hindi text band ove |
+
+### What's working
+
+- 163 truly viral devotional Shorts in 7 days (>= 100k or 30k in 3 days, >= 5x their channel's median).
+- Hooks: name / plain 95, strange visual ("X क्या कर रहे हैं? 😱") 13, other question 9, जब… 8.
+- Formats: other 76, katha 22, facts 21, loop 18; deities: krishna 47, hanuman 36, shiv 25, devi 18.
+- Art: cinematic 30, real-photo 19, illustrated 8, murti-darshan 6; length: <=30 s 103, 121-180 s 26, 31-60 s 26, 61-120 s 8.
+- Best: "Mahadev is too busy with work #mahadev #funnyvideo" 16.6 L (2979.4x, strange visual ("X क्या कर रहे हैं? 😱")); "14 Mala ka New Year Special Shringar! #khatushyam #shyambaba" 22.5 L (1976.9x, listicle); "🚩 जय बजरंगबली 🙏 / हनुमान जी की भक्ति में छिपी है हर संकट स" 9.2 L (1688.3x, emotional-motivational line).
+- New ideas in the banks (status "idea", citation to verify): facts:radar-shiv-shankh-jal, facts:radar-hanuman-sita-chudamani, facts:radar-vrindavan-bansi-kuan, kailash:radar-kulfi-ganesh-gayab, pov:radar-akele-raat-rona, facts:radar-ravan-naabhi-amrit, facts:radar-hanuman-moti-todkar, kailash:radar-mahadev-krishna-bhajan, pov:radar-jeev-mein-hari, facts:radar-devi-solah-shringar, facts:radar-maa-tara-mahavidya, facts:radar-swayambhu-murti, kailash:radar-haldi-pehredaar, pov:radar-nadi-phool-kinara, facts:radar-yamdoot-roop, facts:radar-vaikunth-dwar-srirangam, facts:radar-dakshineshwar-maa-sunti, kailash:radar-tilak-dhula, pov:radar-ghar-mandir-kona, facts:radar-shurpanakha-panchvati, facts:radar-shiv-bhoot-gan-kaun, facts:radar-meghnad-indrajit-naam, kailash:radar-parvati-hamshakl-kailash, pov:radar-jodi-samman-bhakti, facts:radar-shrikhand-mahadev, facts:radar-bhasmasur-vardan, kailash:radar-kailash-charger-gayab, pov:radar-bhandare-roti-naam, facts:radar-hanuman-janki-vardan, facts:radar-bandar-hanuman-roop, facts:radar-ram-naam-patthar, kailash:radar-parvati-udne-ki-zid, pov:radar-radha-naam-pehle.
+
+### Consistently strong channels (median >= 40k: style to learn from, not outliers)
+
+- Priyansh Shukla: "आज भी जगन्नाथ पुरी में धड़कता है श्री कृष्ण का जीवित हृदय! �" 21.4 L (channel median 7.7 L)
+- Divy Aradhna Bhakti: "Hanuman Chalisa Superfast 3 Minute | Fast Lyrics | Daily Pra" 6.3 L (channel median 2.4 L)
+- vrindavan Dharam🦚: "🙏देखिए भगवान श्री कृष्ण जी ने अपनी बंशी से बनाया था ये कुआ�" 2.1 L (channel median 56k)
+- Yogendra Vrindavan 🦚: "श्री कृष्ण जी ने अपनी बंशी से बनाया था ये कुहा 💗🦚" 1.9 L (channel median 74k)
+- @itsakshaya: "When Krishna Disturbs Radha in the Kitchen! 😂❤️ | Radha Kri" 12.2 L (channel median 3.9 L)
+- KAJAL FANTACY 01: "500 वर्ष का वनवास जो बिताया है चलो जय श्री राम ने बुलायाजय श" 6.6 L (channel median 1.8 L)
+- Ankur Uncovers: "केदारनाथ से भी ऊँचा तुंगनाथ का रहस्य 🤯🚩 #mysterious #short" 1.4 L (channel median 78k)
+- Shiv Kalka Dham Trust (Regd.): "ये साधारण जल नहीं, महादेव का प्रसाद है! जल पीते ही प्रेतों क" 6.2 L (channel median 1.4 L)
+
 ## Week of 2026-12-15
 
 Runs: 2026-12-09 daily, 2026-12-10 daily, 2026-12-11 daily, 2026-12-12 daily, 2026-12-13 daily, 2026-12-14 sweep, 2026-12-15 daily; quota used 2368 units (cap 900/day).

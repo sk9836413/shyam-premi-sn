@@ -6938,6 +6938,93 @@
     "added": "2026-12-15"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-hanuman-janki-vardan",
+   "p": 2,
+   "deity": "hanuman",
+   "name": "Hanuman ji ko Janki Maa ka vardan",
+   "playlist": "Hanuman ji ki Kathayein",
+   "label": "scripture",
+   "variant_only": "kyun",
+   "hook": "Janki Maa ka vardan kya tha?",
+   "hook_hi": "जानकी माता का वरदान क्या था?",
+   "angle": "The Hanuman Chalisa couplet 'Asht siddhi nau nidhi ke data, as bar deen Janki mata': tell its plain meaning in Hinglish. Janki Maa's boon to Hanuman ji is the eight siddhis and nine nidhis, a blessing for seva and not a magic trick. Check the exact couplet and its chaupai number in the Tulsidas text before writing, and say which siddhis the text names.",
+   "cite": {
+    "work": "TODO: verify (likely Hanuman Chalisa, Tulsidas, the chaupai with 'asht siddhi nau nidhi ke data')",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "janki vardan",
+    "ashta siddhi"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-16",
+    "refs": [
+     "https://www.youtube.com/shorts/66Y8Eocgq2g"
+    ],
+    "added": "2026-12-16"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-bandar-hanuman-roop",
+   "p": 2,
+   "deity": "hanuman",
+   "name": "Bandar aur Hanuman ji ka sambandh",
+   "playlist": "Hanuman ji ki Kathayein",
+   "label": "tradition",
+   "variant_only": "kyun",
+   "hook": "Bandar Hanuman ji ka roop kyun?",
+   "hook_hi": "बंदरों को हनुमान जी का रूप क्यों माना जाता है?",
+   "angle": "A folk belief, labelled as belief: many devotees treat monkeys near temples as Hanuman ji's kin or form. The scripture side: Valmiki Ramayan calls Sugriv's army vanar and Hanuman is among them. Tell the belief as lok manyata, never as a fact or a miracle claim; end on feeding and respecting monkeys, not on any darshan claim.",
+   "cite": {
+    "work": "TODO: verify (likely Valmiki Ramayan, Kishkindha Kand, Sugriv's vanar sena and Hanuman's introduction)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "bandar hanuman",
+    "vanar sena"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-16",
+    "refs": [
+     "https://www.youtube.com/shorts/0YpgF7yYRIs"
+    ],
+    "added": "2026-12-16"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-ram-naam-patthar",
+   "p": 2,
+   "deity": "ram",
+   "name": "Ram naam wale patthar",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "tradition",
+   "variant_only": "kyun",
+   "hook": "Ram naam ke patthar kaise tairte?",
+   "hook_hi": "राम नाम के पत्थर कैसे तैरते थे?",
+   "angle": "A different angle from the existing Ram setu topic (who built it): the folk belief that stones marked with Ram naam floated while the bridge to Lanka was built. Check the Valmiki Yuddha Kand setu passage and Tulsidas first. If the floating-stone detail is not in the text, tell it as a lok katha, never as scripture, and show the planks scene as the picture.",
+   "cite": {
+    "work": "TODO: verify (likely Valmiki Ramayan, Yuddha Kand, setu nirman; or Tulsidas Ramcharitmanas, Lanka Kand)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "ram naam patthar",
+    "ram setu"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-16",
+    "refs": [
+     "https://www.youtube.com/shorts/hPJLy8h8RnA"
+    ],
+    "added": "2026-12-16"
+   },
+   "status": "idea"
   }
  ]
 }
