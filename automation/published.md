@@ -784,3 +784,4 @@
 - 2026-12-15-shyamvachan-shyam-baba-anmol-vachan | instagram: https://www.instagram.com/reel/Dg9fta6Ne1P/
 - 2026-12-15-sawaal-05-puja-mein-mann | instagram: https://www.instagram.com/reel/Dg9w4idifb4/
 - 2026-12-15-facts-ramayan-17-angad-charan | instagram: https://www.instagram.com/reel/Dg97Lr4Cfmf/
+- 2026-12-15-jab-06-draupadi-laaj | instagram: https://www.instagram.com/reel/Dg-CC3hN_NR/
