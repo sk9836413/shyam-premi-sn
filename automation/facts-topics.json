@@ -6882,6 +6882,62 @@
     "added": "2026-12-14"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-shrikhand-mahadev",
+   "p": 2,
+   "deity": "shiv",
+   "name": "Shrikhand Mahadev (Himachal)",
+   "playlist": "Prasiddh Mandir",
+   "label": "tradition",
+   "hook": "Shrikhand: Himachal ka Kailash",
+   "hook_hi": "श्रीखंड महादेव: हिमाचल का कैलाश",
+   "angle": "Shrikhand Mahadev in Kullu district, Himachal: a naturally formed rock Shivling at high altitude that pilgrims call Himachal's Kailash; the yatra runs in Bhadrapad, and the folk belief is that Shiv's presence is felt here. Say 'kehte hain' or 'parampara hai', and check the altitude, the location and the yatra month in an official source.",
+   "cite": {
+    "work": "TODO: verify (Shrikhand Mahadev sthal-katha, Kullu, Himachal)",
+    "ref": "TODO: verify (official Himachal / Kullu district page)"
+   },
+   "sources": [],
+   "keywords": [
+    "shrikhand mahadev",
+    "himachal kailash"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-15",
+    "refs": [
+     "https://www.youtube.com/watch?v=hLneUGV0Swo"
+    ],
+    "added": "2026-12-15"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-bhasmasur-vardan",
+   "p": 2,
+   "deity": "shiv",
+   "name": "Bhasmasur aur Shiv ji",
+   "playlist": "Shiv ji ki Kathayein",
+   "label": "scripture",
+   "hook": "Bhasmasur ne khud ko hi bhasm kiya",
+   "hook_hi": "भस्मासुर ने खुद को ही भस्म किया",
+   "angle": "Bhasmasur gets a boon from Shiv that whoever he touches turns to ash, then tries it on Shiv himself; Vishnu comes as Mohini, asks him to copy a dance move on his own head, and he burns himself. Tell it in calm words with no violence on screen, end on Shiv's relief and the lesson about boons used wrongly.",
+   "cite": {
+    "work": "TODO: verify (likely Shiva Purana, Bhasmasur prasang / Mohini avatar)",
+    "ref": "TODO: verify (chapter and sloka)"
+   },
+   "sources": [],
+   "keywords": [
+    "bhasmasur",
+    "mohini avatar"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-15",
+    "refs": [
+     "https://www.youtube.com/watch?v=zitKRCiJVyA"
+    ],
+    "added": "2026-12-15"
+   },
+   "status": "idea"
   }
  ]
 }

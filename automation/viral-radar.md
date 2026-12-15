@@ -10,6 +10,45 @@ Which devotional Shorts are TRULY viral in India each week, and why (scripts/vir
 - Ideas go into the banks as "status": "idea" with a citation to verify (`node scripts/topic-banks.mjs promote`).
   Our own words only: titles and scripts of other channels are never copied.
 
+## Week of 2026-12-15
+
+Runs: 2026-12-09 daily, 2026-12-10 daily, 2026-12-11 daily, 2026-12-12 daily, 2026-12-13 daily, 2026-12-14 sweep, 2026-12-15 daily; quota used 2368 units (cap 900/day).
+
+### Top 10 truly viral references
+
+| # | Title | Channel | Views | x median | Age | Length | Hook | Format | Deity | Art / cover |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | [Mahadev is too busy with work #mahadev #funnyvideo](https://youtube.com/shorts/sWeqanbo4bU) | Poonam Sharma | 16.6 L | 2979.4 | 7 d | 12 s | strange visual ("X क्या कर रहे हैं? 😱") | other | shiv | real-photo: Shiv-costume actor with open laptop, side crops, |
+| 2 | [14 Mala ka New Year Special Shringar! #khatushyam #shyambaba #shringar](https://youtube.com/shorts/ZgXzQzt3pMA) | Manishflowers99 | 22.5 L | 1976.9 | 3.9 d | 23 s | listicle | darshan | khatu | real-photo: shopkeeper holding a giant pink flower garland,  |
+| 3 | [राधा कृष्ण की रासलीला में पहुँचे महादेव / Radha Krishna Bhajan](https://youtube.com/shorts/Vn2bdrQrH4E) | Krishna Mahagatha | 19.8 L | 1638.9 | 6.6 d | 22 s | फिर … ने जो किया… | loop | krishna | cinematic: bridal-dressed women in a festive night set, 2 Hi |
+| 4 | [कांच के वस्त्र पहने माँ दुर्गा की अद्भुत मूर्ति#maa#maadurga#matarani#](https://youtube.com/shorts/HrSxUnapgJY) | BhaktiBits | 3.5 L | 1595.6 | 6.7 d | 19 s | name / plain | darshan | devi | murti-darshan: close-up of ivory murti face and jewelled blo |
+| 5 | [माँ लिलोरी स्थान का रहस्य  जब माँ ने खुद को नदी में डुबो लिया!  कतरास,](https://youtube.com/shorts/tASeJGvvOkU) | Divya Rahasya | 1.7 L | 1487.5 | 7.2 d | 91 s | जब… | facts | devi | real-photo: real temple photo, red shrine + waterfall, title |
+| 6 | [Monkey Hanuman bhakt 🙏 #monkey #hanuman #fyp #shorts](https://youtube.com/shorts/r_UwjaYvmmo) | Maya Manch iG | 12.1 L | 1335.2 | 1.7 d | 16 s | strange visual ("X क्या कर रहे हैं? 😱") | other | hanuman | real-photo: wide temple shot, monkey in red cloth beside a s |
+| 7 | [❤️ जोड़ी हो तो ऐसी हो🌹🦚🌿ll Radheshyam bhakti geet 🦚#radheradhe #bh](https://youtube.com/shorts/s5I2Tuvoztw) | Divya sangm bhagti | 14.2 L | 1227.3 | 5.1 d | 11 s | name / plain | loop | krishna | real-photo: Radha kneeling in a red lehenga, blue-painted Kr |
+| 8 | [पैर फिसला और मौत सामने थी… लेकिन महादेव ने बचा लिया! 🥺🔱 / Shrikhand ](https://youtube.com/shorts/hLneUGV0Swo) | Solotraveler_jeet | 21.4 L | 1191.3 | 3.9 d | 20 s | संत / लोक देवता चमत्कार | other | shiv | real-photo: tiny figure on a snow slope, Hindi text band ove |
+| 9 | [😍Shiv Parvati Ka Pyaar ❤️ / Mahadev Status 🪱 #shorts #vural #trendin](https://youtube.com/shorts/vvHwA5EAFlU) | bhajan devotional bhajan | 18.1 L | 1021.6 | 5.9 d | 11 s | name / plain | loop | shiv | cinematic: Shiv and Parvati resting on a rock under stars, r |
+| 10 | [Jab Zid Pe Aa Gayi Parvati l Hanuman Ansh l Parvati Full Song l Shiv P](https://youtube.com/shorts/qFj6FWVVl_4) | Bhaktiadda214 | 20.1 L | 951.2 | 5 d | 11 s | जब… | loop | shiv | cinematic: woman cooking on a clay stove in a palace kitchen |
+
+### What's working
+
+- 157 truly viral devotional Shorts in 7 days (>= 100k or 30k in 3 days, >= 5x their channel's median).
+- Hooks: name / plain 97, strange visual ("X क्या कर रहे हैं? 😱") 11, other question 9, 😱 क्यों? 7.
+- Formats: other 74, facts 20, katha 19, loop 17; deities: krishna 45, shiv 38, devi 18, ram 18.
+- Art: cinematic 26, real-photo 18, illustrated 8, murti-darshan 6; length: <=30 s 102, 121-180 s 25, 31-60 s 24, 61-120 s 6.
+- Best: "Mahadev is too busy with work #mahadev #funnyvideo" 16.6 L (2979.4x, strange visual ("X क्या कर रहे हैं? 😱")); "14 Mala ka New Year Special Shringar! #khatushyam #shyambaba" 22.5 L (1976.9x, listicle); "राधा कृष्ण की रासलीला में पहुँचे महादेव / Radha Krishna Bhaj" 19.8 L (1638.9x, फिर … ने जो किया…).
+- New ideas in the banks (status "idea", citation to verify): facts:radar-kali-jeebh-kyun, facts:radar-khatu-mala-kyun, facts:radar-hanuman-seena-kyun, kailash:radar-chaupar-shiv-parvati, pov:radar-janmashtami-jaagran, facts:radar-shiv-shankh-jal, facts:radar-hanuman-sita-chudamani, facts:radar-vrindavan-bansi-kuan, kailash:radar-kulfi-ganesh-gayab, pov:radar-akele-raat-rona, facts:radar-ravan-naabhi-amrit, facts:radar-hanuman-moti-todkar, kailash:radar-mahadev-krishna-bhajan, pov:radar-jeev-mein-hari, facts:radar-devi-solah-shringar, facts:radar-maa-tara-mahavidya, facts:radar-swayambhu-murti, kailash:radar-haldi-pehredaar, pov:radar-nadi-phool-kinara, facts:radar-yamdoot-roop, facts:radar-vaikunth-dwar-srirangam, facts:radar-dakshineshwar-maa-sunti, kailash:radar-tilak-dhula, pov:radar-ghar-mandir-kona, facts:radar-shurpanakha-panchvati, facts:radar-shiv-bhoot-gan-kaun, facts:radar-meghnad-indrajit-naam, kailash:radar-parvati-hamshakl-kailash, pov:radar-jodi-samman-bhakti, facts:radar-shrikhand-mahadev, facts:radar-bhasmasur-vardan, kailash:radar-kailash-charger-gayab, pov:radar-bhandare-roti-naam.
+
+### Consistently strong channels (median >= 40k: style to learn from, not outliers)
+
+- khatu shyam manona dham: "Mere Pyare Baba Ka Jannam Din Aa Gaya l 🙏🚩 #shyam #birthda" 3.7 L (channel median 15.2 L)
+- Priyansh Shukla: "आज भी जगन्नाथ पुरी में धड़कता है श्री कृष्ण का जीवित हृदय! �" 21.4 L (channel median 7.7 L)
+- Divy Aradhna Bhakti: "Hanuman Chalisa Superfast 3 Minute | Fast Lyrics | Daily Pra" 6.3 L (channel median 2.4 L)
+- vrindavan Dharam🦚: "🙏देखिए भगवान श्री कृष्ण जी ने अपनी बंशी से बनाया था ये कुआ�" 2.1 L (channel median 56k)
+- Yogendra Vrindavan 🦚: "श्री कृष्ण जी ने अपनी बंशी से बनाया था ये कुहा 💗🦚" 1.9 L (channel median 74k)
+- @itsakshaya: "When Krishna Disturbs Radha in the Kitchen! 😂❤️ | Radha Kri" 12.2 L (channel median 3.9 L)
+- KAJAL FANTACY 01: "500 वर्ष का वनवास जो बिताया है चलो जय श्री राम ने बुलायाजय श" 6.6 L (channel median 1.8 L)
+- Ankur Uncovers: "केदारनाथ से भी ऊँचा तुंगनाथ का रहस्य 🤯🚩 #mysterious #short" 1.4 L (channel median 78k)
+
 ## Week of 2026-12-14
 
 Runs: 2026-12-08 daily, 2026-12-09 daily, 2026-12-10 daily, 2026-12-11 daily, 2026-12-12 daily, 2026-12-13 daily, 2026-12-14 sweep; quota used 2368 units (cap 900/day).
