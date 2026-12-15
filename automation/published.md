@@ -773,3 +773,4 @@
 - 2026-12-15-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 14 Dec 21:47 IST
 - 2026-12-15-morning-mangalvar-salasar-balaji | instagram: https://www.instagram.com/reel/Dg8vpa4BUKl/
 - 2026-12-15-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/Dg8zFSIh2CE/
+- 2026-12-15-shyamkripa-shyam-baba-kripa | instagram: https://www.instagram.com/reel/Dg82g3nhM2x/
