@@ -781,3 +781,4 @@
 - 2026-12-16-morning-budhvar-ganesh | claim: 2026-12-16 morning by run 49469201477.1 at 2026-12-15T06:00:39.242Z
 - 2026-12-16-morning-budhvar-ganesh | youtube: https://youtube.com/shorts/sjXAVzu86kU (public at 2026-12-16T00:30:00.000Z) | status variant, made 15 Dec 11:30 IST | social: fb: https://www.facebook.com/reel/1405306284840489 (scheduled 2026-12-16T00:30:00.000Z) | ig: pending 2026-12-16T00:30:00.000Z
 - 2026-12-15-chintu-01-sach-ka-rath | skipped: pronunciation gate (only 1 name position(s) checked (needs 2: the narration names the deity)) 15 Dec 12:00 IST
+- 2026-12-15-shyamvachan-shyam-baba-anmol-vachan | instagram: https://www.instagram.com/reel/Dg9fta6Ne1P/
