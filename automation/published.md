@@ -783,3 +783,4 @@
 - 2026-12-15-chintu-01-sach-ka-rath | skipped: pronunciation gate (only 1 name position(s) checked (needs 2: the narration names the deity)) 15 Dec 12:00 IST
 - 2026-12-15-shyamvachan-shyam-baba-anmol-vachan | instagram: https://www.instagram.com/reel/Dg9fta6Ne1P/
 - 2026-12-15-sawaal-05-puja-mein-mann | instagram: https://www.instagram.com/reel/Dg9w4idifb4/
+- 2026-12-15-facts-ramayan-17-angad-charan | instagram: https://www.instagram.com/reel/Dg97Lr4Cfmf/
