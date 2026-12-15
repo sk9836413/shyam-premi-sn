@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-16",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "ashtavinayak-siddhatek",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/ashtavinayak-siddhatek/commons-siddhi-vinayak-at-siddhatek-2312ee.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-16T01:00:00.000Z",
+      "igAt": "2026-12-16T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-16-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Budhvar ka din Ganpati Bappa ko samarpit hai.\nयह सिद्धटेक के सिद्धिविनायक के दर्शन हैं, jo Ashtavinayak yatra ke mandiron mein gine jaate hain.\nBappa se din ki shuruaat mein shanti aur sadbuddhi ki prarthana karte hain.\nGanpati Bappa Morya 🪔\nAapke ghar mein Budhvar ko Ganesh ji ki puja kaise hoti hai?\n\n📷 Photo: Borayin Maitreya Larios, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Siddhi_Vinayak_at_Siddhatek.jpg\n\n#Ganesh #GanpatiBappaMorya #Ashtavinayak #Siddhatek #Siddhivinayak",
+      "fbCaption": "सुप्रभात 🙏 गणपति बप्पा मोरया। क्या आपने कभी अष्टविनायक के किसी मंदिर के दर्शन किए हैं?\nबुधवार गणेश जी का दिन है। आज सिद्धटेक के सिद्धिविनायक के दर्शन करें।\n\n📷 Photo: Borayin Maitreya Larios, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Siddhi_Vinayak_at_Siddhatek.jpg\n\n#Ganesh #GanpatiBappaMorya #Siddhatek",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1642559601220337",
+        "scheduled": "2026-12-16T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-16T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": "shyam-baba-pandal-darshan",
+      "quote": 16,
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/shyam-baba-pandal-darshan/safed-shringar-04.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-16T03:30:00.000Z",
+      "igAt": "2026-12-16T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-16-2-1.jpg"
+      ],
+      "caption": "Aaj ka vichar 🪔\nसंकट कटै मिटै सब पीरा।\nजो सुमिरै हनुमत बलबीरा॥\n— हनुमान चालीसा (गोस्वामी तुलसीदास)\nHanuman ji ka smaran karne wale ke sankat aur peeda door hote hain, aisi bhakton ki aastha hai.\nUpar Shyam Baba ke pandal ke asli darshan hain, sajavat ke saath.\nKathin samay mein aap kis naam ya mantra ka sahara lete hain?\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#JaiShreeShyam #KhatuShyam #AajKaVichar #HanumanChalisa #Bhakti",
+      "fbCaption": "आज का विचार 🪔 यह विचार आपको किस अनुभव की याद दिलाता है?\n“संकट कटै मिटै सब पीरा। जो सुमिरै हनुमत बलबीरा॥” — हनुमान चालीसा (गोस्वामी तुलसीदास)\nHanuman ji ka smaran karne wale ke sankat aur peeda door hote hain, aisi bhakton ki aastha hai.\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1642559764553654",
+        "scheduled": "2026-12-16T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-16T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
