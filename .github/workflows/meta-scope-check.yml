@@ -1,0 +1,25 @@
+# One-off READ-ONLY check (owner, 15 Dec 2026): which Facebook Pages the Page token's login grant covers
+# (debug_token granular_scopes). Prints page ids/names and scopes only, never a token. Safe to delete.
+name: Meta scope check
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check
+        env:
+          T: ${{ secrets.META_PAGE_TOKEN }}
+        run: |
+          node -e '
+            const T = process.env.T, G = "https://graph.facebook.com/v21.0";
+            const j = async (u) => (await fetch(u)).json();
+            (async () => {
+              const d = (await j(`${G}/debug_token?input_token=${T}&access_token=${T}`)).data || {};
+              console.log("type:", d.type, "| app:", d.application, "| valid:", d.is_valid, "| expires:", d.expires_at, "| page:", d.profile_id);
+              const ids = new Set();
+              for (const s of d.granular_scopes || []) { console.log("scope:", s.scope, "->", (s.target_ids || ["(all)"]).join(",")); (s.target_ids || []).forEach((i) => ids.add(i)); }
+              for (const id of ids) { const p = await j(`${G}/${id}?fields=name,category&access_token=${T}`); console.log("target", id, "=", p.name || (p.error && p.error.message)); }
+            })();'
