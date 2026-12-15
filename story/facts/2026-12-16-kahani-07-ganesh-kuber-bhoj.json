@@ -1,0 +1,159 @@
+{
+  "format": "facts",
+  "series": "kahani",
+  "variant": "kahani",
+  "slot": "kahani",
+  "art": "3d",
+  "release": "2026-12-16",
+  "publish_at": "18:00",
+  "topic": "kahani-07-ganesh-kuber-bhoj",
+  "slug": "2026-12-16-kahani-07-ganesh-kuber-bhoj",
+  "title": "Kuber ka Bhoj aur Bal Ganesh",
+  "kicker": "Bhakt Kahani 7",
+  "playlist": "Bhakt aur Bhagwan Ki Kahani",
+  "voice": "hm_omega",
+  "signoff": "Jai Ganesh",
+  "bed": "devotional",
+  "style": "soft 3D animated family-film look of our own design, rounded friendly characters with big expressive eyes and gentle smiles, warm cinematic golden light, cozy traditional Indian palace and Kailash setting, no text, no letters, no writing",
+  "hook": "Kuber ke bhoj mein Bal Ganesh",
+  "cover": "कुबेर का भोज",
+  "source": "Lokkatha: Kuber ka ahankar aur Bal Ganesh",
+  "deity": "Ganesh ji / Kuber",
+  "summary": "Bhakt Kahani 7: Kuber ke bhoj ka sab khana Bal Ganesh kha gaye; vinamrata se diye murmure se tript hue; sabak: vinamrata (lokkatha)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "warm close-up portrait of regal Kuber in gold ornaments, wide-eyed and astonished, behind him a golden palace dining hall with empty silver platters, no text",
+      "tts": "कुबेर के महाभोज का सारा खाना बाल गणेश अकेले खा गए!",
+      "sub": "Kuber ke mahabhoj ka saara khana Bal Ganesh akele kha gaye!",
+      "motion": "in",
+      "animate": "Kuber blinks in surprise and the lamps in the golden hall flicker softly",
+      "speaker": "narrator",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "bhakt",
+      "prompt": "Kuber standing proudly on the terrace of his golden palace, a grand feast being prepared in the courtyard below, rich silks and gold lamps, no text",
+      "tts": "कुबेर धन के देवता थे। उन्हें अपनी दौलत पर बड़ा घमंड था।",
+      "sub": "Kuber dhan ke devta the. Unhe apni daulat par bada ghamand tha.",
+      "motion": "pan",
+      "speaker": "narrator",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "bhakt",
+      "prompt": "Kuber with folded hands bowing politely at Mount Kailash before serene Shiv ji, snowy peaks and soft light, no text",
+      "tts": "महादेव, मेरे महल में भोज है। आप ज़रूर पधारिए!",
+      "sub": "Mahadev, mere mahal mein bhoj hai. Aap zaroor padhariye!",
+      "motion": "in",
+      "speaker": "bhakt",
+      "chars": ["bhakt", "saathi"]
+    },
+    {
+      "beat": "bhog",
+      "prompt": "cute little Bal Ganesh with an elephant head sitting before a long table of golden dishes, happily eating sweets, Kuber serving him nervously, golden palace hall, no text",
+      "tts": "लोककथा के अनुसार, शिव जी ने गणेश को भेजा। गणेश सारे पकवान खा गए।",
+      "sub": "Lokkatha ke anusaar, Shiv ji ne Ganesh ko bheja. Ganesh saare pakwaan kha gaye.",
+      "motion": "in",
+      "animate": "Bal Ganesh lifts a sweet to his mouth and his trunk sways gently",
+      "speaker": "narrator",
+      "chars": ["bhagwan", "bhakt"]
+    },
+    {
+      "beat": "bhog",
+      "prompt": "cute little Bal Ganesh holding an empty silver plate toward Kuber with a hopeful look, empty dishes all around, no text",
+      "tts": "कुबेर काका, मुझे अभी भी भूख लगी है। और खाना लाइए!",
+      "sub": "Kuber kaka, mujhe abhi bhi bhookh lagi hai. Aur khana laiye!",
+      "motion": "in",
+      "speaker": "bhagwan",
+      "chars": ["bhagwan", "bhakt"]
+    },
+    {
+      "beat": "pariksha",
+      "prompt": "worried Kuber looking into an empty storeroom with bare shelves and overturned golden pots, sweat on his brow, no text",
+      "tts": "हे भगवान, मेरे भंडार में तो कुछ भी नहीं बचा! अब मैं क्या करूँ?",
+      "sub": "Hey Bhagwan, mere bhandar mein to kuchh bhi nahin bacha! Ab main kya karun?",
+      "motion": "out",
+      "speaker": "bhakt",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "pariksha",
+      "prompt": "Kuber with folded hands before serene Shiv ji on Kailash, Shiv ji gently holding out a small bowl of puffed rice, soft light, no text",
+      "tts": "गणेश इसलिए भूखे हैं कि तुमने घमंड से खिलाया। यह मुरमुरे प्रेम और विनम्रता से खिलाओ।",
+      "sub": "Ganesh isliye bhookhe hain ki tumne ghamand se khilaya. Yeh murmure prem aur vinamrata se khilao.",
+      "motion": "in",
+      "speaker": "saathi",
+      "chars": ["saathi", "bhakt"]
+    },
+    {
+      "beat": "payoff",
+      "reveal": true,
+      "prompt": "humble Kuber kneeling and offering a small bowl of puffed rice to smiling Bal Ganesh, a soft golden glow around them, no text",
+      "tts": "कुबेर ने झुककर माफ़ी माँगी और प्यार से मुरमुरे खिलाए। गणेश मुस्कुराए और तृप्त हो गए।",
+      "sub": "Kuber ne jhukkar maafi maangi aur pyaar se murmure khilaye. Ganesh muskuraye aur tript ho gaye.",
+      "motion": "in",
+      "animate": "golden light glows softly around the bowl as Bal Ganesh smiles",
+      "speaker": "narrator",
+      "chars": ["bhagwan", "bhakt"]
+    },
+    {
+      "beat": "payoff",
+      "prompt": "Bal Ganesh and humbled Kuber sitting together smiling in the palace hall, the empty platters around them, warm peaceful light, no text",
+      "tts": "कुबेर का घमंड दूर हो गया।",
+      "sub": "Kuber ka ghamand door ho gaya.",
+      "motion": "out",
+      "speaker": "narrator",
+      "chars": ["bhagwan", "bhakt"]
+    },
+    {
+      "beat": "source",
+      "source_line": "Lokkatha: Kuber ka ahankar aur Bal Ganesh",
+      "prompt": "Mount Kailash with snowy peaks and a golden palace glimmering far below at sunrise, calm and devotional, no text, no letters, no writing",
+      "tts": "यह लोककथा कुबेर के अहंकार की कथा के रूप में सुनाई जाती है।",
+      "sub": "Lokkatha: Kuber ka ahankar aur Bal Ganesh",
+      "motion": "out",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "sabak",
+      "moral": true,
+      "prompt": "a small bowl of puffed rice and a single red hibiscus flower beside a glowing diya on a banana leaf, soft warm light, peaceful devotional still life, no text",
+      "tts": "सीख: भगवान दिखावे से नहीं, विनम्रता से दिए दाने से तृप्त होते हैं।",
+      "sub": "Sabak: Bhagwan dikhawe se nahi, vinamrata se diye daane se tript hote hain.",
+      "motion": "in",
+      "speaker": "narrator"
+    },
+    {
+      "endcard": true,
+      "tts": "जय गणेश! आप गणपति बप्पा को कौन सा भोग सबसे ज़्यादा लगाते हैं? ऐसी भक्त कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Ganesh! Aap Bappa ko kaun sa bhog sabse zyada lagate hain? Aisi bhakt kathaon ke liye Like, Share, Subscribe karein.",
+      "speaker": "narrator"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the folk tradition, Kuber held a grand feast to show off his wealth; Shiv ji sent Ganesh, who ate everything and stayed hungry; Shiv ji told Kuber to offer puffed rice with humility and love, and Ganesh was satisfied. Versions differ in details (puffed rice or a laddoo, who hands it over); it is a lokkatha, not from one scripture.",
+      "source": "Lokkatha: Kuber ka ahankar aur Bal Ganesh",
+      "sources": [
+        "https://amarchitrakatha.com/mythologies/how-kubera-learnt-humility",
+        "https://www.aajtak.in/religion/spirituality/story/dhanteras-2025-lord-ganesh-break-the-pride-of-kuber-devta-know-katha-in-hindi-tvisg-dskc-2359140-2025-10-18"
+      ]
+    }
+  ],
+  "youtube_title": "Kuber ka Bhoj aur Bal Ganesh | कुबेर का भोज और बाल गणेश | Bhakt Kahani 7 #Shorts",
+  "youtube_description": "Kuber ne dikhawe ke liye mahabhoj rakha, aur Bal Ganesh sara khana kha gaye. Phir kya hua?\nकुबेर का अहंकार और बाल गणेश की यह लोककथा: भगवान दिखावे से नहीं, विनम्रता से तृप्त होते हैं।\nSource: Lokkatha: Kuber ka ahankar aur Bal Ganesh\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi bhakt kathaon ke liye Like, Share aur Subscribe karein. Jai Ganesh 🙏\n#bhakti #kahani #ganesh #kuber",
+  "youtube_tags": "Kuber ka bhoj, कुबेर का भोज, Bal Ganesh ki kahani, बाल गणेश की कहानी, Ganesh Kuber katha, गणेश कुबेर कथा, bhakt aur bhagwan ki kahani, भक्त और भगवान की कहानी, bhakti kahani, भक्ति कहानी, Ganpati Bappa, गणपति बप्पा",
+  "instagram_caption": "Kuber ke mahabhoj ka saara khana Bal Ganesh akele kha gaye! Ek lokkatha jo sikhati hai: Bhagwan dikhawe se nahi, vinamrata se diye daane se tript hote hain.\nJai Ganesh 🙏\n#Ganesh #Bhakti #BhaktKahani #Kuber",
+  "facebook_caption": "जय गणेश 🙏 कुबेर के भोज और बाल गणेश की यह लोककथा आपने पहले सुनी थी?\nधन के घमंड से रखा भोज, और गणेश जी की भूख मिटी सिर्फ़ विनम्रता से दिए दाने से।\nSabak: Bhagwan dikhawe se nahi, vinamrata se diye daane se tript hote hain.\n#JaiGanesh #Bhakti #BhaktKahani",
+  "characters": {
+    "bhakt": "Kuber, a regal round-faced god of wealth with a plump friendly build, big expressive eyes, a golden crown, gold jewellery and rich yellow silk dhoti",
+    "bhagwan": "Bal Ganesh, an adorable chubby little child with an elephant head, small golden crown, red dhoti, soft golden divine glow, holding a modak",
+    "saathi": "Shiv ji, serene and graceful with matted hair, a crescent moon, ash on his forehead, a blue-tinged throat and a tiger-skin wrap"
+  },
+  "cast": {
+    "bhakt": "male",
+    "bhagwan": "bal-bhagwan",
+    "saathi": "old-male"
+  }
+}
