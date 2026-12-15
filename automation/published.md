@@ -805,3 +805,4 @@
 - 2026-12-16-sawaal-06-mata-pita-ka-aadar | youtube: https://youtube.com/shorts/8dARLJf_Ts8 (public at 2026-12-16T04:30:00.000Z) | facts sawaal/cinematic, 39 s, made 15 Dec 20:42 IST | social: fb: https://www.facebook.com/reel/1420582133259529 (scheduled 2026-12-16T10:00:00.000Z) | ig: pending 2026-12-16T10:00:00.000Z
 - 2026-12-15-shyamsandhya-khatu-shyam-sandhya-darshan | instagram: https://www.instagram.com/reel/Dg-WpF5BmiV/
 - 2026-12-16-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 15 Dec 21:44 IST
+- 2026-12-16-chintu-01-sach-ka-rath | skipped: pronunciation gate (only 1 name position(s) checked (needs 2: the narration names the deity)) 15 Dec 22:56 IST
