@@ -1,0 +1,98 @@
+{
+  "format": "facts",
+  "series": "jab",
+  "variant": "jab",
+  "slot": "jab",
+  "art": "cinematic",
+  "release": "2026-12-17",
+  "publish_at": "18:00",
+  "topic": "jab-07-arjun-baan-se-jal",
+  "slug": "2026-12-17-jab-07-arjun-baan-se-jal",
+  "title": "Jab Arjun ke baan se dharti se jal nikla",
+  "kicker": "Pauranik Katha 7",
+  "playlist": "Jab... | Pauranik Katha ke Bade Pal",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "hyper-real cinematic epic, golden hour light, rich colours, dramatic depth, traditional Indian setting, no text, no letters, no writing",
+  "hook": "Arjun ka baan, Bhishma ke liye jal",
+  "cover": "अर्जुन का बाण",
+  "source": "Mahabharat, Bhishma Parva (Bhishma ki shar shayya)",
+  "deity": "Arjun / Bhishma",
+  "summary": "Pauranik Katha 7: Bhishma ki pyaas par Arjun ne dharti mein baan maara aur jal ki dhaara nikli (Mahabharat, Bhishma Parva)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Arjun kneeling with the Gandiv bow, his arrow just released toward the earth, intense focused face, golden evening light on a quiet battlefield, no text",
+      "tts": "जब अर्जुन ने धरती में बाण मारा और भीष्म के लिए जल निकल आया!",
+      "sub": "Jab Arjun ne dharti mein baan maara aur Bhishma ke liye jal nikal aaya!",
+      "motion": "in",
+      "animate": "dust drifts slowly in the golden evening light"
+    },
+    {
+      "beat": "setup",
+      "prompt": "Bhishma, a white-bearded elder in white, lying calmly on a bed of arrows at sunset, peaceful face, nothing graphic, quiet battlefield with distant silhouettes of kings, no text",
+      "tts": "कुरुक्षेत्र में भीष्म पितामह बाणों की शैया पर लेटे थे। उन्हें प्यास लगी थी।",
+      "sub": "Kurukshetra mein Bhishma Pitamah baanon ki shaiya par lete the. Unhe pyaas lagi thi.",
+      "motion": "pan"
+    },
+    {
+      "beat": "tension",
+      "prompt": "kings in royal clothes offering vessels of cold water and food to Bhishma, who lies calmly on a bed of arrows and gently refuses, golden sunset light, respectful and peaceful, no text",
+      "tts": "राजा ठंडे जल के पात्र लेकर आए। पर भीष्म ने कहा, यह मनुष्यों के भोग की वस्तु है, मैं नहीं ले सकता।",
+      "sub": "Raja thande jal ke paatra lekar aaye. Par Bhishma ne kaha, yeh manushyon ke bhog ki vastu hai, main nahi le sakta.",
+      "motion": "in"
+    },
+    {
+      "beat": "tension",
+      "prompt": "Bhishma, a white-bearded elder in white lying on a bed of arrows, turning his gaze toward Arjun who stands with folded hands and the Gandiv bow, quiet golden evening, no text",
+      "tts": "भीष्म ने अर्जुन की ओर देखा और कहा, पुत्र, मुझे जल पिलाओ।",
+      "sub": "Bhishma ne Arjun ki ore dekha aur kaha, putra, mujhe jal pilao.",
+      "motion": "in"
+    },
+    {
+      "beat": "payoff",
+      "reveal": true,
+      "prompt": "a clear pure stream of water rising like a fountain from the earth straight to the lips of Bhishma lying peacefully on a bed of arrows, Arjun kneeling beside him with the Gandiv bow, divine golden light, no text",
+      "tts": "अर्जुन ने प्रणाम किया और धरती पर बाण चलाया। वहीं से जल की शुद्ध, ठंडी धारा उठी।",
+      "sub": "Arjun ne pranam kiya aur dharti par baan chalaya. Wahin se jal ki shuddh, thandi dhaara uthi.",
+      "motion": "out",
+      "animate": "the clear stream of water rises and sparkles in the golden light"
+    },
+    {
+      "beat": "payoff",
+      "prompt": "Bhishma drinking the rising water and looking with deep affection at Arjun, a serene golden evening, soft glow of the river-like stream, respectful and peaceful, no text",
+      "tts": "भीष्म ने जल पिया और अर्जुन की बहुत प्रशंसा की। कहते हैं, यह धारा गंगा माता की कृपा थी, भीष्म की अपनी माँ।",
+      "sub": "Bhishma ne jal piya aur Arjun ki bahut prashansa ki. Kehte hain, yeh dhaara Ganga Mata ki kripa thi, Bhishma ki apni maa.",
+      "motion": "in"
+    },
+    {
+      "beat": "source",
+      "source_line": "Mahabharat, Bhishma Parva (Bhishma ki shar shayya)",
+      "prompt": "a calm Kurukshetra plain at golden dusk with a gentle stream glistening on the earth, soft light and quiet mist, devotional and peaceful, no text, no letters, no writing",
+      "tts": "यह प्रसंग महाभारत के भीष्म पर्व में आता है।",
+      "sub": "Mahabharat, Bhishma Parva (Bhishma ki shar shayya)",
+      "motion": "out"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री कृष्ण! भीष्म पितामह की कौन सी बात आपको सबसे ज़्यादा प्रेरित करती है? ऐसी कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna! Bhishma Pitamah ki kaun si baat aapko sabse zyada prerit karti hai? Like, Share aur Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Bhishma Parva, Bhishma lies on his bed of arrows; kings bring vessels of cold water but he declines human comforts and asks Arjun for water; Arjun pierces the earth with an arrow and a pure, cool jet of water rises; Bhishma praises him. A later tradition links the stream to Ganga, Bhishma's mother.",
+      "source": "Mahabharat, Bhishma Parva (Bhishma ki shar shayya)",
+      "sources": [
+        "https://www.ibiblio.org/sripedia/ebooks/mb/m06/m06123.htm",
+        "https://en.wikipedia.org/wiki/Bhishma"
+      ]
+    }
+  ],
+  "youtube_title": "Jab Arjun ke baan se jal nikla 😱 | जब अर्जुन के बाण से जल निकला | Pauranik Katha 7 #Shorts",
+  "youtube_description": "Bhishma Pitamah ko pyaas lagi thi, aur Arjun ne dharti mein baan maara. Phir kya hua?\nMahabharat ki yeh pauranik katha: Bhishma ki shar shayya par jal ki dhaara.\nजब अर्जुन के बाण से धरती से जल निकला: भीष्म पर्व की कथा।\nSource: Mahabharat, Bhishma Parva (Bhishma ki shar shayya)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi pauranik kathaon ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#bhakti #katha #mahabharat #pauranikkatha",
+  "youtube_tags": "Arjun Bhishma ki katha, अर्जुन भीष्म कथा, Bhishma shar shayya, भीष्म शर शैया, Mahabharat katha, महाभारत कथा, Bhishma Parva, भीष्म पर्व, pauranik katha, पौराणिक कथा, mahabharat ki kahani, Arjun ka baan",
+  "instagram_caption": "Pauranik katha: jab Arjun ne dharti mein baan maara aur Bhishma ke liye jal nikal aaya! (Mahabharat, Bhishma Parva)\nJai Shri Krishna 🙏\n#Mahabharat #PauranikKatha #Arjun #Bhakti",
+  "facebook_caption": "जय श्री कृष्ण 🙏 भीष्म पितामह की कौन सी बात आपको सबसे ज़्यादा प्रेरित करती है?\nपौराणिक कथा: भीष्म को प्यास लगी, तब अर्जुन ने धरती में बाण मारा और जल की धारा निकल आई (महाभारत, भीष्म पर्व)।\n#JaiShreeKrishna #PauranikKatha #Bhakti"
+}
