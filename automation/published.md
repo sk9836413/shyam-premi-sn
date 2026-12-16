@@ -835,3 +835,4 @@
 - 2026-12-17-shyamvachan-shyam-baba-anmol-vachan | youtube: https://youtube.com/shorts/5Itri9i5pcU (public at 2026-12-17T07:30:00.000Z) | daily darshan Short (shyamvachan), made 16 Dec 17:24 IST | social: fb: https://www.facebook.com/reel/1883143646441838 (scheduled 2026-12-17T07:30:00.000Z) | ig: pending 2026-12-17T07:30:00.000Z
 - 2026-12-17-shyamsandhya-khatu-shyam-sandhya-darshan | claim: 2026-12-17 shyamsandhya by run 49789225809.1 at 2026-12-16T11:55:14.721Z
 - 2026-12-17-shyamsandhya-khatu-shyam-sandhya-darshan | youtube: https://youtube.com/shorts/T6M2jYv0qv0 (public at 2026-12-17T03:30:00.000Z) | daily darshan Short (shyamsandhya), made 16 Dec 17:25 IST | social: fb: https://www.facebook.com/reel/2065330254145412 (scheduled 2026-12-17T15:30:00.000Z) | ig: pending 2026-12-17T15:30:00.000Z
+- 2026-12-16-kahani-07-ganesh-kuber-bhoj | instagram: https://www.instagram.com/reel/DhAm1t7ABzf/
