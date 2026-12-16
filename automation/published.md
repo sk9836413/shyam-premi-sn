@@ -814,3 +814,4 @@
 - 2026-12-16-noon-eklingji-udaipur | youtube: https://youtube.com/shorts/9J-YVZiZtF0 (public at 2026-12-16T09:30:00.000Z) | social: fb: https://www.facebook.com/388779648425633/videos/1141585835409328 (scheduled 2026-12-16T09:30:00.000Z) | ig: pending 2026-12-16T09:30:00.000Z | dialogue stills, lip-synced 0/18, 94 s
 - 2026-12-16-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/Dg_zV7thGDc/
 - 2026-12-16-evening-khatu-shyam-shyam-naam | claim: 2026-12-16 evening by run 49724574159.1 at 2026-12-16T05:29:13.827Z
+- 2026-12-16-evening-khatu-shyam-shyam-naam | youtube: https://youtube.com/shorts/uBFNHUgWjwc (public at 2026-12-17T04:00:00.000Z) | social: fb: https://www.facebook.com/reel/994114210168475 (scheduled 2026-12-16T13:00:00.000Z) | ig: pending 2026-12-16T13:30:00.000Z
