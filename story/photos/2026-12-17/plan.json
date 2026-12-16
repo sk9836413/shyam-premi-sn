@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-17",
+  "weekday": "Guruvar",
+  "festival": null,
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-12-17T01:00:00.000Z",
+      "igAt": "2026-12-17T03:43:00.000Z",
+      "kind": "darshan",
+      "temple": "dwarkadhish",
+      "templeName": "Dwarkadhish Mandir, Dwarka",
+      "category": "vishnu",
+      "photos": [
+        {
+          "file": "footage/dwarkadhish/commons-dwarkadeeshtemple-552c89.jpg",
+          "credit": "Photo: Poonam.agarwal,s, CC BY 3.0, via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:DwarkadeeshTemple.jpg",
+          "licence": "CC BY 3.0",
+          "author": "Poonam.agarwal,s",
+          "title": "File:DwarkadeeshTemple.jpg"
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    },
+    {
+      "n": 2,
+      "fbAt": "2026-12-17T03:30:00.000Z",
+      "igAt": "2026-12-17T05:13:00.000Z",
+      "kind": "vichar",
+      "quote": 17,
+      "quoteText": {
+        "dev": "दया धर्म का मूल है, पाप मूल अभिमान।\nतुलसी दया न छाँड़िए, जब लग घट में प्रान॥",
+        "source": "गोस्वामी तुलसीदास",
+        "roman": "Daya dharam ka mool hai, paap mool abhiman",
+        "meaning": "Daya dharm ki jad hai aur ahankaar paap ki. Jab tak saans hai, daya mat chhodiye."
+      },
+      "temple": "shyam-baba-pandal-darshan",
+      "templeName": "Shyam Baba asli darshan (pandal)",
+      "pandal": true,
+      "photos": [
+        {
+          "file": "footage/shyam-baba-pandal-darshan/gulab-shringar-03.jpg",
+          "credit": "Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi",
+          "url": "",
+          "licence": "own",
+          "author": "Shyam Premi SN",
+          "title": "",
+          "focus": {
+            "x": 0.5,
+            "y": 0.3
+          },
+          "size": [
+            1080,
+            1920
+          ]
+        }
+      ],
+      "write": [
+        "caption",
+        "hashtags"
+      ]
+    }
+  ]
+}
