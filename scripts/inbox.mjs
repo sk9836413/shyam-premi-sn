@@ -919,7 +919,8 @@ export async function runInbox({ dryRun = false, deep = false, pendingFile = nul
     const who = senderAllowed(m, allowed, account);
     const short = { mail: m.id.slice(-6), subject: m.subject, day: m.day };
     if (m.receipt) { report.push({ ...short, action: 'ignore', why: 'our own receipt' }); pending.push({ id: m.id, label: cfg.label_ignored }); continue; }
-    if (!who.ok) { report.push({ ...short, action: 'ignore', why: who.why }); pending.push({ id: m.id, label: cfg.label_ignored }); continue; }
+    // public repo: a stranger's subject (social notifications carry people's names) is never printed in the logs
+    if (!who.ok) { report.push({ ...short, subject: '(hidden: not from the owner)', action: 'ignore', why: who.why }); pending.push({ id: m.id, label: cfg.label_ignored }); continue; }
     // a reply in a thread we processed: "NOT MINE" takes that mail's media out again
     if (/^\s*(re|aw)\s*:/i.test(m.subject)) {
       const orig = Object.entries(log.mails).find(([, e]) => e.thread === m.threadId);
