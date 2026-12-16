@@ -828,3 +828,4 @@
 - 2026-12-17-shyamkripa-shyam-baba-kripa | claim: 2026-12-17 shyamkripa by run 49789225809.1 at 2026-12-16T11:49:42.284Z
 - 2026-12-17-shyamkripa-shyam-baba-kripa | youtube: https://youtube.com/shorts/tnAfycczKL8 (public at 2026-12-17T01:30:00.000Z) | daily darshan Short (shyamkripa), made 16 Dec 17:20 IST | social: fb: https://www.facebook.com/reel/1711053983949697 (scheduled 2026-12-17T01:30:00.000Z) | ig: pending 2026-12-17T01:30:00.000Z
 - 2026-12-17-ranisati-rani-sati-dadi-darshan | claim: 2026-12-17 ranisati by run 49789225809.1 at 2026-12-16T11:51:15.738Z
+- 2026-12-17-ranisati-rani-sati-dadi-darshan | youtube: https://youtube.com/shorts/oUhAN6WgPOs (public at 2026-12-17T03:00:00.000Z) | daily darshan Short (ranisati), made 16 Dec 17:21 IST | social: fb: https://www.facebook.com/reel/2802322830232591 (scheduled 2026-12-17T03:00:00.000Z) | ig: pending 2026-12-17T03:00:00.000Z
