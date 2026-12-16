@@ -837,3 +837,4 @@
 - 2026-12-17-shyamsandhya-khatu-shyam-sandhya-darshan | youtube: https://youtube.com/shorts/T6M2jYv0qv0 (public at 2026-12-17T03:30:00.000Z) | daily darshan Short (shyamsandhya), made 16 Dec 17:25 IST | social: fb: https://www.facebook.com/reel/2065330254145412 (scheduled 2026-12-17T15:30:00.000Z) | ig: pending 2026-12-17T15:30:00.000Z
 - 2026-12-16-kahani-07-ganesh-kuber-bhoj | instagram: https://www.instagram.com/reel/DhAm1t7ABzf/
 - 2026-12-16-evening-khatu-shyam-shyam-naam | instagram: https://www.instagram.com/reel/DhAttcUqzWB/
+- 2026-12-17-facts-ramayan-19-sumitra-seekh | claim: 2026-12-17 facts by run 49805606605.1 at 2026-12-16T13:39:56.276Z
