@@ -845,3 +845,4 @@
 - 2026-12-17-sawaal-07-bura-samay | youtube: https://youtube.com/shorts/_pBXeYzaDv8 (public at 2026-12-17T04:30:00.000Z) | facts sawaal/cinematic, 37 s, made 16 Dec 19:45 IST | social: fb: https://www.facebook.com/reel/2391113495019455 (scheduled 2026-12-17T10:00:00.000Z) | ig: pending 2026-12-17T10:00:00.000Z
 - 2026-12-17-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 16 Dec 20:34 IST
 - 2026-12-16-shyamsandhya-khatu-shyam-sandhya-darshan | instagram: https://www.instagram.com/reel/DhA7cQEyhzI/
+- 2026-12-17-chintu-01-sach-ka-rath | skipped: pronunciation gate (only 1 name position(s) checked (needs 2: the narration names the deity)) 16 Dec 21:07 IST
