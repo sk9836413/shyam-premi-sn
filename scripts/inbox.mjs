@@ -168,9 +168,9 @@ export const RETRACT = /\bnot\s+mine\b|\bmera\s+nahi\b|\bmeri\s+nahi\b|\bkisi\s+
 const FILLER = new Set(['use', 'for', 'reel', 'reels', 'reeel', 'reeels', 'short', 'shorts', 'status', 'post', 'upload', 'insta', 'instagram', 'youtube', 'facebook', 'darshan', 'darshana', 'darsan', 'ke', 'ki', 'ka', 'se', 'me', 'mein', 'main', 'aaj', 'today', 'live', 'new', 'latest', 'video', 'videos', 'photo', 'photos', 'pic', 'pics', 'image', 'images', 'clip', 'clips', 'ai', 'the', 'of', 'and', 'at', 'in', 'from', 'hd', '4k', 'asli', 'asal', 'real', 'original', 'camera']);
 // "asli" in the subject: the owner says these are real camera photos (trust mode: real darshan even without EXIF)
 export const ASLI = /(?<![\p{L}\p{N}])(asli|asal|real|original|असली|असल)(?![\p{L}\p{N}])/iu;
-const SPELL = { chath: 'chhath', chhat: 'chhath', chat: 'chhath', chhatt: 'chhath', dhaam: 'dham', baidhyanath: 'baidyanath', vaidhyanath: 'vaidyanath', baijnath: 'baijnath', ladoo: 'laddu', laddoo: 'laddu', ladu: 'laddu', ganpati: 'ganpati', pooja: 'puja' };
+const SPELL = { chath: 'chhath', chhat: 'chhath', chat: 'chhath', chhatt: 'chhath', dhaam: 'dham', baidhyanath: 'baidyanath', vaidhyanath: 'vaidyanath', baijnath: 'baijnath', ladoo: 'laddu', laddoo: 'laddu', ladu: 'laddu', ganpati: 'ganpati', pooja: 'puja', jagarnath: 'jagannath', jagnnath: 'jagannath', jaganath: 'jagannath', mahakaal: 'mahakal', little: 'bal', baal: 'bal', bholenaath: 'bholenath', mahadeo: 'mahadev' };
 // words that name a deity / form, not a place
-const DEITY_WORDS = new Set(['shyam', 'baba', 'ji', 'shri', 'shree', 'sri', 'laddu', 'gopal', 'kanha', 'krishna', 'radha', 'bihari', 'thakur', 'shiv', 'shiva', 'mahadev', 'bholenath', 'bhole', 'hanuman', 'bajrang', 'bajrangbali', 'balaji', 'ganesh', 'ganpati', 'vinayak', 'mata', 'maa', 'maiya', 'durga', 'devi', 'rani', 'ram', 'sita', 'lakshmi', 'vishnu', 'narayan', 'surya', 'shani', 'bhairav', 'prabhu', 'bhagwan', 'shringar', 'sringar', 'aarti', 'arti', 'jyot', 'bhog', 'murti', 'sheesh']);
+const DEITY_WORDS = new Set(['shyam', 'baba', 'ji', 'shri', 'shree', 'sri', 'laddu', 'gopal', 'kanha', 'krishna', 'radha', 'bihari', 'thakur', 'shiv', 'shiva', 'mahadev', 'bholenath', 'bhole', 'hanuman', 'bajrang', 'bajrangbali', 'balaji', 'ganesh', 'ganpati', 'vinayak', 'mata', 'maa', 'maiya', 'durga', 'devi', 'rani', 'ram', 'sita', 'lakshmi', 'vishnu', 'narayan', 'surya', 'shani', 'bhairav', 'prabhu', 'bhagwan', 'shringar', 'sringar', 'aarti', 'arti', 'jyot', 'bhog', 'murti', 'sheesh', 'jagannath', 'mahakal', 'darbar', 'bal', 'balram', 'subhadra', 'bajrangbali', 'kesari', 'nandan', 'lalla', 'lala', 'raghunath', 'siya']);
 // words that describe what is shown, not where (a pandal is kept in the place: "Kolkata Pandal")
 const TOPIC_WORDS = new Set(['sajavat', 'kirtan', 'bhajan', 'jagran', 'mela', 'yatra', 'nishan', 'bheed', 'crowd', 'utsav', 'puja', 'abhishek', 'shobha', 'jhanki', 'pandal',
   'safed', 'white', 'gulab', 'laal', 'lal', 'red', 'rose', 'roses', 'phool', 'phoolon', 'mogra', 'peela', 'kesariya', 'hara', 'neela', 'sunehra']);
@@ -183,6 +183,8 @@ const HI = {
   krishna: 'कृष्ण', kanha: 'कान्हा', hanuman: 'हनुमान', balaji: 'बालाजी', ganesh: 'गणेश', mata: 'माता', rani: 'रानी', durga: 'दुर्गा', ji: 'जी',
   shiv: 'शिव', mahadev: 'महादेव', bihari: 'बिहारी', banke: 'बांके', thakur: 'ठाकुर', mehandipur: 'मेहंदीपुर', haridwar: 'हरिद्वार', rishikesh: 'ऋषिकेश',
   prayagraj: 'प्रयागराज', patna: 'पटना', delhi: 'दिल्ली', mumbai: 'मुंबई', sajavat: 'सजावट', mela: 'मेला', ekadashi: 'एकादशी', gyaras: 'ग्यारस',
+  jagannath: 'जगन्नाथ', puri: 'पुरी', ram: 'राम', bholenath: 'भोलेनाथ', bal: 'बाल', sita: 'सीता', siya: 'सिया', bajrangbali: 'बजरंगबली',
+  ganpati: 'गणपति', durga: 'दुर्गा', shri: 'श्री', shree: 'श्री', lalla: 'लल्ला',
 };
 export const DEITIES = {
   shyam: { en: 'Shyam Baba', hi: 'श्याम बाबा', jai: 'Jai Shree Shyam', name: 'Khatu Shyam ji', tags: ['#KhatuShyam', '#JaiShreeShyam', '#ShyamBaba', '#KhatuShyamDarshan'],
@@ -250,6 +252,8 @@ const TEMPLE_TITLES = {
   'baidyanath-dham': { en: 'Baba Baidyanath Dham', hi: 'बाबा बैद्यनाथ धाम', deity: 'shiv', name: 'Shiv ji (Baba Baidyanath)' },
   'khatu-shyam-mandir': { en: 'Khatu Shyam ji', hi: 'खाटू श्याम जी', deity: 'shyam', name: 'Khatu Shyam ji' },
   'salasar-balaji': { en: 'Salasar Balaji', hi: 'सालासर बालाजी', deity: 'hanuman', name: 'Salasar Balaji (Hanuman ji)' },
+  'jagannath-puri': { en: 'Jagannath Puri', hi: 'जगन्नाथ पुरी', deity: 'krishna', name: 'Jagannath ji (Puri)' },
+  'mahakaleshwar': { en: 'Mahakal, Ujjain', hi: 'महाकाल, उज्जैन', deity: 'shiv', name: 'Mahakaleshwar (Shiv ji)' },
 };
 const GENERIC = /^(mandir|temple|dham|mata|ji|devi|shri|shree|sri|baba|darshan|dadi|the|of|and|jyotirlinga|kovil|sun|maa)$/;
 let templesCache = null;
@@ -271,6 +275,17 @@ export function templeOf(words, temples = loadTemples()) {
 const title = (w) => (w.length <= 2 ? w.toUpperCase() : w[0].toUpperCase() + w.slice(1));
 export const slugify = (s) => String(s).toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 
+/** The deity (DEITIES key) a subject without "Shyam" / "Khatu" names, or null: a known temple, or a deity word. */
+export function otherDeityOf(subject, temples) {
+  const words = String(subject || '').toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean).map((w) => SPELL[w] || w);
+  const temple = templeOf(words.filter((w) => /^[a-z0-9]+$/.test(w)), temples || loadTemples());
+  if (temple && TEMPLE_TITLES[temple] && TEMPLE_TITLES[temple].deity !== 'shyam') return TEMPLE_TITLES[temple].deity;
+  const cat = categoryOfText(words.join(' '))?.[0];
+  if (cat && cat !== 'khatu' && DEITIES[cat]) return cat;
+  if (words.includes('jagannath')) return 'krishna';
+  return null;
+}
+
 /**
  * The subject: { ok, rest, label (owner's words, formatted), kind: shyam | deity | temple | festival, deity (DEITIES key),
  * temple (footage/temples.json key or null), festival, place (null = not named), city, slug, en, hi, jai, bank }.
@@ -286,19 +301,25 @@ export function parseSubject(subject, { temples } = {}) {
   const dadi = dadiOf(s0);
   if (dadi) return dadiSubject(s0, dadi);
   const hint = s0.match(/(?<![\p{L}\p{N}])(shyam|khatu)(?![\p{L}\p{N}])/iu);
-  const s = hint ? `${/^shyam$/i.test(hint[1]) ? '' : 'Shyam '}${s0.slice(hint.index)}` : s0;
+  // Owner, 16 Dec 2026 ("sab bhagwan lo"): a subject naming another deity or temple without "Shyam" (Mahadev live
+  // darshan, Jagannath live darshan, Ram darbar darshan, Little Krishna, Hanuman ji) is his darshan too: the whole subject
+  // is read as the rest, so it becomes kind "deity" / "temple" (Asli Darshan playlist), never a Shyam Baba picture.
+  const other = hint ? null : otherDeityOf(s0, temples);
+  const s = hint ? `${/^shyam$/i.test(hint[1]) ? '' : 'Shyam '}${s0.slice(hint.index)}` : other ? `Shyam ${s0}` : s0;
   const m = s.match(/^shyam(?![\p{L}\p{N}])[\s:,.\-–|]*(.*)$/iu);
-  if (!m) return { ok: false, why: 'subject names no deity of ours (Shyam / Khatu / Rani Sati Dadi / Dhandhan Dadi)' };
+  if (!m) return { ok: false, why: 'subject names no deity (Shyam / Khatu / Rani Sati Dadi / Dhandhan Dadi / Mahadev / Jagannath / Ram / Hanuman / Krishna ...)' };
   const rest = m[1].trim();
   const raw = rest.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean).map((w) => SPELL[w] || w);
   const words = raw.filter((w) => !FILLER.has(w));
   const ascii = words.filter((w) => /^[a-z0-9]+$/.test(w));
   const joined = words.join(' ');
   const fest = FESTIVALS.find((f) => f.re.test(joined)) || null;
-  const temple = fest ? null : templeOf(ascii, temples || loadTemples());
+  const t0 = fest ? null : templeOf(ascii, temples || loadTemples());
+  // "Jagannath" alone is the deity (any Jagannath mandir), Puri only when the subject says Puri
+  const temple = t0 === 'jagannath-puri' && !ascii.includes('puri') ? null : t0;
   const tt = temple ? TEMPLE_TITLES[temple] : null;
   const catKey = categoryOfText(joined)?.[0] || null;
-  const deity = tt?.deity || (catKey === 'khatu' || !catKey ? 'shyam' : DEITIES[catKey] ? catKey : 'shyam');
+  const deity = tt?.deity || (catKey === 'khatu' || !catKey ? (other || 'shyam') : DEITIES[catKey] ? catKey : (other || 'shyam'));
   // label: the owner's words, title-cased, "Baidyanath Dham, Deoghar"
   const fmt = (ws) => { const out = []; ws.forEach((w, i) => { out.push(title(w)); if (SEPARATE_AFTER.has(w) && i < ws.length - 1) out.push(','); }); return out.join(' ').replace(/ ,/g, ',') || null; };
   const label = fmt(words);

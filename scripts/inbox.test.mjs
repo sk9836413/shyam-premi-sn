@@ -409,3 +409,32 @@ describe('retract ("NOT MINE")', () => {
     assert.equal(fs.existsSync(path.join(root, 'footage', 'x-own', 'a.licence.json')), false);
   });
 });
+
+describe('other deities without "Shyam" in the subject (owner, 16 Dec 2026: "sab bhagwan lo")', () => {
+  test('each becomes its own deity, never a Shyam Baba picture', () => {
+    const cases = [
+      ['Mahadev live darshan', 'shiv', 'Mahadev'],
+      ['Jagannath live darshan', 'krishna', 'Jagannath'],
+      ['Ram darbar darshan live', 'ram', 'Ram Darbar'],
+      ['Little Krishna', 'krishna', 'Bal Krishna'],
+      ['Hanuman ji darshan', 'hanuman', null],
+      ['Bholenath Baidyanath dham darshan video', 'shiv', 'Baba Baidyanath Dham'],
+    ];
+    for (const [s, deity, en] of cases) {
+      const p = parseSubject(s);
+      assert.equal(p.ok, true, s);
+      assert.equal(p.deity, deity, s);
+      assert.equal(p.bank, false, s);
+      assert.notEqual(p.kind, 'shyam', s);
+      if (en) assert.equal(p.en, en, s);
+    }
+  });
+  test('Jagannath alone is not claimed as the Puri temple', () => {
+    assert.equal(parseSubject('Jagannath live darshan').temple, null);
+    assert.equal(parseSubject('Jagannath puri darshan').temple, 'jagannath-puri');
+  });
+  test('mail that names no deity is still not ours', () => {
+    assert.equal(parseSubject('Happy birthday').ok, false);
+    assert.equal(parseSubject('Weekly report').ok, false);
+  });
+});

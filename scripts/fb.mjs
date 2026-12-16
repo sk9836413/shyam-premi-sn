@@ -346,7 +346,7 @@ const CATS = [
   ['hanuman', /hanuman|bajrang|balaji|salasar|mehandipur|sankat|mangalvar|हनुमान|बजरंग|बालाजी/i, 'जय बजरंगबली 🙏', '#JaiHanuman'],
   ['ganesh', /ganesh|ganpati|vinayak|sankashti|sakat|budhvar|गणेश|गणपति/i, 'गणपति बप्पा मोरया 🙏', '#GanpatiBappaMorya'],
   ['ram', /\bram\b|ayodhya|sita|vivah panchami|राम/i, 'जय श्री राम 🙏', '#JaiShreeRam'],
-  ['krishna', /krishna|govind|gopal|bihari|vrindavan|shrinath|nathdwara|govardhan|annakut|gopashtami|dwarka|कृष्ण|गोवर्धन/i, 'जय श्री कृष्ण 🙏', '#JaiShreeKrishna'],
+  ['krishna', /krishna|jagannath|jagarnath|govind|gopal|bihari|vrindavan|shrinath|nathdwara|govardhan|annakut|gopashtami|dwarka|कृष्ण|गोवर्धन/i, 'जय श्री कृष्ण 🙏', '#JaiShreeKrishna'],
   ['vishnu', /vishnu|narayan|ekadashi|tulsi|vaikuntha|guruvar|विष्णु|नारायण|एकादशी|तुलसी/i, 'ॐ नमो भगवते वासुदेवाय 🙏', '#JaiShreeHari'],
   ['devi', /mata|devi|durga|lakshmi|santoshi|chhath|chhathi|yamuna|ganga|shukravar|माता|देवी|दुर्गा|लक्ष्मी|छठ/i, 'जय माता दी 🙏', '#JaiMataDi'],
   ['shani', /shani|shanivar|शनि/i, 'जय शनिदेव 🙏', '#ShaniDev'],
