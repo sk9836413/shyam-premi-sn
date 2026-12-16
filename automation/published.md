@@ -838,3 +838,4 @@
 - 2026-12-16-kahani-07-ganesh-kuber-bhoj | instagram: https://www.instagram.com/reel/DhAm1t7ABzf/
 - 2026-12-16-evening-khatu-shyam-shyam-naam | instagram: https://www.instagram.com/reel/DhAttcUqzWB/
 - 2026-12-17-facts-ramayan-19-sumitra-seekh | claim: 2026-12-17 facts by run 49805606605.1 at 2026-12-16T13:39:56.276Z
+- 2026-12-17-facts-ramayan-19-sumitra-seekh | youtube: https://youtube.com/shorts/LDCkGnEfQ7Q (public at 2026-12-17T06:00:00.000Z) | facts ramayan/cinematic, 30 s, made 16 Dec 19:10 IST | social: fb: https://www.facebook.com/reel/1201021729269516 (scheduled 2026-12-17T11:30:00.000Z) | ig: pending 2026-12-17T11:30:00.000Z

@@ -1,0 +1,88 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "cinematic",
+  "release": "2026-12-17",
+  "publish_at": "17:00",
+  "topic": "ramayan-19-sumitra-seekh",
+  "slug": "2026-12-17-facts-ramayan-19-sumitra-seekh",
+  "title": "Mata Sumitra ki seekh",
+  "kicker": "Ramayan Tathya 19/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Ram",
+  "style": "hyper-real cinematic epic devotional film still, golden divine light, deep rich colours, traditional Indian setting, no text, no letters, no writing",
+  "hook": "Sumitra ne Lakshman ji se kya kaha?",
+  "cover": "माता सुमित्रा की सीख",
+  "cover_lines": ["माता सुमित्रा", "की सीख"],
+  "source": "Valmiki Ramayan, Ayodhya Kand, Sarga 40",
+  "deity": "Lakshman ji / Mata Sumitra",
+  "summary": "Ramayan Tathya 19/60: Van jaate Lakshman ji se Mata Sumitra ne kaha, Ram ko Dasharath, Sita ko mujhe aur van ko Ayodhya samajhna (Ayodhya Kand, Sarga 40)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Mata Sumitra, a dignified queen in a simple saree with gentle ornaments, her hand raised in blessing over her son Lakshman ji who bows before her, palace hall lit by golden lamps, respectful framing, no text",
+      "tts": "लक्ष्मण जी को वन भेजते समय माता सुमित्रा ने क्या कहा?",
+      "sub": "Lakshman ji ko van bhejte samay Mata Sumitra ne kya kaha?",
+      "motion": "in",
+      "animate": "golden lamplight flickers softly around her face"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Lakshman ji in traditional dress with a bow, standing with folded hands before his mother Mata Sumitra, who blesses him with love, palace courtyard at dusk, golden divine light, dignified and respectful, no text",
+      "tts": "वन जाते लक्ष्मण जी से माता सुमित्रा ने कहा, राम को दशरथ समझना, और सीता को मुझे समझना।",
+      "sub": "Van jaate Lakshman ji se Mata Sumitra ne kaha, Ram ko Dasharath samajhna, aur Sita ko mujhe samajhna.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "dark blue-complexioned Shri Ram with a bow, yellow pitambar, golden mukut, Mata Sita and Lakshman ji in traditional dress walking together on a peaceful forest path, soft golden light through tall trees, devotional and calm, no text",
+      "tts": "वन को अयोध्या समझना।",
+      "sub": "Van ko Ayodhya samajhna.",
+      "motion": "in",
+      "animate": "soft light drifts through the forest leaves"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Mata Sumitra at the palace gate with her hand raised in a loving blessing, evening golden light, a diya glowing beside her, tender and dignified mood, no text",
+      "tts": "बेटा, सुख से जाओ।",
+      "sub": "Beta, sukh se jao.",
+      "motion": "out"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Ayodhya Kand, Sarga 40",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के अयोध्याकांड में है।",
+      "sub": "Valmiki Ramayan, Ayodhya Kand, Sarga 40",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "a warm family home glowing with lamplight at dusk, a brass diya and a few white flowers in the foreground, serene devotional mood, soft divine light, no text, no letters, no writing",
+      "tts": "जहाँ अपने साथ हों, वही घर है।",
+      "sub": "Jahan apne saath hon, wahi ghar hai.",
+      "motion": "in",
+      "animate": "the diya flame flickers softly"
+    },
+    {
+      "endcard": true,
+      "tts": "जय सियाराम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Siyaram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Valmiki Ramayan, Ayodhya Kand, Sarga 40 (heritage.iitk.ac.in VRAM 2.40.9, verse text read with scripts/ramayan-series.mjs verse): Sumitra, sending Lakshmana to the forest, says 'ramam dasharatham viddhi mam viddhi janakatmajam, ayodhyam atavim viddhi gaccha tata yathasukham'. Translation (Rashtriya Sanskrita Vidyapeetham): 'Regard Rama as Dasaratha, Sita as me and the forest as Ayodhya. My child, go in peace.' valmikiramayan.net gives the same: 'Know Rama to be Dasaratha. Look upon Seetha the daughter of Janaka as myself. Consider the forest as Ayodhya and depart happily, my son!'",
+      "source": "Valmiki Ramayan, Ayodhya Kand, Sarga 40",
+      "sources": ["https://heritage.iitk.ac.in/VRAM/2.40.9", "https://www.valmikiramayan.net/utf8/ayodhya/sarga40/ayodhyaitrans40.htm"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 19/60: Sumitra ki seekh | रामायण तथ्य 19: माता सुमित्रा की सीख #Shorts",
+  "youtube_description": "Ramayan Tathya 19/60: Lakshman ji ko van bhejte samay Mata Sumitra ne kya kaha?\nValmiki Ramayan ke anusaar Mata Sumitra ne kaha, Ram ko Dasharath samajhna, Sita ko mujhe samajhna aur van ko Ayodhya samajhna.\nवाल्मीकि रामायण, अयोध्याकांड: माता सुमित्रा की लक्ष्मण जी को सीख।\nSource: Valmiki Ramayan, Ayodhya Kand, Sarga 40\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Siyaram 🙏\n#ramayan #facts #lakshman #sumitra",
+  "youtube_tags": "Mata Sumitra, माता सुमित्रा, Lakshman ji, लक्ष्मण जी, Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, अयोध्याकांड, Ramayan Tathya",
+  "instagram_caption": "Lakshman ji ko van bhejte samay Mata Sumitra ne kya kaha? Valmiki Ramayan ke anusaar unhone kaha, Ram ko Dasharath, Sita ko mujhe aur van ko Ayodhya samajhna (Ayodhya Kand, Sarga 40). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiSiyaram #Lakshman #RamayanFacts",
+  "facebook_caption": "जय सियाराम 🙏 लक्ष्मण जी को वन भेजते समय माता सुमित्रा ने क्या कहा?\nवाल्मीकि रामायण, अयोध्याकांड का प्रसंग।\nValmiki Ramayan, Ayodhya Kand, Sarga 40.\n#ShreeRam #JaiShriRam #Bhakti"
+}
