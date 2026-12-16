@@ -808,3 +808,4 @@
 - 2026-12-16-chintu-01-sach-ka-rath | skipped: pronunciation gate (only 1 name position(s) checked (needs 2: the narration names the deity)) 15 Dec 22:56 IST
 - 2026-12-16-morning-budhvar-ganesh | instagram: https://www.instagram.com/reel/Dg_UcZ6utD6/
 - 2026-12-16-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/Dg_X4GkvAey/
+- 2026-12-16-shyamkripa-shyam-baba-kripa | instagram: https://www.instagram.com/reel/Dg_bT11MXb3/
