@@ -842,3 +842,4 @@
 - 2026-12-17-jab-07-arjun-baan-se-jal | claim: 2026-12-17 jab by run 49810196841.1 at 2026-12-16T14:03:42.655Z
 - 2026-12-17-jab-07-arjun-baan-se-jal | youtube: https://youtube.com/shorts/ixPS3sIdFP4 (public at 2026-12-17T06:30:00.000Z) | facts jab/cinematic, 47 s, made 16 Dec 19:34 IST | social: fb: https://www.facebook.com/reel/1209026651806664 (scheduled 2026-12-17T12:30:00.000Z) | ig: pending 2026-12-17T12:30:00.000Z
 - 2026-12-17-sawaal-07-bura-samay | claim: 2026-12-17 sawaal by run 49814862717.1 at 2026-12-16T14:15:20.179Z
+- 2026-12-17-sawaal-07-bura-samay | youtube: https://youtube.com/shorts/_pBXeYzaDv8 (public at 2026-12-17T04:30:00.000Z) | facts sawaal/cinematic, 37 s, made 16 Dec 19:45 IST | social: fb: https://www.facebook.com/reel/2391113495019455 (scheduled 2026-12-17T10:00:00.000Z) | ig: pending 2026-12-17T10:00:00.000Z
