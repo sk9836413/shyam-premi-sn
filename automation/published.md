@@ -817,3 +817,4 @@
 - 2026-12-16-evening-khatu-shyam-shyam-naam | youtube: https://youtube.com/shorts/uBFNHUgWjwc (public at 2026-12-17T04:00:00.000Z) | social: fb: https://www.facebook.com/reel/994114210168475 (scheduled 2026-12-16T13:00:00.000Z) | ig: pending 2026-12-16T13:30:00.000Z
 - 2026-12-17-morning-guruvar-vishnu | claim: 2026-12-17 morning by run 49724574159.1 at 2026-12-16T05:43:18.500Z
 - 2026-12-17-morning-guruvar-vishnu | youtube: https://youtube.com/shorts/HzIdih8oUUw (public at 2026-12-17T00:30:00.000Z) | status variant, made 16 Dec 11:13 IST | social: fb: https://www.facebook.com/reel/1336492735276191 (scheduled 2026-12-17T00:30:00.000Z) | ig: pending 2026-12-17T00:30:00.000Z
+- 2026-12-16-facts-ramayan-18-hanuman-rishi-shaap | claim: 2026-12-16 facts by run 49724574159.1 at 2026-12-16T05:59:19.181Z
