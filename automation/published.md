@@ -819,3 +819,4 @@
 - 2026-12-17-morning-guruvar-vishnu | youtube: https://youtube.com/shorts/HzIdih8oUUw (public at 2026-12-17T00:30:00.000Z) | status variant, made 16 Dec 11:13 IST | social: fb: https://www.facebook.com/reel/1336492735276191 (scheduled 2026-12-17T00:30:00.000Z) | ig: pending 2026-12-17T00:30:00.000Z
 - 2026-12-16-facts-ramayan-18-hanuman-rishi-shaap | claim: 2026-12-16 facts by run 49724574159.1 at 2026-12-16T05:59:19.181Z
 - 2026-12-16-facts-ramayan-18-hanuman-rishi-shaap | youtube: https://youtube.com/shorts/6KH53wnzkE8 (public at 2026-12-17T06:00:00.000Z) | facts ramayan/illustrated, 28 s, made 16 Dec 11:29 IST | social: fb: https://www.facebook.com/reel/1700186941690219 (scheduled 2026-12-16T11:30:00.000Z) | ig: pending 2026-12-16T11:30:00.000Z
+- 2026-12-16-shyamvachan-shyam-baba-anmol-vachan | instagram: https://www.instagram.com/reel/DhAEgbWhsDL/
