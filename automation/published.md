@@ -809,3 +809,4 @@
 - 2026-12-16-morning-budhvar-ganesh | instagram: https://www.instagram.com/reel/Dg_UcZ6utD6/
 - 2026-12-16-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/Dg_X4GkvAey/
 - 2026-12-16-shyamkripa-shyam-baba-kripa | instagram: https://www.instagram.com/reel/Dg_bT11MXb3/
+- 2026-12-16-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/Dg_lnVogWhv/
