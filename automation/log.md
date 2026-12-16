@@ -297,3 +297,4 @@
 2026-12-17 | morning | 2026-12-17-morning-guruvar-vishnu | Thursday Vishnu ji | Day status Short "Thursday Vishnu ji Status" (12-20 s loop, download link), public 06:00 IST
 2026-12-16 | facts | 2026-12-16-facts-ramayan-18-hanuman-rishi-shaap | Hanuman ji | Ramayan Tathya 18/60: Rishiyon ke shaap se Hanuman ji apna bal bhool gaye; keerti yaad dilane par bal badhega (Uttar Kand, Sarga 36) (variant ramayan, art illustrated, 28 s)
 2026-12-17 | shyamdaily | 2026-12-17-shyamdaily-khatu-shyam-darshan | Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani) | Daily darshan status Short "Haare ka Sahara Shyam Baba Status" (12-20 s loop, real pandal stills, download link), public 06:30 IST2026-12-17T06:30
+2026-12-17 | shyamkripa | 2026-12-17-shyamkripa-shyam-baba-kripa | Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani) | Daily darshan status Short "Shyam Sarkar Status" (12-20 s loop, real pandal stills, download link), public 07:00 IST2026-12-17T07:00
