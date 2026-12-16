@@ -1,0 +1,88 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "illustrated",
+  "release": "2026-12-16",
+  "publish_at": "17:00",
+  "topic": "ramayan-18-hanuman-rishi-shaap",
+  "slug": "2026-12-16-facts-ramayan-18-hanuman-rishi-shaap",
+  "title": "Hanuman ji aur bal ka shaap",
+  "kicker": "Ramayan Tathya 18/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Ram",
+  "style": "warm hand-drawn devotional illustration, clean outlines, soft golden light, expressive faces, rich warm colours, no text, no letters, no writing",
+  "hook": "Hanuman ji apna bal kyon bhool gaye?",
+  "cover": "हनुमान जी का शाप",
+  "cover_lines": ["हनुमान जी", "का शाप"],
+  "source": "Valmiki Ramayan, Uttar Kand, Sarga 36",
+  "deity": "Hanuman ji",
+  "summary": "Ramayan Tathya 18/60: Rishiyon ke shaap se Hanuman ji apna bal bhool gaye; keerti yaad dilane par bal badhega (Uttar Kand, Sarga 36)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Hanuman ji in traditional vanara form, orange-vermilion body, golden mukut, gada on his shoulder, clean-shaven vanara face, no beard, thoughtful gentle eyes, soft golden light, respectful framing, no text",
+      "tts": "क्या आप जानते हैं? हनुमान जी अपना बल क्यों भूल गए थे?",
+      "sub": "Kya aap jaante hain? Hanuman ji apna bal kyon bhool gaye the?",
+      "motion": "in",
+      "animate": "golden light shimmers softly around his face"
+    },
+    {
+      "beat": "fact",
+      "prompt": "child Hanuman ji, a playful little vanara boy with golden mukut, clean-shaven vanara face, no beard, playfully scattering flowers and sacred items near a peaceful forest hermitage while calm rishis look on, soft golden light, gentle and respectful, no text",
+      "tts": "बचपन में हनुमान जी की चंचलता से ऋषि परेशान थे।",
+      "sub": "Bachpan mein Hanuman ji ki chanchalta se rishi pareshan the.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "wise rishis with matted hair and saffron robes seated in a forest hermitage, one raising a hand in blessing-like gesture toward young Hanuman ji, who stands with folded hands, clean-shaven vanara face, no beard, soft golden light, dignified, no text",
+      "tts": "ऋषियों के शाप से हनुमान जी अपना बल भूल गए।",
+      "sub": "Rishiyon ke shaap se Hanuman ji apna bal bhool gaye.",
+      "motion": "in",
+      "animate": "soft light drifts across the hermitage"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Hanuman ji in traditional vanara form with golden mukut, clean-shaven vanara face, no beard, standing calm at the sea shore at dawn as a friendly voice reminds him of his glory, his body glowing with rising golden strength, devotional and dignified, no text",
+      "tts": "शाप यह था कि जब कोई उनकी कीर्ति याद दिलाएगा, तब उनका बल बढ़ जाएगा।",
+      "sub": "Shaap yeh tha ki jab koi unki keerti yaad dilayega, tab unka bal badh jaayega.",
+      "motion": "out"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Uttar Kand, Sarga 36",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के उत्तरकांड में है।",
+      "sub": "Valmiki Ramayan, Uttar Kand, Sarga 36",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "a glowing brass diya beside an open palm-leaf manuscript and a few white flowers, serene devotional mood, soft divine light, no text, no letters, no writing",
+      "tts": "कभी कभी अपनी शक्ति याद दिलाने के लिए, एक सच्चा साथी चाहिए।",
+      "sub": "Kabhi kabhi apni shakti yaad dilane ke liye ek sachcha saathi chahiye.",
+      "motion": "in",
+      "animate": "the diya flame flickers softly"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री राम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Shri Ram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Valmiki Ramayan, Uttar Kand, Sarga 36 (heritage.iitk.ac.in VRAM 7.36.31-35, verse text read with scripts/ramayan-series.mjs verse): Hanuman, powerful and protected by boons, keeps crossing limits; sages of the Bhrigu and Angiras lines, angered, curse him (7.36.34). In 7.36.35 they say he troubles them relying on his strength, he will not know it for a long time, and when his fame is recalled to him, his strength will grow (yada te smaryate kirtis tada te vardhate balam). The wisdomlib Shastri translation of the chapter gives the same: he will be unaware of his powers for a long time and will wield them when reminded. The curse is told in the voice of Agastya to Shri Ram.",
+      "source": "Valmiki Ramayan, Uttar Kand, Sarga 36",
+      "sources": ["https://heritage.iitk.ac.in/VRAM/7.36.35", "https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 18/60: Bal kyon bhoole | रामायण तथ्य 18: हनुमान जी का शाप #Shorts",
+  "youtube_description": "Hanuman ji ki katha: Ramayan Tathya 18/60, Hanuman ji apna bal kyon bhool gaye the?\nValmiki Ramayan ke anusaar bachpan ki chanchalta se pareshan rishiyon ne shaap diya ki jab koi unki keerti yaad dilayega, tab unka bal badh jaayega.\nवाल्मीकि रामायण, उत्तरकांड: हनुमान जी और ऋषियों का शाप।\nSource: Valmiki Ramayan, Uttar Kand, Sarga 36\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Shri Ram 🙏\n#ramayan #facts #hanumanji #hanumanjikikatha",
+  "youtube_tags": "Hanuman ji ki katha, हनुमान जी की कथा, Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Hanuman, हनुमान, Valmiki Ramayan, उत्तरकांड, Ramayan Tathya",
+  "instagram_caption": "Hanuman ji ki katha: Hanuman ji apna bal kyon bhool gaye the? Valmiki Ramayan ke anusaar bachpan ki chanchalta se rishi pareshan the, aur shaap tha ki keerti yaad dilane par unka bal badh jaayega (Uttar Kand, Sarga 36). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiShriRam #HanumanJi #RamayanFacts",
+  "facebook_caption": "जय श्री राम 🙏 हनुमान जी की कथा: क्या आप जानते थे कि हनुमान जी अपना बल क्यों भूल गए थे?\nवाल्मीकि रामायण, उत्तरकांड का प्रसंग।\nValmiki Ramayan, Uttar Kand, Sarga 36.\n#ShreeRam #JaiShriRam #Bhakti"
+}
