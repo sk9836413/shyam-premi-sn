@@ -1,0 +1,180 @@
+{
+  "slug": "2026-12-16-noon-eklingji-udaipur",
+  "format": "dialogue",
+  "title": "Eklingji Mandir Udaipur",
+  "kicker": "Dadi ki Kahani",
+  "playlist": "Mandir Itihas",
+  "temple": "eklingji",
+  "next": "Kaila Devi, Karauli",
+  "deity": "Eklingji Mandir, Udaipur (Mandir series, Shiv ji)",
+  "summary": "Eklingji Mandir Udaipur: Kailashpuri ka chaar mukh wala Shivling, Bappa Rawal ki parampara, Mewar ke Diwan Eklingji (manyata); agla: Kaila Devi, Karauli",
+  "hook": "Eklingji ke chaar mukh kyun?",
+  "cover": "एकलिंगजी मंदिर",
+  "style": "stylized 3D animated feature film look, soft warm cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "look": {
+    "setting": "on a cushioned wooden swing in a shaded garden pavilion with scalloped sandstone arches, a small fountain and pink bougainvillea, Mewar palace walls behind",
+    "dadi": "a saffron-yellow Bandhani saree with a red border and a light blue shawl",
+    "chhotu": "a pink kurta with a grey Nehru jacket and cream pyjama",
+    "light": "bright pale-gold noon light with leaf shadows"
+  },
+  "visuals": {
+    "temple": {
+      "prompt": "Front view of the Eklingji temple complex near Udaipur, Rajasthan: a tall layered white-sandstone temple with carved spires and many small shrines around it, warm daylight",
+      "real": true
+    },
+    "murti": {
+      "prompt": "Divine darshan of a black stone four-faced Shivling of Lord Mahadev, garlands of marigold and bilva leaves, brass diyas, warm golden glow, serene mood",
+      "real": false
+    },
+    "bappa": {
+      "prompt": "A noble early medieval Mewar king with a turban and sword standing humbly before a sage at a forest ashram, folded hands, soft golden light",
+      "real": false
+    },
+    "durbar": {
+      "prompt": "A Rajput Maharana in a royal turban sitting on the floor with folded hands before a Shivling in a palace courtyard, lamps glowing, respectful mood",
+      "real": false
+    },
+    "complex": {
+      "prompt": "Old sandstone temple spires and many small carved shrines at golden hour, peaceful courtyard, devotees walking quietly, warm light",
+      "real": true
+    }
+  },
+  "lines": [
+    {
+      "who": "chhotu",
+      "tts": "एकलिंगजी मंदिर में चार मुख वाले महादेव क्यों हैं, दादी?",
+      "sub": "Eklingji mandir mein chaar mukh wale Mahadev kyon hain, Dadi?",
+      "top": "temple"
+    },
+    {
+      "who": "dadi",
+      "tts": "सुनो बेटा, यह मंदिर उदयपुर के पास कैलाशपुरी में है। मेवाड़ का बहुत पुराना धाम।",
+      "sub": "Suno beta, yeh mandir Udaipur ke paas Kailashpuri mein hai. Mewar ka bahut purana dham.",
+      "top": "temple"
+    },
+    {
+      "who": "chhotu",
+      "tts": "यहाँ कौन से महादेव हैं?",
+      "sub": "Yahan kaun se Mahadev hain?",
+      "top": "murti"
+    },
+    {
+      "who": "dadi",
+      "tts": "एकलिंगजी, बेटा। काले पत्थर का शिवलिंग है, जिसके चार मुख बताए जाते हैं।",
+      "sub": "Eklingji, beta. Kaale patthar ka Shivling hai, jiske chaar mukh bataye jaate hain.",
+      "top": "murti"
+    },
+    {
+      "who": "chhotu",
+      "tts": "चार मुख? सच में?",
+      "sub": "Chaar mukh? Sach mein?",
+      "top": "murti"
+    },
+    {
+      "who": "dadi",
+      "tts": "हाँ। कहते हैं, चारों दिशाओं की ओर एक-एक मुख है। ज़्यादातर लोग यही बताते हैं।",
+      "sub": "Haan. Kehte hain, charon dishaon ki or ek-ek mukh hai. Zyaadatar log yahi batate hain.",
+      "top": "murti"
+    },
+    {
+      "who": "dadi",
+      "tts": "यहाँ मुख्य मंदिर के चारों ओर और भी कई छोटे मंदिर हैं। सब एक ही परिसर में।",
+      "sub": "Yahan mukhya mandir ke charon or aur bhi kai chhote mandir hain. Sab ek hi parisar mein.",
+      "top": "complex"
+    },
+    {
+      "who": "chhotu",
+      "tts": "तो यह मंदिर बनाया किसने था?",
+      "sub": "To yeh mandir banaya kisne tha?",
+      "top": "bappa"
+    },
+    {
+      "who": "dadi",
+      "tts": "परंपरा है कि आठवीं सदी में बप्पा रावल ने। वे मेवाड़ के प्रसिद्ध राजा थे।",
+      "sub": "Parampara hai ki aathvi sadi mein Bappa Rawal ne. Ve Mewar ke prasiddh raja the.",
+      "top": "bappa"
+    },
+    {
+      "who": "chhotu",
+      "tts": "फिर क्या हुआ, दादी?",
+      "sub": "Phir kya hua, Dadi?",
+      "top": "bappa"
+    },
+    {
+      "who": "dadi",
+      "tts": "मान्यता है, एकलिंगजी ही मेवाड़ के असली राजा हैं। महाराणा खुद को उनका दीवान मानते थे।",
+      "sub": "Manyata hai, Eklingji hi Mewar ke asli raja hain. Maharana khud ko unka Diwan mante the.",
+      "top": "durbar"
+    },
+    {
+      "who": "chhotu",
+      "tts": "अरे वाह! राजा भी सेवक?",
+      "sub": "Are wah! Raja bhi sevak?",
+      "top": "durbar"
+    },
+    {
+      "who": "dadi",
+      "tts": "हाँ बेटा। इसीलिए पुराने लेखों में महाराणा खुद को एकलिंगजी का दीवान लिखते थे।",
+      "sub": "Haan beta. Isiliye purane lekhon mein Maharana khud ko Eklingji ka Diwan likhte the.",
+      "top": "durbar"
+    },
+    {
+      "who": "dadi",
+      "tts": "सोचो बेटा, राजा भी सिर झुकाकर सेवा करता था। यही तो भक्ति है।",
+      "sub": "Socho beta, raja bhi sir jhukakar seva karta tha. Yahi to bhakti hai.",
+      "top": "durbar"
+    },
+    {
+      "who": "chhotu",
+      "tts": "और मंदिर आज भी वैसा ही है?",
+      "sub": "Aur mandir aaj bhi waisa hi hai?",
+      "top": "complex"
+    },
+    {
+      "who": "dadi",
+      "tts": "नहीं। कहते हैं, पुराना मंदिर टूटा था। बाद में उसे फिर से बनवाया गया।",
+      "sub": "Nahin. Kehte hain, purana mandir toota tha. Baad mein use phir se banwaya gaya.",
+      "top": "complex"
+    },
+    {
+      "who": "chhotu",
+      "tts": "दादी, कल किस मंदिर की कहानी सुनाओगी?",
+      "sub": "Dadi, kal kis mandir ki kahani sunaogi?",
+      "top": "end"
+    },
+    {
+      "who": "dadi",
+      "tts": "कल सुनाऊँगी कैला देवी की कहानी। लाइक, शेयर और सब्सक्राइब करना, बेटा! जय एकलिंगजी!",
+      "sub": "Kal sunaungi Kaila Devi ki kahani. Like, Share aur Subscribe karna, beta! Jai Eklingji!",
+      "top": "end"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Eklingji temple is at Kailashpuri near Udaipur, Rajasthan, dedicated to Shiva as Eklingji, the ruling deity of Mewar",
+      "sources": [
+        "https://livehistoryindia.com/story/monuments/shri-eklingji-the-maharanas-in-the-service-of-god",
+        "https://tourmyindia.com/states/rajasthan/eklingji-temple-udaipur.html"
+      ]
+    },
+    {
+      "claim": "Tradition credits Bappa Rawal with the first temple in the 8th century (Ekalinga Mahatmya); the Mewar rulers called themselves Diwan of Eklingji; the main image is described as a four-faced black Shivling (some sources say five)",
+      "sources": [
+        "https://livehistoryindia.com/story/monuments/shri-eklingji-the-maharanas-in-the-service-of-god",
+        "https://bharatdiscovery.org/india/एकलिंगजी_उदयपुर"
+      ]
+    },
+    {
+      "claim": "The original temple was destroyed and later rebuilt and repaired by various rulers",
+      "sources": [
+        "https://bharatdiscovery.org/india/एकलिंगजी_उदयपुर",
+        "https://tourmyindia.com/states/rajasthan/eklingji-temple-udaipur.html"
+      ]
+    }
+  ],
+  "youtube_title": "Eklingji ki Kahani, Udaipur | एकलिंगजी की कहानी #Shorts",
+  "youtube_description": "Eklingji Mandir Udaipur ki kahani: Dadi aur Chhotu ki baatcheet. Kailashpuri ka chaar mukh wala Shivling, Bappa Rawal ki parampara aur Mewar ke Diwan Eklingji (manyata).\nएकलिंगजी मंदिर उदयपुर की कहानी, दादी और छोटू की ज़ुबानी।\nहर हर महादेव 🙏\nJai Shree Shyam 🙏\nChitra AI dwara banaye gaye hain (sanketik). Awaaz aur animation AI se.\nPasand aaye to Like, Share aur Subscribe karein.\n#Eklingji #Udaipur #Mahadev #DadiChhotu",
+  "youtube_tags": "Eklingji Mandir, एकलिंगजी मंदिर, Eklingji ki kahani, एकलिंगजी की कहानी, Eklingji temple Udaipur history, एकलिंगजी मंदिर उदयपुर इतिहास, Kailashpuri Udaipur, Bappa Rawal, बप्पा रावल, Dadi aur Chhotu, Mandir Itihas, Shyam Premi SN",
+  "instagram_caption": "Eklingji Mandir ki kahani! Chhotu ne Dadi se poochha.\nChaar mukh wala Shivling aur Mewar ke Diwan Eklingji (manyata).\nHar Har Mahadev 🙏\nLike, Share aur Subscribe karein.\n#Eklingji #Udaipur #Mahadev #HarHarMahadev #DadiChhotu",
+  "facebook_caption": "हर हर महादेव 🙏 क्या आपने कभी उदयपुर के एकलिंगजी मंदिर के दर्शन किए हैं?\nदादी और छोटू की बातचीत में एकलिंगजी मंदिर की परंपरा और मेवाड़ के दीवान की मान्यता।\n#Mahadev #HarHarMahadev #Eklingji"
+}

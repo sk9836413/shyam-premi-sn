@@ -811,3 +811,4 @@
 - 2026-12-16-shyamkripa-shyam-baba-kripa | instagram: https://www.instagram.com/reel/Dg_bT11MXb3/
 - 2026-12-16-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/Dg_lnVogWhv/
 - 2026-12-16-noon-eklingji-udaipur | claim: 2026-12-16 noon by run 49720543572.1 at 2026-12-16T04:53:09.665Z
+- 2026-12-16-noon-eklingji-udaipur | youtube: https://youtube.com/shorts/9J-YVZiZtF0 (public at 2026-12-16T09:30:00.000Z) | social: fb: https://www.facebook.com/388779648425633/videos/1141585835409328 (scheduled 2026-12-16T09:30:00.000Z) | ig: pending 2026-12-16T09:30:00.000Z | dialogue stills, lip-synced 0/18, 94 s
