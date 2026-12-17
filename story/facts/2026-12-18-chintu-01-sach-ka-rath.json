@@ -1,0 +1,165 @@
+{
+  "format": "facts",
+  "series": "chintu",
+  "variant": "chintu",
+  "slot": "chintu",
+  "art": "3d",
+  "release": "2026-12-18",
+  "publish_at": "20:30",
+  "topic": "chintu-01-sach-ka-rath",
+  "slug": "2026-12-18-chintu-01-sach-ka-rath",
+  "title": "Chintu ka Homework",
+  "kicker": "Chintu Kahani 1",
+  "playlist": "Chintu Ki Seekh",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "soft 3D animated family-film look of our own design, rounded friendly characters with big expressive eyes and gentle smiles, warm cinematic light, cozy modern Indian home, no text, no letters, no writing",
+  "hook": "Chintu ka Homework",
+  "cover": "चिंटू का होमवर्क",
+  "source": "Mahabharat, Drona Parva",
+  "deity": "Yudhishthir",
+  "summary": "Chintu Kahani 1: Chintu ne homework ka aadha jhooth bola; Mummy ne Yudhishthir ke rath ki katha sunayi; sabak: aadha jhooth bhi jhooth hai",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "warm close-up of Chintu, a ten-year-old schoolboy, looking guilty and thoughtful, winter afternoon light in a modern Indian home, no text",
+      "tts": "चिंटू ने कहा होमवर्क हो गया, पर सच कुछ और था... फिर मम्मी ने सुनाई एक रथ की कहानी!",
+      "sub": "Chintu ne kaha homework ho gaya, par sach kuch aur tha... phir Mummy ne sunayi ek rath ki kahani!",
+      "motion": "in",
+      "animate": "Chintu blinks and glances aside, soft winter light shifts gently",
+      "speaker": "narrator",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "ghar",
+      "prompt": "Chintu at his study corner pushing a notebook under his pillow, cricket bat by the door, golden winter sun through the window, no text",
+      "tts": "मम्मी, मेरा होमवर्क हो गया!",
+      "sub": "Mummy, mera homework ho gaya!",
+      "motion": "pan",
+      "speaker": "bhakt",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "ghar",
+      "prompt": "Chintu's mother looking at him with a kind smile, a cup of tea in her hand, warm winter evening in the living room, no text",
+      "tts": "अच्छा? सच बता रहे हो, चिंटू?",
+      "sub": "Accha? Sach bata rahe ho, Chintu?",
+      "motion": "in",
+      "speaker": "saathi",
+      "chars": ["saathi", "bhakt"]
+    },
+    {
+      "beat": "mushkil",
+      "prompt": "Chintu holding a school diary with a teacher's note, his mother standing beside him calmly, evening light in the living room, no text",
+      "tts": "मैंने तो आधा ही झूठ बोला था!",
+      "sub": "Maine to aadha hi jhooth bola tha!",
+      "motion": "in",
+      "speaker": "bhakt",
+      "chars": ["bhakt", "saathi"]
+    },
+    {
+      "beat": "mushkil",
+      "prompt": "Chintu's mother sitting beside him on the sofa, gentle smile, hand on his shoulder, warm lamp light, no text",
+      "tts": "आधा झूठ भी झूठ है, बेटा। सुनो एक कहानी।",
+      "sub": "Aadha jhooth bhi jhooth hai, beta. Suno ek kahani.",
+      "motion": "in",
+      "speaker": "saathi",
+      "chars": ["saathi", "bhakt"]
+    },
+    {
+      "beat": "katha",
+      "prompt": "Yudhishthir standing calmly in royal armour beside his golden chariot, kind truthful face, Kurukshetra battlefield far in the background, no gore, golden light, no text",
+      "tts": "युधिष्ठिर कभी झूठ नहीं बोलते थे।",
+      "sub": "Yudhishthir kabhi jhooth nahin bolte the.",
+      "motion": "pan",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "katha",
+      "prompt": "Yudhishthir in royal armour on a golden chariot gliding just above the ground, Kurukshetra battlefield far in the background, no gore, epic golden light, no text",
+      "tts": "युधिष्ठिर का रथ ज़मीन से ऊपर चलता था।",
+      "sub": "Yudhishthir ka rath zameen se upar chalta tha.",
+      "motion": "in",
+      "animate": "golden chariot glides forward just above the ground, dust swirls softly",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "katha",
+      "prompt": "Chariot wheels of the golden chariot touching the earth, dust rising gently, Yudhishthir looking down in silence, battlefield far away, no gore, no text",
+      "tts": "आधा सच बोलते ही, पहिए ज़मीन से छू गए।",
+      "sub": "Aadha sach bolte hi, pahiye zameen se chhoo gaye.",
+      "motion": "in",
+      "animate": "chariot wheels settle onto the earth and a little dust rises",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "source",
+      "source_line": "Mahabharat, Drona Parva",
+      "prompt": "an old palm-leaf manuscript beside a diya on a wooden desk, calm warm light, no text, no letters, no writing",
+      "tts": "ये प्रसंग महाभारत के द्रोण पर्व में आता है।",
+      "sub": "Mahabharat, Drona Parva",
+      "motion": "out",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "badlav",
+      "reveal": true,
+      "prompt": "Chintu hugging his mother, sorry and relieved, then taking his notebook out from under the pillow, warm evening light, no text",
+      "tts": "मम्मी, मैंने सच नहीं बोला। सॉरी!",
+      "sub": "Mummy, maine sach nahin bola. Sorry!",
+      "motion": "in",
+      "animate": "Chintu hugs his mother and she gently pats his head",
+      "speaker": "bhakt",
+      "chars": ["bhakt", "saathi"]
+    },
+    {
+      "beat": "badlav",
+      "prompt": "Chintu smiling at his mother and asking playfully, school van visible through the window, bright morning light, no text",
+      "tts": "मम्मी, क्या हमारी स्कूल वैन भी ज़मीन छुएगी?",
+      "sub": "Mummy, kya hamari school van bhi zameen chhuegi?",
+      "motion": "in",
+      "speaker": "bhakt",
+      "chars": ["bhakt", "saathi"]
+    },
+    {
+      "beat": "sabak",
+      "moral": true,
+      "prompt": "Chintu's school bag and a finished homework notebook on a study table with a diya beside it, soft morning light, peaceful still life, no text",
+      "tts": "सीख: आधा झूठ भी झूठ ही होता है, सच हमेशा पूरा बोलो।",
+      "sub": "Sabak: aadha jhooth bhi jhooth hi hota hai, sach hamesha poora bolo.",
+      "motion": "in",
+      "speaker": "narrator"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री कृष्ण! बचपन का कौन सा छोटा सा झूठ आपको आज भी याद है? लाइक, शेयर, सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna! Bachpan ka kaun sa chhota sa jhooth aapko aaj bhi yaad hai? Like, Share, Subscribe karein.",
+      "speaker": "narrator"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Mahabharat war (Drona Parva), Yudhishthir, known for not lying, tells Drona that Ashwatthama is dead and murmurs 'the elephant', a half-truth; his chariot, which had stayed a little above the ground, then touches the earth. Tellings differ on the exact height.",
+      "source": "Mahabharat, Drona Parva",
+      "sources": [
+        "https://www.ambuda.org/proofing/mahabharata-condensed-in-the-poet-s-own-words/354/revision/10464",
+        "https://hindutone.com/stories/yudhishthira-ashwatthama-half-truth/"
+      ]
+    }
+  ],
+  "youtube_title": "Chintu ka Homework | चिंटू का होमवर्क | Chintu Kahani 1 #Shorts",
+  "youtube_description": "Moral story in hindi cartoon: Chintu ne kaha homework ho gaya, par sach kuch aur tha. Phir Mummy ne sunayi Yudhishthir ke rath ki katha.\nबच्चों की कहानी: आधा झूठ भी झूठ ही होता है, सच हमेशा पूरा बोलो।\nSource: Mahabharat, Drona Parva\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi kahaniyon ke liye Like, Share aur Subscribe karein.\n#bhakti #kahani #chintukiseekh #bachonkikahani",
+  "youtube_tags": "moral story in hindi cartoon, moral story in hindi short, bachon ki kahani, बच्चों की कहानी, बच्चों की कहानी हिंदी, chintu ki seekh, चिंटू की सीख, yudhishthir ka rath, mahabharat ki kahani, sach bolo",
+  "instagram_caption": "Moral story in hindi cartoon: Chintu ne kaha homework ho gaya, par sach kuch aur tha... phir Mummy ne sunayi Yudhishthir ke rath ki katha. Sabak: aadha jhooth bhi jhooth hi hota hai, sach hamesha poora bolo.\n#ChintuKiSeekh #BachonKiKahani #Mahabharat #Kahani",
+  "facebook_caption": "बच्चों की कहानी: चिंटू का होमवर्क और युधिष्ठिर के रथ की कथा (महाभारत, द्रोण पर्व)। बचपन का कौन सा छोटा सा झूठ आपको आज भी याद है?\nSabak: aadha jhooth bhi jhooth hi hota hai, sach hamesha poora bolo.\n#ChintuKiSeekh #BachonKiKahani #Kahani",
+  "characters": {
+    "bhakt": "Chintu, a cute ten-year-old Indian schoolboy in 3D animated style, warm brown skin, neat short black hair, big round expressive brown eyes, a friendly round face, a light blue school shirt",
+    "saathi": "Chintu's mother, a kind Indian woman of about thirty-five in 3D animated style, warm brown skin, black hair in a neat bun, a small red bindi, a gentle smile, a simple green cotton saree"
+  },
+  "cast": {
+    "bhagwan": "bhagwan",
+    "bhakt": "child",
+    "saathi": "female"
+  }
+}
