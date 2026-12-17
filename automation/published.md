@@ -851,3 +851,4 @@
 - 2026-12-17-shyamkripa-shyam-baba-kripa | instagram: https://www.instagram.com/reel/DhCAGmMPcZQ/
 - 2026-12-17-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/DhCKaHGIYba/
 - 2026-12-17-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DhCYPT3hJas/
+- 2026-12-17-evening-banke-bihari-vrindavan-emotional | claim: 2026-12-17 evening by run 49981865807.1 at 2026-12-17T05:34:21.477Z
