@@ -860,3 +860,4 @@
 - 2026-12-17-sawaal-07-bura-samay | instagram: https://www.instagram.com/reel/DhC6d8rBKoo/
 - 2026-12-17-facts-ramayan-19-sumitra-seekh | instagram: https://www.instagram.com/reel/DhDExFxtoxJ/
 - 2026-12-17-jab-07-arjun-baan-se-jal | instagram: https://www.instagram.com/reel/DhDLrUpA5MM/
+- 2026-12-18-shyamdaily-khatu-shyam-darshan | claim: 2026-12-18 shyamdaily by run 50061777413.1 at 2026-12-17T13:18:24.506Z
