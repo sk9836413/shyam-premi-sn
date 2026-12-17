@@ -1,0 +1,159 @@
+{
+  "format": "facts",
+  "series": "kahani",
+  "variant": "kahani",
+  "slot": "kahani",
+  "art": "3d",
+  "release": "2026-12-18",
+  "publish_at": "18:00",
+  "topic": "kahani-08-budhiya-kheer",
+  "slug": "2026-12-18-kahani-08-budhiya-kheer",
+  "title": "Budhiya ki Kheer",
+  "kicker": "Bhakt Kahani 8",
+  "playlist": "Bhakt aur Bhagwan Ki Kahani",
+  "voice": "hm_omega",
+  "signoff": "Jai Ganesh",
+  "bed": "devotional",
+  "style": "soft 3D animated family-film look of our own design, rounded friendly characters with big expressive eyes and gentle smiles, warm cinematic golden light, cozy traditional Indian village and temple setting, no text, no letters, no writing",
+  "hook": "Bal Ganesh aur Budhiya Maa ki kheer",
+  "cover": "बुढ़िया की खीर",
+  "source": "Lokkatha: Ganesh vrat katha parampara",
+  "deity": "Ganesh ji / Budhiya Maa",
+  "summary": "Bhakt Kahani 8: Bal Ganesh thode chawal-doodh se kheer banwane aaye; budhiya Maa ne haan kaha; sabak: prem se baantna (lokkatha)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "warm close-up portrait of a kind old village woman smiling at a clay pot of creamy kheer overflowing gently on a chulha, steam rising, golden light, no text",
+      "tts": "बाल गणेश के चुटकी भर चावल से बुढ़िया की खीर कभी ख़त्म न हुई!",
+      "sub": "Bal Ganesh ke chutki bhar chawal se budhiya ki kheer kabhi khatm na hui!",
+      "motion": "in",
+      "animate": "steam curls up slowly from the overflowing kheer pot and the chulha fire flickers softly",
+      "speaker": "narrator",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "bhakt",
+      "prompt": "a tiny mud hut at the edge of a village, the old woman sweeping her courtyard and folding her hands before a small Ganesh idol, marigold and a brass diya, no text",
+      "tts": "एक गरीब बुढ़िया माई रोज़ गणेश जी को प्रेम से याद करती थीं।",
+      "sub": "Ek gareeb budhiya Maa roz Ganesh ji ko prem se yaad karti thin.",
+      "motion": "pan",
+      "speaker": "narrator",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "bhakt",
+      "prompt": "the old woman with folded hands before the small Ganesh idol in her hut, a single diya burning, her face humble and loving, no text",
+      "tts": "गणेश जी महाराज, मेरे पास कुछ नहीं है, बस मेरा प्रेम है।",
+      "sub": "Ganesh ji Maharaj, mere paas kuchh nahin hai, bas mera prem hai.",
+      "motion": "in",
+      "speaker": "bhakt",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "bhog",
+      "prompt": "a little elephant-headed boy-god Ganesh with a soft golden glow walking through a village lane, holding a little rice in one palm and a little milk in a small cup, village houses around, no text",
+      "tts": "लोककथा के अनुसार, बाल गणेश थोड़े चावल और दूध लेकर गाँव आए। वे खीर बनवाना चाहते थे।",
+      "sub": "Lokkatha ke anusaar, Bal Ganesh thode chawal aur doodh lekar gaon aaye. Ve kheer banwana chahte the.",
+      "motion": "in",
+      "animate": "the little Ganesh walks forward and the soft glow around him shimmers",
+      "speaker": "narrator",
+      "chars": ["bhagwan"]
+    },
+    {
+      "beat": "bhog",
+      "prompt": "little elephant-headed boy-god Ganesh standing politely before a village doorway, holding out the rice and milk, gentle smile, soft glow, no text",
+      "tts": "क्या कोई मेरे लिए खीर बना देगा?",
+      "sub": "Kya koi mere liye kheer bana dega?",
+      "motion": "in",
+      "speaker": "bhagwan",
+      "chars": ["bhagwan"]
+    },
+    {
+      "beat": "pariksha",
+      "prompt": "a laughing village woman at her doorway pointing at the tiny handful of rice in the hands of little elephant-headed Ganesh, neighbours smiling behind her, daylight, no text",
+      "tts": "इतने से चावल और दूध में भी कहीं खीर बनती है?",
+      "sub": "Itne se chawal aur doodh mein bhi kahin kheer banti hai?",
+      "motion": "pan",
+      "speaker": "saathi",
+      "chars": ["saathi", "bhagwan"]
+    },
+    {
+      "beat": "pariksha",
+      "prompt": "the old woman smiling warmly at little Ganesh, taking his rice and milk with both hands, her face full of kindness, mud hut doorway, no text",
+      "tts": "हाँ बेटा, क्यों नहीं! थोड़ा ही सही, मैं प्रेम से बना दूँगी।",
+      "sub": "Haan beta, kyon nahin! Thoda hi sahi, main prem se bana dungi.",
+      "motion": "in",
+      "speaker": "bhakt",
+      "chars": ["bhakt", "bhagwan"]
+    },
+    {
+      "beat": "payoff",
+      "reveal": true,
+      "prompt": "a clay pot overflowing with creamy white kheer on the chulha, the old woman astonished with hands on her cheeks, golden divine glow around the pot, no text",
+      "tts": "कहते हैं, खीर बढ़ती गई और बर्तन भर कर छलकने लगा!",
+      "sub": "Kehte hain, kheer badhti gayi aur bartan bhar kar chhalakne laga!",
+      "motion": "in",
+      "animate": "creamy kheer swells and gently overflows the rim of the clay pot while golden light glows",
+      "speaker": "narrator",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "payoff",
+      "prompt": "little elephant-headed Ganesh with a soft golden glow happily accepting a leaf bowl of kheer from the old woman, village children gathering at her courtyard, warm evening light, no text",
+      "tts": "बुढ़िया ने सबको प्रेम से खीर बाँटी, और बाल गणेश ने उसे बड़े प्रेम से स्वीकार किया।",
+      "sub": "Budhiya ne sabko prem se kheer baanti, aur Bal Ganesh ne use bade prem se sweekar kiya.",
+      "motion": "in",
+      "speaker": "narrator",
+      "chars": ["bhagwan", "bhakt"]
+    },
+    {
+      "beat": "source",
+      "source_line": "Lokkatha: Ganesh vrat katha parampara",
+      "prompt": "a quiet village lane at dusk with a small Ganesh shrine decorated with marigolds and a glowing diya, calm and devotional, no text, no letters, no writing",
+      "tts": "यह लोककथा गणेश जी की व्रत कथा की परंपरा में सुनाई जाती है।",
+      "sub": "Lokkatha: Ganesh vrat katha parampara",
+      "motion": "out",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "sabak",
+      "moral": true,
+      "prompt": "a simple clay bowl of kheer with a marigold and a small diya beside a tiny Ganesh idol, soft warm light, peaceful devotional still life, no text",
+      "tts": "सीख: जो प्रेम से थोड़ा भी बाँटता है, भगवान उसका भंडार भर देते हैं।",
+      "sub": "Sabak: jo prem se thoda bhi baantta hai, Bhagwan uska bhandaar bhar dete hain.",
+      "motion": "in",
+      "speaker": "narrator"
+    },
+    {
+      "endcard": true,
+      "tts": "जय गणेश! क्या आपके घर में भी गणेश जी की कोई ऐसी कथा सुनाई जाती है? ऐसी भक्त कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Ganesh! Kya aapke ghar mein bhi Ganesh ji ki aisi katha sunai jaati hai? Like, Share, Subscribe karein.",
+      "speaker": "narrator"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the folk tradition, Ganesh ji comes as a little boy with a little rice and milk and asks villagers to cook kheer; many laugh or refuse, a poor old woman agrees, the pot keeps filling and overflows far beyond the ingredients, and Ganesh ji accepts the kheer made with love and blesses her. Details differ between tellings.",
+      "source": "Lokkatha: Ganesh vrat katha parampara",
+      "sources": [
+        "https://sushmajee.com/ganesh/folk-tales/f2-kheer-1.htm",
+        "https://talesoldnnew.blogspot.com/2025/09/ganeshji-ki-kheer-tale-of-humble.html"
+      ]
+    }
+  ],
+  "youtube_title": "Ganesh ji ki katha: Budhiya ki Kheer | बुढ़िया की खीर | Bhakt Kahani 8 #Shorts",
+  "youtube_description": "Ganesh ji ki katha: Bal Ganesh thode chawal aur doodh lekar kheer banwane aaye. Sab hanse, sirf ek budhiya Maa ne haan kaha.\nबुढ़िया की खीर: जो प्रेम से थोड़ा भी बाँटता है, भगवान उसका भंडार भर देते हैं।\nSource: Lokkatha: Ganesh vrat katha parampara\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi bhakt kathaon ke liye Like, Share aur Subscribe karein. Jai Ganesh 🙏\n#bhakti #kahani #ganesh #ganeshjikikatha",
+  "youtube_tags": "Ganesh ji ki katha, गणेश जी की कथा, Ganesh ji ki kheer, गणेश जी की खीर, budhiya ki kheer, बुढ़िया की खीर, bhakt aur bhagwan ki kahani, भक्त और भगवान की कहानी, bhakti kahani, भक्ति कहानी, Ganesh vrat katha, गणेश व्रत कथा",
+  "instagram_caption": "Ganesh ji ki katha: Bal Ganesh ke chutki bhar chawal se budhiya ki kheer kabhi khatm na hui! Ek lokkatha jo sikhati hai: jo prem se thoda bhi baantta hai, Bhagwan uska bhandaar bhar dete hain.\nJai Ganesh 🙏\n#Ganesh #GaneshJi #Bhakti #BhaktKahani",
+  "facebook_caption": "जय गणेश 🙏 गणेश जी की कथा: बुढ़िया की खीर की यह लोककथा क्या आपके घर में भी सुनाई जाती है?\nबाल गणेश थोड़े चावल और दूध लेकर आए, सब हँसे, पर एक बुढ़िया माई ने प्रेम से खीर बना दी।\nSabak: jo prem se thoda bhi baantta hai, Bhagwan uska bhandaar bhar dete hain.\n#JaiGanesh #Bhakti #BhaktKahani",
+  "characters": {
+    "bhakt": "Budhiya Maa, a small round-faced old village woman with big kind eyes, white hair in a bun, simple faded green cotton saree, gentle smile",
+    "bhagwan": "Bal Ganesh, a cute chubby little boy-god with a gentle elephant head and big kind eyes, red dhoti, soft golden divine glow",
+    "saathi": "a plump laughing village woman with a bright pink saree, bangles and a long black braid"
+  },
+  "cast": {
+    "bhakt": "old-female",
+    "bhagwan": "bal-bhagwan",
+    "saathi": "female"
+  }
+}

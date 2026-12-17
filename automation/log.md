@@ -315,3 +315,4 @@
 2026-12-18 | shyamsandhya | 2026-12-18-shyamsandhya-khatu-shyam-sandhya-darshan | Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani) | Daily darshan status Short "Shyam Baba Jyot Darshan Status" (12-20 s loop, real pandal stills, download link), public 21:00 IST2026-12-18T21:00
 2026-12-18 | morning | 2026-12-18-morning-shukravar-lakshmi | Shukravar Maa Lakshmi | Day status Short "Shukravar Maa Lakshmi Status" (12-20 s loop, download link), public 06:00 IST
 2026-12-18 | facts | 2026-12-18-facts-ramayan-20-ravan-tej | Hanuman ji / Ravan | Ramayan Tathya 20/60: Ravan ka tej dekh Hanuman ji ne socha, adharm na hota to yeh devlok ka rakshak hota (Sundar Kand) (variant ramayan, art illustrated, 32 s)
+2026-12-18 | kahani | 2026-12-18-kahani-08-budhiya-kheer | Ganesh ji / Budhiya Maa | Bhakt Kahani 8: Bal Ganesh thode chawal-doodh se kheer banwane aaye; budhiya Maa ne haan kaha; sabak: prem se baantna (lokkatha) (variant kahani, art 3d, 69 s)
