@@ -883,3 +883,4 @@
 - 2026-12-18-sawaal-08-dosh-kiska | youtube: https://youtube.com/shorts/n4HJ456n3Tw (public at 2026-12-18T04:30:00.000Z) | facts sawaal/cinematic, 32 s, made 17 Dec 20:45 IST | social: fb: https://www.facebook.com/reel/1608455504653739 (scheduled 2026-12-18T10:00:00.000Z) | ig: pending 2026-12-18T10:00:00.000Z
 - 2026-12-17-shyamsandhya-khatu-shyam-sandhya-darshan | instagram: https://www.instagram.com/reel/DhDgO8QTfQm/
 - 2026-12-18-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 17 Dec 21:50 IST
+- 2026-12-18-chintu-01-sach-ka-rath | claim: 2026-12-18 chintu by run 50099596772.1 at 2026-12-17T17:06:53.079Z
