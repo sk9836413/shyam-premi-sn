@@ -1,0 +1,88 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "illustrated",
+  "release": "2026-12-18",
+  "publish_at": "17:00",
+  "topic": "ramayan-20-ravan-tej",
+  "slug": "2026-12-18-facts-ramayan-20-ravan-tej",
+  "title": "Ravan ka tej",
+  "kicker": "Ramayan Tathya 20/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Ram",
+  "style": "traditional Indian devotional illustration, soft painterly storybook style, warm golden light, rich colours, modest respectful framing, no text, no letters, no writing",
+  "hook": "Ravan ka tej dekh Hanuman ji ne kya socha?",
+  "cover": "रावण का तेज",
+  "cover_lines": ["रावण", "का तेज"],
+  "source": "Valmiki Ramayan, Sundar Kand, Sarga 49",
+  "deity": "Hanuman ji / Ravan",
+  "summary": "Ramayan Tathya 20/60: Ravan ka tej dekh Hanuman ji ne socha, adharm na hota to yeh devlok ka rakshak hota (Sundar Kand)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Hanuman ji in traditional vanara form, orange-vermilion body, golden mukut, clean-shaven vanara face, no beard, gazing thoughtfully ahead with wonder, a grand royal court glowing with golden light behind him, respectful framing, no text",
+      "tts": "रावण को देखकर हनुमान जी ने मन में क्या कहा?",
+      "sub": "Ravan ko dekhkar Hanuman ji ne man mein kya kaha?",
+      "motion": "in",
+      "animate": "golden court lamplight flickers softly behind him"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Ravan seated regally on a grand crystal throne in his royal assembly hall, golden crown, rich robes, ministers standing around, factual and dignified depiction, warm golden light, no text",
+      "tts": "रावण की सभा में हनुमान जी उसका तेज देखकर चकित हुए।",
+      "sub": "Ravan ki sabha mein Hanuman ji uska tej dekhkar chakit hue.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Hanuman ji in traditional vanara form, orange-vermilion, gada, golden mukut, clean-shaven vanara face, no beard, standing in the royal hall with a thoughtful, amazed expression, soft golden light, respectful, no text",
+      "tts": "उन्होंने सोचा, अहो रूप, अहो धैर्य, अहो तेज!",
+      "sub": "Unhone socha, aho roop, aho dhairya, aho tej!",
+      "motion": "in",
+      "animate": "soft light shimmers across the hall"
+    },
+    {
+      "beat": "fact",
+      "prompt": "a regal king on a throne seen in warm golden light, beside him the heavenly realm of the devas with soft clouds and a radiant sky, symbolic and dignified, no text",
+      "tts": "यदि इसमें अधर्म प्रबल न होता, तो यह इंद्र सहित देवलोक का भी रक्षक हो सकता था।",
+      "sub": "Yadi isme adharm prabal na hota, to yeh Indra sahit devlok ka bhi rakshak ho sakta tha.",
+      "motion": "out"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Sundar Kand, Sarga 49",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के सुंदरकांड में है।",
+      "sub": "Valmiki Ramayan, Sundar Kand, Sarga 49",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "a brass diya with a steady flame and a few white flowers on a simple altar, serene devotional mood, soft divine light, no text, no letters, no writing",
+      "tts": "गुण कितने भी बड़े हों, अधर्म उन्हें नष्ट कर देता है।",
+      "sub": "Gun kitne bhi bade hon, adharm unhe nasht kar deta hai.",
+      "motion": "in",
+      "animate": "the diya flame flickers softly"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री राम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Shri Ram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Valmiki Ramayan, Sundar Kand, Sarga 49 (heritage.iitk.ac.in VRAM 5.49.17-18, verse text read with scripts/ramayan-series.mjs verse): Hanuman, seeing Ravana, thinks 'aho rupam aho dhairyam aho sattvam aho dyutih' (5.49.17) and 'yady adharmo na balavan syad ayam rakshaseshvarah, syad ayam suralokasya sashakrasyapi rakshita' (5.49.18). Translation (Rashtriya Sanskrita Vidyapeetham): 'If only this lord of demons was not unrighteous, he could have become even the lord (protector) of gods including Indra.' sanskritdocuments.org's translation of Sarga 49 agrees: he would have been a protector of even the world of celestials together with Indra, had he not been strong in unrighteousness.",
+      "source": "Valmiki Ramayan, Sundar Kand, Sarga 49",
+      "sources": ["https://heritage.iitk.ac.in/VRAM/5.49.18", "https://sanskritdocuments.org/sites/valmikiramayan/sundara/sarga49/sundaraitrans49.htm"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 20/60: Ravan ka tej | रामायण तथ्य 20: रावण का तेज #Shorts",
+  "youtube_description": "Ramayan Tathya 20/60: Ravan ko dekhkar Hanuman ji ne man mein kya kaha?\nValmiki Ramayan ke anusaar Ravan ki sabha mein uska tej dekhkar Hanuman ji chakit hue aur socha, yadi adharm prabal na hota, to yeh devlok ka bhi rakshak ho sakta tha.\nवाल्मीकि रामायण, सुंदरकांड: रावण का तेज देखकर हनुमान जी का विचार।\nSource: Valmiki Ramayan, Sundar Kand, Sarga 49\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Shri Ram 🙏\n#ramayan #facts #hanuman #ravan",
+  "youtube_tags": "Hanuman ji, हनुमान जी, Ravan, रावण, Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, सुंदरकांड, Ramayan Tathya",
+  "instagram_caption": "Ravan ko dekhkar Hanuman ji ne man mein kya kaha? Valmiki Ramayan ke anusaar unhone socha, yadi adharm prabal na hota, to yeh devlok ka bhi rakshak ho sakta tha (Sundar Kand, Sarga 49). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiShriRam #Hanuman #RamayanFacts",
+  "facebook_caption": "जय श्री राम 🙏 रावण को देखकर हनुमान जी ने मन में क्या कहा?\nवाल्मीकि रामायण, सुंदरकांड का प्रसंग।\nValmiki Ramayan, Sundar Kand, Sarga 49.\n#ShreeRam #JaiShriRam #Bhakti"
+}
