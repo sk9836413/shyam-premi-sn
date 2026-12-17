@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-18",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "meenakshi-amman",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/meenakshi-amman/commons-madurai-sri-meenakshi-temple-6863145452-2e1160.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-18T01:00:00.000Z",
+      "igAt": "2026-12-18T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-18-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Shukravar ka din Devi Maa ki aaradhana ke liye khaas mana jaata hai.\nयह मदुरै के मीनाक्षी अम्मन मंदिर के दर्शन हैं, तमिलनाडु।\nDin ki shuruaat Maa Meenakshi ke smaran se karte hain, shanti aur shakti ki prarthana ke saath.\nJai Maa Meenakshi 🪔\nAapne Madurai ya kisi Devi mandir ke darshan kab kiye the?\n\n📷 Photo: Arian Zwegers, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Madurai,_Sri_Meenakshi_Temple_(6863145452).jpg\n\n#MeenakshiAmman #Madurai #JaiMataDi #MataRani #JaiShreeShyam",
+      "fbCaption": "सुप्रभात 🙏 जय माँ मीनाक्षी। क्या आपने कभी मदुरै में मीनाक्षी अम्मन के दर्शन किए हैं?\nशुक्रवार देवी माँ की आराधना का दिन माना जाता है। आज मदुरै के मीनाक्षी अम्मन मंदिर के दर्शन करें।\n\n📷 Photo: Arian Zwegers, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Madurai,_Sri_Meenakshi_Temple_(6863145452).jpg\n\n#MataRani #JaiMataDi #MeenakshiAmman",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1644834760992821",
+        "scheduled": "2026-12-18T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-18T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": "shyam-baba-pandal-darshan",
+      "quote": 18,
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/shyam-baba-pandal-darshan/safed-shringar-05.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-18T03:30:00.000Z",
+      "igAt": "2026-12-18T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-18-2-1.jpg"
+      ],
+      "caption": "Aaj ka vichar 🪔\nकाल करे सो आज कर, आज करे सो अब।\nपल में परलय होएगी, बहुरि करेगा कब॥\n— संत कबीर\nAchchha kaam kal par mat taaliye. Jo karna hai, abhi kijiye.\nUpar Shyam Baba ke pandal ke asli darshan hain, sajavat ke saath.\nAaj aapne kaun sa achchha kaam kal par taala hua hai?\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#JaiShreeShyam #KhatuShyam #AajKaVichar #Kabir #Bhakti",
+      "fbCaption": "आज का विचार 🪔 आज आप इस विचार को अपने जीवन में कैसे उतारेंगे?\n“काल करे सो आज कर, आज करे सो अब। पल में परलय होएगी, बहुरि करेगा कब॥” — संत कबीर\nAchchha kaam kal par mat taaliye. Jo karna hai, abhi kijiye.\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1644834847659479",
+        "scheduled": "2026-12-18T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-18T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
