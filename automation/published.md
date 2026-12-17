@@ -875,3 +875,4 @@
 - 2026-12-17-evening-banke-bihari-vrindavan-emotional | instagram: https://www.instagram.com/reel/DhDSgIUt83Q/
 - 2026-12-18-morning-shukravar-lakshmi | claim: 2026-12-18 morning by run 50061777413.1 at 2026-12-17T13:35:40.272Z
 - 2026-12-18-morning-shukravar-lakshmi | youtube: https://youtube.com/shorts/MG2-xCn5Dzg (public at 2026-12-18T00:30:00.000Z) | status variant, made 17 Dec 19:05 IST | social: fb: https://www.facebook.com/reel/1523813144148218 (scheduled 2026-12-18T00:30:00.000Z) | ig: pending 2026-12-18T00:30:00.000Z
+- 2026-12-18-facts-ramayan-20-ravan-tej | claim: 2026-12-18 facts by run 50061777413.1 at 2026-12-17T13:53:07.775Z
