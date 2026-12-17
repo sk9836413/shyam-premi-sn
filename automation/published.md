@@ -857,3 +857,4 @@
 - 2026-12-18-statusday-happy-gita-jayanti-advance | youtube: https://youtube.com/shorts/C09gGsUzbWE (public at 2026-12-18T02:00:00.000Z) | status variant, made 17 Dec 11:38 IST | social: fb: https://www.facebook.com/reel/1887944482517673 (scheduled 2026-12-18T02:00:00.000Z) | ig: pending 2026-12-18T02:00:00.000Z
 - 2026-12-17-chintu-01-sach-ka-rath | skipped: pronunciation gate (only 1 name position(s) checked (needs 2: the narration names the deity)) 17 Dec 11:52 IST
 - 2026-12-17-shyamvachan-shyam-baba-anmol-vachan | instagram: https://www.instagram.com/reel/DhCpXpShLGS/
+- 2026-12-17-sawaal-07-bura-samay | instagram: https://www.instagram.com/reel/DhC6d8rBKoo/
