@@ -868,3 +868,4 @@
 - 2026-12-18-ranisati-rani-sati-dadi-darshan | youtube: https://youtube.com/shorts/ePCEs3rIeBY (public at 2026-12-18T03:00:00.000Z) | daily darshan Short (ranisati), made 17 Dec 18:51 IST | social: fb: https://www.facebook.com/reel/1483062133428735 (scheduled 2026-12-18T03:00:00.000Z) | ig: pending 2026-12-18T03:00:00.000Z
 - 2026-12-18-dhandhan-tida-gela-dadi-darshan | claim: 2026-12-18 dhandhan by run 50061777413.1 at 2026-12-17T13:23:07.752Z
 - 2026-12-18-dhandhan-tida-gela-dadi-darshan | youtube: https://youtube.com/shorts/sg-VH9sRPlU (public at 2026-12-18T05:00:00.000Z) | daily darshan Short (dhandhan), made 17 Dec 18:53 IST | social: fb: https://www.facebook.com/reel/1187478870321842 (scheduled 2026-12-18T05:00:00.000Z) | ig: pending 2026-12-18T05:00:00.000Z
+- 2026-12-18-shyamvachan-shyam-baba-anmol-vachan | claim: 2026-12-18 shyamvachan by run 50061777413.1 at 2026-12-17T13:24:30.741Z
