@@ -862,3 +862,4 @@
 - 2026-12-17-jab-07-arjun-baan-se-jal | instagram: https://www.instagram.com/reel/DhDLrUpA5MM/
 - 2026-12-18-shyamdaily-khatu-shyam-darshan | claim: 2026-12-18 shyamdaily by run 50061777413.1 at 2026-12-17T13:18:24.506Z
 - 2026-12-18-shyamdaily-khatu-shyam-darshan | youtube: https://youtube.com/shorts/N0fgGqpTekk (public at 2026-12-18T01:00:00.000Z) | daily darshan Short (shyamdaily), made 17 Dec 18:48 IST | social: fb: https://www.facebook.com/reel/4127636330873264 (scheduled 2026-12-18T01:00:00.000Z) | ig: pending 2026-12-18T01:00:00.000Z
+- 2026-12-18-shyamkripa-shyam-baba-kripa | claim: 2026-12-18 shyamkripa by run 50061777413.1 at 2026-12-17T13:19:45.883Z
