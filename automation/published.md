@@ -872,3 +872,4 @@
 - 2026-12-18-shyamvachan-shyam-baba-anmol-vachan | youtube: https://youtube.com/shorts/JzGUxBagHAU (public at 2026-12-18T07:30:00.000Z) | daily darshan Short (shyamvachan), made 17 Dec 18:54 IST | social: fb: https://www.facebook.com/reel/1647861920430113 (scheduled 2026-12-18T07:30:00.000Z) | ig: pending 2026-12-18T07:30:00.000Z
 - 2026-12-18-shyamsandhya-khatu-shyam-sandhya-darshan | claim: 2026-12-18 shyamsandhya by run 50061777413.1 at 2026-12-17T13:25:53.360Z
 - 2026-12-18-shyamsandhya-khatu-shyam-sandhya-darshan | youtube: https://youtube.com/shorts/pRsKz0yCuQY (public at 2026-12-18T03:30:00.000Z) | daily darshan Short (shyamsandhya), made 17 Dec 18:56 IST | social: fb: https://www.facebook.com/reel/1169896549182735 (scheduled 2026-12-18T15:30:00.000Z) | ig: pending 2026-12-18T15:30:00.000Z
+- 2026-12-17-evening-banke-bihari-vrindavan-emotional | instagram: https://www.instagram.com/reel/DhDSgIUt83Q/
