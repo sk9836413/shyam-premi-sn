@@ -877,3 +877,4 @@
 - 2026-12-18-morning-shukravar-lakshmi | youtube: https://youtube.com/shorts/MG2-xCn5Dzg (public at 2026-12-18T00:30:00.000Z) | status variant, made 17 Dec 19:05 IST | social: fb: https://www.facebook.com/reel/1523813144148218 (scheduled 2026-12-18T00:30:00.000Z) | ig: pending 2026-12-18T00:30:00.000Z
 - 2026-12-18-facts-ramayan-20-ravan-tej | claim: 2026-12-18 facts by run 50061777413.1 at 2026-12-17T13:53:07.775Z
 - 2026-12-18-facts-ramayan-20-ravan-tej | youtube: https://youtube.com/shorts/WV-yhZWfhT4 (public at 2026-12-18T06:00:00.000Z) | facts ramayan/illustrated, 32 s, made 17 Dec 19:23 IST | social: fb: https://www.facebook.com/reel/1831107518010403 (scheduled 2026-12-18T11:30:00.000Z) | ig: pending 2026-12-18T11:30:00.000Z
+- 2026-12-18-kahani-08-budhiya-kheer | claim: 2026-12-18 kahani by run 50062362781.1 at 2026-12-17T14:53:33.901Z
