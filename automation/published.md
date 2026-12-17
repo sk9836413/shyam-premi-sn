@@ -854,3 +854,4 @@
 - 2026-12-17-evening-banke-bihari-vrindavan-emotional | claim: 2026-12-17 evening by run 49981865807.1 at 2026-12-17T05:34:21.477Z
 - 2026-12-17-evening-banke-bihari-vrindavan-emotional | youtube: https://youtube.com/shorts/sbBoKD4WJLU (public at 2026-12-18T04:00:00.000Z) | social: fb: https://www.facebook.com/reel/1831225868135205 (scheduled 2026-12-17T13:00:00.000Z) | ig: pending 2026-12-17T13:30:00.000Z
 - 2026-12-18-statusday-happy-gita-jayanti-advance | claim: 2026-12-18 statusday by run 49981865807.1 at 2026-12-17T06:08:03.994Z
+- 2026-12-18-statusday-happy-gita-jayanti-advance | youtube: https://youtube.com/shorts/C09gGsUzbWE (public at 2026-12-18T02:00:00.000Z) | status variant, made 17 Dec 11:38 IST | social: fb: https://www.facebook.com/reel/1887944482517673 (scheduled 2026-12-18T02:00:00.000Z) | ig: pending 2026-12-18T02:00:00.000Z
