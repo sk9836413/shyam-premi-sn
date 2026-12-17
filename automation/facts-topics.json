@@ -7025,6 +7025,90 @@
     "added": "2026-12-16"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-ramcharitmanas-shuruaat",
+   "p": 2,
+   "deity": "ram",
+   "name": "Ramcharitmanas ki shuruaat",
+   "playlist": "Tyohar aur Vrat Kathayein",
+   "label": "scripture",
+   "hook": "Ramcharitmanas kab shuru hui?",
+   "hook_hi": "रामचरितमानस कब शुरू हुई?",
+   "angle": "Tulsidas ji's own opening in Bal Kand gives the start: the Samvat year, the Navami tithi, the weekday and the Chaitra month, and that the katha was first set down in Ayodhya. Tell the date as the text says it, and name it as Tulsidas ji's telling, nothing beyond the text.",
+   "cite": {
+    "work": "TODO: verify (likely Ramcharitmanas, Bal Kand, the opening doha on the Samvat year, Navami and Ayodhya)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "ramcharitmanas",
+    "tulsidas ji"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-17",
+    "refs": [
+     "https://www.youtube.com/shorts/f58-92fQDJY"
+    ],
+    "added": "2026-12-17"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-damodar-ukhal",
+   "p": 2,
+   "deity": "krishna",
+   "name": "Damodar lila: ukhal se bandhe Krishna",
+   "playlist": "Krishna Leela Dham",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Krishna ko ukhal se kyun baandha?",
+   "hook_hi": "कृष्ण को ऊखल से क्यों बाँधा गया?",
+   "angle": "Yashoda maiya, who found her butter stolen, ties the child to the wooden mortar (ukhal) with her rope; the rope falls two fingers short each time she adds more, until the Lord lets himself be bound by her love. Then he drags the mortar between two arjun trees and frees the two sons of Kuber. Tell it as love and grace, not punishment, and say it is the Bhagavata's telling.",
+   "cite": {
+    "work": "TODO: verify (likely Shrimad Bhagavata Purana, Skandh 10, Adhyay 9-10, Damodar lila and the arjun trees)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "damodar lila",
+    "ukhal"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-17",
+    "refs": [
+     "https://www.youtube.com/shorts/CkpYRZq30rQ"
+    ],
+    "added": "2026-12-17"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-ganesh-mahabharat-likha",
+   "p": 2,
+   "deity": "ganesh",
+   "name": "Ganesh ji ka Mahabharat likhna",
+   "playlist": "Ganesh ji ki Kathayein",
+   "label": "scripture",
+   "hook": "Ganesh ji ne Mahabharat kaise likha?",
+   "hook_hi": "गणेश जी ने महाभारत कैसे लिखा?",
+   "angle": "Ved Vyas ji dictated the Mahabharat, and Ganesh ji agreed to write it only if the dictation never paused. Vyas ji set one condition back: he must understand each verse before he wrote it. Tell both conditions as the Adi Parva's telling, and do not add any detail the text does not give.",
+   "cite": {
+    "work": "TODO: verify (likely Mahabharata, Adi Parva, Ganesh as scribe for Ved Vyas and the two conditions)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "ganesh lekhak",
+    "ved vyas"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-17",
+    "refs": [],
+    "added": "2026-12-17"
+   },
+   "status": "idea"
   }
  ]
 }
