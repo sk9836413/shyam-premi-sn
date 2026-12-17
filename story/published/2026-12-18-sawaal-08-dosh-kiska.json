@@ -1,0 +1,138 @@
+{
+  "format": "facts",
+  "series": "sawaal",
+  "variant": "sawaal",
+  "slot": "sawaal",
+  "art": "cinematic",
+  "release": "2026-12-18",
+  "publish_at": "15:30",
+  "topic": "sawaal-08-dosh-kiska",
+  "item": 8,
+  "total": 60,
+  "slug": "2026-12-18-sawaal-08-dosh-kiska",
+  "title": "Doosron ko dosh",
+  "kicker": "Bhakt ka Sawaal",
+  "playlist": "Bhakt ka Sawaal",
+  "voice": "hm_omega",
+  "signoff": "Jai Siya Ram",
+  "bed": "devotional",
+  "style": "hyper-real cinematic devotional art, soft golden light, warm colours, gentle depth, traditional Indian setting, peaceful mood, no text, no letters, no writing",
+  "hook": "",
+  "cover": "दुख का ज़िम्मेदार कौन?",
+  "no_kaggle": true,
+  "no_bhajan": true,
+  "question": "मेरे दुख का ज़िम्मेदार कौन है?",
+  "source": "Shri Ramcharitmanas, Ayodhya Kand 92 (chaupai)",
+  "source_hi": "श्रीरामचरितमानस, अयोध्याकांड 92 (चौपाई)",
+  "deity": "Shri Ram / Hanuman ji",
+  "summary": "Bhakt ka Sawaal 8: Mere dukh ka zimmedar kaun hai? (Shri Ramcharitmanas, Ayodhya Kand 92 (chaupai))",
+  "shloka": {
+    "text": "काहु न कोउ सुख दुख कर दाता। निज कृत करम भोग सबु भ्राता।।",
+    "ref": "Shri Ramcharitmanas, Ayodhya Kand 92 (chaupai)",
+    "ref_hi": "श्रीरामचरितमानस, अयोध्याकांड 92 (चौपाई)",
+    "sources": [
+      "https://heritage.iitk.ac.in/RCM/2.92",
+      "https://manas.gitasupersite.in/ramcharitmanas?tid=2&tid_1=11&tid_2=8&page=0%2C91"
+    ]
+  },
+  "scenes": [
+    {
+      "beat": "question",
+      "card": {
+        "kind": "question",
+        "label": "भक्त का सवाल",
+        "text": "मेरे दुख का ज़िम्मेदार कौन है?"
+      },
+      "tts": "मेरे दुख का ज़िम्मेदार कौन है?",
+      "sub": "Mere dukh ka zimmedar kaun hai?",
+      "prompt": "close-up portrait of Hanuman ji with a clean-shaven vanara face, no beard, saffron-orange complexion, golden crown, folded hands in devotion, soft golden light, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "verse",
+      "shloka": true,
+      "card": {
+        "kind": "verse",
+        "text": "काहु न कोउ सुख दुख कर दाता।\nनिज कृत करम भोग सबु भ्राता।।",
+        "ref": "श्रीरामचरितमानस, अयोध्याकांड 92 (चौपाई)"
+      },
+      "tts": "काहु न कोउ सुख दुख कर दाता। निज कृत करम भोग सबु भ्राता।।",
+      "tts_meaning": "श्रीरामचरितमानस, अयोध्याकांड की चौपाई।",
+      "sub": "Shri Ramcharitmanas, Ayodhya Kand 92 (chaupai)",
+      "prompt": "Shri Ram with a dark blue-grey complexion, golden crown and bow, seated calmly on a rock in a forest at dawn, Hanuman ji with a clean-shaven vanara face, no beard, sitting at his feet with folded hands, no text",
+      "motion": "pan"
+    },
+    {
+      "beat": "meaning",
+      "card": {
+        "kind": "meaning",
+        "label": "मानस का जवाब",
+        "text": "कोई किसी को सुख या दुख नहीं देता। हर इंसान अपने ही किए कर्मों का फल भोगता है।"
+      },
+      "tts": "मानस में तुलसीदास जी लिखते हैं। कोई किसी को सुख या दुख नहीं देता। हर इंसान अपने ही किए कर्मों का फल भोगता है।",
+      "prompt": "a single brass diya glowing in a quiet home temple at dawn with marigold flowers, peaceful devotional mood, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 1,
+            "text": "दूसरों को दोष देने से पहले अपना हिस्सा देखिए।"
+          },
+          {
+            "n": 2,
+            "text": "आज से एक अच्छा काम रोज़ जोड़िए।"
+          }
+        ]
+      },
+      "tts": "पहला, दूसरों को दोष देने से पहले अपना हिस्सा देखिए। दूसरा, आज से एक अच्छा काम रोज़ जोड़िए।",
+      "prompt": "an Indian family lighting a diya together in a home temple in the evening, seen from behind, warm light, peaceful, no text",
+      "motion": "out"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 3,
+            "text": "जो बीत गया उसे सबक बनाइए, बोझ नहीं।"
+          }
+        ]
+      },
+      "tts": "और तीसरा, जो बीत गया उसे सबक बनाइए, बोझ नहीं।",
+      "prompt": "a small Hanuman temple on a green hill at sunrise with a saffron flag fluttering, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "endcard": true,
+      "card": {
+        "kind": "end",
+        "text": "मन हल्का रखिए और प्रभु पर भरोसा रखिए।",
+        "pill": "लाइक · शेयर · सब्सक्राइब 🙏"
+      },
+      "tts": "मन हल्का रखिए और प्रभु पर भरोसा रखिए। जय सिया राम! ऐसे सवाल-जवाब के लिए सब्सक्राइब करें।",
+      "sub": "Jai Siya Ram"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Shri Ramcharitmanas, Ayodhya Kand 92 (chaupai): काहु न कोउ सुख दुख कर दाता। निज कृत करम भोग सबु भ्राता।।",
+      "source": "Shri Ramcharitmanas, Ayodhya Kand 92 (chaupai)",
+      "sources": [
+        "https://heritage.iitk.ac.in/RCM/2.92",
+        "https://manas.gitasupersite.in/ramcharitmanas?tid=2&tid_1=11&tid_2=8&page=0%2C91"
+      ]
+    }
+  ],
+  "youtube_title": "मेरे दुख का ज़िम्मेदार कौन है? 🙏 मानस का जवाब | Bhakt ka Sawaal #Shorts",
+  "youtube_description": "मेरे दुख का ज़िम्मेदार कौन है?\nश्रीरामचरितमानस का जवाब (श्रीरामचरितमानस, अयोध्याकांड 92 (चौपाई)):\nकाहु न कोउ सुख दुख कर दाता।\nनिज कृत करम भोग सबु भ्राता।।\nकोई किसी को सुख या दुख नहीं देता। हर इंसान अपने ही किए कर्मों का फल भोगता है।\nSource: Shri Ramcharitmanas, Ayodhya Kand 92 (chaupai) (https://heritage.iitk.ac.in/RCM/2.92)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAise hi sawaal-jawab ke liye Like, Share aur Subscribe karein. Jai Siya Ram 🙏\n#BhaktKaSawaal #Ramcharitmanas #Ram #Bhakti",
+  "youtube_tags": "Bhakt ka Sawaal, भक्त का सवाल, Doosron ko dosh, दूसरों को दोष, Ramcharitmanas, रामचरितमानस, Tulsidas chaupai, तुलसीदास चौपाई, Manas ki chaupai, मानस की चौपाई, Ram bhakti, राम भक्ति",
+  "instagram_caption": "Mere dukh ka zimmedar kaun hai? Ramcharitmanas ka jawab (Shri Ramcharitmanas, Ayodhya Kand 92 (chaupai)).\nJai Siya Ram 🙏\n#BhaktKaSawaal #Ramcharitmanas #Ram #Bhakti",
+  "facebook_caption": "मेरे दुख का ज़िम्मेदार कौन है? 🙏\nश्रीरामचरितमानस, अयोध्याकांड 92 (चौपाई): कोई किसी को सुख या दुख नहीं देता। हर इंसान अपने ही किए कर्मों का फल भोगता है।\n#JaiShreeRam #Ramcharitmanas #Bhakti"
+}
