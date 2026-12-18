@@ -1,0 +1,99 @@
+{
+  "format": "facts",
+  "series": "jab",
+  "variant": "jab",
+  "slot": "jab",
+  "art": "cinematic",
+  "release": "2026-12-19",
+  "publish_at": "18:00",
+  "topic": "jab-08-yaksh-prashn",
+  "slug": "2026-12-19-jab-08-yaksh-prashn",
+  "title": "Jab ek Yaksh ke sawal ne Pandavon ko rok diya",
+  "kicker": "Pauranik Katha 8",
+  "playlist": "Jab... | Pauranik Katha ke Bade Pal",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "hyper-real cinematic epic, golden hour light, rich colours, dramatic depth, traditional Indian setting, no text, no letters, no writing",
+  "hook": "Yaksh ka sarovar aur Pandav",
+  "cover": "यक्ष प्रश्न",
+  "source": "Mahabharat, Vana Parva (Yaksh Prashn)",
+  "deity": "Yudhishthir / Dharmaraj",
+  "summary": "Pauranik Katha 8: Yaksh ke sarovar ka paani peekar Pandav behosh hue; Yudhishthir ke jawab par Dharmaraj ne sabko jagaya (Mahabharat, Vana Parva)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of a still forest lake with pink lotuses in misty golden light, a towering glowing Yaksh figure rising above the water, peaceful and mysterious, no text",
+      "tts": "जब एक सरोवर का पानी पीते ही पांडव बेहोश होकर गिर पड़े!",
+      "sub": "Jab ek sarovar ka paani peete hi Pandav behosh hokar gir pade!",
+      "motion": "in"
+    },
+    {
+      "beat": "setup",
+      "prompt": "thirsty Pandava princes in simple forest clothes walking through a misty forest toward a clear lake with lotuses, late afternoon golden light, no text",
+      "tts": "वनवास के दिनों में प्यासे पांडव एक साफ़ सरोवर पर पहुँचे। वहाँ एक यक्ष पहरा दे रहा था।",
+      "sub": "Vanvaas ke dinon mein pyaase Pandav ek saaf sarovar par pahunche. Wahan ek Yaksh pehra de raha tha.",
+      "motion": "pan"
+    },
+    {
+      "beat": "tension",
+      "prompt": "a towering glowing Yaksh figure above a still lake in misty light, raising a hand in warning, calm and majestic, no text",
+      "tts": "यक्ष ने कहा, पहले मेरे सवालों का जवाब दीजिए, फिर पानी पीजिए।",
+      "sub": "Yaksh ne kaha, pehle mere sawalon ka jawab dijiye, phir paani peejiye.",
+      "motion": "in",
+      "animate": "mist drifts slowly over the lake and the lotuses sway gently"
+    },
+    {
+      "beat": "tension",
+      "prompt": "Pandava brothers lying as if asleep on the grass by the lake bank, peaceful, no injury, Yudhishthir standing calm with folded hands beside them, misty forest light, no text",
+      "tts": "नकुल, सहदेव, अर्जुन और भीम ने नहीं सुना। पानी पिया और बेहोश होकर गिर पड़े। तब युधिष्ठिर आए।",
+      "sub": "Nakul, Sahadev, Arjun aur Bhim ne nahi suna. Paani piya aur behosh hokar gir pade. Tab Yudhishthir aaye.",
+      "motion": "in"
+    },
+    {
+      "beat": "payoff",
+      "reveal": true,
+      "prompt": "Yudhishthir, a calm serene Pandava king with folded hands, facing the towering glowing Yaksh over a misty lake, divine golden light, no text",
+      "tts": "यक्ष ने पूछा, सबसे बड़ा आश्चर्य क्या है? युधिष्ठिर बोले, रोज़ लोग जाते हैं, फिर भी बचे हुए सोचते हैं, हम सदा जिएँगे।",
+      "sub": "Yaksh: sabse bada aashcharya kya? Yudhishthir: roz log jaate hain, phir bhi bache sochte hain, hum sada jiyenge.",
+      "motion": "out",
+      "mood": "serious"
+    },
+    {
+      "beat": "payoff",
+      "prompt": "a radiant Dharmaraj in royal robes with a gentle smile standing over the lake in golden light, Yudhishthir bowing with folded hands, his brothers rising from the grass, no text",
+      "tts": "यक्ष खुश हुए और सब भाइयों को जगा दिया। फिर बोले, मैं धर्मराज हूँ, तुम्हारा अपना पिता।",
+      "sub": "Yaksh khush hue aur sab bhaiyon ko jaga diya. Phir bole, main Dharmaraj hoon, tumhara apna pita.",
+      "motion": "in",
+      "mood": "emotional"
+    },
+    {
+      "beat": "source",
+      "source_line": "Mahabharat, Vana Parva (Yaksh Prashn)",
+      "prompt": "a calm forest lake at dawn with lotuses and soft mist, warm golden light, devotional and peaceful, no text, no letters, no writing",
+      "tts": "यह प्रसंग महाभारत के वन पर्व में यक्ष प्रश्न के नाम से आता है।",
+      "sub": "Mahabharat, Vana Parva (Yaksh Prashn)",
+      "motion": "out"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री कृष्ण! दुनिया का सबसे बड़ा आश्चर्य आपकी नज़र में क्या है? ऐसी कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna! Duniya ka sabse bada aashcharya aapki nazar mein kya hai? Like, Share aur Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Vana Parva, the thirsty Pandavs reach a lake guarded by a Yaksha who demands his questions be answered first; the brothers drink anyway and fall lifeless. Yudhishthir answers, says the greatest wonder is that people see others die daily yet believe they themselves will live forever; the Yaksha restores his brothers and reveals himself as Dharma, Yudhishthir's father.",
+      "source": "Mahabharat, Vana Parva (Yaksh Prashn)",
+      "sources": [
+        "https://www.ibiblio.org/sripedia/ebooks/mb/m03/m03312.htm",
+        "https://en.wikipedia.org/wiki/Yaksha_Prashna"
+      ]
+    }
+  ],
+  "youtube_title": "Jab Yaksh ke sawal ne Pandavon ko roka 😱 | जब यक्ष ने पांडवों को रोका | Pauranik Katha 8 #Shorts",
+  "youtube_description": "Pauranik katha: pyaase Pandav sarovar par pahunche, Yaksh ke sawal ko andekha kiya, aur phir Yudhishthir ne jawab diya.\nSabse bada aashcharya kya hai? Yudhishthir ka jawab suniye.\nजब यक्ष के प्रश्न ने पांडवों को रोका: यक्ष प्रश्न की कथा।\nSource: Mahabharat, Vana Parva (Yaksh Prashn)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi pauranik kathaon ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#bhakti #katha #pauranikkatha #mahabharat",
+  "youtube_tags": "Yaksh Prashn, यक्ष प्रश्न, Yudhishthir Yaksh sawal, युधिष्ठिर यक्ष संवाद, Mahabharat katha, महाभारत कथा, Vana Parva, वन पर्व, pauranik katha, पौराणिक कथा, Dharmaraj, धर्मराज",
+  "instagram_caption": "Pauranik katha: jab ek sarovar ka paani peete hi Pandav behosh hokar gir pade! Yudhishthir ne Yaksh ke har sawal ka jawab diya (Mahabharat, Vana Parva).\nJai Shri Krishna 🙏\n#PauranikKatha #Mahabharat #Yudhishthir #Bhakti",
+  "facebook_caption": "जय श्री कृष्ण 🙏 क्या आप जानते हैं कि यक्ष के सरोवर पर पांडव बेहोश क्यों हुए?\nमहाभारत के वन पर्व की पौराणिक कथा: युधिष्ठिर ने यक्ष के हर सवाल का जवाब दिया, और यक्ष स्वयं धर्मराज निकले।\n#PauranikKatha #JaiShreeKrishna #Bhakti"
+}
