@@ -888,3 +888,4 @@
 - 2026-12-18-morning-shukravar-lakshmi | instagram: https://www.instagram.com/reel/DhEeCBCtWon/
 - 2026-12-18-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DhEheCyikXq/
 - 2026-12-18-shyamkripa-shyam-baba-kripa | instagram: https://www.instagram.com/reel/DhEk51iiv3Q/
+- 2026-12-18-statusday-happy-gita-jayanti-advance | instagram: https://www.instagram.com/reel/DhEoVaPhiAQ/
