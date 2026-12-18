@@ -21,17 +21,18 @@
       "type": "video",
       "source": "2026-12-18-statusday-happy-gita-jayanti-advance",
       "fb": {
-        "claim": {
-          "run": "50226805726.1",
-          "at": "2026-12-18T04:44:26.576Z"
-        }
+        "id": "1017074674412737",
+        "at": "2026-12-18T04:44:48.751Z"
       },
       "ig": {
-        "claim": {
-          "run": "50226805726.1",
-          "at": "2026-12-18T04:44:26.576Z"
-        }
-      }
+        "id": "17881650672572605",
+        "at": "2026-12-18T04:45:33.916Z"
+      },
+      "seconds": {
+        "source": 17,
+        "story": 17.2
+      },
+      "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-18-video.mp4"
     }
   ]
 }
