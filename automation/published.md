@@ -895,3 +895,4 @@
 - 2026-12-18-evening-dhandhan-dham-dadi-darshan | youtube: https://youtube.com/shorts/VL1g_ergIY8 (public at 2026-12-19T04:00:00.000Z) | social: fb: https://www.facebook.com/reel/1534728782052448 (scheduled 2026-12-18T13:00:00.000Z) | ig: pending 2026-12-18T13:30:00.000Z
 - 2026-12-19-facts-ramayan-21-payas-batwara | claim: 2026-12-19 facts by run 50230522796.1 at 2026-12-18T05:49:18.611Z
 - 2026-12-19-facts-ramayan-21-payas-batwara | youtube: https://youtube.com/shorts/95ISO4obxEA (public at 2026-12-19T06:00:00.000Z) | facts ramayan/cinematic, 35 s, made 18 Dec 11:19 IST | social: fb: https://www.facebook.com/reel/2245532566382758 (scheduled 2026-12-19T11:30:00.000Z) | ig: pending 2026-12-19T11:30:00.000Z
+- 2026-12-19-morning-shanivar-shani-dev | claim: 2026-12-19 morning by run 50230522796.1 at 2026-12-18T06:18:50.717Z
