@@ -886,3 +886,4 @@
 - 2026-12-18-chintu-01-sach-ka-rath | claim: 2026-12-18 chintu by run 50099596772.1 at 2026-12-17T17:06:53.079Z
 - 2026-12-18-chintu-01-sach-ka-rath | youtube: https://youtube.com/shorts/gIMe4udts4A (public at 2026-12-18T15:00:00.000Z) | facts chintu/3d, 54 s, made 17 Dec 22:37 IST | social: fb: https://www.facebook.com/reel/1180952294425006 (scheduled 2026-12-18T15:00:00.000Z) | ig: pending 2026-12-18T15:00:00.000Z
 - 2026-12-18-morning-shukravar-lakshmi | instagram: https://www.instagram.com/reel/DhEeCBCtWon/
+- 2026-12-18-shyamdaily-khatu-shyam-darshan | instagram: https://www.instagram.com/reel/DhEheCyikXq/
