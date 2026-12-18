@@ -40,7 +40,10 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { DARSHAN_SLOTS } from './upload-guard.mjs';
 import { COMMENT_PILL, STATUS_HOLD, compose, dayTitle } from './status-engine.mjs';
 import { DAILY_THEMES, SPECIAL_THEMES } from './status-themes.mjs';
-import { relStill, shyamStills } from './shyam-darshan.mjs';
+import { KHATU_DARSHAN_PROMPT, relStill, shyamStills } from './shyam-darshan.mjs';
+import { workersFlux } from './flux.mjs';
+import { verifiedFlux } from './deity-check.mjs';
+import { workersAiAllowance } from './resource-budget.mjs';
 import { creditLine } from './real-photos.mjs';
 
 export const DAILY_DARSHAN_FROM = '2026-12-01';
@@ -64,6 +67,144 @@ export const DARSHAN_WEEKDAYS = { shyamdaily: [0, 1, 2, 3, 4, 5, 6], ranisati: [
 export const PIC_GAP_DAYS = 30;
 export const LOOKS = ['gold', 'chandan', 'neel', 'kesar'];
 export const MOTION_SETS = [['in', 'pan', 'out'], ['out', 'in', 'pan'], ['pan', 'out', 'in'], ['in', 'out', 'pan']];
+// AI TOP-UP (owner, 18 Dec 2026: "fresh pictures na hon to ai se image banwa lo"): when the next TOPUP_LOOKAHEAD days of
+// Plan A need more fresh pictures than a group has, `topup` (the daily-darshan job, before `due`) makes new Workers AI
+// FLUX pictures into the series' bank (topup-*.jpg + .json { ai, series, role, prompt, made }), at most
+// DARSHAN_TOPUP_PER_DAY a day and within resource-budget's allowance for slot `darshan` (0 until the day's evening
+// darshan is logged, so the evening and festival Shorts keep their neurons). Every prompt is a varied scene (time of day,
+// flowers, framing), never a copy of an earlier picture; Khatu Shyam ji only in the SHEESH darshan prompt, the Dadi
+// series never an idol, a human figure or fire. AI pictures carry the AI (sanketik) picture line like the Dadi banks.
+export const DARSHAN_TOPUP_PER_DAY = 6;
+// With the second Kaggle account (owner, 18 Dec 2026: "2nd kaggle account jo The Agarwals ke liye diya tha wo bhi use kar
+// sakte ho"; secret KAGGLE_API_TOKEN_2, the workflow passes it as KAGGLE_API_TOKEN with DARSHAN_KAGGLE=1) the pictures
+// are made on its GPU first (animate/frames.mjs, kernel sps-frames-darshan, FLUX klein / schnell) and Workers AI only
+// makes what Kaggle did not, within the budget allowance; no neurons used means a higher daily cap.
+export const DARSHAN_TOPUP_PER_DAY_KAGGLE = 12;
+export const TOPUP_LOOKAHEAD = 3;
+export const TOPUP_DIR = { shyamdaily: 'khatu-darshan', ranisati: 'rani-sati-dadi', dhandhan: 'dhandhan-sati-dadi' };
+// pictures a Short needs per role (Khatu: 2 darshan faces + 1 darbar/jyot; Dadi: 1 darshan lead + 2 temple pictures)
+export const ROLE_NEED = { shyamdaily: { face: 2, other: 1 }, ranisati: { lead: 1, rest: 2 }, dhandhan: { lead: 1, rest: 2 } };
+const VARY = {
+  time: ['at dawn in soft golden sunrise light', 'in the warm glow of the evening aarti', 'at night lit only by small brass diyas', 'in bright clear morning light', 'in gentle afternoon light through a carved window'],
+  flowers: ['with orange marigold garlands', 'with red rose petals scattered around', 'with strings of white jasmine', 'with yellow and orange genda flowers', 'with pink lotus flowers and tulsi leaves'],
+  frame: ['close-up view', 'wide view', 'slightly low angle view', 'soft depth of field, centred composition', 'symmetrical frontal view'],
+};
+const KHATU_OTHER = [
+  'A glowing akhand jyot brass lamp in a Shyam Baba darbar, a silver and gold carved backdrop softly blurred behind it, no deity figure, no people',
+  'Saffron and blue Shyam nishan flags with a small peacock feather tied on top, leaning on a decorated temple wall, no people, no deity figure',
+  'A brass puja thali with a lit diya, kumkum, rice, a coconut, rose and marigold flowers on a red cloth in front of a carved silver darbar, no deity figure, no people',
+  'A carved silver and gold darbar canopy hung with heavy rose and marigold garlands and small hanging bells, the centre softly out of focus, no deity figure, no people',
+  'Rows of small clay diyas glowing on white marble temple steps with flower rangoli, no people, no deity figure',
+];
+const hashStr = (s) => [...String(s)].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+const pickOf = (list, seed) => list[hashStr(seed) % list.length];
+/** A varied prompt for one new picture of a series' role (deterministic by seed). */
+export function topupPrompt(slot, role, seed) {
+  const vary = `${pickOf(VARY.time, `${seed}t`)}, ${pickOf(VARY.flowers, `${seed}f`)}, ${pickOf(VARY.frame, `${seed}c`)}`;
+  if (slot === 'shyamdaily') {
+    return role === 'face' ? `${KHATU_DARSHAN_PROMPT}, ${vary}` : `${pickOf(KHATU_OTHER, `${seed}o`)}, ${vary}`;
+  }
+  const t = DAILY_THEMES[SERIES[slot]];
+  const base = pickOf(role === 'lead' ? t.pictures.lead : t.pictures.rest, `${seed}b`).prompt;
+  return `${base}, ${vary}; no idol, no statue, no human figure, no fire beyond small diyas, no text`;
+}
+
+/** The AI top-up pictures of a series ([{ kind: 'bank', file, dir, role, prompt }], sorted by name). */
+export function topupPicturesFor(slot, root = ROOT) {
+  const dirName = TOPUP_DIR[slot];
+  const dir = dirName && path.join(root, 'brand', 'photo-bank', dirName);
+  if (!dir || !fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir).filter((f) => /^topup-.*\.jpg$/i.test(f)).sort().flatMap((f) => {
+    try {
+      const m = JSON.parse(fs.readFileSync(path.join(dir, f.replace(/\.jpg$/i, '.json')), 'utf8'));
+      return m.ai === true && m.series === slot && !m.withdrawn ? [{ kind: 'bank', file: f.replace(/\.jpg$/i, ''), dir: dirName, role: m.role, prompt: m.prompt }] : [];
+    } catch { return []; }
+  });
+}
+
+/** What the next TOPUP_LOOKAHEAD days lack: [{ slot, role, day }] in day order (one entry per missing picture). */
+export function topupWants(today, { root = ROOT, used = (slot, d) => usedPictures(slot, d, { root }), pools = (slot) => rolePools(slot, root) } = {}) {
+  const wants = [];
+  for (const slot of Object.keys(ROLE_NEED)) {
+    const days = Array.from({ length: TOPUP_LOOKAHEAD }, (_, i) => addDays(today, i + 1)).filter((d) => d >= PLAN_A_FROM && onPlanA(slot, d));
+    if (!days.length) continue;
+    const u = used(slot, days[0]);
+    const pool = pools(slot);
+    for (const [role, per] of Object.entries(ROLE_NEED[slot])) {
+      const fresh = (pool[role] || []).filter((n) => !u.has(n)).length;
+      const missing = per * days.length - fresh;
+      for (let i = 0; i < missing; i++) wants.push({ slot, role, day: days[Math.min(days.length - 1, Math.floor(i / per))] });
+    }
+  }
+  return wants.sort((a, b) => a.day.localeCompare(b.day) || a.slot.localeCompare(b.slot));
+}
+
+/** The picture names of each role a series can use (real stills / photos, the banks, the AI top-ups). */
+export function rolePools(slot, root = ROOT) {
+  const extra = topupPicturesFor(slot, root);
+  const names = (role) => extra.filter((p) => p.role === role).map((p) => p.file);
+  if (slot === 'shyamdaily') {
+    const list = shyamStills({ face: false });
+    return { face: [...list.filter((x) => x.deity_face).map((s) => picName(relStill(s))), ...names('face')], other: [...list.filter((x) => !x.deity_face).map((s) => picName(relStill(s))), ...names('other')] };
+  }
+  const t = DAILY_THEMES[SERIES[slot]];
+  return { lead: [...realPhotosFor(t.temple, root).map((p) => p.name), ...t.pictures.lead.map((p) => picName(p.file)), ...ownerBankFor(t.bank, root).map((p) => p.file), ...names('lead')],
+    rest: [...t.pictures.rest.map((p) => picName(p.file)), ...names('rest')] };
+}
+
+/** Makes the missing pictures (Workers AI), at most the day's cap and the budget allowance. */
+export async function topup({ now = Date.now(), root = ROOT, log = console.log, env = process.env } = {}) {
+  const today = new Date(now + IST).toISOString().slice(0, 10);
+  const allowance = workersAiAllowance('darshan', { log: read(path.join(root, 'automation', 'log.md')), now });
+  const madeToday = Object.keys(TOPUP_DIR).flatMap((s) => topupPicturesFor(s, root)).filter((p) => p.file.startsWith(`topup-${today}-`)).length;
+  const kaggle = env.DARSHAN_KAGGLE === '1' && Boolean(env.KAGGLE_API_TOKEN);
+  let left = kaggle ? DARSHAN_TOPUP_PER_DAY_KAGGLE - madeToday : Math.min(allowance.max, DARSHAN_TOPUP_PER_DAY - madeToday);
+  const wants = topupWants(today, { root });
+  const made = [];
+  if (!wants.length) { log('darshan topup: enough fresh pictures for the next days'); return { made }; }
+  if (kaggle && left > 0) {
+    const { ensureImages } = await import('../animate/frames.mjs');
+    const jobs = wants.slice(0, left).map((w, i) => {
+      const name = `topup-${today}-${w.slot}-${w.role}-${String(madeToday + i + 1).padStart(2, '0')}`;
+      const dir = path.join(root, 'brand', 'photo-bank', TOPUP_DIR[w.slot]);
+      fs.mkdirSync(dir, { recursive: true });
+      return { id: name, out: path.join(dir, `${name}.jpg`), prompt: topupPrompt(w.slot, w.role, name), w: 1024, h: 1024, want: w, dir: TOPUP_DIR[w.slot], name };
+    });
+    let ledger = {};
+    try {
+      ledger = await ensureImages(jobs, { kaggleFirst: true, workersAfter: allowance.max > 0, allowance: allowance.max, slot: 'darshan', waitMin: 40, log });
+    } catch (e) { log(`darshan topup: Kaggle / Workers AI failed: ${String(e.message).slice(0, 200)}`); }
+    for (const j of jobs) {
+      if (!fs.existsSync(j.out)) continue;
+      fs.writeFileSync(path.join(path.dirname(j.out), `${j.name}.json`), `${JSON.stringify({ ai: true, source: `${j.source || 'kaggle'} (daily darshan Plan A top-up)`, series: j.want.slot, role: j.want.role, prompt: j.prompt, made: today }, null, 2)}\n`);
+      made.push(`${j.dir}/${j.name}.jpg`);
+    }
+    log(`darshan topup (Kaggle first): made ${made.length} of ${wants.length} wanted (kaggle ${ledger.kaggle || 0}, workers-ai ${ledger.workers_ai || 0})`);
+    return { made, wanted: wants.length, kaggle: ledger.kaggle || 0, workers_ai: ledger.workers_ai || 0 };
+  }
+  if (left <= 0) { log(`darshan topup: ${wants.length} picture(s) wanted, none made now (${madeToday} made today; ${allowance.why})`); return { made, wanted: wants.length }; }
+  for (const w of wants) {
+    if (left <= 0) break;
+    const dir = path.join(root, 'brand', 'photo-bank', TOPUP_DIR[w.slot]);
+    fs.mkdirSync(dir, { recursive: true });
+    const name = `topup-${today}-${w.slot}-${w.role}-${String(madeToday + made.length + 1).padStart(2, '0')}`;
+    const prompt = topupPrompt(w.slot, w.role, name);
+    try {
+      const got = await verifiedFlux(prompt, { flux: (p, o) => workersFlux(p, { ...o, steps: 8, url: env.MEDIA_URL, token: env.MEDIA_TOKEN }), w: 1024, h: 1024, log: (m) => log(`flux: ${m}`) });
+      if (got.check?.checked && !got.check.ok) { log(`darshan topup ${name}: not kept (deity check: ${got.check.problems.join('; ')})`); left--; continue; }
+      fs.writeFileSync(path.join(dir, `${name}.jpg`), got.image);
+      fs.writeFileSync(path.join(dir, `${name}.json`), `${JSON.stringify({ ai: true, source: `workers-ai ${got.model === 'klein' ? 'flux-2-klein-4b' : 'flux-1-schnell'} (media Worker /ai/flux), daily darshan Plan A top-up`, series: w.slot, role: w.role, prompt, made: today }, null, 2)}\n`);
+      made.push(`${TOPUP_DIR[w.slot]}/${name}.jpg`);
+      left--;
+    } catch (e) {
+      log(`darshan topup ${name}: ${String(e.message).replace(/Bearer \S+/g, 'Bearer ***')}`);
+      break; // usually the day's neurons: stop for today
+    }
+  }
+  log(`darshan topup: made ${made.length} of ${wants.length} wanted (${made.join(', ') || 'none'})`);
+  return { made, wanted: wants.length };
+}
+
 const weekday = (date) => new Date(`${date}T12:00:00Z`).getUTCDay();
 export const onPlanA = (slot, date) => (DARSHAN_WEEKDAYS[slot] || []).includes(weekday(date));
 // Public times (IST). One place to change them.
@@ -314,7 +455,7 @@ export function usedPictures(slot, date, { root = ROOT, days = PIC_GAP_DAYS } = 
 
 /** Plan A pictures: three pictures none of which is in used, in the day's rotation order; null when too few are left. */
 export class NoFreshPictures extends Error {}
-export function freshPictures(t, n, { stills, real = [], own = [], used = new Set() } = {}) {
+export function freshPictures(t, n, { stills, real = [], own = [], used = new Set(), extra = [] } = {}) {
   const from = (list, k, start, name, taken = new Set()) => {
     const out = [];
     for (let i = 0; i < list.length && out.length < k; i++) {
@@ -325,15 +466,17 @@ export function freshPictures(t, n, { stills, real = [], own = [], used = new Se
   };
   if (t.real === 'shyam') {
     const list = stills || shyamStills({ face: false });
-    const sName = (s) => picName(relStill(s));
-    const face = list.filter((x) => x.deity_face).sort((a, b) => a.file.localeCompare(b.file));
-    const other = list.filter((x) => !x.deity_face).sort((a, b) => a.file.localeCompare(b.file));
+    const sName = (p) => (p.kind === 'still' ? picName(relStill(p.still)) : picName(p.file));
+    const wrap = (xs) => xs.sort((a, b) => a.file.localeCompare(b.file)).map((s) => ({ kind: 'still', still: s }));
+    // the owner's real stills first in the rotation, the AI top-ups (role face / other) after them
+    const face = [...wrap(list.filter((x) => x.deity_face)), ...extra.filter((p) => p.role === 'face')];
+    const other = [...wrap(list.filter((x) => !x.deity_face)), ...extra.filter((p) => p.role === 'other')];
     const f = face.length ? from(face, 2, (2 * n) % face.length, sName) : null;
     const o = other.length ? from(other, 1, n % other.length, sName) : null;
-    return f && o ? [f[0], o[0], f[1]].map((s) => ({ kind: 'still', still: s })) : null;
+    return f && o ? [f[0], o[0], f[1]] : null;
   }
-  const firsts = [...real.map((p) => ({ kind: 'real', ...p })), ...[...t.pictures.lead, ...own].map((p) => ({ kind: 'bank', ...p }))];
-  const rest = t.pictures.rest.map((p) => ({ kind: 'bank', ...p }));
+  const firsts = [...real.map((p) => ({ kind: 'real', ...p })), ...[...t.pictures.lead, ...own].map((p) => ({ kind: 'bank', ...p })), ...extra.filter((p) => p.role === 'lead')];
+  const rest = [...t.pictures.rest.map((p) => ({ kind: 'bank', ...p })), ...extra.filter((p) => p.role === 'rest')];
   const taken = new Set();
   const f0 = firsts.length ? from(firsts, 1, n % firsts.length, nameOf, taken) : null;
   const r = f0 && rest.length ? from(rest, 2, (2 * n) % rest.length, nameOf, taken) : null;
@@ -367,7 +510,7 @@ export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily
   // the Dadi series: never the exact picture trio of an earlier day (freshTrio; `spec` passes the series' history,
   // recentPictureSets; Khatu's real stills keep their rotation)
   const opts = { stills, real: t.real ? [] : real ?? realPhotosFor(t.temple, root), own: t.real ? [] : own ?? ownerBankFor(t.bank, root) };
-  const fresh = planA ? freshPictures(t, n, { ...opts, used: used || usedPictures(slot, date, { root }) }) : null;
+  const fresh = planA ? freshPictures(t, n, { ...opts, used: used || usedPictures(slot, date, { root }), extra: topupPicturesFor(slot, root) }) : null;
   if (planA && !fresh) throw new NoFreshPictures(`${date} ${slot}: too few pictures unused in the last ${PIC_GAP_DAYS} days`);
   const pics = fresh || picturesFor(t, n, { stills, real: t.real ? [] : real ?? realPhotosFor(t.temple, root), own: t.real ? [] : own ?? ownerBankFor(t.bank, root),
     recent: t.real ? [] : recent || [] });
@@ -384,8 +527,8 @@ export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily
       sc.image = posix(path.relative(outDir, p.file));
       sc.real_photo = p.name;
     } else {
-      sc.prompt = p.prompt || t.pictures.lead[0].prompt; // (the owner's mailed pictures have no prompt)
-      sc.image = posix(path.relative(outDir, path.join(root, 'brand', 'photo-bank', t.bank, `${p.file}.jpg`)));
+      sc.prompt = p.prompt || (t.pictures ? t.pictures.lead[0].prompt : KHATU_DARSHAN_PROMPT); // (the owner's mailed pictures have no prompt)
+      sc.image = posix(path.relative(outDir, path.join(root, 'brand', 'photo-bank', p.dir || t.bank, `${p.file}.jpg`)));
     }
     return sc;
   });
@@ -405,10 +548,12 @@ export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily
   } else {
     // Instagram: the picture label as its own Roman line before the hashtags: AI (sanketik), or, with a real photo
     // among them, which picture is real and which are AI (YouTube description too; fb.mjs reads pics_line)
-    const realNos = pics.flatMap((p, i) => (p.kind === 'real' ? [i + 1] : []));
+    // (Plan A top-ups: a Khatu Short may mix the owner's real stills (credited) with AI pictures)
+    const realNos = pics.flatMap((p, i) => (p.kind === 'real' || p.kind === 'still' ? [i + 1] : []));
+    const stillCredit = [...new Set(pics.filter((p) => p.kind === 'still').map((p) => creditLine(p.still)))].join('\n');
     const line = realNos.length ? mixedPicsLine(realNos, pics.length) : AI_PICS_LINE;
     if (realNos.length) {
-      spec.youtube_description = spec.youtube_description.replace(aiLine, line);
+      spec.youtube_description = spec.youtube_description.replace(aiLine, line) + (stillCredit ? `\n\n${stillCredit}` : '');
       spec.pics_line = line;
     }
     const ig = spec.instagram_caption.split('\n');
@@ -507,6 +652,10 @@ function main() {
     console.log(JSON.stringify(r));
     return;
   }
+  if (cmd === 'topup') {
+    topup().then((r) => console.log(JSON.stringify(r)), (e) => { console.error(`daily-darshan: ${e.message}`); process.exit(1); });
+    return;
+  }
   if (cmd === 'notice') {
     const file = path.join(ROOT, 'automation', 'growth.md');
     const before = read(file).replace(/\r\n/g, '\n');
@@ -542,7 +691,7 @@ function main() {
     }
     return;
   }
-  throw new Error('usage: daily-darshan.mjs due | spec | plan (see the header)');
+  throw new Error('usage: daily-darshan.mjs due | spec | plan | topup (see the header)');
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {

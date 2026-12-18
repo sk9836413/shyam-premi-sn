@@ -67,7 +67,8 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # deity look check (scripts/deity-check.mjs)
       # licence-checked library music under the narration (music/engine.mjs), as every other Short
       MUSIC_ENGINE: ${{ vars.MUSIC_ENGINE }}
-      # the pictures exist already (real stills / the banks): never a Workers AI image from this job
+      # the renders use the existing pictures (real stills / the banks): never a Workers AI image while rendering; only the
+      # "Fresh AI pictures" step below makes bank pictures (Plan A top-up, owner 18 Dec 2026)
       SPS_WORKERS_AI: '0'
       STILLS_DIR: story/daily-darshan/work/no-stills
       W: story/daily-darshan/work
@@ -80,6 +81,33 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+
+      # Plan A top-up (owner, 18 Dec 2026: "fresh pictures na hon to ai se image banwa lo"): new Workers AI pictures into the
+      # series' banks when the next 3 days lack fresh ones (scripts/daily-darshan.mjs topup): the second Kaggle account's
+      # GPU first when secret KAGGLE_API_TOKEN_2 is set (max 12 a day), else / then Workers AI (max 6 a day, none before
+      # the day's evening darshan is logged). A failure never stops the Shorts.
+      - name: Fresh AI pictures (Plan A top-up)
+        if: ${{ !inputs.dry_run }}
+        continue-on-error: true
+        timeout-minutes: 50
+        env:
+          # the second Kaggle account (owner, 18 Dec 2026): its GPU first, Workers AI only for what it did not make
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN_2 }}
+          KAGGLE_USER: ${{ secrets.KAGGLE_USER_2 }}
+          DARSHAN_KAGGLE: ${{ secrets.KAGGLE_API_TOKEN_2 != '' && '1' || '0' }}
+          SPS_WORKERS_AI: '1'
+          SPS_SLOT: darshan
+        run: |
+          git fetch -q origin main && git checkout -q origin/main -- automation/log.md
+          [ "$DARSHAN_KAGGLE" = 1 ] && pip install -q 'kaggle>=2.2' six
+          node scripts/daily-darshan.mjs topup | tail -1 | sed 's/^/- Daily darshan top-up: /' | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ -n "$(git status --porcelain -- brand/photo-bank)" ]; then
+            git config user.name "shyam-premi-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add brand/photo-bank
+            git commit -qm "Daily darshan: fresh AI pictures (Plan A top-up)"
+            for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; git rebase --abort 2>/dev/null; sleep $((i * 10)); done
+          fi
 
       - name: Which Shorts are due
         id: due

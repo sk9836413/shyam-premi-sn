@@ -44,7 +44,9 @@ export const UNLIMITED = ['evening', 'status'];
 // photo topup, the Veo kit). Every other slot: 0 until then.
 export const BEFORE_EVENING = { morning: 6, noon: 6, photos: 2, veo: 3 };
 // Per-run ceiling once the evening darshan is logged (a run never needs more; a broken spec cannot burn the day).
-export const SLOT_IMAGES = { morning: 8, noon: 6, photos: 2, veo: 3, facts: 6, long: 8, loop: 4 };
+// darshan: the daily darshan Plan A picture top-up (scripts/daily-darshan.mjs topup, owner 18 Dec 2026; never before the
+// evening darshan is logged, and its own cap of DARSHAN_TOPUP_PER_DAY a day)
+export const SLOT_IMAGES = { morning: 8, noon: 6, photos: 2, veo: 3, facts: 6, long: 8, loop: 4, darshan: 6 };
 export const DEFAULT_IMAGES = 4;
 // scripts/photos.mjs topup: picture-bank FLUX pictures through the media Worker directly (its own limit: 2 a day).
 export const PHOTO_TOPUP_IMAGES = 2;

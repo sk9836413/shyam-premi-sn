@@ -1209,6 +1209,10 @@ Saturday. A Short never uses a picture its group (all Khatu series together; eac
 days (PIC_GAP_DAYS); with too few fresh pictures the day is skipped with a run-summary warning asking for new photos,
 never a repeat. The overlay colours (LOOKS: gold, chandan, neel, kesar) and scene motions rotate by day, and the Khatu
 Short takes its title, hooks and lines from all four Khatu themes. Never loosen these to fill a day.
+AI top-up (owner, 18 Dec 2026: "fresh pictures na hon to AI se image banwa lo"): the job's first step (`daily-darshan.mjs
+topup`) makes the pictures the next 3 days lack into the series' bank (`topup-*.jpg`, varied prompts, labelled AI sanketik):
+the second Kaggle account's GPU first (secret KAGGLE_API_TOKEN_2, optional KAGGLE_USER_2; max 12 a day), else / then
+Workers AI within resource-budget's `darshan` allowance (max 6 a day, never before the evening darshan is logged).
 
 Owner, 30 Nov 2026: "Instagram, Facebook and YouTube teeno pe daily 1-1 video EXTRA jana chaiye, 3 series: Teda Gela Dadi,
 Khatu Shyam ji, Rani Sati Dadi. Baki jo jaise chal rha h wo chalne do." scripts/daily-darshan.mjs (themes: status-themes.mjs

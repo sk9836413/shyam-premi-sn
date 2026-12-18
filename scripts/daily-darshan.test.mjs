@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { KHATU_SLOTS, SERIES_FROM, picName, recentPictureSets, PLAN_A_FROM, onPlanA, freshPictures, planATheme, LOOKS } from './daily-darshan.mjs';
+import { KHATU_SLOTS, SERIES_FROM, picName, recentPictureSets, PLAN_A_FROM, onPlanA, freshPictures, planATheme, LOOKS, topupWants, topupPrompt } from './daily-darshan.mjs';
 import { overlayHtml, LOOK_CSS } from '../story/status-overlays.mjs';
 import { DAILY_THEMES as PLAN_THEMES } from './status-themes.mjs';
 import { AI_PICS_LINE, DARSHAN_SUB_PILL, commentPillFor, subPillFor, DAILY_DARSHAN_AT, DAILY_DARSHAN_FROM, LEAD_MIN, NOTICE_HEADING, REAL_PICS_LINE, SERIES, SPECIALS, addNotice, buildSpec, dueSeries, itemsTsv, mixedPicsLine, realPhotosFor, specialFor } from './daily-darshan.mjs';
@@ -411,5 +411,28 @@ describe('Plan A (owner, 18 Dec 2026: fewer and different)', () => {
     for (const l of LOOKS) assert.ok(l in LOOK_CSS);
     assert.match(overlayHtml({ big: 'जय श्री श्याम' }, { look: 'neel' }), /6,12,44/);
     assert.doesNotMatch(overlayHtml({ big: 'जय श्री श्याम' }, {}), /6,12,44/);
+  });
+});
+
+describe('Plan A AI top-up (owner, 18 Dec 2026)', () => {
+  test('wants exactly the missing pictures of the next 3 days, per role', () => {
+    // Fri 18 Dec -> Sat 19 (Khatu, Dhandhan), Sun 20 (Khatu), Mon 21 (Khatu)
+    const pools = (slot) => (slot === 'shyamdaily' ? { face: ['a', 'b', 'c'], other: ['x', 'y', 'z'] } : { lead: ['l1'], rest: ['r1', 'r2', 'r3'] });
+    const used = (slot) => new Set(slot === 'shyamdaily' ? ['a'] : ['l1']);
+    const w = topupWants('2026-12-18', { pools, used });
+    const count = (slot, role) => w.filter((x) => x.slot === slot && x.role === role).length;
+    assert.equal(count('shyamdaily', 'face'), 6 - 2); // 3 days x 2, two fresh
+    assert.equal(count('shyamdaily', 'other'), 0); // 3 days x 1, three fresh
+    assert.equal(count('dhandhan', 'lead'), 1); // Saturday only, none fresh
+    assert.equal(count('dhandhan', 'rest'), 0);
+    assert.equal(count('ranisati', 'lead'), 0); // no Tue/Fri in the window
+    assert.equal(w[0].day, '2026-12-19');
+  });
+  test('prompts: Khatu darshan only as the sheesh; Dadi never an idol or a figure; seeds vary them', () => {
+    assert.match(topupPrompt('shyamdaily', 'face', 's1'), /Sheesh \(head only/);
+    assert.match(topupPrompt('shyamdaily', 'other', 's1'), /no deity figure/);
+    for (const slot of ['ranisati', 'dhandhan']) for (const role of ['lead', 'rest']) assert.match(topupPrompt(slot, role, 's1'), /no idol, no statue, no human figure/);
+    const seen = new Set(Array.from({ length: 12 }, (_, i) => topupPrompt('ranisati', 'rest', `s${i}`)));
+    assert.ok(seen.size >= 8);
   });
 });
