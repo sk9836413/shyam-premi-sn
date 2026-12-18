@@ -42,7 +42,7 @@ describe('specs', () => {
       }
     }
     // the evening of 10 Dec makes 11 Dec's six; 10 Dec itself never gets the new three (no catch-up before SERIES_FROM)
-    const eve = dueSeries({ now: at('2026-12-10', '18:46'), log: ['shyamdaily', 'ranisati', 'dhandhan'].map((s) => `2026-12-10 | ${s} | x | y | z\n`).join('') });
+    const eve = dueSeries({ pausedFrom: '',  now: at('2026-12-10', '18:46'), log: ['shyamdaily', 'ranisati', 'dhandhan'].map((s) => `2026-12-10 | ${s} | x | y | z\n`).join('') });
     assert.deepEqual(eve.items.map((x) => `${x.day} ${x.slot} ${x.publish_at}`), DARSHAN_SLOTS.map((s) => `2026-12-11 ${s} 2026-12-11T${DAILY_DARSHAN_AT[s]}`));
     assert.ok(eve.skipped.some((x) => /2026-12-10 shyamkripa: this series starts on 2026-12-11/.test(x)));
   });
@@ -149,7 +149,7 @@ describe('specs', () => {
 describe('dueSeries (which Shorts a run makes)', () => {
   const day = '2026-12-02';
   const logged = (d, ...slots) => slots.map((s) => `${d} | ${s} | ${d}-${s}-x | x | y\n`).join('');
-  const due = (o) => dueSeries({ specials: [], ...o }); // the three series alone (festival specials: their own tests)
+  const due = (o) => dueSeries({ pausedFrom: '',  specials: [], ...o }); // the three series alone (festival specials: their own tests)
   test('from 17:00 IST: tomorrow\'s three with publishAt (today\'s all logged)', () => {
     const r = due({ now: at('2026-12-01', '18:46'), log: logged('2026-12-01', ...DARSHAN_SLOTS) });
     assert.equal(r.day, day);
@@ -232,15 +232,15 @@ describe('festival specials (Rani Sati Dadi Vivah Utsav, owner 1 Dec 2026)', () 
     const sp = SPECIALS.find((x) => x.theme === 'rani-sati-vivah-utsav');
     assert.deepEqual(sp.items.map((x) => [x.slot, x.day, x.at]), [['eve', '2026-12-01', '22:30'], ['statusday', '2026-12-01', '23:00'], ['status', '2026-12-02', '05:30']]);
     for (const it of sp.items) assert.equal(kindOf(it.slot), 'short'); // never the series' own cap of 1
-    const late = dueSeries({ now: at('2026-12-01', '22:35'), log, series: 'special' });
+    const late = dueSeries({ pausedFrom: '',  now: at('2026-12-01', '22:35'), log, series: 'special' });
     assert.deepEqual(late.items.map((x) => [x.slot, x.day, x.publish_at, Boolean(x.catchup)]), [
       ['eve', '2026-12-01', '', true], ['statusday', '2026-12-01', '2026-12-01T23:00', false], ['status', '2026-12-02', '2026-12-02T05:30', false]]);
-    const now = dueSeries({ now: at('2026-12-01', '22:15'), day: '2026-12-01', publishNow: true, series: 'ranisati' });
+    const now = dueSeries({ pausedFrom: '',  now: at('2026-12-01', '22:15'), day: '2026-12-01', publishNow: true, series: 'ranisati' });
     assert.deepEqual(now.items.map((x) => [x.slot, x.publish_at]), [['ranisati', ''], ['eve', ''], ['statusday', '']]);
-    const done = dueSeries({ now: at('2026-12-02', '01:00'), log: '2026-12-02 | status | 2026-12-02-status-rani-sati-dadi-vivah-utsav | x | y\n' });
+    const done = dueSeries({ pausedFrom: '',  now: at('2026-12-02', '01:00'), log: '2026-12-02 | status | 2026-12-02-status-rani-sati-dadi-vivah-utsav | x | y\n' });
     assert.equal(done.items.some((x) => x.theme === 'rani-sati-vivah-utsav'), false);
     // the other series never pick the specials up
-    assert.equal(dueSeries({ now: at('2026-12-01', '22:35'), series: 'dhandhan' }).items.some((x) => x.theme === 'rani-sati-vivah-utsav'), false);
+    assert.equal(dueSeries({ pausedFrom: '',  now: at('2026-12-01', '22:35'), series: 'dhandhan' }).items.some((x) => x.theme === 'rani-sati-vivah-utsav'), false);
   });
 
   test('specs: sati-temple rules pass validate.mjs, distinct titles and pictures, real photos labelled, AI label kept, no bhajan', () => {
@@ -366,4 +366,12 @@ describe('Dadi series: no exact picture trio twice (Instagram hid the repeats, o
     const s = buildSpec('dhandhan', '2026-12-04', { recent: [] });
     assert.deepEqual(names(s), ['dark-two-shrines-kalash', 'chunari-gota-thali', 'dark-sanctum-kalash']); // what 4 Dec got
   });
+});
+
+test('daily darshan pause: from the pause day nothing is due, catch-ups included', () => {
+  const now = Date.parse('2026-12-18T18:00:00+05:30');
+  const r = dueSeries({ now, log: '', pausedFrom: '2026-12-18' });
+  assert.equal(r.items.length, 0);
+  assert.ok(r.skipped.some((x) => x.includes('paused')));
+  assert.ok(dueSeries({ now, log: '', pausedFrom: '' }).items.length > 0);
 });

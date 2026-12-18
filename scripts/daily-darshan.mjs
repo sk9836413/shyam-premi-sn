@@ -44,6 +44,11 @@ import { relStill, shyamStills } from './shyam-darshan.mjs';
 import { creditLine } from './real-photos.mjs';
 
 export const DAILY_DARSHAN_FROM = '2026-12-01';
+// PAUSE (owner, 18 Dec 2026: "daily post me format or image repeat karna band karo, wo flag ho rahe hain duplicate content
+// me, Shyam Baba or Rani Sati wale, jisse account suspend ho gaya tha"; the owner deleted that day's videos). From this
+// day on no daily darshan Short and no special is made, catch-ups included, until the series are rebuilt with real
+// variety and the owner switches them back on (set it to '' then). dueSeries({ pausedFrom: '' }) ignores it (tests).
+export const DAILY_DARSHAN_PAUSED_FROM = '2026-12-18';
 // Public times (IST). One place to change them.
 export const DAILY_DARSHAN_AT = { shyamdaily: '06:30', shyamkripa: '07:00', ranisati: '08:30', dhandhan: '10:30', shyamvachan: '13:00', shyamsandhya: '21:00' };
 export const SERIES = {
@@ -102,7 +107,7 @@ const posix = (p) => p.split(path.sep).join('/');
  * apply, so it can never double-post. A past day is never made. publishNow = every missing one at once; dry = every
  * series of the day at its planned time (a test render: nothing is uploaded or logged).
  */
-export function dueSeries({ now = Date.now(), day = '', log = '', series = '', publishNow = false, dry = false, specials = SPECIALS } = {}) {
+export function dueSeries({ now = Date.now(), day = '', log = '', series = '', publishNow = false, dry = false, specials = SPECIALS, pausedFrom = DAILY_DARSHAN_PAUSED_FROM } = {}) {
   const ist = new Date(now + IST).toISOString();
   const today = ist.slice(0, 10);
   const days = day ? [day] : Number(ist.slice(11, 13)) >= EVENING_FROM_H ? [today, addDays(today, 1)] : [today];
@@ -110,6 +115,7 @@ export function dueSeries({ now = Date.now(), day = '', log = '', series = '', p
   for (const date of days) {
     if (date < DAILY_DARSHAN_FROM) { res.skipped.push(`${date}: the daily darshan series start on ${DAILY_DARSHAN_FROM}`); continue; }
     if (date < today && !dry) { res.skipped.push(`${date}: a past day is never made`); continue; }
+    if (pausedFrom && date >= pausedFrom) { res.skipped.push(`${date}: daily darshan series paused from ${pausedFrom} (owner: repeated format and pictures)`); continue; }
     for (const slot of DARSHAN_SLOTS) {
       if (series && ![slot, SERIES[slot]].includes(series)) continue;
       if (SERIES_FROM[slot] && date < SERIES_FROM[slot]) { res.skipped.push(`${date} ${slot}: this series starts on ${SERIES_FROM[slot]}`); continue; }
