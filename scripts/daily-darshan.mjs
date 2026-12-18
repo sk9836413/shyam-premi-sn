@@ -82,11 +82,17 @@ export const DARSHAN_TOPUP_PER_DAY = 6;
 export const DARSHAN_TOPUP_PER_DAY_KAGGLE = 12;
 export const TOPUP_LOOKAHEAD = 3;
 export const TOPUP_DIR = { shyamdaily: 'khatu-darshan', ranisati: 'rani-sati-dadi', dhandhan: 'dhandhan-sati-dadi' };
-// pictures a Short needs per role (Khatu: 2 darshan faces + 1 darbar/jyot; Dadi: 1 darshan lead + 2 temple pictures)
-export const ROLE_NEED = { shyamdaily: { face: 2, other: 1 }, ranisati: { lead: 1, rest: 2 }, dhandhan: { lead: 1, rest: 2 } };
+// pictures a Short needs per role (Khatu: 1 real darshan face + 2 darbar / jyot pictures; Dadi: 1 darshan lead + 2 temple
+// pictures). Owner check of the first top-up, 18 Dec 2026: the AI drew Khatu Shyam ji with neck and chest (never: SHEESH
+// only) and a full Krishna figure into a Dhandhan picture. So AI makes only pictures WITHOUT any figure (AI_ROLES): never
+// Khatu Shyam ji's face (the owner's real stills only) and never Dhandhan Dadi's mukh; Rani Sati's lead is the adorned
+// trishul (no face), so it may be AI. Every top-up picture must pass figureGate (no person, deity, idol, statue, face).
+export const ROLE_NEED = { shyamdaily: { face: 1, other: 2 }, ranisati: { lead: 1, rest: 2 }, dhandhan: { lead: 1, rest: 2 } };
+export const AI_ROLES = { shyamdaily: ['other'], ranisati: ['lead', 'rest'], dhandhan: ['rest'] };
+const NO_FIGURE = 'no people, no person, no god or goddess figure, no Krishna, no deity, no idol, no murti, no statue, no bust, no face, no text';
 const VARY = {
   time: ['at dawn in soft golden sunrise light', 'in the warm glow of the evening aarti', 'at night lit only by small brass diyas', 'in bright clear morning light', 'in gentle afternoon light through a carved window'],
-  flowers: ['with orange marigold garlands', 'with red rose petals scattered around', 'with strings of white jasmine', 'with yellow and orange genda flowers', 'with pink lotus flowers and tulsi leaves'],
+  flowers: ['with orange marigold garlands', 'with red rose petals scattered around', 'with strings of white jasmine', 'with yellow and orange genda flowers', 'with mixed red and yellow rose petals'],
   frame: ['close-up view', 'wide view', 'slightly low angle view', 'soft depth of field, centred composition', 'symmetrical frontal view'],
 };
 const KHATU_OTHER = [
@@ -102,11 +108,12 @@ const pickOf = (list, seed) => list[hashStr(seed) % list.length];
 export function topupPrompt(slot, role, seed) {
   const vary = `${pickOf(VARY.time, `${seed}t`)}, ${pickOf(VARY.flowers, `${seed}f`)}, ${pickOf(VARY.frame, `${seed}c`)}`;
   if (slot === 'shyamdaily') {
-    return role === 'face' ? `${KHATU_DARSHAN_PROMPT}, ${vary}` : `${pickOf(KHATU_OTHER, `${seed}o`)}, ${vary}`;
+    if (role === 'face') throw new Error('Khatu Shyam ji darshan faces are never AI top-ups (the owner\'s real stills only)');
+    return `${pickOf(KHATU_OTHER, `${seed}o`)}, ${vary}; ${NO_FIGURE}`;
   }
   const t = DAILY_THEMES[SERIES[slot]];
   const base = pickOf(role === 'lead' ? t.pictures.lead : t.pictures.rest, `${seed}b`).prompt;
-  return `${base}, ${vary}; no idol, no statue, no human figure, no fire beyond small diyas, no text`;
+  return `${base}, ${vary}; no idol, no statue, no human figure, no fire beyond small diyas, ${NO_FIGURE}`;
 }
 
 /** The AI top-up pictures of a series ([{ kind: 'bank', file, dir, role, prompt }], sorted by name). */
@@ -130,7 +137,13 @@ export function topupWants(today, { root = ROOT, used = (slot, d) => usedPicture
     if (!days.length) continue;
     const u = used(slot, days[0]);
     const pool = pools(slot);
+    // the days a role AI cannot make (Khatu's face, Dhandhan's mukh) can still fill: no AI pictures for days beyond them
+    const fill = Math.min(days.length, ...Object.entries(ROLE_NEED[slot]).filter(([r]) => !AI_ROLES[slot].includes(r))
+      .map(([r, per]) => Math.floor((pool[r] || []).filter((n) => !u.has(n)).length / per)));
+    days.splice(fill);
+    if (!days.length) continue;
     for (const [role, per] of Object.entries(ROLE_NEED[slot])) {
+      if (!AI_ROLES[slot].includes(role)) continue;
       const fresh = (pool[role] || []).filter((n) => !u.has(n)).length;
       const missing = per * days.length - fresh;
       for (let i = 0; i < missing; i++) wants.push({ slot, role, day: days[Math.min(days.length - 1, Math.floor(i / per))] });
@@ -152,8 +165,39 @@ export function rolePools(slot, root = ROOT) {
     rest: [...t.pictures.rest.map((p) => picName(p.file)), ...names('rest')] };
 }
 
+/**
+ * Vision gate for every top-up picture (Gemini, the deity check's models): kept only when it shows no person (hands
+ * allowed), no god / goddess figure, idol, murti, statue or bust, no face of any kind and no text. No key or no answer =
+ * NOT kept (fail closed). { ok, why }.
+ */
+export const GATE_MODELS = (env = process.env) => String(env.SPS_VISION_MODELS || 'gemini-3.5-flash,gemini-3.8-flash,gemini-3.6-flash,gemini-flash-latest,gemini-3.5-flash-lite').split(',').map((m) => m.trim()).filter(Boolean);
+export const GATE_ASK = 'Look at this picture carefully. Answer only JSON: {"person": true/false, "deity_or_idol": true/false, "face": true/false, "text": true/false, "what": "a few words"}. '
+  + 'person = any human or human body (hands or folded hands alone do NOT count). deity_or_idol = any god or goddess figure, idol, murti, statue, bust, sculpted or painted figure, even small or in the background. '
+  + 'face = any face at all (human, deity, statue, painting, mask). text = any letters or writing.';
+export const gateVerdict = (a) => (a && typeof a === 'object' ? (a.person || a.deity_or_idol || a.face || a.text ? { ok: false, why: `shows ${['person', 'deity_or_idol', 'face', 'text'].filter((k) => a[k]).join(', ')}: ${String(a.what || '').slice(0, 80)}` } : { ok: true, why: String(a.what || '').slice(0, 80) }) : { ok: false, why: 'no answer' });
+export async function figureGate(file, { env = process.env, fetchImpl = fetch } = {}) {
+  const key = env.GEMINI_API_KEY;
+  if (!key) return { ok: false, why: 'no GEMINI_API_KEY (not kept)' };
+  const data = fs.readFileSync(file).toString('base64');
+  let last = 'no model';
+  for (const model of GATE_MODELS(env)) {
+    try {
+      const res = await fetchImpl(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key }, signal: AbortSignal.timeout(90e3),
+        body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: GATE_ASK }, { inline_data: { mime_type: 'image/jpeg', data } }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0 } }),
+      });
+      const j = await res.json().catch(() => ({}));
+      if (!res.ok) { last = `${model}: HTTP ${res.status}`; continue; }
+      const text = (j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('');
+      return { ...gateVerdict(JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1))), model };
+    } catch (e) { last = `${model}: ${String(e.message).slice(0, 80)}`; }
+  }
+  return { ok: false, why: `vision check failed (${last}); not kept` };
+}
+const dropPicture = (file) => { for (const f of [file, `${file}.check.json`, file.replace(/\.jpg$/i, '.json')]) fs.rmSync(f, { force: true }); };
+
 /** Makes the missing pictures (Workers AI), at most the day's cap and the budget allowance. */
-export async function topup({ now = Date.now(), root = ROOT, log = console.log, env = process.env } = {}) {
+export async function topup({ now = Date.now(), root = ROOT, log = console.log, env = process.env, gate = figureGate } = {}) {
   const today = new Date(now + IST).toISOString().slice(0, 10);
   const allowance = workersAiAllowance('darshan', { log: read(path.join(root, 'automation', 'log.md')), now });
   const madeToday = Object.keys(TOPUP_DIR).flatMap((s) => topupPicturesFor(s, root)).filter((p) => p.file.startsWith(`topup-${today}-`)).length;
@@ -176,6 +220,8 @@ export async function topup({ now = Date.now(), root = ROOT, log = console.log, 
     } catch (e) { log(`darshan topup: Kaggle / Workers AI failed: ${String(e.message).slice(0, 200)}`); }
     for (const j of jobs) {
       if (!fs.existsSync(j.out)) continue;
+      const g = await gate(j.out, { env });
+      if (!g.ok) { dropPicture(j.out); log(`darshan topup ${j.name}: not kept (${g.why})`); continue; }
       fs.writeFileSync(path.join(path.dirname(j.out), `${j.name}.json`), `${JSON.stringify({ ai: true, source: `${j.source || 'kaggle'} (daily darshan Plan A top-up)`, series: j.want.slot, role: j.want.role, prompt: j.prompt, made: today }, null, 2)}\n`);
       made.push(`${j.dir}/${j.name}.jpg`);
     }
@@ -193,6 +239,8 @@ export async function topup({ now = Date.now(), root = ROOT, log = console.log, 
       const got = await verifiedFlux(prompt, { flux: (p, o) => workersFlux(p, { ...o, steps: 8, url: env.MEDIA_URL, token: env.MEDIA_TOKEN }), w: 1024, h: 1024, log: (m) => log(`flux: ${m}`) });
       if (got.check?.checked && !got.check.ok) { log(`darshan topup ${name}: not kept (deity check: ${got.check.problems.join('; ')})`); left--; continue; }
       fs.writeFileSync(path.join(dir, `${name}.jpg`), got.image);
+      const g = await gate(path.join(dir, `${name}.jpg`), { env });
+      if (!g.ok) { dropPicture(path.join(dir, `${name}.jpg`)); log(`darshan topup ${name}: not kept (${g.why})`); left--; continue; }
       fs.writeFileSync(path.join(dir, `${name}.json`), `${JSON.stringify({ ai: true, source: `workers-ai ${got.model === 'klein' ? 'flux-2-klein-4b' : 'flux-1-schnell'} (media Worker /ai/flux), daily darshan Plan A top-up`, series: w.slot, role: w.role, prompt, made: today }, null, 2)}\n`);
       made.push(`${TOPUP_DIR[w.slot]}/${name}.jpg`);
       left--;
@@ -471,9 +519,10 @@ export function freshPictures(t, n, { stills, real = [], own = [], used = new Se
     // the owner's real stills first in the rotation, the AI top-ups (role face / other) after them
     const face = [...wrap(list.filter((x) => x.deity_face)), ...extra.filter((p) => p.role === 'face')];
     const other = [...wrap(list.filter((x) => !x.deity_face)), ...extra.filter((p) => p.role === 'other')];
-    const f = face.length ? from(face, 2, (2 * n) % face.length, sName) : null;
-    const o = other.length ? from(other, 1, n % other.length, sName) : null;
-    return f && o ? [f[0], o[0], f[1]] : null;
+    // Plan A: 1 real darshan face (frame 0) + 2 darbar / jyot pictures (real stills, then AI top-ups without any figure)
+    const f = face.length ? from(face.filter((p) => p.kind === 'still'), 1, n % Math.max(1, face.filter((p) => p.kind === 'still').length), sName) : null;
+    const o = other.length ? from(other, 2, (2 * n) % other.length, sName) : null;
+    return f && o ? [f[0], o[0], o[1]] : null;
   }
   const firsts = [...real.map((p) => ({ kind: 'real', ...p })), ...[...t.pictures.lead, ...own].map((p) => ({ kind: 'bank', ...p })), ...extra.filter((p) => p.role === 'lead')];
   const rest = [...t.pictures.rest.map((p) => ({ kind: 'bank', ...p })), ...extra.filter((p) => p.role === 'rest')];

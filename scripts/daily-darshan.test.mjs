@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { KHATU_SLOTS, SERIES_FROM, picName, recentPictureSets, PLAN_A_FROM, onPlanA, freshPictures, planATheme, LOOKS, topupWants, topupPrompt } from './daily-darshan.mjs';
+import { KHATU_SLOTS, SERIES_FROM, picName, recentPictureSets, PLAN_A_FROM, onPlanA, freshPictures, planATheme, LOOKS, topupWants, topupPrompt, gateVerdict, figureGate } from './daily-darshan.mjs';
 import { overlayHtml, LOOK_CSS } from '../story/status-overlays.mjs';
 import { DAILY_THEMES as PLAN_THEMES } from './status-themes.mjs';
 import { AI_PICS_LINE, DARSHAN_SUB_PILL, commentPillFor, subPillFor, DAILY_DARSHAN_AT, DAILY_DARSHAN_FROM, LEAD_MIN, NOTICE_HEADING, REAL_PICS_LINE, SERIES, SPECIALS, addNotice, buildSpec, dueSeries, itemsTsv, mixedPicsLine, realPhotosFor, specialFor } from './daily-darshan.mjs';
@@ -417,22 +417,39 @@ describe('Plan A (owner, 18 Dec 2026: fewer and different)', () => {
 describe('Plan A AI top-up (owner, 18 Dec 2026)', () => {
   test('wants exactly the missing pictures of the next 3 days, per role', () => {
     // Fri 18 Dec -> Sat 19 (Khatu, Dhandhan), Sun 20 (Khatu), Mon 21 (Khatu)
-    const pools = (slot) => (slot === 'shyamdaily' ? { face: ['a', 'b', 'c'], other: ['x', 'y', 'z'] } : { lead: ['l1'], rest: ['r1', 'r2', 'r3'] });
+    const pools = (slot) => (slot === 'shyamdaily' ? { face: ['a', 'b', 'c', 'd'], other: ['x', 'y', 'z'] } : { lead: ['l1'], rest: ['r1', 'r2', 'r3'] });
     const used = (slot) => new Set(slot === 'shyamdaily' ? ['a'] : ['l1']);
     const w = topupWants('2026-12-18', { pools, used });
     const count = (slot, role) => w.filter((x) => x.slot === slot && x.role === role).length;
-    assert.equal(count('shyamdaily', 'face'), 6 - 2); // 3 days x 2, two fresh
-    assert.equal(count('shyamdaily', 'other'), 0); // 3 days x 1, three fresh
-    assert.equal(count('dhandhan', 'lead'), 1); // Saturday only, none fresh
-    assert.equal(count('dhandhan', 'rest'), 0);
+    assert.equal(count('shyamdaily', 'face'), 0); // never AI: the owner's real stills only
+    assert.equal(count('shyamdaily', 'other'), 6 - 3); // 3 days x 2, three fresh
+    assert.equal(count('dhandhan', 'lead'), 0); // Dhandhan's mukh is never AI
+    assert.equal(count('dhandhan', 'rest'), 0); // ... and with no fresh mukh no Dhandhan Short, so no AI pictures for it
     assert.equal(count('ranisati', 'lead'), 0); // no Tue/Fri in the window
     assert.equal(w[0].day, '2026-12-19');
+    // no fresh face at all: no Khatu AI pictures either
+    assert.equal(topupWants('2026-12-18', { pools, used: (slot) => new Set(slot === 'shyamdaily' ? ['a', 'b', 'c', 'd'] : ['l1']) }).filter((x) => x.slot === 'shyamdaily').length, 0);
   });
   test('prompts: Khatu darshan only as the sheesh; Dadi never an idol or a figure; seeds vary them', () => {
-    assert.match(topupPrompt('shyamdaily', 'face', 's1'), /Sheesh \(head only/);
+    assert.throws(() => topupPrompt('shyamdaily', 'face', 's1'));
+    for (let i = 0; i < 20; i++) assert.doesNotMatch(topupPrompt('dhandhan', 'rest', `s${i}`), /tulsi|lotus|krishna(?!,)/i);
     assert.match(topupPrompt('shyamdaily', 'other', 's1'), /no deity figure/);
     for (const slot of ['ranisati', 'dhandhan']) for (const role of ['lead', 'rest']) assert.match(topupPrompt(slot, role, 's1'), /no idol, no statue, no human figure/);
     const seen = new Set(Array.from({ length: 12 }, (_, i) => topupPrompt('ranisati', 'rest', `s${i}`)));
     assert.ok(seen.size >= 8);
+  });
+});
+
+describe('figure gate of the AI top-up (owner check, 18 Dec 2026)', () => {
+  test('a person, deity, idol, face or text is never kept; hands alone are fine', () => {
+    assert.equal(gateVerdict({ person: false, deity_or_idol: true, face: true, text: false, what: 'Krishna with flute' }).ok, false);
+    assert.equal(gateVerdict({ person: false, deity_or_idol: false, face: false, text: false, what: 'folded hands, diyas' }).ok, true);
+    assert.equal(gateVerdict(null).ok, false);
+  });
+  test('no key or no answer = not kept (fail closed)', async () => {
+    const f = path.join(os.tmpdir(), 'gate-test.jpg');
+    fs.writeFileSync(f, Buffer.from([0xff, 0xd8, 0xff, 0xd9]));
+    assert.equal((await figureGate(f, { env: {} })).ok, false);
+    assert.equal((await figureGate(f, { env: { GEMINI_API_KEY: 'x' }, fetchImpl: async () => ({ ok: false, status: 500, json: async () => ({}) }) })).ok, false);
   });
 });

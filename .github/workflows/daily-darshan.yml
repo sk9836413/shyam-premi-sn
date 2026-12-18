@@ -100,7 +100,8 @@ jobs:
         run: |
           git fetch -q origin main && git checkout -q origin/main -- automation/log.md
           [ "$DARSHAN_KAGGLE" = 1 ] && pip install -q 'kaggle>=2.2' six
-          node scripts/daily-darshan.mjs topup | tail -1 | sed 's/^/- Daily darshan top-up: /' | tee -a "$GITHUB_STEP_SUMMARY"
+          node scripts/daily-darshan.mjs topup 2>&1 | tee "$RUNNER_TEMP/topup.log"
+          tail -1 "$RUNNER_TEMP/topup.log" | sed 's/^/- Daily darshan top-up: /' >> "$GITHUB_STEP_SUMMARY"
           if [ -n "$(git status --porcelain -- brand/photo-bank)" ]; then
             git config user.name "shyam-premi-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
