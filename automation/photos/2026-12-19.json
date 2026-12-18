@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-19",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "navagraha-thirunallar",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/navagraha-thirunallar/commons-sun-on-saturn-temple-karikal-tn-panorami-014283.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-19T01:00:00.000Z",
+      "igAt": "2026-12-19T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-19-1-1.jpg"
+      ],
+      "caption": "सुप्रभात 🙏 आज शनिवार है, शनिदेव का दिन।\nThirunallar ka Saneeswaran mandir Shani Dev ko samarpit prasiddh tirth hai.\nआज के दिन शनिदेव का स्मरण मन में धैर्य और शांति लाता है।\nAapka din shubh aur shaant ho.\nAap Shanivar ko Shani Dev ke darshan ya puja kaise karte hain?\n\n📷 Photo: rajaraman sundaram, CC BY 3.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:SUN_ON_SATURN_TEMPLE_KARIKAL_TN_-_panoramio.jpg\n\n#ShaniDev #Shanivar #Thirunallar #Saneeswaran #Navagraha",
+      "fbCaption": "सुप्रभात 🙏 जय शनिदेव। क्या आप कभी शनिवार को शनिदेव के दर्शन के लिए मंदिर गए हैं?\nतिरुनल्लार का शनीश्वर मंदिर शनिदेव को समर्पित प्रसिद्ध तीर्थ है।\nआज शनिवार के दिन शनिदेव का स्मरण मन में धैर्य और शांति लाए।\n\n📷 Photo: rajaraman sundaram, CC BY 3.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:SUN_ON_SATURN_TEMPLE_KARIKAL_TN_-_panoramio.jpg\n\n#ShaniDev #Shanivar #Thirunallar",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1645919237551040",
+        "scheduled": "2026-12-19T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-19T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": "shyam-baba-pandal-darshan",
+      "quote": 19,
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/shyam-baba-pandal-darshan/gulab-shringar-04.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-19T03:30:00.000Z",
+      "igAt": "2026-12-19T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-19-2-1.jpg"
+      ],
+      "caption": "आज का विचार 🪔\nमात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः।\nआगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत॥\n— श्रीमद्भगवद्गीता 2.14\nMatlab: sukh-dukh, sardi-garmi aate-jaate rehte hain. Inhe dhairya se sahna seekhiye.\nYeh Shyam Baba ke asli darshan ki tasveer hai, pandal ki sajavat se.\nAapko kaun si baat kathin samay mein dhairya deti hai?\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#JaiShreeShyam #KhatuShyam #AajKaVichar #BhagavadGita #Geeta",
+      "fbCaption": "आज का विचार 🪔 यह विचार आपको किस अनुभव की याद दिलाता है?\n“मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः। आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत॥” — श्रीमद्भगवद्गीता 2.14\nSukh-dukh, sardi-garmi aate-jaate rehte hain. Inhe dhairya se sahna seekhiye.\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1645919287551035",
+        "scheduled": "2026-12-19T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-19T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}

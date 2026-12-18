@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-19",
+  "weekday": "Shanivar",
+  "festival": null,
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-12-19T01:00:00.000Z",
+      "igAt": "2026-12-19T03:43:00.000Z",
+      "kind": "darshan",
+      "temple": "navagraha-thirunallar",
+      "templeName": "Thirunallar Saneeswaran (Shani)",
+      "category": "shani",
+      "photos": [
+        {
+          "file": "footage/navagraha-thirunallar/commons-sun-on-saturn-temple-karikal-tn-panorami-014283.jpg",
+          "credit": "Photo: rajaraman sundaram, CC BY 3.0, via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:SUN_ON_SATURN_TEMPLE_KARIKAL_TN_-_panoramio.jpg",
+          "licence": "CC BY 3.0",
+          "author": "rajaraman sundaram",
+          "title": "File:SUN ON SATURN TEMPLE KARIKAL TN - panoramio.jpg"
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    },
+    {
+      "n": 2,
+      "fbAt": "2026-12-19T03:30:00.000Z",
+      "igAt": "2026-12-19T05:13:00.000Z",
+      "kind": "vichar",
+      "quote": 19,
+      "quoteText": {
+        "dev": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः।\nआगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत॥",
+        "source": "श्रीमद्भगवद्गीता 2.14",
+        "roman": "Matra-sparshas tu Kaunteya shitoshna-sukha-duhkhadah",
+        "meaning": "Sukh-dukh, sardi-garmi aate-jaate rehte hain. Inhe dhairya se sahna seekhiye."
+      },
+      "temple": "shyam-baba-pandal-darshan",
+      "templeName": "Shyam Baba asli darshan (pandal)",
+      "pandal": true,
+      "photos": [
+        {
+          "file": "footage/shyam-baba-pandal-darshan/gulab-shringar-04.jpg",
+          "credit": "Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi",
+          "url": "",
+          "licence": "own",
+          "author": "Shyam Premi SN",
+          "title": "",
+          "focus": {
+            "x": 0.5,
+            "y": 0.3
+          },
+          "size": [
+            1080,
+            1920
+          ]
+        }
+      ],
+      "write": [
+        "caption",
+        "hashtags"
+      ]
+    }
+  ]
+}
