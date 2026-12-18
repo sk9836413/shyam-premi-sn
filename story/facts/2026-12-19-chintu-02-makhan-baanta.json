@@ -1,0 +1,165 @@
+{
+  "format": "facts",
+  "series": "chintu",
+  "variant": "chintu",
+  "slot": "chintu",
+  "art": "3d",
+  "release": "2026-12-19",
+  "publish_at": "20:30",
+  "topic": "chintu-02-makhan-baanta",
+  "slug": "2026-12-19-chintu-02-makhan-baanta",
+  "title": "Tiffin ka Hissa",
+  "kicker": "Chintu Kahani 2",
+  "playlist": "Chintu Ki Seekh",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "soft 3D animated family-film look of our own design, rounded friendly characters with big expressive eyes and gentle smiles, warm cinematic light, cozy modern Indian home, no text, no letters, no writing",
+  "hook": "Tiffin ka Hissa",
+  "cover": "टिफ़िन का हिस्सा",
+  "source": "Shrimad Bhagavat Mahapuran, Skandh 10",
+  "deity": "Shri Krishna",
+  "summary": "Chintu Kahani 2: Chintu ne halwa chhupa liya; Mummy ne Kanha ke makhan ki katha sunayi; sabak: baantkar khaane se dosti badhti hai",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "warm close-up of Chintu, a ten-year-old schoolboy in a light blue school shirt, a cheeky proud smile, school lunch break winter light, no text",
+      "tts": "चिंटू ने गाजर का हलवा दोस्तों से छुपा लिया... फिर मम्मी ने सुनाया कान्हा के माखन का किस्सा!",
+      "sub": "Chintu ne gajar ka halwa doston se chhupa liya... phir Mummy ne sunaya Kanha ke makhan ka kissa!",
+      "motion": "in",
+      "animate": "Chintu smiles slyly and glances aside, soft winter light shifts gently",
+      "speaker": "narrator",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "ghar",
+      "prompt": "school lunch break on a winter day, Chintu hiding his steel tiffin of red gajar halwa behind his school bag on a bench, his friend Golu with no lunch box sitting beside him looking hungry, no text",
+      "tts": "अरे, मेरा हलवा कोई नहीं देखेगा!",
+      "sub": "Are, mera halwa koi nahin dekhega!",
+      "motion": "pan",
+      "speaker": "bhakt",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "ghar",
+      "prompt": "Chintu at home in the evening in a cosy modern Indian living room, proudly telling his mother with a big grin, warm lamp light, no text",
+      "tts": "मम्मी, आज मेरे हलवे की खुशबू भी किसी को नहीं मिली!",
+      "sub": "Mummy, aaj mere halwe ki khushboo bhi kisi ko nahin mili!",
+      "motion": "in",
+      "speaker": "bhakt",
+      "chars": ["bhakt", "saathi"]
+    },
+    {
+      "beat": "mushkil",
+      "prompt": "Chintu's mother looking at him with a gentle thoughtful smile, tea cup in hand, warm winter evening in the living room, no text",
+      "tts": "अच्छा? और गोलू ने आज क्या खाया, चिंटू?",
+      "sub": "Accha? Aur Golu ne aaj kya khaya, Chintu?",
+      "motion": "in",
+      "speaker": "saathi",
+      "chars": ["saathi", "bhakt"]
+    },
+    {
+      "beat": "mushkil",
+      "prompt": "Chintu going quiet and thoughtful, remembering his hungry friend, his mother sitting beside him with a hand on his shoulder, warm lamp light, no text",
+      "tts": "बेटा, सुनो एक कहानी, कान्हा के माखन की।",
+      "sub": "Beta, suno ek kahani, Kanha ke makhan ki.",
+      "motion": "in",
+      "speaker": "saathi",
+      "chars": ["saathi", "bhakt"]
+    },
+    {
+      "beat": "katha",
+      "prompt": "a Gokul courtyard in soft morning light, little dark-complexioned Bal Krishna with a peacock feather in his hair holding a pot of butter, smiling, no text",
+      "tts": "भागवत में आता है। गोपियों ने यशोदा मैया से शिकायत की। नन्हा कान्हा माखन और दही ले जाता है।",
+      "sub": "Bhagavat mein aata hai. Gopiyon ne Yashoda maiya se shikayat ki. Nanha Kanha makhan aur dahi le jaata hai.",
+      "motion": "pan",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "katha",
+      "prompt": "little dark-complexioned Bal Krishna with a peacock feather sharing butter from a pot with his cowherd friends and a few cheeky monkeys in a Gokul courtyard, joyful, golden light, no text",
+      "tts": "पर कान्हा अकेले नहीं खाता था। वो बंदरों को भी बाँट देता था।",
+      "sub": "Par Kanha akele nahin khaata tha. Wo bandaron ko bhi baant deta tha.",
+      "motion": "in",
+      "animate": "monkeys and cowherd boys reach happily toward the butter pot",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "katha",
+      "prompt": "gopis smilingly complaining to Yashoda maiya in a Gokul courtyard while little dark-complexioned Bal Krishna with a peacock feather stands close by with an innocent smile, warm golden light, no text",
+      "tts": "गोपियाँ शिकायत करती थीं, और यशोदा मैया मुस्कुरा देती थीं।",
+      "sub": "Gopiyan shikayat karti thin, aur Yashoda maiya muskura deti thin.",
+      "motion": "in",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "source",
+      "source_line": "Shrimad Bhagavat Mahapuran, Skandh 10",
+      "prompt": "an old palm-leaf manuscript beside a diya on a wooden desk, calm warm light, no text, no letters, no writing",
+      "tts": "ये बात श्रीमद् भागवत के दसवें स्कंध में आती है।",
+      "sub": "Shrimad Bhagavat Mahapuran, Skandh 10",
+      "motion": "out",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "badlav",
+      "reveal": true,
+      "prompt": "Chintu hugging his mother in the living room, thoughtful and happy, next morning light, a second steel tiffin box on the table, no text",
+      "tts": "मम्मी, कल एक डिब्बा और रख देना। गोलू के लिए!",
+      "sub": "Mummy, kal ek dabba aur rakh dena. Golu ke liye!",
+      "motion": "in",
+      "animate": "Chintu hugs his mother and she gently pats his head",
+      "speaker": "bhakt",
+      "chars": ["bhakt", "saathi"]
+    },
+    {
+      "beat": "badlav",
+      "prompt": "Chintu laughing at school lunch break, sharing red gajar halwa with Golu and two more friends on a bench, winter sweaters, happy faces, no text",
+      "tts": "बस बंदर को नहीं दूँगा!",
+      "sub": "Bas bandar ko nahin dunga!",
+      "motion": "in",
+      "speaker": "bhakt",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "sabak",
+      "moral": true,
+      "prompt": "an empty steel tiffin box and children's hands sharing food on a school bench, soft winter morning light, peaceful still life, no text",
+      "tts": "सीख: बाँटकर खाने से खाने का स्वाद भी बढ़ता है, और दोस्ती भी।",
+      "sub": "Sabak: baantkar khaane se swaad bhi badhta hai, aur dosti bhi.",
+      "motion": "in",
+      "speaker": "narrator"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री कृष्ण! बचपन में आपका टिफ़िन सबसे ज़्यादा किसके साथ बँटता था? लाइक, शेयर, सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna! Bachpan mein aapka tiffin sabse zyada kiske saath bantta tha? Like, Share, Subscribe karein.",
+      "speaker": "narrator"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Bhagavat (Skandh 10, chapter 8, verse 29) the elder gopis complain to Yashoda that little Krishna steals curd, butter and milk and shares it with the monkeys. In the popular telling his cowherd friends get their share too.",
+      "source": "Shrimad Bhagavat Mahapuran, Skandh 10",
+      "sources": [
+        "https://vedabase.io/en/library/sb/10/8/29/",
+        "https://prabhupadabooks.com/sb/10/8/29"
+      ]
+    }
+  ],
+  "youtube_title": "Kanha ka Makhan, Tiffin ka Hissa | टिफ़िन का हिस्सा | Chintu Kahani 2 #Shorts",
+  "youtube_description": "Bachon ki kahani: Chintu ne gajar ka halwa doston se chhupa liya. Phir Mummy ne sunaya Kanha ke makhan ka kissa.\nबच्चों की कहानी: बाँटकर खाने से खाने का स्वाद भी बढ़ता है, और दोस्ती भी।\nSource: Shrimad Bhagavat Mahapuran, Skandh 10\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi kahaniyon ke liye Like, Share aur Subscribe karein.\n#bhakti #kahani #chintukiseekh #bachonkikahani",
+  "youtube_tags": "bachon ki kahani, बच्चों की कहानी, बच्चों की कहानी हिंदी, bachon ki kahaniyan, moral story in hindi short, chintu ki seekh, चिंटू की सीख, kanha ka makhan, bhagavat katha, baant kar khao",
+  "instagram_caption": "Bachon ki kahani: Chintu ne gajar ka halwa doston se chhupa liya... phir Mummy ne sunaya Kanha ke makhan ka kissa. Sabak: baantkar khaane se swaad bhi badhta hai, aur dosti bhi.\n#ChintuKiSeekh #BachonKiKahani #Bhagavat #Kahani",
+  "facebook_caption": "बच्चों की कहानी: चिंटू का टिफ़िन और कान्हा के माखन का किस्सा (श्रीमद् भागवत, दसवाँ स्कंध)। बचपन में आपका टिफ़िन सबसे ज़्यादा किसके साथ बँटता था?\nSabak: baantkar khaane se swaad bhi badhta hai, aur dosti bhi.\n#ChintuKiSeekh #BachonKiKahani #ShreeKrishna",
+  "characters": {
+    "bhakt": "Chintu, a cute ten-year-old Indian schoolboy in 3D animated style, warm brown skin, neat short black hair, big round expressive brown eyes, a friendly round face, a light blue school shirt",
+    "saathi": "Chintu's mother, a kind Indian woman of about thirty-five in 3D animated style, warm brown skin, black hair in a neat bun, a small red bindi, a gentle smile, a simple green cotton saree",
+    "bhagwan": "little Bal Krishna, a cute toddler in 3D animated style, dark-complexioned, big lotus eyes, a peacock feather in his hair, a yellow dhoti, a sweet playful smile"
+  },
+  "cast": {
+    "bhagwan": "krishna",
+    "bhakt": "child",
+    "saathi": "female"
+  }
+}

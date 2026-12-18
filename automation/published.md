@@ -904,3 +904,4 @@
 - 2026-12-18-shyamvachan-shyam-baba-anmol-vachan | instagram: https://www.instagram.com/reel/DhFOGHysTjV/
 - 2026-12-19-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 18 Dec 13:12 IST
 - 2026-12-19-chintu-02-makhan-baanta | claim: 2026-12-19 chintu by run 50250404571.1 at 2026-12-18T08:21:37.521Z
+- 2026-12-19-chintu-02-makhan-baanta | youtube: https://youtube.com/shorts/oTxh_c4u1nc (public at 2026-12-19T15:00:00.000Z) | facts chintu/3d, 74 s, made 18 Dec 13:51 IST | social: fb: https://www.facebook.com/reel/1661623572379603 (scheduled 2026-12-19T15:00:00.000Z) | ig: pending 2026-12-19T15:00:00.000Z
