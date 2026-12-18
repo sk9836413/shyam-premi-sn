@@ -38,7 +38,8 @@ are visible to anyone; never print or commit secrets or private data.
   miracle or "abhimantrit" claims. Switch: repo variable `AMAZON_LINKS`.
 - Respect the caps (8 YouTube Shorts a day from 25 Nov 2026 via the upload guard and `scripts/day-plan.mjs` (owner, 24 Nov
   2026; 3 before; a ceiling, not a target: each slot keeps its own days and switches), 1 long video, 1 owner-footage
-  Reel a day, + 1 Short a day for each of the 3 daily darshan series (Khatu Shyam ji, Rani Sati Dadi, Dhandhan Dadi; owner,
+  Reel a day, + the daily darshan series (Plan A, owner 18 Dec 2026: Khatu Shyam ji 1 a day, Rani Sati Dadi Tue/Fri, Dhandhan Dadi
+  Wed/Sat, no picture repeated within 30 days, else the day is skipped; first plan owner
   30 Nov 2026; `scripts/daily-darshan.mjs`, STORY.md section 12; no sati disclaimer on them by the owner's decision, so
   they never mention the practice), Facebook Reels 90 min apart, the Kaggle GPU / Workers AI guards in `scripts/resource-budget.mjs`); never
   raise a cap yourself, change a cron or the scheduler, repo variables or secrets. No fake views, bots or engagement bait.

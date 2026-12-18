@@ -6,7 +6,9 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { KHATU_SLOTS, SERIES_FROM, picName, recentPictureSets } from './daily-darshan.mjs';
+import { KHATU_SLOTS, SERIES_FROM, picName, recentPictureSets, PLAN_A_FROM, onPlanA, freshPictures, planATheme, LOOKS } from './daily-darshan.mjs';
+import { overlayHtml, LOOK_CSS } from '../story/status-overlays.mjs';
+import { DAILY_THEMES as PLAN_THEMES } from './status-themes.mjs';
 import { AI_PICS_LINE, DARSHAN_SUB_PILL, commentPillFor, subPillFor, DAILY_DARSHAN_AT, DAILY_DARSHAN_FROM, LEAD_MIN, NOTICE_HEADING, REAL_PICS_LINE, SERIES, SPECIALS, addNotice, buildSpec, dueSeries, itemsTsv, mixedPicsLine, realPhotosFor, specialFor } from './daily-darshan.mjs';
 import { fbSubject, fbVideoCaption } from './fb.mjs';
 import { kindOf } from './upload-guard.mjs';
@@ -339,7 +341,8 @@ describe('Dadi series: no exact picture trio twice (Instagram hid the repeats, o
   test('60 days in a row: no trio within 30 days of itself, a new frame 0 every day, at most one picture of the day before', () => {
     for (const slot of ['ranisati', 'dhandhan']) {
       const recent = [];
-      let d = '2027-01-01';
+      // the pre-Plan-A picker (days before PLAN_A_FROM); Plan A days never repeat a picture within 30 days (tests below)
+      let d = '2026-09-20';
       for (let i = 0; i < 60; i++) {
         const s = buildSpec(slot, d, { recent: [...recent] });
         const n = names(s);
@@ -374,4 +377,39 @@ test('daily darshan pause: from the pause day nothing is due, catch-ups included
   assert.equal(r.items.length, 0);
   assert.ok(r.skipped.some((x) => x.includes('paused')));
   assert.ok(dueSeries({ now, log: '', pausedFrom: '' }).items.length > 0);
+});
+
+describe('Plan A (owner, 18 Dec 2026: fewer and different)', () => {
+  test('Khatu once a day, Rani Sati Tue/Fri, Dhandhan Wed/Sat, the other Khatu series stop', () => {
+    const now = Date.parse('2026-12-21T09:00:00+05:30'); // Monday
+    const slots = (day) => dueSeries({ now: Date.parse(`${day}T03:00:00+05:30`), day, log: '', pausedFrom: '' }).items.map((x) => x.slot).sort();
+    assert.ok(now);
+    assert.deepEqual(slots('2026-12-21'), ['shyamdaily']);
+    assert.deepEqual(slots('2026-12-22'), ['ranisati', 'shyamdaily']);
+    assert.deepEqual(slots('2026-12-23'), ['dhandhan', 'shyamdaily']);
+    assert.ok(onPlanA('shyamdaily', PLAN_A_FROM) && !onPlanA('shyamkripa', PLAN_A_FROM));
+  });
+  test('no fresh pictures = the day is skipped, never a repeat', () => {
+    const r = dueSeries({ now: Date.parse('2026-12-22T03:00:00+05:30'), day: '2026-12-22', log: '', pausedFrom: '', fresh: (slot) => slot !== 'ranisati' });
+    assert.deepEqual(r.items.map((x) => x.slot), ['shyamdaily']);
+    assert.deepEqual(r.nofresh, ['2026-12-22 ranisati']);
+  });
+  test('freshPictures never returns a used picture and gives null when too few are left', () => {
+    const t = planATheme('ranisati');
+    const all = [...t.pictures.lead, ...t.pictures.rest].map((p) => picName(p.file));
+    const usedRest = t.pictures.rest.slice(0, 2).map((p) => picName(p.file));
+    const pics = freshPictures(t, 3, { used: new Set(usedRest) });
+    assert.equal(pics.length, 3);
+    for (const p of pics) assert.ok(!usedRest.includes(picName(p.file)));
+    assert.equal(new Set(pics.map((p) => picName(p.file))).size, 3);
+    assert.equal(freshPictures(t, 3, { used: new Set(all) }), null);
+  });
+  test('the Khatu Short pools the four Khatu themes (many more hooks)', () => {
+    assert.ok(planATheme('shyamdaily').hooks.length > PLAN_THEMES['daily-khatu-shyam'].hooks.length);
+  });
+  test('every look has overlay CSS and the CSS reaches the page', () => {
+    for (const l of LOOKS) assert.ok(l in LOOK_CSS);
+    assert.match(overlayHtml({ big: 'जय श्री श्याम' }, { look: 'neel' }), /6,12,44/);
+    assert.doesNotMatch(overlayHtml({ big: 'जय श्री श्याम' }, {}), /6,12,44/);
+  });
 });

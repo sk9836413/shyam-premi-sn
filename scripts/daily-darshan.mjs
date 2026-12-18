@@ -48,7 +48,24 @@ export const DAILY_DARSHAN_FROM = '2026-12-01';
 // me, Shyam Baba or Rani Sati wale, jisse account suspend ho gaya tha"; the owner deleted that day's videos). From this
 // day on no daily darshan Short and no special is made, catch-ups included, until the series are rebuilt with real
 // variety and the owner switches them back on (set it to '' then). dueSeries({ pausedFrom: '' }) ignores it (tests).
-export const DAILY_DARSHAN_PAUSED_FROM = '2026-12-18';
+// Off again since Plan A (below, owner 18 Dec 2026), whose picture rule makes nothing until fresh pictures exist.
+export const DAILY_DARSHAN_PAUSED_FROM = '';
+
+// PLAN A (owner, 18 Dec 2026: "Plan A: kam aur alag"), for days from PLAN_A_FROM:
+// - Fewer: Khatu Shyam ji ONE Short a day (shyamdaily, 06:30; shyamkripa / shyamvachan / shyamsandhya stop), Rani Sati
+//   Dadi on Tuesday and Friday, Dhandhan Dadi on Wednesday and Saturday (DARSHAN_WEEKDAYS, IST, 0 = Sunday).
+// - No repeated picture: a Short never uses a picture that any Short of the same group (the Khatu series together, each
+//   Dadi series on its own) used in the last PIC_GAP_DAYS days. When the bank has too few fresh pictures the day is
+//   skipped (a warning in the run summary asks for new photos): never a repeat.
+// - Different look: the overlay colours (LOOKS, story/status-overlays.mjs) and the scene motions rotate by day; the
+//   Khatu Short draws its title, hooks and lines from all four Khatu themes (20 hooks), so text repeats only after weeks.
+export const PLAN_A_FROM = '2026-12-19';
+export const DARSHAN_WEEKDAYS = { shyamdaily: [0, 1, 2, 3, 4, 5, 6], ranisati: [2, 5], dhandhan: [3, 6] };
+export const PIC_GAP_DAYS = 30;
+export const LOOKS = ['gold', 'chandan', 'neel', 'kesar'];
+export const MOTION_SETS = [['in', 'pan', 'out'], ['out', 'in', 'pan'], ['pan', 'out', 'in'], ['in', 'out', 'pan']];
+const weekday = (date) => new Date(`${date}T12:00:00Z`).getUTCDay();
+export const onPlanA = (slot, date) => (DARSHAN_WEEKDAYS[slot] || []).includes(weekday(date));
 // Public times (IST). One place to change them.
 export const DAILY_DARSHAN_AT = { shyamdaily: '06:30', shyamkripa: '07:00', ranisati: '08:30', dhandhan: '10:30', shyamvachan: '13:00', shyamsandhya: '21:00' };
 export const SERIES = {
@@ -107,11 +124,11 @@ const posix = (p) => p.split(path.sep).join('/');
  * apply, so it can never double-post. A past day is never made. publishNow = every missing one at once; dry = every
  * series of the day at its planned time (a test render: nothing is uploaded or logged).
  */
-export function dueSeries({ now = Date.now(), day = '', log = '', series = '', publishNow = false, dry = false, specials = SPECIALS, pausedFrom = DAILY_DARSHAN_PAUSED_FROM } = {}) {
+export function dueSeries({ now = Date.now(), day = '', log = '', series = '', publishNow = false, dry = false, specials = SPECIALS, pausedFrom = DAILY_DARSHAN_PAUSED_FROM, fresh = null } = {}) {
   const ist = new Date(now + IST).toISOString();
   const today = ist.slice(0, 10);
   const days = day ? [day] : Number(ist.slice(11, 13)) >= EVENING_FROM_H ? [today, addDays(today, 1)] : [today];
-  const res = { day: days[days.length - 1], days, now_ist: ist.slice(0, 16), items: [], skipped: [] };
+  const res = { day: days[days.length - 1], days, now_ist: ist.slice(0, 16), items: [], skipped: [], nofresh: [] };
   for (const date of days) {
     if (date < DAILY_DARSHAN_FROM) { res.skipped.push(`${date}: the daily darshan series start on ${DAILY_DARSHAN_FROM}`); continue; }
     if (date < today && !dry) { res.skipped.push(`${date}: a past day is never made`); continue; }
@@ -119,10 +136,16 @@ export function dueSeries({ now = Date.now(), day = '', log = '', series = '', p
     for (const slot of DARSHAN_SLOTS) {
       if (series && ![slot, SERIES[slot]].includes(series)) continue;
       if (SERIES_FROM[slot] && date < SERIES_FROM[slot]) { res.skipped.push(`${date} ${slot}: this series starts on ${SERIES_FROM[slot]}`); continue; }
+      if (date >= PLAN_A_FROM && !onPlanA(slot, date)) { res.skipped.push(`${date} ${slot}: not one of its Plan A days`); continue; }
       const at = DAILY_DARSHAN_AT[slot];
       const item = { slot, theme: SERIES[slot], day: date, at, publish_at: `${date}T${at}` };
       if (dry) { res.items.push(item); continue; }
       if (new RegExp(`^${date} \\| ${slot} \\|`, 'm').test(log)) { res.skipped.push(`${date} ${slot}: already in log.md`); continue; }
+      if (date >= PLAN_A_FROM && fresh && !fresh(slot, date)) {
+        res.skipped.push(`${date} ${slot}: too few pictures unused in the last ${PIC_GAP_DAYS} days (new photos needed; no repeat)`);
+        res.nofresh.push(`${date} ${slot}`);
+        continue;
+      }
       if (publishNow) item.publish_at = '';
       else if (Date.parse(`${date}T${at}:00+05:30`) - now < LEAD_MIN * 60e3) Object.assign(item, { publish_at: '', catchup: true });
       res.items.push(item);
@@ -282,14 +305,59 @@ export function recentPictureSets(slot, date, { root = ROOT, days = 120 } = {}) 
     });
 }
 
+/** The picture names the group of slot (the Khatu series together, a Dadi series alone) used in the PIC_GAP_DAYS days
+ *  before date (story/published). */
+export function usedPictures(slot, date, { root = ROOT, days = PIC_GAP_DAYS } = {}) {
+  const slots = KHATU_SLOTS.includes(slot) ? KHATU_SLOTS : [slot];
+  return new Set(slots.flatMap((s) => recentPictureSets(s, date, { root, days })).flatMap((r) => r.pics));
+}
+
+/** Plan A pictures: three pictures none of which is in used, in the day's rotation order; null when too few are left. */
+export class NoFreshPictures extends Error {}
+export function freshPictures(t, n, { stills, real = [], own = [], used = new Set() } = {}) {
+  const from = (list, k, start, name, taken = new Set()) => {
+    const out = [];
+    for (let i = 0; i < list.length && out.length < k; i++) {
+      const p = list[(start + i) % list.length];
+      if (!used.has(name(p)) && !taken.has(name(p))) { out.push(p); taken.add(name(p)); }
+    }
+    return out.length === k ? out : null;
+  };
+  if (t.real === 'shyam') {
+    const list = stills || shyamStills({ face: false });
+    const sName = (s) => picName(relStill(s));
+    const face = list.filter((x) => x.deity_face).sort((a, b) => a.file.localeCompare(b.file));
+    const other = list.filter((x) => !x.deity_face).sort((a, b) => a.file.localeCompare(b.file));
+    const f = face.length ? from(face, 2, (2 * n) % face.length, sName) : null;
+    const o = other.length ? from(other, 1, n % other.length, sName) : null;
+    return f && o ? [f[0], o[0], f[1]].map((s) => ({ kind: 'still', still: s })) : null;
+  }
+  const firsts = [...real.map((p) => ({ kind: 'real', ...p })), ...[...t.pictures.lead, ...own].map((p) => ({ kind: 'bank', ...p }))];
+  const rest = t.pictures.rest.map((p) => ({ kind: 'bank', ...p }));
+  const taken = new Set();
+  const f0 = firsts.length ? from(firsts, 1, n % firsts.length, nameOf, taken) : null;
+  const r = f0 && rest.length ? from(rest, 2, (2 * n) % rest.length, nameOf, taken) : null;
+  return f0 && r ? [f0[0], ...r] : null;
+}
+
+/** The Khatu Short of Plan A takes its names, hooks and lines from all four Khatu themes. */
+export function planATheme(slot) {
+  const t = DAILY_THEMES[SERIES[slot]];
+  if (slot !== 'shyamdaily') return t;
+  const all = KHATU_SLOTS.map((s) => DAILY_THEMES[SERIES[s]]).filter(Boolean);
+  const uniq = (k, key) => { const seen = new Set(); return all.flatMap((x) => x[k] || []).filter((x) => { const v = key(x); if (seen.has(v)) return false; seen.add(v); return true; }); };
+  return { ...t, names: uniq('names', (x) => x.en), hooks: uniq('hooks', (x) => x.hi), lead: uniq('lead', (x) => x.big + x.line), lines: uniq('lines', (x) => x.big + x.line) };
+}
+
 /**
  * The status-loop spec of one series on one day. outDir = the folder the spec is written to (bank picture paths are
  * relative to it, as story/render-story.mjs resolves scene.image). stills = the real Khatu stills (tests).
  */
-export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily-darshan', 'work'), stills, real, own, recent, root = ROOT } = {}) {
+export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily-darshan', 'work'), stills, real, own, recent, used, root = ROOT } = {}) {
   const sp = specialFor(slot, date);
   if (sp) return buildSpecial(sp, { outDir, root });
-  const t = DAILY_THEMES[SERIES[slot]];
+  const planA = date >= PLAN_A_FROM;
+  const t = planA ? planATheme(slot) : DAILY_THEMES[SERIES[slot]];
   if (!t) throw new Error(`unknown daily darshan slot "${slot}" (${DARSHAN_SLOTS.join(', ')})`);
   const n = dayNo(date);
   const name = t.names[n % t.names.length];
@@ -298,9 +366,12 @@ export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily
   const texts = [t.lead[n % t.lead.length], t.lines[(2 * n) % t.lines.length], t.lines[(2 * n + 1) % t.lines.length]];
   // the Dadi series: never the exact picture trio of an earlier day (freshTrio; `spec` passes the series' history,
   // recentPictureSets; Khatu's real stills keep their rotation)
-  const pics = picturesFor(t, n, { stills, real: t.real ? [] : real ?? realPhotosFor(t.temple, root), own: t.real ? [] : own ?? ownerBankFor(t.bank, root),
+  const opts = { stills, real: t.real ? [] : real ?? realPhotosFor(t.temple, root), own: t.real ? [] : own ?? ownerBankFor(t.bank, root) };
+  const fresh = planA ? freshPictures(t, n, { ...opts, used: used || usedPictures(slot, date, { root }) }) : null;
+  if (planA && !fresh) throw new NoFreshPictures(`${date} ${slot}: too few pictures unused in the last ${PIC_GAP_DAYS} days`);
+  const pics = fresh || picturesFor(t, n, { stills, real: t.real ? [] : real ?? realPhotosFor(t.temple, root), own: t.real ? [] : own ?? ownerBankFor(t.bank, root),
     recent: t.real ? [] : recent || [] });
-  const motions = ['in', 'pan', 'out'];
+  const motions = planA ? MOTION_SETS[n % MOTION_SETS.length] : ['in', 'pan', 'out'];
   const scenes = pics.map((p, i) => {
     const sc = { ...texts[i], motion: motions[i], hold: STATUS_HOLD };
     if (i === 0) { sc.deity = true; if (t.face === false) sc.face = false; }
@@ -325,6 +396,7 @@ export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily
     hashtags: t.hashtags, tags: t.tags, wish: t.wish, subPill: subPillFor(slot), commentPill: commentPillFor(slot),
     extra: { deity: t.deity, ...(t.temple ? { temple: t.temple } : {}), day_status: t.key, daily_darshan: slot, slot, publish_at: DAILY_DARSHAN_AT[slot], no_bhajan: true, title_name: name.en },
   });
+  if (planA) spec.look = LOOKS[n % LOOKS.length];
   // The picture line: all real (Khatu: the owner's pandal stills, credited, never "Khatu mandir") or AI (sanketik).
   const aiLine = /Chitra AI dwara banaye gaye hain \(sanketik\)\.?/;
   if (realOnly) {
@@ -422,7 +494,14 @@ function main() {
   const opt = (k) => (args.includes(k) ? args[args.indexOf(k) + 1] : '');
   const [cmd] = args;
   if (cmd === 'due') {
-    const r = dueSeries({ day: opt('--day'), log: read(path.join(ROOT, 'automation', 'log.md')), series: opt('--series'), publishNow: args.includes('--now'), dry: args.includes('--dry') });
+    const fresh = (slot, day) => {
+      try { buildSpec(slot, day); return true; } catch (e) { if (e instanceof NoFreshPictures) return false; throw e; }
+    };
+    const r = dueSeries({ day: opt('--day'), log: read(path.join(ROOT, 'automation', 'log.md')), series: opt('--series'), publishNow: args.includes('--now'), dry: args.includes('--dry'), fresh });
+    for (const x of r.nofresh) {
+      console.error(`::warning::Daily darshan ${x}: no Short today, too few pictures unused in the last ${PIC_GAP_DAYS} days. Send new photos.`);
+      if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `- Daily darshan ${x}: skipped, new photos needed (no picture repeat within ${PIC_GAP_DAYS} days)\n`);
+    }
     if (opt('--out')) fs.writeFileSync(opt('--out'), itemsTsv(r.items));
     if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `count=${r.items.length}\nday=${r.day}\n`);
     console.log(JSON.stringify(r));
@@ -439,6 +518,7 @@ function main() {
   if (cmd === 'spec') {
     const out = path.resolve(opt('--out'));
     const spec = buildSpec(opt('--slot'), opt('--day'), { outDir: path.dirname(out), recent: recentPictureSets(opt('--slot'), opt('--day')) });
+    // (Plan A days pick by usedPictures inside buildSpec)
     fs.mkdirSync(path.dirname(out), { recursive: true });
     fs.writeFileSync(out, `${JSON.stringify(spec, null, 2)}\n`);
     console.log(JSON.stringify({ file: out, slug: spec.slug, title: spec.youtube_title, pictures: spec.scenes.map((s) => s.real_still || s.image) }));
@@ -446,11 +526,18 @@ function main() {
   }
   if (cmd === 'plan') {
     const from = opt('--from') || new Date(Date.now() + IST).toISOString().slice(0, 10);
+    // the dry plan counts its own earlier days as published (so it shows when pictures run out)
+    const sim = [];
+    const simUsed = (slot, d) => { const g = KHATU_SLOTS.includes(slot) ? KHATU_SLOTS : [slot]; const lo = addDays(d, -PIC_GAP_DAYS);
+      return new Set([...usedPictures(slot, d), ...sim.filter((x) => g.includes(x.slot) && x.date < d && x.date >= lo).flatMap((x) => x.pics)]); };
     for (let i = 0; i < (Number(opt('--days')) || 7); i++) {
       const d = addDays(from, i);
       for (const slot of DARSHAN_SLOTS) {
-        const s = buildSpec(slot, d);
-        console.log(`${d} ${DAILY_DARSHAN_AT[slot]} ${slot.padEnd(10)} ${s.youtube_title}  [${s.scenes.map((x) => path.basename(x.real_still || x.image, '.jpg')).join(', ')}]`);
+        if (d >= PLAN_A_FROM && !onPlanA(slot, d)) continue;
+        let s;
+        try { s = buildSpec(slot, d, { used: simUsed(slot, d) }); } catch (e) { if (!(e instanceof NoFreshPictures)) throw e; console.log(`${d} ${slot.padEnd(10)} SKIPPED: no fresh pictures`); continue; }
+        sim.push({ slot, date: d, pics: s.scenes.map((x) => picName(x.real_still || x.image)) });
+        console.log(`${d} ${DAILY_DARSHAN_AT[slot]} ${slot.padEnd(10)} ${s.look || ''} ${s.youtube_title}  [${s.scenes.map((x) => path.basename(x.real_still || x.image, '.jpg')).join(', ')}]`);
       }
     }
     return;

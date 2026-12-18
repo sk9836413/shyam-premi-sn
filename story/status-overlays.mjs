@@ -35,6 +35,22 @@ export function chrome() {
 const esc = (t) => String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const font = (name, file) => `@font-face{font-family:'${name}';src:url('${pathToFileURL(path.join(FONTS, file)).href}')}`;
 
+// Plan A looks of the daily darshan Shorts (spec.look, scripts/daily-darshan.mjs LOOKS): the same layout in other
+// colours, so consecutive days don't look like one template. 'gold' (or none) = the original look.
+const shade = (r, g, b) => `.panel{background:linear-gradient(to bottom,rgba(${r},${g},${b},0) 0%,rgba(${r},${g},${b},.78) 26%,rgba(${r},${g},${b},.9) 100%)}
+    .panel.send{background:linear-gradient(to bottom,rgba(${r},${g},${b},0) 0%,rgba(${r},${g},${b},.82) 22%,rgba(${r},${g},${b},.93) 100%)}`;
+export const LOOK_CSS = {
+  gold: '',
+  chandan: `${shade(60, 0, 12)}
+    .big{color:#FFF3D6;text-shadow:0 0 16px rgba(255,200,120,.5),0 5px 0 #4a0010,0 8px 22px rgba(0,0,0,.85)}
+    .mantra{color:#FFD9A0}.cta span{background:#7a0019;border-color:#FFF3D6}`,
+  neel: `${shade(6, 12, 44)}
+    .big{color:#FFE9A8;text-shadow:0 0 20px rgba(120,160,255,.55),0 5px 0 #0a1440,0 8px 22px rgba(0,0,0,.85)}
+    .mantra{color:#BBD4FF}.cta span{background:#1a3a8a;border-color:#FFE9A8}`,
+  kesar: `${shade(80, 26, 0)}
+    .big{color:#FFFFFF;text-shadow:0 0 18px rgba(255,120,0,.8),0 5px 0 #8a3300,0 8px 22px rgba(0,0,0,.85)}
+    .mantra{color:#FFE0B2}.cta span{background:#e65100;border-color:#FFFFFF}`,
+};
 export function overlayHtml(scene, spec) {
   const css = `${displayFaces((f) => pathToFileURL(path.join(FONTS, f)).href)}${font('Tiro', 'TiroDevanagariHindi-Regular.ttf')}
     html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
@@ -86,7 +102,8 @@ export function overlayHtml(scene, spec) {
       `${scene.line ? `<div class="line">${esc(scene.line)}</div>` : ''}${scene.mantra ? `<div class="mantra">${esc(scene.mantra)}</div>` : ''}</div>` +
       `${cta ? `<div class="cta"${own ? ` style="bottom:${scene.mantra ? 560 : 460}px"` : ''}><span class="nw">${esc(cta)}</span></div>` : ''}`;
   }
-  return `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>${body}</body></html>`;
+  const look = LOOK_CSS[spec?.look] || '';
+  return `<!doctype html><html><head><meta charset="utf-8"><style>${css}${look}</style></head><body>${body}</body></html>`;
 }
 
 function shoot(exe, page, png, label) {

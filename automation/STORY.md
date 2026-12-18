@@ -1202,6 +1202,14 @@ a second failure means no upload. Validate with `node scripts/validate.mjs <file
 
 ## 12. Daily darshan series (3 EXTRA Shorts a day from 1 Dec 2026; job `daily-darshan`; no action from you)
 
+**PLAN A (owner, 18 Dec 2026, "Plan A: kam aur alag"; from 19 Dec 2026, scripts/daily-darshan.mjs PLAN_A_FROM).** The
+repeated format and pictures were flagged as duplicate content, so: Khatu Shyam ji ONE Short a day (`shyamdaily` 06:30;
+`shyamkripa`, `shyamvachan`, `shyamsandhya` stop), Rani Sati Dadi Tuesday and Friday, Dhandhan Dadi Wednesday and
+Saturday. A Short never uses a picture its group (all Khatu series together; each Dadi series alone) used in the last 30
+days (PIC_GAP_DAYS); with too few fresh pictures the day is skipped with a run-summary warning asking for new photos,
+never a repeat. The overlay colours (LOOKS: gold, chandan, neel, kesar) and scene motions rotate by day, and the Khatu
+Short takes its title, hooks and lines from all four Khatu themes. Never loosen these to fill a day.
+
 Owner, 30 Nov 2026: "Instagram, Facebook and YouTube teeno pe daily 1-1 video EXTRA jana chaiye, 3 series: Teda Gela Dadi,
 Khatu Shyam ji, Rani Sati Dadi. Baki jo jaise chal rha h wo chalne do." scripts/daily-darshan.mjs (themes: status-themes.mjs
 DAILY_THEMES) makes one status loop a day per series, .github/workflows/daily-darshan.yml uploads it (daily.yml calls it on
