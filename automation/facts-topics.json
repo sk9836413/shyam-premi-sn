@@ -7109,6 +7109,90 @@
     "added": "2026-12-17"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-chandrama-patniyan",
+   "p": 2,
+   "deity": "other",
+   "name": "Chandrama ki patniyan",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "hook": "Chandrama ki patniyan kaun thi?",
+   "hook_hi": "चंद्रमा की पत्नियाँ कौन थीं?",
+   "angle": "Daksha Prajapati ki kanyayen (nakshatra) ka vivah Chandra se, as the Vishnu Purana and Bhagavata tell it: say who they were and what the text says about Chandra's preference and the curse. Tell only what the text gives, and name the chapter in the description.",
+   "cite": {
+    "work": "TODO: verify (likely Vishnu Purana / Bhagavata Purana, Daksha ki kanyayen)",
+    "ref": "TODO: verify (Chandra ka vivah prasang, Rohini aur shaap)"
+   },
+   "sources": [],
+   "keywords": [
+    "chandra patni",
+    "daksha kanya"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-18",
+    "refs": [
+     "https://youtube.com/shorts/E2wo-qH6Z_0"
+    ],
+    "added": "2026-12-18"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-saraswati-hans-vahan",
+   "p": 2,
+   "deity": "devi",
+   "name": "Maa Saraswati aur hans",
+   "playlist": "Maa Durga aur Devi ki Kathayein",
+   "label": "tradition",
+   "hook": "Maa Saraswati ka vahan hans kyon?",
+   "hook_hi": "माँ सरस्वती का वाहन हंस क्यों?",
+   "angle": "Why the swan (hans) is Saraswati's vahan: the iconography in the Puranic and Devi texts; the common explanation (neer-kshir viveka, the power to tell apart) is a maanyata and must be labelled as one, with the text checked before it is said.",
+   "cite": {
+    "work": "TODO: verify (likely Devi Bhagavata / Puranic Saraswati iconography)",
+    "ref": "TODO: verify (the text that names hans as vahan)"
+   },
+   "sources": [],
+   "keywords": [
+    "saraswati hans",
+    "vahan"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-18",
+    "refs": [
+     "https://youtube.com/shorts/OFyzdyPp0dc"
+    ],
+    "added": "2026-12-18"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-vishnu-shesh-shaiya",
+   "p": 2,
+   "deity": "vishnu",
+   "name": "Vishnu ji aur Sheshnag",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "hook": "Sheshnag par Vishnu ji kyon lete?",
+   "hook_hi": "शेषनाग पर विष्णु जी क्यों लेटे?",
+   "angle": "Vishnu resting on Shesha (Ananta) on the Kshira Sagara in the Bhagavata and Vishnu Purana: say what the text says about Shesha as the bed and the sea, and give the meaning of the pose as a tradition (yoga nidra), with no health or cure claim.",
+   "cite": {
+    "work": "TODO: verify (likely Bhagavata Purana / Vishnu Purana, Shesha shaiya)",
+    "ref": "TODO: verify (Kshira Sagara, Shesha ki shaiya prasang)"
+   },
+   "sources": [],
+   "keywords": [
+    "shesh shaiya",
+    "vishnu sheshnag"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-18",
+    "refs": [
+     "https://youtube.com/shorts/lKpM1U4OYas"
+    ],
+    "added": "2026-12-18"
+   },
+   "status": "idea"
   }
  ]
 }
