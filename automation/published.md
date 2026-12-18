@@ -909,3 +909,4 @@
 - 2026-12-18-shyamsandhya-khatu-shyam-sandhya-darshan | instagram: skipped (owner, 18 Dec 2026: daily darshan paused, repeated format and pictures)
 - 2026-12-18-facts-ramayan-20-ravan-tej | instagram: https://www.instagram.com/reel/DhFpkGWh6Ei/
 - 2026-12-18-kahani-08-budhiya-kheer | instagram: https://www.instagram.com/reel/DhFwba8xfNL/
+- 2026-12-18-evening-dhandhan-dham-dadi-darshan | instagram: https://www.instagram.com/reel/DhF3S7rPS4D/
