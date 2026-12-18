@@ -891,3 +891,4 @@
 - 2026-12-18-statusday-happy-gita-jayanti-advance | instagram: https://www.instagram.com/reel/DhEoVaPhiAQ/
 - 2026-12-18-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/DhEvMwkNH_p/
 - 2026-12-18-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DhE9AABs2sa/
+- 2026-12-18-evening-dhandhan-dham-dadi-darshan | claim: 2026-12-18 evening by run 50230522796.1 at 2026-12-18T05:27:52.866Z
