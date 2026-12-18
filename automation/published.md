@@ -899,3 +899,4 @@
 - 2026-12-19-morning-shanivar-shani-dev | youtube: https://youtube.com/shorts/EpkNoKQmlgI (public at 2026-12-19T00:30:00.000Z) | status variant, made 18 Dec 11:49 IST | social: fb: https://www.facebook.com/reel/1744067247373702 (scheduled 2026-12-19T00:30:00.000Z) | ig: pending 2026-12-19T00:30:00.000Z
 - 2026-12-19-jab-08-yaksh-prashn | claim: 2026-12-19 jab by run 50235175333.1 at 2026-12-18T06:30:31.997Z
 - 2026-12-19-jab-08-yaksh-prashn | youtube: https://youtube.com/shorts/qN1nPmC91G4 (public at 2026-12-19T06:30:00.000Z) | facts jab/cinematic, 53 s, made 18 Dec 12:00 IST | social: fb: https://www.facebook.com/reel/1221056163581522 (scheduled 2026-12-19T12:30:00.000Z) | ig: pending 2026-12-19T12:30:00.000Z
+- 2026-12-19-sawaal-09-mobile-ki-aadat | claim: 2026-12-19 sawaal by run 50240587637.1 at 2026-12-18T06:45:01.808Z
