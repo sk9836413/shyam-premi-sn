@@ -15,6 +15,23 @@
         "recovered": true,
         "at": "2026-12-18T03:44:08.080Z"
       }
+    },
+    {
+      "key": "video",
+      "type": "video",
+      "source": "2026-12-18-statusday-happy-gita-jayanti-advance",
+      "fb": {
+        "claim": {
+          "run": "50226805726.1",
+          "at": "2026-12-18T04:44:26.576Z"
+        }
+      },
+      "ig": {
+        "claim": {
+          "run": "50226805726.1",
+          "at": "2026-12-18T04:44:26.576Z"
+        }
+      }
     }
   ]
 }
