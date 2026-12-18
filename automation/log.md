@@ -322,3 +322,4 @@
 2026-12-19 | facts | 2026-12-19-facts-ramayan-21-payas-batwara | Raja Dasharath / Shri Ram ka janm | Ramayan Tathya 21/60: Raja Dasharath ne yagya ka payas teeno ranion mein kaise baanta (Bal Kand) (variant ramayan, art cinematic, 35 s)
 2026-12-19 | morning | 2026-12-19-morning-shanivar-shani-dev | Saturday Shani Dev | Day status Short "Saturday Shani Dev Status" (12-20 s loop, download link), public 06:00 IST
 2026-12-19 | jab | 2026-12-19-jab-08-yaksh-prashn | Yudhishthir / Dharmaraj | Pauranik Katha 8: Yaksh ke sarovar ka paani peekar Pandav behosh hue; Yudhishthir ke jawab par Dharmaraj ne sabko jagaya (Mahabharat, Vana Parva) (variant jab, art cinematic, 53 s)
+2026-12-19 | sawaal | 2026-12-19-sawaal-09-mobile-ki-aadat | Shri Krishna / Arjun | Bhakt ka Sawaal 9: Mobile ki aadat chhootti nahi, kya karun? (Bhagavad Gita 2.62) (variant sawaal, art cinematic, 41 s)

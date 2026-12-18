@@ -1,0 +1,138 @@
+{
+  "format": "facts",
+  "series": "sawaal",
+  "variant": "sawaal",
+  "slot": "sawaal",
+  "art": "cinematic",
+  "release": "2026-12-19",
+  "publish_at": "15:30",
+  "topic": "sawaal-09-mobile-ki-aadat",
+  "item": 9,
+  "total": 60,
+  "slug": "2026-12-19-sawaal-09-mobile-ki-aadat",
+  "title": "Mobile ki aadat",
+  "kicker": "Bhakt ka Sawaal",
+  "playlist": "Bhakt ka Sawaal",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "hyper-real cinematic devotional art, soft golden light, warm colours, gentle depth, traditional Indian setting, peaceful mood, no text, no letters, no writing",
+  "hook": "",
+  "cover": "मोबाइल की आदत?",
+  "no_kaggle": true,
+  "no_bhajan": true,
+  "question": "मोबाइल की आदत छूटती नहीं, क्या करूँ?",
+  "source": "Bhagavad Gita 2.62",
+  "source_hi": "श्रीमद्भगवद्गीता 2.62",
+  "deity": "Shri Krishna / Arjun",
+  "summary": "Bhakt ka Sawaal 9: Mobile ki aadat chhootti nahi, kya karun? (Bhagavad Gita 2.62)",
+  "shloka": {
+    "text": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते। सङ्गात् संजायते कामः कामात्क्रोधोऽभिजायते।।",
+    "ref": "Bhagavad Gita 2.62",
+    "ref_hi": "श्रीमद्भगवद्गीता 2.62",
+    "sources": [
+      "https://heritage.iitk.ac.in/SBG/2.62",
+      "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=2&field_nsutra_value=62"
+    ]
+  },
+  "scenes": [
+    {
+      "beat": "question",
+      "card": {
+        "kind": "question",
+        "label": "भक्त का सवाल",
+        "text": "मोबाइल की आदत छूटती नहीं, क्या करूँ?"
+      },
+      "tts": "मोबाइल की आदत छूटती नहीं, क्या करूँ?",
+      "sub": "Mobile ki aadat chhootti nahi, kya karun?",
+      "prompt": "close-up portrait of dark-complexioned Shri Krishna holding a bamboo flute, peacock feather crown, yellow pitambar, kind eyes, soft morning light, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "verse",
+      "shloka": true,
+      "card": {
+        "kind": "verse",
+        "text": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते।\nसङ्गात् संजायते कामः कामात्क्रोधोऽभिजायते।।",
+        "ref": "श्रीमद्भगवद्गीता 2.62"
+      },
+      "tts": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते। सङ्गात् संजायते कामः कामात्क्रोधोऽभिजायते।।",
+      "tts_meaning": "श्रीमद्भगवद्गीता, अध्याय दो, श्लोक बासठ।",
+      "sub": "Bhagavad Gita 2.62",
+      "prompt": "dark-complexioned Shri Krishna with a peacock feather and yellow pitambar gently teaching Arjun, a noble Pandava warrior in golden armour who listens with folded hands, in a golden chariot with white horses, Kurukshetra at dawn, armies as distant silhouettes, no text",
+      "motion": "pan"
+    },
+    {
+      "beat": "meaning",
+      "card": {
+        "kind": "meaning",
+        "label": "गीता का जवाब",
+        "text": "जिस चीज़ को बार-बार सोचते हैं, उससे लगाव हो जाता है। लगाव से चाहत, और चाहत से गुस्सा पैदा होता है।"
+      },
+      "tts": "गीता में कृष्ण अर्जुन से कहते हैं। जिस चीज़ को बार-बार सोचते हैं, उससे लगाव हो जाता है। लगाव से चाहत, और चाहत से गुस्सा पैदा होता है।",
+      "prompt": "a single brass diya glowing in a quiet home temple at dawn, marigold flowers and a bamboo flute on a wooden altar, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 1,
+            "text": "सोने से एक घंटा पहले फ़ोन दूर रख दीजिए।"
+          },
+          {
+            "n": 2,
+            "text": "बेकार के नोटिफ़िकेशन बंद कर दीजिए।"
+          }
+        ]
+      },
+      "tts": "पहला, सोने से एक घंटा पहले फ़ोन दूर रख दीजिए। दूसरा, बेकार के नोटिफ़िकेशन बंद कर दीजिए।",
+      "prompt": "an elderly woman and her grandson offering flowers at a small village temple at sunrise, seen from behind, peaceful, no text",
+      "motion": "out"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 3,
+            "text": "खाली समय में फ़ोन की जगह भजन या किताब चुनिए।"
+          }
+        ]
+      },
+      "tts": "और तीसरा, खाली समय में फ़ोन की जगह भजन या किताब चुनिए।",
+      "prompt": "silhouette of a chariot with white horses against a golden sunrise over the open plain of Kurukshetra, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "endcard": true,
+      "card": {
+        "kind": "end",
+        "text": "आप अकेले नहीं हैं, प्रभु का नाम साथ रखिए।",
+        "pill": "लाइक · शेयर · सब्सक्राइब 🙏"
+      },
+      "tts": "आप अकेले नहीं हैं, प्रभु का नाम साथ रखिए। जय श्री कृष्ण! ऐसे सवाल-जवाब के लिए सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Bhagavad Gita 2.62: ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते। सङ्गात् संजायते कामः कामात्क्रोधोऽभिजायते।।",
+      "source": "Bhagavad Gita 2.62",
+      "sources": [
+        "https://heritage.iitk.ac.in/SBG/2.62",
+        "https://old.gitasupersite.in/srimad?language=dv&field_chapter_value=2&field_nsutra_value=62"
+      ]
+    }
+  ],
+  "youtube_title": "मोबाइल की आदत छूटती नहीं, क्या करूँ? 🙏 गीता का जवाब | Bhakt ka Sawaal #Shorts",
+  "youtube_description": "मोबाइल की आदत छूटती नहीं, क्या करूँ?\nश्रीमद्भगवद्गीता का जवाब (श्रीमद्भगवद्गीता 2.62):\nध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते।\nसङ्गात् संजायते कामः कामात्क्रोधोऽभिजायते।।\nजिस चीज़ को बार-बार सोचते हैं, उससे लगाव हो जाता है। लगाव से चाहत, और चाहत से गुस्सा पैदा होता है।\nSource: Bhagavad Gita 2.62 (https://heritage.iitk.ac.in/SBG/2.62)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAise hi sawaal-jawab ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#BhaktKaSawaal #BhagavadGita #Krishna #Bhakti",
+  "youtube_tags": "Bhakt ka Sawaal, भक्त का सवाल, Mobile ki aadat, मोबाइल की आदत, Gita gyan, गीता ज्ञान, Bhagavad Gita 2.62, श्रीमद्भगवद्गीता, Krishna updesh, कृष्ण उपदेश, Gita shlok, गीता श्लोक",
+  "instagram_caption": "Mobile ki aadat chhootti nahi, kya karun? Bhagavad Gita ka jawab (Bhagavad Gita 2.62).\nJai Shri Krishna 🙏\n#BhaktKaSawaal #BhagavadGita #Krishna #Bhakti",
+  "facebook_caption": "मोबाइल की आदत छूटती नहीं, क्या करूँ? 🙏\nश्रीमद्भगवद्गीता 2.62: जिस चीज़ को बार-बार सोचते हैं, उससे लगाव हो जाता है। लगाव से चाहत, और चाहत से गुस्सा पैदा होता है।\n#JaiShreeKrishna #BhagavadGita #Bhakti"
+}
