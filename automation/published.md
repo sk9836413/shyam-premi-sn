@@ -903,3 +903,4 @@
 - 2026-12-19-sawaal-09-mobile-ki-aadat | youtube: https://youtube.com/shorts/qcQePscEuMg (public at 2026-12-19T04:30:00.000Z) | facts sawaal/cinematic, 41 s, made 18 Dec 12:15 IST | social: fb: https://www.facebook.com/reel/1156349717391241 (scheduled 2026-12-19T10:00:00.000Z) | ig: pending 2026-12-19T10:00:00.000Z
 - 2026-12-18-shyamvachan-shyam-baba-anmol-vachan | instagram: https://www.instagram.com/reel/DhFOGHysTjV/
 - 2026-12-19-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 18 Dec 13:12 IST
+- 2026-12-19-chintu-02-makhan-baanta | claim: 2026-12-19 chintu by run 50250404571.1 at 2026-12-18T08:21:37.521Z
