@@ -1,0 +1,67 @@
+{
+  "slug": "2026-12-18-evening-dhandhan-dham-dadi-darshan",
+  "title": "Dhandhan Dham Dadi Darshan",
+  "kicker": "Dhandhan · Sikar",
+  "playlist": "Maa Durga aur Devi ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "temple": "dhandhan-sati-dadi",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "hook": "Dhandhan Dham ki Dadi: kaun hain?",
+  "cover": "धांधन धाम दर्शन",
+  "scenes": [
+    {
+      "prompt": "Close-up darshan of Dhandhanwali Dadi ji (Tida Gela Dadi) as a serene goddess murti in a red chunari with gold shringar and a silver crown, brass diyas glowing softly behind, front-facing, centred face, warm golden light",
+      "tts": "धांधन धाम की दादी जी। टीडा गेला दादी के दर्शन।",
+      "sub": "Dhandhan Dham ki Dadi ji. Tida Gela Dadi ke darshan.",
+      "motion": "in",
+      "deity": true,
+      "hero": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the soft golden glow of the diyas gently pulses, a few marigold petals lie still in the foreground"
+    },
+    {
+      "prompt": "A quiet Rajasthan village temple courtyard near Sikar at golden dusk, a white marble shikhar with a red flag, brass lamps along the steps, a few devotees with folded hands walking calmly, peaceful mood",
+      "tts": "सीकर के धांधन गाँव में, दादी जी का धाम है।",
+      "sub": "Sikar ke Dhandhan gaon mein, Dadi ji ka dham hai.",
+      "motion": "pan",
+      "animate": "the brass lamp flames flicker softly, the red temple flag sways gently in the breeze, a devotee walks slowly"
+    },
+    {
+      "prompt": "Dhandhanwali Dadi ji murti in a red chunari with marigold garlands, a single brass diya glowing in front, a tray of flowers and coconut, dark sanctum with soft golden light, front-facing darshan",
+      "tts": "कई परिवार इन्हें कुल देवी मानते हैं। यह उनकी मान्यता है।",
+      "sub": "Kai parivar inhein kul devi maante hain. Yeh unki manyata hai.",
+      "motion": "in",
+      "mood": "emotional",
+      "deity": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the soft golden glow gently pulses, a few petals drift in the foreground"
+    },
+    {
+      "prompt": "A devotee woman in a simple saree sitting quietly with folded hands before the Dhandhanwali Dadi ji murti, rows of glowing brass diyas, red chunari, calm and peaceful mood",
+      "tts": "दादी के दरबार में, मन को शांति मिलती है।",
+      "sub": "Dadi ke darbar mein, man ko shanti milti hai.",
+      "motion": "out",
+      "mood": "emotional",
+      "animate": "the glow of the brass diyas gently flickers, soft marigold petals fall slowly, the devotee breathes calmly"
+    },
+    {
+      "endcard": true,
+      "tts": "लाइक, शेयर और सब्सक्राइब करें। जय धांधन वाली दादी!",
+      "sub": "Like, Share aur Subscribe karein · Shyam Premi SN. Jai Dhandhan wali Dadi!",
+      "motion": "out"
+    }
+  ],
+  "youtube_title": "Dhandhan Dham Dadi Darshan, Sikar | धांधन धाम दादी दर्शन #Shorts",
+  "youtube_description": "Dhandhan Dham ki Dadi ji ke darshan: Dhandhan, Sikar (Rajasthan). Tida Gela Dadi, jinhe kai parivar kul devi maante hain (manyata).\nधांधन धाम दादी जी के दर्शन, सीकर, राजस्थान 🙏\nSati pratha Bharat mein kanoon (Sati Nivaran Adhiniyam 1987) dwara pratibandhit hai; yeh video sirf itihas aur aastha ki jaankari ke liye hai, is pratha ko badhava nahi deta.\nChitra AI dwara banaye gaye hain (sanketik).\nJai Shree Shyam 🙏\nVideo achha laga ho to Like, Share aur Subscribe karein.\n#DhandhanDham #DadiJi #Sikar #Bhakti",
+  "youtube_tags": "Dhandhan Dham darshan, धांधन धाम दर्शन, Dhandhanwali Dadi, धांधन वाली दादी, Tida Gela Dadi, टीडा गेला दादी, Dhandhan Dadi mandir, धांधन दादी मंदिर, Dadi ji darshan, दादी जी दर्शन, Sikar temple, Rajasthan temple darshan, kul devi",
+  "instagram_caption": "Dhandhan Dham ki Dadi ji ke darshan 🙏 Sikar, Rajasthan (chitra AI se banaye gaye hain, sanketik). Sati pratha kanoon (Sati Nivaran Adhiniyam 1987) dwara pratibandhit hai; yeh video sirf aastha ki jaankari ke liye hai.\nLike, Share aur Follow karein.\n#DhandhanDham #DadiJi #Sikar #Bhakti",
+  "facebook_caption": "जय दादी जी की 🙏 क्या आपने कभी अपनी कुल देवी के दर्शन किए हैं?\nसीकर, राजस्थान के धांधन धाम में दादी जी के दर्शन।\nचित्र AI से बनाए गए हैं (सांकेतिक)।\n#DhandhanDham #DadiJi #Bhakti",
+  "music": {
+    "id": "cc-veena-bhairavi-varnam-1",
+    "mood": "emotional",
+    "title": "Bhairavi varnam on veena (Pushpa Srivatsan), part 1",
+    "licence": "CC0 1.0 (excerpt, loudness-normalised; Internet Archive)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": false
+  }
+}

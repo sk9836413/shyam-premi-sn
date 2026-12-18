@@ -892,3 +892,4 @@
 - 2026-12-18-ranisati-rani-sati-dadi-darshan | instagram: https://www.instagram.com/reel/DhEvMwkNH_p/
 - 2026-12-18-dhandhan-tida-gela-dadi-darshan | instagram: https://www.instagram.com/reel/DhE9AABs2sa/
 - 2026-12-18-evening-dhandhan-dham-dadi-darshan | claim: 2026-12-18 evening by run 50230522796.1 at 2026-12-18T05:27:52.866Z
+- 2026-12-18-evening-dhandhan-dham-dadi-darshan | youtube: https://youtube.com/shorts/VL1g_ergIY8 (public at 2026-12-19T04:00:00.000Z) | social: fb: https://www.facebook.com/reel/1534728782052448 (scheduled 2026-12-18T13:00:00.000Z) | ig: pending 2026-12-18T13:30:00.000Z

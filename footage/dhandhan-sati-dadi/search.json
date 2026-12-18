@@ -1,17 +1,13 @@
 {
   "temple": "dhandhan-sati-dadi",
   "name": "Dhandhan Sati Dadi Mandir",
-  "searched": "2026-11-06",
+  "searched": "2026-12-18",
   "candidates": 0,
   "usable": 0,
   "saved": 0,
   "rejected": {},
   "openverse": {
-    "query": "Dhandhan Sati",
-    "results": 0,
-    "result_count": 0,
-    "usable": 0,
-    "rejected": {},
+    "error": "openverse off: rate limited for 49494 s",
     "saved": 0
   },
   "files": []
