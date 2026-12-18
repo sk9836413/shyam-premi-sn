@@ -1,0 +1,88 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "cinematic",
+  "release": "2026-12-19",
+  "publish_at": "17:00",
+  "topic": "ramayan-21-payas-batwara",
+  "slug": "2026-12-19-facts-ramayan-21-payas-batwara",
+  "title": "Payas ka batwara",
+  "kicker": "Ramayan Tathya 21/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Ram",
+  "style": "hyper-real cinematic epic devotional film still, golden divine light, deep blue dramatic sky, rich saturated colours, modest respectful framing, no text, no letters, no writing",
+  "hook": "Dasharath ne yagya ka payas kaise baanta?",
+  "cover": "पायस का बँटवारा",
+  "cover_lines": ["पायस का", "बँटवारा"],
+  "source": "Valmiki Ramayan, Bal Kand, Sarga 16",
+  "deity": "Raja Dasharath / Shri Ram ka janm",
+  "summary": "Ramayan Tathya 21/60: Raja Dasharath ne yagya ka payas teeno ranion mein kaise baanta (Bal Kand)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of King Dasharath in royal robes and golden crown, holding a golden vessel of divine payas with reverence, sacred yagya fire glowing behind him, golden divine light, respectful framing, no text",
+      "tts": "राजा दशरथ ने यज्ञ का पायस कैसे बाँटा था?",
+      "sub": "Raja Dasharath ne yagya ka payas kaise baanta tha?",
+      "motion": "in",
+      "animate": "the yagya fire flickers softly behind him"
+    },
+    {
+      "beat": "fact",
+      "prompt": "a radiant divine being in dark and crimson garments rising from the sacred yagya fire carrying a large golden vessel of payas in both hands, Raja Dasharath watching with folded hands, golden divine light, no text",
+      "tts": "यज्ञ की अग्नि से एक दिव्य पुरुष पायस लेकर प्रकट हुए।",
+      "sub": "Yagya ki agni se ek divya purush payas lekar prakat hue.",
+      "motion": "in",
+      "animate": "sparks and glowing embers drift upward from the fire"
+    },
+    {
+      "beat": "fact",
+      "prompt": "King Dasharath in a royal palace hall offering a golden bowl of payas to Queen Kaushalya, dignified queen in traditional saree and ornaments, warm lamplight, respectful, no text",
+      "tts": "राजा दशरथ ने आधा पायस कौशल्या जी को दिया।",
+      "sub": "Raja Dasharath ne aadha payas Kaushalya ji ko diya.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "King Dasharath offering a smaller golden bowl of payas to Queen Sumitra and then to Queen Kaikeyi, queens in traditional sarees and gold ornaments, palace courtyard, soft golden light, respectful, no text",
+      "tts": "बचे का आधा सुमित्रा जी को, और फिर बचे का आधा कैकेयी जी को। अंतिम भाग फिर से सुमित्रा जी को मिला।",
+      "sub": "Bache ka aadha Sumitra ji ko, aur phir bache ka aadha Kaikeyi ji ko. Antim bhaag phir se Sumitra ji ko mila.",
+      "motion": "pan"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Bal Kand, Sarga 16",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के बालकांड में है।",
+      "sub": "Valmiki Ramayan, Bal Kand, Sarga 16",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "a brass diya with a steady flame and a few white flowers beside a small bowl of prasad on a simple altar, serene devotional mood, soft divine light, no text, no letters, no writing",
+      "tts": "प्रसाद बाँटने में भी सबका ध्यान रखना ही सच्चा न्याय है।",
+      "sub": "Prasad baantne mein bhi sabka dhyan rakhna hi sachcha nyay hai.",
+      "motion": "in",
+      "animate": "the diya flame flickers softly"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री राम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Shri Ram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Valmiki Ramayan, Bal Kand, Sarga 16 (heritage.iitk.ac.in VRAM 1.16.11-15 and 1.16.27-29, verse text read with scripts/ramayan-series.mjs verse): a mighty divine being emerged from the sacrificial fire carrying a vessel full of divine payasa (1.16.11-15). Dasaratha gave half the payasa to Kausalya, half of the remaining half to Sumitra, half of the remaining portion to Kaikeyi, and on further thinking gave the last remaining portion again to Sumitra (1.16.27-29; Rashtriya Sanskrita Vidyapeetham translation). sanskritdocuments.org's translation of Sarga 16 agrees: half to Kausalya, half of the half to Sumitra, half of the remainder to Kaikeyi, and the last portion again to Sumitra.",
+      "source": "Valmiki Ramayan, Bal Kand, Sarga 16",
+      "sources": ["https://heritage.iitk.ac.in/VRAM/1.16.27", "https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga16/balaitrans16.htm"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 21/60: Payas ka batwara | रामायण तथ्य 21: पायस का बँटवारा #Shorts",
+  "youtube_description": "Ramayan Tathya 21/60: Raja Dasharath ne yagya ka payas kaise baanta tha?\nValmiki Ramayan ke anusaar yagya ki agni se ek divya purush payas lekar prakat hue. Raja Dasharath ne aadha payas Kaushalya ji ko diya, bache ka aadha Sumitra ji ko, aur phir bache ka aadha Kaikeyi ji ko. Antim bhaag phir se Sumitra ji ko mila.\nवाल्मीकि रामायण, बालकांड: यज्ञ के पायस का बँटवारा।\nSource: Valmiki Ramayan, Bal Kand, Sarga 16\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Shri Ram 🙏\n#ramayan #facts #dasharath",
+  "youtube_tags": "Raja Dasharath, राजा दशरथ, Kaushalya, Sumitra, Kaikeyi, Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, बालकांड, Ramayan Tathya",
+  "instagram_caption": "Raja Dasharath ne yagya ka payas kaise baanta tha? Valmiki Ramayan ke anusaar aadha Kaushalya ji ko, bache ka aadha Sumitra ji ko, phir bache ka aadha Kaikeyi ji ko, aur antim bhaag phir se Sumitra ji ko mila (Bal Kand, Sarga 16). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiShriRam #Dasharath #RamayanFacts",
+  "facebook_caption": "जय श्री राम 🙏 राजा दशरथ ने यज्ञ का पायस कैसे बाँटा था?\nवाल्मीकि रामायण, बालकांड का प्रसंग।\nValmiki Ramayan, Bal Kand, Sarga 16.\n#ShreeRam #JaiShriRam #Bhakti"
+}
