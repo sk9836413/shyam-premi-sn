@@ -749,13 +749,23 @@ export async function driveDownload(id, dir, { maxMb = 1500, probeOnly = false }
   const urls = [`https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t`];
   for (let attempt = 0; attempt < 3 && urls.length; attempt++) {
     const url = urls.shift();
-    const r = await fetch(url, { redirect: 'follow' });
+    // a network error (reset, DNS, timeout) used to throw out of the whole run ("fetch failed") and every later run
+    // stopped on the same file: report it for this file only and go on with the rest
+    let r;
+    try {
+      r = await fetch(url, { redirect: 'follow' });
+    } catch (e) {
+      const why = `Drive se connection toota (${String(e.cause?.code || e.cause?.message || e.message).slice(0, 60)}), thodi der baad dobara koshish hogi`;
+      if (attempt < 2 && !urls.length) { urls.push(url); continue; }
+      return { status: 'error', why };
+    }
     const final = r.url || url;
     if (/accounts\.google\.com|ServiceLogin/.test(final) || r.status === 401 || r.status === 403) { r.body?.cancel(); return { status: 'private', why: 'Drive file private hai ("Anyone with the link" nahi)' }; }
     if (r.status === 404) { r.body?.cancel(); return { status: 'private', why: 'Drive file nahi mili (delete ho gayi ya private hai)' }; }
     const type = r.headers.get('content-type') || '';
     if (/text\/html/.test(type)) {
-      const html = await r.text();
+      let html;
+      try { html = await r.text(); } catch (e) { return { status: 'error', why: `Drive page adhoora aaya (${String(e.cause?.code || e.message).slice(0, 60)})` }; }
       if (/ServiceLogin|accounts\.google\.com\/(v3\/)?signin/.test(html)) return { status: 'private', why: 'Drive file private hai ("Anyone with the link" nahi)' };
       if (/quota|too many users/i.test(html)) return { status: 'error', why: 'Drive ki download limit (thodi der baad dobara koshish hogi)' };
       const form = html.match(/<form[^>]+action="([^"]+)"[\s\S]*?<\/form>/);

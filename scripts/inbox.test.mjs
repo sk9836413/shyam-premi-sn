@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 import {
   NOT_OWN, RETRACT, allowedSenders, appendClips, authenticated, classifyFile, driveLinks, finishClip, loadConfig, makeClip, marksVerdict,
   nextId, ownText, parseMessage, parseSubject, pickMusic, placeOf, planCuts, queuedBefore, receiptText, retract, retractText, senderAllowed, stillTarget,
-  ASLI, TRUST_MIN_CUT, bankKey, bankTarget, withWaiting,
+  ASLI, TRUST_MIN_CUT, bankKey, bankTarget, driveDownload, withWaiting,
 } from './inbox.mjs';
 import { KHATU_PLACE_CLAIM } from './shyam-darshan.mjs';
 import { buildSpec, loadPlan } from './owner-footage.mjs';
@@ -436,5 +436,19 @@ describe('other deities without "Shyam" in the subject (owner, 16 Dec 2026: "sab
   test('mail that names no deity is still not ours', () => {
     assert.equal(parseSubject('Happy birthday').ok, false);
     assert.equal(parseSubject('Weekly report').ok, false);
+  });
+});
+
+describe('driveDownload network errors', () => {
+  test('a failed fetch is a per-file error (file waits), not a crash of the whole run', async () => {
+    const real = globalThis.fetch;
+    let calls = 0;
+    globalThis.fetch = async () => { calls++; throw new TypeError('fetch failed', { cause: { code: 'ECONNRESET' } }); };
+    try {
+      const r = await driveDownload('abc123', null, { probeOnly: true });
+      assert.equal(r.status, 'error');
+      assert.match(r.why, /ECONNRESET/);
+      assert.equal(calls, 3);
+    } finally { globalThis.fetch = real; }
   });
 });
