@@ -10,6 +10,45 @@ Which devotional Shorts are TRULY viral in India each week, and why (scripts/vir
 - Ideas go into the banks as "status": "idea" with a citation to verify (`node scripts/topic-banks.mjs promote`).
   Our own words only: titles and scripts of other channels are never copied.
 
+## Week of 2026-12-19
+
+Runs: 2026-12-13 daily, 2026-12-14 sweep, 2026-12-15 daily, 2026-12-16 daily, 2026-12-17 daily, 2026-12-18 daily, 2026-12-19 daily; quota used 2352 units (cap 900/day).
+
+### Top 10 truly viral references
+
+| # | Title | Channel | Views | x median | Age | Length | Hook | Format | Deity | Art / cover |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | [Mahadev is too busy with work #mahadev #funnyvideo](https://youtube.com/shorts/sWeqanbo4bU) | Poonam Sharma | 16.6 L | 2979.4 | 7 d | 12 s | strange visual ("X क्या कर रहे हैं? 😱") | other | shiv | real-photo: Shiv-costume actor with open laptop, side crops, |
+| 2 | [14 Mala ka New Year Special Shringar! #khatushyam #shyambaba #shringar](https://youtube.com/shorts/ZgXzQzt3pMA) | Manishflowers99 | 22.5 L | 1976.9 | 3.9 d | 23 s | listicle | darshan | khatu | real-photo: shopkeeper holding a giant pink flower garland,  |
+| 3 | [🚩 जय बजरंगबली 🙏 / हनुमान जी की भक्ति में छिपी है हर संकट से लड़ने की](https://youtube.com/shorts/56xl80ghIQY) | RudraKapi 🔱 | 9.2 L | 1688.3 | 5.8 d | 8 s | emotional-motivational line | veer | hanuman | real-photo: real murti photo, monkey touching the red statue |
+| 4 | [राधा कृष्ण की रासलीला में पहुँचे महादेव / Radha Krishna Bhajan](https://youtube.com/shorts/Vn2bdrQrH4E) | Krishna Mahagatha | 19.8 L | 1638.9 | 6.6 d | 22 s | फिर … ने जो किया… | loop | krishna | cinematic: bridal-dressed women in a festive night set, 2 Hi |
+| 5 | [माँ लिलोरी स्थान का रहस्य  जब माँ ने खुद को नदी में डुबो लिया!  कतरास,](https://youtube.com/shorts/tASeJGvvOkU) | Divya Rahasya | 1.7 L | 1487.5 | 7.2 d | 91 s | जब… | facts | devi | real-photo: real temple photo, red shrine + waterfall, title |
+| 6 | [Jab Zid Pe Aa Gayi Parvati / Parvati Full Song / #Hanuman Ansh / #Shiv](https://youtube.com/shorts/xUsjugq5SJw) | Toon Joy AI Bakhti  | 15.8 L | 1232.1 | 0.8 d | 21 s | जब… | kailash | shiv | cartoon-3d: two chubby cartoon kids in a helicopter cockpit, |
+| 7 | [❤️ जोड़ी हो तो ऐसी हो🌹🦚🌿ll Radheshyam bhakti geet 🦚#radheradhe #bh](https://youtube.com/shorts/s5I2Tuvoztw) | Divya sangm bhagti | 14.2 L | 1227.3 | 5.1 d | 11 s | name / plain | loop | krishna | real-photo: Radha kneeling in a red lehenga, blue-painted Kr |
+| 8 | [पैर फिसला और मौत सामने थी… लेकिन महादेव ने बचा लिया! 🥺🔱 / Shrikhand ](https://youtube.com/shorts/hLneUGV0Swo) | Solotraveler_jeet | 21.4 L | 1191.3 | 3.9 d | 20 s | संत / लोक देवता चमत्कार | other | shiv | real-photo: tiny figure on a snow slope, Hindi text band ove |
+| 9 | [😍Shiv Parvati Ka Pyaar ❤️ / Mahadev Status 🪱 #shorts #vural #trendin](https://youtube.com/shorts/vvHwA5EAFlU) | bhajan devotional bhajan | 18.1 L | 1021.6 | 5.9 d | 11 s | name / plain | loop | shiv | cinematic: Shiv and Parvati resting on a rock under stars, r |
+| 10 | [The Divine Birth of Lord Hanuman: How Anjani and Kesari Were Blessed b](https://youtube.com/shorts/fRyGdiz6V4w) | ​Krishna@Compass | 6.6 L | 918.3 | 4.1 d | 9 s | series EP / Part | katha | hanuman | illustrated: painted Anjana holding baby Hanuman in a cave,  |
+
+### What's working
+
+- 158 truly viral devotional Shorts in 7 days (>= 100k or 30k in 3 days, >= 5x their channel's median).
+- Hooks: name / plain 83, strange visual ("X क्या कर रहे हैं? 😱") 13, रहस्य / secret 12, listicle 9.
+- Formats: other 62, facts 30, loop 22, katha 19; deities: krishna 45, shiv 28, hanuman 28, devi 20.
+- Art: cinematic 31, real-photo 23, illustrated 13, murti-darshan 4; length: <=30 s 91, 121-180 s 29, 31-60 s 28, 61-120 s 10.
+- Best: "Mahadev is too busy with work #mahadev #funnyvideo" 16.6 L (2979.4x, strange visual ("X क्या कर रहे हैं? 😱")); "14 Mala ka New Year Special Shringar! #khatushyam #shyambaba" 22.5 L (1976.9x, listicle); "🚩 जय बजरंगबली 🙏 / हनुमान जी की भक्ति में छिपी है हर संकट स" 9.2 L (1688.3x, emotional-motivational line).
+- New ideas in the banks (status "idea", citation to verify): facts:radar-yamdoot-roop, facts:radar-vaikunth-dwar-srirangam, facts:radar-dakshineshwar-maa-sunti, kailash:radar-tilak-dhula, pov:radar-ghar-mandir-kona, facts:radar-shurpanakha-panchvati, facts:radar-shiv-bhoot-gan-kaun, facts:radar-meghnad-indrajit-naam, kailash:radar-parvati-hamshakl-kailash, pov:radar-jodi-samman-bhakti, facts:radar-shrikhand-mahadev, facts:radar-bhasmasur-vardan, kailash:radar-kailash-charger-gayab, pov:radar-bhandare-roti-naam, facts:radar-hanuman-janki-vardan, facts:radar-bandar-hanuman-roop, facts:radar-ram-naam-patthar, kailash:radar-parvati-udne-ki-zid, pov:radar-radha-naam-pehle, facts:radar-ramcharitmanas-shuruaat, facts:radar-damodar-ukhal, facts:radar-ganesh-mahabharat-likha, kailash:radar-parvati-safai-abhiyan, pov:radar-ghar-kalah-kaam, facts:radar-chandrama-patniyan, facts:radar-saraswati-hans-vahan, facts:radar-vishnu-shesh-shaiya, kailash:radar-raazai-gayab, pov:radar-sur-bhaav-bhajan, facts:radar-shiv-mandir-taali, facts:radar-garuda-angootha, facts:radar-kalahasti-makdi-haathi-sarp, kailash:radar-kailash-taali-ki-goonj, pov:radar-dhwaj-roz-badle.
+
+### Consistently strong channels (median >= 40k: style to learn from, not outliers)
+
+- Ankur Uncovers: "केदारनाथ से भी ऊँचा तुंगनाथ का रहस्य 🤯🚩 #mysterious #short" 1.4 L (channel median 78k)
+- @itsakshaya: "Krishna Tries to Impress Radha… But Her Reaction! 😂❤️ | Rad" 14.3 L (channel median 3.9 L)
+- Shiv Kalka Dham Trust (Regd.): "ये साधारण जल नहीं, महादेव का प्रसाद है! जल पीते ही प्रेतों क" 6.2 L (channel median 1.4 L)
+- Dharma wars : "भगवान राम का पहला वध एक स्त्री थी???😱 ताड़का वध Part 1 | Ra" 4.1 L (channel median 9.6 L)
+- Yogendra Vrindavan 🦚: "श्री कृष्ण जी ने अपनी बंशी से बनाया था ये कुहा 🦚🌸" 2.9 L (channel median 74k)
+- Artist Shintu Mourya: "🤔Kya Tute Gas Stove Se Hanuman Ji Ban Sakte Hain..?😱 #expe" 2.9 L (channel median 7.7 L)
+- vrindavan Dharam🦚: "कहा जाता है इस कुए को श्री कृष्ण ने राधा जी के प्रेम ❤️ में " 1.9 L (channel median 56k)
+- Subholina Tales: "हे जगदंबिका आदि भवानी 🙏 माँ दुर्गा की सुंदर प्रार्थना 🌺 | " 1.7 L (channel median 1.0 L)
+
 ## Week of 2026-12-18
 
 Runs: 2026-12-12 daily, 2026-12-13 daily, 2026-12-14 sweep, 2026-12-15 daily, 2026-12-16 daily, 2026-12-17 daily, 2026-12-18 daily; quota used 2368 units (cap 900/day).

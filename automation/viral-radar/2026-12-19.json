@@ -1,0 +1,703 @@
+{
+ "date": "2026-12-19",
+ "mode": "daily",
+ "queries": [
+  "रहस्य मंदिर",
+  "गरुड़ पुराण"
+ ],
+ "thresholds": {
+  "views": 100000,
+  "fastViews": 30000,
+  "fastDays": 3,
+  "multiple": 5,
+  "minShorts": 3,
+  "strongMedian": 40000,
+  "maxSeconds": 180
+ },
+ "quota": {
+  "searches": 2,
+  "list_calls": 38,
+  "units": 238,
+  "cap": 900
+ },
+ "counts": {
+  "found": 100,
+  "shorts": 97,
+  "over_threshold": 23,
+  "viral": 9,
+  "strong": 2,
+  "likely_reuploads": 2
+ },
+ "viral": [
+  {
+   "id": "_IMjTzK9cow",
+   "url": "https://youtube.com/shorts/_IMjTzK9cow",
+   "title": "🔱 शिव मंदिर में 3 बार ताली क्यों बजाते हैं? जानिए रहस्य 🙏 #Shorts",
+   "channel": "Shree Divya Bhakti Dham",
+   "channelId": "UCbSIPQoksIHq2NlbxFPS3zw",
+   "published": "2026-12-16T17:03:03Z",
+   "ageDays": 2.4,
+   "seconds": 16,
+   "views": 76716,
+   "likes": 368,
+   "thumb": "https://i.ytimg.com/vi/_IMjTzK9cow/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 358,
+   "median": 131.5,
+   "n_shorts": 16,
+   "multiple": 583.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "tiny channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "kyon",
+     "rahasya",
+     "question"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "shiv",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon",
+     "rahasya",
+     "listicle"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "topic": "Shiv mandir mein 3 baar taali",
+    "cover_style": "painted Shiv-Parvati-Ganesh, 3 text bands, clapping-hands icon",
+    "art_style": "illustrated",
+    "why": "question title ('kyun') plus numbered text bands; a ritual 'why' people search for",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "Oh8gp5awERg",
+   "url": "https://youtube.com/shorts/Oh8gp5awERg",
+   "title": "😱 जगन्नाथ मंदिर की रसोई के 5 रहस्यमयी नियम! जानकर हैरान रह जाएंगे 🙏 | जय जगन्नाथ 🚩| Jai Jagannath",
+   "channel": "Piyush Karel",
+   "channelId": "UCmb8LeYrtdb8KsqwLkmOwGw",
+   "published": "2026-12-12T13:07:21Z",
+   "ageDays": 6.6,
+   "seconds": 71,
+   "views": 197916,
+   "likes": 6230,
+   "thumb": "https://i.ytimg.com/vi/Oh8gp5awERg/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 10000,
+   "median": 1683,
+   "n_shorts": 29,
+   "multiple": 117.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "varjit",
+     "listicle",
+     "rahasya"
+    ],
+    "hook": "varjit",
+    "format": "facts",
+    "deity": "vishnu",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "listicle",
+    "hooks": [
+     "listicle",
+     "varjit",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "vishnu",
+    "topic": "Jagannath mandir ki rasoi ke niyam",
+    "cover_style": "smoky clay pots over fire, one cook, no text on cover",
+    "art_style": "cinematic",
+    "why": "'5 rahasyamayi niyam' listicle; the title carries the hook, the cover is pure atmosphere",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "UPJ_WTJkWdI",
+   "url": "https://youtube.com/shorts/UPJ_WTJkWdI",
+   "title": "त्र्यंबकेश्वर और भीमाशंकर ज्योतिर्लिंग की अद्भुत कथा| दो ज्योतिर्लिंगों का रहस्य | 12 Jyotirlinga",
+   "channel": "भोले के सरकारी भक्त ",
+   "channelId": "UC-i06NQmB0V1WA2PdcpY4Zw",
+   "published": "2026-12-13T12:59:56Z",
+   "ageDays": 5.6,
+   "seconds": 179,
+   "views": 475978,
+   "likes": 15485,
+   "thumb": "https://i.ytimg.com/vi/UPJ_WTJkWdI/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 34500,
+   "median": 10832,
+   "n_shorts": 30,
+   "multiple": 43.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "shiv",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "listicle"
+    ],
+    "format": "katha",
+    "deity": "shiv",
+    "topic": "Trimbakeshwar aur Bhimashankar ki katha",
+    "cover_style": "dark stormy AI-style Bhimashankar face, name band, channel badge",
+    "art_style": "cinematic",
+    "why": "two-jyotirlinga story promised as a mystery; a 3-minute katha does well for this channel's rivals",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "QH1zu0PGOQc",
+   "url": "https://youtube.com/shorts/QH1zu0PGOQc",
+   "title": "ज्वाला देवी मंदिर का रहस्य 🔥 बिना तेल-बाती के कैसे जलती हैं अखंड ज्योतियाँ? 😱",
+   "channel": "Thedivinefaiths",
+   "channelId": "UC6Vh-ijEYFY-EnvyHQ7Bajg",
+   "published": "2026-12-18T10:30:07Z",
+   "ageDays": 0.7,
+   "seconds": 11,
+   "views": 30292,
+   "likes": 538,
+   "thumb": "https://i.ytimg.com/vi/QH1zu0PGOQc/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 268,
+   "median": 694,
+   "n_shorts": 29,
+   "multiple": 43.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "tiny channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "devi",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "devi",
+    "topic": "Jwala ji ki akhand jyoti",
+    "cover_style": "real Jwala ji flame in silver niche, no text",
+    "art_style": "real-photo",
+    "why": "temple-mystery title over real shrine footage; 11 s, a very short hook",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "R41WqSrhBDk",
+   "url": "https://youtube.com/shorts/R41WqSrhBDk",
+   "title": "मरने के बाद 13 दिन आत्मा कहाँ रहती है? 😨 गरुड़ पुराण का रहस्य #shorts",
+   "channel": "KathaLok – Pauranik Kahaniyan",
+   "channelId": "UCzELo9RhdadSL75VtWhR9Dg",
+   "published": "2026-12-13T15:02:50Z",
+   "ageDays": 5.5,
+   "seconds": 92,
+   "views": 155242,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/R41WqSrhBDk/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 2430,
+   "median": 4684,
+   "n_shorts": 29,
+   "multiple": 33.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "rahasya",
+     "question"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "vishnu",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "vishnu",
+    "topic": "Garuda Purana: mrityu ke baad 13 din",
+    "cover_style": "cartoon soul over a bed, big 2-line Hindi question band, red label",
+    "art_style": "illustrated",
+    "why": "a direct question about the afterlife with a simple 2D cartoon that reads at thumbnail size",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "anPSF5-X-0I",
+   "url": "https://youtube.com/shorts/anPSF5-X-0I",
+   "title": "पैर के अंगूठे क्यों बांधते हैं? 😨 | गरुड़ पुराण #shorts",
+   "channel": "KathaLok – Pauranik Kahaniyan",
+   "channelId": "UCzELo9RhdadSL75VtWhR9Dg",
+   "published": "2026-12-18T03:45:23Z",
+   "ageDays": 1,
+   "seconds": 70,
+   "views": 59191,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/anPSF5-X-0I/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 2430,
+   "median": 4684,
+   "n_shorts": 29,
+   "multiple": 12.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "hook": "kyon",
+    "format": "facts",
+    "deity": "vishnu",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "vishnu",
+    "topic": "Angootha kyun bandhte: Garuda Purana parampara",
+    "cover_style": "cartoon body on bed, 2-line Hindi question, red 'asli wajah' label",
+    "art_style": "illustrated",
+    "why": "'kyon' question with an 'asli wajah' promise; 12.6x the channel median",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "ce5gsBmOb4A",
+   "url": "https://youtube.com/shorts/ce5gsBmOb4A",
+   "title": "उज्जैन महाकाल मंदिर के दस रहस्य 💫💜Mahakal Status 💫💙 Bholenath Status #shiv",
+   "channel": "Soni Rajput",
+   "channelId": "UClD6D50iqbyoH68VVd00AlA",
+   "published": "2026-12-13T04:09:08Z",
+   "ageDays": 6,
+   "seconds": 155,
+   "views": 455562,
+   "likes": 19195,
+   "thumb": "https://i.ytimg.com/vi/ce5gsBmOb4A/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 555000,
+   "median": 40348,
+   "n_shorts": 29,
+   "multiple": 11.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "shiv",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "listicle",
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "topic": "Mahakal mandir ke 10 rahasya",
+    "cover_style": "close-up Mahakal lingam, flower crown, silver face, no text",
+    "art_style": "murti-darshan",
+    "why": "'10 rahasya' listicle; the murti close-up alone is the cover",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "jLAVggjTddw",
+   "url": "https://youtube.com/shorts/jLAVggjTddw",
+   "title": "द्वारकाधीश मंदिर का रहस्य: दिन में 5 बार बदलता है 52 गज का ध्वज! ✨🚩 #ytshorts #dwarka",
+   "channel": "factosandip",
+   "channelId": "UC6Wr0Vy8U-Mrn1OdAL_Uvqg",
+   "published": "2026-12-13T01:31:23Z",
+   "ageDays": 6.1,
+   "seconds": 22,
+   "views": 166934,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/jLAVggjTddw/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 7080,
+   "median": 16302,
+   "n_shorts": 29,
+   "multiple": 10.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "krishna",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "listicle"
+    ],
+    "format": "facts",
+    "deity": "krishna",
+    "topic": "Dwarka dhwaj roz badalna",
+    "cover_style": "portrait Dwarka temple tower, one mystery band, Dwarkadhish label",
+    "art_style": "real-photo",
+    "why": "mystery band over a real temple photo; 22 s, a quick hook",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "UXfqOHqNI5s",
+   "url": "https://youtube.com/shorts/UXfqOHqNI5s",
+   "title": "माँ सर्वमंगला मंदिर का रहस्य जानकर हैरान रह जाएंगे! 😱",
+   "channel": "Sanatan_bhakti",
+   "channelId": "UCkb_tkBctAxyJZjnYYU_GfQ",
+   "published": "2026-12-17T06:00:23Z",
+   "ageDays": 1.9,
+   "seconds": 172,
+   "views": 45032,
+   "likes": 1154,
+   "thumb": "https://i.ytimg.com/vi/UXfqOHqNI5s/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 9970,
+   "median": 8875,
+   "n_shorts": 29,
+   "multiple": 5.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "devi",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "devi",
+    "topic": "Maa Sarvamangala mandir ka rahasya",
+    "cover_style": "painted Devi face, map-style labels, red 'gupt surang' band",
+    "art_style": "illustrated",
+    "why": "shakti-peeth mystery with a secret-tunnel promise; only 5x the median, so the title is doing the work",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  }
+ ],
+ "strong": [
+  {
+   "id": "_lWNG0TnFVQ",
+   "url": "https://youtube.com/shorts/_lWNG0TnFVQ",
+   "title": "केदारनाथ मंदिर की 3 रहस्यमयी बातें, #amazingfacts #shorts #mystery #video",
+   "channel": "Decent Bhaskar",
+   "channelId": "UCBWZC3iDZPNpZMxFMsPMWlg",
+   "published": "2026-12-14T00:06:09Z",
+   "ageDays": 5.2,
+   "seconds": 57,
+   "views": 423417,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/_lWNG0TnFVQ/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 850000,
+   "median": 181268,
+   "n_shorts": 29,
+   "multiple": 2.3,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "2.3x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "vishnu",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "listicle",
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "topic": "Kedarnath mandir ke 3 rahasya",
+    "cover_style": "snowy Kedarnath temple photo, white title band, channel logo",
+    "art_style": "real-photo",
+    "why": "'3 rahasyamayi baatein' listicle over a real snow-temple photo; a strong channel, so the median is high",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "RJSvCI-fKxA",
+   "url": "https://youtube.com/shorts/RJSvCI-fKxA",
+   "title": "केदारनाथ से भी ऊँचा तुंगनाथ का रहस्य 🤯🚩 #mysterious #shorts #sanatan",
+   "channel": "Ankur Uncovers",
+   "channelId": "UCjbFh-qkzBK7ZBsbJUBAgIw",
+   "published": "2026-12-12T02:30:28Z",
+   "ageDays": 7.1,
+   "seconds": 42,
+   "views": 343885,
+   "likes": 5276,
+   "thumb": "https://i.ytimg.com/vi/RJSvCI-fKxA/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 7170,
+   "median": 78036.5,
+   "n_shorts": 30,
+   "multiple": 4.4,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "4.4x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "other",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "shiv",
+    "topic": "Tungnath: Kedarnath se oonchi",
+    "cover_style": "Tungnath temple on hilltop, bold yellow comparison text ('Burj Khalifa se upar')",
+    "art_style": "real-photo",
+    "why": "scale-comparison text on a real photo; the Shiv temple is the story, the comparison is the hook",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  }
+ ],
+ "near": [
+  {
+   "id": "511-9M_WDx0",
+   "url": "https://youtube.com/shorts/511-9M_WDx0",
+   "title": "मरते इंसान को पलंग से उतारकर ज़मीन पर क्यों लिटाते हैं? गरुड़ पुराण #shorts",
+   "channel": "Tantra Gatha | तंत्र गाथा",
+   "views": 750818,
+   "multiple": 33,
+   "why_not": []
+  },
+  {
+   "id": "etn6DCweIdM",
+   "url": "https://youtube.com/shorts/etn6DCweIdM",
+   "title": "12 राशियाँ और 12 ज्योतिर्लिंग का रहस्य 🔱 | कौन-सी राशि का कौन-सा ज्योतिर्लिंग है? 🙏",
+   "channel": "Travelwitharyann",
+   "views": 272620,
+   "multiple": 62.9,
+   "why_not": []
+  },
+  {
+   "id": "hNffKcYiXQs",
+   "url": "https://youtube.com/shorts/hNffKcYiXQs",
+   "title": "😱कुबेरेश्वर धाम का रहस्य! आखिर इस विशाल पत्थर की सच्चाई क्या है?#Kubereshwar Dham #Sehore #ShivKatha",
+   "channel": "Vikash Originals",
+   "views": 218323,
+   "multiple": 111.7,
+   "why_not": []
+  },
+  {
+   "id": "iMEVE2T8a_0",
+   "url": "https://youtube.com/shorts/iMEVE2T8a_0",
+   "title": "मौत वाले घर में चूल्हा क्यों नहीं जलता? गरुड़ पुराण का नियम #shorts",
+   "channel": "Tantra Gatha | तंत्र गाथा",
+   "views": 195881,
+   "multiple": 6.4,
+   "why_not": []
+  },
+  {
+   "id": "bOPnU__M5q8",
+   "url": "https://youtube.com/shorts/bOPnU__M5q8",
+   "title": "वैष्णो देवी मंदिर में 3 पिंडियों का रहस्य क्या है? 😱माता रानी के तीन रूपों का चमत्कार | Vaishno Devi",
+   "channel": "BANSALJI_TECH_INFO ",
+   "views": 136976,
+   "multiple": 1014.6,
+   "why_not": []
+  },
+  {
+   "id": "9pH27ILyz40",
+   "url": "https://youtube.com/shorts/9pH27ILyz40",
+   "title": "Harishchandra Ghat 😱 के पास इस मंदिर का रहस्य जानकर चौंक जाएंगे! #shorts #harishchandragad",
+   "channel": "Easy facts",
+   "views": 85514,
+   "multiple": 54.6,
+   "why_not": []
+  },
+  {
+   "id": "I0tpmAxz1_4",
+   "url": "https://youtube.com/shorts/I0tpmAxz1_4",
+   "title": "कालीघाट मंदिर का सबसे बड़ा रहस्य 😱 | माँ काली की अद्भुत प्रतिमा | #shorts #kalighat #temple",
+   "channel": "History with Mystery1618",
+   "views": 67363,
+   "multiple": 15.9,
+   "why_not": []
+  },
+  {
+   "id": "LaKa3lKAOWg",
+   "url": "https://youtube.com/shorts/LaKa3lKAOWg",
+   "title": "श्मशान से लौटकर नीम के पत्ते क्यों चबाते हैं? गरुड़ पुराण #shorts",
+   "channel": "Tantra Gatha | तंत्र गाथा",
+   "views": 56023,
+   "multiple": 1.8,
+   "why_not": [
+    "1.8x the channel median (needs 5x)"
+   ]
+  }
+ ],
+ "reuploads": [
+  {
+   "id": "PpPm41Q2XfU",
+   "url": "https://youtube.com/shorts/PpPm41Q2XfU",
+   "title": "जयपुर के गोविंद देव जी मंदिर का रहस्य | पीपल और कुएँ के जल की कहानी",
+   "channel": "Aapno India News ",
+   "views": 137366,
+   "signals": [
+    "new channel",
+    "random topics"
+   ]
+  },
+  {
+   "id": "c0CUCgVwxdc",
+   "url": "https://youtube.com/shorts/c0CUCgVwxdc",
+   "title": "सुबह मंगला आरती न होने का रहस्य 🕉️✨ | Shri Banke Bihari Ji Vrindavan",
+   "channel": "Traveling karni",
+   "views": 96037,
+   "signals": [
+    "tiny channel",
+    "random topics"
+   ]
+  },
+  {
+   "id": "_eHeG63EEKU",
+   "url": "https://youtube.com/shorts/_eHeG63EEKU",
+   "title": "श्री काली हस्ती मंदिर का रहस्य मकडी हाथी सर्प ने दिखाई अनोखी शिवभक्ति 😱 #shorts #trending #mahadev",
+   "channel": "The Story Explain2.0",
+   "views": 566239,
+   "signals": [
+    "spammy title",
+    "TV / film still or watermark (thumbnail)"
+   ]
+  }
+ ],
+ "ideas_added": [
+  "facts:radar-shiv-mandir-taali",
+  "facts:radar-garuda-angootha",
+  "facts:radar-kalahasti-makdi-haathi-sarp",
+  "kailash:radar-kailash-taali-ki-goonj",
+  "pov:radar-dhwaj-roz-badle"
+ ],
+ "analysis_problems": []
+}

@@ -7193,6 +7193,94 @@
     "added": "2026-12-18"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-shiv-mandir-taali",
+   "p": 2,
+   "deity": "shiv",
+   "name": "Shiv mandir ki taali ki parampara",
+   "playlist": "Shiv ji ki Kathayein",
+   "label": "tradition",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Shiv mandir mein taali kyun bajate?",
+   "hook_hi": "शिवालय में ताली की मान्यता",
+   "angle": "Why many Shiv temples have devotees clap before the lingam or bell: the folk belief (manyata) is that the clap calls Mahadev's attention and tells him the prayer has arrived. Say it is a belief kept alive in temple custom, never a demonstrated effect; explain it neutrally and end on the bhakti line that the sound comes from the heart.",
+   "cite": {
+    "work": "TODO: verify (lok manyata / Shiv mandir ki parampara; no fixed scripture found yet)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "shiv taali",
+    "mandir parampara"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-19",
+    "refs": [
+     "https://youtube.com/shorts/_IMjTzK9cow"
+    ],
+    "added": "2026-12-19"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-garuda-angootha",
+   "p": 2,
+   "deity": "vishnu",
+   "name": "Garuda Purana: angootha bandhne ki parampara",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "tradition",
+   "kind": "garuda",
+   "variant_only": "kyun",
+   "hook": "Angootha kyun bandhte hain?",
+   "hook_hi": "अंतिम विदाई की यह रीत क्या है?",
+   "angle": "The funeral custom of tying the two big toes together: explain it as a family and temple rite (parampara), and say clearly which part is from the text and which is only custom. Keep it calm and respectful, with no fear and no claim about what the soul experiences. The ending is the moral: good karma and naam jap, shanti ke saath.",
+   "cite": {
+    "work": "TODO: verify (Garuda Purana, Preta Khand, antim sanskar; check whether the toe-tie is in the text or only in custom)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "garuda purana",
+    "antim sanskar"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-19",
+    "refs": [
+     "https://youtube.com/shorts/anPSF5-X-0I"
+    ],
+    "added": "2026-12-19"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-kalahasti-makdi-haathi-sarp",
+   "p": 2,
+   "deity": "shiv",
+   "name": "Srikalahasti: makdi, haathi, sarp ki bhakti",
+   "playlist": "Shiv ji ki Kathayein",
+   "label": "tradition",
+   "hook": "Makdi, haathi, sarp ki bhakti",
+   "hook_hi": "मकड़ी, हाथी और सर्प की अनोखी भक्ति",
+   "angle": "The Srikalahasti temple (Andhra Pradesh) sthal-katha: a spider, an elephant and a serpent each worship Shiv in their own way, and the temple's name is linked to them. Tell it as the temple's belief, keep any harsh moment calm, and explain the names Sri, Kala and Hasti as tradition, not as a settled etymology.",
+   "cite": {
+    "work": "TODO: verify (Srikalahasti sthal-purana / Shiv Purana, Srikalahasti mahatmya)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "srikalahasti",
+    "sthal katha"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-19",
+    "refs": [
+     "https://youtube.com/shorts/_eHeG63EEKU"
+    ],
+    "added": "2026-12-19"
+   },
+   "status": "idea"
   }
  ]
 }
