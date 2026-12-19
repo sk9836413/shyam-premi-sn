@@ -933,3 +933,4 @@
 - 2026-12-19-facts-ramayan-21-payas-batwara | instagram: https://www.instagram.com/reel/DhIOW2TBlSN/
 - 2026-12-19-jab-08-yaksh-prashn | instagram: https://www.instagram.com/reel/DhIVOiYo_C0/
 - 2026-12-20-chintu-03-ganesh-chanda | claim: 2026-12-20 chintu by run 50478718950.1 at 2026-12-19T13:03:07.032Z
+- 2026-12-20-chintu-03-ganesh-chanda | youtube: https://youtube.com/shorts/5YGT7MWK7Zg (public at 2026-12-20T15:00:00.000Z) | facts chintu/3d, 72 s, made 19 Dec 18:33 IST | social: fb: https://www.facebook.com/reel/1493326856336270 (scheduled 2026-12-20T15:00:00.000Z) | ig: pending 2026-12-20T15:00:00.000Z

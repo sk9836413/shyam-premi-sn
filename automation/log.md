@@ -330,3 +330,4 @@
 2026-12-20 | status | 2026-12-20-status-mokshada-ekadashi | Gita Jayanti; Mokshada Ekadashi | status Short variant 2 "Mokshada Ekadashi Status 2026 🙏" (12-20 s loop, download link), public 00:30 IST
 2026-12-20 | facts | 2026-12-20-facts-ramayan-22-sharanagat-vrat | Shri Ram / Vibhishan | Ramayan Tathya 22/60: Vibhishan ko sharan dete samay Shri Ram ne apna abhay ka vrat bataya (Yuddha Kand) (variant ramayan, art illustrated, 31 s)
 2026-12-20 | sawaal | 2026-12-20-sawaal-10-mata-pita-ki-baat | Shri Ram / Hanuman ji | Bhakt ka Sawaal 10: Mata-pita ki baat maanna kyon zaroori hai? (Shri Ramcharitmanas, Ayodhya Kand 41 (chaupai)) (variant sawaal, art cinematic, 38 s)
+2026-12-20 | chintu | 2026-12-20-chintu-03-ganesh-chanda | Shri Ganesh | Chintu Kahani 3: Chintu dost Monu ke girne par hansa; Mummy ne Ganesh ji aur Chanda Mama ki parampara sunayi; sabak: koi gire to hanso mat, haath badhao (variant chintu, art 3d, 72 s)

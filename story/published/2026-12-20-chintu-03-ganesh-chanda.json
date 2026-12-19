@@ -1,0 +1,183 @@
+{
+  "format": "facts",
+  "series": "chintu",
+  "variant": "chintu",
+  "slot": "chintu",
+  "art": "3d",
+  "release": "2026-12-20",
+  "publish_at": "20:30",
+  "topic": "chintu-03-ganesh-chanda",
+  "slug": "2026-12-20-chintu-03-ganesh-chanda",
+  "title": "Hansi ka Sabak",
+  "kicker": "Chintu Kahani 3",
+  "playlist": "Chintu Ki Seekh",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Ganesh",
+  "bed": "devotional",
+  "style": "soft 3D animated family-film look of our own design, rounded friendly characters with big expressive eyes and gentle smiles, warm cinematic light, cozy modern Indian home, no text, no letters, no writing",
+  "hook": "Ganesh ji aur Chanda Mama: hansi ka sabak",
+  "cover": "हँसी का सबक",
+  "source": "Parampara (Ganesh Chaturthi katha)",
+  "deity": "Shri Ganesh",
+  "summary": "Chintu Kahani 3: Chintu dost Monu ke girne par hansa; Mummy ne Ganesh ji aur Chanda Mama ki parampara sunayi; sabak: koi gire to hanso mat, haath badhao",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "warm close-up of Chintu, a ten-year-old schoolboy in a light blue school shirt, laughing out loud, misty winter morning on a school ground with dewy grass, no text",
+      "tts": "दोस्त गिरा तो चिंटू ज़ोर से हँसा... मम्मी बोलीं, चंदा मामा भी ऐसे ही हँसे थे!",
+      "sub": "Dost gira to Chintu zor se hansa... Mummy boli, Chanda Mama bhi aise hi hanse the!",
+      "motion": "in",
+      "animate": "Chintu laughs and holds his tummy, soft morning mist drifts",
+      "speaker": "narrator",
+      "chars": [
+        "bhakt"
+      ],
+      "video": "clips/0.mp4"
+    },
+    {
+      "beat": "ghar",
+      "prompt": "school race on a dewy misty winter morning, a boy in a sweater fallen in the mud, other children in sweaters laughing, Chintu in a light blue shirt laughing the loudest, no text",
+      "tts": "हा हा हा! मोनू तो धम से गिर गया!",
+      "sub": "Ha ha ha! Monu to dham se gir gaya!",
+      "motion": "pan",
+      "speaker": "bhakt",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "beat": "ghar",
+      "prompt": "Chintu at home in the evening in a cosy modern Indian living room, acting out a funny fall in front of his mother on the sofa, warm lamp light, no text",
+      "tts": "मम्मी, देखो! मोनू ऐसे धड़ाम से गिरा!",
+      "sub": "Mummy, dekho! Monu aise dhadaam se gira!",
+      "motion": "in",
+      "speaker": "bhakt",
+      "chars": [
+        "bhakt",
+        "saathi"
+      ]
+    },
+    {
+      "beat": "mushkil",
+      "prompt": "Chintu's mother looking at him gently and seriously, a hand on his shoulder, warm evening light in the living room, no text",
+      "tts": "चिंटू, मोनू का चेहरा देखा था? वो रोता हुआ घर गया।",
+      "sub": "Chintu, Monu ka chehra dekha tha? Wo rota hua ghar gaya.",
+      "motion": "in",
+      "speaker": "saathi",
+      "chars": [
+        "saathi",
+        "bhakt"
+      ]
+    },
+    {
+      "beat": "mushkil",
+      "prompt": "Chintu going quiet and thoughtful, thinking of his friend, his mother sitting beside him, warm lamp light, no text",
+      "tts": "बेटा, सुनो एक परंपरा, गणेश जी और चंदा मामा की।",
+      "sub": "Beta, suno ek parampara, Ganesh ji aur Chanda Mama ki.",
+      "motion": "in",
+      "speaker": "saathi",
+      "chars": [
+        "saathi",
+        "bhakt"
+      ]
+    },
+    {
+      "beat": "katha",
+      "prompt": "little Bal Ganesh with an elephant head and a round tummy, a plate of modaks in his hands, riding his little mouse on a moonlit path, gentle soft night light, no text",
+      "tts": "कहते हैं, ढेर सारे मोदक खाकर गणेश जी चूहे पर घर लौट रहे थे।",
+      "sub": "Kehte hain, dher saare modak khakar Ganesh ji chuhe par ghar laut rahe the.",
+      "motion": "pan",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "katha",
+      "prompt": "the little mouse startled and jumping, little Bal Ganesh with an elephant head tumbling off with a few modaks rolling on a moonlit path, gentle and funny, never scary, no text",
+      "tts": "चूहा चौंक गया, और गणेश जी गिर पड़े।",
+      "sub": "Chuha chaunk gaya, aur Ganesh ji gir pade.",
+      "motion": "in",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "katha",
+      "prompt": "a glowing smiling moon laughing in the night sky above little Bal Ganesh sitting on the path looking up hurt, soft divine light, gentle and never scary, no text",
+      "tts": "ऊपर से चंद्रमा ने देखा, और वो हँस पड़ा। गणेश जी को चोट लगी, उन्होंने चंद्रमा को श्राप दे दिया। बाद में वो श्राप हल्का भी हुआ।",
+      "sub": "Chandrama hans pada. Ganesh ji ko chot lagi, shraap diya. Baad mein wo halka hua.",
+      "motion": "in",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "source",
+      "source_line": "Parampara (Ganesh Chaturthi katha)",
+      "prompt": "an old palm-leaf manuscript beside a diya on a wooden desk, calm warm light, no text, no letters, no writing",
+      "tts": "ये कथा गणेश चतुर्थी की परंपरा में सुनाई जाती है।",
+      "sub": "Parampara (Ganesh Chaturthi katha)",
+      "motion": "out",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "badlav",
+      "reveal": true,
+      "prompt": "Chintu next morning on the school ground helping his friend Monu clean his shoes, both smiling shyly, misty winter light, no text",
+      "tts": "मोनू, सॉरी यार। लाओ, तुम्हारे जूते मैं साफ़ कर देता हूँ।",
+      "sub": "Monu, sorry yaar. Lao, tumhare joote main saaf kar deta hoon.",
+      "motion": "in",
+      "animate": "Chintu wipes the shoe and Monu smiles back",
+      "speaker": "bhakt",
+      "chars": [
+        "bhakt"
+      ],
+      "video": "clips/9.mp4"
+    },
+    {
+      "beat": "badlav",
+      "prompt": "Chintu and Monu racing side by side on the dewy school ground in sweaters, laughing, then that evening Chintu looking up at the moon from his balcony and smiling, no text",
+      "tts": "चंदा मामा, मैं तो सुधर गया, आप भी सुधर जाना!",
+      "sub": "Chanda Mama, main to sudhar gaya, aap bhi sudhar jaana!",
+      "motion": "in",
+      "speaker": "bhakt",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "beat": "sabak",
+      "moral": true,
+      "prompt": "two children's hands, one helping the other up from the ground on a dewy school field, soft winter morning light, peaceful still life, no text",
+      "tts": "सीख: कोई गिरे तो उस पर हँसो मत, उसे उठाने के लिए हाथ बढ़ाओ।",
+      "sub": "Sabak: koi gire to us par hanso mat, use uthane ke liye haath badhao.",
+      "motion": "in",
+      "speaker": "narrator"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री गणेश! जब आप सबके सामने गिरे थे, तब किसने आपको उठाया था? लाइक, शेयर, सब्सक्राइब करें।",
+      "sub": "Jai Shri Ganesh! Jab aap sabke saamne gire the, tab kisne aapko uthaya tha? Like, Share, Subscribe karein.",
+      "speaker": "narrator"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Ganesh Chaturthi tradition, Ganesh ji, after eating many modaks, fell when his mouse was startled; the moon laughed at him; hurt, Ganesh ji cursed the moon and later softened the curse. Tellings link it to the moon waxing and waning and to the custom of not looking at the moon on Ganesh Chaturthi night. Details differ between tellings.",
+      "source": "Parampara (Ganesh Chaturthi katha)",
+      "sources": [
+        "https://www.outlookindia.com/brand-studio/ganesh-chaturthi-2026-mythological-stories-every-devotee-should-know",
+        "https://vedantu.com/stories/ganesha-curses-the-moon"
+      ]
+    }
+  ],
+  "youtube_title": "Ganesh ji aur Chanda Mama | हँसी का सबक | Chintu Kahani 3 #Shorts",
+  "youtube_description": "Bachon ki kahani: dost gira to Chintu zor se hansa. Phir Mummy ne sunayi Ganesh ji aur Chanda Mama ki parampara.\nबच्चों की कहानी: कोई गिरे तो उस पर हँसो मत, उसे उठाने के लिए हाथ बढ़ाओ।\nSource: Parampara (Ganesh Chaturthi katha)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi kahaniyon ke liye Like, Share aur Subscribe karein.\n#bhakti #kahani #chintukiseekh #bachonkikahani #ganesh",
+  "youtube_tags": "bachon ki kahani, बच्चों की कहानी, बच्चों की कहानी हिंदी, bachon ki kahaniyan, moral story in hindi short, chintu ki seekh, चिंटू की सीख, ganesh ji ki kahani, chanda mama, ganesh chaturthi katha",
+  "instagram_caption": "Bachon ki kahani: dost gira to Chintu zor se hansa... phir Mummy ne sunayi Ganesh ji aur Chanda Mama ki parampara. Sabak: koi gire to hanso mat, haath badhao.\n#ChintuKiSeekh #BachonKiKahani #Ganesh #Kahani",
+  "facebook_caption": "बच्चों की कहानी: चिंटू और गणेश जी–चंदा मामा की परंपरा (गणेश चतुर्थी की कथा)। जब आप सबके सामने गिरे थे, तब किसने आपको उठाया था?\nSabak: koi gire to hanso mat, haath badhao.\n#ChintuKiSeekh #BachonKiKahani #JaiShriGanesh",
+  "characters": {
+    "bhakt": "Chintu, a cute ten-year-old Indian schoolboy in 3D animated style, warm brown skin, neat short black hair, big round expressive brown eyes, a friendly round face, a light blue school shirt",
+    "saathi": "Chintu's mother, a kind Indian woman of about thirty-five in 3D animated style, warm brown skin, black hair in a neat bun, a small red bindi, a gentle smile, a simple green cotton saree",
+    "bhagwan": "little Bal Ganesh, a cute chubby child in 3D animated style, an elephant head with a single gentle tusk, big kind eyes, a round tummy, a red dhoti, a sweet playful smile"
+  },
+  "cast": {
+    "bhagwan": "ganesh",
+    "bhakt": "child",
+    "saathi": "female"
+  }
+}
