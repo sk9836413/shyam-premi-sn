@@ -375,6 +375,30 @@ export function trialVariant(base, p, { dir, graduation = TRIAL_GRADUATION } = {
 
 const weekNo = (date) => Math.floor(Date.parse(`${date}T00:00:00Z`) / (7 * 864e5));
 
+// Weekly picture variety (owner, 19 Dec 2026: "sare image repeat hona band karo"; Instagram flagged the Saturday Shani
+// Dev Reel, whose three scenes were the same every week). Each week every day-status scene gets its own light, flowers
+// and backdrop detail, so the pictures differ from last week's even though the deity and the scene stay the same.
+export const DAY_VARY = {
+  light: ['in soft golden sunrise light', 'in the warm glow of the evening aarti', 'in bright clear morning light', 'in gentle lamp light at dusk', 'in soft diffused temple light'],
+  flowers: ['with orange marigold garlands', 'with red rose petals scattered around', 'with strings of white jasmine', 'with blue and white flowers', 'with mixed red and yellow flowers'],
+  backdrop: ['a carved stone temple wall behind', 'a softly blurred golden backdrop', 'brass bells and lamps in the background', 'a decorated temple arch behind', 'a clear sky softly lit behind'],
+};
+const hashKey = (key) => [...String(key)].reduce((a, c) => (Math.imul(a, 31) + c.charCodeAt(0)) >>> 0, 7);
+// Rotates with the week number, so the same scene never gets the same detail two weeks running (5 options each).
+const pickWeek = (list, key, w, step) => list[(hashKey(key) + w * step) % list.length];
+/** Scene i (its index in the theme) of a day status Short on `date`, with that week's light, flowers and backdrop. */
+export function weeklyScene(scene, date, i) {
+  if (!scene?.prompt) return scene;
+  const w = weekNo(date);
+  // A scene that already names its time of day keeps it (no "sunrise light" on a twilight diya); one that names its own
+  // flowers keeps them.
+  const timed = /\b(dawn|sunrise|morning|evening|dusk|twilight|night|sunset|moonlit|aarti)\b/i.test(scene.prompt);
+  const flowered = /\b(flowers?|garlands?|petals?|marigold|lotus|jasmine|rose)\b/i.test(scene.prompt);
+  const vary = [timed ? '' : pickWeek(DAY_VARY.light, `${i}l`, w, 2), flowered ? '' : pickWeek(DAY_VARY.flowers, `${i}f`, w, 3),
+    pickWeek(DAY_VARY.backdrop, `${i}b`, w, 1)].filter(Boolean).join(', ');
+  return { ...scene, prompt: `${scene.prompt.replace(/[.\s]+$/, '')}, ${vary}` };
+}
+
 /** The morning "day status" Short: weekday theme (or `gyaras` on an Ekadashi), names/hooks/first picture rotate weekly. */
 export function dayStatus(date, { theme } = {}) {
   const wd = new Date(`${date}T12:00:00Z`).getUTCDay();
@@ -388,7 +412,7 @@ export function dayStatus(date, { theme } = {}) {
   const hook = { hi, say: noEmoji(hi).replace(/:/g, ',').replace(/!?$/, '!'), roman: `${name.en} 🙏` };
   const base = { slug: `day-${t.key}`, festival: name.en, playlist: t.playlist, voice: t.voice, signoff: 'Jai Shree Shyam', style: STYLE };
   return compose({
-    base, scenes: order.map((i) => t.scenes[i]), hook, slug: `${date}-morning-${t.key}`, date, title: dayTitle(name), name,
+    base, scenes: order.map((i) => weeklyScene(t.scenes[i], date, i)), hook, slug: `${date}-morning-${t.key}`, date, title: dayTitle(name), name,
     desc: t.desc, hashtags: t.hashtags, tags: t.tags, wish: t.wish, extra: { deity: t.deity, day_status: t.key },
   });
 }

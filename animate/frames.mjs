@@ -40,6 +40,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { checkPictures, checkedDeities, readCheck, verifiedFlux, writeCheck } from '../scripts/deity-check.mjs';
 import { deitiesIn, deityPrompt } from '../scripts/deity-looks.mjs';
 import { libraryPicture } from '../scripts/picture-library.mjs';
+import { seedFor } from '../scripts/seeds.mjs';
 import { photosFor } from '../scripts/real-photos.mjs';
 import { modelOrder, neuronsFor, workersFlux } from '../scripts/flux.mjs';
 import { clearRef, writeRef } from '../scripts/ref-photos.mjs';
@@ -122,12 +123,12 @@ function wanted(specFile, mode, visualsDir) {
     (spec.images || []).forEach((im, i) => {
       if (im.file || (photos.length && real.includes(i)) || shyam.has(i) || !im.prompt) return;
       list.push({ id: `img${i}`, out: path.join(base, 'images', `${spec.slug}-img${i}.jpg`),
-        prompt: `${iconography(im.prompt)}.${lookLine(im, spec)} Wide cinematic composition with the main subject in the middle band. ${spec.style || ''}`, seed: im.seed || 42 + i, refs });
+        prompt: `${iconography(im.prompt)}.${lookLine(im, spec)} Wide cinematic composition with the main subject in the middle band. ${spec.style || ''}`, seed: im.seed ?? seedFor(spec.slug, `img${i}`), refs });
     });
   } else if (mode === 'visuals') {
     for (const [key, v] of Object.entries(spec.visuals || {})) {
       if (!v.prompt || (v.real && photos.length)) continue;
-      list.push({ id: key.replace(/[^\w-]/g, '_'), out: path.join(visualsDir, `${key}.jpg`), prompt: `${iconography(v.prompt)}. ${spec.style || ''}`, seed: v.seed || 42 });
+      list.push({ id: key.replace(/[^\w-]/g, '_'), out: path.join(visualsDir, `${key}.jpg`), prompt: `${iconography(v.prompt)}. ${spec.style || ''}`, seed: v.seed ?? seedFor(spec.slug, key) });
     }
   } else {
     const realIdx = spec.scenes.map((s, i) => (s.real && !s.endcard ? i : -1)).filter((i) => i >= 0);
@@ -138,7 +139,7 @@ function wanted(specFile, mode, visualsDir) {
         if (s.endcard || s.image || !s.prompt || shyam.has(i) || (photos.length && realIdx.includes(i))) return;
         const sc = { ...s, prompt: iconography(s.prompt) };
         list.push({ id: String(i), out: path.join(base, 'images', `${spec.slug}-${i}.jpg`),
-          prompt: process.env.SPS_FRAME_PROMPT === '0' ? `${sc.prompt}. ${spec.style}` : framePrompt(sc, spec), seed: s.seed || 42, refs });
+          prompt: process.env.SPS_FRAME_PROMPT === '0' ? `${sc.prompt}. ${spec.style}` : framePrompt(sc, spec), seed: s.seed ?? seedFor(spec.slug, i), refs });
       });
       return list;
     });
@@ -195,7 +196,7 @@ async function kaggleFrames(jobs, { waitMin, slot }) {
     const khatu = KHATU.test(j.prompt) && !/barbari/i.test(j.prompt);
     const ref = refOn && khatu && showsShyamDarshan(j.prompt) ? pickStill(shyamStills(), j.prompt, j.id) : null;
     if (ref) fs.copyFileSync(ref.file, path.join(ds, `ref-${j.id}.jpg`));
-    return { id: j.id, flux_prompt: j.prompt, seed: j.seed || 42, ...(j.w ? { w: j.w, h: j.h } : {}), ...(khatu ? { negative: KHATU_NEGATIVE } : {}),
+    return { id: j.id, flux_prompt: j.prompt, seed: j.seed ?? seedFor(j.out || j.id, 0), ...(j.w ? { w: j.w, h: j.h } : {}), ...(khatu ? { negative: KHATU_NEGATIVE } : {}),
       ...(ref ? { init_image: `ref-${j.id}.jpg`, strength: Number(process.env.SPS_SHYAM_REF_STRENGTH || 0.6), ref_focus: [ref.focus?.x ?? 0.5, ref.focus?.y ?? 0.5] } : {}) };
   });
   fs.writeFileSync(path.join(ds, 'jobs.json'), JSON.stringify({ stamp, settings: { flux: kaggleSettings() }, jobs: kj }, null, 2));

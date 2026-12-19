@@ -29,6 +29,7 @@
 // sps-animate-inputs-<slot>, so runs never overwrite each other's inputs or outputs, and `lock` keeps this channel to
 // one GPU session at a time (Kaggle allows only ~2 batch GPU sessions per account). Settings: spec.animate_settings.
 import { spawnSync } from 'node:child_process';
+import { seedFor } from '../scripts/seeds.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -124,7 +125,7 @@ async function prepare() {
     const s = all[i];
     fs.copyFileSync(image, path.join(out, `${i}${path.extname(image)}`));
     return { id: String(i), image: `${i}${path.extname(image)}`, ...(frames ? { frames } : {}), ...(seconds ? { seconds } : {}),
-      seed: s.seed || 42, prompt: motionPrompt(s), ...(settings.flux ? { flux_prompt: framePrompt(s, spec) } : {}),
+      seed: s.seed ?? seedFor(spec.slug, i), prompt: motionPrompt(s), ...(settings.flux ? { flux_prompt: framePrompt(s, spec) } : {}),
       ...(s.hero ? { hero: true } : {}) };
   });
   // Hero clip: the scene marked `hero`, else the first deity/murti scene among the jobs.

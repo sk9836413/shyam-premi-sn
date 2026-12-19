@@ -7,6 +7,7 @@
 // Shorts / status / long videos. --workers-ai is only for a one-off the owner asked for.
 // Env: KAGGLE_CLI / ~/.kaggle (Kaggle), or MEDIA_URL + MEDIA_TOKEN with --workers-ai.
 import fs from 'node:fs';
+import { seedFor } from '../scripts/seeds.mjs';
 import path from 'node:path';
 import { ensureImages, iconography } from './frames.mjs';
 
@@ -22,7 +23,7 @@ for (const [i, scene] of spec.scenes.entries()) {
   if (!scene.prompt || !scene.image) continue;
   for (let v = 1; v <= variants; v++) {
     const out = path.resolve(base, v === 1 ? scene.image : scene.image.replace(/(\.\w+)$/, `-v${v}$1`));
-    jobs.push({ id: `s${i}v${v}`, out, prompt: `${iconography(scene.prompt)}. ${spec.style}`, seed: (scene.seed || 42) + v - 1 });
+    jobs.push({ id: `s${i}v${v}`, out, prompt: `${iconography(scene.prompt)}. ${spec.style}`, seed: (scene.seed ?? seedFor(spec.slug, i)) + v - 1 });
   }
 }
 const ledger = await ensureImages(jobs, { kaggleFirst: !args.includes('--workers-ai'), slot: 'pilot', waitMin: 60 });

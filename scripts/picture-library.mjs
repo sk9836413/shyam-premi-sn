@@ -14,6 +14,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readCheck } from './deity-check.mjs';
 import { deitiesIn, deityLooks } from './deity-looks.mjs';
+import { hashStr } from './seeds.mjs';
 
 export const LIBRARY_MAX = 4; // ~150 KB each: about 40 deities x 4 = ~24 MB at most, no churn (full folders take no more)
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -34,7 +35,9 @@ export function libraryPicture(spec, prompt, i = 0, root = ROOT) {
   const keys = named.length ? named : [mainDeity(spec)].filter(Boolean);
   for (const k of keys) {
     const list = jpgs(libraryDir(k, root));
-    if (list.length) return { file: list[i % list.length], source: `library:${k}` };
+    // Spread by the Short's slug too (19 Dec 2026: no repeated pictures), so two Shorts that fall back on the same
+    // deity's folder do not open on the same picture.
+    if (list.length) return { file: list[(hashStr(spec?.slug || '') + i) % list.length], source: `library:${k}` };
   }
   return null;
 }
