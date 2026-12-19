@@ -1,0 +1,938 @@
+{
+  "slug": "2026-12-19-long-kahani-08-budhiya-kheer",
+  "format": "long",
+  "series": "kahani",
+  "topic": "kahani-08-budhiya-kheer",
+  "art": "3d",
+  "title": "Budhiya ki Kheer ki Poori Kahani",
+  "kicker": "Bhakt Kahani 8",
+  "playlist": "Bhakt aur Bhagwan Ki Kahani",
+  "voice": "hm_omega",
+  "signoff": "Jai Ganesh",
+  "style": "soft 3D animated family-film look of our own design, rounded friendly characters with big expressive eyes and gentle smiles, warm cinematic golden light, cozy traditional Indian village and temple setting, wide scene with the main subject in the middle, no text, no letters, no writing",
+  "hook": "Budhiya ki Kheer: poori kahani",
+  "source": "Lokkatha: Ganesh vrat katha parampara",
+  "deity": "Ganesh ji / Budhiya Maa",
+  "summary": "Bhakt Kahani 8 poori kahani: Bal Ganesh chawal-doodh lekar kheer banwane aaye; budhiya Maa ne haan kaha; kheer chhalak uthi, poore gaon ne khayi (lokkatha)",
+  "characters": {
+    "bhakt": "Budhiya Maa, a small round-faced old village woman with big kind eyes, white hair in a bun, simple faded green cotton saree, gentle smile",
+    "bhagwan": "Bal Ganesh, a cute chubby little boy-god with a gentle elephant head and big kind eyes, red dhoti, soft golden divine glow",
+    "saathi": "a plump village woman with a bright pink saree, bangles and a long black braid, a busy but good-hearted face"
+  },
+  "cast": {
+    "bhakt": "old-female",
+    "bhagwan": "bal-bhagwan",
+    "saathi": "female"
+  },
+  "thumbnail": {
+    "image": 1,
+    "focus": "center",
+    "text": "Budhiya ki Kheer",
+    "hi": "बुढ़िया की खीर की कहानी"
+  },
+  "images": [
+    {
+      "prompt": "warm close-up portrait of a kind old village woman smiling lovingly beside a clay pot of creamy kheer on a chulha, steam rising, golden light, no text, no letters",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "warm close-up portrait of cute little elephant-headed boy-god Ganesh smiling, a pinch of rice in one palm and a tiny cup of milk in the other, soft golden glow, no text, no letters",
+      "chars": [
+        "bhagwan"
+      ]
+    },
+    {
+      "prompt": "wide view of a small peaceful Indian village with mud houses, a tulsi plant in a courtyard and a lane, soft morning golden light, no text, no letters",
+      "chars": []
+    },
+    {
+      "prompt": "a tiny mud hut at the edge of the village, the old woman sweeping her courtyard, a small Ganesh idol shrine with marigolds beside the door, morning light, no text, no letters",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "the old woman with folded hands before a small Ganesh idol in her hut, one brass diya burning, her face humble and loving, no text, no letters",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "little elephant-headed boy-god Ganesh with a soft golden glow walking through a village lane, a little rice in one palm and a little milk in a small cup, mud houses around, no text, no letters",
+      "chars": [
+        "bhagwan"
+      ]
+    },
+    {
+      "prompt": "little elephant-headed boy-god Ganesh standing politely at a village doorway holding out rice and milk, a busy village woman in a pink saree shaking her head kindly, daylight, no text, no letters",
+      "chars": [
+        "bhagwan",
+        "saathi"
+      ]
+    },
+    {
+      "prompt": "the old woman sitting outside her mud hut looking with kind eyes at little elephant-headed boy-god Ganesh standing before her with rice and milk, warm afternoon light, no text, no letters",
+      "chars": [
+        "bhakt",
+        "bhagwan"
+      ]
+    },
+    {
+      "prompt": "inside a simple village kitchen, the old woman lifting a big brass pot while little elephant-headed boy-god Ganesh smiles and points to a bigger one, warm light, no text, no letters",
+      "chars": [
+        "bhakt",
+        "bhagwan"
+      ]
+    },
+    {
+      "prompt": "a very large clay pot on a chulha, little elephant-headed boy-god Ganesh pouring a little rice and milk into it, the old woman watching with worry and love, soft golden glow, no text, no letters",
+      "chars": [
+        "bhakt",
+        "bhagwan"
+      ]
+    },
+    {
+      "prompt": "the old woman sitting beside the chulha stirring a big pot of kheer with a ladle, sweet steam drifting out of the hut door, peaceful evening light, no text, no letters",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "a huge clay pot overflowing with creamy white kheer on the chulha, the old woman astonished with hands on her cheeks, golden divine glow around the pot, no text, no letters",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "the old woman serving kheer from the big pot into leaf bowls in her courtyard, village people gathering with bowls, happy warm evening light, a woman in a pink saree among them, no text, no letters",
+      "chars": [
+        "bhakt",
+        "saathi"
+      ]
+    },
+    {
+      "prompt": "village children and elders sitting in rows eating kheer from leaf bowls with joy, a woman in a pink saree smiling, little elephant-headed Ganesh watching from the lane with a soft glow, no text, no letters",
+      "chars": [
+        "bhagwan",
+        "saathi"
+      ]
+    },
+    {
+      "prompt": "little elephant-headed boy-god Ganesh with a golden glow happily accepting a leaf bowl of kheer from the old woman, her eyes full of happy tears, villagers with folded hands behind them, no text, no letters",
+      "chars": [
+        "bhakt",
+        "bhagwan"
+      ]
+    },
+    {
+      "prompt": "the old woman and the village woman in the pink saree standing together with folded hands and gentle humble smiles in the courtyard, warm evening light, no text, no letters",
+      "chars": [
+        "bhakt",
+        "saathi"
+      ]
+    },
+    {
+      "prompt": "a quiet village shrine at dusk with a small Ganesh idol, a clay bowl of kheer, a marigold and a glowing diya, peaceful devotional still life, no text, no letters, no writing",
+      "chars": []
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Budhiya ki Kheer",
+      "scenes": [
+        {
+          "img": 0,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "बाल गणेश के चुटकी भर चावल से बुढ़िया की खीर कभी ख़त्म न हुई!",
+          "sub": "Bal Ganesh ke chutki bhar chawal se budhiya ki kheer kabhi khatm na hui!"
+        },
+        {
+          "img": 1,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "यह है बाल गणेश और बुढ़िया माई की पूरी कहानी। थोड़े से चावल और दूध की कहानी।",
+          "sub": "Yeh hai Bal Ganesh aur budhiya Maa ki poori kahani. Thode se chawal aur doodh ki kahani."
+        },
+        {
+          "img": 11,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "इस कथा में जानिए, गाँव में किसने मना किया, और किसने हाँ कहा।",
+          "sub": "Is katha mein jaaniye, gaon mein kisne mana kiya, aur kisne haan kaha."
+        }
+      ]
+    },
+    {
+      "title": "Budhiya Maa ka Ghar",
+      "scenes": [
+        {
+          "img": 2,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "एक छोटा सा गाँव था। मिट्टी के घर, कच्ची गलियाँ, और आँगन में तुलसी।",
+          "sub": "Ek chhota sa gaon tha. Mitti ke ghar, kachchi galiyaan, aur aangan mein tulsi."
+        },
+        {
+          "img": 2,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "लोककथा के अनुसार, उसी गाँव के किनारे एक बुढ़िया माई रहती थीं।",
+          "sub": "Lokkatha ke anusaar, usi gaon ke kinare ek budhiya Maa rehti thin."
+        },
+        {
+          "img": 3,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "उनकी झोपड़ी छोटी थी। घर में दौलत नहीं थी, पर मन में बहुत प्रेम था।",
+          "sub": "Unki jhopdi chhoti thi. Ghar mein daulat nahin thi, par man mein bahut prem tha."
+        },
+        {
+          "img": 3,
+          "focus": "bottom",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "रोज़ सुबह वे आँगन बुहारतीं। फिर गणेश जी के आगे दीया जलातीं।",
+          "sub": "Roz subah ve aangan buhartin. Phir Ganesh ji ke aage diya jalatin."
+        },
+        {
+          "img": 4,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "bhakt",
+          "tts": "गणेश जी महाराज, मेरे पास देने को कुछ नहीं है। बस यह दीया और मेरा प्रेम है।",
+          "sub": "Ganesh ji Maharaj, mere paas dene ko kuchh nahin hai. Bas yeh diya aur mera prem hai."
+        },
+        {
+          "img": 4,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "गाँव वाले उन्हें प्यार से बुढ़िया माई कहते थे। बहुत भोली, बहुत सीधी।",
+          "sub": "Gaon vaale unhein pyaar se budhiya Maa kehte the. Bahut bholi, bahut seedhi."
+        },
+        {
+          "img": 3,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "कई दिन तो चूल्हा भी मुश्किल से जलता था। फिर भी उनके चेहरे की मुस्कान नहीं जाती थी।",
+          "sub": "Kai din to chulha bhi mushkil se jalta tha. Phir bhi unke chehre ki muskaan nahin jaati thi."
+        },
+        {
+          "img": 2,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "गाँव में चहल-पहल थी। सब अपने-अपने कामों में डूबे रहते, किसी के पास समय कम था।",
+          "sub": "Gaon mein chahal-pahal thi. Sab apne-apne kaamon mein doobe rehte, kisi ke paas samay kam tha."
+        },
+        {
+          "img": 4,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "माई को किसी से शिकायत नहीं थी। वे बस गणेश जी को याद करके मुस्कुरा देती थीं।",
+          "sub": "Maa ko kisi se shikayat nahin thi. Ve bas Ganesh ji ko yaad karke muskura deti thin."
+        },
+        {
+          "img": 4,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "bhakt",
+          "tts": "कोई बात नहीं गजानन। जितना है, उसी में तेरा नाम लेकर खुश हूँ।",
+          "sub": "Koi baat nahin Gajanan. Jitna hai, usi mein tera naam lekar khush hoon."
+        },
+        {
+          "img": 2,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "लेकिन एक दिन, इसी गाँव में एक नन्हा बालक आने वाला था। आगे देखिए, वह कौन था।",
+          "sub": "Lekin ek din, isi gaon mein ek nanha baalak aane wala tha. Aage dekhiye, woh kaun tha.",
+          "teaser": true
+        }
+      ]
+    },
+    {
+      "title": "Gaon mein Bal Ganesh",
+      "scenes": [
+        {
+          "img": 5,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "एक दिन गाँव की गली में एक छोटा सा बालक दिखाई दिया।",
+          "sub": "Ek din gaon ki gali mein ek chhota sa baalak dikhai diya."
+        },
+        {
+          "img": 5,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "उसका सिर हाथी जैसा था। चेहरे पर प्यारी मुस्कान, और आसपास हल्की सुनहरी चमक।",
+          "sub": "Uska sir haathi jaisa tha. Chehre par pyaari muskaan, aur aaspaas halki sunehri chamak."
+        },
+        {
+          "img": 5,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "एक हथेली में थोड़े से चावल थे। हाथ में छोटी सी कटोरी, उसमें थोड़ा दूध।",
+          "sub": "Ek hatheli mein thode se chawal the. Haath mein chhoti si katori, usmein thoda doodh."
+        },
+        {
+          "img": 5,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "गली के बच्चे उसे देखकर रुक गए। हाथी जैसे सिर वाला बालक उन्हें बहुत अनोखा लगा।",
+          "sub": "Gali ke bachche use dekhkar ruk gaye. Haathi jaise sir wala baalak unhein bahut anokha laga."
+        },
+        {
+          "img": 2,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "कुछ बच्चे मुस्कुराए, कुछ पीछे-पीछे चले। बालक सबको देखकर हँसता रहा।",
+          "sub": "Kuch bachche muskuraye, kuch peeche-peeche chale. Baalak sabko dekhkar hansta raha."
+        },
+        {
+          "img": 6,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "bhagwan",
+          "tts": "कोई मेरे लिए खीर बना दो न! मेरे पास चावल हैं, दूध है।",
+          "sub": "Koi mere liye kheer bana do na! Mere paas chawal hain, doodh hai."
+        },
+        {
+          "img": 6,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "वह दरवाज़े-दरवाज़े गया। हर घर के आगे प्यार से खड़ा हुआ।",
+          "sub": "Woh darwaze-darwaze gaya. Har ghar ke aage pyaar se khada hua."
+        },
+        {
+          "img": 6,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "saathi",
+          "tts": "अरे बेटा, इतने से चावल में कहीं खीर बनती है? जाओ, किसी और के घर देखो।",
+          "sub": "Are beta, itne se chawal mein kahin kheer banti hai? Jao, kisi aur ke ghar dekho."
+        },
+        {
+          "img": 6,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "bhagwan",
+          "tts": "थोड़ा ही सही, बना दीजिए न। मैं बहुत प्रेम से लाया हूँ।",
+          "sub": "Thoda hi sahi, bana dijiye na. Main bahut prem se laya hoon."
+        },
+        {
+          "img": 6,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "saathi",
+          "tts": "अभी बहुत काम है बेटा। घर में मेहमान आने वाले हैं। हमसे नहीं होगा।",
+          "sub": "Abhi bahut kaam hai beta. Ghar mein mehmaan aane wale hain. Humse nahin hoga."
+        },
+        {
+          "img": 6,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "ऐसे ही कई घरों से जवाब मिला। कोई व्यस्त था, किसी को यह बहुत कम लगा।",
+          "sub": "Aise hi kai gharon se jawab mila. Koi vyast tha, kisi ko yeh bahut kam laga."
+        },
+        {
+          "img": 5,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "पर यह नन्हा बालक असल में कौन था? आगे देखिए, गाँव के किनारे क्या हुआ।",
+          "sub": "Par yeh nanha baalak asal mein kaun tha? Aage dekhiye, gaon ke kinare kya hua.",
+          "teaser": true
+        }
+      ]
+    },
+    {
+      "title": "Budhiya ne Haan Kaha",
+      "scenes": [
+        {
+          "img": 7,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "चलते-चलते वे गाँव के किनारे पहुँचे। वहाँ बुढ़िया माई अपनी झोपड़ी के बाहर बैठी थीं।",
+          "sub": "Chalte-chalte ve gaon ke kinare pahunche. Wahaan budhiya Maa apni jhopdi ke bahar baithi thin."
+        },
+        {
+          "img": 7,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "उन्होंने बालक की पुकार सुनी, कोई खीर बना दो। उनका मन पसीज गया।",
+          "sub": "Unhone baalak ki pukaar suni, koi kheer bana do. Unka man paseej gaya."
+        },
+        {
+          "img": 7,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "bhakt",
+          "tts": "अरे बेटा, तू कौन है? इतनी धूप में गली-गली क्यों घूम रहा है?",
+          "sub": "Are beta, tu kaun hai? Itni dhoop mein gali-gali kyon ghoom raha hai?"
+        },
+        {
+          "img": 7,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "bhagwan",
+          "tts": "माँ, मेरे पास थोड़े से चावल और दूध हैं। क्या आप मेरे लिए खीर बना देंगी?",
+          "sub": "Maa, mere paas thode se chawal aur doodh hain. Kya aap mere liye kheer bana dengi?"
+        },
+        {
+          "img": 3,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "माई ने अपने आँचल से बालक का माथा पोंछा। उसके छोटे से चेहरे पर पसीना था।",
+          "sub": "Maa ne apne aanchal se baalak ka maatha ponchha. Uske chhote se chehre par paseena tha."
+        },
+        {
+          "img": 3,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "बुढ़िया माई ने उसके नन्हे हाथों को देखा। फिर उसके भोले चेहरे को।",
+          "sub": "Budhiya Maa ne uske nanhe haathon ko dekha. Phir uske bhole chehre ko."
+        },
+        {
+          "img": 3,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "थोड़ा सा सामान था, पर बालक की आँखों में कितना प्रेम था। कहते हैं, उनका मन पिघल गया।",
+          "sub": "Thoda sa saamaan tha, par baalak ki aankhon mein kitna prem tha. Kehte hain, unka man pighal gaya."
+        },
+        {
+          "img": 7,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "bhakt",
+          "tts": "हाँ बेटा, क्यों नहीं! थोड़ा है तो क्या हुआ। मैं प्रेम से बना दूँगी।",
+          "sub": "Haan beta, kyon nahin! Thoda hai to kya hua. Main prem se bana dungi."
+        },
+        {
+          "img": 7,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "bhagwan",
+          "tts": "सच माँ? आप सचमुच बना देंगी? आप बहुत अच्छी हैं।",
+          "sub": "Sach Maa? Aap sachmuch bana dengi? Aap bahut achchhi hain."
+        },
+        {
+          "img": 7,
+          "focus": "bottom",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "बालक खुशी से खिल उठा। बुढ़िया माई ने उसे अपने पास बैठा लिया।",
+          "sub": "Baalak khushi se khil utha. Budhiya Maa ne use apne paas baitha liya."
+        },
+        {
+          "img": 8,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "पर खीर चढ़ाने से पहले एक बात थी। बर्तन कौन सा लिया जाए? इसी में छिपा था चमत्कार।",
+          "sub": "Par kheer chadhane se pehle ek baat thi. Bartan kaun sa liya jaaye? Isi mein chhipa tha chamatkaar.",
+          "teaser": true
+        }
+      ]
+    },
+    {
+      "title": "Bada Bartan",
+      "scenes": [
+        {
+          "img": 8,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "बुढ़िया माई अपनी रसोई में गईं। उन्होंने एक छोटा सा बर्तन उठाया।",
+          "sub": "Budhiya Maa apni rasoi mein gayin. Unhone ek chhota sa bartan uthaya."
+        },
+        {
+          "img": 8,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "bhagwan",
+          "tts": "माँ, यह तो बहुत छोटा है। इससे बड़ा बर्तन लाइए न।",
+          "sub": "Maa, yeh to bahut chhota hai. Isse bada bartan laiye na."
+        },
+        {
+          "img": 8,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "माई हँस पड़ीं। फिर एक बड़ा बर्तन ले आईं।",
+          "sub": "Maa hans padin. Phir ek bada bartan le ayin."
+        },
+        {
+          "img": 8,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "bhagwan",
+          "tts": "यह भी छोटा है माँ। अपने घर का सबसे बड़ा बर्तन ले आइए।",
+          "sub": "Yeh bhi chhota hai Maa. Apne ghar ka sabse bada bartan le aaiye."
+        },
+        {
+          "img": 8,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "bhakt",
+          "tts": "अरे बेटा, इतने से चावल के लिए इतना बड़ा बर्तन? चलो, तू कहता है तो ले आती हूँ।",
+          "sub": "Are beta, itne se chawal ke liye itna bada bartan? Chalo, tu kehta hai to le aati hoon."
+        },
+        {
+          "img": 8,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "कथा कहती है, वे सबसे बड़ा बर्तन उठा लाईं। भारी था, पर उन्होंने प्रेम से उठाया।",
+          "sub": "Katha kehti hai, ve sabse bada bartan utha layin. Bhaari tha, par unhone prem se uthaya."
+        },
+        {
+          "img": 9,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "बर्तन चूल्हे पर रखा गया। बालक ने अपनी हथेली से चावल उसमें डाले।",
+          "sub": "Bartan chulhe par rakha gaya. Baalak ne apni hatheli se chawal usmein daale."
+        },
+        {
+          "img": 9,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "फिर कटोरी से दूध डाला। बस थोड़ा सा दूध, बर्तन के तले में।",
+          "sub": "Phir katori se doodh daala. Bas thoda sa doodh, bartan ke tale mein."
+        },
+        {
+          "img": 9,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "bhagwan",
+          "tts": "देखिए माँ, मैं सब डाल रहा हूँ। अब आप निश्चिंत होकर आँच जलाइए।",
+          "sub": "Dekhiye Maa, main sab daal raha hoon. Ab aap nishchint hokar aanch jalaiye."
+        },
+        {
+          "img": 9,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "bhakt",
+          "tts": "हे गणेश जी! इतना सा दूध है, कहीं खीर कम न पड़ जाए।",
+          "sub": "He Ganesh ji! Itna sa doodh hai, kahin kheer kam na pad jaaye."
+        },
+        {
+          "img": 9,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "bhagwan",
+          "tts": "चिंता मत कीजिए माँ। आप बस प्रेम से चलाती रहिए।",
+          "sub": "Chinta mat kijiye Maa. Aap bas prem se chalati rahiye."
+        },
+        {
+          "img": 9,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "आँच पर खीर पक रही थी। पर आगे जो हुआ, उसकी माई ने कल्पना भी नहीं की थी।",
+          "sub": "Aanch par kheer pak rahi thi. Par aage jo hua, uski Maa ne kalpana bhi nahin ki thi.",
+          "teaser": true
+        }
+      ]
+    },
+    {
+      "title": "Kheer Chhalak Uthi",
+      "scenes": [
+        {
+          "img": 10,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "कुछ कथाओं में आता है, बालक बोला, माँ, मैं ज़रा नहाकर आता हूँ। तब तक खीर पकने दीजिए।",
+          "sub": "Kuch kathaon mein aata hai, baalak bola, Maa, main zara nahakar aata hoon. Tab tak kheer pakne dijiye."
+        },
+        {
+          "img": 10,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "बहुत देर बीत गई। माई ने सोचा, बालक अभी तक लौटा क्यों नहीं।",
+          "sub": "Bahut der beet gayi. Maa ne socha, baalak abhi tak lauta kyon nahin."
+        },
+        {
+          "img": 10,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "माई चूल्हे के पास बैठकर बड़े चम्मच से खीर चलाती रहीं।",
+          "sub": "Maa chulhe ke paas baithkar bade chammach se kheer chalati rahin."
+        },
+        {
+          "img": 10,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "खीर की मीठी खुशबू झोपड़ी से निकलकर गली में फैलने लगी।",
+          "sub": "Kheer ki meethi khushboo jhopdi se nikalkar gali mein phailne lagi."
+        },
+        {
+          "img": 10,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "bhakt",
+          "tts": "अरे वाह! इतनी अच्छी खुशबू! ऐसी तो कभी नहीं आई मेरे घर से।",
+          "sub": "Are vaah! Itni achchhi khushboo! Aisi to kabhi nahin aayi mere ghar se."
+        },
+        {
+          "img": 11,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "reveal": true,
+          "tts": "कहते हैं, तभी अचानक खीर ऊपर उठने लगी। बर्तन भरता गया, भरता ही गया!",
+          "sub": "Kehte hain, tabhi achanak kheer upar uthne lagi. Bartan bharta gaya, bharta hi gaya!"
+        },
+        {
+          "img": 11,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "देखते-देखते खीर बर्तन के किनारे तक आ गई। और फिर छलकने लगी।",
+          "sub": "Dekhte-dekhte kheer bartan ke kinare tak aa gayi. Aur phir chhalakne lagi."
+        },
+        {
+          "img": 11,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "bhakt",
+          "tts": "हे भगवान! यह क्या हो रहा है? थोड़े से चावल, और इतनी सारी खीर!",
+          "sub": "He Bhagwan! Yeh kya ho raha hai? Thode se chawal, aur itni saari kheer!"
+        },
+        {
+          "img": 10,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "bhakt",
+          "tts": "गणेश जी, अब आप ही संभालना। मैंने तो बस प्रेम से यह सब चढ़ाया है।",
+          "sub": "Ganesh ji, ab aap hi sambhalna. Maine to bas prem se yeh sab chadhaya hai."
+        },
+        {
+          "img": 11,
+          "focus": "bottom",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "माई की आँखें फैल गईं। उन्होंने दोनों हाथ गालों पर रख लिए।",
+          "sub": "Maa ki aankhen phail gayin. Unhone donon haath gaalon par rakh liye."
+        },
+        {
+          "img": 0,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "अब सवाल था, इतनी सारी खीर का क्या होगा? आगे देखिए, माई ने क्या किया।",
+          "sub": "Ab sawaal tha, itni saari kheer ka kya hoga? Aage dekhiye, Maa ne kya kiya.",
+          "teaser": true
+        }
+      ]
+    },
+    {
+      "title": "Poore Gaon ki Daawat",
+      "scenes": [
+        {
+          "img": 12,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "माई के मन में एक ही बात आई। यह खीर अकेले मेरी नहीं है।",
+          "sub": "Maa ke man mein ek hi baat aayi. Yeh kheer akele meri nahin hai."
+        },
+        {
+          "img": 12,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "bhakt",
+          "tts": "आओ रे, सब आओ! गरमा-गरम खीर बनी है। कोई भूखा न रहे!",
+          "sub": "Aao re, sab aao! Garma-garam kheer bani hai. Koi bhookha na rahe!"
+        },
+        {
+          "img": 12,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "देखते-देखते आँगन में बहुत लोग जमा हो गए। हर किसी के हाथ में कोई न कोई बर्तन था।",
+          "sub": "Dekhte-dekhte aangan mein bahut log jama ho gaye. Har kisi ke haath mein koi na koi bartan tha."
+        },
+        {
+          "img": 12,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "आवाज़ सुनकर गाँव वाले आने लगे। वही लोग, जिन्होंने बालक को लौटा दिया था।",
+          "sub": "Awaaz sunkar gaon vaale aane lage. Wahi log, jinhone baalak ko lauta diya tha."
+        },
+        {
+          "img": 12,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "saathi",
+          "tts": "अरे, यह कैसी खुशबू है? माई, इतनी खीर आपके पास कहाँ से आई?",
+          "sub": "Are, yeh kaisi khushboo hai? Maa, itni kheer aapke paas kahaan se aayi?"
+        },
+        {
+          "img": 12,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "bhakt",
+          "tts": "एक नन्हा बालक चावल और दूध दे गया था बेटी। आओ, पहले खा लो।",
+          "sub": "Ek nanha baalak chawal aur doodh de gaya tha beti. Aao, pehle kha lo."
+        },
+        {
+          "img": 15,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "saathi",
+          "tts": "माई, हमने उस बालक को लौटा दिया था। आज अपनी जल्दबाज़ी पर लज्जा आती है।",
+          "sub": "Maa, humne us baalak ko lauta diya tha. Aaj apni jaldbaazi par lajja aati hai."
+        },
+        {
+          "img": 15,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "bhakt",
+          "tts": "कोई बात नहीं बेटी। प्रेम से जो भी आए, सबका स्वागत है। लो, खीर खाओ।",
+          "sub": "Koi baat nahin beti. Prem se jo bhi aaye, sabka swagat hai. Lo, kheer khao."
+        },
+        {
+          "img": 13,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "बच्चे पत्तों के दोनों में खीर खाने लगे। बड़े-बूढ़े भी पंक्ति में बैठ गए।",
+          "sub": "Bachche patton ke donon mein kheer khane lage. Bade-boodhe bhi pankti mein baith gaye."
+        },
+        {
+          "img": 13,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "सबने पेट भर खाया। फिर भी बर्तन में खीर कम नहीं हुई।",
+          "sub": "Sabne pet bhar khaya. Phir bhi bartan mein kheer kam nahin hui."
+        },
+        {
+          "img": 13,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "आँगन में हँसी और खुशी का माहौल था। दोने खाली होते, और माई फिर भर देतीं।",
+          "sub": "Aangan mein hansi aur khushi ka maahaul tha. Done khaali hote, aur Maa phir bhar deti thin."
+        },
+        {
+          "img": 13,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "saathi",
+          "tts": "वाह माई, ऐसी मीठी खीर तो हमने कभी नहीं खाई।",
+          "sub": "Vaah Maa, aisi meethi kheer to humne kabhi nahin khayi."
+        }
+      ]
+    },
+    {
+      "title": "Ganesh ji ka Ashirvad",
+      "scenes": [
+        {
+          "img": 5,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "और तभी, गली के मोड़ पर वही नन्हा बालक लौट आया।",
+          "sub": "Aur tabhi, gali ke mod par wahi nanha baalak laut aaya.",
+          "teaser": true
+        },
+        {
+          "img": 12,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "सब गाँव वाले चुप हो गए। बालक के चेहरे पर आज सुनहरी चमक थी।",
+          "sub": "Sab gaon vaale chup ho gaye. Baalak ke chehre par aaj sunehri chamak thi."
+        },
+        {
+          "img": 14,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "bhagwan",
+          "tts": "माँ, आपने प्रेम से खीर बनाई। अब मुझे भी खिलाइए, बहुत भूख लगी है।",
+          "sub": "Maa, aapne prem se kheer banayi. Ab mujhe bhi khilaiye, bahut bhookh lagi hai."
+        },
+        {
+          "img": 14,
+          "focus": "bottom",
+          "motion": "pan",
+          "speaker": "bhakt",
+          "tts": "आ जा मेरे लाल! यह ले, पहला कौर तेरा ही है।",
+          "sub": "Aa ja mere laal! Yeh le, pehla kaur tera hi hai."
+        },
+        {
+          "img": 14,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "बुढ़िया माई ने पत्ते के दोने में खीर परोसी। बालक ने बड़े प्रेम से स्वीकार की।",
+          "sub": "Budhiya Maa ne patte ke done mein kheer parosi. Baalak ne bade prem se sweekar ki."
+        },
+        {
+          "img": 14,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "bhagwan",
+          "tts": "माँ, यह खीर बहुत मीठी है। इसमें आपका प्रेम घुला है।",
+          "sub": "Maa, yeh kheer bahut meethi hai. Ismein aapka prem ghula hai."
+        },
+        {
+          "img": 14,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "कहते हैं, तब गणेश जी अपने दिव्य रूप में दिखे। गाँव वाले हाथ जोड़कर खड़े हो गए।",
+          "sub": "Kehte hain, tab Ganesh ji apne divya roop mein dikhe. Gaon vaale haath jodkar khade ho gaye."
+        },
+        {
+          "img": 14,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "गणेश जी ने बुढ़िया माई के सिर पर हाथ रखा। उन्हें सुख और समृद्धि का आशीर्वाद दिया।",
+          "sub": "Ganesh ji ne budhiya Maa ke sir par haath rakha. Unhein sukh aur samriddhi ka aashirvaad diya."
+        },
+        {
+          "img": 14,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "bhakt",
+          "tts": "गजानन, मैंने तो बस थोड़ा सा किया था। तूने तो मेरा आँगन भर दिया।",
+          "sub": "Gajanan, maine to bas thoda sa kiya tha. Toone to mera aangan bhar diya."
+        },
+        {
+          "img": 15,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "गाँव वालों की आँखें भर आईं। उन्हें समझ आ गया कि बड़ा दिल किसे कहते हैं।",
+          "sub": "Gaon vaalon ki aankhen bhar ayin. Unhein samajh aa gaya ki bada dil kise kehte hain."
+        },
+        {
+          "img": 15,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "कथा के कई रूप हैं। पर हर रूप में जीत माई के प्रेम की ही होती है।",
+          "sub": "Katha ke kai roop hain. Par har roop mein jeet Maa ke prem ki hi hoti hai."
+        }
+      ]
+    },
+    {
+      "title": "Sabak aur Jaikara",
+      "scenes": [
+        {
+          "img": 16,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "ध्यान रखिए, यह लोककथा है। अलग-अलग जगह इसे थोड़ा अलग ढंग से सुनाया जाता है।",
+          "sub": "Dhyaan rakhiye, yeh lokkatha hai. Alag-alag jagah ise thoda alag dhang se sunaya jaata hai."
+        },
+        {
+          "img": 16,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "यह लोककथा गणेश जी की व्रत कथा की परंपरा में सुनाई जाती है।",
+          "sub": "Lokkatha: Ganesh vrat katha parampara"
+        },
+        {
+          "img": 16,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "narrator",
+          "moral": true,
+          "tts": "सीख: जो प्रेम से थोड़ा भी बाँटता है, भगवान उसका भंडार भर देते हैं।",
+          "sub": "Sabak: jo prem se thoda bhi baantta hai, Bhagwan uska bhandaar bhar dete hain."
+        },
+        {
+          "endcard": true,
+          "speaker": "narrator",
+          "tts": "जय गणेश! क्या आपके घर में भी गणेश जी की कोई ऐसी कथा सुनाई जाती है? ऐसी भक्त कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+          "sub": "Jai Ganesh! Kya aapke ghar mein bhi Ganesh ji ki koi aisi katha sunai jaati hai? Like, Share, Subscribe karein."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the folk tradition, Ganesh ji comes to a village as a little boy with a little rice and a little milk and asks for someone to cook kheer; the village women refuse or laugh because the ingredients seem too little, and only a poor old woman agrees out of kindness.",
+      "source": "Lokkatha: Ganesh vrat katha parampara",
+      "sources": [
+        "https://sushmajee.com/ganesh/folk-tales/f2-kheer-1.htm",
+        "https://talesoldnnew.blogspot.com/2025/09/ganeshji-ki-kheer-tale-of-humble.html"
+      ]
+    },
+    {
+      "claim": "The boy asks for the biggest pot in her house; when the rice and milk go in, the kheer swells and overflows the pot far beyond the little he brought, and Ganesh ji, pleased with her love, blesses the old woman with prosperity. Tellings differ in the details.",
+      "source": "Lokkatha: Ganesh vrat katha parampara",
+      "sources": [
+        "https://sushmajee.com/ganesh/folk-tales/f2-kheer-1.htm",
+        "https://talesoldnnew.blogspot.com/2025/09/ganeshji-ki-kheer-tale-of-humble.html"
+      ]
+    }
+  ],
+  "youtube_title": "Bal Ganesh aur Budhiya Maa | बुढ़िया की खीर | Bhakt Kahani 8 (Poori Kahani)",
+  "youtube_description": "Poori kahani: Bal Ganesh thode se chawal aur doodh lekar gaon aaye aur kheer banwani chahi. Sab ne mana kiya, sirf ek budhiya Maa ne haan kaha.\nIs katha mein budhiya Maa ka prem, bade bartan ka chamatkar, poore gaon ki daawat aur Ganesh ji ka aashirvaad sab hai.\nबुढ़िया की खीर की पूरी कहानी: जो प्रेम से थोड़ा भी बाँटता है, भगवान उसका भंडार भर देते हैं।\nSource: Lokkatha: Ganesh vrat katha parampara\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi bhakt kathaon ke liye Like, Share aur Subscribe karein. Jai Ganesh 🙏\n#bhakti #kahani #ganesh #ganeshji\n\nभजन: मौलिक रचना, AI द्वारा गाया गया (ACE-Step)",
+  "youtube_tags": "Budhiya ki kheer, बुढ़िया की खीर, Ganesh ji ki kheer, गणेश जी की खीर, Bal Ganesh katha, बाल गणेश कथा, Ganesh vrat katha, गणेश व्रत कथा, bhakt aur bhagwan ki kahani, भक्त और भगवान की कहानी, bhakti kahani, भक्ति कहानी",
+  "music": {
+    "id": "cc-sitar-room-harmonium",
+    "mood": "emotional",
+    "title": "Sitar with harmonium drone",
+    "licence": "original arrangement of CC0 / public-domain-dedicated recordings (Shyam Premi SN, music/build-library.mjs)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": false
+  },
+  "bhajan": {
+    "id": "bhajan-2026w49-10-ganesh",
+    "title": "Ganpati Bappa Aa Jao",
+    "title_hi": "गणपति बप्पा आ जाओ",
+    "deity": "ganesh",
+    "mood": "thaath",
+    "festival": null,
+    "match": "deity",
+    "mode": "long",
+    "licence": "original, generated by ACE-Step 1.5 (MIT)",
+    "model": "ACE-Step 1.5 (acestep-v15-turbo DiT fp32 + acestep-5Hz-lm-1.7B)",
+    "singer": "AI (ACE-Step 1.5), no real singer cloned",
+    "intro": 25,
+    "from": 0,
+    "outro_start": 590.8,
+    "seconds": 45,
+    "narration": true
+  }
+}

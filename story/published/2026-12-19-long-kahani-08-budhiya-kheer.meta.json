@@ -1,0 +1,89 @@
+{
+  "slug": "2026-12-19-long-kahani-08-budhiya-kheer",
+  "seconds": 635.8,
+  "scenes": 87,
+  "chapters": [
+    {
+      "title": "Bhajan",
+      "start": 0
+    },
+    {
+      "title": "Budhiya ki Kheer",
+      "start": 25
+    },
+    {
+      "title": "Budhiya Maa ka Ghar",
+      "start": 43.5
+    },
+    {
+      "title": "Gaon mein Bal Ganesh",
+      "start": 119.73
+    },
+    {
+      "title": "Budhiya ne Haan Kaha",
+      "start": 196.23
+    },
+    {
+      "title": "Bada Bartan",
+      "start": 269.2
+    },
+    {
+      "title": "Kheer Chhalak Uthi",
+      "start": 341.07
+    },
+    {
+      "title": "Poore Gaon ki Daawat",
+      "start": 411.63
+    },
+    {
+      "title": "Ganesh ji ka Ashirvad",
+      "start": 491.77
+    },
+    {
+      "title": "Sabak aur Jaikara",
+      "start": 559.3
+    },
+    {
+      "title": "Bhajan: Ganpati Bappa Aa Jao",
+      "start": 590.8
+    }
+  ],
+  "images": 17,
+  "images_generated": 0,
+  "neurons": 0,
+  "render_seconds": 1181,
+  "real_photos": 0,
+  "ref_photos": 0,
+  "thumbnail_variants": {
+    "winner": "b",
+    "scores": [
+      {
+        "kind": "a",
+        "score": 69,
+        "contrast": 0.666,
+        "face": 0.36
+      },
+      {
+        "kind": "b",
+        "score": 81,
+        "contrast": 0.821,
+        "face": 0.39
+      }
+    ]
+  },
+  "bhajan": {
+    "id": "bhajan-2026w49-10-ganesh",
+    "intro": [
+      0,
+      25
+    ],
+    "katha": [
+      25,
+      590.2
+    ],
+    "outro": [
+      590.8,
+      635.8
+    ]
+  }
+}

@@ -914,3 +914,5 @@
 - 2026-12-18-chintu-01-sach-ka-rath | instagram: https://www.instagram.com/reel/DhGBqddOncI/
 - 2026-12-19-morning-shanivar-shani-dev | instagram: https://www.instagram.com/reel/DhHC6QPBbIn/
 - 2026-12-19-long-kahani-08-budhiya-kheer | claim: 2026-12-19 long by run 50439239374.1 at 2026-12-19T04:42:58.939Z
+- 2026-12-19-long-kahani-08-budhiya-kheer | facebook: https://www.facebook.com/388779648425633/videos/922932114210803 (scheduled 2026-12-19T07:00:00.000Z)
+- 2026-12-19-long-kahani-08-budhiya-kheer | youtube: https://youtu.be/_yEsVMgCsZo (public at 12:30 IST) | long 10:35, 87 scenes, render 20 min, 0 neurons
