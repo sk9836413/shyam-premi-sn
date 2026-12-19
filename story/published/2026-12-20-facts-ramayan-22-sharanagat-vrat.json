@@ -1,0 +1,97 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "illustrated",
+  "release": "2026-12-20",
+  "publish_at": "17:00",
+  "topic": "ramayan-22-sharanagat-vrat",
+  "slug": "2026-12-20-facts-ramayan-22-sharanagat-vrat",
+  "title": "Sharanagat ka vrat",
+  "kicker": "Ramayan Tathya 22/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Ram",
+  "style": "traditional Indian devotional illustration, soft painterly storybook style, warm golden light, rich colours, modest respectful framing, no text, no letters, no writing",
+  "hook": "Vibhishan ko Shri Ram ne kaun sa vrat bataya?",
+  "cover": "शरणागत का व्रत",
+  "cover_lines": [
+    "शरणागत",
+    "का व्रत"
+  ],
+  "source": "Valmiki Ramayan, Yuddha Kand, Sarga 18",
+  "deity": "Shri Ram / Vibhishan",
+  "summary": "Ramayan Tathya 22/60: Vibhishan ko sharan dete samay Shri Ram ne apna abhay ka vrat bataya (Yuddha Kand)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of dark blue-complexioned Shri Ram with a bow, yellow pitambar, golden mukut, calm compassionate gaze, warm golden light behind him, respectful framing, no text",
+      "tts": "विभीषण को शरण देते समय श्री राम ने कौन सा व्रत बताया?",
+      "sub": "Vibhishan ko sharan dete samay Shri Ram ne kaun sa vrat bataya?",
+      "motion": "in",
+      "animate": "soft golden light glows gently behind him",
+      "video": "clips/0.mp4"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Vibhishan in royal robes and a simple crown standing humbly with folded hands before dark blue-complexioned Shri Ram, on a seashore with vanara warriors watching, soft golden light, respectful, no text",
+      "tts": "विभीषण श्री राम की शरण में आए।",
+      "sub": "Vibhishan Shri Ram ki sharan mein aaye.",
+      "motion": "pan",
+      "animate": "a gentle breeze moves the cloth and the sea behind them",
+      "video": "clips/1.mp4"
+    },
+    {
+      "beat": "fact",
+      "prompt": "dark blue-complexioned Shri Ram with a bow, yellow pitambar, golden mukut, raising his right hand in abhay mudra towards Vibhishan, vanara leaders around, warm golden dawn light, respectful, no text",
+      "tts": "श्री राम ने कहा, जो एक बार भी शरण में आकर कहे, मैं आपका हूँ। उसे मैं सब प्राणियों से अभय देता हूँ।",
+      "sub": "Shri Ram ne kaha, jo ek baar bhi sharan mein aakar kahe 'main aapka hoon', use main sab praniyon se abhay deta hoon.",
+      "motion": "in"
+    },
+    {
+      "beat": "fact",
+      "prompt": "dark blue-complexioned Shri Ram with a bow, serene and firm, with Lakshman ji and Sugriva beside him, a glowing hand of blessing, golden divine light, no text",
+      "tts": "यह मेरा व्रत है।",
+      "sub": "Yeh mera vrat hai.",
+      "motion": "in"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Yuddha Kand, Sarga 18",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के युद्धकांड में है।",
+      "sub": "Valmiki Ramayan, Yuddha Kand, Sarga 18",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "a brass diya with a steady flame and a few white flowers on a simple altar, serene devotional mood, soft divine light, no text, no letters, no writing",
+      "tts": "जो शरण में आए, उसे आश्रय देना ही सबसे बड़ा धर्म है।",
+      "sub": "Jo sharan mein aaye, use aashray dena hi sabse bada dharm hai.",
+      "motion": "in",
+      "animate": "the diya flame flickers softly",
+      "video": "clips/5.mp4"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री राम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Shri Ram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Valmiki Ramayan, Yuddha Kand, Sarga 18 (heritage.iitk.ac.in VRAM 6.18.32, verse text read with scripts/ramayan-series.mjs verse): Rashtriya Sanskrita Vidyapeetham translation: 'I will provide protection from all living beings for the one who seeks protection from me and begs in this way. This is my vow.' sanskritdocuments.org's translation of Sarga 18 (verse 6-18-33 there) agrees: he who seeks refuge in me just once, saying 'I am yours', I give him assurance of safety against all beings; this is my vow.",
+      "source": "Valmiki Ramayan, Yuddha Kand, Sarga 18",
+      "sources": [
+        "https://heritage.iitk.ac.in/VRAM/6.18.32",
+        "https://sanskritdocuments.org/sites/valmikiramayan/yuddha/sarga18/yuddhaitrans18.htm"
+      ]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 22/60: Sharanagat ka vrat | रामायण तथ्य 22: शरणागत का व्रत #Shorts",
+  "youtube_description": "Ramayan Tathya 22/60: Vibhishan ko sharan dete samay Shri Ram ne kaun sa vrat bataya?\nValmiki Ramayan ke anusaar Vibhishan Shri Ram ki sharan mein aaye. Shri Ram ne kaha, jo ek baar bhi sharan mein aakar kahe 'main aapka hoon', use main sab praniyon se abhay deta hoon. Yeh mera vrat hai.\nवाल्मीकि रामायण, युद्धकांड: श्री राम का शरणागत को अभय देने का व्रत।\nSource: Valmiki Ramayan, Yuddha Kand, Sarga 18\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Shri Ram 🙏\n#ramayan #facts #vibhishan",
+  "youtube_tags": "Vibhishan, विभीषण, Shri Ram, श्री राम, Sharanagat, शरणागत, Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, युद्धकांड, Ramayan Tathya",
+  "instagram_caption": "Vibhishan ko sharan dete samay Shri Ram ne kaun sa vrat bataya? Valmiki Ramayan ke anusaar Shri Ram ne kaha, jo ek baar bhi sharan mein aakar kahe 'main aapka hoon', use main sab praniyon se abhay deta hoon. Yeh mera vrat hai (Yuddha Kand, Sarga 18). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiShriRam #Vibhishan #RamayanFacts",
+  "facebook_caption": "जय श्री राम 🙏 विभीषण को शरण देते समय श्री राम ने कौन सा व्रत बताया?\nवाल्मीकि रामायण, युद्धकांड का प्रसंग।\nValmiki Ramayan, Yuddha Kand, Sarga 18.\n#ShreeRam #JaiShriRam #Bhakti"
+}
