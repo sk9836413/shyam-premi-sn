@@ -917,3 +917,4 @@
 - 2026-12-19-long-kahani-08-budhiya-kheer | facebook: https://www.facebook.com/388779648425633/videos/922932114210803 (scheduled 2026-12-19T07:00:00.000Z)
 - 2026-12-19-long-kahani-08-budhiya-kheer | youtube: https://youtu.be/_yEsVMgCsZo (public at 12:30 IST) | long 10:35, 87 scenes, render 20 min, 0 neurons
 - 2026-12-19-evening-khatu-shyam-haare-ka-sahara-emotional | claim: 2026-12-19 evening by run 50447603288.1 at 2026-12-19T05:49:12.151Z
+- 2026-12-19-evening-khatu-shyam-haare-ka-sahara-emotional | youtube: https://youtube.com/shorts/NLP8LsuWPR8 (public at 2026-12-20T04:00:00.000Z) | social: fb: https://www.facebook.com/reel/1050922554203787 (scheduled 2026-12-19T13:00:00.000Z) | ig: pending 2026-12-19T13:30:00.000Z | animated 1/3
