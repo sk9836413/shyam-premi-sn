@@ -312,6 +312,326 @@
       ],
       "receipts": 2,
       "status": "done"
+    },
+    "1a232d662f903da3": {
+      "subject": "Salasar Balaji",
+      "day": "2026-12-01",
+      "thread": "1a232d662f903da3",
+      "first_seen": "2026-12-19",
+      "subj": {
+        "kind": "temple",
+        "deity": "hanuman",
+        "place": "Salasar",
+        "festival": null,
+        "temple": "salasar-balaji",
+        "slug": "salasar-balaji-darshan-own"
+      },
+      "files": {
+        "att:IMG_2682.jpeg:651371": {
+          "name": "IMG_2682.jpeg",
+          "status": "sanketik",
+          "still": "brand/photo-bank/owner-salasar-balaji-darshan/owner-20261201-903da3-01.jpg"
+        }
+      },
+      "clips": [],
+      "stills": [
+        "brand/photo-bank/owner-salasar-balaji-darshan/owner-20261201-903da3-01.jpg"
+      ],
+      "receipts": 1,
+      "status": "done"
+    },
+    "1a232d7154b89e49": {
+      "subject": "Ganesh ji",
+      "day": "2026-12-01",
+      "thread": "1a232d7154b89e49",
+      "first_seen": "2026-12-19",
+      "subj": {
+        "kind": "deity",
+        "deity": "ganesh",
+        "place": null,
+        "festival": null,
+        "temple": null,
+        "slug": "ganesh-ji-darshan-own"
+      },
+      "files": {
+        "att:IMG_2683.jpeg:347792": {
+          "name": "IMG_2683.jpeg",
+          "status": "sanketik",
+          "still": "brand/photo-bank/owner-ganesh-ji-darshan/owner-20261201-b89e49-01.jpg"
+        }
+      },
+      "clips": [],
+      "stills": [
+        "brand/photo-bank/owner-ganesh-ji-darshan/owner-20261201-b89e49-01.jpg"
+      ],
+      "receipts": 1,
+      "status": "done"
+    },
+    "1a26f750b4b56aeb": {
+      "subject": "Bholenath Baidyanath dham darshan video",
+      "day": "2026-12-13",
+      "thread": "1a26f750b4b56aeb",
+      "first_seen": "2026-12-19",
+      "subj": {
+        "kind": "temple",
+        "deity": "shiv",
+        "place": "Baidyanath Dham",
+        "festival": null,
+        "temple": "baidyanath-dham",
+        "slug": "bholenath-baidyanath-dham-darshan-own"
+      },
+      "files": {
+        "nolink:85597a7e-4b20-4c7f-b99e-251a8a61f4b1.mov": {
+          "name": "85597a7e-4b20-4c7f-b99e-251a8a61f4b1.mov",
+          "status": "rejected",
+          "why": "mail mein iska Drive link nahi aaya (phone se upload poora nahi hua tha). Dobara bhejein"
+        },
+        "nolink:7190a834-50b2-444e-b22b-c03c1f8ae3ec.mov": {
+          "name": "7190a834-50b2-444e-b22b-c03c1f8ae3ec.mov",
+          "status": "rejected",
+          "why": "mail mein iska Drive link nahi aaya (phone se upload poora nahi hua tha). Dobara bhejein"
+        },
+        "nolink:0cf2c00c-9fb1-4d7f-956f-9cc32002d8e5.mov": {
+          "name": "0cf2c00c-9fb1-4d7f-956f-9cc32002d8e5.mov",
+          "status": "rejected",
+          "why": "mail mein iska Drive link nahi aaya (phone se upload poora nahi hua tha). Dobara bhejein"
+        },
+        "nolink:ef12960f-2986-4d32-af31-7d914c80ea9a.mov": {
+          "name": "ef12960f-2986-4d32-af31-7d914c80ea9a.mov",
+          "status": "rejected",
+          "why": "mail mein iska Drive link nahi aaya (phone se upload poora nahi hua tha). Dobara bhejein"
+        },
+        "drive:1jsqnVHUT57qZaU2FpgGbZOSOzmTLB9wj": {
+          "name": "757f3a23-d287-4f14-a121-910df318d90e.mov",
+          "status": "waiting",
+          "why": "Drive file private hai (\"Anyone with the link\" nahi). Share -> \"Anyone with the link\" kar dein, apne aap utha lenge"
+        },
+        "drive:1PxFjpVoj5Sx944LjjkvnRJxBjKH_oMjf": {
+          "name": "a24a1a57-84af-4a5b-82c1-be1dd8d85205.mov",
+          "status": "waiting",
+          "why": "Drive file private hai (\"Anyone with the link\" nahi). Share -> \"Anyone with the link\" kar dein, apne aap utha lenge"
+        },
+        "drive:1PDzLo9vtED7uOr56nXebQnfcuOOBlsDa": {
+          "name": "c701fecd-b812-471f-9520-db8f17b129d6.mov",
+          "status": "queued",
+          "clips": [
+            "11",
+            "12"
+          ]
+        },
+        "drive:13f6FNv3RV-_7RWzTImf28v860PcwuVNN": {
+          "name": "8be2646c-75c3-4d38-8994-c45a2ccd625d.mov",
+          "status": "queued",
+          "clips": [
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        "drive:1-HjPbRQMbmyhc3noPCpgXRpwRuWVdu-M": {
+          "name": "f702690b-6b02-4807-8e7f-f759000be9c5.mov",
+          "status": "queued",
+          "clips": [
+            "16",
+            "17"
+          ]
+        },
+        "drive:1bTLyd54vu1TJEqY9vNnKgrSZIZu3uvbB": {
+          "name": "cd3203ea-95bc-4893-aa5f-397574f12108.mov",
+          "status": "queued",
+          "clips": [
+            "18"
+          ]
+        }
+      },
+      "clips": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "stills": [],
+      "receipts": 1,
+      "status": "waiting"
+    },
+    "1a26f75a5456600e": {
+      "subject": "Little Krishna",
+      "day": "2026-12-13",
+      "thread": "1a26f75a5456600e",
+      "first_seen": "2026-12-19",
+      "subj": {
+        "kind": "deity",
+        "deity": "krishna",
+        "place": null,
+        "festival": null,
+        "temple": null,
+        "slug": "bal-krishna-darshan-own"
+      },
+      "files": {
+        "drive:168bVcZep6b9HcD9d_gWQ4H1OekQa8hh2": {
+          "name": "489980be-4ce1-4fee-83eb-83b4403d2ab6.mp4",
+          "status": "waiting",
+          "why": "Drive file private hai (\"Anyone with the link\" nahi). Share -> \"Anyone with the link\" kar dein, apne aap utha lenge"
+        },
+        "drive:1g7RMJNys02hElLmDNP_xYZmYbSEfQzcU": {
+          "name": "14052cba-fa59-43fc-89b3-4a632616b5d0.mov",
+          "status": "queued",
+          "clips": [
+            "19",
+            "20",
+            "21"
+          ]
+        },
+        "drive:1hCivzuzCc_Sf4_o2Form0iCnApiuPQ9U": {
+          "name": "632be51b-9aa4-4861-b52f-02e9d5fd2913.mov",
+          "status": "queued",
+          "clips": [
+            "22",
+            "23"
+          ]
+        },
+        "drive:1WeMzct7cdH2hYU7uwC1GxnzjlyWqdKkB": {
+          "name": "91861298-0677-437c-ac4d-fee6325ef32b.mov",
+          "status": "queued",
+          "clips": [
+            "24",
+            "25"
+          ]
+        },
+        "drive:1HGjqDXRtThDAARfNVUd6TWWPjHJVi9sJ": {
+          "name": "d2eab942-addf-4971-93ad-e43164112c27.mov",
+          "status": "queued",
+          "clips": [
+            "26"
+          ]
+        },
+        "drive:1r-_gFcvxgGFo1NZXLVNA4CTWx-I-D8Ok": {
+          "name": "13e99db6-3b83-482f-86ea-7f25f7cbc358.mov",
+          "status": "rejected",
+          "why": "ek mail se max 8 reels; ye video agle mail mein bhejein"
+        },
+        "drive:1y_z8XHOp_OJYrKNy5Ac8VsQRVelqWsmI": {
+          "name": "e7822007-c617-4f81-b651-e185a10bb607.mov",
+          "status": "rejected",
+          "why": "ek mail se max 8 reels; ye video agle mail mein bhejein"
+        },
+        "drive:1QRuH1l7fuA4xi9XwTbmOEb9NvVc9oHn5": {
+          "name": "9f99a995-07cc-46e1-884f-6d81ca45ecec.mov",
+          "status": "rejected",
+          "why": "ek mail se max 8 reels; ye video agle mail mein bhejein"
+        },
+        "drive:1GKbTZUTOQmgeKCwXjssi5bQQxJdzN-vO": {
+          "name": "070f167a-026c-4204-ba74-d39d27590001.mov",
+          "status": "rejected",
+          "why": "ek mail se max 8 reels; ye video agle mail mein bhejein"
+        },
+        "drive:1A7pRWI3_hQdAu84pEEiNylBk19ct2bJG": {
+          "name": "e6baf6f4-1d59-43fe-b266-c5bbf68124cc.mp4",
+          "status": "rejected",
+          "why": "ek mail se max 8 reels; ye video agle mail mein bhejein"
+        }
+      },
+      "clips": [
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26"
+      ],
+      "stills": [],
+      "receipts": 1,
+      "status": "waiting"
+    },
+    "1a270921444c9026": {
+      "subject": "Mahadev live darshan",
+      "day": "2026-12-13",
+      "thread": "1a270921444c9026",
+      "first_seen": "2026-12-19",
+      "subj": {
+        "kind": "deity",
+        "deity": "shiv",
+        "place": null,
+        "festival": null,
+        "temple": null,
+        "slug": "mahadev-darshan-own"
+      },
+      "files": {
+        "att:IMG_2909.jpeg:5363305": {
+          "name": "IMG_2909.jpeg",
+          "status": "stored",
+          "still": "footage/mahadev-darshan-own/20261213-4c9026-01.jpg"
+        },
+        "att:IMG_2908.jpeg:5411364": {
+          "name": "IMG_2908.jpeg",
+          "status": "stored",
+          "still": "footage/mahadev-darshan-own/20261213-4c9026-02.jpg"
+        },
+        "att:IMG_2910.jpeg:5286822": {
+          "name": "IMG_2910.jpeg",
+          "status": "stored",
+          "still": "footage/mahadev-darshan-own/20261213-4c9026-03.jpg"
+        }
+      },
+      "clips": [],
+      "stills": [
+        "footage/mahadev-darshan-own/20261213-4c9026-01.jpg",
+        "footage/mahadev-darshan-own/20261213-4c9026-02.jpg",
+        "footage/mahadev-darshan-own/20261213-4c9026-03.jpg"
+      ],
+      "receipts": 1,
+      "status": "done"
+    },
+    "1a27092b536810e5": {
+      "subject": "Jagannath live darshan",
+      "day": "2026-12-13",
+      "thread": "1a27092b536810e5",
+      "first_seen": "2026-12-19",
+      "subj": {
+        "kind": "deity",
+        "deity": "krishna",
+        "place": null,
+        "festival": null,
+        "temple": null,
+        "slug": "jagannath-darshan-own"
+      },
+      "files": {
+        "att:IMG_2904.jpeg:3479897": {
+          "name": "IMG_2904.jpeg",
+          "status": "stored",
+          "still": "footage/jagannath-darshan-own/20261213-6810e5-01.jpg"
+        },
+        "att:IMG_2903.jpeg:3614029": {
+          "name": "IMG_2903.jpeg",
+          "status": "stored",
+          "still": "footage/jagannath-darshan-own/20261213-6810e5-02.jpg"
+        },
+        "att:IMG_2902.jpeg:5969014": {
+          "name": "IMG_2902.jpeg",
+          "status": "stored",
+          "still": "footage/jagannath-darshan-own/20261213-6810e5-03.jpg"
+        },
+        "att:IMG_2901.jpeg:5497444": {
+          "name": "IMG_2901.jpeg",
+          "status": "stored",
+          "still": "footage/jagannath-darshan-own/20261213-6810e5-04.jpg"
+        }
+      },
+      "clips": [],
+      "stills": [
+        "footage/jagannath-darshan-own/20261213-6810e5-01.jpg",
+        "footage/jagannath-darshan-own/20261213-6810e5-02.jpg",
+        "footage/jagannath-darshan-own/20261213-6810e5-03.jpg",
+        "footage/jagannath-darshan-own/20261213-6810e5-04.jpg"
+      ],
+      "receipts": 1,
+      "status": "done"
     }
   }
 }

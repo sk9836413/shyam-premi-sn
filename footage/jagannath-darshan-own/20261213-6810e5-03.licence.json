@@ -1,0 +1,29 @@
+{
+  "source": "own",
+  "author": "Shyam Premi SN",
+  "licence": "own",
+  "attribution": "Asli darshan: Jagannath, Shyam Premi SN ne khud record kiya",
+  "label": "Asli darshan: Jagannath, Shyam Premi SN",
+  "url": "",
+  "recorded_by": "Shyam Premi SN",
+  "place": "unknown — set by owner",
+  "place_label": "Jagannath (owner recording)",
+  "date": "2026-12-13",
+  "deity": "Jagannath (Shri Krishna)",
+  "view": "unknown",
+  "focus": {
+    "x": 0.5,
+    "y": 0.45
+  },
+  "size": [
+    1080,
+    810
+  ],
+  "from": "owner mail 2026-12-13, file IMG_2902.jpeg",
+  "processing": "EXIF rotation, max 1080 px long side (Lanczos), light contrast/colour; no AI, deity unaltered; EXIF/GPS removed",
+  "faces": "no close-up visitor faces found (automatic check)",
+  "ai": false,
+  "inbox": {
+    "mail": "6810e5"
+  }
+}
