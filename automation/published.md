@@ -922,3 +922,4 @@
 - 2026-12-19-eve-gita-jayanti | youtube: https://youtube.com/shorts/JSHg76ojXgU (public at 2026-12-19T14:30:00.000Z) | status variant, made 19 Dec 11:24 IST | social: fb: https://www.facebook.com/reel/2266794080888286 (scheduled 2026-12-19T14:30:00.000Z) | ig: pending 2026-12-19T14:30:00.000Z
 - 2026-12-20-status-mokshada-ekadashi | claim: 2026-12-20 status by run 50447603288.1 at 2026-12-19T05:55:30.152Z
 - 2026-12-20-status-mokshada-ekadashi | youtube: https://youtube.com/shorts/782c6wxPKdA (public at 2026-12-19T19:00:00.000Z) | status variant, made 19 Dec 11:25 IST | social: fb: https://www.facebook.com/reel/1680995530259064 (scheduled 2026-12-19T19:00:00.000Z) | ig: pending 2026-12-19T19:00:00.000Z
+- 2026-12-20-status-mokshada-ekadashi-trial | instagram trial reel (SS_PERFORMANCE) of 2026-12-20-status-mokshada-ekadashi, made 19 Dec 11:26 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-20T03:30:00.000Z
