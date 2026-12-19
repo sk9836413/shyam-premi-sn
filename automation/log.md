@@ -332,3 +332,4 @@
 2026-12-20 | sawaal | 2026-12-20-sawaal-10-mata-pita-ki-baat | Shri Ram / Hanuman ji | Bhakt ka Sawaal 10: Mata-pita ki baat maanna kyon zaroori hai? (Shri Ramcharitmanas, Ayodhya Kand 41 (chaupai)) (variant sawaal, art cinematic, 38 s)
 2026-12-20 | chintu | 2026-12-20-chintu-03-ganesh-chanda | Shri Ganesh | Chintu Kahani 3: Chintu dost Monu ke girne par hansa; Mummy ne Ganesh ji aur Chanda Mama ki parampara sunayi; sabak: koi gire to hanso mat, haath badhao (variant chintu, art 3d, 72 s)
 2026-12-20 | morning | 2026-12-20-morning-gyaras-khatu-shyam | Gyaras Khatu Shyam | Day status Short "Gyaras Khatu Shyam Status" (12-20 s loop, download link), public 06:00 IST
+2026-12-20 | owner | 2026-12-20-owner-bholenath-baidyanath-dham-darshan-11 | Shiv ji (Baba Baidyanath) (owner's own footage) | owner-footage Short, clip 11 "Baba Baidyanath Dham Darshan", real footage + music cc-dhol-tasha-2 (YouTube synthetic false, Meta AI label false), public 2026-12-20T07:15 IST
