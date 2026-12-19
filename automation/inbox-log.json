@@ -632,6 +632,46 @@
       ],
       "receipts": 1,
       "status": "done"
+    },
+    "1a2709440be2d5cd": {
+      "subject": "Ram darbar darshan live",
+      "day": "2026-12-13",
+      "thread": "1a2709440be2d5cd",
+      "first_seen": "2026-12-19",
+      "subj": {
+        "kind": "deity",
+        "deity": "ram",
+        "place": null,
+        "festival": null,
+        "temple": null,
+        "slug": "ram-darbar-darshan-own"
+      },
+      "files": {
+        "drive:1Im0KQVyOdgw8gxcDVhCwgB66NMJWkYMU": {
+          "name": "IMG_2900.jpeg",
+          "status": "waiting",
+          "why": "Drive file private hai (\"Anyone with the link\" nahi). Share -> \"Anyone with the link\" kar dein, apne aap utha lenge"
+        },
+        "drive:1zuMSIMraYsSX1XzTGAKFVvz9VIHRwe32": {
+          "name": "IMG_2899.jpeg",
+          "status": "waiting",
+          "why": "Drive file private hai (\"Anyone with the link\" nahi). Share -> \"Anyone with the link\" kar dein, apne aap utha lenge"
+        },
+        "drive:1m5vZu-Ezu0PTHM8Q0d7LCSb_Trul-LnO": {
+          "name": "IMG_2898.jpeg",
+          "status": "waiting",
+          "why": "Drive file private hai (\"Anyone with the link\" nahi). Share -> \"Anyone with the link\" kar dein, apne aap utha lenge"
+        },
+        "drive:1pb505UiujGmxzvUweCIjG1HSZg-APeM-": {
+          "name": "IMG_2897.jpeg",
+          "status": "waiting",
+          "why": "Drive file private hai (\"Anyone with the link\" nahi). Share -> \"Anyone with the link\" kar dein, apne aap utha lenge"
+        }
+      },
+      "clips": [],
+      "stills": [],
+      "receipts": 1,
+      "status": "waiting"
     }
   }
 }
