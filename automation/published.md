@@ -940,3 +940,4 @@
 - 2026-12-20-kahani-09-draupadi-patta | skipped: pronunciation gate (names not heard right: scene 4 द्रौपदी->द्रापदी) 19 Dec 19:34 IST
 - 2026-12-20-owner-bholenath-baidyanath-dham-darshan-11 | claim: 2026-12-20 owner by run 50497809614.1 at 2026-12-19T14:17:36.667Z
 - 2026-12-20-owner-bholenath-baidyanath-dham-darshan-11 | youtube: https://youtube.com/shorts/3z77q3z45SE (public at 2026-12-20T01:45:00.000Z) | owner-footage Short (clip 11, real footage), made 19 Dec 19:47 IST | social: fb: https://www.facebook.com/reel/1681566206996667 (scheduled 2026-12-20T01:45:00.000Z) | ig: pending 2026-12-20T01:45:00.000Z
+- 2026-12-19-eve-gita-jayanti | instagram: https://www.instagram.com/reel/DhIi9Vjy5Ql/
