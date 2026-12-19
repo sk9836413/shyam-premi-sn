@@ -913,3 +913,4 @@
 - 2026-12-19-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 18 Dec 19:59 IST
 - 2026-12-18-chintu-01-sach-ka-rath | instagram: https://www.instagram.com/reel/DhGBqddOncI/
 - 2026-12-19-morning-shanivar-shani-dev | instagram: https://www.instagram.com/reel/DhHC6QPBbIn/
+- 2026-12-19-long-kahani-08-budhiya-kheer | claim: 2026-12-19 long by run 50439239374.1 at 2026-12-19T04:42:58.939Z
