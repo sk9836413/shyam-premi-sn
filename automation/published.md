@@ -936,3 +936,4 @@
 - 2026-12-20-chintu-03-ganesh-chanda | youtube: https://youtube.com/shorts/5YGT7MWK7Zg (public at 2026-12-20T15:00:00.000Z) | facts chintu/3d, 72 s, made 19 Dec 18:33 IST | social: fb: https://www.facebook.com/reel/1493326856336270 (scheduled 2026-12-20T15:00:00.000Z) | ig: pending 2026-12-20T15:00:00.000Z
 - 2026-12-19-evening-khatu-shyam-haare-ka-sahara-emotional | instagram: https://www.instagram.com/reel/DhIcF1fQDMi/
 - 2026-12-20-morning-gyaras-khatu-shyam | claim: 2026-12-20 morning by run 50492001683.1 at 2026-12-19T13:40:59.853Z
+- 2026-12-20-morning-gyaras-khatu-shyam | youtube: https://youtube.com/shorts/ChdDg2XBr3M (public at 2026-12-20T00:30:00.000Z) | status variant, made 19 Dec 19:11 IST | social: fb: https://www.facebook.com/reel/1755914909204792 (scheduled 2026-12-20T00:30:00.000Z) | ig: pending 2026-12-20T00:30:00.000Z
