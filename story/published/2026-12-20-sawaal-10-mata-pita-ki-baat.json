@@ -1,0 +1,138 @@
+{
+  "format": "facts",
+  "series": "sawaal",
+  "variant": "sawaal",
+  "slot": "sawaal",
+  "art": "cinematic",
+  "release": "2026-12-20",
+  "publish_at": "15:30",
+  "topic": "sawaal-10-mata-pita-ki-baat",
+  "item": 10,
+  "total": 60,
+  "slug": "2026-12-20-sawaal-10-mata-pita-ki-baat",
+  "title": "Mata-pita ki baat",
+  "kicker": "Bhakt ka Sawaal",
+  "playlist": "Bhakt ka Sawaal",
+  "voice": "hm_omega",
+  "signoff": "Jai Siya Ram",
+  "bed": "devotional",
+  "style": "hyper-real cinematic devotional art, soft golden light, warm colours, gentle depth, traditional Indian setting, peaceful mood, no text, no letters, no writing",
+  "hook": "",
+  "cover": "माता-पिता की बात",
+  "no_kaggle": true,
+  "no_bhajan": true,
+  "question": "माता-पिता की बात मानना क्यों ज़रूरी है?",
+  "source": "Shri Ramcharitmanas, Ayodhya Kand 41 (chaupai)",
+  "source_hi": "श्रीरामचरितमानस, अयोध्याकांड 41 (चौपाई)",
+  "deity": "Shri Ram / Hanuman ji",
+  "summary": "Bhakt ka Sawaal 10: Mata-pita ki baat maanna kyon zaroori hai? (Shri Ramcharitmanas, Ayodhya Kand 41 (chaupai))",
+  "shloka": {
+    "text": "सुनु जननी सोइ सुतु बड़भागी। जो पितु मातु बचन अनुरागी।।",
+    "ref": "Shri Ramcharitmanas, Ayodhya Kand 41 (chaupai)",
+    "ref_hi": "श्रीरामचरितमानस, अयोध्याकांड 41 (चौपाई)",
+    "sources": [
+      "https://heritage.iitk.ac.in/RCM/2.41",
+      "https://manas.gitasupersite.in/ramcharitmanas?tid=2&tid_1=11&tid_2=8&page=0%2C40"
+    ]
+  },
+  "scenes": [
+    {
+      "beat": "question",
+      "card": {
+        "kind": "question",
+        "label": "भक्त का सवाल",
+        "text": "माता-पिता की बात मानना क्यों ज़रूरी है?"
+      },
+      "tts": "माता-पिता की बात मानना क्यों ज़रूरी है?",
+      "sub": "Mata-pita ki baat maanna kyon zaroori hai?",
+      "prompt": "close-up portrait of Hanuman ji with a clean-shaven vanara face, no beard, saffron-orange complexion, golden crown, folded hands in devotion, soft golden light, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "verse",
+      "shloka": true,
+      "card": {
+        "kind": "verse",
+        "text": "सुनु जननी सोइ सुतु बड़भागी।\nजो पितु मातु बचन अनुरागी।।",
+        "ref": "श्रीरामचरितमानस, अयोध्याकांड 41 (चौपाई)"
+      },
+      "tts": "सुनु जननी सोइ सुतु बड़भागी। जो पितु मातु बचन अनुरागी।।",
+      "tts_meaning": "श्रीरामचरितमानस, अयोध्याकांड की चौपाई।",
+      "sub": "Shri Ramcharitmanas, Ayodhya Kand 41 (chaupai)",
+      "prompt": "Shri Ram with a dark blue-grey complexion, golden crown and bow, seated calmly on a rock in a forest at dawn, Hanuman ji with a clean-shaven vanara face, no beard, sitting at his feet with folded hands, no text",
+      "motion": "pan"
+    },
+    {
+      "beat": "meaning",
+      "card": {
+        "kind": "meaning",
+        "label": "मानस का जवाब",
+        "text": "प्रभु राम ने कहा, वही संतान सच में बड़भागी है, जो माता-पिता के वचनों से प्रेम करती है।"
+      },
+      "tts": "मानस में तुलसीदास जी लिखते हैं। प्रभु राम ने कहा, वही संतान सच में बड़भागी है, जो माता-पिता के वचनों से प्रेम करती है।",
+      "prompt": "the Saryu river at Ayodhya at sunrise with temple spires on the bank and floating diyas, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 1,
+            "text": "उनकी बात से असहमत हों, तो भी आदर से कहिए।"
+          },
+          {
+            "n": 2,
+            "text": "हर हफ़्ते उनके साथ थोड़ा समय बिताइए।"
+          }
+        ]
+      },
+      "tts": "पहला, उनकी बात से असहमत हों, तो भी आदर से कहिए। दूसरा, हर हफ़्ते उनके साथ थोड़ा समय बिताइए।",
+      "prompt": "a student studying calmly at a wooden desk by a window at sunrise, a small diya and a pot of marigold flowers nearby, peaceful, no text",
+      "motion": "out"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 3,
+            "text": "उनकी छोटी-छोटी ज़रूरतों का ध्यान रखिए।"
+          }
+        ]
+      },
+      "tts": "और तीसरा, उनकी छोटी-छोटी ज़रूरतों का ध्यान रखिए।",
+      "prompt": "a small Hanuman temple on a green hill at sunrise with a saffron flag fluttering, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "endcard": true,
+      "card": {
+        "kind": "end",
+        "text": "हर दिन की छोटी कोशिश ही सच्ची भक्ति है।",
+        "pill": "लाइक · शेयर · सब्सक्राइब 🙏"
+      },
+      "tts": "हर दिन की छोटी कोशिश ही सच्ची भक्ति है। जय सिया राम! ऐसे सवाल-जवाब के लिए सब्सक्राइब करें।",
+      "sub": "Jai Siya Ram"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Shri Ramcharitmanas, Ayodhya Kand 41 (chaupai): सुनु जननी सोइ सुतु बड़भागी। जो पितु मातु बचन अनुरागी।।",
+      "source": "Shri Ramcharitmanas, Ayodhya Kand 41 (chaupai)",
+      "sources": [
+        "https://heritage.iitk.ac.in/RCM/2.41",
+        "https://manas.gitasupersite.in/ramcharitmanas?tid=2&tid_1=11&tid_2=8&page=0%2C40"
+      ]
+    }
+  ],
+  "youtube_title": "माता-पिता की बात मानना क्यों ज़रूरी है? 🙏 मानस का जवाब | Bhakt ka Sawaal #Shorts",
+  "youtube_description": "माता-पिता की बात मानना क्यों ज़रूरी है?\nश्रीरामचरितमानस का जवाब (श्रीरामचरितमानस, अयोध्याकांड 41 (चौपाई)):\nसुनु जननी सोइ सुतु बड़भागी।\nजो पितु मातु बचन अनुरागी।।\nप्रभु राम ने कहा, वही संतान सच में बड़भागी है, जो माता-पिता के वचनों से प्रेम करती है।\nSource: Shri Ramcharitmanas, Ayodhya Kand 41 (chaupai) (https://heritage.iitk.ac.in/RCM/2.41)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAise hi sawaal-jawab ke liye Like, Share aur Subscribe karein. Jai Siya Ram 🙏\n#BhaktKaSawaal #Ramcharitmanas #Ram #Bhakti",
+  "youtube_tags": "Bhakt ka Sawaal, भक्त का सवाल, Mata-pita ki baat, माता-पिता की बात, Ramcharitmanas, रामचरितमानस, Tulsidas chaupai, तुलसीदास चौपाई, Manas ki chaupai, मानस की चौपाई, Ram bhakti, राम भक्ति",
+  "instagram_caption": "Mata-pita ki baat maanna kyon zaroori hai? Ramcharitmanas ka jawab (Shri Ramcharitmanas, Ayodhya Kand 41 (chaupai)).\nJai Siya Ram 🙏\n#BhaktKaSawaal #Ramcharitmanas #Ram #Bhakti",
+  "facebook_caption": "माता-पिता की बात मानना क्यों ज़रूरी है? 🙏\nश्रीरामचरितमानस, अयोध्याकांड 41 (चौपाई): प्रभु राम ने कहा, वही संतान सच में बड़भागी है, जो माता-पिता के वचनों से प्रेम करती है।\n#JaiShreeRam #Ramcharitmanas #Bhakti"
+}

@@ -927,3 +927,4 @@
 - 2026-12-20-facts-ramayan-22-sharanagat-vrat | youtube: https://youtube.com/shorts/Gu5rQJibO_E (public at 2026-12-20T06:00:00.000Z) | facts ramayan/illustrated, 31 s, made 19 Dec 12:28 IST | social: fb: https://www.facebook.com/reel/3360248814166716 (scheduled 2026-12-20T11:30:00.000Z) | ig: pending 2026-12-20T11:30:00.000Z
 - 2026-12-20-kahani-09-draupadi-patta | skipped: pronunciation gate (names not heard right: scene 6 द्रौपदी->ग्रौपदी) 19 Dec 14:26 IST
 - 2026-12-20-sawaal-10-mata-pita-ki-baat | claim: 2026-12-20 sawaal by run 50467898373.1 at 2026-12-19T09:13:50.439Z
+- 2026-12-20-sawaal-10-mata-pita-ki-baat | youtube: https://youtube.com/shorts/0S57wvaPqlY (public at 2026-12-20T04:30:00.000Z) | facts sawaal/cinematic, 38 s, made 19 Dec 14:44 IST | social: fb: https://www.facebook.com/reel/1191667203548997 (scheduled 2026-12-20T10:00:00.000Z) | ig: pending 2026-12-20T10:00:00.000Z
