@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-20",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "festival",
+      "temple": "shyam-baba-pandal-darshan",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/shyam-baba-pandal-darshan/gulab-shringar-06.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-20T01:00:00.000Z",
+      "igAt": "2026-12-20T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-20-1-1.jpg"
+      ],
+      "caption": "शुभ एकादशी 🙏\nभगवान श्री हरि की कृपा सदा बनी रहे।\nShyam Baba ke asli darshan, pandal ki sajavat ke saath.\nEkadashi ke din man shaant rakhiye aur Shyam Baba ka naam smaran kijiye.\nAap Ekadashi par kaunsa niyam ya sankalp nibhate hain?\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#Ekadashi #JaiShreeHari #JaiShreeShyam #KhatuShyam #ShyamBaba",
+      "fbCaption": "शुभ एकादशी 🙏 भगवान श्री हरि की कृपा सदा बनी रहे। क्या आप एकादशी पर व्रत या नियम रखते हैं?\nश्याम बाबा के असली दर्शन, पंडाल की सजावट के साथ।\nजय श्री श्याम 🙏\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#KhatuShyam #JaiShreeShyam #Ekadashi",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1646998124109818",
+        "scheduled": "2026-12-20T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-20T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": "shyam-baba-pandal-darshan",
+      "quote": 20,
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/shyam-baba-pandal-darshan/gulab-shringar-08.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-20T03:30:00.000Z",
+      "igAt": "2026-12-20T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-20-2-1.jpg"
+      ],
+      "caption": "आज का विचार 🪔\nजो रहीम उत्तम प्रकृति, का करि सकत कुसंग।\nचंदन विष व्यापत नहीं, लिपटे रहत भुजंग॥ - रहीम\nMatlab: achchhe swabhaav wale par buri sangat ka asar nahi hota, jaise chandan par saanp ka vish nahi chadhta.\nShyam Baba ke asli darshan, pandal ki sajavat ke saath.\nAapko jeevan mein kis ki sangat ne sabse achchha banaya?\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#AajKaVichar #Suvichar #Rahim #JaiShreeShyam #KhatuShyam",
+      "fbCaption": "आज का विचार 🪔 आज आप इस विचार को अपने जीवन में कैसे उतारेंगे?\n“जो रहीम उत्तम प्रकृति, का करि सकत कुसंग। चंदन विष व्यापत नहीं, लिपटे रहत भुजंग॥” — रहीम\nAchchhe swabhaav wale par buri sangat ka asar nahi hota, jaise chandan par saanp ka vish nahi chadhta.\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1646998164109814",
+        "scheduled": "2026-12-20T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-20T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
