@@ -938,3 +938,4 @@
 - 2026-12-20-morning-gyaras-khatu-shyam | claim: 2026-12-20 morning by run 50492001683.1 at 2026-12-19T13:40:59.853Z
 - 2026-12-20-morning-gyaras-khatu-shyam | youtube: https://youtube.com/shorts/ChdDg2XBr3M (public at 2026-12-20T00:30:00.000Z) | status variant, made 19 Dec 19:11 IST | social: fb: https://www.facebook.com/reel/1755914909204792 (scheduled 2026-12-20T00:30:00.000Z) | ig: pending 2026-12-20T00:30:00.000Z
 - 2026-12-20-kahani-09-draupadi-patta | skipped: pronunciation gate (names not heard right: scene 4 द्रौपदी->द्रापदी) 19 Dec 19:34 IST
+- 2026-12-20-owner-bholenath-baidyanath-dham-darshan-11 | claim: 2026-12-20 owner by run 50497809614.1 at 2026-12-19T14:17:36.667Z
