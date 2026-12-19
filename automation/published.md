@@ -931,3 +931,4 @@
 - 2026-12-19-sawaal-09-mobile-ki-aadat | instagram: https://www.instagram.com/reel/DhIEDyqg9yN/
 - 2026-12-20-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 19 Dec 16:24 IST
 - 2026-12-19-facts-ramayan-21-payas-batwara | instagram: https://www.instagram.com/reel/DhIOW2TBlSN/
+- 2026-12-19-jab-08-yaksh-prashn | instagram: https://www.instagram.com/reel/DhIVOiYo_C0/
