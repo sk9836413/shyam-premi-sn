@@ -929,3 +929,4 @@
 - 2026-12-20-sawaal-10-mata-pita-ki-baat | claim: 2026-12-20 sawaal by run 50467898373.1 at 2026-12-19T09:13:50.439Z
 - 2026-12-20-sawaal-10-mata-pita-ki-baat | youtube: https://youtube.com/shorts/0S57wvaPqlY (public at 2026-12-20T04:30:00.000Z) | facts sawaal/cinematic, 38 s, made 19 Dec 14:44 IST | social: fb: https://www.facebook.com/reel/1191667203548997 (scheduled 2026-12-20T10:00:00.000Z) | ig: pending 2026-12-20T10:00:00.000Z
 - 2026-12-19-sawaal-09-mobile-ki-aadat | instagram: https://www.instagram.com/reel/DhIEDyqg9yN/
+- 2026-12-20-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 19 Dec 16:24 IST
