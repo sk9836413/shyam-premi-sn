@@ -946,3 +946,4 @@
 - 2026-12-20-status-mokshada-ekadashi | instagram: https://www.instagram.com/reel/DhJB5xLhD9b/
 - 2026-12-20-morning-gyaras-khatu-shyam | instagram: https://www.instagram.com/reel/DhJnn15hZUC/
 - 2026-12-20-owner-bholenath-baidyanath-dham-darshan-11 | instagram: https://www.instagram.com/reel/DhJwNODAKTZ/
+- 2026-12-20-status-mokshada-ekadashi-trial | instagram: error POST /17841461312171290/media_publish: An unexpected error has occurred. Please retry your request later. (code 2)
