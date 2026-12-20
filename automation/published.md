@@ -951,3 +951,4 @@
 - 2026-12-20-evening-dwarkadhish-dwarka-darshan | claim: 2026-12-20 evening by run 50584760317.1 at 2026-12-20T06:07:38.956Z
 - 2026-12-20-evening-dwarkadhish-dwarka-darshan | youtube: https://youtube.com/shorts/KLXbGZyYzik (public at 2026-12-21T04:00:00.000Z) | social: fb: https://www.facebook.com/reel/4754376748165781 (scheduled 2026-12-20T13:00:00.000Z) | ig: pending 2026-12-20T13:30:00.000Z | animated 3/4
 - 2026-12-21-status-som-pradosh-vrat | claim: 2026-12-21 status by run 50584760317.1 at 2026-12-20T07:04:06.131Z
+- 2026-12-21-status-som-pradosh-vrat | youtube: https://youtube.com/shorts/juBDtBdwz64 (public at 2026-12-20T19:00:00.000Z) | status variant, made 20 Dec 12:34 IST | social: fb: https://www.facebook.com/reel/2229144407637511 (scheduled 2026-12-20T19:00:00.000Z) | ig: pending 2026-12-20T19:00:00.000Z
