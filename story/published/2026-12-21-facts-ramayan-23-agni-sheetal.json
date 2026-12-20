@@ -1,0 +1,97 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "cinematic",
+  "release": "2026-12-21",
+  "publish_at": "17:00",
+  "topic": "ramayan-23-agni-sheetal",
+  "slug": "2026-12-21-facts-ramayan-23-agni-sheetal",
+  "title": "Aag sheetal kyon rahi",
+  "kicker": "Ramayan Tathya 23/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Bajrangbali",
+  "style": "cinematic devotional film still, dramatic warm lighting, rich colours, shallow depth of field, modest respectful framing, no text, no letters, no writing",
+  "hook": "Hanuman ji ko aag ne kyon nahi jalaya?",
+  "cover": "आग शीतल क्यों रही?",
+  "cover_lines": [
+    "आग शीतल",
+    "क्यों रही?"
+  ],
+  "source": "Valmiki Ramayan, Sundar Kand, Sarga 53",
+  "deity": "Hanuman ji / Mata Sita",
+  "summary": "Ramayan Tathya 23/60: Mata Sita ki prarthana par Agni dev Hanuman ji ke liye sheetal hue (Sundar Kand)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Hanuman ji in his traditional vanara form, orange-vermilion body, golden mukut, gada on his shoulder, clean-shaven vanara face, no beard, calm fearless gaze, warm firelight glow behind him, respectful framing, no text",
+      "tts": "हनुमान जी को पूँछ की आग ने क्यों नहीं जलाया?",
+      "sub": "Hanuman ji ko poonchh ki aag ne kyon nahi jalaya?",
+      "motion": "in",
+      "animate": "firelight flickers softly behind him"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Hanuman ji in his traditional vanara form, orange-vermilion, clean-shaven vanara face, no beard, standing calmly in the golden city of Lanka at dusk while rakshasa guards wrap cloth around his long tail, regal and factual, cinematic lighting, no gore, no text",
+      "tts": "रावण ने हनुमान जी की पूँछ में आग लगवाई।",
+      "sub": "Ravan ne Hanuman ji ki poonchh mein aag lagwayi.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Mata Sita in simple traditional dress and ornaments sitting under a tree in Ashok Vatika, folded hands raised in prayer towards a small sacred fire, soft golden glow on her face, respectful modest framing, cinematic lighting, no text",
+      "tts": "माता सीता ने अग्नि देव से प्रार्थना की। अगर मैंने पति की सेवा और तप किया है, तो हनुमान के लिए शीतल हो जाओ।",
+      "sub": "Mata Sita ne Agni dev se prarthana ki. Agar maine pati ki seva aur tap kiya hai, to Hanuman ke liye sheetal ho jao.",
+      "motion": "in",
+      "mood": "emotional"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Hanuman ji in his traditional vanara form, orange-vermilion, clean-shaven vanara face, no beard, leaping across rooftops of Lanka at night with a glowing flame on his tail, serene unharmed expression, sparks of light, cinematic lighting, no gore, no text",
+      "tts": "आग जलती रही, पर हनुमान जी को उसकी जलन नहीं हुई।",
+      "sub": "Aag jalti rahi, par Hanuman ji ko uski jalan nahi hui.",
+      "motion": "in",
+      "animate": "the flame on his tail flickers while he leaps",
+      "video": "clips/3.mp4"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Sundar Kand, Sarga 53",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के सुंदरकांड में है।",
+      "sub": "Valmiki Ramayan, Sundar Kand, Sarga 53",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "a brass diya with a steady flame and a few white flowers on a simple altar, serene devotional mood, soft divine light, no text, no letters, no writing",
+      "tts": "सच्ची प्रार्थना अपनों की रक्षा का कवच बन जाती है।",
+      "sub": "Sachchi prarthana apne logon ki raksha kavach ban jaati hai.",
+      "motion": "in",
+      "animate": "the diya flame flickers softly",
+      "video": "clips/5.mp4"
+    },
+    {
+      "endcard": true,
+      "tts": "जय बजरंगबली! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Bajrangbali! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Valmiki Ramayan, Sundar Kand, Sarga 53 (heritage.iitk.ac.in VRAM 5.53.28, verse text read with scripts/ramayan-series.mjs verse): Rashtriya Sanskrita Vidyapeetham translation: 'O Firegod if I have served my husband, if I have practised austerities, and if I am loyal to my husband, be cool to Hanuman.' VRAM 5.53.6 has the demons wrap his tail in old cloth and 5.53.34 says that while the tail burned Hanuman wondered how the fire was not burning him. sanskritdocuments.org's prose of Sarga 53 agrees: Ravana orders the tail burnt, Sita prays 'if I have performed a penance and if I am a faithful wife, please be cool to Hanuma', and Hanuman says the fire does not burn him.",
+      "source": "Valmiki Ramayan, Sundar Kand, Sarga 53",
+      "sources": [
+        "https://heritage.iitk.ac.in/VRAM/5.53.28",
+        "https://sanskritdocuments.org/sites/valmikiramayan/sundara/sarga53/sundara_53_prose.htm"
+      ]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 23/60: Aag sheetal kyon rahi | रामायण तथ्य 23: आग शीतल क्यों रही #Shorts",
+  "youtube_description": "Ramayan Tathya 23/60: Hanuman ji ko poonchh ki aag ne kyon nahi jalaya?\nValmiki Ramayan ke anusaar Ravan ne Hanuman ji ki poonchh mein aag lagwayi. Mata Sita ne Agni dev se prarthana ki, to aag jalti rahi, par Hanuman ji ko uski jalan nahi hui.\nवाल्मीकि रामायण, सुंदरकांड: माता सीता की प्रार्थना और हनुमान जी।\nSource: Valmiki Ramayan, Sundar Kand, Sarga 53\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Bajrangbali 🙏\n#ramayan #facts #hanuman",
+  "youtube_tags": "Hanuman ji, हनुमान जी, Mata Sita, माता सीता, Agni dev, अग्नि देव, Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, सुंदरकांड, Sundar Kand, Ramayan Tathya",
+  "instagram_caption": "Hanuman ji ko poonchh ki aag ne kyon nahi jalaya? Valmiki Ramayan ke anusaar Ravan ne poonchh mein aag lagwayi, Mata Sita ne Agni dev se prarthana ki, aur aag jalti rahi par Hanuman ji ko jalan nahi hui (Sundar Kand, Sarga 53). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiBajrangbali #Hanuman #RamayanFacts",
+  "facebook_caption": "जय बजरंगबली 🙏 हनुमान जी को पूँछ की आग ने क्यों नहीं जलाया?\nवाल्मीकि रामायण, सुंदरकांड का प्रसंग।\nValmiki Ramayan, Sundar Kand, Sarga 53.\n#HanumanJi #JaiHanuman #Bhakti"
+}
