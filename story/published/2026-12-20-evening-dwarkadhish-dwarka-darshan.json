@@ -1,0 +1,72 @@
+{
+  "slug": "2026-12-20-evening-dwarkadhish-dwarka-darshan",
+  "title": "Dwarkadhish Mandir Darshan",
+  "kicker": "Dwarka · Gujarat",
+  "playlist": "Vishnu ji aur Krishna ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "temple": "dwarkadhish",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "hook": "Dwarkadhish: Dwarka ke raja kaun?",
+  "cover": "द्वारकाधीश दर्शन",
+  "scenes": [
+    {
+      "prompt": "Close-up darshan of Shri Dwarkadhish ji, dark blue-skinned Lord Krishna as a temple murti with a golden crown, peacock feather, yellow silk and flower garlands, brass diyas glowing softly behind, front-facing, centred face, warm golden light",
+      "tts": "द्वारकाधीश जी के दर्शन। द्वारका के राजा कौन?",
+      "sub": "Dwarkadhish ji ke darshan. Dwarka ke raja kaun?",
+      "motion": "in",
+      "deity": true,
+      "hero": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the soft golden glow of the diyas gently pulses, a few marigold petals lie still in the foreground",
+      "video": "clips/0.mp4"
+    },
+    {
+      "prompt": "The tall carved stone shikhar of Dwarkadhish temple in Dwarka, Gujarat, a large flag flying on top, near the Gomti river and the sea at golden dusk, devotees with folded hands on the steps",
+      "tts": "गुजरात के द्वारका में, गोमती के किनारे यह धाम है।",
+      "sub": "Gujarat ke Dwarka mein, Gomti ke kinare yeh dham hai.",
+      "motion": "pan",
+      "real": true,
+      "animate": "the temple flag sways gently in the sea breeze, soft clouds drift slowly, devotees walk slowly",
+      "real_image": "footage/dwarkadhish/commons-city-towered-by-a-temple-dwarka-from-2-k-909437.jpg"
+    },
+    {
+      "prompt": "Shri Dwarkadhish ji, dark blue-skinned Lord Krishna murti in royal Dwarka king attire with a golden crown and flower garlands, a single brass diya glowing in front, soft golden light, front-facing darshan",
+      "tts": "श्री कृष्ण यहाँ राजा के रूप में पूजे जाते हैं।",
+      "sub": "Shri Krishna yahan raja ke roop mein pooje jaate hain.",
+      "motion": "in",
+      "mood": "wonder",
+      "deity": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the soft golden glow gently pulses, a few petals drift in the foreground",
+      "video": "clips/2.mp4"
+    },
+    {
+      "prompt": "A devotee in simple clothes standing with folded hands before a glowing Dwarkadhish Krishna murti, rows of brass diyas, marigold garlands, calm peaceful mood",
+      "tts": "यह चार धाम में से एक है, मान्यता है।",
+      "sub": "Yeh Char Dham mein se ek hai, manyata hai.",
+      "motion": "out",
+      "mood": "calm",
+      "animate": "the glow of the brass diyas gently flickers, soft marigold petals fall slowly, the devotee breathes calmly",
+      "video": "clips/3.mp4"
+    },
+    {
+      "endcard": true,
+      "tts": "लाइक, शेयर और सब्सक्राइब करें। जय द्वारकाधीश!",
+      "sub": "Like, Share aur Subscribe karein · Shyam Premi SN. Jai Dwarkadhish!",
+      "motion": "out"
+    }
+  ],
+  "youtube_title": "Dwarkadhish Mandir Darshan, Dwarka | द्वारकाधीश मंदिर दर्शन #Shorts",
+  "youtube_description": "Dwarkadhish Mandir, Dwarka (Gujarat) ke darshan. Shri Krishna yahan Dwarka ke raja Dwarkadhish ke roop mein poojye hain; Char Dham mein se ek (manyata).\nद्वारकाधीश मंदिर दर्शन, द्वारका, गुजरात 🙏\nChitra AI dwara banaye gaye hain (sanketik); mandir ki photo Wikimedia Commons se, credit neeche.\nJai Shree Shyam 🙏\nVideo achha laga ho to Like, Share aur Subscribe karein.\n#Dwarkadhish #Dwarka #ShriKrishna #Bhakti\n\nPhoto: Poonam Agarwal, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:City_towered_by_a_temple_-_Dwarka_from_2_kms_away.jpg)",
+  "youtube_tags": "Dwarkadhish mandir darshan, द्वारकाधीश मंदिर दर्शन, Dwarka temple, द्वारका मंदिर, Dwarkadhish, द्वारकाधीश, Dwarkadhish ji, Krishna darshan, कृष्ण दर्शन, Char Dham, चार धाम, Gujarat temple, Jagat Mandir",
+  "instagram_caption": "Dwarkadhish ji ke darshan 🙏 Dwarka, Gujarat. Shri Krishna Dwarka ke raja ke roop mein (chitra AI se banaye gaye hain, sanketik).\nLike, Share aur Follow karein.\n#Dwarkadhish #Dwarka #ShriKrishna #JaiDwarkadhish #Bhakti\n\nPhoto: Poonam Agarwal, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:City_towered_by_a_temple_-_Dwarka_from_2_kms_away.jpg)",
+  "facebook_caption": "जय द्वारकाधीश 🙏 क्या आपने कभी द्वारका जाकर द्वारकाधीश जी के दर्शन किए हैं?\nगुजरात के द्वारका में श्री कृष्ण द्वारकाधीश रूप में पूजे जाते हैं (मान्यता)।\nचित्र AI से बनाए गए हैं (सांकेतिक)।\n#Dwarkadhish #ShriKrishna #Bhakti\n\nPhoto: Poonam Agarwal, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:City_towered_by_a_temple_-_Dwarka_from_2_kms_away.jpg)",
+  "music": {
+    "id": "cc-shruti-swarmandal",
+    "mood": "calm",
+    "title": "Shruti box and swarmandal",
+    "licence": "original arrangement of CC0 / public-domain-dedicated recordings (Shyam Premi SN, music/build-library.mjs)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": true
+  }
+}

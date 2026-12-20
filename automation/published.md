@@ -949,3 +949,4 @@
 - 2026-12-20-status-mokshada-ekadashi-trial | instagram: error POST /17841461312171290/media_publish: An unexpected error has occurred. Please retry your request later. (code 2)
 - 2026-12-20-status-mokshada-ekadashi-trial | instagram: error POST /17841461312171290/media_publish: An unexpected error has occurred. Please retry your request later. (code 2)
 - 2026-12-20-evening-dwarkadhish-dwarka-darshan | claim: 2026-12-20 evening by run 50584760317.1 at 2026-12-20T06:07:38.956Z
+- 2026-12-20-evening-dwarkadhish-dwarka-darshan | youtube: https://youtube.com/shorts/KLXbGZyYzik (public at 2026-12-21T04:00:00.000Z) | social: fb: https://www.facebook.com/reel/4754376748165781 (scheduled 2026-12-20T13:00:00.000Z) | ig: pending 2026-12-20T13:30:00.000Z | animated 3/4
