@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-21",
+  "weekday": "Somvar",
+  "festival": null,
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-12-21T01:00:00.000Z",
+      "igAt": "2026-12-21T03:43:00.000Z",
+      "kind": "darshan",
+      "temple": "srikalahasti",
+      "templeName": "Srikalahasti, Andhra Pradesh",
+      "category": "shiv",
+      "photos": [
+        {
+          "file": "footage/srikalahasti/commons-srikalahastitemplecar-1a1361.jpg",
+          "credit": "Photo: రవిచంద్ర, CC BY 3.0, via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:SrikalahastiTempleCar.jpg",
+          "licence": "CC BY 3.0",
+          "author": "రవిచంద్ర",
+          "title": "File:SrikalahastiTempleCar.jpg"
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    },
+    {
+      "n": 2,
+      "fbAt": "2026-12-21T03:30:00.000Z",
+      "igAt": "2026-12-21T05:13:00.000Z",
+      "kind": "vichar",
+      "quote": 21,
+      "quoteText": {
+        "dev": "निंदक नियरे राखिए, आँगन कुटी छवाय।\nबिन पानी, साबुन बिना, निर्मल करे सुभाय॥",
+        "source": "संत कबीर",
+        "roman": "Nindak niyare rakhiye, aangan kuti chhavay",
+        "meaning": "Sachchi aalochana karne wale ko paas rakhiye. Wo bina paani-saabun ke hamara swabhaav nikhaar deta hai."
+      },
+      "temple": "shyam-baba-pandal-darshan",
+      "templeName": "Shyam Baba asli darshan (pandal)",
+      "pandal": true,
+      "photos": [
+        {
+          "file": "footage/shyam-baba-pandal-darshan/safed-shringar-06.jpg",
+          "credit": "Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi",
+          "url": "",
+          "licence": "own",
+          "author": "Shyam Premi SN",
+          "title": "",
+          "focus": {
+            "x": 0.5,
+            "y": 0.48
+          },
+          "size": [
+            1080,
+            1920
+          ]
+        }
+      ],
+      "write": [
+        "caption",
+        "hashtags"
+      ]
+    }
+  ]
+}

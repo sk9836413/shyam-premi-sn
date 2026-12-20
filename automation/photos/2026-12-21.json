@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-21",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "srikalahasti",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/srikalahasti/commons-srikalahastitemplecar-1a1361.jpg"
+      ],
+      "source": "fallback",
+      "fbAt": "2026-12-21T01:00:00.000Z",
+      "igAt": "2026-12-21T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-21-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Jai Shree Shyam\nAaj subah ke darshan: Srikalahasti, Andhra Pradesh.\nसुप्रभात! आपके घर सुख-शांति बनी रहे।\n\nKya aap kabhi Srikalahasti gaye hain?\n\n📷 Photo: రవిచంద్ర, CC BY 3.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:SrikalahastiTempleCar.jpg\n\n#JaiShreeShyam #KhatuShyam #ShyamBaba #HarHarMahadev #Mahadev",
+      "fbCaption": "सुप्रभात 🙏 जय श्री श्याम। आज के दिन आप कौन सा अच्छा काम करने का संकल्प लेंगे?\nआपके घर सुख-शांति बनी रहे।\nAaj subah ke darshan: Srikalahasti.\n\n📷 Photo: రవిచంద్ర, CC BY 3.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:SrikalahastiTempleCar.jpg\n\n#KhatuShyam #JaiShreeShyam #Bhakti",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1648044317338532",
+        "scheduled": "2026-12-21T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-21T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": "shyam-baba-pandal-darshan",
+      "quote": 21,
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/shyam-baba-pandal-darshan/safed-shringar-06.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-21T03:30:00.000Z",
+      "igAt": "2026-12-21T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-21-2-1.jpg"
+      ],
+      "caption": "Aaj ka vichar 🪔\nनिंदक नियरे राखिए, आँगन कुटी छवाय।\nबिन पानी, साबुन बिना, निर्मल करे सुभाय॥ - संत कबीर\nMatlab: sachchi aalochana karne wale ko paas rakhiye. Wo bina paani-saabun ke hamara swabhaav nikhaar deta hai.\nShyam Baba ke asli darshan, pandal ki sajavat.\nAapko kisi ki sachchi baat se kabhi apne mein sudhaar karne ki seekh mili hai?\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#JaiShreeShyam #KhatuShyam #AajKaVichar #Kabir #KabirKeDohe",
+      "fbCaption": "आज का विचार 🪔 यह विचार आपको किस अनुभव की याद दिलाता है?\n“निंदक नियरे राखिए, आँगन कुटी छवाय। बिन पानी, साबुन बिना, निर्मल करे सुभाय॥” — संत कबीर\nSachchi aalochana karne wale ko paas rakhiye. Wo bina paani-saabun ke hamara swabhaav nikhaar deta hai.\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1648044377338526",
+        "scheduled": "2026-12-21T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-21T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
