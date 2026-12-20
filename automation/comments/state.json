@@ -265,21 +265,23 @@
    "reply": "Aap aur aapke parivar par Baba Shyam ki kripa barasti rahe. Haare ka sahara, Baba Shyam hamara 🙏",
    "source": "template",
    "replyId": "18357599710281482"
+  },
+  "ig:18083281892773675": {
+   "at": "2026-12-20T03:44:25.957Z",
+   "action": "replied",
+   "reply": "Baba Shyam ki kripa se aapka har din mangalmay ho. Jai Shree Shyam 🙏",
+   "source": "template",
+   "replyId": "18126033713066656"
+  },
+  "ig:18197117374412456": {
+   "at": "2026-12-20T03:44:46.907Z",
+   "action": "replied",
+   "reply": "Jai Shree Shyam 🙏 Baba Shyam aapke jeevan mein sada ujala rakhein.",
+   "source": "template",
+   "replyId": "17915458413405141"
   }
  },
  "recent": [
-  {
-   "text": "महादेव की कृपा आप और आपके परिवार पर सदा बनी रहे। हर हर महादेव 🙏",
-   "at": "2026-12-10T03:44:16.441Z"
-  },
-  {
-   "text": "Baba Shyam ka aashirwad sada aapke saath rahe. Haare ka sahara, Baba Shyam hamara 🙏",
-   "at": "2026-12-11T03:44:25.106Z"
-  },
-  {
-   "text": "Jai Shree Shyam 🙏 Baba Shyam ki kripa se aapka har din mangalmay ho.",
-   "at": "2026-12-11T13:17:15.569Z"
-  },
   {
    "text": "आपके घर-आँगन में बाबा श्याम की कृपा बनी रहे। जय श्री श्याम 🙏",
    "at": "2026-12-12T03:44:28.068Z"
@@ -311,25 +313,18 @@
   {
    "text": "Aap aur aapke parivar par Baba Shyam ki kripa barasti rahe. Haare ka sahara, Baba Shyam hamara 🙏",
    "at": "2026-12-17T04:44:15.749Z"
+  },
+  {
+   "text": "Baba Shyam ki kripa se aapka har din mangalmay ho. Jai Shree Shyam 🙏",
+   "at": "2026-12-20T03:44:25.957Z"
+  },
+  {
+   "text": "Jai Shree Shyam 🙏 Baba Shyam aapke jeevan mein sada ujala rakhein.",
+   "at": "2026-12-20T03:44:46.907Z"
   }
  ],
  "flags": [],
  "daily": {
-  "2026-12-10": {
-   "yt": 0,
-   "fb": 0,
-   "ig": 1
-  },
-  "2026-12-11": {
-   "yt": 0,
-   "fb": 0,
-   "ig": 2
-  },
-  "2026-12-12": {
-   "yt": 2,
-   "fb": 0,
-   "ig": 1
-  },
   "2026-12-13": {
    "yt": 1,
    "fb": 0,
@@ -349,7 +344,12 @@
    "yt": 0,
    "fb": 0,
    "ig": 1
+  },
+  "2026-12-20": {
+   "yt": 0,
+   "fb": 0,
+   "ig": 2
   }
  },
- "lastRun": "2026-12-17T04:44:15.750Z"
+ "lastRun": "2026-12-20T03:44:46.907Z"
 }
