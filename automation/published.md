@@ -966,3 +966,4 @@
 - 2026-12-20-evening-dwarkadhish-dwarka-darshan | instagram: https://www.instagram.com/reel/DhLA_eLzII9/
 - 2026-12-21-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 20 Dec 20:04 IST
 - 2026-12-20-chintu-03-ganesh-chanda | instagram: https://www.instagram.com/reel/DhLLLvph4Ea/
+- 2026-12-21-chintu-04-gita-pariksha | claim: 2026-12-21 chintu by run 50638156580.1 at 2026-12-20T15:27:36.661Z
