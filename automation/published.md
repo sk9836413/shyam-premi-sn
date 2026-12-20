@@ -945,3 +945,4 @@
 - 2026-12-20-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 19 Dec 23:54 IST
 - 2026-12-20-status-mokshada-ekadashi | instagram: https://www.instagram.com/reel/DhJB5xLhD9b/
 - 2026-12-20-morning-gyaras-khatu-shyam | instagram: https://www.instagram.com/reel/DhJnn15hZUC/
+- 2026-12-20-owner-bholenath-baidyanath-dham-darshan-11 | instagram: https://www.instagram.com/reel/DhJwNODAKTZ/
