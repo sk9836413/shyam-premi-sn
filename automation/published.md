@@ -955,3 +955,4 @@
 - 2026-12-21-status-som-pradosh-vrat-trial | instagram trial reel (SS_PERFORMANCE) of 2026-12-21-status-som-pradosh-vrat, made 20 Dec 12:35 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-21T03:30:00.000Z
 - 2026-12-21-facts-ramayan-23-agni-sheetal | claim: 2026-12-21 facts by run 50584760317.1 at 2026-12-20T07:15:45.449Z
 - 2026-12-21-facts-ramayan-23-agni-sheetal | youtube: https://youtube.com/shorts/VAgZudG1o24 (public at 2026-12-21T06:00:00.000Z) | facts ramayan/cinematic, 36 s, made 20 Dec 12:46 IST | social: fb: https://www.facebook.com/reel/2126895811344250 (scheduled 2026-12-21T11:30:00.000Z) | ig: pending 2026-12-21T11:30:00.000Z
+- 2026-12-21-jab-09-duryodhan-krishna-vishwaroop | claim: 2026-12-21 jab by run 50595474382.1 at 2026-12-20T08:19:04.561Z
