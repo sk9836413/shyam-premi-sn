@@ -965,3 +965,4 @@
 - 2026-12-21-owner-bholenath-baidyanath-dham-darshan-12 | youtube: https://youtube.com/shorts/HVnfQUBjICE (public at 2026-12-21T01:45:00.000Z) | owner-footage Short (clip 12, real footage), made 20 Dec 18:47 IST | social: fb: https://www.facebook.com/reel/1751333713275776 (scheduled 2026-12-21T01:45:00.000Z) | ig: pending 2026-12-21T01:45:00.000Z
 - 2026-12-20-evening-dwarkadhish-dwarka-darshan | instagram: https://www.instagram.com/reel/DhLA_eLzII9/
 - 2026-12-21-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 20 Dec 20:04 IST
+- 2026-12-20-chintu-03-ganesh-chanda | instagram: https://www.instagram.com/reel/DhLLLvph4Ea/
