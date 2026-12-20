@@ -337,3 +337,4 @@
 2026-12-21 | status | 2026-12-21-status-som-pradosh-vrat | Som Pradosh Vrat | status Short variant 1 "Som Pradosh Vrat Status 2026 🙏" (12-20 s loop, download link), public 00:30 IST
 2026-12-21 | facts | 2026-12-21-facts-ramayan-23-agni-sheetal | Hanuman ji / Mata Sita | Ramayan Tathya 23/60: Mata Sita ki prarthana par Agni dev Hanuman ji ke liye sheetal hue (Sundar Kand) (variant ramayan, art cinematic, 36 s)
 2026-12-21 | jab | 2026-12-21-jab-09-duryodhan-krishna-vishwaroop | Shri Krishna | Pauranik Katha 9: Duryodhan ne Shri Krishna ko bandi banana chaha, Shri Krishna ne sabha mein vishwaroop dikhaya (Mahabharat, Udyog Parva) (variant jab, art cinematic, 50 s)
+2026-12-21 | sawaal | 2026-12-21-sawaal-11-aalas | Shri Krishna / Arjun | Bhakt ka Sawaal 11: Aalas bahut aata hai, kaam taalta hoon? (Bhagavad Gita 3.8) (variant sawaal, art cinematic, 34 s)
