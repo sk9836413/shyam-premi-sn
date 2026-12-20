@@ -21,17 +21,18 @@
       "type": "video",
       "source": "2026-12-20-status-mokshada-ekadashi",
       "fb": {
-        "claim": {
-          "run": "50582214016.1",
-          "at": "2026-12-20T04:45:14.996Z"
-        }
+        "id": "2674414849649157",
+        "at": "2026-12-20T04:45:33.016Z"
       },
       "ig": {
-        "claim": {
-          "run": "50582214016.1",
-          "at": "2026-12-20T04:45:14.996Z"
-        }
-      }
+        "id": "17892382269486672",
+        "at": "2026-12-20T04:46:18.158Z"
+      },
+      "seconds": {
+        "source": 17,
+        "story": 17.3
+      },
+      "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-20-video.mp4"
     }
   ]
 }
