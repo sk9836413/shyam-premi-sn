@@ -1,0 +1,100 @@
+{
+  "format": "facts",
+  "series": "jab",
+  "variant": "jab",
+  "slot": "jab",
+  "art": "cinematic",
+  "release": "2026-12-21",
+  "publish_at": "18:00",
+  "topic": "jab-09-duryodhan-krishna-vishwaroop",
+  "slug": "2026-12-21-jab-09-duryodhan-krishna-vishwaroop",
+  "title": "Jab Duryodhan ne Krishna ko baandhna chaha",
+  "kicker": "Pauranik Katha 9",
+  "playlist": "Jab... | Pauranik Katha ke Bade Pal",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "hyper-real cinematic epic, golden hour light, rich colours, dramatic depth, traditional Indian setting, no text, no letters, no writing",
+  "hook": "Duryodhan aur Shri Krishna ki sabha",
+  "cover": "दुर्योधन और श्रीकृष्ण",
+  "source": "Mahabharat, Udyog Parva (Bhagavadyan Parva)",
+  "deity": "Shri Krishna",
+  "summary": "Pauranik Katha 9: Duryodhan ne Shri Krishna ko bandi banana chaha, Shri Krishna ne sabha mein vishwaroop dikhaya (Mahabharat, Udyog Parva)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Duryodhan, a proud Kuru prince in a golden crown, eyes blazing with anger, facing the calm dark-complexioned Shri Krishna in yellow pitambar in a grand pillared royal court lit by lamps, no text",
+      "tts": "जब दुर्योधन ने भरी सभा में श्रीकृष्ण को बंदी बनाना चाहा!",
+      "sub": "Jab Duryodhan ne bhari sabha mein Shri Krishna ko bandi banana chaha!",
+      "motion": "in",
+      "animate": "lamp flames flicker gently and the courtiers' garments sway slightly",
+      "video": "clips/0.mp4"
+    },
+    {
+      "beat": "setup",
+      "prompt": "dark-complexioned Shri Krishna in yellow pitambar standing calmly in the grand Kuru court of Hastinapur, Bhishma and Vidur with folded hands, king Dhritarashtra on the throne, warm lamplight, no text",
+      "tts": "युद्ध से पहले श्रीकृष्ण शांति दूत बनकर हस्तिनापुर गए। उन्होंने पांडवों के लिए थोड़ा सा राज्य माँगा।",
+      "sub": "Yuddh se pehle Shri Krishna shanti doot bankar Hastinapur gaye. Unhone Pandavon ke liye thoda sa rajya manga.",
+      "motion": "pan"
+    },
+    {
+      "beat": "tension",
+      "prompt": "Duryodhan in a golden crown standing and refusing, hand raised in a firm gesture, courtiers silent around him, dark-complexioned Shri Krishna sitting calmly in yellow pitambar, grand court with pillars, no text",
+      "tts": "दुर्योधन नहीं माना। उसने सुई की नोक जितनी भूमि भी देने से मना कर दिया।",
+      "sub": "Duryodhan nahi mana. Usne sui ki nok jitni bhoomi bhi dene se mana kar diya.",
+      "motion": "in"
+    },
+    {
+      "beat": "tension",
+      "prompt": "Duryodhan whispering with his friends in the shadow of a pillar, tense faces lit by lamps, in the background dark-complexioned Shri Krishna sitting calm and fearless in yellow pitambar, no text",
+      "tts": "फिर उसने अपने साथियों के साथ सभा में ही श्रीकृष्ण को पकड़ने की योजना बनाई।",
+      "sub": "Phir usne apne saathiyon ke saath sabha mein hi Shri Krishna ko pakadne ki yojana banayi.",
+      "motion": "in",
+      "animate": "lamp flames flicker softly and shadows move slowly on the pillars",
+      "video": "clips/3.mp4"
+    },
+    {
+      "beat": "payoff",
+      "reveal": true,
+      "prompt": "dark-complexioned Shri Krishna in yellow pitambar expanding into a vast radiant cosmic form filled with golden light, gods, rishis and stars shining out of his body, grand Kuru court below, Duryodhan in a crown stepping back in shock, no text",
+      "tts": "श्रीकृष्ण हँसे। और सभा में उन्होंने अपना विश्वरूप दिखाया। उनके शरीर में देवता, ऋषि और पांडव चमक उठे।",
+      "sub": "Shri Krishna hanse. Aur sabha mein unhone apna vishwaroop dikhaya. Unke shareer mein devta, rishi aur Pandav chamak uthe.",
+      "motion": "out"
+    },
+    {
+      "beat": "payoff",
+      "prompt": "courtiers and kings covering their eyes in fear inside the Kuru court, while Bhishma, Drona and Vidur stand with folded hands gazing at a radiant golden divine light, no text",
+      "tts": "सभा ने डर से आँखें बंद कर लीं। बस भीष्म, द्रोण, विदुर और कुछ ऋषि देख पाए। फिर श्रीकृष्ण शांति से चले गए।",
+      "sub": "Sabha ne dar se aankhen band kar lin. Bas Bhishma, Drona, Vidur aur kuch rishi dekh paaye. Phir Shri Krishna shanti se chale gaye.",
+      "motion": "in"
+    },
+    {
+      "beat": "source",
+      "source_line": "Mahabharat, Udyog Parva (Bhagavadyan Parva)",
+      "prompt": "an empty grand royal court of ancient India with tall pillars and glowing oil lamps at dusk, warm golden light, devotional and peaceful, no text, no letters, no writing",
+      "tts": "यह प्रसंग महाभारत के उद्योग पर्व में आता है।",
+      "sub": "Mahabharat, Udyog Parva (Bhagavadyan Parva)",
+      "motion": "out"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री कृष्ण! क्या आप जानते थे कि गीता से पहले भी श्रीकृष्ण ने विराट रूप दिखाया था? ऐसी कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna! Kya aap jaante the ki Geeta se pehle bhi Shri Krishna ne virat roop dikhaya tha? Like, Share, Subscribe."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Udyoga Parva, Krishna goes to Hastinapur as the Pandavas' envoy; Duryodhana refuses even land the point of a needle (5.125) and plots with his friends to seize Krishna; Krishna laughs and shows his divine form in the court (5.129): gods, sages, Pandavas and Vrishnis appear from his body. Drona, Bhishma, Vidura and a few sages can see it, the other kings close their eyes in fear; Krishna then withdraws the form and leaves the assembly.",
+      "source": "Mahabharat, Udyog Parva (Bhagavadyan Parva)",
+      "sources": [
+        "https://hindutone.com/stories/udyoga-parva-summary/",
+        "https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc375068.html"
+      ]
+    }
+  ],
+  "youtube_title": "Jab Duryodhan Krishna ko baandhne chala | जब दुर्योधन कृष्ण को बाँधने चला | Pauranik Katha 9 #Shorts",
+  "youtube_description": "Pauranik katha video: jab Duryodhan ne bhari sabha mein Shri Krishna ko bandi banana chaha, tab kya hua?\nShri Krishna ne sabha mein apna vishwaroop dikhaya.\nजब दुर्योधन ने श्रीकृष्ण को बंदी बनाना चाहा: श्रीकृष्ण के विश्वरूप की कथा।\nSource: Mahabharat, Udyog Parva (Bhagavadyan Parva)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi pauranik kathaon ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#bhakti #katha #krishna #mahabharat",
+  "youtube_tags": "Duryodhan aur Krishna, दुर्योधन और श्रीकृष्ण, Krishna vishwaroop, श्रीकृष्ण विश्वरूप, Mahabharat katha, महाभारत कथा, Udyog Parva, उद्योग पर्व, pauranik katha video, पौराणिक कथा, Krishna shanti doot, कृष्ण शांति दूत",
+  "instagram_caption": "Pauranik katha video: jab Duryodhan ne bhari sabha mein Shri Krishna ko bandi banana chaha, Shri Krishna ne vishwaroop dikhaya (Mahabharat, Udyog Parva).\nJai Shri Krishna 🙏\n#Krishna #Mahabharat #PauranikKatha #Bhakti",
+  "facebook_caption": "जय श्री कृष्ण 🙏 Pauranik katha video: क्या आप जानते थे कि गीता से पहले भी श्रीकृष्ण ने विराट रूप दिखाया था?\nमहाभारत के उद्योग पर्व की कथा: दुर्योधन ने भरी सभा में श्रीकृष्ण को बंदी बनाना चाहा, तब श्रीकृष्ण ने अपना विश्वरूप दिखाया।\n#Krishna #Bhakti #PauranikKatha"
+}
