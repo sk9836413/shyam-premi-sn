@@ -962,3 +962,4 @@
 - 2026-12-20-sawaal-10-mata-pita-ki-baat | instagram: https://www.instagram.com/reel/DhKo8CSBo0t/
 - 2026-12-20-facts-ramayan-22-sharanagat-vrat | instagram: https://www.instagram.com/reel/DhKzKqHhmbE/
 - 2026-12-21-owner-bholenath-baidyanath-dham-darshan-12 | claim: 2026-12-21 owner by run 50630091197.1 at 2026-12-20T13:17:29.932Z
+- 2026-12-21-owner-bholenath-baidyanath-dham-darshan-12 | youtube: https://youtube.com/shorts/HVnfQUBjICE (public at 2026-12-21T01:45:00.000Z) | owner-footage Short (clip 12, real footage), made 20 Dec 18:47 IST | social: fb: https://www.facebook.com/reel/1751333713275776 (scheduled 2026-12-21T01:45:00.000Z) | ig: pending 2026-12-21T01:45:00.000Z
