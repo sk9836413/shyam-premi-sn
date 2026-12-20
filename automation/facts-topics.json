@@ -7281,6 +7281,90 @@
     "added": "2026-12-19"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-arjun-rath-jala",
+   "p": 2,
+   "deity": "krishna",
+   "name": "Arjun ka rath (Krishna ke utarne ke baad)",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "hook": "Krishna utre, rath jal utha!",
+   "hook_hi": "कृष्ण उतरे, रथ जल उठा!",
+   "angle": "After the war Krishna steps down from Arjun's chariot first, and only then the chariot burns; the scripture tells why Krishna had kept the chariot standing until then. Check the text before the script.",
+   "cite": {
+    "work": "TODO: verify (likely Mahabharat, Mausala or Svargarohana Parva; the chariot-burning episode)",
+    "ref": "TODO: verify (adhyay of the rath-dahan episode)"
+   },
+   "sources": [],
+   "keywords": [
+    "arjun rath",
+    "krishna utre"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-20",
+    "refs": [
+     "https://www.youtube.com/watch?v=4NxET-iSqrk"
+    ],
+    "added": "2026-12-20"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-gilahri-peeth-ram",
+   "p": 2,
+   "deity": "ram",
+   "name": "Gilahri aur Ram ke haath (lok katha)",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "tradition",
+   "hook": "Gilahri ki peeth par Ram ki ungliyan?",
+   "hook_hi": "गिलहरी की पीठ पर राम की उँगलियाँ?",
+   "angle": "Lok katha of the Ram Setu bridge: a squirrel helps the vanar sena, Ram strokes its back and the lines stay on it; say 'manyata hai' / lok katha, not scripture, and check whether any Ramayan text has it.",
+   "cite": {
+    "work": "TODO: verify (lok katha, Ram Setu gilahri; check whether any Ramayan text has the story)",
+    "ref": "TODO: verify (source of the lok katha)"
+   },
+   "sources": [],
+   "keywords": [
+    "gilahri ram",
+    "ram setu gilahri"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-20",
+    "refs": [
+     "https://youtube.com/shorts/pOg6ZUcYado"
+    ],
+    "added": "2026-12-20"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-ramayan-java-tak",
+   "p": 2,
+   "deity": "ram",
+   "name": "Ramayan Java tak (Kakawin Ramayana)",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "hook": "Ramayan Java tak kaise pahunchi?",
+   "hook_hi": "रामायण जावा तक कैसे पहुँची?",
+   "angle": "Old Javanese Kakawin Ramayana: the Valmiki story retold in Java with local court and temple art (Prambanan reliefs); tell what the text and the monuments show, and nothing about other epics beyond the cited work.",
+   "cite": {
+    "work": "TODO: verify (likely Kakawin Ramayana, Old Javanese; Valmiki Ramayan as base)",
+    "ref": "TODO: verify (kanda / sarga of the Kakawin and the Prambanan relief)"
+   },
+   "sources": [],
+   "keywords": [
+    "ramayan java",
+    "kakawin ramayana"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-20",
+    "refs": [
+     "https://www.youtube.com/watch?v=JnXOwX8Ddxw"
+    ],
+    "added": "2026-12-20"
+   },
+   "status": "idea"
   }
  ]
 }
