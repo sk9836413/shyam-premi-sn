@@ -968,3 +968,4 @@
 - 2026-12-20-chintu-03-ganesh-chanda | instagram: https://www.instagram.com/reel/DhLLLvph4Ea/
 - 2026-12-21-chintu-04-gita-pariksha | claim: 2026-12-21 chintu by run 50638156580.1 at 2026-12-20T15:27:36.661Z
 - 2026-12-21-chintu-04-gita-pariksha | youtube: https://youtube.com/shorts/k8xGn2xlSus (public at 2026-12-21T15:00:00.000Z) | facts chintu/3d, 67 s, made 20 Dec 20:57 IST | social: fb: https://www.facebook.com/reel/2246124476327987 (scheduled 2026-12-21T15:00:00.000Z) | ig: pending 2026-12-21T15:00:00.000Z
+- 2026-12-21-status-som-pradosh-vrat | instagram: https://www.instagram.com/reel/DhLmpw4z_-t/
