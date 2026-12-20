@@ -1,0 +1,157 @@
+{
+  "format": "facts",
+  "series": "chintu",
+  "variant": "chintu",
+  "slot": "chintu",
+  "art": "3d",
+  "release": "2026-12-21",
+  "publish_at": "20:30",
+  "topic": "chintu-04-gita-pariksha",
+  "slug": "2026-12-21-chintu-04-gita-pariksha",
+  "title": "Pariksha ka Darr",
+  "kicker": "Chintu Kahani 4",
+  "playlist": "Chintu Ki Seekh",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "soft 3D animated family-film look of our own design, rounded friendly characters with big expressive eyes and gentle smiles, warm cinematic light, cozy modern Indian home, no text, no letters, no writing",
+  "hook": "Pariksha ka darr aur Gita ki seekh",
+  "cover": "परीक्षा का डर",
+  "source": "Shrimad Bhagavad Gita, Adhyay 2, Shlok 47",
+  "deity": "Shri Krishna",
+  "summary": "Chintu Kahani 4: paper ke darr mein Chintu ko neend nahi aayi; Mummy ne Gita 2.47 ki Krishna-Arjun baat sunayi; sabak: mehnat poori karo",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "warm close-up of Chintu, a ten-year-old schoolboy in a light blue school shirt, wide awake with a worried face, desk lamp glowing in his bedroom on a winter night, no text",
+      "tts": "पेपर से पहले चिंटू की नींद उड़ गई... तब मम्मी ने सुनाई कृष्ण की वो बात, जो अर्जुन ने सुनी थी!",
+      "sub": "Paper se pehle Chintu ki neend ud gayi... tab Mummy ne sunayi Krishna ki woh baat, jo Arjun ne suni thi!",
+      "motion": "in",
+      "animate": "Chintu blinks worriedly, the lamp light flickers softly",
+      "speaker": "narrator",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "ghar",
+      "prompt": "Chintu sitting at a desk with a maths book and a geometry box under a desk lamp at night, a woollen blanket on his shoulders, rereading the same page with a tense face, no text",
+      "tts": "अगर नंबर कम आए तो? सब हँसेंगे!",
+      "sub": "Agar number kam aaye to? Sab hasenge!",
+      "motion": "in",
+      "speaker": "bhakt",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "ghar",
+      "prompt": "Chintu in bed under a woollen blanket, eyes open, the maths book in his hands, the desk lamp glowing, Mummy in a green saree entering the room, no text",
+      "tts": "क्या हुआ बेटा? अभी तक जाग रहे हो?",
+      "sub": "Kya hua beta? Abhi tak jaag rahe ho?",
+      "motion": "in",
+      "speaker": "saathi",
+      "chars": ["bhakt", "saathi"]
+    },
+    {
+      "beat": "mushkil",
+      "prompt": "Mummy in a green cotton saree sitting on the edge of Chintu's bed, gently stroking his head, warm lamp light, a cosy winter night room, no text",
+      "tts": "बेटा, डर मत। चलो, मैं तुम्हें कृष्ण की वो बात सुनाती हूँ, जो अर्जुन ने सुनी थी।",
+      "sub": "Beta, darr mat. Chalo, main tumhe Krishna ki woh baat sunati hoon, jo Arjun ne suni thi.",
+      "motion": "in",
+      "speaker": "saathi",
+      "chars": ["saathi", "bhakt"]
+    },
+    {
+      "beat": "katha",
+      "prompt": "Kurukshetra at dawn, white horses pulling a chariot, a worried Arjun with his bow lowered and trembling hands, soft golden light, gentle and never scary, no text",
+      "tts": "कुरुक्षेत्र के मैदान में अर्जुन चिंता से काँप रहे थे।",
+      "sub": "Kurukshetra ke maidan mein Arjun chinta se kaanp rahe the.",
+      "motion": "pan",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "katha",
+      "prompt": "Shri Krishna, dark-complexioned, with a peacock feather in his hair and a yellow pitambar, as charioteer speaking gently to a worried Arjun on the chariot, white horses, Kurukshetra at dawn, soft golden light, no text",
+      "tts": "श्री कृष्ण ने गीता में समझाया: तुम्हारा अधिकार सिर्फ़ कर्म पर है। उसके फल पर कभी नहीं।",
+      "sub": "Shri Krishna ne Gita mein samjhaya: tumhara adhikar sirf karm par hai. Uske phal par kabhi nahi.",
+      "motion": "in",
+      "speaker": "narrator",
+      "chars": ["bhagwan"]
+    },
+    {
+      "beat": "katha",
+      "prompt": "close view of Shri Krishna, dark-complexioned, peacock feather, yellow pitambar, with a calm kind smile, a hand raised gently in blessing, soft golden light, no text",
+      "tts": "फल को अपना मक़सद मत बनाओ, और काम छोड़कर बैठ भी मत जाओ।",
+      "sub": "Phal ko apna maqsad mat banao, aur kaam chhodkar baith bhi mat jao.",
+      "motion": "in",
+      "speaker": "narrator",
+      "chars": ["bhagwan"]
+    },
+    {
+      "beat": "source",
+      "source_line": "Shrimad Bhagavad Gita, Adhyay 2, Shlok 47",
+      "prompt": "an old palm-leaf manuscript beside a diya on a wooden desk, calm warm light, no text, no letters, no writing",
+      "tts": "ये बात श्रीमद् भगवद् गीता के दूसरे अध्याय में है।",
+      "sub": "Shrimad Bhagavad Gita, Adhyay 2, Shlok 47",
+      "motion": "out",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "badlav",
+      "reveal": true,
+      "prompt": "Chintu snuggled under his woollen blanket sleeping peacefully with a small smile, Mummy tucking him in, the desk lamp switched off, soft moonlight, no text",
+      "tts": "ठीक है मम्मी। मैंने तैयारी कर ली है, अब बस अपना सबसे अच्छा दूँगा।",
+      "sub": "Theek hai Mummy. Maine taiyaari kar li hai, ab bas apna sabse accha dunga.",
+      "motion": "in",
+      "animate": "Chintu smiles and closes his eyes, the blanket rises gently",
+      "speaker": "bhakt",
+      "chars": ["bhakt", "saathi"]
+    },
+    {
+      "beat": "badlav",
+      "prompt": "Chintu walking home from school in the afternoon sun with his friend, school bag on his back, both smiling, a leafy street, no text",
+      "tts": "मेरा काम पढ़ना है, फल की चिंता मम्मी की! मैंने सारे सवाल ठीक से हल किए!",
+      "sub": "Mera kaam padhna hai, phal ki chinta Mummy ki! Maine saare sawaal theek se hal kiye!",
+      "motion": "in",
+      "speaker": "bhakt",
+      "chars": ["bhakt"]
+    },
+    {
+      "beat": "sabak",
+      "moral": true,
+      "prompt": "an open notebook with a pencil and a lit diya on a wooden desk, soft golden light, peaceful still life, no text",
+      "tts": "सीख: अपनी मेहनत पूरी करो, नतीजे की चिंता में डर मत पालो।",
+      "sub": "Sabak: apni mehnat poori karo, nateeje ki chinta mein darr mat paalo.",
+      "motion": "in",
+      "speaker": "narrator"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री कृष्ण! किसी इम्तिहान से पहले आपका डर किस बात से कम होता था? लाइक, शेयर, सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna! Kisi imtihaan se pehle aapka darr kis baat se kam hota tha? Like, Share, Subscribe karein.",
+      "speaker": "narrator"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "On the battlefield of Kurukshetra Shri Krishna tells the worried Arjun (Bhagavad Gita 2.47): you have a right to your action alone, never to its fruits; do not make the result your motive, and do not be attached to inaction.",
+      "source": "Shrimad Bhagavad Gita, Adhyay 2, Shlok 47",
+      "sources": [
+        "https://www.holy-bhagavad-gita.org/chapter/2/verse/47",
+        "https://vedabase.io/en/library/bg/2/47/"
+      ]
+    }
+  ],
+  "youtube_title": "Gita ki Seekh: Pariksha ka Darr | परीक्षा का डर | Chintu Kahani 4 #Shorts",
+  "youtube_description": "Bachon ki kahani: paper se pehle Chintu ki neend ud gayi. Tab Mummy ne sunayi Krishna ki woh baat, jo Arjun ne suni thi.\nबच्चों की कहानी: अपनी मेहनत पूरी करो, नतीजे की चिंता में डर मत पालो।\nSource: Shrimad Bhagavad Gita, Adhyay 2, Shlok 47\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi kahaniyon ke liye Like, Share aur Subscribe karein.\n#bhakti #kahani #chintukiseekh #bachonkikahani #gita",
+  "youtube_tags": "bachon ki kahani, बच्चों की कहानी, बच्चों की कहानी हिंदी, bachon ki kahaniyan, moral story in hindi short, chintu ki seekh, चिंटू की सीख, gita ki kahani, krishna arjun, bhagavad gita 2.47",
+  "instagram_caption": "Bachon ki kahani: paper se pehle Chintu ki neend ud gayi... tab Mummy ne sunayi Krishna ki woh baat, jo Arjun ne suni thi (Gita 2.47). Sabak: apni mehnat poori karo, nateeje ki chinta mein darr mat paalo.\n#ChintuKiSeekh #BachonKiKahani #Gita #Krishna",
+  "facebook_caption": "बच्चों की कहानी: चिंटू और गीता की सीख (श्रीमद् भगवद् गीता, अध्याय 2, श्लोक 47)। किसी इम्तिहान से पहले आपका डर किस बात से कम होता था?\nSabak: apni mehnat poori karo, nateeje ki chinta mein darr mat paalo.\n#ChintuKiSeekh #BachonKiKahani #JaiShriKrishna",
+  "characters": {
+    "bhakt": "Chintu, a cute ten-year-old Indian schoolboy in 3D animated style, warm brown skin, neat short black hair, big round expressive brown eyes, a friendly round face, a light blue school shirt",
+    "saathi": "Chintu's mother, a kind Indian woman of about thirty-five in 3D animated style, warm brown skin, black hair in a neat bun, a small red bindi, a gentle smile, a simple green cotton saree",
+    "bhagwan": "Shri Krishna as a gentle charioteer in 3D animated style, a young man, dark-complexioned, big lotus eyes, a peacock feather in his hair, a yellow pitambar, a calm kind smile"
+  },
+  "cast": {
+    "bhagwan": "krishna",
+    "bhakt": "child",
+    "saathi": "female"
+  }
+}
