@@ -959,3 +959,4 @@
 - 2026-12-21-jab-09-duryodhan-krishna-vishwaroop | youtube: https://youtube.com/shorts/RsWuaEqv4WE (public at 2026-12-21T06:30:00.000Z) | facts jab/cinematic, 50 s, made 20 Dec 13:49 IST | social: fb: https://www.facebook.com/reel/1481977473444367 (scheduled 2026-12-21T12:30:00.000Z) | ig: pending 2026-12-21T12:30:00.000Z
 - 2026-12-21-sawaal-11-aalas | claim: 2026-12-21 sawaal by run 50601115800.1 at 2026-12-20T08:32:03.207Z
 - 2026-12-21-sawaal-11-aalas | youtube: https://youtube.com/shorts/pa4zMGMeEhw (public at 2026-12-21T04:30:00.000Z) | facts sawaal/cinematic, 34 s, made 20 Dec 14:02 IST | social: fb: https://www.facebook.com/reel/4600113846870084 (scheduled 2026-12-21T10:00:00.000Z) | ig: pending 2026-12-21T10:00:00.000Z
+- 2026-12-20-sawaal-10-mata-pita-ki-baat | instagram: https://www.instagram.com/reel/DhKo8CSBo0t/
