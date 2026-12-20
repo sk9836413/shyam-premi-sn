@@ -961,3 +961,4 @@
 - 2026-12-21-sawaal-11-aalas | youtube: https://youtube.com/shorts/pa4zMGMeEhw (public at 2026-12-21T04:30:00.000Z) | facts sawaal/cinematic, 34 s, made 20 Dec 14:02 IST | social: fb: https://www.facebook.com/reel/4600113846870084 (scheduled 2026-12-21T10:00:00.000Z) | ig: pending 2026-12-21T10:00:00.000Z
 - 2026-12-20-sawaal-10-mata-pita-ki-baat | instagram: https://www.instagram.com/reel/DhKo8CSBo0t/
 - 2026-12-20-facts-ramayan-22-sharanagat-vrat | instagram: https://www.instagram.com/reel/DhKzKqHhmbE/
+- 2026-12-21-owner-bholenath-baidyanath-dham-darshan-12 | claim: 2026-12-21 owner by run 50630091197.1 at 2026-12-20T13:17:29.932Z
