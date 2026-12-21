@@ -979,3 +979,4 @@
 - 2026-12-22-facts-ramayan-24-shabari-phal | claim: 2026-12-22 facts by run 50733516267.1 at 2026-12-21T06:51:04.907Z
 - 2026-12-22-facts-ramayan-24-shabari-phal | youtube: https://youtube.com/shorts/0ICikTbtLwQ (public at 2026-12-22T06:00:00.000Z) | facts ramayan/illustrated, 36 s, made 21 Dec 12:21 IST | social: fb: https://www.facebook.com/reel/1183280621119904 (scheduled 2026-12-22T11:30:00.000Z) | ig: skipped (paused by the owner on 21 Dec 2026: darshan and Ramayan Reels were flagged on Instagram)
 - 2026-12-21-morning-bhimashankar-jyotirlinga-darshan | claim: 2026-12-21 morning by run 50738165769.1 at 2026-12-21T06:59:33.563Z
+- 2026-12-21-morning-bhimashankar-jyotirlinga-darshan | youtube: https://youtube.com/shorts/S35_AH1zf18 | social: skipped (the YouTube video already existed: posted by an earlier run) | animated 2/4
