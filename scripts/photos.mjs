@@ -72,6 +72,9 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // ---------------------------------------------------------------- time (IST)
 
+/** Photo kinds not posted to Instagram for now (owner, 21 Dec 2026): Suprabhat darshan and Sandhya aarti darshan. */
+export const IG_PAUSED_KINDS = new Set(['darshan', 'aarti']);
+
 export const SLOTS = [
   { n: 1, fb: '06:30', ig: '09:13' },
   { n: 2, fb: '09:00', ig: '10:43' },
@@ -744,6 +747,8 @@ export async function flush({ dryRun = false, now = Date.now(), log = console.lo
     let changed = false;
     for (const p of st.posts) {
       if (!p.ig?.pending || !p.images?.length) continue;
+      // Owner, 21 Dec 2026: darshan posts are paused on Instagram (flagged there); Facebook is unchanged.
+      if (IG_PAUSED_KINDS.has(p.kind)) { p.ig = { skipped: 'paused by the owner on 21 Dec 2026: darshan posts flagged on Instagram' }; changed = true; continue; }
       const at = Date.parse(p.ig.pending);
       if (at - now > IG_EARLY) continue;
       if (now - at > IG_LATE) { p.ig = { skipped: `missed ${p.ig.pending} by over 4 h` }; changed = true; continue; }

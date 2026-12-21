@@ -185,6 +185,16 @@ export function captions(spec) {
   };
 }
 
+/**
+ * Owner, 21 Dec 2026: "Instagram me darshan wale post abhi pause rakho, darshan or Ramayan wale flag ho rahe hain".
+ * Reels whose slug names a darshan (daily darshan series, temple darshan, owner darshan footage) or the Ramayan series
+ * are not posted to Instagram, neither directly nor from the queue; YouTube and Facebook are unchanged. Remove the
+ * pattern (or narrow it) to resume.
+ */
+export const IG_PAUSED = /darshan|ramayan/i;
+export const igPaused = (slug) => IG_PAUSED.test(String(slug || ''));
+export const IG_PAUSE_NOTE = 'paused by the owner on 21 Dec 2026: darshan and Ramayan Reels were flagged on Instagram';
+
 /** Queued Instagram posts in published.md: [{ slug, at, attempts }] not yet published or given up. */
 export function igQueue(text) {
   const queue = new Map();
@@ -497,8 +507,10 @@ async function shortUnsafe({ video, spec, videoUrl, publishAt, fbAt, igAt, noFb 
       ...scheduled,
     }));
   }
-  const igDup = plan.ig === 'reel' && env.IG_USER_ID ? await orNull(igExisting(text.instagram)) : null;
-  if (igDup) r.instagram = igDup;
+  const igOff = igPaused(spec.slug);
+  const igDup = !igOff && plan.ig === 'reel' && env.IG_USER_ID ? await orNull(igExisting(text.instagram)) : null;
+  if (igOff && plan.ig === 'reel') r.instagram = { skipped: IG_PAUSE_NOTE };
+  else if (igDup) r.instagram = igDup;
   else if (plan.ig === 'reel' && env.IG_USER_ID) {
     if (plan.igAt) {
       if (!videoUrl) r.instagram = { error: 'no hosted video_url to publish from later' };
@@ -545,6 +557,7 @@ async function flush({ log, dryRun }) {
     const late = Date.now() - Date.parse(q.at);
     let cell;
     if (late > FLUSH_LATE_MS) cell = `skipped (missed the ${q.at} slot by ${Math.round(late / 3600e3)} h)`;
+    else if (igPaused(q.slug)) cell = `skipped (${IG_PAUSE_NOTE})`;
     else if (dryRun) cell = `dry-run (would publish at ${q.at})`;
     else {
       const specFile = path.join('story', 'published', `${q.slug}.json`);

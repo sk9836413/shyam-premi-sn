@@ -195,3 +195,16 @@ describe('fbVideoResumable', () => {
     assert.equal(r.chunks, 1);
   });
 });
+
+describe('Instagram pause (owner, 21 Dec 2026)', () => {
+  test('darshan and Ramayan Reels are paused on Instagram, others are not', async () => {
+    const { igPaused } = await import('./meta.mjs');
+    for (const s of ['2026-12-21-morning-bhimashankar-jyotirlinga-darshan', '2026-12-18-shyamdaily-khatu-shyam-darshan',
+      '2026-12-21-owner-bholenath-baidyanath-dham-darshan-12', '2026-12-21-facts-ramayan-23-agni-sheetal']) assert.equal(igPaused(s), true, s);
+    for (const s of ['2026-12-21-status-som-pradosh-vrat', '2026-12-21-chintu-04-gita-pariksha', '2026-12-21-sawaal-11-aalas']) assert.equal(igPaused(s), false, s);
+  });
+  test('darshan and aarti photo posts are paused on Instagram', async () => {
+    const { IG_PAUSED_KINDS } = await import('./photos.mjs');
+    assert.ok(IG_PAUSED_KINDS.has('darshan') && IG_PAUSED_KINDS.has('aarti') && !IG_PAUSED_KINDS.has('vichar') && !IG_PAUSED_KINDS.has('festival'));
+  });
+});
