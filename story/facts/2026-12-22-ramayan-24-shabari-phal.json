@@ -1,0 +1,89 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "illustrated",
+  "release": "2026-12-22",
+  "publish_at": "17:00",
+  "topic": "ramayan-24-shabari-phal",
+  "slug": "2026-12-22-facts-ramayan-24-shabari-phal",
+  "title": "Shabari ke phal",
+  "kicker": "Ramayan Tathya 24/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Ram",
+  "style": "warm hand-drawn illustration, clean outlines, soft sunset light, expressive faces, modest respectful framing, no text, no letters, no writing",
+  "hook": "Shabari ji ne Ram ko kaun se phal diye?",
+  "cover": "शबरी के फल",
+  "cover_lines": ["शबरी जी के", "कौन से फल?"],
+  "source": "Valmiki Ramayan, Aranya Kand, Sarga 74",
+  "deity": "Shabari ji / Shri Ram",
+  "summary": "Ramayan Tathya 24/60: Shabari ji ne Pampa ke kinare ke van ke phal Shri Ram ko bhent kiye (Aranya Kand)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of elderly tapasvini Shabari ji with a kind weathered face, simple saffron-white dress, holding a leaf-bowl of forest fruits in both hands, soft golden sunset light, forest hermitage behind her, respectful framing, no text",
+      "tts": "शबरी जी ने श्री राम को कौन से फल दिए थे?",
+      "sub": "Shabari ji ne Shri Ram ko kaun se phal diye the?",
+      "motion": "in",
+      "animate": "soft sunset light shimmers on her face"
+    },
+    {
+      "beat": "fact",
+      "prompt": "elderly tapasvini Shabari ji sweeping the path and serving the disciples of sage Matang outside a simple forest ashram, folded hands, humble and devoted, warm sunset light, respectful framing, no text",
+      "tts": "वाल्मीकि रामायण में शबरी जी मतंग ऋषि के शिष्यों की सेवा करने वाली तपस्विनी हैं।",
+      "sub": "Valmiki Ramayan mein Shabari ji Matang rishi ke shishyon ki seva karne wali tapasvini hain.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Shabari ji gathering fresh forest fruits into a leaf basket on the bank of the Pampa lake, lotus flowers on the water, golden evening light, serene forest, respectful framing, no text",
+      "tts": "उन्होंने पंपा के किनारे से इकट्ठे किए वन के फल श्री राम को भेंट किए।",
+      "sub": "Unhone Pampa ke kinare se ikatthe kiye van ke phal Shri Ram ko bhent kiye.",
+      "motion": "in",
+      "mood": "emotional"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Shabari ji offering a leaf-bowl of forest fruits with folded hands to dark blue-complexioned Shri Ram with a bow, yellow pitambar, golden mukut, and Lakshman ji standing beside him, outside a forest hut, warm sunset light, respectful framing, no text",
+      "tts": "बेर चखकर देने की प्रसिद्ध कथा लोक-मान्यता है, वाल्मीकि रामायण में यह नहीं मिलती।",
+      "sub": "Ber chakhkar dene ki prasiddh katha lok-manyata hai, Valmiki Ramayan mein yeh nahi milti.",
+      "motion": "in",
+      "animate": "soft light glows on the fruits in the leaf-bowl"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Aranya Kand, Sarga 74",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के अरण्यकांड में है।",
+      "sub": "Valmiki Ramayan, Aranya Kand, Sarga 74",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "a leaf-bowl of simple forest fruits beside a brass diya with a steady flame and a few white flowers, serene devotional mood, soft divine light, no text, no letters, no writing",
+      "tts": "प्रभु भेंट का मोल नहीं, भाव देखते हैं।",
+      "sub": "Prabhu bhent ka mol nahi, bhav dekhte hain.",
+      "motion": "in",
+      "animate": "the diya flame flickers softly"
+    },
+    {
+      "endcard": true,
+      "tts": "जय सियाराम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Siyaram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Valmiki Ramayan, Aranya Kand, Sarga 74: Shabari tells Rama (3.74.17, Rashtriya Sanskrita Vidyapeetham translation) 'I have collected and kept for your sake different kinds of forestfood grown on the bank of Pampa'; the verse names no particular fruit. Verse 3.74.14 says the men she served had ascended to heaven on aerial chariots when Rama reached Chitrakuta, and 3.74.11 speaks of her services to her preceptors bearing fruit. The Rama (Ramavarma) commentary on 3.74.17 attributes the tale of her sweet fruits to the Padma Purana. sanskritdocuments.org's prose of Sarga 74 agrees: she has gleaned various forest fruits from the moorlands of Pampa for him, disciples of Sage Matanga are mentioned, and no berries are named.",
+      "source": "Valmiki Ramayan, Aranya Kand, Sarga 74",
+      "sources": ["https://heritage.iitk.ac.in/VRAM/3.74.17", "https://sanskritdocuments.org/sites/valmikiramayan/aranya/sarga74/aranya_74_prose.htm"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 24/60: Shabari ke phal | रामायण तथ्य 24: शबरी के फल #Shorts",
+  "youtube_description": "Ramayan Tathya 24/60: Shabari ji ne Shri Ram ko kaun se phal diye the?\nValmiki Ramayan ke anusaar Shabari ji ne Pampa ke kinare se ikatthe kiye van ke phal Shri Ram ko bhent kiye. Ber chakhkar dene ki katha lok-manyata hai, Valmiki Ramayan mein yeh nahi milti.\nवाल्मीकि रामायण, अरण्यकांड: शबरी जी और श्री राम।\nSource: Valmiki Ramayan, Aranya Kand, Sarga 74\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Siyaram 🙏\n#ramayan #facts #shabari",
+  "youtube_tags": "Shabari ji, शबरी जी, Shri Ram, श्री राम, Pampa, पंपा, Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, अरण्यकांड, Aranya Kand, Ramayan Tathya",
+  "instagram_caption": "Shabari ji ne Shri Ram ko kaun se phal diye the? Valmiki Ramayan ke anusaar unhone Pampa ke kinare se ikatthe kiye van ke phal bhent kiye. Ber chakhkar dene ki katha lok-manyata hai (Aranya Kand, Sarga 74). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiSiyaram #Shabari #RamayanFacts",
+  "facebook_caption": "जय सियाराम 🙏 शबरी जी ने श्री राम को कौन से फल दिए थे?\nवाल्मीकि रामायण, अरण्यकांड का प्रसंग।\nValmiki Ramayan, Aranya Kand, Sarga 74.\n#ShreeRam #JaiShreeRam #Bhakti"
+}
