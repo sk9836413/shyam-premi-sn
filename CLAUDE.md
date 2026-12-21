@@ -46,9 +46,11 @@ are visible to anyone; never print or commit secrets or private data.
   they never mention the practice), Facebook Reels 90 min apart, the Kaggle GPU / Workers AI guards in `scripts/resource-budget.mjs`); never
   raise a cap yourself, change a cron or the scheduler, repo variables or secrets. No fake views, bots or engagement bait.
 - **Instagram / Facebook rules (owner, 21 Dec 2026: the family's plan after the Instagram flag):** from 22 Dec 2026
-  Instagram gets at most 2 Reels a day, one in 06:30-07:30 and one in 19:00-20:30 IST at a minute that changes daily
-  (`scripts/meta.mjs` igSlots / igDue: per slot the best Reel, real footage first; one post a festival a day; no trial
-  Reels); photos go to Instagram only on festivals (`scripts/photos.mjs` igPhotoAllowed). Captions on Instagram and
+  Instagram gets 3 Reels a day (owner: "1 bhakt wala, 1 daily darshan jisme remix ho, 1 tathya wala"), each at a
+  minute that changes daily (`scripts/meta.mjs` igSlots / igDue): the darshan remix 06:30-07:30 (else owner footage or a
+  festival Short), the tathya (facts) Short 12:00-13:00 and the bhakt kahani Short 19:00-20:30 IST; other Shorts and
+  photo posts do not go to Instagram (`scripts/photos.mjs` igPhotoAllowed); one post a festival a day; no trial Reels.
+  The remix and the tathya Short are exempt from the darshan / Ramayan Instagram pause. Captions on Instagram and
   Facebook never carry a forward line ("parivar ko bhejen"), a download or any link, a like / share / follow line or
   the word "Status" (`scripts/fb.mjs` cleanSocial / socialProblems); the Instagram caption opens with the Short's hook
   question when it has one and ends with a question, which the channel also posts as its own first comment (the API

@@ -203,40 +203,43 @@ export function captions(spec) {
 }
 
 /**
- * Instagram: at most 2 Reels a day from IG_PLAN_FROM (owner, 21 Dec 2026, the family's plan after the flag: "roz 2
- * posts, samay badalte raho"). One morning slot 06:30-07:30 IST and one evening slot 19:00-20:30 IST, at a minute that
- * changes every day (igSlots). A Short is queued for the first slot of its day not more than an hour before its own
- * time; when several wait for one slot, `flush` posts the best one (igRank: the owner's real footage first, then the
- * festival Shorts, then the kathas) and skips the others. Facebook and YouTube are unchanged.
+ * Instagram: 3 Reels a day from IG_PLAN_FROM (owner, 21 Dec 2026, after the family's plan: "video 2 nahi 3 rakho, 1
+ * bhakt wala, 1 daily darshan jisme remix ho or 1 tathya wala"). Each slot has its kind and a minute that changes every
+ * day (igSlots): darshan 06:30-07:30 IST (the daily darshan remix; else the owner's real footage or a festival Short),
+ * tathya 12:00-13:00 (the Ramayan / pauranik facts Short) and bhakt 19:00-20:30 (the "Bhakt aur Bhagwan Ki Kahani"
+ * Short, else "Jab Bhagwan ..."). A Short is queued for its kind's slot of its day; any other Short is not posted to
+ * Instagram. When several wait for one slot, `flush` posts the first kind in the slot's list. Facebook and YouTube are
+ * unchanged.
  */
 export const IG_PLAN_FROM = '2026-12-22';
 const IST_MS = 5.5 * 3600e3;
 const istDay = (ms) => new Date(ms + IST_MS).toISOString().slice(0, 10);
 const dayHash = (s) => [...String(s)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+export const igKind = (slug) => String(slug || '').replace(/^\d{4}-\d{2}-\d{2}-/, '').split('-')[0];
 export function igSlots(day) {
   const at = (hh, mm) => Date.parse(`${day}T00:00:00Z`) - IST_MS + (hh * 60 + mm) * 60e3;
   return [
-    { key: 'morning', at: at(6, 30 + (dayHash(`${day}m`) % 61)) },
-    { key: 'evening', at: at(19, dayHash(`${day}e`) % 91) },
+    { key: 'darshan', at: at(6, 30 + (dayHash(`${day}m`) % 61)), kinds: ['darshanremix', 'owner', 'status', 'statusday'] },
+    { key: 'tathya', at: at(12, dayHash(`${day}t`) % 61), kinds: ['facts'] },
+    { key: 'bhakt', at: at(19, dayHash(`${day}e`) % 91), kinds: ['kahani', 'jab'] },
   ];
 }
-/** The slot a Short of time `base` (epoch ms) goes to, not earlier than `now` + 15 min; null = none left that day. */
-export function igSlotFor(base, now = Date.now()) {
-  return igSlots(istDay(base)).find((s) => s.at >= base - 3600e3 && s.at - now > LEAD_MS) || null;
+/** The slot of a Short (its kind's slot on the day of `base`, epoch ms), at least 15 min after `now`; else null. */
+export function igSlotFor(base, now = Date.now(), slug = '') {
+  const s = igSlots(istDay(base)).find((x) => x.kinds.includes(igKind(slug)));
+  return s && s.at - now > LEAD_MS ? s : null;
 }
 /** The slot a queued time belongs to (for flush; also an older queued time): null = outside the plan. */
 export function igSlotOf(atMs) {
-  return igSlots(istDay(atMs)).find((s) => s.at >= atMs - 3600e3) || null;
+  const slots = igSlots(istDay(atMs));
+  return slots.find((s) => s.at === atMs) || slots.find((s) => s.at >= atMs - 3600e3) || null;
 }
 const inPlan = (ms) => istDay(ms) >= IG_PLAN_FROM;
-/** Higher first: real footage, festival Shorts, kathas and facts, the daily Shorts, the rest. */
-export function igRank(slug) {
-  const kind = String(slug || '').replace(/^\d{4}-\d{2}-\d{2}-/, '').split('-')[0];
-  if (kind === 'owner') return 5;
-  if (/^(status|statusday)$/.test(kind)) return 4;
-  if (/^(kahani|facts|jab|kaka|chintu|sawaal|kailash|krishna)$/.test(kind)) return 3;
-  if (/^(morning|evening|eve|noon|kalyug|bhajan)$/.test(kind)) return 2;
-  return 1;
+/** Higher first within a slot (its kinds in order); -1 = not this slot's kind. */
+export function igRank(slug, slot = null) {
+  const kinds = slot?.kinds || igSlots(IG_PLAN_FROM).flatMap((s) => s.kinds);
+  const i = kinds.indexOf(igKind(slug));
+  return i < 0 ? -1 : kinds.length - i;
 }
 /** The question line of a caption (the last line ending in "?"), for the channel's own first comment. */
 export function captionQuestion(caption) {
@@ -250,7 +253,9 @@ export function captionQuestion(caption) {
  * pattern (or narrow it) to resume.
  */
 export const IG_PAUSED = /darshan|ramayan/i;
-export const igPaused = (slug) => IG_PAUSED.test(String(slug || ''));
+// owner, 21 Dec 2026 (the 3-a-day plan): the daily darshan remix and the tathya (Ramayan facts) Short go to Instagram
+export const IG_PAUSE_EXEMPT = new Set(['darshanremix', 'facts']);
+export const igPaused = (slug) => IG_PAUSED.test(String(slug || '')) && !IG_PAUSE_EXEMPT.has(igKind(slug));
 export const IG_PAUSE_NOTE = 'paused by the owner on 21 Dec 2026: darshan and Ramayan Reels were flagged on Instagram';
 
 /** Queued Instagram posts in published.md: [{ slug, at, attempts }] not yet published or given up. */
@@ -569,10 +574,10 @@ async function shortUnsafe({ video, spec, videoUrl, publishAt, fbAt, igAt, noFb 
   if (plan.ig === 'reel' && !igPaused(spec.slug)) {
     const base = istAt(publishAt) || Date.now();
     if (inPlan(base)) {
-      const slot = spec.ig_trial ? null : igSlotFor(base);
+      const slot = spec.ig_trial ? null : igSlotFor(base, Date.now(), spec.slug);
       plan.igAt = slot ? new Date(slot.at).toISOString() : null;
       if (!slot) plan.ig = 'skip';
-      plan.igWhy = spec.ig_trial ? 'no trial Reels (owner, 21 Dec 2026: no duplicate posts)' : slot ? null : 'no Instagram slot left that day (2 a day, owner 21 Dec 2026)';
+      plan.igWhy = spec.ig_trial ? 'no trial Reels (owner, 21 Dec 2026: no duplicate posts)' : slot ? null : 'not one of the 3 daily Instagram Reels (darshan remix, tathya, bhakt kahani; owner 21 Dec 2026)';
     }
   }
   const igOff = igPaused(spec.slug);
@@ -648,19 +653,21 @@ export function igDue(text, now = Date.now(), festivalOf = () => '') {
   for (const q of queue) {
     const key = slotKey(q.at);
     if (key === null) { if (Date.parse(q.at) - now <= FLUSH_AHEAD_MS) out.push(q); continue; }
-    if (key === -1) { out.push({ ...q, skip: 'no Instagram slot left that day (2 a day, owner 21 Dec 2026)' }); continue; }
+    if (key === -1) { out.push({ ...q, skip: 'no Instagram slot (3 a day, owner 21 Dec 2026)' }); continue; }
     if (key - now > FLUSH_AHEAD_MS) continue;
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push({ ...q, at: new Date(key).toISOString() });
   }
   for (const [key, list] of groups) {
-    list.sort((a, b) => igRank(b.slug) - igRank(a.slug));
+    const slot = igSlotOf(key);
+    list.sort((a, b) => igRank(b.slug, slot) - igRank(a.slug, slot));
     let open = !postedSlots.has(key);
     for (const q of list) {
+      if (igRank(q.slug, slot) < 0) { out.push({ ...q, skip: `not the ${slot.key} Reel (3 a day: darshan remix, tathya, bhakt kahani; owner 21 Dec 2026)` }); continue; }
       const fest = festivalOf(q.slug);
       if (fest && postedFest.has(`${istDay(key)}|${fest}`)) { out.push({ ...q, skip: `the ${fest} post is already on Instagram today (one post a subject)` }); continue; }
       if (open && !igPaused(q.slug)) { out.push(q); open = false; if (fest) postedFest.add(`${istDay(key)}|${fest}`); continue; }
-      out.push(igPaused(q.slug) ? q : { ...q, skip: 'another Reel took this Instagram slot (2 a day, owner 21 Dec 2026)' });
+      out.push(igPaused(q.slug) ? q : { ...q, skip: 'another Reel took this Instagram slot (3 a day, owner 21 Dec 2026)' });
     }
   }
   return out.sort((a, b) => Boolean(a.skip) - Boolean(b.skip) || Date.parse(a.at) - Date.parse(b.at));

@@ -200,8 +200,10 @@ describe('Instagram pause (owner, 21 Dec 2026)', () => {
   test('darshan and Ramayan Reels are paused on Instagram, others are not', async () => {
     const { igPaused } = await import('./meta.mjs');
     for (const s of ['2026-12-21-morning-bhimashankar-jyotirlinga-darshan', '2026-12-18-shyamdaily-khatu-shyam-darshan',
-      '2026-12-21-owner-bholenath-baidyanath-dham-darshan-12', '2026-12-21-facts-ramayan-23-agni-sheetal']) assert.equal(igPaused(s), true, s);
-    for (const s of ['2026-12-21-status-som-pradosh-vrat', '2026-12-21-chintu-04-gita-pariksha', '2026-12-21-sawaal-11-aalas']) assert.equal(igPaused(s), false, s);
+      '2026-12-21-owner-bholenath-baidyanath-dham-darshan-12']) assert.equal(igPaused(s), true, s);
+    // the 3-a-day plan (owner, 21 Dec 2026): the remix and the tathya Short are not paused
+    for (const s of ['2026-12-21-status-som-pradosh-vrat', '2026-12-21-chintu-04-gita-pariksha', '2026-12-21-sawaal-11-aalas',
+      '2026-12-21-facts-ramayan-23-agni-sheetal', '2026-12-22-darshanremix-shyam-dadi-darshan']) assert.equal(igPaused(s), false, s);
   });
   test('darshan and aarti photo posts are paused on Instagram', async () => {
     const { IG_PAUSED_KINDS } = await import('./photos.mjs');
@@ -213,46 +215,50 @@ describe('Instagram 2-a-day plan and clean captions (owner, 21 Dec 2026: the fam
   const m = await import('./meta.mjs');
   const { cleanSocial, socialProblems } = await import('./fb.mjs');
   const ist = (s) => Date.parse(`${s}:00+05:30`);
-  test('two slots a day, 06:30-07:30 and 19:00-20:30 IST, a different minute on different days', () => {
+  test('three slots a day: darshan 06:30-07:30, tathya 12:00-13:00, bhakt 19:00-20:30 IST, a different minute on different days', () => {
     const mins = new Set();
     for (let i = 0; i < 14; i++) {
       const d = new Date(Date.parse('2026-12-22') + i * 864e5).toISOString().slice(0, 10);
-      const [a, b] = m.igSlots(d);
+      const [a, t, b] = m.igSlots(d);
       const hm = (x) => new Date(x.at + 5.5 * 3600e3).toISOString().slice(11, 16);
-      assert.ok(hm(a) >= '06:30' && hm(a) <= '07:30' && hm(b) >= '19:00' && hm(b) <= '20:30', `${d} ${hm(a)} ${hm(b)}`);
+      assert.deepEqual([a.key, t.key, b.key], ['darshan', 'tathya', 'bhakt']);
+      assert.ok(hm(a) >= '06:30' && hm(a) <= '07:30' && hm(t) >= '12:00' && hm(t) <= '13:00' && hm(b) >= '19:00' && hm(b) <= '20:30', `${d}`);
       mins.add(hm(a));
     }
     assert.ok(mins.size >= 8);
   });
-  test('a Short goes to the first slot not over an hour before its own time; none left = no Instagram', () => {
+  test('a Short goes to its kind\'s slot (remix, tathya, bhakt kahani); any other Short skips Instagram', () => {
     const now = ist('2026-12-21T18:00');
-    const [mo, ev] = m.igSlots('2026-12-22');
-    assert.equal(m.igSlotFor(ist('2026-12-22T06:00'), now).at, mo.at); // a morning status
-    assert.equal(m.igSlotFor(ist('2026-12-22T17:00'), now).at, ev.at); // an evening katha
-    assert.equal(m.igSlotFor(ist('2026-12-22T21:30'), now), null);
+    const [dm, tt, bk] = m.igSlots('2026-12-22');
+    assert.equal(m.igSlotFor(ist('2026-12-22T06:30'), now, '2026-12-22-darshanremix-shyam-dadi-darshan').at, dm.at);
+    assert.equal(m.igSlotFor(ist('2026-12-22T17:00'), now, '2026-12-22-facts-ramayan-24-shabari-phal').at, tt.at);
+    assert.equal(m.igSlotFor(ist('2026-12-22T13:00'), now, '2026-12-22-kahani-09-draupadi-patta').at, bk.at);
+    assert.equal(m.igSlotFor(ist('2026-12-22T06:00'), now, '2026-12-22-morning-mangalvar-salasar-balaji'), null);
+    assert.equal(m.igSlotFor(ist('2026-12-22T06:30'), ist('2026-12-22T07:30'), '2026-12-22-darshanremix-x'), null); // passed
+    // the remix and the tathya Short are no longer paused on Instagram; other darshan / Ramayan Reels still are
+    assert.ok(!m.igPaused('2026-12-22-darshanremix-shyam-dadi-darshan') && !m.igPaused('2026-12-22-facts-ramayan-24-shabari-phal'));
+    assert.ok(m.igPaused('2026-12-22-owner-bholenath-baidyanath-dham-darshan-12') && m.igPaused('2026-12-22-evening-dwarka-darshan'));
   });
-  test('flush posts one Reel per slot, the best one (real footage first), and skips the rest', () => {
-    const [mo] = m.igSlots('2026-12-22');
-    const at = new Date(mo.at).toISOString();
+  test('flush posts one Reel per slot, its kind first, and skips the rest', () => {
+    const [dm] = m.igSlots('2026-12-22');
+    const at = new Date(dm.at).toISOString();
     const log = [
+      `- 2026-12-22-status-y | youtube: y | social: fb: z | ig: pending ${at}`,
       `- 2026-12-22-morning-x | youtube: y | social: fb: z | ig: pending ${at}`,
-      `- 2026-12-22-status-y | youtube: y | social: fb: z | ig: pending 2026-12-22T00:30:00.000Z`,
-      `- 2026-12-22-owner-z | youtube: y | social: fb: z | ig: pending ${at}`,
+      `- 2026-12-22-darshanremix-z | youtube: y | social: fb: z | ig: pending ${at}`,
     ].join('\n');
-    const due = m.igDue(log, mo.at - 5 * 60e3);
-    assert.deepEqual(due.filter((q) => !q.skip).map((q) => q.slug), ['2026-12-22-owner-z']);
-    assert.equal(due.filter((q) => q.skip).length, 2);
-    // the slot already has its Reel: nothing more
-    const later = m.igDue(`${log}\n- 2026-12-22-owner-z | instagram: https://www.instagram.com/reel/a/`, mo.at - 60e3);
+    const due = m.igDue(log, dm.at - 5 * 60e3);
+    assert.deepEqual(due.filter((q) => !q.skip).map((q) => q.slug), ['2026-12-22-darshanremix-z']);
+    assert.match(due.find((q) => q.slug === '2026-12-22-morning-x').skip, /not the darshan Reel/);
+    const later = m.igDue(`${log}\n- 2026-12-22-darshanremix-z | instagram: https://www.instagram.com/reel/a/`, dm.at - 60e3);
     assert.equal(later.filter((q) => !q.skip).length, 0);
-    // before the plan: as before
     const old = m.igDue('- 2026-12-20-morning-a | social: ig: pending 2026-12-20T01:00:00.000Z', Date.parse('2026-12-20T00:50:00Z'));
     assert.deepEqual(old.map((q) => [q.slug, Boolean(q.skip)]), [['2026-12-20-morning-a', false]]);
   });
   test('one post a festival a day', () => {
-    const [mo, ev] = m.igSlots('2026-12-22');
-    const log = `- 2026-12-22-status-a | x | ig: pending ${new Date(mo.at).toISOString()}\n- 2026-12-22-status-a | instagram: https://www.instagram.com/reel/a/\n- 2026-12-22-statusday-b | x | ig: pending ${new Date(ev.at).toISOString()}`;
-    const due = m.igDue(log, ev.at - 60e3, () => 'Pradosh');
+    const [dm, , bk] = m.igSlots('2026-12-22');
+    const log = `- 2026-12-22-status-a | x | ig: pending ${new Date(dm.at).toISOString()}\n- 2026-12-22-status-a | instagram: https://www.instagram.com/reel/a/\n- 2026-12-22-kahani-b | x | ig: pending ${new Date(bk.at).toISOString()}`;
+    const due = m.igDue(log, bk.at - 60e3, () => 'Pradosh');
     assert.match(due[0].skip, /already on Instagram today/);
   });
   test('captions: no forward, download, like-share-follow line, link or "Status"; the photo credit stays; a hook question first', () => {

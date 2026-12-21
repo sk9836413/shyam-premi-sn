@@ -77,8 +77,9 @@ export const IG_PAUSED_KINDS = new Set(['darshan', 'aarti']);
  *  posts are Reels (scripts/meta.mjs igSlots); a photo goes to Instagram only on a festival (the festival post).
  *  Facebook is unchanged. */
 export const IG_PHOTO_FROM = '2026-12-22';
-export const IG_PHOTO_NOTE = 'Instagram: 2 Reels a day, photos only on festivals (owner, 21 Dec 2026)';
-export const igPhotoAllowed = (kind, date) => date < IG_PHOTO_FROM || kind === 'festival';
+export const IG_PHOTO_NOTE = 'Instagram: 3 Reels a day, no photo posts (owner, 21 Dec 2026)';
+// owner, 21 Dec 2026 (later): 3 Reels a day (darshan remix, tathya, bhakt kahani) and no photo post on Instagram
+export const igPhotoAllowed = (kind, date) => date < IG_PHOTO_FROM;
 
 export const SLOTS = [
   { n: 1, fb: '06:30', ig: '09:13' },
