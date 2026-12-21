@@ -975,3 +975,4 @@
 - 2026-12-21-status-som-pradosh-vrat-trial | instagram: error POST /17841461312171290/media_publish: An unexpected error has occurred. Please retry your request later. (code 2)
 - 2026-12-21-morning-bhimashankar-jyotirlinga-darshan | claim: 2026-12-21 morning by run 50723151930.1 at 2026-12-21T04:33:03.128Z
 - 2026-12-21-evening-salasar-balaji-emotional | claim: 2026-12-21 evening by run 50733516267.1 at 2026-12-21T05:58:05.596Z
+- 2026-12-21-evening-salasar-balaji-emotional | youtube: https://youtube.com/shorts/9UdBWmiSuso (public at 2026-12-22T04:00:00.000Z) | social: fb: https://www.facebook.com/reel/1753552059493632 (scheduled 2026-12-21T13:00:00.000Z) | ig: pending 2026-12-21T13:30:00.000Z | animated 1/3

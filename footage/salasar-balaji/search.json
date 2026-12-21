@@ -1,7 +1,7 @@
 {
   "temple": "salasar-balaji",
   "name": "Salasar Balaji Dham, Churu",
-  "searched": "2026-11-06",
+  "searched": "2026-12-21",
   "candidates": 6,
   "usable": 0,
   "saved": 0,
@@ -10,13 +10,7 @@
     "licence not allowed (SA/NC/ND/GFDL...)": 2
   },
   "openverse": {
-    "query": "Salasar Balaji",
-    "results": 1,
-    "result_count": 1,
-    "usable": 0,
-    "rejected": {
-      "title does not name the temple": 1
-    },
+    "error": "openverse off: rate limited for 36622 s",
     "saved": 0
   },
   "files": []

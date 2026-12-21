@@ -1,0 +1,62 @@
+{
+  "slug": "2026-12-21-evening-salasar-balaji-emotional",
+  "title": "Salasar Balaji Dham Darshan",
+  "kicker": "Churu · Rajasthan",
+  "playlist": "Hanuman ji ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "hook_style": "emotional",
+  "temple": "salasar-balaji",
+  "hook": "Sab chhod dein, Salasar Balaji nahi",
+  "cover": "सालासर बालाजी",
+  "scenes": [
+    {
+      "prompt": "Close-up of the Salasar Balaji murti, Hanuman ji with a beard and moustache, orange-vermilion face with large calm eyes, silver crown, marigold garlands, in a dark sanctum lit only by many small brass diyas, deep shadows, warm golden glow, centred",
+      "tts": "सब साथ छोड़ दें… पर सालासर बालाजी नहीं छोड़ते।",
+      "sub": "Sab saath chhod dein… par Salasar Balaji nahi chhodte.",
+      "mood": "emotional",
+      "motion": "in",
+      "deity": true,
+      "hero": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the diya flames flicker softly and the warm golden glow gently pulses"
+    },
+    {
+      "prompt": "Salasar Balaji Dham temple in Churu, Rajasthan, a dark quiet sanctum with the orange-vermilion bearded Hanuman ji murti, brass diyas glowing, marigold petals on the floor, devotional and calm",
+      "tts": "चूरू का सालासर धाम। दाढ़ी-मूँछ वाले हनुमान जी।",
+      "sub": "Churu ka Salasar Dham. Daadhi-moochh wale Hanuman ji.",
+      "motion": "pan",
+      "real": true,
+      "deity": true,
+      "animate": "the diya flames flicker softly, a few marigold petals drift slowly, the warm glow gently pulses"
+    },
+    {
+      "prompt": "A devotee man with folded hands and closed eyes sitting before a brass diya and a small Hanuman ji murti in a dark temple, soft golden light on his face, tears of relief, quiet and peaceful, small diyas glowing around",
+      "tts": "थके मन से एक दीया जलाओ… और जय बालाजी कहो।",
+      "sub": "Thake man se ek diya jalao… aur Jai Balaji kaho.",
+      "mood": "emotional",
+      "motion": "in",
+      "animate": "the diya flames flicker softly, a thin line of incense smoke rises slowly, the man breathes gently",
+      "video": "clips/2.mp4"
+    },
+    {
+      "endcard": true,
+      "tts": "जय बजरंगबली! अच्छा लगे तो लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें। जय सालासर बालाजी!",
+      "sub": "Jai Bajrangbali! Achha lage to Like, Share aur Shyam Premi SN ko Subscribe karein. Jai Salasar Balaji!"
+    }
+  ],
+  "youtube_title": "Sab Chhode Salasar Balaji Darshan | सब छोड़ें, सालासर बालाजी दर्शन #Shorts",
+  "youtube_description": "Salasar Balaji Dham Darshan, Churu, Rajasthan: jab koi saath na de, Balaji ka sahara. Daadhi-moochh wale Hanuman ji ka dham.\nसालासर बालाजी धाम दर्शन, चूरू। जब कोई साथ न दे, तब बालाजी का सहारा 🙏\nजय बजरंगबली, जय सालासर बालाजी।\nJai Shree Shyam 🙏\nYeh sabhi drishya AI se bani sanketik chitra hain.\nVideo pasand aaye to like, share aur subscribe karein.\n#SalasarBalaji #Hanuman #JaiBajrangbali #Churu",
+  "youtube_tags": "Salasar Balaji, सालासर बालाजी, Salasar Balaji Dham, सालासर बालाजी धाम, Salasar Balaji darshan, सालासर बालाजी दर्शन, Hanuman ji darshan, हनुमान जी, Churu Rajasthan, Balaji mandir, Jai Salasar Balaji, Jai Bajrangbali",
+  "instagram_caption": "Sab saath chhod dein… par Salasar Balaji nahi chhodte 🙏 Churu ka Salasar Dham.\nThake man se ek diya jalaiye, Jai Balaji kahiye.\nVideo achha lage to like, share aur follow karein.\n#SalasarBalaji #Hanuman #JaiBajrangbali #Churu #Rajasthan",
+  "facebook_caption": "जय बजरंगबली 🙏 जब मन थक जाए, तब आप किस मंदिर में जाकर सुकून पाते हैं?\nराजस्थान के चूरू में सालासर बालाजी धाम के दर्शन, दाढ़ी-मूँछ वाले हनुमान जी।\n#Hanuman #SalasarBalaji #JaiBajrangbali",
+  "music": {
+    "id": "cc-veena-kiravani-alapana-1",
+    "mood": "calm",
+    "title": "Veena alapana in Kiravani (L. Ramakrishnan), part 1",
+    "licence": "Public Domain Dedication (excerpt, loudness-normalised; Internet Archive)",
+    "licence_url": "https://creativecommons.org/licenses/publicdomain/",
+    "attribution": null,
+    "reused": false
+  }
+}
