@@ -971,3 +971,4 @@
 - 2026-12-21-status-som-pradosh-vrat | instagram: https://www.instagram.com/reel/DhLmpw4z_-t/
 - 2026-12-21-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 21 Dec 01:08 IST
 - 2026-12-21-owner-bholenath-baidyanath-dham-darshan-12 | instagram: https://www.instagram.com/reel/DhMVAUCoQOo/
+- 2026-12-21-status-som-pradosh-vrat-trial | instagram: error POST /17841461312171290/media_publish: An unexpected error has occurred. Please retry your request later. (code 2)
