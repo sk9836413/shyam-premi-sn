@@ -7365,6 +7365,91 @@
     "added": "2026-12-20"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-guha-ganga-paar",
+   "p": 2,
+   "deity": "ram",
+   "name": "Nishadraj Guha aur Ram",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "hook": "Guha ne Ram ko Ganga paar karaya",
+   "hook_hi": "निषादराज गुह ने राम को गंगा पार कराया",
+   "angle": "Valmiki Ayodhya Kand: Ram, Sita and Lakshman reach the Ganga; Nishadraj Guha, the boatman king, offers his boats and his service; Ram accepts and is ferried across. The point is the bhakt's seva, told from the text.",
+   "cite": {
+    "work": "TODO: verify (likely Valmiki Ramayan, Ayodhya Kand, Guha prasang)",
+    "ref": "TODO: verify (sarga number)"
+   },
+   "sources": [],
+   "keywords": [
+    "guha ram",
+    "nishad raj"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-21",
+    "refs": [
+     "https://youtube.com/shorts/_cFkN95gE-o"
+    ],
+    "added": "2026-12-21"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-hanuman-shivling-kahan",
+   "p": 2,
+   "deity": "shiv",
+   "name": "Rameshwaram ka Shivling",
+   "playlist": "12 Jyotirlinga",
+   "label": "tradition",
+   "hook": "Hanuman ka laaya shivling kahan gaya?",
+   "hook_hi": "हनुमान जी का लाया शिवलिंग कहाँ गया?",
+   "angle": "Rameshwaram sthal-katha, a tradition and not Valmiki: before Lanka, Ram and Sita make a sand Shivling; Hanuman is sent to Kailash for another and arrives late. Tell the local variants of where Hanuman's linga was placed, as parampara.",
+   "cite": {
+    "work": "TODO: verify (likely Skanda Purana or the Rameshwaram sthal-purana tradition)",
+    "ref": "TODO: verify (adhyay / sthal-purana chapter)"
+   },
+   "sources": [],
+   "keywords": [
+    "rameshwaram shivling",
+    "hanuman shivling"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-21",
+    "refs": [
+     "https://youtube.com/shorts/kXVDWzM9tIw"
+    ],
+    "added": "2026-12-21"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-sheetla-basoda-kyun",
+   "p": 2,
+   "deity": "devi",
+   "name": "Sheetla Mata ka basoda",
+   "playlist": "Maa Durga aur Devi ki Kathayein",
+   "label": "tradition",
+   "kind": "lokdevta",
+   "hook": "Sheetla Maa ko basoda kyun chadhta?",
+   "hook_hi": "शीतला माँ को बासी भोग क्यों चढ़ता है?",
+   "angle": "Sheetla Ashtami tradition: the goddess is offered cold, one-day-old food (basoda) and the household avoids lighting a fire that day. Tell the folk reason as the tradition gives it; no health claim, no cure promise.",
+   "cite": {
+    "work": "TODO: verify (likely Skanda Purana Sheetla katha, or lok parampara)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "sheetla basoda",
+    "sheetla ashtami"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-21",
+    "refs": [
+     "https://youtube.com/shorts/JxLfizzy0Ek"
+    ],
+    "added": "2026-12-21"
+   },
+   "status": "idea"
   }
  ]
 }
