@@ -986,3 +986,4 @@
 - 2026-12-22-kahani-09-draupadi-patta | youtube: https://youtube.com/shorts/VK-pMXXJr9Y (public at 2026-12-22T05:30:00.000Z) | facts kahani/3d, 66 s, made 21 Dec 13:55 IST | social: fb: https://www.facebook.com/reel/976440225399663 (scheduled 2026-12-22T12:30:00.000Z) | ig: pending 2026-12-22T12:30:00.000Z
 - 2026-12-21-sawaal-11-aalas | instagram: https://www.instagram.com/reel/DhNNpXOBxU9/
 - 2026-12-21-facts-ramayan-23-agni-sheetal | instagram: https://www.instagram.com/reel/DhNX84eKvSB/ (question comment posted)
+- 2026-12-21-jab-09-duryodhan-krishna-vishwaroop | instagram: https://www.instagram.com/reel/DhNe1R0odDv/ (question comment posted)
