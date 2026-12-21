@@ -1,0 +1,185 @@
+{
+  "format": "facts",
+  "series": "kahani",
+  "variant": "kahani",
+  "slot": "kahani",
+  "art": "3d",
+  "release": "2026-12-22",
+  "publish_at": "18:00",
+  "topic": "kahani-09-draupadi-patta",
+  "slug": "2026-12-22-kahani-09-draupadi-patta",
+  "title": "Draupadi ka Akshay Patra",
+  "kicker": "Bhakt Kahani 9",
+  "playlist": "Bhakt aur Bhagwan Ki Kahani",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "bed": "devotional",
+  "style": "soft 3D animated family-film look of our own design, rounded friendly characters with big expressive eyes and gentle smiles, warm cinematic golden light, cozy traditional Indian forest hermitage and river setting, no text, no letters, no writing",
+  "hook": "Draupadi aur Krishna ka akshay patra",
+  "cover": "द्रौपदी का अक्षय पात्र",
+  "source": "Mahabharat, Van Parva (Durvasa prasang)",
+  "deity": "Krishna / Draupadi",
+  "summary": "Bhakt Kahani 9: Draupadi ka patra khali tha, Durvasa rishi aaye; Krishna ne bacha patta khaya; sabak: sachchi pukaar (Mahabharat, Van Parva)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "warm close-up portrait of Draupadi in a simple forest-exile saree, holding a copper akshay patra with a single green leaf inside and looking at it with hopeful eyes, soft golden light, forest hut behind her, no text",
+      "tts": "द्रौपदी के पात्र में बचे पत्ते से कृष्ण ने दुर्वासा ऋषि को तृप्त किया!",
+      "sub": "Draupadi ke patra ke bache patte se Krishna ne Durvasa ko tript kiya!",
+      "motion": "in",
+      "animate": "the leaves in the background sway gently and soft light glows on the copper vessel",
+      "speaker": "narrator",
+      "chars": [
+        "bhakt"
+      ],
+      "video": "clips/0.mp4"
+    },
+    {
+      "beat": "bhakt",
+      "prompt": "Draupadi serving food with love to the Pandava family outside a simple forest hut, a copper akshay patra beside her, warm morning light, no text",
+      "tts": "वनवास में द्रौपदी सबको प्यार से खिलाती थीं। अक्षय पात्र उनके खाने तक ही भरा रहता था।",
+      "sub": "Vanvaas mein Draupadi sabko pyaar se khilati thin. Akshay patra unke khane tak hi bhara rehta tha.",
+      "motion": "pan",
+      "speaker": "narrator",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "beat": "bhakt",
+      "speaker": "bhakt",
+      "chars": [
+        "bhakt"
+      ],
+      "prompt": "Draupadi smiling warmly at the door of the forest hut, one hand raised in welcome, a copper akshay patra at her side, soft daylight, no text",
+      "tts": "आइए, सब पहले भोजन कर लीजिए!",
+      "sub": "Aaiye, sab pehle bhojan kar lijiye!",
+      "motion": "in"
+    },
+    {
+      "beat": "bhog",
+      "prompt": "Durvasa rishi with his disciples arriving at the forest hut, dignified saffron robes and a staff, Draupadi bowing with folded hands, the copper patra empty and clean beside her, no text",
+      "tts": "उसी दिन, खाने के बाद, दुर्वासा ऋषि अपने शिष्यों के साथ आ गए। पात्र ख़ाली था।",
+      "sub": "Usi din, khane ke baad, Durvasa rishi apne shishyon ke saath aa gaye. Patra khaali tha.",
+      "motion": "in",
+      "speaker": "narrator",
+      "chars": [
+        "bhakt",
+        "saathi"
+      ]
+    },
+    {
+      "beat": "bhog",
+      "speaker": "bhakt",
+      "chars": [
+        "bhakt"
+      ],
+      "prompt": "Draupadi alone beside the empty copper patra, eyes closed and hands folded in sincere prayer, a worried but trusting face, dusk light in the forest, no text",
+      "tts": "हे कृष्ण, इस संकट में मेरी लाज रख लो!",
+      "sub": "He Krishna, is sankat mein meri laaj rakh lo!",
+      "motion": "out",
+      "mood": "emotional"
+    },
+    {
+      "beat": "pariksha",
+      "speaker": "bhagwan",
+      "chars": [
+        "bhagwan",
+        "bhakt"
+      ],
+      "prompt": "dark-complexioned Shri Krishna in a yellow dhoti with a peacock feather, appearing before Draupadi with a gentle smile, soft golden divine glow, forest hut, no text",
+      "tts": "बहन, मुझे बहुत भूख लगी है। कुछ खिलाओ!",
+      "sub": "Behan, mujhe bahut bhookh lagi hai. Kuch khilao!",
+      "motion": "in"
+    },
+    {
+      "beat": "pariksha",
+      "prompt": "Shri Krishna, dark-complexioned, looking into the copper akshay patra and picking up a single green leaf stuck at its rim, Draupadi watching with wonder, warm golden light, no text",
+      "tts": "कृष्ण ने पात्र देखा। किनारे पर साग का एक पत्ता चिपका था।",
+      "sub": "Krishna ne patra dekha. Kinare par saag ka ek patta chipka tha.",
+      "motion": "in",
+      "animate": "the golden glow around the copper vessel pulses softly and the leaf trembles slightly",
+      "speaker": "narrator",
+      "chars": [
+        "bhagwan",
+        "bhakt"
+      ],
+      "video": "clips/6.mp4"
+    },
+    {
+      "beat": "payoff",
+      "reveal": true,
+      "prompt": "dark-complexioned Shri Krishna lovingly eating the green leaf with a peaceful smile, Draupadi with folded hands and tears of joy, radiant golden light filling the hut, no text",
+      "tts": "भगवान ने प्रेम से वह पत्ता खाया, और बोले, मैं तृप्त हो गया!",
+      "sub": "Bhagwan ne prem se woh patta khaya, aur bole, main tript ho gaya!",
+      "motion": "in",
+      "animate": "soft golden light glows gently around Krishna and the leaf at his hand",
+      "speaker": "narrator",
+      "chars": [
+        "bhagwan",
+        "bhakt"
+      ],
+      "video": "clips/7.mp4"
+    },
+    {
+      "beat": "payoff",
+      "speaker": "saathi",
+      "chars": [
+        "saathi"
+      ],
+      "prompt": "Durvasa rishi and his disciples at the river bank after bathing, touching their stomachs in surprise, dignified and calm, soft evening light on the water, no text",
+      "tts": "अरे, नदी पर ही पेट भर गया! अब भोजन कैसे करेंगे?",
+      "sub": "Arre, nadi par hi pet bhar gaya! Ab bhojan kaise karenge?",
+      "motion": "pan"
+    },
+    {
+      "beat": "source",
+      "source_line": "Mahabharat, Van Parva (Durvasa prasang)",
+      "prompt": "a peaceful forest clearing by a river at sunrise, a simple hermitage hut with a copper vessel by its door, soft pink sky, calm and devotional, no text, no letters, no writing",
+      "tts": "यह प्रसंग महाभारत के वन पर्व के कई पाठों में आता है।",
+      "sub": "Mahabharat, Van Parva (Durvasa prasang)",
+      "motion": "out",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "sabak",
+      "moral": true,
+      "prompt": "a copper vessel holding a single green leaf beside a glowing diya and a marigold flower, soft warm light, peaceful devotional still life, no text",
+      "tts": "सीख: संकट में सच्ची पुकार हो तो भगवान छोटे से दाने से भी लाज रख लेते हैं।",
+      "sub": "Sabak: sankat mein sachchi pukaar ho to Bhagwan chhote se daane se bhi laaj rakh lete hain.",
+      "motion": "in",
+      "speaker": "narrator"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री कृष्ण! मुश्किल समय में आप भगवान का कौन सा नाम लेते हैं? ऐसी भक्त कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+      "sub": "Jai Shri Krishna! Mushkil samay mein aap Bhagwan ka kaun sa naam lete hain? Like, Share, Subscribe karein.",
+      "speaker": "narrator"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Mahabharat's Van Parva, the Pandavas' sun-given vessel stayed full only until Draupadi had eaten. Durvasa arrived with his disciples after that; Draupadi prayed to Krishna, who asked for food, found a small bit of food stuck in the vessel (a particle of rice and vegetable in the Ganguli translation; some retellings say a leaf of greens) and ate it. The sages bathing at the river felt completely full and left without returning.",
+      "source": "Mahabharat, Van Parva (Durvasa prasang)",
+      "sources": [
+        "https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc7544.html",
+        "https://en.wikipedia.org/wiki/Akshaya_Patra"
+      ]
+    }
+  ],
+  "youtube_title": "Krishna aur bhakt ki kahani: Draupadi ka Patra | द्रौपदी का अक्षय पात्र | Bhakt Kahani 9 #Shorts",
+  "youtube_description": "Krishna aur bhakt ki kahani: Draupadi ka akshay patra khaali tha aur Durvasa rishi aa gaye. Tab Krishna ne kya kiya?\nद्रौपदी का अक्षय पात्र: संकट में सच्ची पुकार हो तो भगवान छोटे से दाने से भी लाज रख लेते हैं।\nSource: Mahabharat, Van Parva (Durvasa prasang)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi bhakt kathaon ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#bhakti #kahani #krishna #draupadi",
+  "youtube_tags": "Krishna aur bhakt ki kahani, कृष्ण और भक्त की कहानी, Krishna bhakt ki kahani, Draupadi akshay patra, द्रौपदी अक्षय पात्र, Durvasa Krishna katha, दुर्वासा कृष्ण कथा, bhakt aur bhagwan ki kahani, भक्त और भगवान की कहानी, Mahabharat katha, Krishna bhakti ki kahani",
+  "instagram_caption": "Krishna aur bhakt ki kahani: Draupadi ke patra ke bache patte se Krishna ne Durvasa ko tript kiya! Mahabharat ke Van Parva ka prasang: sankat mein sachchi pukaar ho to Bhagwan laaj rakh lete hain.\nJai Shri Krishna 🙏\n#Krishna #Draupadi #Bhakti #BhaktKahani",
+  "facebook_caption": "जय श्री कृष्ण 🙏 कृष्ण और भक्त की कहानी: द्रौपदी के अक्षय पात्र का यह प्रसंग आपने सुना है?\nमहाभारत के वन पर्व में दुर्वासा ऋषि आए, पात्र ख़ाली था, और कृष्ण ने पुकार सुनी।\nSabak: sankat mein sachchi pukaar ho to Bhagwan chhote se daane se bhi laaj rakh lete hain.\n#JaiShriKrishna #Bhakti #BhaktKahani",
+  "characters": {
+    "bhakt": "Draupadi, a graceful rounded woman with big kind eyes, long dark braided hair, a simple faded blue forest-exile saree, a small red bindi",
+    "bhagwan": "Shri Krishna, a graceful dark-complexioned young man with big gentle eyes, a peacock feather in his hair, yellow dhoti, soft golden divine glow",
+    "saathi": "Durvasa rishi, a dignified tall elderly sage with a long grey beard and matted hair, saffron robes, a rudraksha mala and a wooden staff"
+  },
+  "cast": {
+    "bhakt": "female",
+    "bhagwan": "krishna",
+    "saathi": "old-male"
+  }
+}
