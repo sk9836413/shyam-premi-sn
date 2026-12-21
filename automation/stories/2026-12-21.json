@@ -21,17 +21,18 @@
       "type": "video",
       "source": "2026-12-21-status-som-pradosh-vrat",
       "fb": {
-        "claim": {
-          "run": "50730092601.1",
-          "at": "2026-12-21T04:44:38.196Z"
-        }
+        "id": "1160404600200517",
+        "at": "2026-12-21T04:44:56.089Z"
       },
       "ig": {
-        "claim": {
-          "run": "50730092601.1",
-          "at": "2026-12-21T04:44:38.196Z"
-        }
-      }
+        "id": "18158675221548275",
+        "at": "2026-12-21T04:45:56.121Z"
+      },
+      "seconds": {
+        "source": 20,
+        "story": 20
+      },
+      "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-21-video.mp4"
     }
   ]
 }
