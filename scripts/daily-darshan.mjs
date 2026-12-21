@@ -689,6 +689,14 @@ export function buildRemixSpec(date, { outDir = path.join(ROOT, 'story', 'daily-
     } else {
       sc.prompt = p.prompt || t.pictures.lead[0].prompt;
       sc.image = posix(path.relative(outDir, path.join(root, 'brand', 'photo-bank', p.dir || t.bank, `${p.file}.jpg`)));
+      // Motion (owner, 21 Dec 2026: "slideshow band", the second Kaggle account's GPU): an AI temple picture of the bank
+      // (never a still or photo of the owner's, never Khatu Shyam ji's face) becomes a 5 s Wan 2.2 clip
+      // (animate/kaggle.mjs, SPS_SLOT=darshan); without the clip the renderer keeps the still with its camera move.
+      if (remixAnimatable(path.join(root, 'brand', 'photo-bank', p.dir || t.bank, `${p.file}.json`))) {
+        sc.animate = REMIX_MOTION;
+        sc.motion_prompt = remixMotionPrompt(sc.prompt);
+        sc.video = 'clip'; // the file is named after the scene's final place (below)
+      }
     }
     return sc;
   });
@@ -705,6 +713,8 @@ export function buildRemixSpec(date, { outDir = path.join(ROOT, 'story', 'daily-
     wish: k.wish, subPill: null, commentPill: null,
     extra: { deity: `${k.deity}; ${r.deity}; ${d.deity}`, daily_darshan: REMIX_SLOT, slot: REMIX_SLOT, publish_at: DAILY_DARSHAN_AT[REMIX_SLOT], no_bhajan: true, title_name: name.en },
   });
+  // animate/kaggle.mjs names a clip after the scene's index in the spec (compose may reorder the scenes)
+  spec.scenes.forEach((sc, j) => { if (sc.video) sc.video = `clips/${date}-${REMIX_SLOT}/${j}.mp4`; });
   spec.look = LOOKS[n % LOOKS.length];
   const pics = parts.map((x) => x.pic);
   const aiLine = /Chitra AI dwara banaye gaye hain \(sanketik\)\.?/;
@@ -723,6 +733,24 @@ export function buildRemixSpec(date, { outDir = path.join(ROOT, 'story', 'daily-
     spec.instagram_caption = ig.join('\n');
   }
   return spec;
+}
+
+/** Temple-detail motion of a remix clip: light, flame, cloth and petals only; the sacred objects never change. */
+/** The full Wan 2.2 prompt of a remix clip: the picture without any face wording, a slow push-in, and a hard guard
+ *  that no face, person or figure ever appears (sati-temple rule: darshan of the shrine only). */
+export function remixMotionPrompt(prompt) {
+  const scene = String(prompt || '').replace(/,?\s*the deity's face[^.]*$/i, '').replace(/,?\s*(a red bindi and a gold nath|a red bindi|a gold nath)/gi, '').trim();
+  return `${scene}. The camera slowly and smoothly dollies in, steady and continuous, no cut, no shake. Motion: ${REMIX_MOTION}. ` +
+    'Only the light, the flames, the cloth and the petals move; the trishul, the altar and the shrine stay perfectly still and keep their shape. ' +
+    'No face, no person, no figure and no hands appear at any time. Photorealistic temple detail, warm diya light, smooth natural motion';
+}
+export const REMIX_MOTION = 'diya flames flicker softly, the red chunari ripples gently in a light breeze, a few marigold petals drift down, warm light shimmers on the silver and gold';
+/** A bank picture made by AI for the bank (its .json: ai true, not sent by the owner): may become a motion clip. */
+export function remixAnimatable(metaFile) {
+  try {
+    const m = JSON.parse(fs.readFileSync(metaFile, 'utf8'));
+    return m.ai === true && m.source !== 'owner-sent' && !m.from;
+  } catch { return false; }
 }
 
 /** The picture line of a Short with some real photos (numbers 1-based) among AI pictures. */

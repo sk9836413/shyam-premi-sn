@@ -61,9 +61,11 @@ const CODE = S2V ? path.join(DIR, 'kaggle', 's2v_kernel.py') : MOVIE ? path.join
   : FRAMES ? path.join(DIR, 'kaggle', 'frames_kernel.py') : path.join(DIR, 'kaggle', 'animate.py');
 // Every GPU kernel of both channels (one Kaggle account): `lock` waits while any other one runs.
 // (facts: the "pauranik facts" Short, scripts/facts.mjs; loop: the bhajan loop / veer Shorts, scripts/loop.mjs)
-const ALL_KERNELS = [...['morning', 'evening', 'noon', 'status', 'daily', 'facts', 'loop'].map((x) => `sps-animate-${x}`), 'sps-tts-long',
+// (darshan: the daily darshan remix's motion clips and its picture top-up, on the second Kaggle account; listing them
+// here only makes `lock` wait for them there)
+const ALL_KERNELS = [...['morning', 'evening', 'noon', 'status', 'daily', 'facts', 'loop', 'darshan'].map((x) => `sps-animate-${x}`), 'sps-tts-long',
   'sps-char-shyam', 'sps-char-epifive', 'sps-char-anim', 'sps-pilot-s2v', 'sps-movie', 'sps-kalyug', 'sps-kailash', 'sps-krishna-pov', 'sps-music',
-  ...['morning', 'evening', 'noon', 'status', 'long', 'photos', 'veo', 'pilot', 'facts', 'loop'].map((x) => `sps-frames-${x}`)];
+  ...['morning', 'evening', 'noon', 'status', 'long', 'photos', 'veo', 'pilot', 'facts', 'loop', 'darshan'].map((x) => `sps-frames-${x}`)];
 const stateOf = (out) => (out.match(/status "(?:KernelWorkerStatus\.)?(\w+)"/i)?.[1] || '').toUpperCase();
 const args = process.argv.slice(2);
 const cmd = args[0] || 'status';
@@ -208,6 +210,8 @@ const CAMERA = {
   pan: 'the camera slowly tracks sideways', still: 'locked-off camera on a tripod',
 };
 export function motionPrompt(s) {
+  // a scene's own full motion prompt (the daily darshan remix's temple details: no face, no figure) wins
+  if (typeof s.motion_prompt === 'string' && s.motion_prompt.trim()) return s.motion_prompt.trim();
   const deity = DEITY(s);
   // A murti is a sacred statue: only a straight push-in (or a still camera), so the face never slides or turns.
   const cam = CAMERA[deity && s.motion !== 'still' ? 'in' : s.motion] || CAMERA.in;

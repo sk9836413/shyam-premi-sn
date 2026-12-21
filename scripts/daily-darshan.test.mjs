@@ -483,3 +483,27 @@ describe('daily remix (owner, 21 Dec 2026: one Short of Khatu Shyam ji, Rani Sat
     } finally { fs.rmSync(dir, { recursive: true, force: true }); }
   });
 });
+
+describe('remix motion (owner, 21 Dec 2026: "slideshow band", the second Kaggle account)', () => {
+  test('only AI temple pictures of the bank get a clip, named after the scene\'s final place; never the Khatu still or an owner picture; no face in the prompt', async () => {
+    const { buildRemixSpec, remixAnimatable } = await import('./daily-darshan.mjs');
+    const { motionPrompt } = await import('../animate/kaggle.mjs');
+    let animated = 0;
+    for (let i = 0; i < 10; i++) {
+      const d = new Date(Date.parse('2026-12-22') + i * 864e5).toISOString().slice(0, 10);
+      const s = buildRemixSpec(d, { used: new Set() });
+      s.scenes.forEach((sc, j) => {
+        if (!sc.video) return;
+        animated++;
+        assert.equal(sc.video, `clips/${d}-darshanremix/${j}.mp4`);
+        assert.ok(!sc.real_still && !sc.real_photo && !/owner-/.test(sc.image), sc.image);
+        assert.ok(remixAnimatable(path.join(ROOT, 'story', 'daily-darshan', 'work', sc.image.replace(/\.jpg$/, '.json'))));
+        const p = motionPrompt(sc);
+        assert.doesNotMatch(p, /deity's face|bindi|nath\b/i);
+        assert.match(p, /No face, no person, no figure/);
+      });
+      assert.ok(s.scenes.every((sc) => !sc.real_still || !sc.video));
+    }
+    assert.ok(animated > 0);
+  });
+});

@@ -53,7 +53,7 @@ env:
 jobs:
   darshan:
     runs-on: ubuntu-latest
-    timeout-minutes: 90 # six series since 11 Dec 2026 (each Short is committed as it goes; the next run goes on)
+    timeout-minutes: 150 # six series since 11 Dec 2026; + the remix's motion clips (~45-60 min on Kaggle) from 22 Dec 2026
     concurrency:
       group: shyam-daily-darshan
       cancel-in-progress: false
@@ -145,6 +145,38 @@ jobs:
           [ -f .kokoro/kokoro-v1.0.onnx ] || curl -sSL -o .kokoro/kokoro-v1.0.onnx $base/kokoro-v1.0.onnx
           [ -f .kokoro/voices-v1.0.bin ] || curl -sSL -o .kokoro/voices-v1.0.bin $base/voices-v1.0.bin
 
+      # Motion clips for the daily remix (owner, 21 Dec 2026: "slideshow band", the second Kaggle account's GPU): the
+      # remix's AI temple pictures (never Khatu Shyam ji's still, never a picture the owner sent) become 5 s Wan 2.2 clips
+      # (animate/kaggle.mjs, kernel sps-animate-darshan on KAGGLE_API_TOKEN_2), only for a remix scheduled ahead (not a
+      # catch-up). The spec is written here and reused by the Shorts step, so clips and pictures match. Any failure:
+      # the renderer keeps the stills with their camera moves.
+      - name: Motion clips (remix, second Kaggle account)
+        if: steps.due.outputs.count != '0' && !inputs.dry_run
+        continue-on-error: true
+        timeout-minutes: 75
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN_2 }}
+          KAGGLE_USER: ${{ secrets.KAGGLE_USER_2 }}
+          SPS_SLOT: darshan
+        run: |
+          skip() { echo "- Remix motion: $1 (stills with camera moves)" >> "$GITHUB_STEP_SUMMARY"; echo "::notice::Remix motion: $1"; exit 0; }
+          line=$(awk -F'\t' '$1 == "darshanremix" && $4 != ""' "$RUNNER_TEMP/items.tsv" | head -1)
+          [ -n "$line" ] || skip "no scheduled remix in this run"
+          [ -n "$KAGGLE_API_TOKEN" ] || skip "no KAGGLE_API_TOKEN_2 secret"
+          day=$(printf '%s' "$line" | cut -f2); file="$W/$day-darshanremix.json"
+          node scripts/daily-darshan.mjs spec --slot darshanremix --day "$day" --out "$file" > /dev/null || skip "spec failed"
+          n=$(node -p "JSON.parse(require('fs').readFileSync('$file','utf8')).scenes.filter((s) => s.video).length")
+          [ "$n" -gt 0 ] || { rm -f "$file"; skip "$day: no AI temple picture to animate"; }
+          pip install -q 'kaggle>=2.2' six || skip "kaggle CLI install failed"
+          node animate/kaggle.mjs quota --min 2 > "$RUNNER_TEMP/quota2.json" || skip "under 2 GPU hours left this week ($(cat "$RUNNER_TEMP/quota2.json"))"
+          node animate/kaggle.mjs prepare "$file" > "$RUNNER_TEMP/prep2.json" || skip "dataset upload failed"
+          node animate/kaggle.mjs lock --minutes 10 || skip "the account's GPU is busy"
+          node animate/kaggle.mjs push --queue-minutes 15 --retry-minutes 10 || skip "kernel push failed"
+          start=$(date +%s)
+          node animate/kaggle.mjs wait --minutes 55 --queue-minutes 15 > "$RUNNER_TEMP/wait2.json" || echo "::warning::Kaggle: $(cat "$RUNNER_TEMP/wait2.json"); using any clips it finished"
+          node animate/kaggle.mjs fetch --to "$W/clips/$day-darshanremix" > "$RUNNER_TEMP/fetch2.json" || skip "could not download the clips"
+          echo "- Remix motion ($day, $n scene(s)): $(cat "$RUNNER_TEMP/fetch2.json"), $(( ($(date +%s) - start) / 60 )) min" >> "$GITHUB_STEP_SUMMARY"
+
       # One Short at a time: spec -> validate -> render (12-20 s loop) -> host + download link -> claim (upload-guard, own
       # cap 1) -> YouTube (publishAt) -> Facebook Reel (fb.mjs flags) + Instagram queue -> log.md / published.md /
       # story/published (committed per Short). A failed Short releases its claim; the others still go out.
@@ -174,7 +206,10 @@ jobs:
           short() {
             local slot="$1" day="$2" at="$3" pat="$4" catchup="$5" file slug url pa fb
             file="$W/$day-$slot.json"
-            node scripts/daily-darshan.mjs spec --slot "$slot" --day "$day" --out "$file" > /dev/null || { echo "::error::$day $slot: spec failed"; return 1; }
+            # the remix's spec may already be written by the motion step (its clips belong to those pictures)
+            if [ "$slot" != darshanremix ] || [ ! -f "$file" ]; then
+              node scripts/daily-darshan.mjs spec --slot "$slot" --day "$day" --out "$file" > /dev/null || { echo "::error::$day $slot: spec failed"; return 1; }
+            fi
             slug=$(j "$file" "j.slug")
             node scripts/validate.mjs --soft-topics "$file" || { echo "::error::$slug failed validation"; return 1; }
             node story/render-story.mjs "$file" > "$RUNNER_TEMP/render.txt" 2>&1 || { tail -30 "$RUNNER_TEMP/render.txt"; echo "::error::$slug render failed"; return 1; }
