@@ -1,0 +1,148 @@
+{
+ "batch": "mantra-2026-12-21",
+ "kind": "mantra",
+ "note": "Mantra-jaap takes (music/mantra-takes.mjs): public-domain mantras, original arrangements, ACE-Step 1.5 (MIT), one take per mala (several seeds per arrangement, the QA gate keeps the right ones).",
+ "videos": [
+  {
+   "date": "2026-12-27",
+   "mantra": "vasudev",
+   "have": 0,
+   "make": 5,
+   "tight": false
+  }
+ ],
+ "jobs": [
+  {
+   "id": "m-2026-12-27-vasudev-1",
+   "kind": "vocal",
+   "mantra": "vasudev",
+   "video": "2026-12-27",
+   "mala": 1,
+   "style": "bhupali-santoor",
+   "tempo": "slow",
+   "raag": "Bhupali",
+   "title_roman": "Om Namo Bhagavate Vasudevaya (Bhupali)",
+   "title_hi": "ॐ नमो भगवते वासुदेवाय",
+   "deity": "vasudev",
+   "public_domain_text": "Dvadashakshara (12-syllable) mantra, Shrimad Bhagavatam canto 4 (Narada gives it to Dhruva)",
+   "lyrics": "[verse]\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय",
+   "lyrics_devanagari": "ओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय",
+   "language": "hi",
+   "singer": "male",
+   "caption": "slow peaceful Indian devotional mantra chanting in raag Bhupali, tanpura drone, harmonium, soft santoor, gentle tabla, light temple bells, Indian devotional bhajan, traditional acoustic Indian instruments, repetitive mantra jaap, the same short melody on every line, steady even tempo, one mantra per line, peaceful, solo male Indian vocalist, deep warm voice, clear Sanskrit pronunciation",
+   "bpm": 66,
+   "duration": 119,
+   "seeds": [
+    654233,
+    662152,
+    670071
+   ],
+   "gen_deadline": 31,
+   "qa_deadline": 47
+  },
+  {
+   "id": "m-2026-12-27-vasudev-2",
+   "kind": "vocal",
+   "mantra": "vasudev",
+   "video": "2026-12-27",
+   "mala": 2,
+   "style": "ahir-bhairav-tabla",
+   "tempo": "medium",
+   "raag": "Ahir Bhairav",
+   "title_roman": "Om Namo Bhagavate Vasudevaya (Ahir Bhairav)",
+   "title_hi": "ॐ नमो भगवते वासुदेवाय",
+   "deity": "vasudev",
+   "public_domain_text": "Dvadashakshara (12-syllable) mantra, Shrimad Bhagavatam canto 4 (Narada gives it to Dhruva)",
+   "lyrics": "[verse]\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय",
+   "lyrics_devanagari": "ओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय",
+   "language": "hi",
+   "singer": "male",
+   "caption": "soothing Hindu mantra chanting in raag Ahir Bhairav, santoor, soft tabla, tanpura, temple morning, Indian devotional bhajan, traditional acoustic Indian instruments, repetitive mantra jaap, the same short melody on every line, steady even tempo, one mantra per line, peaceful, solo male Indian vocalist, deep warm voice, clear Sanskrit pronunciation",
+   "bpm": 80,
+   "duration": 119,
+   "seeds": [
+    531988,
+    539907,
+    547826
+   ]
+  },
+  {
+   "id": "m-2026-12-27-vasudev-3",
+   "kind": "vocal",
+   "mantra": "vasudev",
+   "video": "2026-12-27",
+   "mala": 3,
+   "style": "desh-sitar",
+   "tempo": "slow",
+   "raag": "Desh",
+   "title_roman": "Om Namo Bhagavate Vasudevaya (Desh)",
+   "title_hi": "ॐ नमो भगवते वासुदेवाय",
+   "deity": "vasudev",
+   "public_domain_text": "Dvadashakshara (12-syllable) mantra, Shrimad Bhagavatam canto 4 (Narada gives it to Dhruva)",
+   "lyrics": "[verse]\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय",
+   "lyrics_devanagari": "ओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय",
+   "language": "hi",
+   "singer": "male",
+   "caption": "gentle slow Indian devotional mantra chanting in raag Desh, tanpura drone, harmonium, soft sitar phrases, gentle tabla, light manjira, Indian devotional bhajan, traditional acoustic Indian instruments, repetitive mantra jaap, the same short melody on every line, steady even tempo, one mantra per line, peaceful, solo male Indian vocalist, deep warm voice, clear Sanskrit pronunciation",
+   "bpm": 68,
+   "duration": 119,
+   "seeds": [
+    409743,
+    417662,
+    425581
+   ]
+  },
+  {
+   "id": "m-2026-12-27-vasudev-4",
+   "kind": "vocal",
+   "mantra": "vasudev",
+   "video": "2026-12-27",
+   "mala": 4,
+   "style": "kafi-dholak",
+   "tempo": "medium",
+   "raag": "Kafi",
+   "title_roman": "Om Namo Bhagavate Vasudevaya (Kafi)",
+   "title_hi": "ॐ नमो भगवते वासुदेवाय",
+   "deity": "vasudev",
+   "public_domain_text": "Dvadashakshara (12-syllable) mantra, Shrimad Bhagavatam canto 4 (Narada gives it to Dhruva)",
+   "lyrics": "[verse]\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय",
+   "lyrics_devanagari": "ओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय",
+   "language": "hi",
+   "singer": "male",
+   "caption": "devotional Indian mantra chanting in raag Kafi, harmonium, soft tabla, gentle dholak, manjira, flowing and calm, Indian devotional bhajan, traditional acoustic Indian instruments, repetitive mantra jaap, the same short melody on every line, steady even tempo, one mantra per line, peaceful, solo male Indian vocalist, deep warm voice, clear Sanskrit pronunciation",
+   "bpm": 82,
+   "duration": 119,
+   "seeds": [
+    287498,
+    295417,
+    303336
+   ]
+  },
+  {
+   "id": "m-2026-12-27-vasudev-5",
+   "kind": "vocal",
+   "mantra": "vasudev",
+   "video": "2026-12-27",
+   "mala": 5,
+   "style": "malkauns-drone",
+   "tempo": "slow",
+   "raag": "Malkauns",
+   "title_roman": "Om Namo Bhagavate Vasudevaya (Malkauns)",
+   "title_hi": "ॐ नमो भगवते वासुदेवाय",
+   "deity": "vasudev",
+   "public_domain_text": "Dvadashakshara (12-syllable) mantra, Shrimad Bhagavatam canto 4 (Narada gives it to Dhruva)",
+   "lyrics": "[verse]\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय",
+   "lyrics_devanagari": "ओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय\nओम नमो भगवते वासुदेवाय",
+   "language": "hi",
+   "singer": "male",
+   "caption": "very calm slow Indian devotional mantra chanting in raag Malkauns, deep tanpura drone, harmonium, soft tabla, manjira, meditative, Indian devotional bhajan, traditional acoustic Indian instruments, repetitive mantra jaap, the same short melody on every line, steady even tempo, one mantra per line, peaceful, solo male Indian vocalist, deep warm voice, clear Sanskrit pronunciation",
+   "bpm": 58,
+   "duration": 119,
+   "seeds": [
+    448882,
+    456801,
+    464720
+   ]
+  }
+ ]
+}

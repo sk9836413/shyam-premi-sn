@@ -1,0 +1,288 @@
+{
+ "batch": "mantra-2026-12-21-r2",
+ "run": null,
+ "minutes": 24.1,
+ "takes": [
+  {
+   "id": "m-2026-12-27-vasudev-2-s786267",
+   "mantra": "vasudev",
+   "for": "2026-12-27",
+   "style": "darbari-sarangi",
+   "ok": false,
+   "why": [
+    "deity name right in 1/11 checked positions (needs >= 80 % and 2): वासुदेव->\"वासुधेव\", वासुदेव->\"वासुधेव\", वासुदेव->\"वासुधेव\"",
+    "CLAP hears little Indian devotional music (0.11)",
+    "CLAP hears western rock/pop (0.551)"
+   ],
+   "names": {
+    "checked": 11,
+    "right": 1,
+    "cer": 0.335
+   },
+   "clap": {
+    "indian": 0.11,
+    "rock": 0.055,
+    "western": 0.551
+   },
+   "loop": null,
+   "whisper": "ओम्नमु भगवतेवा सुधेवाई ओम्नमु भगवतेवा सुधेवाई ओम्नमु भगवतेवा सुधेवाई हुँ नमु पगव देवा सुधेवाई ओम्डम पगल देवा सुधेवाई ओम्डम पगल देवा सुधेवाई ओम्डम पगल देवा सुधेवाई उम्दम भगवतेवा सुधेवाई उम्दम भगवतेवा स"
+  },
+  {
+   "id": "m-2026-12-27-vasudev-2-s794186",
+   "mantra": "vasudev",
+   "for": "2026-12-27",
+   "style": "darbari-sarangi",
+   "ok": false,
+   "why": [
+    "deity name right in 4/10 checked positions (needs >= 80 % and 2): वासुदेव->\"वास्वदेव\", वासुदेव->\"वस्व\", वासुदेव->\"वाई\"",
+    "CLAP hears little Indian devotional music (0.088)",
+    "CLAP hears western rock/pop (0.482)"
+   ],
+   "names": {
+    "checked": 10,
+    "right": 4,
+    "cer": 0.463
+   },
+   "clap": {
+    "indian": 0.088,
+    "rock": 0.058,
+    "western": 0.482
+   },
+   "loop": null,
+   "whisper": "उम्नमो बगवती वास्व देवाई उन्नमू पकलती वस्वुदे वाईस उन्न मूप कलती वास्व देवाई उन्न मूप कलती वास्व देवाई उन्न मूप कलती वास्व देवाई उन्नमो भगवती वासु देवाई उन्नमो भगवती वासु देवाई उन्नमो भगवती वासु देवाई"
+  },
+  {
+   "id": "m-2026-12-27-vasudev-2-s802105",
+   "mantra": "vasudev",
+   "for": "2026-12-27",
+   "style": "darbari-sarangi",
+   "ok": false,
+   "why": [
+    "deity name right in 7/21 checked positions (needs >= 80 % and 2): वासुदेव->\"प्रश्नप\", वासुदेव->\"प्रश्नप\", वासुदेव->\"प्रश्नप\"",
+    "CER 0.717 > 0.5",
+    "CLAP hears little Indian devotional music (0.196)",
+    "CLAP hears western rock/pop (0.602)"
+   ],
+   "names": {
+    "checked": 21,
+    "right": 7,
+    "cer": 0.717
+   },
+   "clap": {
+    "indian": 0.196,
+    "rock": 0.057,
+    "western": 0.602
+   },
+   "loop": null,
+   "whisper": "अपने प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न प्रश्न � अम्य"
+  },
+  {
+   "id": "m-2026-12-27-vasudev-3-s160474",
+   "mantra": "vasudev",
+   "for": "2026-12-27",
+   "style": "khamaj-kirtan",
+   "ok": false,
+   "why": [
+    "CLAP hears western rock/pop (0.349)"
+   ],
+   "names": {
+    "checked": 10,
+    "right": 9,
+    "cer": 0.242
+   },
+   "clap": {
+    "indian": 0.549,
+    "rock": 0.066,
+    "western": 0.349
+   },
+   "loop": null,
+   "whisper": "उम्नम्मो भगवते वासुदेवै उन्नमो भगवते वासु देवै उन्नमो भगवते वासु देवै ओम्नमो भगलते वासु देवै भगवते वासु देवाई उन्नमो भगवते वासु देवाई उन्नमो भगवते वासु देवाई उन्नमो भगवते वासु देवाई उन्नमो भगवते वासु "
+  },
+  {
+   "id": "m-2026-12-27-vasudev-3-s168393",
+   "mantra": "vasudev",
+   "for": "2026-12-27",
+   "style": "khamaj-kirtan",
+   "ok": false,
+   "why": [
+    "CLAP hears western rock/pop (0.387)"
+   ],
+   "names": {
+    "checked": 15,
+    "right": 13,
+    "cer": 0.351
+   },
+   "clap": {
+    "indian": 0.512,
+    "rock": 0.076,
+    "western": 0.387
+   },
+   "loop": null,
+   "whisper": "कि अ कि ओम नम्मो भगवत्ति वासु देवाई ओम नम्मो भगवत्ति वासु देवाई ओम नम्मो भगवत्ति वासु देवाई ओम्नम्मो भगवत्ति वासुदेवाई ओम्नम्मो भगवत्ति वासुदेवाई होम नमो भगवते वासु देवाई होम नमो भगवते वासु देवाई होम "
+  },
+  {
+   "id": "m-2026-12-27-vasudev-3-s176312",
+   "mantra": "vasudev",
+   "for": "2026-12-27",
+   "style": "khamaj-kirtan",
+   "ok": false,
+   "why": [
+    "CLAP hears little Indian devotional music (0.237)",
+    "CLAP hears western rock/pop (0.589)"
+   ],
+   "names": {
+    "checked": 9,
+    "right": 8,
+    "cer": 0.292
+   },
+   "clap": {
+    "indian": 0.237,
+    "rock": 0.141,
+    "western": 0.589
+   },
+   "loop": null,
+   "whisper": "उम्नमो भगवते वासुदेवाई उन्नमो भगवते वासु देवाई उन्नमो भगवते वासु देवाई ओम्नमो भगवते वसुदेवाई भगवत्ति वासु देवाई उम्नमो भगवत्ति वासु देवाई उम्नमो भगवत्ति वासु देवाई ओम्नमो भगवति वसुदेवाई अगवत्ते वासुडी"
+  },
+  {
+   "id": "m-2026-12-27-vasudev-4-s334681",
+   "mantra": "vasudev",
+   "for": "2026-12-27",
+   "style": "bageshree-veena",
+   "ok": false,
+   "why": [
+    "deity name right in 11/15 checked positions (needs >= 80 % and 2): वासुदेव->\"वर्षदेव\", वासुदेव->\"वर्षदेव\", वासुदेव->\"वर्षदेव\"",
+    "CLAP hears western rock/pop (0.416)"
+   ],
+   "names": {
+    "checked": 15,
+    "right": 11,
+    "cer": 0.365
+   },
+   "clap": {
+    "indian": 0.459,
+    "rock": 0.059,
+    "western": 0.416
+   },
+   "loop": null,
+   "whisper": "अम्नमु भगवते वासु देवाए अम्नमु भगवते वासु देवाए अम्नमु भगवते वासु देवाए ओम्नमुभ भगवति वासु देवाए ओम्नमुभ भगवति वासु देवाए ओम्नमुभ भगवति वासु देवाए ओम्नमुभ भगवति वासु देवाए अपने प्रभाग वर्ष देवाई अपने "
+  },
+  {
+   "id": "m-2026-12-27-vasudev-4-s342600",
+   "mantra": "vasudev",
+   "for": "2026-12-27",
+   "style": "bageshree-veena",
+   "ok": false,
+   "why": [
+    "deity name right in 4/10 checked positions (needs >= 80 % and 2): वासुदेव->\"वासुदिव\", वासुदेव->\"वासुधिव\", वासुदेव->\"वासुधिव\"",
+    "CLAP hears little Indian devotional music (0.163)",
+    "CLAP hears western rock/pop (0.648)"
+   ],
+   "names": {
+    "checked": 10,
+    "right": 4,
+    "cer": 0.395
+   },
+   "clap": {
+    "indian": 0.163,
+    "rock": 0.094,
+    "western": 0.648
+   },
+   "loop": null,
+   "whisper": "ओम्नमो भगवतेवा सुदेवाए ओम्नमो भगवतेवा सुदेवाए ओम्नमो भगवतेवा सुदेवाए ओम्नमो भगवतेवा सुदेवाए उम्नमु भगवते वासु दिवाय। कि उन्हें भुख बटेवा सुधिवाय अ कि उन्हें भुख बटेवा सुधिवाय अ कि उन्हें भुख बटेवा सुध"
+  },
+  {
+   "id": "m-2026-12-27-vasudev-4-s350519",
+   "mantra": "vasudev",
+   "for": "2026-12-27",
+   "style": "bageshree-veena",
+   "ok": false,
+   "why": [
+    "deity name right in 4/12 checked positions (needs >= 80 % and 2): वासुदेव->\"वासूडेव\", वासुदेव->\"वासुडेव\", वासुदेव->\"वासुडेव\"",
+    "CER 0.531 > 0.5",
+    "CLAP hears little Indian devotional music (0.282)",
+    "CLAP hears western rock/pop (0.588)"
+   ],
+   "names": {
+    "checked": 12,
+    "right": 4,
+    "cer": 0.531
+   },
+   "clap": {
+    "indian": 0.282,
+    "rock": 0.082,
+    "western": 0.588
+   },
+   "loop": null,
+   "whisper": "ओम्नम्मू भगवत्ते वासू देवाई ओम्नम्मू भगवत देवा सूडेवाई भगवत्ते वासु डेवै ओम्नम्मू भगवत्ते वासु डेवै ओम्नम्मू भगवत्ते वासु डेवै ओम्नम्मू भगवत्ते वासु डेवै ओम्नम्मु भगवत्ते वासु देवै ओम्नम्मु भगवत्ते वा"
+  },
+  {
+   "id": "m-2026-12-27-vasudev-5-s508888",
+   "mantra": "vasudev",
+   "for": "2026-12-27",
+   "style": "bhairav-harmonium",
+   "ok": false,
+   "why": [
+    "CLAP hears western rock/pop (0.316)"
+   ],
+   "names": {
+    "checked": 7,
+    "right": 7,
+    "cer": 0.218
+   },
+   "clap": {
+    "indian": 0.632,
+    "rock": 0.048,
+    "western": 0.316
+   },
+   "loop": null,
+   "whisper": "ओम्नमू भगवते वासु देवाई ओम्नममु भगवते वसुदेवाई ओम्नमु भगवते वसुदेवाई ओम्नमू भगवते वासु देवाई ओम्नमू भगवते वासु देवै ओम्नमू भगवते वासु देवै ओण्नमू भगवतिर वासु देवाई"
+  },
+  {
+   "id": "m-2026-12-27-vasudev-5-s516807",
+   "mantra": "vasudev",
+   "for": "2026-12-27",
+   "style": "bhairav-harmonium",
+   "ok": false,
+   "why": [
+    "deity name right in 5/12 checked positions (needs >= 80 % and 2): वासुदेव->\"करदो\", वासुदेव->\"वासु\", वासुदेव->\"िवसुदेव\"",
+    "CLAP hears western rock/pop (0.464)"
+   ],
+   "names": {
+    "checked": 12,
+    "right": 5,
+    "cer": 0.377
+   },
+   "clap": {
+    "indian": 0.419,
+    "rock": 0.109,
+    "western": 0.464
+   },
+   "loop": null,
+   "whisper": "कर दो कि ओन नमो भगवति वासु देवाई ओन नमो भगवति वासु देवाई ओन नमो भगवति वासु देवाई ओन नमो भगवति वासु ओम्नमू भगवत्ति वसुदेवाई कि नमू भगवत्ति वसुदेवाई पान नमू भगवत्ति वसुदेवाई उन नमू भगवत्ति वसुदेवाई उन न"
+  },
+  {
+   "id": "m-2026-12-27-vasudev-5-s524726",
+   "mantra": "vasudev",
+   "for": "2026-12-27",
+   "style": "bhairav-harmonium",
+   "ok": false,
+   "why": [
+    "deity name right in 9/20 checked positions (needs >= 80 % and 2): वासुदेव->\"दोकरदोक\", वासुदेव->\"दोकरदोक\", वासुदेव->\"दोकरदोक\"",
+    "CER 0.689 > 0.5",
+    "CLAP hears western rock/pop (0.432)"
+   ],
+   "names": {
+    "checked": 20,
+    "right": 9,
+    "cer": 0.689
+   },
+   "clap": {
+    "indian": 0.454,
+    "rock": 0.052,
+    "western": 0.432
+   },
+   "loop": null,
+   "whisper": "उन्नमु भगवत्ते वासु देवै उन्नमु भगवत्ते वासु देवै उन्नमु भगवत्ते वासु देवै कर दो कर दो कर दो कर दो कर दो कर दो कर दो कर दो कर दो कर दो कर दो कर दो कर दो कर दो कर दो कर दो कर दो कर दो कर दो कर दो कर दो"
+  }
+ ]
+}
