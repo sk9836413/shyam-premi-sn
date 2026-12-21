@@ -39,7 +39,8 @@ are visible to anyone; never print or commit secrets or private data.
 - Respect the caps (4 YouTube Shorts a day IN ALL, series Shorts included, from 22 Dec 2026 (owner, 21 Dec 2026: "video
   sankhya kam, quality badhao"; `scripts/day-plan.mjs` CAP_4 / CAP_4_FROM, `scripts/upload-guard.mjs` DAILY_CAP_4); 8 from 25 Nov 2026 (owner, 24 Nov
   2026; 3 before; a ceiling, not a target: each slot keeps its own days and switches), 1 long video, 1 owner-footage
-  Reel a day, + the daily darshan series (Plan A, owner 18 Dec 2026: Khatu Shyam ji 1 a day, Rani Sati Dadi Tue/Fri, Dhandhan Dadi
+  Reel a day, + ONE daily darshan remix from 22 Dec 2026 (owner, 21 Dec 2026: Khatu Shyam ji + Rani Sati Dadi + Dhandhan
+  Dadi in one Short, slot `darshanremix` 06:30, same no-repeat and sati rules) in place of the daily darshan series (Plan A, owner 18 Dec 2026: Khatu Shyam ji 1 a day, Rani Sati Dadi Tue/Fri, Dhandhan Dadi
   Wed/Sat, no picture repeated within 30 days, else the day is skipped; first plan owner
   30 Nov 2026; `scripts/daily-darshan.mjs`, STORY.md section 12; no sati disclaimer on them by the owner's decision, so
   they never mention the practice), Facebook Reels 90 min apart, the Kaggle GPU / Workers AI guards in `scripts/resource-budget.mjs`); never

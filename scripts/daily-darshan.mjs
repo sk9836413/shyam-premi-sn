@@ -89,6 +89,8 @@ export const TOPUP_DIR = { shyamdaily: 'khatu-darshan', ranisati: 'rani-sati-dad
 // trishul (no face), so it may be AI. Every top-up picture must pass figureGate (no person, deity, idol, statue, face).
 export const ROLE_NEED = { shyamdaily: { face: 1, other: 2 }, ranisati: { lead: 1, rest: 2 }, dhandhan: { lead: 1, rest: 2 } };
 export const AI_ROLES = { shyamdaily: ['other'], ranisati: ['lead', 'rest'], dhandhan: ['rest'] };
+// The daily remix (REMIX_FROM) takes ONE picture of each group a day: the top-up keeps one AI-makeable role topped up.
+export const REMIX_NEED = { shyamdaily: { other: 1 }, ranisati: { lead: 1 }, dhandhan: { rest: 1 } };
 const NO_FIGURE = 'no people, no person, no god or goddess figure, no Krishna, no deity, no idol, no murti, no statue, no bust, no face, no text';
 const VARY = {
   time: ['at dawn in soft golden sunrise light', 'in the warm glow of the evening aarti', 'at night lit only by small brass diyas', 'in bright clear morning light', 'in gentle afternoon light through a carved window'],
@@ -133,16 +135,19 @@ export function topupPicturesFor(slot, root = ROOT) {
 export function topupWants(today, { root = ROOT, used = (slot, d) => usedPictures(slot, d, { root }), pools = (slot) => rolePools(slot, root) } = {}) {
   const wants = [];
   for (const slot of Object.keys(ROLE_NEED)) {
-    const days = Array.from({ length: TOPUP_LOOKAHEAD }, (_, i) => addDays(today, i + 1)).filter((d) => d >= PLAN_A_FROM && onPlanA(slot, d));
+    const days = Array.from({ length: TOPUP_LOOKAHEAD }, (_, i) => addDays(today, i + 1))
+      .filter((d) => d >= PLAN_A_FROM && (onPlanA(slot, d) || (d >= REMIX_FROM && REMIX_PARTS.includes(slot))));
     if (!days.length) continue;
+    // remix days need one AI-makeable picture of each group a day (REMIX_NEED); the series days their full trio
+    const need = days[0] >= REMIX_FROM ? REMIX_NEED[slot] : ROLE_NEED[slot];
     const u = used(slot, days[0]);
     const pool = pools(slot);
     // the days a role AI cannot make (Khatu's face, Dhandhan's mukh) can still fill: no AI pictures for days beyond them
-    const fill = Math.min(days.length, ...Object.entries(ROLE_NEED[slot]).filter(([r]) => !AI_ROLES[slot].includes(r))
+    const fill = Math.min(days.length, ...Object.entries(need).filter(([r]) => !AI_ROLES[slot].includes(r))
       .map(([r, per]) => Math.floor((pool[r] || []).filter((n) => !u.has(n)).length / per)));
     days.splice(fill);
     if (!days.length) continue;
-    for (const [role, per] of Object.entries(ROLE_NEED[slot])) {
+    for (const [role, per] of Object.entries(need)) {
       if (!AI_ROLES[slot].includes(role)) continue;
       const fresh = (pool[role] || []).filter((n) => !u.has(n)).length;
       const missing = per * days.length - fresh;
@@ -254,12 +259,24 @@ export async function topup({ now = Date.now(), root = ROOT, log = console.log, 
 }
 
 const weekday = (date) => new Date(`${date}T12:00:00Z`).getUTCDay();
-export const onPlanA = (slot, date) => (DARSHAN_WEEKDAYS[slot] || []).includes(weekday(date));
+// REMIX (owner, 21 Dec 2026: "sabhi mila ke remix me karo", "roz 1 remix"): from REMIX_FROM ONE daily darshan Short
+// (slot darshanremix, 06:30) with one picture of each: Khatu Shyam ji (the owner's real stills), Rani Sati Dadi and
+// Dhandhan Dadi, in place of the three series' own Shorts. Plan A's rules stay: no picture used in the last
+// PIC_GAP_DAYS days by its group (the remix counts for every group), the look and motions rotate, the sati-temple rules
+// (no channel ask, no Amazon, AI label) apply because two of the three are sati temples.
+export const REMIX_SLOT = 'darshanremix';
+export const REMIX_FROM = '2026-12-22';
+export const REMIX_PARTS = ['shyamdaily', 'ranisati', 'dhandhan'];
+export const onPlanA = (slot, date) => {
+  if (date >= REMIX_FROM) return slot === REMIX_SLOT;
+  if (slot === REMIX_SLOT) return false;
+  return (DARSHAN_WEEKDAYS[slot] || []).includes(weekday(date));
+};
 // Public times (IST). One place to change them.
-export const DAILY_DARSHAN_AT = { shyamdaily: '06:30', shyamkripa: '07:00', ranisati: '08:30', dhandhan: '10:30', shyamvachan: '13:00', shyamsandhya: '21:00' };
+export const DAILY_DARSHAN_AT = { shyamdaily: '06:30', shyamkripa: '07:00', ranisati: '08:30', dhandhan: '10:30', shyamvachan: '13:00', shyamsandhya: '21:00', darshanremix: '06:30' };
 export const SERIES = {
   shyamdaily: 'daily-khatu-shyam', shyamkripa: 'daily-khatu-kripa', ranisati: 'daily-rani-sati-dadi', dhandhan: 'daily-dhandhan-sati-dadi',
-  shyamvachan: 'daily-khatu-vachan', shyamsandhya: 'daily-khatu-sandhya',
+  shyamvachan: 'daily-khatu-vachan', shyamsandhya: 'daily-khatu-sandhya', darshanremix: 'daily-darshan-remix',
 };
 // The three more Khatu Shyam ji series (owner, 10 Dec 2026: "Haan, badal do"; status-themes.mjs, above DAILY_THEMES'
 // additions): in place of the jab (08:00), kahani (13:00) and YouTube vichar (09:00) Shorts, which stop after 10 Dec 2026.
@@ -324,6 +341,7 @@ export function dueSeries({ now = Date.now(), day = '', log = '', series = '', p
     if (pausedFrom && date >= pausedFrom) { res.skipped.push(`${date}: daily darshan series paused from ${pausedFrom} (owner: repeated format and pictures)`); continue; }
     for (const slot of DARSHAN_SLOTS) {
       if (series && ![slot, SERIES[slot]].includes(series)) continue;
+      if (slot === REMIX_SLOT && date < REMIX_FROM) continue; // the remix starts on REMIX_FROM
       if (SERIES_FROM[slot] && date < SERIES_FROM[slot]) { res.skipped.push(`${date} ${slot}: this series starts on ${SERIES_FROM[slot]}`); continue; }
       if (date >= PLAN_A_FROM && !onPlanA(slot, date)) { res.skipped.push(`${date} ${slot}: not one of its Plan A days`); continue; }
       const at = DAILY_DARSHAN_AT[slot];
@@ -497,8 +515,9 @@ export function recentPictureSets(slot, date, { root = ROOT, days = 120 } = {}) 
 /** The picture names the group of slot (the Khatu series together, a Dadi series alone) used in the PIC_GAP_DAYS days
  *  before date (story/published). */
 export function usedPictures(slot, date, { root = ROOT, days = PIC_GAP_DAYS } = {}) {
-  const slots = KHATU_SLOTS.includes(slot) ? KHATU_SLOTS : [slot];
-  return new Set(slots.flatMap((s) => recentPictureSets(s, date, { root, days })).flatMap((r) => r.pics));
+  // the daily remix (REMIX_SLOT) holds a picture of every group, so it counts for all of them
+  const slots = [...(KHATU_SLOTS.includes(slot) ? KHATU_SLOTS : [slot]), ...(slot === REMIX_SLOT ? [...KHATU_SLOTS, 'ranisati', 'dhandhan'] : [REMIX_SLOT])];
+  return new Set([...new Set(slots)].flatMap((s) => recentPictureSets(s, date, { root, days })).flatMap((r) => r.pics));
 }
 
 /** Plan A pictures: three pictures none of which is in used, in the day's rotation order; null when too few are left. */
@@ -548,6 +567,7 @@ export function planATheme(slot) {
 export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily-darshan', 'work'), stills, real, own, recent, used, root = ROOT } = {}) {
   const sp = specialFor(slot, date);
   if (sp) return buildSpecial(sp, { outDir, root });
+  if (slot === REMIX_SLOT) return buildRemixSpec(date, { outDir, stills, real, own, used, root });
   const planA = date >= PLAN_A_FROM;
   const t = planA ? planATheme(slot) : DAILY_THEMES[SERIES[slot]];
   if (!t) throw new Error(`unknown daily darshan slot "${slot}" (${DARSHAN_SLOTS.join(', ')})`);
@@ -601,6 +621,99 @@ export function buildSpec(slot, date, { outDir = path.join(ROOT, 'story', 'daily
     const realNos = pics.flatMap((p, i) => (p.kind === 'real' || p.kind === 'still' ? [i + 1] : []));
     const stillCredit = [...new Set(pics.filter((p) => p.kind === 'still').map((p) => creditLine(p.still)))].join('\n');
     const line = realNos.length ? mixedPicsLine(realNos, pics.length) : AI_PICS_LINE;
+    if (realNos.length) {
+      spec.youtube_description = spec.youtube_description.replace(aiLine, line) + (stillCredit ? `\n\n${stillCredit}` : '');
+      spec.pics_line = line;
+    }
+    const ig = spec.instagram_caption.split('\n');
+    ig.splice(ig.length - 1, 0, line);
+    spec.instagram_caption = ig.join('\n');
+  }
+  return spec;
+}
+
+// Remix texts (darshan and bhakti only: no channel ask, no mela / yatra / amavasya, never the practice; sati-temple rules).
+export const REMIX_NAMES = [
+  { en: 'Khatu Shyam aur Dadi ji Darshan', hi: 'खाटू श्याम, दादी जी दर्शन' },
+  { en: 'Shyam Baba aur Rani Sati Dadi', hi: 'श्याम बाबा, रानी सती दादी' },
+  { en: 'Khatu Shyam Dhandhan Dadi Darshan', hi: 'खाटू श्याम, धांधन दादी' },
+  { en: 'Rani Sati Dadi Khatu Shyam', hi: 'रानी सती दादी, खाटू श्याम' },
+];
+export const REMIX_HOOKS = [
+  { hi: 'आज के तीन पावन दर्शन 🙏', roman: 'Aaj ke teen paavan darshan' },
+  { hi: 'बाबा और दादी जी के दर्शन 🙏', roman: 'Baba aur Dadi ji ke darshan' },
+  { hi: 'सुबह की शुरुआत पावन दर्शन से 🙏', roman: 'Subah ki shuruaat paavan darshan se' },
+  { hi: 'जय श्री श्याम, जय दादी माँ 🙏', roman: 'Jai Shree Shyam, jai Dadi Maa' },
+  { hi: 'एक साथ तीन दर्शन, मन को शांति 🙏', roman: 'Ek saath teen darshan, man ko shanti' },
+];
+
+/** The fresh lead picture of one group for the remix (Khatu: a real darshan face still; Dadi: its lead picture). */
+function remixLead(slot, n, { stills, real, own, used, root }) {
+  const t = planATheme(slot);
+  if (t.real === 'shyam') {
+    const all = (stills || shyamStills({ face: false })).sort((a, b) => a.file.localeCompare(b.file));
+    // a real darshan face first; when all were used in the window, a real darbar / jyot still, then an AI top-up
+    // (never a figure: AI_ROLES)
+    const tiers = [all.filter((x) => x.deity_face).map((s) => ({ kind: 'still', still: s })), [...all.filter((x) => !x.deity_face).map((s) => ({ kind: 'still', still: s })),
+      ...topupPicturesFor(slot, root).filter((p) => p.role === 'other')]];
+    const nm = (p) => (p.kind === 'still' ? picName(relStill(p.still)) : picName(p.file));
+    for (const list of tiers) for (let i = 0; i < list.length; i++) { const p = list[(n + i) % list.length]; if (!used.has(nm(p))) return { t, pic: p }; }
+    return null;
+  }
+  const firsts = [...(real ?? realPhotosFor(t.temple, root)).map((p) => ({ kind: 'real', ...p })),
+    ...[...t.pictures.lead, ...(own ?? ownerBankFor(t.bank, root))].map((p) => ({ kind: 'bank', ...p })),
+    ...topupPicturesFor(slot, root).filter((p) => p.role === 'lead')];
+  // the series' lead picture first; when all were used in the window, a temple picture (rest), bank or AI top-up
+  const rest = [...t.pictures.rest.map((p) => ({ kind: 'bank', ...p })), ...topupPicturesFor(slot, root).filter((p) => p.role === 'rest')];
+  for (const list of [firsts, rest]) for (let i = 0; i < list.length; i++) { const p = list[(n + i) % list.length]; if (!used.has(nameOf(p))) return { t, pic: p }; }
+  return null;
+}
+
+/** The daily remix spec: one status loop with Khatu Shyam ji, Rani Sati Dadi and Dhandhan Dadi (REMIX_PARTS order). */
+export function buildRemixSpec(date, { outDir = path.join(ROOT, 'story', 'daily-darshan', 'work'), stills, real, own, used, root = ROOT } = {}) {
+  const n = dayNo(date);
+  const usedSet = used || usedPictures(REMIX_SLOT, date, { root });
+  const parts = REMIX_PARTS.map((slot) => remixLead(slot, n, { stills, real: slot === 'shyamdaily' ? [] : real?.[slot], own: slot === 'shyamdaily' ? [] : own?.[slot], used: usedSet, root }));
+  if (parts.some((x) => !x)) throw new NoFreshPictures(`${date} ${REMIX_SLOT}: too few pictures unused in the last ${PIC_GAP_DAYS} days (${REMIX_PARTS.filter((_, i) => !parts[i]).join(', ')})`);
+  const motions = MOTION_SETS[n % MOTION_SETS.length];
+  const scenes = parts.map(({ t, pic: p }, i) => {
+    const sc = { ...t.lead[n % t.lead.length], motion: motions[i], hold: STATUS_HOLD, deity: true };
+    if (t.face === false) sc.face = false;
+    if (p.kind === 'still') {
+      sc.prompt = t.prompts[p.still.kind] || t.prompts.safed;
+      sc.real_still = relStill(p.still);
+    } else if (p.kind === 'real') {
+      sc.prompt = t.pictures.lead[0].prompt;
+      sc.image = posix(path.relative(outDir, p.file));
+      sc.real_photo = p.name;
+    } else {
+      sc.prompt = p.prompt || t.pictures.lead[0].prompt;
+      sc.image = posix(path.relative(outDir, path.join(root, 'brand', 'photo-bank', p.dir || t.bank, `${p.file}.jpg`)));
+    }
+    return sc;
+  });
+  const [k, r, d] = parts.map((x) => x.t);
+  const name = REMIX_NAMES[n % REMIX_NAMES.length];
+  const h = REMIX_HOOKS[n % REMIX_HOOKS.length];
+  const hook = { hi: h.hi, say: noEmoji(h.hi).replace(/:/g, ',').replace(/!?$/, '!'), roman: h.roman };
+  const uniq = (xs) => [...new Set(xs)];
+  const base = { slug: 'daily-darshan-remix', festival: name.en, playlist: k.playlist, voice: k.voice, signoff: 'Jai Shree Shyam' };
+  const spec = compose({
+    base, scenes, hook, slug: `${date}-${REMIX_SLOT}-shyam-dadi-darshan`, date, title: dayTitle(name), name, desc: `${k.desc}. ${r.desc}. ${d.desc}`,
+    hashtags: uniq([k.hashtags[0], k.hashtags[1], r.hashtags[0], r.hashtags[1], d.hashtags[0], d.hashtags[1]]),
+    tags: uniq([(k.tags || [])[0], (r.tags || [])[0], (d.tags || [])[0]].filter(Boolean)), // compose adds the name tags (10-15 in all)
+    wish: k.wish, subPill: null, commentPill: null,
+    extra: { deity: `${k.deity}; ${r.deity}; ${d.deity}`, daily_darshan: REMIX_SLOT, slot: REMIX_SLOT, publish_at: DAILY_DARSHAN_AT[REMIX_SLOT], no_bhajan: true, title_name: name.en },
+  });
+  spec.look = LOOKS[n % LOOKS.length];
+  const pics = parts.map((x) => x.pic);
+  const aiLine = /Chitra AI dwara banaye gaye hain \(sanketik\)\.?/;
+  const realNos = pics.flatMap((p, i) => (p.kind === 'real' || p.kind === 'still' ? [i + 1] : []));
+  const line = realNos.length ? mixedPicsLine(realNos, pics.length) : AI_PICS_LINE;
+  const stillCredit = [...new Set(pics.filter((p) => p.kind === 'still').map((p) => creditLine(p.still)))].join('\n');
+  if (realNos.length === pics.length) {
+    spec.youtube_description = `${spec.youtube_description.replace(aiLine, REAL_PICS_LINE)}${stillCredit ? `\n\n${stillCredit}` : ''}`;
+  } else {
     if (realNos.length) {
       spec.youtube_description = spec.youtube_description.replace(aiLine, line) + (stillCredit ? `\n\n${stillCredit}` : '');
       spec.pics_line = line;

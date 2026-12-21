@@ -84,7 +84,7 @@ export const FB_MAX_REELS = 0;
 // statusday. Slots not listed (anything new) come last.
 // 11 Dec 2026 (owner: "dono jagah le aao"): the daily katha Short (kahani or jab) ranks with jab (kahani-series.mjs
 // KATHA_FROM; on Instagram these two are watched longest).
-export const FB_RANK = ['status', 'eve', 'statusday', 'owner', 'jab', 'kahani', 'kaka', 'chintu', 'shyamdaily', 'facts', 'sawaal', 'shyamsandhya', 'shyamkripa', 'shyamvachan', 'bhajan', 'movie', 'ranisati',
+export const FB_RANK = ['status', 'eve', 'statusday', 'owner', 'jab', 'kahani', 'kaka', 'chintu', 'shyamdaily', 'darshanremix', 'facts', 'sawaal', 'shyamsandhya', 'shyamkripa', 'shyamvachan', 'bhajan', 'movie', 'ranisati',
   'dhandhan', 'evening', 'morning', 'kalyug', 'noon', 'kailash', 'pov'];
 export const fbRank = (it) => {
   const key = it.kind === 'daystatus' ? 'statusday' : it.slot;

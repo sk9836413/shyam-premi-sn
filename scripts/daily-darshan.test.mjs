@@ -18,6 +18,8 @@ import { clashes } from './topics.mjs';
 import { deityOf } from './comments.mjs';
 import { bhajanFor } from '../music/bhajan.mjs';
 import { realScenesFor } from './shyam-darshan.mjs';
+// the series slots before the daily remix (REMIX_SLOT, owner 21 Dec 2026: one Short of all three from 22 Dec 2026)
+const SLOTS6 = DARSHAN_SLOTS.filter((x) => x !== 'darshanremix');
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DAYS = ['2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-05', '2026-12-06', '2026-12-07', '2026-12-08'];
@@ -35,8 +37,8 @@ describe('specs', () => {
       const all = specs.flatMap(pics);
       assert.equal(new Set(all).size, 12, `${d}: 12 different stills ${all}`);
       assert.ok(all.every((p) => /^footage\/shyam-baba-pandal-darshan\/.+\.jpg$/.test(p)), d);
-      const titles = DARSHAN_SLOTS.map((slot) => buildSpec(slot, d).youtube_title);
-      assert.equal(new Set(titles).size, DARSHAN_SLOTS.length, `${d}: titles ${titles}`);
+      const titles = SLOTS6.map((slot) => buildSpec(slot, d).youtube_title);
+      assert.equal(new Set(titles).size, SLOTS6.length, `${d}: titles ${titles}`);
       for (const s of specs) {
         assert.ok(!/sanketik/i.test(s.youtube_description) && /asli darshan/i.test(s.youtube_description), s.slug);
         assert.ok(!/good\s*morning|सुप्रभात/i.test(s.youtube_title), s.slug);
@@ -45,7 +47,7 @@ describe('specs', () => {
     }
     // the evening of 10 Dec makes 11 Dec's six; 10 Dec itself never gets the new three (no catch-up before SERIES_FROM)
     const eve = dueSeries({ pausedFrom: '',  now: at('2026-12-10', '18:46'), log: ['shyamdaily', 'ranisati', 'dhandhan'].map((s) => `2026-12-10 | ${s} | x | y | z\n`).join('') });
-    assert.deepEqual(eve.items.map((x) => `${x.day} ${x.slot} ${x.publish_at}`), DARSHAN_SLOTS.map((s) => `2026-12-11 ${s} 2026-12-11T${DAILY_DARSHAN_AT[s]}`));
+    assert.deepEqual(eve.items.map((x) => `${x.day} ${x.slot} ${x.publish_at}`), SLOTS6.map((s) => `2026-12-11 ${s} 2026-12-11T${DAILY_DARSHAN_AT[s]}`));
     assert.ok(eve.skipped.some((x) => /2026-12-10 shyamkripa: this series starts on 2026-12-11/.test(x)));
   });
   test('subscribe pill (owner 5 Dec 2026): Khatu Shyam ji middle scene only, none on the Sati Dadi series', () => {
@@ -65,8 +67,8 @@ describe('specs', () => {
   });
   test('six series (three more Khatu ones from 11 Dec 2026), one slot each, own times', () => {
     assert.deepEqual(Object.keys(SERIES), DARSHAN_SLOTS);
-    assert.deepEqual(DAILY_DARSHAN_AT, { shyamdaily: '06:30', shyamkripa: '07:00', ranisati: '08:30', dhandhan: '10:30', shyamvachan: '13:00', shyamsandhya: '21:00' });
-    for (const slot of DARSHAN_SLOTS) {
+    assert.deepEqual(DAILY_DARSHAN_AT, { shyamdaily: '06:30', shyamkripa: '07:00', ranisati: '08:30', dhandhan: '10:30', shyamvachan: '13:00', shyamsandhya: '21:00', darshanremix: '06:30' });
+    for (const slot of SLOTS6) {
       const s = buildSpec(slot, '2026-12-01');
       assert.equal(s.slug.startsWith(`2026-12-01-${slot}-`), true);
       assert.equal(s.format, 'status');
@@ -80,7 +82,7 @@ describe('specs', () => {
     }
   });
   test('consecutive days: different pictures, hooks and titles (rotation by day, not week)', () => {
-    for (const slot of DARSHAN_SLOTS) {
+    for (const slot of SLOTS6) {
       for (let i = 0; i + 1 < DAYS.length; i++) {
         const a = buildSpec(slot, DAYS[i]);
         const b = buildSpec(slot, DAYS[i + 1]);
@@ -137,7 +139,7 @@ describe('specs', () => {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'dd-'));
     try {
       for (const d of ['2026-12-01', '2026-12-02']) {
-        for (const slot of DARSHAN_SLOTS) {
+        for (const slot of SLOTS6) {
           const f = path.join(dir, `${d}-${slot}.json`);
           fs.writeFileSync(f, JSON.stringify(buildSpec(slot, d, { outDir: dir })));
           const r = spawnSync(process.execPath, ['scripts/validate.mjs', f], { cwd: ROOT, encoding: 'utf8' });
@@ -153,7 +155,7 @@ describe('dueSeries (which Shorts a run makes)', () => {
   const logged = (d, ...slots) => slots.map((s) => `${d} | ${s} | ${d}-${s}-x | x | y\n`).join('');
   const due = (o) => dueSeries({ pausedFrom: '',  specials: [], ...o }); // the three series alone (festival specials: their own tests)
   test('from 17:00 IST: tomorrow\'s three with publishAt (today\'s all logged)', () => {
-    const r = due({ now: at('2026-12-01', '18:46'), log: logged('2026-12-01', ...DARSHAN_SLOTS) });
+    const r = due({ now: at('2026-12-01', '18:46'), log: logged('2026-12-01', ...SLOTS6) });
     assert.equal(r.day, day);
     assert.deepEqual(r.items.map((x) => [x.slot, x.publish_at, Boolean(x.catchup)]), [['shyamdaily', `${day}T06:30`, false], ['ranisati', `${day}T08:30`, false], ['dhandhan', `${day}T10:30`, false]]);
   });
@@ -175,7 +177,7 @@ describe('dueSeries (which Shorts a run makes)', () => {
     assert.deepEqual(due({ now: at(day, '09:00'), day: '2026-12-01' }).items, []);
   });
   test('already in log.md: skipped; series filter; now=true publishes at once', () => {
-    const log = logged(day, 'ranisati') + logged('2026-12-01', ...DARSHAN_SLOTS);
+    const log = logged(day, 'ranisati') + logged('2026-12-01', ...SLOTS6);
     assert.deepEqual(due({ now: at('2026-12-01', '19:46'), log }).items.map((x) => x.slot), ['shyamdaily', 'dhandhan']);
     assert.deepEqual(due({ now: at('2026-12-01', '19:46'), log, series: 'dhandhan' }).items.map((x) => x.slot), ['dhandhan']);
     const now = due({ now: at(day, '12:00'), day, publishNow: true });
@@ -384,15 +386,20 @@ describe('Plan A (owner, 18 Dec 2026: fewer and different)', () => {
     const now = Date.parse('2026-12-21T09:00:00+05:30'); // Monday
     const slots = (day) => dueSeries({ now: Date.parse(`${day}T03:00:00+05:30`), day, log: '', pausedFrom: '' }).items.map((x) => x.slot).sort();
     assert.ok(now);
+    assert.deepEqual(slots('2026-12-19'), ['dhandhan', 'shyamdaily']); // a Saturday
+    assert.deepEqual(slots('2026-12-20'), ['shyamdaily']);
     assert.deepEqual(slots('2026-12-21'), ['shyamdaily']);
-    assert.deepEqual(slots('2026-12-22'), ['ranisati', 'shyamdaily']);
-    assert.deepEqual(slots('2026-12-23'), ['dhandhan', 'shyamdaily']);
+    // from REMIX_FROM (22 Dec 2026): one daily remix instead of the three series
+    assert.deepEqual(slots('2026-12-22'), ['darshanremix']);
+    assert.deepEqual(slots('2026-12-23'), ['darshanremix']);
     assert.ok(onPlanA('shyamdaily', PLAN_A_FROM) && !onPlanA('shyamkripa', PLAN_A_FROM));
   });
   test('no fresh pictures = the day is skipped, never a repeat', () => {
-    const r = dueSeries({ now: Date.parse('2026-12-22T03:00:00+05:30'), day: '2026-12-22', log: '', pausedFrom: '', fresh: (slot) => slot !== 'ranisati' });
+    const r = dueSeries({ now: Date.parse('2026-12-19T03:00:00+05:30'), day: '2026-12-19', log: '', pausedFrom: '', fresh: (slot) => slot !== 'dhandhan' });
     assert.deepEqual(r.items.map((x) => x.slot), ['shyamdaily']);
-    assert.deepEqual(r.nofresh, ['2026-12-22 ranisati']);
+    assert.deepEqual(r.nofresh, ['2026-12-19 dhandhan']);
+    const x = dueSeries({ now: Date.parse('2026-12-22T03:00:00+05:30'), day: '2026-12-22', log: '', pausedFrom: '', fresh: () => false });
+    assert.deepEqual([x.items, x.nofresh], [[], ['2026-12-22 darshanremix']]);
   });
   test('freshPictures never returns a used picture and gives null when too few are left', () => {
     const t = planATheme('ranisati');
@@ -451,5 +458,28 @@ describe('figure gate of the AI top-up (owner check, 18 Dec 2026)', () => {
     fs.writeFileSync(f, Buffer.from([0xff, 0xd8, 0xff, 0xd9]));
     assert.equal((await figureGate(f, { env: {} })).ok, false);
     assert.equal((await figureGate(f, { env: { GEMINI_API_KEY: 'x' }, fetchImpl: async () => ({ ok: false, status: 500, json: async () => ({}) }) })).ok, false);
+  });
+});
+
+describe('daily remix (owner, 21 Dec 2026: one Short of Khatu Shyam ji, Rani Sati Dadi and Dhandhan Dadi a day)', () => {
+  test('one remix at 06:30 from 22 Dec 2026; three scenes, one per group, a valid status spec without channel ask', async () => {
+    const { buildRemixSpec, REMIX_FROM, REMIX_SLOT } = await import('./daily-darshan.mjs');
+    assert.equal(REMIX_FROM, '2026-12-22');
+    assert.equal(DAILY_DARSHAN_AT[REMIX_SLOT], '06:30');
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'remix-'));
+    try {
+      for (const d of ['2026-12-22', '2026-12-23', '2026-12-24', '2026-12-25']) {
+        const s = buildRemixSpec(d, { outDir: dir, used: new Set() });
+        assert.ok(s.slug.startsWith(`${d}-darshanremix-`));
+        assert.equal(s.scenes.length, 3);
+        assert.ok(s.scenes.every((sc) => sc.deity === true && sc.cta === undefined));
+        assert.equal(s.daily_darshan, REMIX_SLOT);
+        assert.match(s.instagram_caption, /sanketik/);
+        const f = path.join(dir, `${s.slug}.json`);
+        fs.writeFileSync(f, JSON.stringify(s));
+        const r = spawnSync(process.execPath, ['scripts/validate.mjs', f], { cwd: ROOT, encoding: 'utf8' });
+        assert.equal(r.status, 0, `${d}: ${r.stdout}${r.stderr}`);
+      }
+    } finally { fs.rmSync(dir, { recursive: true, force: true }); }
   });
 });

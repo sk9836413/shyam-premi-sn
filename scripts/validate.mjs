@@ -500,7 +500,7 @@ if (s.bhajan_short === true) {
 if (s.format === 'status') {
   const loop = s.loop === true;
   // (+ the daily darshan series' own slots, scripts/daily-darshan.mjs / upload-guard DARSHAN_SLOTS; owner, 30 Nov 2026)
-  need(/^\d{4}-\d{2}-\d{2}-(status|eve|statusday|morning|shyamdaily|shyamkripa|shyamvachan|shyamsandhya|ranisati|dhandhan)-[a-z0-9-]+$/.test(s.slug || ''), 'slug must be <yyyy-mm-dd>-<status|eve|statusday|morning|shyamdaily|shyamkripa|shyamvachan|shyamsandhya|ranisati|dhandhan>-<lowercase-english-slug>');
+  need(/^\d{4}-\d{2}-\d{2}-(status|eve|statusday|morning|shyamdaily|shyamkripa|shyamvachan|shyamsandhya|ranisati|dhandhan|darshanremix)-[a-z0-9-]+$/.test(s.slug || ''), 'slug must be <yyyy-mm-dd>-<status|eve|statusday|morning|shyamdaily|shyamkripa|shyamvachan|shyamsandhya|ranisati|dhandhan>-<lowercase-english-slug>');
   need(s.date && (s.slug || '').startsWith(s.date), 'date must be the public day (YYYY-MM-DD) and start the slug');
   need(s.publish_at === undefined || /^\d{2}:\d{2}$/.test(s.publish_at), 'publish_at: IST time on the public day, e.g. "00:30"');
   need(s.kicker && s.kicker.length <= 22 && !DEVANAGARI.test(s.kicker), 'kicker: Roman, 1-22 characters (drawn beside the logo)');
@@ -522,7 +522,7 @@ if (s.format === 'status') {
     // The comment pill (status-engine COMMENT_PILL, owner 5 Dec 2026) is the last scene's own pill: "कमेंट में लिखें: ...".
     need(scenes.every((sc, i) => sc.cta === undefined || (DEVANAGARI.test(sc.cta) && [...sc.cta].length <= 40
       && (i === 1 || (i === 2 && /^कमेंट में लिखें/.test(sc.cta))))), 'scene cta: the subscribe pill on scene 2 and/or the comment pill ("कमेंट में लिखें: ...") on scene 3 only, Devanagari, max 40 characters');
-    need(!['ranisati', 'dhandhan'].includes(s.daily_darshan) || scenes.every((sc) => sc.cta === undefined), 'the Sati Dadi darshan series carry no subscribe pill');
+    need(!['ranisati', 'dhandhan', 'darshanremix'].includes(s.daily_darshan) || scenes.every((sc) => sc.cta === undefined), 'the Sati Dadi darshan series (and the daily remix with them) carry no subscribe pill');
     need(scenes[0] && DEVANAGARI.test(scenes[0].big || '') && (scenes[0].big || '').length >= 6, 'scene 1: big must be the bold Hindi hook of the first frame, e.g. "कल है खाटू श्याम जन्मोत्सव 🙏"');
     // Frame 0 = the deity's face (research 20 Nov 2026: the first 1-2 s decide viewed vs swiped away).
     need(!scenes.some((sc) => sc.deity) || scenes[0]?.deity === true, 'scene 1: a deity scene opens the video (deity: true first; status-engine compose orders it)');
@@ -581,7 +581,7 @@ if (s.format === 'status') {
   // scripts/daily-darshan.mjs): the description says so ("asli darshan") instead of the AI picture line.
   const allReal = scenes.length > 0 && scenes.every((sc) => sc.endcard || sc.real_still || sc.real_image) && /asli darshan/i.test(desc) && /koi AI chitra nahi/i.test(desc);
   // (the Sati Dadi darshan series: NO subscribe line, sati-temple rules; every other status Short has one)
-  const satiDesc = ['ranisati', 'dhandhan'].includes(s.daily_darshan);
+  const satiDesc = ['ranisati', 'dhandhan', 'darshanremix'].includes(s.daily_darshan);
   need(desc.length <= 4200 && (satiDesc ? !/subscribe/i.test(desc) : /subscribe/i.test(desc)) && (/sanketik/i.test(desc) || allReal), `youtube_description: max 4200 characters (the download link is added on upload), ${satiDesc ? 'no subscribe line (Sati Dadi series)' : 'a subscribe line'} and "Chitra AI dwara banaye gaye hain (sanketik)"`);
   need(!allReal || !/sanketik/i.test(desc), 'youtube_description: every picture is a real darshan still, so no "AI ... (sanketik)" picture line');
   need(!/[<>]/.test(yt + desc + (s.youtube_tags || '')), 'YouTube fields must not contain < or >');
