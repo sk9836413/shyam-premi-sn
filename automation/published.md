@@ -981,3 +981,4 @@
 - 2026-12-21-morning-bhimashankar-jyotirlinga-darshan | claim: 2026-12-21 morning by run 50738165769.1 at 2026-12-21T06:59:33.563Z
 - 2026-12-21-morning-bhimashankar-jyotirlinga-darshan | youtube: https://youtube.com/shorts/S35_AH1zf18 | social: skipped (the YouTube video already existed: posted by an earlier run) | animated 2/4
 - 2026-12-22-morning-mangalvar-salasar-balaji | claim: 2026-12-22 morning by run 50733516267.1 at 2026-12-21T07:03:24.708Z
+- 2026-12-22-morning-mangalvar-salasar-balaji | youtube: https://youtube.com/shorts/9PmA5Z6HXd8 (public at 2026-12-22T00:30:00.000Z) | status variant, made 21 Dec 12:33 IST | social: fb: https://www.facebook.com/reel/2143644086275574 (scheduled 2026-12-22T00:30:00.000Z) | ig: pending 2026-12-22T00:30:00.000Z
