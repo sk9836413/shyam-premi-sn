@@ -45,5 +45,13 @@ are visible to anyone; never print or commit secrets or private data.
   30 Nov 2026; `scripts/daily-darshan.mjs`, STORY.md section 12; no sati disclaimer on them by the owner's decision, so
   they never mention the practice), Facebook Reels 90 min apart, the Kaggle GPU / Workers AI guards in `scripts/resource-budget.mjs`); never
   raise a cap yourself, change a cron or the scheduler, repo variables or secrets. No fake views, bots or engagement bait.
+- **Instagram / Facebook rules (owner, 21 Dec 2026: the family's plan after the Instagram flag):** from 22 Dec 2026
+  Instagram gets at most 2 Reels a day, one in 06:30-07:30 and one in 19:00-20:30 IST at a minute that changes daily
+  (`scripts/meta.mjs` igSlots / igDue: per slot the best Reel, real footage first; one post a festival a day; no trial
+  Reels); photos go to Instagram only on festivals (`scripts/photos.mjs` igPhotoAllowed). Captions on Instagram and
+  Facebook never carry a forward line ("parivar ko bhejen"), a download or any link, a like / share / follow line or
+  the word "Status" (`scripts/fb.mjs` cleanSocial / socialProblems); the Instagram caption opens with the Short's hook
+  question when it has one and ends with a question, which the channel also posts as its own first comment (the API
+  cannot pin; the owner pins it). The status Shorts have no "send to family" pill. YouTube is unchanged.
 - No web pages: the Shyam GitHub Pages site was switched off on 19 Nov 2026 (owner); channels only.
 - Reply to the owner in Hinglish. Commit messages end with the `Co-Authored-By:` trailer; pull with rebase before pushing.

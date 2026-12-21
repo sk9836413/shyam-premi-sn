@@ -303,11 +303,12 @@ describe('first frame, send card, length, captions (research 20 Nov 2026)', () =
     assert.ok(overlayHtml(s.scenes[0], s).includes(s.cta));
     assert.ok(overlayTexts(s).some((t) => t.where === 'scene 2 cta' && t.text === SUB_PILL));
   });
-  test('every status Short ends on a forwardable greeting: the send card, and the same line on Instagram and Facebook', () => {
+  test('every status Short ends on its greeting card without the "send to family" pill (owner, 21 Dec 2026), the same line on Instagram and Facebook', () => {
+    assert.ok(SEND_PILL);
     for (const s of specs) {
-      assert.ok(s.send.big && s.send.pill === SEND_PILL && s.greeting === wishFor([s.send.pre, s.send.big], '').line, s.slug);
+      assert.ok(s.send.big && s.send.pill === null && s.greeting === wishFor([s.send.pre, s.send.big], '').line, s.slug);
       assert.doesNotMatch(`${s.send.pre} ${s.send.big}`, /शेयर|\d/);
-      assert.ok(s.instagram_caption.split('\n').includes(s.greeting) && s.instagram_caption.includes(SEND_PILL), s.slug);
+      assert.ok(s.instagram_caption.split('\n').includes(s.greeting) && !s.instagram_caption.includes('भेजें'), s.slug);
       const fb = fbVideoCaption(s).text;
       assert.ok(fb.includes(s.greeting), `${s.slug}: ${fb}`);
       assert.doesNotMatch(fb, /भेजें|शेयर/);

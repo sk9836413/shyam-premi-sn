@@ -117,14 +117,13 @@ export function buildSpec(plan, clipId, day, { track = null } = {}) {
       c.line,
       c.roman,
       c.credit_yt || 'Ye asli darshan video hai: Shyam Premi SN ne khud Shyam Baba ke pandal mein record kiya.',
-      SEND_LINE,
       c.question,
       '',
       `Sangeet: "${music.title}" (CC0 recordings ki original arrangement, Shyam Premi SN).`,
       tags.join(' '),
     ].join('\n'),
     youtube_tags: c.youtube_tags || ['Khatu Shyam darshan', 'खाटू श्याम दर्शन', 'Shyam Baba darshan', 'श्याम बाबा के दर्शन', 'Khatu Shyam shringar', 'Jai Shree Shyam', 'जय श्री श्याम', 'Khatu Shyam ji', 'Shyam Baba', 'Shyam Premi SN'].join(', '),
-    instagram_caption: [c.line, c.question, SEND_LINE, c.credit_ig || 'Darshan: Shyam Premi SN ne khud record kiya 🙏', tags.join(' ')].join('\n'),
+    instagram_caption: [c.line, c.question, c.credit_ig || 'Darshan: Shyam Premi SN ne khud record kiya 🙏', tags.join(' ')].join('\n'),
     // Facebook: the fb.mjs template (no share/forward ask there: the Page's bait rule); fbVideoCaption adds no AI line
     facebook_caption: [`${c.line} ${c.question}`, c.credit_fb || 'ये दर्शन Shyam Premi SN ने खुद श्याम बाबा के पंडाल में रिकॉर्ड किए हैं।', '', fbTags.join(' ')].join('\n'),
   };
@@ -141,7 +140,8 @@ export function checkSpec(spec) {
   const e = [];
   if (!spec.youtube_title || spec.youtube_title.length > 100) e.push(`youtube_title 1-100 characters (${spec.youtube_title?.length})`);
   if (!/#Shorts/.test(spec.youtube_title)) e.push('youtube_title: #Shorts');
-  for (const k of ['youtube_description', 'instagram_caption']) if (!spec[k].includes(SEND_LINE)) e.push(`${k}: the forwardable line`);
+  // owner, 21 Dec 2026 (the family's caption rules after the Instagram flag): never the forward line
+  for (const k of ['youtube_description', 'instagram_caption']) if (spec[k].includes(SEND_LINE)) e.push(`${k}: no forward line ("parivar ko bhejen")`);
   const igTags = spec.instagram_caption.match(/#\S+/g) || [];
   if (igTags.length < 3 || igTags.length > 5) e.push(`instagram: 3-5 hashtags (${igTags.length})`);
   if (/\bAI\b/.test(`${spec.youtube_description}\n${spec.instagram_caption}`) && !aiDisclosure(spec).meta) e.push('real footage with non-AI music: no AI wording');

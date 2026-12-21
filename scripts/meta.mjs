@@ -41,7 +41,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { capHashtags, fbLongText, fbVideoCaption, igHashtags } from './fb.mjs';
+import { capHashtags, cleanSocial, fbLongText, fbVideoCaption, igHashtags } from './fb.mjs';
 import { BHAJAN_LINE } from '../music/bhajan.mjs';
 import { aiDisclosure, metaAiParam } from './ai-disclosure.mjs';
 import { FB_MAX, withAmazon, withSamagri } from './amazon.mjs';
@@ -175,14 +175,72 @@ export function withQuestion(text, q) {
   return lines.join('\n');
 }
 
+/** The Short's opening question (scene 1's big text when it asks one), the hook line of the Instagram caption. */
+export function igHook(spec) {
+  const big = String(spec?.scenes?.[0]?.big || spec?.hook || '').replace(/\s+/g, ' ').trim();
+  return /\?\s*$/.test(big) && big.length <= 90 ? big : '';
+}
+
+/**
+ * Owner, 21 Dec 2026 (the family's "viral strategy and caption rules"): every Instagram caption = (a) a hook question
+ * first when the Short opens with one, (b) the caption's own lines, (c) one question at the end, (d) 5 subject
+ * hashtags; never a forward / download / like-share-follow line, a link or the word "Status" (fb.mjs cleanSocial).
+ */
+export function withHook(text, hook) {
+  const t = String(text || '');
+  if (!hook || t.includes(hook)) return t;
+  return `${hook}\n${t}`;
+}
+
 export function captions(spec) {
   const fallback = String(spec.youtube_description || spec.title || '').trim();
   return {
-    facebook: String(spec.facebook_caption || fallback).trim(),
+    facebook: cleanSocial(String(spec.facebook_caption || fallback).trim()),
     // the Khatu Shyam tags only on Khatu Shyam content (fb.mjs igHashtags; owner, 13 Nov 2026)
     // at most 5 hashtags (fb.mjs capHashtags; research 20 Nov 2026: short, relevant captions)
-    instagram: capHashtags(igHashtags(withQuestion(String(spec.instagram_caption || fallback).trim(), igQuestion(spec)), spec)).slice(0, 2200),
+    instagram: capHashtags(igHashtags(withHook(withQuestion(cleanSocial(String(spec.instagram_caption || fallback).trim()), igQuestion(spec)), igHook(spec)), spec)).slice(0, 2200),
   };
+}
+
+/**
+ * Instagram: at most 2 Reels a day from IG_PLAN_FROM (owner, 21 Dec 2026, the family's plan after the flag: "roz 2
+ * posts, samay badalte raho"). One morning slot 06:30-07:30 IST and one evening slot 19:00-20:30 IST, at a minute that
+ * changes every day (igSlots). A Short is queued for the first slot of its day not more than an hour before its own
+ * time; when several wait for one slot, `flush` posts the best one (igRank: the owner's real footage first, then the
+ * festival Shorts, then the kathas) and skips the others. Facebook and YouTube are unchanged.
+ */
+export const IG_PLAN_FROM = '2026-12-22';
+const IST_MS = 5.5 * 3600e3;
+const istDay = (ms) => new Date(ms + IST_MS).toISOString().slice(0, 10);
+const dayHash = (s) => [...String(s)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+export function igSlots(day) {
+  const at = (hh, mm) => Date.parse(`${day}T00:00:00Z`) - IST_MS + (hh * 60 + mm) * 60e3;
+  return [
+    { key: 'morning', at: at(6, 30 + (dayHash(`${day}m`) % 61)) },
+    { key: 'evening', at: at(19, dayHash(`${day}e`) % 91) },
+  ];
+}
+/** The slot a Short of time `base` (epoch ms) goes to, not earlier than `now` + 15 min; null = none left that day. */
+export function igSlotFor(base, now = Date.now()) {
+  return igSlots(istDay(base)).find((s) => s.at >= base - 3600e3 && s.at - now > LEAD_MS) || null;
+}
+/** The slot a queued time belongs to (for flush; also an older queued time): null = outside the plan. */
+export function igSlotOf(atMs) {
+  return igSlots(istDay(atMs)).find((s) => s.at >= atMs - 3600e3) || null;
+}
+const inPlan = (ms) => istDay(ms) >= IG_PLAN_FROM;
+/** Higher first: real footage, festival Shorts, kathas and facts, the daily Shorts, the rest. */
+export function igRank(slug) {
+  const kind = String(slug || '').replace(/^\d{4}-\d{2}-\d{2}-/, '').split('-')[0];
+  if (kind === 'owner') return 5;
+  if (/^(status|statusday)$/.test(kind)) return 4;
+  if (/^(kahani|facts|jab|kaka|chintu|sawaal|kailash|krishna)$/.test(kind)) return 3;
+  if (/^(morning|evening|eve|noon|kalyug|bhajan)$/.test(kind)) return 2;
+  return 1;
+}
+/** The question line of a caption (the last line ending in "?"), for the channel's own first comment. */
+export function captionQuestion(caption) {
+  return String(caption || '').split('\n').map((l) => l.trim()).filter((l) => /\?$/.test(l) && !/^#/.test(l)).at(-1) || '';
 }
 
 /**
@@ -491,7 +549,7 @@ async function shortUnsafe({ video, spec, videoUrl, publishAt, fbAt, igAt, noFb 
   const plan = planShort({ ...info, publishAt: istAt(publishAt), fbAt: fbAtOption(fbAt, noFb), ...(igAt ? { igAt: istAt(igAt) } : {}) });
   const text = captions(spec);
   const fbText = fbShortText(spec);
-  text.facebook = fbText.text;
+  text.facebook = cleanSocial(fbText.text);
   const ai = metaAiParam(spec);
   if (dryRun) return { status: 'dry-run', version: VERSION, video: info, plan, facebook_caption: fbText, chars: { facebook: text.facebook.length, instagram: text.instagram.length }, aiLabel: aiDisclosure(spec).why.meta };
   const r = { status: 'ok', slug: spec.slug, seconds: Math.round(info.seconds), aiLabel: Boolean(ai.is_ai_generated) };
@@ -507,9 +565,20 @@ async function shortUnsafe({ video, spec, videoUrl, publishAt, fbAt, igAt, noFb 
       ...scheduled,
     }));
   }
+  // Instagram 2-a-day plan (IG_PLAN_FROM): queued for its day's morning or evening slot, never posted straight away
+  if (plan.ig === 'reel' && !igPaused(spec.slug)) {
+    const base = istAt(publishAt) || Date.now();
+    if (inPlan(base)) {
+      const slot = spec.ig_trial ? null : igSlotFor(base);
+      plan.igAt = slot ? new Date(slot.at).toISOString() : null;
+      if (!slot) plan.ig = 'skip';
+      plan.igWhy = spec.ig_trial ? 'no trial Reels (owner, 21 Dec 2026: no duplicate posts)' : slot ? null : 'no Instagram slot left that day (2 a day, owner 21 Dec 2026)';
+    }
+  }
   const igOff = igPaused(spec.slug);
   const igDup = !igOff && plan.ig === 'reel' && env.IG_USER_ID ? await orNull(igExisting(text.instagram)) : null;
   if (igOff && plan.ig === 'reel') r.instagram = { skipped: IG_PAUSE_NOTE };
+  else if (plan.igWhy) r.instagram = { skipped: plan.igWhy };
   else if (igDup) r.instagram = igDup;
   else if (plan.ig === 'reel' && env.IG_USER_ID) {
     if (plan.igAt) {
@@ -547,17 +616,73 @@ async function postLong({ video, spec, meta, thumbnail, publishAt, noFb, dryRun 
   }
 }
 
+/** The channel's own question comment under a new Reel; false when there is none or it failed (never fatal). */
+async function igAsk(mediaId, question) {
+  if (!mediaId || !question) return false;
+  try { await graph('POST', `${mediaId}/comments`, { message: question }); return true; } catch (e) {
+    console.error(`instagram: question comment failed (${redact(e.message)})`);
+    return false;
+  }
+}
+
+/**
+ * The queued Reels flush handles now: due within FLUSH_AHEAD_MS. In the 2-a-day plan (IG_PLAN_FROM) a Reel counts at
+ * its slot's time (igSlotOf, also for one queued before the plan); per slot only the best one is posted (igRank) and
+ * only when the slot has nothing posted yet, the others get `skip`. Also: never a second Reel of the same festival a day.
+ */
+export function igDue(text, now = Date.now(), festivalOf = () => '') {
+  const queue = igQueue(text);
+  const queuedAt = new Map();
+  const posted = [];
+  for (const line of String(text).split(/\r?\n/)) {
+    const p = line.match(/^- (\S+) \|.*\big: pending (\S+?)(?:\s|\||$)/);
+    if (p) queuedAt.set(p[1], p[2]);
+    const d = line.match(/^- (\S+) \| instagram: (https?:\S+)/);
+    if (d && queuedAt.has(d[1])) posted.push(d[1]);
+  }
+  const slotKey = (at) => { const ms = Date.parse(at); if (!inPlan(ms)) return null; const s = igSlotOf(ms); return s ? s.at : -1; };
+  const postedSlots = new Set(posted.map((slug) => slotKey(queuedAt.get(slug))).filter((k) => k !== null));
+  const postedFest = new Set(posted.map((slug) => `${istDay(Date.parse(queuedAt.get(slug)))}|${festivalOf(slug)}`).filter((k) => !k.endsWith('|')));
+  const out = [];
+  const groups = new Map();
+  for (const q of queue) {
+    const key = slotKey(q.at);
+    if (key === null) { if (Date.parse(q.at) - now <= FLUSH_AHEAD_MS) out.push(q); continue; }
+    if (key === -1) { out.push({ ...q, skip: 'no Instagram slot left that day (2 a day, owner 21 Dec 2026)' }); continue; }
+    if (key - now > FLUSH_AHEAD_MS) continue;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push({ ...q, at: new Date(key).toISOString() });
+  }
+  for (const [key, list] of groups) {
+    list.sort((a, b) => igRank(b.slug) - igRank(a.slug));
+    let open = !postedSlots.has(key);
+    for (const q of list) {
+      const fest = festivalOf(q.slug);
+      if (fest && postedFest.has(`${istDay(key)}|${fest}`)) { out.push({ ...q, skip: `the ${fest} post is already on Instagram today (one post a subject)` }); continue; }
+      if (open && !igPaused(q.slug)) { out.push(q); open = false; if (fest) postedFest.add(`${istDay(key)}|${fest}`); continue; }
+      out.push(igPaused(q.slug) ? q : { ...q, skip: 'another Reel took this Instagram slot (2 a day, owner 21 Dec 2026)' });
+    }
+  }
+  return out.sort((a, b) => Boolean(a.skip) - Boolean(b.skip) || Date.parse(a.at) - Date.parse(b.at));
+}
+
+const festivalOfSlug = (slug) => {
+  try { return String(JSON.parse(fs.readFileSync(path.join('story', 'published', `${slug}.json`), 'utf8')).festival || ''); } catch { return ''; }
+};
+
 async function flush({ log, dryRun }) {
   if (!configured()) return { status: 'not-configured' };
   if (!fs.existsSync(log)) return { status: 'ok', published: [] };
   const now = Date.now();
-  const due = igQueue(fs.readFileSync(log, 'utf8')).filter((q) => Date.parse(q.at) - now <= FLUSH_AHEAD_MS);
+  const text = fs.readFileSync(log, 'utf8');
+  const due = igDue(text, now, festivalOfSlug);
   const results = [];
   for (const q of due) {
     const late = Date.now() - Date.parse(q.at);
     let cell;
     if (late > FLUSH_LATE_MS) cell = `skipped (missed the ${q.at} slot by ${Math.round(late / 3600e3)} h)`;
     else if (igPaused(q.slug)) cell = `skipped (${IG_PAUSE_NOTE})`;
+    else if (q.skip) cell = `skipped (${q.skip})`;
     else if (dryRun) cell = `dry-run (would publish at ${q.at})`;
     else {
       const specFile = path.join('story', 'published', `${q.slug}.json`);
@@ -570,7 +695,10 @@ async function flush({ log, dryRun }) {
         const dup = await orNull(igExisting(caption));
         const coverUrl = dup ? null : await reelCover({ slug: q.slug, queued: true });
         const reel = dup ? null : await igReel(caption, { videoUrl: `${env.MEDIA_URL}/m/${q.slug}.mp4`, ai: metaAiParam(qspec), trial: qspec.ig_trial || null, coverUrl });
-        cell = dup ? `${dup.url} (already posted, not repeated)` : `${reel.url}${qspec.ig_trial ? ` (trial reel, ${qspec.ig_trial})` : ''}`;
+        // the channel's own first comment: the caption's question, to start the conversation (owner, 21 Dec 2026;
+        // the API cannot pin it: the owner pins it in the app)
+        const asked = reel ? await igAsk(reel.id, captionQuestion(caption)) : false;
+        cell = dup ? `${dup.url} (already posted, not repeated)` : `${reel.url}${qspec.ig_trial ? ` (trial reel, ${qspec.ig_trial})` : ''}${asked ? ' (question comment posted)' : ''}`;
       } catch (e) {
         cell = `error ${redact(e.message).slice(0, 160)}`;
       }

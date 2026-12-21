@@ -208,3 +208,63 @@ describe('Instagram pause (owner, 21 Dec 2026)', () => {
     assert.ok(IG_PAUSED_KINDS.has('darshan') && IG_PAUSED_KINDS.has('aarti') && !IG_PAUSED_KINDS.has('vichar') && !IG_PAUSED_KINDS.has('festival'));
   });
 });
+
+describe('Instagram 2-a-day plan and clean captions (owner, 21 Dec 2026: the family\'s rules after the Instagram flag)', async () => {
+  const m = await import('./meta.mjs');
+  const { cleanSocial, socialProblems } = await import('./fb.mjs');
+  const ist = (s) => Date.parse(`${s}:00+05:30`);
+  test('two slots a day, 06:30-07:30 and 19:00-20:30 IST, a different minute on different days', () => {
+    const mins = new Set();
+    for (let i = 0; i < 14; i++) {
+      const d = new Date(Date.parse('2026-12-22') + i * 864e5).toISOString().slice(0, 10);
+      const [a, b] = m.igSlots(d);
+      const hm = (x) => new Date(x.at + 5.5 * 3600e3).toISOString().slice(11, 16);
+      assert.ok(hm(a) >= '06:30' && hm(a) <= '07:30' && hm(b) >= '19:00' && hm(b) <= '20:30', `${d} ${hm(a)} ${hm(b)}`);
+      mins.add(hm(a));
+    }
+    assert.ok(mins.size >= 8);
+  });
+  test('a Short goes to the first slot not over an hour before its own time; none left = no Instagram', () => {
+    const now = ist('2026-12-21T18:00');
+    const [mo, ev] = m.igSlots('2026-12-22');
+    assert.equal(m.igSlotFor(ist('2026-12-22T06:00'), now).at, mo.at); // a morning status
+    assert.equal(m.igSlotFor(ist('2026-12-22T17:00'), now).at, ev.at); // an evening katha
+    assert.equal(m.igSlotFor(ist('2026-12-22T21:30'), now), null);
+  });
+  test('flush posts one Reel per slot, the best one (real footage first), and skips the rest', () => {
+    const [mo] = m.igSlots('2026-12-22');
+    const at = new Date(mo.at).toISOString();
+    const log = [
+      `- 2026-12-22-morning-x | youtube: y | social: fb: z | ig: pending ${at}`,
+      `- 2026-12-22-status-y | youtube: y | social: fb: z | ig: pending 2026-12-22T00:30:00.000Z`,
+      `- 2026-12-22-owner-z | youtube: y | social: fb: z | ig: pending ${at}`,
+    ].join('\n');
+    const due = m.igDue(log, mo.at - 5 * 60e3);
+    assert.deepEqual(due.filter((q) => !q.skip).map((q) => q.slug), ['2026-12-22-owner-z']);
+    assert.equal(due.filter((q) => q.skip).length, 2);
+    // the slot already has its Reel: nothing more
+    const later = m.igDue(`${log}\n- 2026-12-22-owner-z | instagram: https://www.instagram.com/reel/a/`, mo.at - 60e3);
+    assert.equal(later.filter((q) => !q.skip).length, 0);
+    // before the plan: as before
+    const old = m.igDue('- 2026-12-20-morning-a | social: ig: pending 2026-12-20T01:00:00.000Z', Date.parse('2026-12-20T00:50:00Z'));
+    assert.deepEqual(old.map((q) => [q.slug, Boolean(q.skip)]), [['2026-12-20-morning-a', false]]);
+  });
+  test('one post a festival a day', () => {
+    const [mo, ev] = m.igSlots('2026-12-22');
+    const log = `- 2026-12-22-status-a | x | ig: pending ${new Date(mo.at).toISOString()}\n- 2026-12-22-status-a | instagram: https://www.instagram.com/reel/a/\n- 2026-12-22-statusday-b | x | ig: pending ${new Date(ev.at).toISOString()}`;
+    const due = m.igDue(log, ev.at - 60e3, () => 'Pradosh');
+    assert.match(due[0].skip, /already on Instagram today/);
+  });
+  test('captions: no forward, download, like-share-follow line, link or "Status"; the photo credit stays; a hook question first', () => {
+    const t = 'Gyaras Khatu Shyam Status | Gyaras\nइसे अपने परिवार को भेजें 🙏\nStatus download karein: https://x.workers.dev/a\nLike, Share aur Follow karein\n📷 Photo: X, CC BY 3.0, via Wikimedia Commons: https://commons.wikimedia.org/a\n#KhatuShyam';
+    const c = cleanSocial(t);
+    assert.deepEqual(socialProblems(c), []);
+    assert.equal(socialProblems(t).length, 4);
+    assert.match(c, /^Gyaras Khatu Shyam \| Gyaras\n📷 Photo/);
+    const spec = { slug: '2026-12-23-kahani-x', instagram_caption: t, scenes: [{ big: 'हनुमान जी अपना बल क्यों भूल गए?' }] };
+    const ig = m.captions(spec).instagram;
+    assert.equal(ig.split('\n')[0], 'हनुमान जी अपना बल क्यों भूल गए?');
+    assert.deepEqual(socialProblems(ig), []);
+    assert.equal(m.captionQuestion('a\nKya aap gaye hain?\n#x'), 'Kya aap gaye hain?');
+  });
+});

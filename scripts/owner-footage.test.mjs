@@ -88,10 +88,11 @@ describe('honest disclosure', () => {
     assert.match(fb, /Sangeet AI se banaya gaya hai; darshan asli hain\./);
     assert.doesNotMatch(fb, /Chitra AI/);
   });
-  test('forwardable line on YouTube and Instagram; Facebook keeps its no-ask rule', () => {
+  test('no forward line anywhere (owner, 21 Dec 2026: the family caption rules after the Instagram flag)', () => {
     const s = buildSpec(plan, '08', '2026-11-21');
-    assert.ok(s.youtube_description.includes(SEND_LINE));
-    assert.ok(s.instagram_caption.includes(SEND_LINE));
+    assert.ok(!s.youtube_description.includes(SEND_LINE));
+    assert.ok(!s.instagram_caption.includes(SEND_LINE));
+    assert.deepEqual(checkSpec(s).filter((e) => /forward/.test(e)), []);
     assert.ok(!fbVideoCaption(s).text.includes('भेजें'));
     assert.match(s.youtube_description, /Shyam Premi SN ne khud .*record kiya/);
   });

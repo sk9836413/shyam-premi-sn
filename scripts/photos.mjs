@@ -37,11 +37,10 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { linkLines } from './festival-links.mjs';
 import { workersFlux } from './flux.mjs';
 import { verifiedFlux } from './deity-check.mjs';
 import { libraryPrompt, libraryWants } from './picture-library.mjs';
-import { IG_TAGS_MAX, checkFbCaption, fbPhotoCaption, fbSubject, igTagList, photoSubject } from './fb.mjs';
+import { IG_TAGS_MAX, checkFbCaption, cleanSocial, fbPhotoCaption, fbSubject, igTagList, photoSubject } from './fb.mjs';
 import { cardHtml, imageSize, renderCards } from './photo-cards.mjs';
 import { photosFor, FOOTAGE } from './real-photos.mjs';
 import { KHATU_DARSHAN_PROMPT, KHATU_PLACE_CLAIM, SHYAM_REAL_SLUG, focusCss, shyamStills } from './shyam-darshan.mjs';
@@ -74,6 +73,12 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** Photo kinds not posted to Instagram for now (owner, 21 Dec 2026): Suprabhat darshan and Sandhya aarti darshan. */
 export const IG_PAUSED_KINDS = new Set(['darshan', 'aarti']);
+/** Owner, 21 Dec 2026 (the family's plan: 2 Instagram posts a day, 3 on a festival): from 22 Dec 2026 the 2 daily
+ *  posts are Reels (scripts/meta.mjs igSlots); a photo goes to Instagram only on a festival (the festival post).
+ *  Facebook is unchanged. */
+export const IG_PHOTO_FROM = '2026-12-22';
+export const IG_PHOTO_NOTE = 'Instagram: 2 Reels a day, photos only on festivals (owner, 21 Dec 2026)';
+export const igPhotoAllowed = (kind, date) => date < IG_PHOTO_FROM || kind === 'festival';
 
 export const SLOTS = [
   { n: 1, fb: '06:30', ig: '09:13' },
@@ -711,11 +716,12 @@ export async function publish(date, { dryRun = false, log = console.log } = {}) 
   for (const post of built.posts) {
     // a dry run shows every post's texts, also of a day already published (to check the Instagram and Facebook texts)
     if (st.posts.some((x) => x.n === post.n) && !dryRun) { log(`post ${post.n}: already published`); continue; }
-    const igText = caption(post, await linkLines(date, 'instagram', post));
+    // no links in captions (owner, 21 Dec 2026: the family's caption rules; fb.mjs cleanSocial keeps the photo credit)
+    const igText = cleanSocial(caption(post, []));
     // Facebook: the posts with an fbAt (1 at 06:30, the vichar 2 at 09:00), in the Facebook template; the photo credits
     // and the AI line stay (licence, honesty).
-    const fb = post.fbAt && post.fbInfo ? fbPhotoCaption(post.fbInfo, { links: await linkLines(date, 'facebook', post), credits: (post.credits || []).map((c) => `📷 ${c}`), ai: post.ai }) : null;
-    const text = fb?.text || null;
+    const fb = post.fbAt && post.fbInfo ? fbPhotoCaption(post.fbInfo, { links: [], credits: (post.credits || []).map((c) => `📷 ${c}`), ai: post.ai }) : null;
+    const text = fb?.text ? cleanSocial(fb.text) : null;
     if (dryRun) { log(`[dry-run] post ${post.n} (${post.kind}, ${post.files.length} image(s)) ${text ? `FB ${post.fbAt} [${fb.source}]` : 'FB -'} IG ${post.igAt}\n${igText}\n${text ? `--- Facebook ---\n${text}\n` : ''}`); continue; }
     const rec = { n: post.n, kind: post.kind, temple: post.temple, quote: post.quote, ai: post.ai, bank: post.bank, photos: post.photos, source: post.source, fbAt: post.fbAt, igAt: post.igAt };
     try {
@@ -749,6 +755,7 @@ export async function flush({ dryRun = false, now = Date.now(), log = console.lo
       if (!p.ig?.pending || !p.images?.length) continue;
       // Owner, 21 Dec 2026: darshan posts are paused on Instagram (flagged there); Facebook is unchanged.
       if (IG_PAUSED_KINDS.has(p.kind)) { p.ig = { skipped: 'paused by the owner on 21 Dec 2026: darshan posts flagged on Instagram' }; changed = true; continue; }
+      if (!igPhotoAllowed(p.kind, date)) { p.ig = { skipped: IG_PHOTO_NOTE }; changed = true; continue; }
       const at = Date.parse(p.ig.pending);
       if (at - now > IG_EARLY) continue;
       if (now - at > IG_LATE) { p.ig = { skipped: `missed ${p.ig.pending} by over 4 h` }; changed = true; continue; }

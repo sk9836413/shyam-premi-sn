@@ -747,3 +747,30 @@ if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.ar
   // On an error `flags` prints --no-fb and exits 0 (a broken plan never adds Facebook posts; the workflow continues).
   main().then((c) => { process.exitCode = c; }).catch((e) => { console.error(`fb.mjs: ${e.message}`); if (process.argv[2] === 'flags') console.log('--no-fb'); else process.exitCode = 1; });
 }
+
+/**
+ * Instagram and Facebook Short / photo captions (owner, 21 Dec 2026: the plan the owner's family made after the
+ * Instagram flag, "Shyam Premi viral strategy and caption rules"): never a forward line ("parivar ko bhejen"), a
+ * download link or any link, a like / share / follow / subscribe line, nor the word "Status" (an aggregated-content
+ * signal). The photo credit (📷 ..., licence) and the AI line stay. cleanSocial drops those lines and the word, and
+ * socialProblems names what is still there (unit-tested; the validator of every caption).
+ */
+const SOCIAL_BAN_LINE = /भेजें|भेजिए|bhej(e|ei|o)n?\b|डाउनलोड|शेयर|फॉलो|लाइक|सब्सक्राइब|\b(download|share|follow|like|subscribe)\b|https?:\/\/|workers\.dev|\bwww\./i;
+const SOCIAL_KEEP_LINE = /^\s*📷|CC BY|CC0|Wikimedia/;
+const STATUS_WORD = /\s*\b(?:WhatsApp\s+)?Status\b(?:\s+Video)?|\s*(?:व्हाट्सएप\s+)?स्टेटस(?:\s+वीडियो)?/giu;
+export function cleanSocial(text) {
+  const lines = String(text ?? '').split('\n')
+    .filter((l) => SOCIAL_KEEP_LINE.test(l) || !SOCIAL_BAN_LINE.test(l))
+    .map((l) => (SOCIAL_KEEP_LINE.test(l) || /^\s*#/.test(l) ? l : l.replace(STATUS_WORD, '').replace(/\s+([।,!?])/g, '$1').replace(/^\s*[|।,-]\s*/, '').replace(/\s*[|,-]\s*$/, '').replace(/[ \t]{2,}/g, ' ')));
+  return lines.join('\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+export function socialProblems(text) {
+  const t = String(text ?? '');
+  const p = [];
+  for (const l of t.split('\n')) {
+    if (SOCIAL_KEEP_LINE.test(l)) continue;
+    if (SOCIAL_BAN_LINE.test(l)) p.push(`banned line: ${l.trim().slice(0, 60)}`);
+    else if (!/^\s*#/.test(l) && new RegExp(STATUS_WORD.source, 'iu').test(l)) p.push(`"Status" in: ${l.trim().slice(0, 60)}`);
+  }
+  return p;
+}

@@ -329,13 +329,14 @@ export function compose({ base, scenes, hook, slug, date, title, name, desc, has
   // Instagram: short and relevant (research 20 Nov 2026: 3-5 hashtags, no stuffing); the greeting and the send line in
   // Hindi, the same words as the video's last seconds. Facebook's text is composed by scripts/fb.mjs (greeting, no ask).
   const roman = searched && !/[ऀ-ॿ]/.test(searched) ? `${searched} | ${noEmoji(hook.roman)}` : `${hook.roman} ${rest}`.trim();
-  const igCaption = [roman, greet.line, SEND_PILL, [...new Set(hashtags)].slice(0, IG_TAGS_MAX).join(' ')].join('\n');
+  // no forward line (owner, 21 Dec 2026: the family's caption rules after the Instagram flag; meta.mjs cleanSocial)
+  const igCaption = [roman, greet.line, [...new Set(hashtags)].slice(0, IG_TAGS_MAX).join(' ')].join('\n');
   const fbCaption = [hook.roman, rest, hashtags.slice(0, 3).join(' ')].join('\n');
   return {
     slug, format: 'status', loop: true, date, ...(festival ? { festival_date: festival } : {}), festival: base.festival || name.en,
     family: base.slug, title: 'Shyam Premi SN', kicker: kicker(own.en), playlist: base.playlist, voice: base.voice || 'hf_alpha',
     signoff: base.signoff || 'Jai Shree Shyam', style: base.style || STYLE, cta: CTA, share_line: SHARE_LINE,
-    send: { pre: greet.pre, big: greet.big, pill: SEND_PILL, seconds: SEND_SECONDS }, greeting: greet.line, status_name: { en: name.en, hi: name.hi },
+    send: { pre: greet.pre, big: greet.big, pill: null, seconds: SEND_SECONDS } /* no "send to family" pill (owner, 21 Dec 2026) */, greeting: greet.line, status_name: { en: name.en, hi: name.hi },
     ...(mantraSrc ? { mantra_source: mantraSrc } : {}), ...extra,
     scenes: s,
     youtube_title: title, youtube_description: description, youtube_tags: allTags.join(', '),
