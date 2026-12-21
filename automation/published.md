@@ -970,3 +970,4 @@
 - 2026-12-21-chintu-04-gita-pariksha | youtube: https://youtube.com/shorts/k8xGn2xlSus (public at 2026-12-21T15:00:00.000Z) | facts chintu/3d, 67 s, made 20 Dec 20:57 IST | social: fb: https://www.facebook.com/reel/2246124476327987 (scheduled 2026-12-21T15:00:00.000Z) | ig: pending 2026-12-21T15:00:00.000Z
 - 2026-12-21-status-som-pradosh-vrat | instagram: https://www.instagram.com/reel/DhLmpw4z_-t/
 - 2026-12-21-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 21 Dec 01:08 IST
+- 2026-12-21-owner-bholenath-baidyanath-dham-darshan-12 | instagram: https://www.instagram.com/reel/DhMVAUCoQOo/
