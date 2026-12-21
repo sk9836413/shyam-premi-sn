@@ -108,7 +108,7 @@ describe('the character series files and planner (owner, 11 Dec 2026: Gopal Kaka
     assert.ok(checkSeries('kaka', [{ ...kakaItem, story: `${kakaItem.story} Khatu Shyam ji` }]).some((e) => /Khatu/.test(e)));
   });
   test('every day from CHAR_FROM: one kaka Short at 12:00 and one chintu Short at 20:30, outside the Shorts cap', () => {
-    const i = loadInputs('.');
+    const i = { ...loadInputs('.'), cap4From: '9999-12-31' }; // the rules before the 4-Shorts cap of 22 Dec 2026
     assert.equal(CHAR_FROM, '2026-12-12');
     assert.equal(planDay('2026-12-11', i).uploads.filter((u) => CHAR_SLOTS.includes(u.slot)).length, 0);
     for (let k = 0; k < 30; k++) {

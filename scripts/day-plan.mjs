@@ -107,8 +107,12 @@ const WEEKDAY = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 export const CAP = 8; // owner, 24 Nov 2026: "8 ka limit rakho daily" (scripts/upload-guard.mjs DAILY_CAP)
 export const CAP_FROM = '2026-11-25'; // the first IST date with the 8-Shorts cap (scripts/upload-guard.mjs DAILY_CAP_FROM)
 export const CAP_BEFORE = 3; // the cap of every earlier date (owner, 9 Nov 2026), kept so past plans stay what they were
+// Owner, 21 Dec 2026: "video sankhya kam karo, quality badhao": 4 planned Shorts a day from CAP_4_FROM (the owner's
+// footage Short and the daily darshan slot keep their own caps). The priority decides which 4 (status and darshan first).
+export const CAP_4 = 4;
+export const CAP_4_FROM = '2026-12-22';
 /** The Shorts cap of an IST date (without the owner's EXTRA_UPLOAD_DAY exception). */
-export const capFor = (date) => (date >= CAP_FROM ? CAP : CAP_BEFORE);
+export const capFor = (date, cap4From = CAP_4_FROM) => (date >= cap4From ? CAP_4 : date >= CAP_FROM ? CAP : CAP_BEFORE);
 export const LONG_CAP = 1; // at most 1 long video a day (mantra jaap / festival jukebox), never counted against CAP
 export const LONG_REPEAT_DAYS = 30; // a festival told by a long video (katha or jukebox) within this many days is not repeated
 export const NOON_DAYS = [3]; // Wednesday
@@ -405,11 +409,15 @@ export function planDay(date, inputs = {}) {
     const k = cands.findIndex((c) => c.slot === slot);
     if (k >= 0) cands[k] = u; else cands.push(u);
   }
-  const cap = capFor(date) + (inputs.extraDay && inputs.extraDay === date ? 1 : 0);
+  // inputs.cap4From: tests that check the rules before 22 Dec 2026 on later dates pass a later date here
+  const cap4From = inputs.cap4From || CAP_4_FROM;
+  const cap = capFor(date, cap4From) + (inputs.extraDay && inputs.extraDay === date ? 1 : 0);
   const rank = (c) => (c.logged ? 0.5 : c.rank ?? PRIORITY[c.slot]);
   // The daily katha Short (`ownCap`: kahani or jab from 12 Dec 2026, kahani-series.mjs KATHA_FROM) has its own cap of 1
   // (upload-guard.mjs kind 'katha'), so it stays outside the YouTube Shorts cap and never takes a planned Short's place.
-  const own = cands.filter((c) => c.ownCap);
+  // From CAP_4_FROM (owner, 21 Dec 2026: 4 Shorts a day in all) the series Shorts with their own cap (kaka, chintu, the
+  // katha Short) compete for the same 4 places by priority instead of coming on top.
+  const own = date >= cap4From ? [] : cands.filter((c) => c.ownCap);
   for (const c of own) cands.splice(cands.indexOf(c), 1);
   addSeries(date, inputs, { wd, movie, override: ov }, cands, cap, rank);
   const ranked = cands.map((c, i) => ({ c, i })).sort((a, b) => rank(a.c) - rank(b.c) || a.i - b.i).map((x) => x.c);

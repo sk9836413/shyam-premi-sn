@@ -44,8 +44,11 @@ export const CLAIM_TTL_MS = 2 * 3600e3;
 export const DAILY_CAP = 8;
 export const DAILY_CAP_FROM = '2026-11-25';
 export const DAILY_CAP_BEFORE = 3;
+// Owner, 21 Dec 2026: 4 Shorts a day from DAILY_CAP_4_FROM (scripts/day-plan.mjs CAP_4 / CAP_4_FROM, the same numbers).
+export const DAILY_CAP_4 = 4;
+export const DAILY_CAP_4_FROM = '2026-12-22';
 /** The plain Shorts cap of an IST date (no owner exception). */
-export const dailyCap = (day) => (String(day) >= DAILY_CAP_FROM ? DAILY_CAP : DAILY_CAP_BEFORE);
+export const dailyCap = (day) => (String(day) >= DAILY_CAP_4_FROM ? DAILY_CAP_4 : String(day) >= DAILY_CAP_FROM ? DAILY_CAP : DAILY_CAP_BEFORE);
 // YouTube Data API (scripts/youtube.mjs): videos.insert has its own bucket of 100 calls a day for the Google project;
 // every other call comes from the shared 10,000 units (~51-102 units a Short: thumbnail + playlist). The most this
 // channel can upload in a day stays far under the bucket (test: DAILY_CAP + EXTRA_UPLOAD_DAY + long + owner).

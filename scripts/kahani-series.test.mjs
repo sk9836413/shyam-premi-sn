@@ -150,7 +150,7 @@ describe('the day plan and the facts job', () => {
     return i;
   };
   test(`every day from ${KAHANI_FROM} until ${KAHANI_UNTIL} at ${KAHANI_AT}, its own slot beside the facts / Ramayan Short`, () => {
-    const i = on();
+    const i = { ...on(), cap4From: '9999-12-31' }; // the rules before the 4-Shorts cap of 22 Dec 2026
     // the daily Short is retired after KAHANI_UNTIL (owner, 10 Dec 2026): shyamvachan (daily-darshan.mjs) has 13:00
     assert.equal(KAHANI_UNTIL, '2026-12-10');
     // no 13:00 kahani after KAHANI_UNTIL; from KATHA_FROM (owner, 11 Dec 2026) the daily katha Short on the kahani days
@@ -254,7 +254,7 @@ describe('the daily katha Short, kahani or jab (owner, 11 Dec 2026: "dono jagah 
     assert.equal(kahaniCandidate('2026-12-13', { kahani: { ...st(), logged: new Set(['2026-12-13']) }, jab: st() }).ownCap, true, 'a logged one still counts');
   });
   test('outside the YouTube Shorts cap: the same Shorts are planned and dropped with or without it', () => {
-    const i = loadInputs('.');
+    const i = { ...loadInputs('.'), cap4From: '9999-12-31' }; // until 21 Dec 2026; from 22 Dec the katha Short is inside the 4-cap
     for (let k = 0; k < 45; k++) {
       const d = addDays('2026-12-12', k);
       const p = planDay(d, i);

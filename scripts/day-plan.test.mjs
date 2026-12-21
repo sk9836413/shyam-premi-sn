@@ -7,7 +7,7 @@
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { decide } from './upload-guard.mjs';
-import { AT, CAP, CAP_BEFORE, CAP_FROM, DAWN, DAWN_LONG_KINDS, FACTS_PER_WEEK, LONG_CAP, addDays, bhajanAt, capFor, dawnUploads, factsInWeek, factsState, festTokens, festivalLongFor, isPlanned, istToday, jukeboxFor, loadInputs, longSubject, minuteOf, planDay } from './day-plan.mjs';
+import { AT, CAP, CAP_4_FROM, CAP_BEFORE, CAP_FROM, DAWN, DAWN_LONG_KINDS, FACTS_PER_WEEK, LONG_CAP, addDays, bhajanAt, capFor, dawnUploads, factsInWeek, factsState, festTokens, festivalLongFor, isPlanned, istToday, jukeboxFor, loadInputs, longSubject, minuteOf, planDay } from './day-plan.mjs';
 import { DAILY_CAP, DAILY_CAP_BEFORE, DAILY_CAP_FROM } from './upload-guard.mjs';
 import { placements } from './status-engine.mjs';
 import { factsReview, factsReviewSection, median } from './growth-compare.mjs';
@@ -38,7 +38,7 @@ describe('cap and priority', () => {
   test('the cap: 3 Shorts until 24 Nov 2026, 8 from 25 Nov 2026 (owner, 24 Nov 2026); the upload guard has the same numbers', () => {
     assert.deepEqual([CAP, CAP_BEFORE, CAP_FROM], [8, 3, '2026-11-25']);
     assert.deepEqual([DAILY_CAP, DAILY_CAP_BEFORE, DAILY_CAP_FROM], [CAP, CAP_BEFORE, CAP_FROM]);
-    assert.deepEqual([capFor('2026-11-24'), capFor('2026-11-25'), capFor('2027-01-31')], [3, 8, 8]);
+    assert.deepEqual([capFor('2026-11-24'), capFor('2026-11-25'), capFor('2026-12-21'), capFor('2026-12-22'), capFor('2027-01-31')], [3, 8, 8, 4, 4]);
   });
   test(`never more than the day's cap (${CAP_BEFORE} / ${CAP}) Shorts + at most ${LONG_CAP} long video on every day of the real calendar (11 Nov 2026 - 31 Jan 2027), KALYUG on`, () => {
     const inputs = realInputs();
@@ -206,7 +206,7 @@ describe('the 8-Shorts cap (from 25 Nov 2026)', () => {
     assert.deepEqual(at(planDay('2026-12-15', inputs)), ['morning 06:00', 'kaka 12:00', 'kalyug 14:30', 'facts 17:00', 'jab 18:00', 'evening 19:00', 'chintu 20:30']);
   });
   test('big festival (Makar Sankranti, Fri 15 Jan 2027): 00:30 + 07:30 status, Ramayan 17:00, darshan 19:00; no morning Short', () => {
-    const p = planDay('2027-01-15', realInputs());
+    const p = planDay('2027-01-15', { ...realInputs(), cap4From: '9999-12-31' }); // the rules before the 4-Shorts cap (22 Dec 2026)
     // + the daily katha Short, kahani today (from 12 Dec 2026, its own cap outside the Shorts cap; kahani-series.mjs KATHA_FROM)
     // + Gopal Kaka 12:00 and Chintu 20:30 (from 12 Dec 2026, own caps too; char-series.mjs)
     assert.deepEqual(at(p), ['status 00:30', 'statusday 07:30', 'kaka 12:00', 'facts 17:00', 'kahani 18:00', 'evening 19:00', 'chintu 20:30']);
@@ -214,7 +214,7 @@ describe('the 8-Shorts cap (from 25 Nov 2026)', () => {
     assert.ok(!slots(p).includes('morning'));
     // and the evening before (14 Jan, Lohri, a Thursday): Lohri status + festival-morning darshan + Ramayan + darshan + Makar eve
     // (+ the daily katha Short, jab today, 18:00; + Gopal Kaka and Chintu)
-    assert.deepEqual(slots(planDay('2027-01-14', realInputs())), ['status', 'morning', 'kaka', 'facts', 'jab', 'evening', 'eve', 'chintu']);
+    assert.deepEqual(slots(planDay('2027-01-14', { ...realInputs(), cap4From: '9999-12-31' })), ['status', 'morning', 'kaka', 'facts', 'jab', 'evening', 'eve', 'chintu']);
   });
   test('a Chhath-like override day (a Kailash Thursday): only the override bhajan Shorts, the festival status and nothing off-theme', () => {
     const ov = { days: { '2026-12-10': { slots: { morning: { kind: 'bhajan', title: 'Geet A', day: 'kharna' }, evening: { kind: 'bhajan', title: 'Geet B', day: 'sandhya', at: '19:00' } } } } };
@@ -235,7 +235,7 @@ describe('the 8-Shorts cap (from 25 Nov 2026)', () => {
     assert.equal(p.type, 'movie');
   });
   test('the cap is a ceiling: the generic facts Short never takes a second slot beside the Ramayan Short; noon only on normal Wednesdays; Kalyug only Tue/Thu/Sat', () => {
-    const inputs = realInputs();
+    const inputs = { ...realInputs(), cap4From: '9999-12-31' }; // the 8-cap rules (the 4-cap from 22 Dec 2026 is tested below)
     for (let d = CAP_FROM; d <= '2027-01-31'; d = addDays(d, 1)) {
       const p = planDay(d, inputs);
       const wd = new Date(`${d}T12:00:00Z`).getUTCDay();
@@ -255,6 +255,19 @@ describe('the 8-Shorts cap (from 25 Nov 2026)', () => {
     for (let d = CAP_FROM; d <= '2027-01-31'; d = addDays(d, 1)) {
       const mins = shorts(planDay(d, inputs)).map(minuteOf).sort((a, b) => a - b);
       for (let k = 1; k < mins.length; k++) assert.ok(mins[k] - mins[k - 1] >= 30, `${d}: ${shorts(planDay(d, inputs)).map((u) => `${u.slot} ${u.at}`)}`);
+    }
+  });
+});
+
+describe('4 Shorts a day from 22 Dec 2026 (owner, 21 Dec 2026: fewer, better videos)', () => {
+  test('at most 4 Shorts a day in all (series Shorts included), the long video on top; a festival keeps its status Short', () => {
+    const inputs = realInputs();
+    assert.equal(CAP_4_FROM, '2026-12-22');
+    for (let d = CAP_4_FROM; d <= '2027-01-31'; d = addDays(d, 1)) {
+      const p = planDay(d, inputs);
+      const shortsToday = p.uploads.filter((u) => u.slot !== 'long');
+      assert.ok(shortsToday.length <= 4, `${d}: ${slots(p)}`);
+      if (p.type === 'festival' && p.uploads.some((u) => u.slot === 'status' || u.slot === 'statusday') === false) assert.fail(`${d}: festival without its status Short`);
     }
   });
 });

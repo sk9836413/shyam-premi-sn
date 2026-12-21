@@ -36,7 +36,8 @@ are visible to anyone; never print or commit secrets or private data.
 - **Amazon.in affiliate tag `shyam0414-21`** (never `epifive-21`): 2-3 respectful puja-samagri links on long videos
   only, with the Associates disclosure line; never on Shorts, status Shorts, owner footage or Rani Sati content; no
   miracle or "abhimantrit" claims. Switch: repo variable `AMAZON_LINKS`.
-- Respect the caps (8 YouTube Shorts a day from 25 Nov 2026 via the upload guard and `scripts/day-plan.mjs` (owner, 24 Nov
+- Respect the caps (4 YouTube Shorts a day IN ALL, series Shorts included, from 22 Dec 2026 (owner, 21 Dec 2026: "video
+  sankhya kam, quality badhao"; `scripts/day-plan.mjs` CAP_4 / CAP_4_FROM, `scripts/upload-guard.mjs` DAILY_CAP_4); 8 from 25 Nov 2026 (owner, 24 Nov
   2026; 3 before; a ceiling, not a target: each slot keeps its own days and switches), 1 long video, 1 owner-footage
   Reel a day, + the daily darshan series (Plan A, owner 18 Dec 2026: Khatu Shyam ji 1 a day, Rani Sati Dadi Tue/Fri, Dhandhan Dadi
   Wed/Sat, no picture repeated within 30 days, else the day is skipped; first plan owner

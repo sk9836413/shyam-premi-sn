@@ -125,7 +125,7 @@ describe('the day plan, the retired Kailash / POV slot and the facts job', () =>
     return i;
   };
   test(`every day from ${JAB_FROM} until ${JAB_UNTIL} at ${JAB_AT}; no Kailash / POV after 6 Dec 2026`, () => {
-    const i = on();
+    const i = { ...on(), cap4From: '9999-12-31' }; // the rules before the 4-Shorts cap of 22 Dec 2026
     // retired after JAB_UNTIL (owner, 10 Dec 2026): the Khatu Shyam ji status loops of daily-darshan.mjs took its place
     assert.equal(JAB_UNTIL, '2026-12-10');
     // no 08:00 jab after JAB_UNTIL; from KATHA_FROM (owner, 11 Dec 2026) the daily katha Short on the jab days

@@ -60,7 +60,7 @@ describe('the Facebook day plan: every Short is a Facebook Reel, 90 min apart (o
   test('cap 8 (from 25 Nov 2026): the fullest real days still fit, 90 min apart, before the next 00:30 status', () => {
     const prev = process.env.KALYUG;
     process.env.KALYUG = 'on';
-    const inputs = loadInputs('.');
+    const inputs = { ...loadInputs('.'), cap4From: '9999-12-31' }; // the 8-cap rules (4 Shorts a day from 22 Dec 2026)
     if (prev === undefined) delete process.env.KALYUG; else process.env.KALYUG = prev;
     assert.deepEqual(vids(fbDay('2026-11-26', inputs)), ['morning 06:00', 'kailash 08:00', 'kalyug 14:30', 'facts 17:00', 'evening 20:30']);
     assert.deepEqual(vids(fbDay('2026-11-27', inputs)), ['status 00:30', 'pov 08:00', 'morning 10:30', 'facts 17:00', 'evening 20:30']);

@@ -133,7 +133,7 @@ describe('daily cap of 8 Shorts (from 25 Nov 2026)', () => {
   const at = (slot, o = {}) => decide({ day, slot, slug: `${day}-${slot}-new`, run: '7.1', now: NOW, ...o });
   test('3 until 24 Nov 2026, 8 from 25 Nov 2026; EXTRA_UPLOAD_DAY still adds 1', () => {
     assert.deepEqual([DAILY_CAP, DAILY_CAP_BEFORE, DAILY_CAP_FROM], [8, 3, '2026-11-25']);
-    assert.deepEqual([dailyCap('2026-11-24'), dailyCap('2026-11-25'), dailyCap('2027-01-15')], [3, 8, 8]);
+    assert.deepEqual([dailyCap('2026-11-24'), dailyCap('2026-11-25'), dailyCap('2026-12-21'), dailyCap('2026-12-22'), dailyCap('2027-01-15')], [3, 8, 8, 4, 4]);
     assert.equal(shortsCap('2026-11-24', ''), 3);
     assert.equal(shortsCap(day, ''), 8);
     assert.equal(shortsCap(day, day), 9);
