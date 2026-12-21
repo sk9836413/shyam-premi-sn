@@ -1,0 +1,1485 @@
+{
+ "batch": "bhajan-2026w52",
+ "run": null,
+ "minutes": 35.3,
+ "median_cer": 0.211,
+ "kept": [
+  "bhajan-2026w52-02-ganesh",
+  "bhajan-2026w52-03-khatu",
+  "bhajan-2026w52-05-shiv",
+  "bhajan-2026w52-07-khatu"
+ ],
+ "songs": [
+  {
+   "id": "b-2026w52-01-shiv",
+   "deity": "shiv",
+   "mood": "thaath",
+   "festival": "pradosh",
+   "winner": null,
+   "takes": [
+    {
+     "seed": 2222,
+     "ok": false,
+     "why": [
+      "CER 0.232 above the batch median 0.211"
+     ],
+     "cer": 0.232,
+     "names": {
+      "checked": 5,
+      "right": 5,
+      "wrong": [],
+      "missingTail": 0,
+      "own": 5,
+      "ok": true
+     },
+     "clap": {
+      "indian": 0.593,
+      "rock": 0.031,
+      "western": 0.031
+     },
+     "seconds": 47,
+     "lufs": -15.31,
+     "true_peak": -1,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "सुम प्रदोषे की सांज सुहानी भोले आये दम रूप आगे हर हर गुझे बोलो जय जय महागे जल चड़ाएं बेल पत्र चड़ाएं शिव के देदवार पे दीप चलाएं नंदी संग सब जुमते जाएं गंगा धर की महिमा गाएं सुम पड़ोश की साझ सुहानी भोले आएं गंग रूपा जे घर घर तुझे बोलो चै जया महाराई"
+    },
+    {
+     "seed": 5565,
+     "ok": false,
+     "why": [
+      "deity name wrong: महादेव->\"े\"",
+      "CER 0.216 above the batch median 0.211"
+     ],
+     "cer": 0.216,
+     "names": {
+      "checked": 5,
+      "right": 4,
+      "wrong": [
+       {
+        "word": "महादेव",
+        "heard": "े"
+       }
+      ],
+      "missingTail": 0,
+      "own": 4,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.66,
+      "rock": 0.033,
+      "western": 0.033
+     },
+     "seconds": 47,
+     "lufs": -16.02,
+     "true_peak": -0.73,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "सम्म प्रदोष की सांज सुहानी भोले आए धमरु बादे हर हर गुंजे बोलो जै जै महादे चल चड़ाए बेल पत्र चड़ाए शिव के द्वार पे दीप जलाए नन्दी संग सब जुमते जाए रंगा धर की महिमा गाए सम प्रदोष की साझ सुहानी भोले आए डम रुबाजे हर हर गुण्जे"
+    },
+    {
+     "seed": 13479,
+     "ok": false,
+     "why": [
+      "deity name wrong: भोले->\"बोले\", भोले->\"दोले\", महादेव->\"माले\""
+     ],
+     "cer": 0.189,
+     "names": {
+      "checked": 5,
+      "right": 2,
+      "wrong": [
+       {
+        "word": "भोले",
+        "heard": "बोले"
+       },
+       {
+        "word": "भोले",
+        "heard": "दोले"
+       },
+       {
+        "word": "महादेव",
+        "heard": "माले"
+       }
+      ],
+      "missingTail": 0,
+      "own": 2,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.559,
+      "rock": 0.051,
+      "western": 0.051
+     },
+     "seconds": 47,
+     "lufs": -13.75,
+     "true_peak": -1,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "सम प्रदोष की संज सुहानी बोले आये दुम्रू बाजे हर हर गुंजे बोलो जय जय महादेम जल चढ़ाएं बेल पत्र चढ़ाएं शिव के दुआर पे दीप जलाएं लंडी संग सब झूमत जारें कि गंगागर की महिमा गाए एक सुन प्रदोष की संज सुहानी दोले आए तम रूबाजे हर गर्गुंजे बोलो जय जय माले"
+    }
+   ]
+  },
+  {
+   "id": "b-2026w52-02-ganesh",
+   "deity": "ganesh",
+   "mood": "thaath",
+   "festival": "sankashti",
+   "winner": 13482,
+   "takes": [
+    {
+     "seed": 2222,
+     "ok": false,
+     "why": [
+      "deity name wrong: गणपति->\"दणपती\", गणपति->\"कडपती\""
+     ],
+     "cer": 0.18,
+     "names": {
+      "checked": 6,
+      "right": 4,
+      "wrong": [
+       {
+        "word": "गणपति",
+        "heard": "दणपती"
+       },
+       {
+        "word": "गणपति",
+        "heard": "कडपती"
+       }
+      ],
+      "missingTail": 0,
+      "own": 4,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.636,
+      "rock": 0.034,
+      "western": 0.034
+     },
+     "seconds": 46,
+     "lufs": -14.21,
+     "true_peak": -0.82,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "जय गनेश जय गनेश कजानन दुख हरने आये दणपती मोड़क भोग लगाओ रे चंदर उदै पे पूजा करके दोरवाल डू धाल सजाके दिगन हरो हे लंबोदर सबके घर में खुशियां भर दो जय गनेश जय गनेश कजानन तुख हरने आए कड़पती बोड़को कलगाओ रे"
+    },
+    {
+     "seed": 5566,
+     "ok": false,
+     "why": [
+      "deity name wrong: गणेश->\"दनीश\", गणेश->\"गनीश\", गणेश->\"गनिश\", गणेश->\"गनिश\"",
+      "CER 0.248 above the batch median 0.211"
+     ],
+     "cer": 0.248,
+     "names": {
+      "checked": 6,
+      "right": 2,
+      "wrong": [
+       {
+        "word": "गणेश",
+        "heard": "दनीश"
+       },
+       {
+        "word": "गणेश",
+        "heard": "गनीश"
+       },
+       {
+        "word": "गणेश",
+        "heard": "गनिश"
+       },
+       {
+        "word": "गणेश",
+        "heard": "गनिश"
+       }
+      ],
+      "missingTail": 0,
+      "own": 2,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.626,
+      "rock": 0.037,
+      "western": 0.037
+     },
+     "seconds": 46,
+     "lufs": -14.42,
+     "true_peak": -0.98,
+     "clip_share": 0,
+     "chorus_at": 30.06,
+     "whisper": "जय दनीश जय गनीश घ्यानन दुख हरने आई गणपटी मुढ़त भोग लगाओ ने चंद रुदय पे पूछा दर के तुरवा लड़टू थाल सजा के विग्रहर है लंब दर सबके घर में खुशियां भर दो जय गनिश जय गनिश जानन दुख हरने आए गणपटी मुड़त भोड लगाओ रे"
+    },
+    {
+     "seed": 13482,
+     "ok": true,
+     "why": [],
+     "cer": 0.18,
+     "names": {
+      "checked": 6,
+      "right": 6,
+      "wrong": [],
+      "missingTail": 0,
+      "own": 6,
+      "ok": true
+     },
+     "clap": {
+      "indian": 0.598,
+      "rock": 0.039,
+      "western": 0.039
+     },
+     "seconds": 46,
+     "lufs": -15.72,
+     "true_peak": -1,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "जय गनेश जय गनेश का जाना दुख हरने आए गनपती मोड़क भोग लगाओ रे संद्र उड़य पे पूजा करके दूरवाल अड्डू थाल सजाके विदन हरो हेलू बोडर सबके घर में खुशियां भड़ो जै गनेश जै गनेश गजाना दुख हर ले आए गनपती मोड़क भोग लगाओ"
+    }
+   ]
+  },
+  {
+   "id": "b-2026w52-03-khatu",
+   "deity": "khatu",
+   "mood": "thaath",
+   "festival": null,
+   "winner": 2222,
+   "takes": [
+    {
+     "seed": 2222,
+     "ok": true,
+     "why": [],
+     "cer": 0.147,
+     "names": {
+      "checked": 2,
+      "right": 2,
+      "wrong": [],
+      "missingTail": 0,
+      "own": 2,
+      "ok": true
+     },
+     "clap": {
+      "indian": 0.597,
+      "rock": 0.053,
+      "western": 0.053
+     },
+     "seconds": 45,
+     "lufs": -14.64,
+     "true_peak": -1,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "जय जय ख़ड़ तू वाले शयाम निल के असवार हमारे लखदा तार तुम्हारा नाम पागुन वाला रंग चड़ा है भक्तों का तरबार सजा है शीश के दानी तेरी जई हो तोलन गाड संग बजा है जै जै खातू बलेश याम निल के अस्वार हमारे लखता दार उम्हारा डाम"
+    },
+    {
+     "seed": 5567,
+     "ok": false,
+     "why": [
+      "deity name wrong: श्याम->\"शम\"",
+      "CER 0.235 above the batch median 0.211"
+     ],
+     "cer": 0.235,
+     "names": {
+      "checked": 2,
+      "right": 1,
+      "wrong": [
+       {
+        "word": "श्याम",
+        "heard": "शम"
+       }
+      ],
+      "missingTail": 0,
+      "own": 1,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.673,
+      "rock": 0.039,
+      "western": 0.039
+     },
+     "seconds": 45,
+     "lufs": -13.54,
+     "true_peak": -1,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "जय जय खटू वाले श्याम गिले के अस्वार हमारे लखदा तार तुम्हारा नाम फागुन वाला रंग चड़ा है भक्तूं का दर्बार सजा है शीश के दनी तेरी जेहो धोल नगाडे संग बजा है जे जे खटू वाले शम दिने के अस्वार हमारे लगता तार तुमारा नाम दिने के अस्वार हमारो"
+    },
+    {
+     "seed": 13485,
+     "ok": true,
+     "why": [],
+     "cer": 0.206,
+     "names": {
+      "checked": 2,
+      "right": 2,
+      "wrong": [],
+      "missingTail": 0,
+      "own": 2,
+      "ok": true
+     },
+     "clap": {
+      "indian": 0.446,
+      "rock": 0.074,
+      "western": 0.074
+     },
+     "seconds": 45,
+     "lufs": -16.01,
+     "true_peak": -0.75,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "जय जय खाटू वाले शयां मिले के असवार हमारे लखदा तार तुम्हारा नाना फाकुन वाला रंग चड़ा है अक्तों का दर्बार सजा है शिष्कदानी तेरी जय हो दूल न गाड़ी संग बजा है जय जय था तू अलेशया मिल के अस्वार हमारी लिख ना तार तू खरा ना ना"
+    }
+   ]
+  },
+  {
+   "id": "b-2026w52-04-khatu",
+   "deity": "khatu",
+   "mood": "bhaavuk",
+   "festival": null,
+   "winner": null,
+   "takes": [
+    {
+     "seed": 2222,
+     "ok": false,
+     "why": [
+      "deity name wrong: श्याम->\"श्रीयाम\"",
+      "CLAP hears little Indian devotional music (0.258)",
+      "CLAP hears western rock/pop (0.633)"
+     ],
+     "cer": 0.176,
+     "names": {
+      "checked": 2,
+      "right": 1,
+      "wrong": [
+       {
+        "word": "श्याम",
+        "heard": "श्रीयाम"
+       }
+      ],
+      "missingTail": 0,
+      "own": 1,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.258,
+      "rock": 0.067,
+      "western": 0.633
+     },
+     "seconds": 65,
+     "lufs": -14.91,
+     "true_peak": -0.26,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "मेरे श्रीयाम तु ठामले हथ हरे का तु ही सहरा सावरा मेरी लाज रखना दुनिया ने जब मुह मोडा था तुने ही आगे थामा था आँसु मेरे पूछे तूने फिर से जीना सिखलाया मेरे शयाम तू धामने हाथ हर का तू वो ही सहरा सवरा मेरी लाज रखना कर दो"
+    },
+    {
+     "seed": 5568,
+     "ok": false,
+     "why": [
+      "deity name wrong: श्याम->\"शेयम\", श्याम->\"रियम\"",
+      "CER 0.218 above the batch median 0.211",
+      "CLAP hears western rock/pop (0.451)"
+     ],
+     "cer": 0.218,
+     "names": {
+      "checked": 2,
+      "right": 0,
+      "wrong": [
+       {
+        "word": "श्याम",
+        "heard": "शेयम"
+       },
+       {
+        "word": "श्याम",
+        "heard": "रियम"
+       }
+      ],
+      "missingTail": 0,
+      "own": 0,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.44,
+      "rock": 0.045,
+      "western": 0.451
+     },
+     "seconds": 65,
+     "lufs": -14.64,
+     "true_peak": -0.94,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "मेरे शेयम तु तामले हाँ हर का तु ही सहारा सांवरा मेरी लाज रखना दुनिया ने जब मुह मूडा था तूने ही आके धामा था आसू मेरे पौचे तूने फिर से जीना सिख लाया मेरी रियम भी खाब लेहा हर कातो ही सहरा साफरा में जीना लाया"
+    },
+    {
+     "seed": 13488,
+     "ok": false,
+     "why": [
+      "deity name wrong: श्याम->\"शाम\"",
+      "CLAP hears western rock/pop (0.443)"
+     ],
+     "cer": 0.135,
+     "names": {
+      "checked": 2,
+      "right": 1,
+      "wrong": [
+       {
+        "word": "श्याम",
+        "heard": "शाम"
+       }
+      ],
+      "missingTail": 0,
+      "own": 1,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.406,
+      "rock": 0.077,
+      "western": 0.443
+     },
+     "seconds": 65,
+     "lufs": -16.34,
+     "true_peak": -0.99,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "मेरे श्याम तो धाम ले हाथ हार का तू ही सहारा सावरा मेरी लाज रखना दुनिया ने जब मुह मोडा था तुने ही आके थामा था असु मेरे पोछे तुने फिर से जीना सिखलाया मेरे शाम तुन ठामले हाथ हारे का तु ही सहाना सावरा मेरी लाज"
+    }
+   ]
+  },
+  {
+   "id": "b-2026w52-05-shiv",
+   "deity": "shiv",
+   "mood": "thaath",
+   "festival": null,
+   "winner": 2222,
+   "takes": [
+    {
+     "seed": 2222,
+     "ok": true,
+     "why": [],
+     "cer": 0.093,
+     "names": {
+      "checked": 12,
+      "right": 12,
+      "wrong": [],
+      "missingTail": 0,
+      "own": 12,
+      "ok": true
+     },
+     "clap": {
+      "indian": 0.773,
+      "rock": 0.032,
+      "western": 0.032
+     },
+     "seconds": 45,
+     "lufs": -15.12,
+     "true_peak": -0.93,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "हर हर भोली बंबं भोली शिव शंकर की धूम बची है महादेव महादेव बोलो चताओं में गंगा बहती माथे पे चंदा है सजता गले में नाग विराजे निल खंख की शान निराल हर भर भोले बंबं भोले शिव शंकर की धूम बची है महादेव महादेव बोलो"
+    },
+    {
+     "seed": 5569,
+     "ok": false,
+     "why": [
+      "deity name wrong: भोले->\"बोले\", भोले->\"दोले\""
+     ],
+     "cer": 0.111,
+     "names": {
+      "checked": 12,
+      "right": 10,
+      "wrong": [
+       {
+        "word": "भोले",
+        "heard": "बोले"
+       },
+       {
+        "word": "भोले",
+        "heard": "दोले"
+       }
+      ],
+      "missingTail": 0,
+      "own": 10,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.541,
+      "rock": 0.066,
+      "western": 0.066
+     },
+     "seconds": 45,
+     "lufs": -16.68,
+     "true_peak": -0.8,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "हर हर भोले बंबं भोले शिव शंकर की धूम मची है महादेव महादेव बोला जटाओं में गंगा बहती माधिब चंदा है सजता गले में नाग फिराजे मील कंठ की शान निराली हर हर बोले बंबं दोले शिवशंकर की खुम अच्छी है महादेव महादेव बोलो"
+    },
+    {
+     "seed": 13491,
+     "ok": true,
+     "why": [],
+     "cer": 0.16,
+     "names": {
+      "checked": 12,
+      "right": 12,
+      "wrong": [],
+      "missingTail": 0,
+      "own": 12,
+      "ok": true
+     },
+     "clap": {
+      "indian": 0.564,
+      "rock": 0.075,
+      "western": 0.075
+     },
+     "seconds": 45,
+     "lufs": -14.98,
+     "true_peak": -0.79,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "अर हर भोले बंबं भोले शिव शंकर की धूम मची है महादेव महादेव बोलो जटाओंगी गंगा बहती माथे पे चंदा है सजता तले में नाद विराजैन इलकन्कन्थ तुषान निराली अरभोले बंबं भोले शिवशंकर की दूम बची है महादेव महादेव बोला"
+    }
+   ]
+  },
+  {
+   "id": "b-2026w52-06-hanuman",
+   "deity": "hanuman",
+   "mood": "thaath",
+   "festival": null,
+   "winner": null,
+   "takes": [
+    {
+     "seed": 2222,
+     "ok": false,
+     "why": [
+      "deity name wrong: बजरंग->\"ज\", बालाजी->\"ब\", हनुमान->\"\", बजरंग->\"िनएलग\", बालाजी->\"वाला\", हनुमान->\"िन\"",
+      "CER 0.57 > 0.4"
+     ],
+     "cer": 0.57,
+     "names": {
+      "checked": 6,
+      "right": 0,
+      "wrong": [
+       {
+        "word": "बजरंग",
+        "heard": "ज"
+       },
+       {
+        "word": "बालाजी",
+        "heard": "ब"
+       },
+       {
+        "word": "हनुमान",
+        "heard": ""
+       },
+       {
+        "word": "बजरंग",
+        "heard": "िनएलग"
+       },
+       {
+        "word": "बालाजी",
+        "heard": "वाला"
+       },
+       {
+        "word": "हनुमान",
+        "heard": "िन"
+       }
+      ],
+      "missingTail": 0,
+      "own": 0,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.663,
+      "rock": 0.012,
+      "western": 0.012
+     },
+     "seconds": 47,
+     "lufs": -14.18,
+     "true_peak": -0.91,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "जब राम नाम का जंडा ले रंका जाजा के पाग लगाई संग मुझ मुझ ना तुम्हारा भगतों का तू रखवाला जिन एलगल बाल साना से कहवाला जिन"
+    },
+    {
+     "seed": 5570,
+     "ok": false,
+     "why": [
+      "deity name wrong: बजरंग->\"बचरंग\", बालाजी->\"भालाजी\", बजरंग->\"बचरंग\", बालाजी->\"पालाजी\"",
+      "CER 0.45 > 0.4"
+     ],
+     "cer": 0.45,
+     "names": {
+      "checked": 6,
+      "right": 2,
+      "wrong": [
+       {
+        "word": "बजरंग",
+        "heard": "बचरंग"
+       },
+       {
+        "word": "बालाजी",
+        "heard": "भालाजी"
+       },
+       {
+        "word": "बजरंग",
+        "heard": "बचरंग"
+       },
+       {
+        "word": "बालाजी",
+        "heard": "पालाजी"
+       }
+      ],
+      "missingTail": 0,
+      "own": 2,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.334,
+      "rock": 0.101,
+      "western": 0.101
+     },
+     "seconds": 47,
+     "lufs": -17.16,
+     "true_peak": -0.81,
+     "clip_share": 0,
+     "chorus_at": 29.26,
+     "whisper": "जय बच रंग बली बल वाल वान साला सरके भाला जी की जय होए हनुमान जय बच रंग बली बल वाल वान साला सरके भाला जी की जय होए हनुमान जय बचरंग बलीबल वलवान सान सर के पाला जी की जय होए हनुमान"
+    },
+    {
+     "seed": 13494,
+     "ok": false,
+     "why": [
+      "deity name wrong: बालाजी->\"ेबलाजी\", बालाजी->\"ेबलाजी\"",
+      "CER 0.232 above the batch median 0.211"
+     ],
+     "cer": 0.232,
+     "names": {
+      "checked": 5,
+      "right": 3,
+      "wrong": [
+       {
+        "word": "बालाजी",
+        "heard": "ेबलाजी"
+       },
+       {
+        "word": "बालाजी",
+        "heard": "ेबलाजी"
+       }
+      ],
+      "missingTail": 1,
+      "own": 3,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.521,
+      "rock": 0.033,
+      "western": 0.033
+     },
+     "seconds": 47,
+     "lufs": -14.21,
+     "true_peak": -0.88,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "जय बजरंद बाली बलुवान साला सर के रखे बलाजी की जय हौं जय हनुमू राम नाम कचंडा लेकर लंका जाके आग लगाई संकट मोचन नाम तुम्हारा भक्तों का तु रखवाना जय बजरंद बली बलुवान सलसर के रखे बला जी की"
+    }
+   ]
+  },
+  {
+   "id": "b-2026w52-07-khatu",
+   "deity": "khatu",
+   "mood": "thaath",
+   "festival": null,
+   "winner": 13497,
+   "takes": [
+    {
+     "seed": 2222,
+     "ok": false,
+     "why": [
+      "deity name wrong: श्याम->\"शाम\", श्याम->\"\"",
+      "CER 0.298 above the batch median 0.211"
+     ],
+     "cer": 0.298,
+     "names": {
+      "checked": 4,
+      "right": 2,
+      "wrong": [
+       {
+        "word": "श्याम",
+        "heard": "शाम"
+       },
+       {
+        "word": "श्याम",
+        "heard": ""
+       }
+      ],
+      "missingTail": 0,
+      "own": 2,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.552,
+      "rock": 0.063,
+      "western": 0.063
+     },
+     "seconds": 46,
+     "lufs": -15.68,
+     "true_peak": -0.94,
+     "clip_share": 0,
+     "chorus_at": 38.78,
+     "whisper": "शयामनम की छोट चलाले छूम छूम के काले रे रे श्यामधनी का नाम जपाले खतू नगरी धामनी राल दर्शन से मिले उजियारा खारे को जो गले लगाए वो है मेरा शीश का दानी शाम नाम की जोट चलाले जुम जुम के बाद"
+    },
+    {
+     "seed": 5571,
+     "ok": false,
+     "why": [
+      "deity name wrong: श्याम->\"ेशयाम\""
+     ],
+     "cer": 0.211,
+     "names": {
+      "checked": 4,
+      "right": 3,
+      "wrong": [
+       {
+        "word": "श्याम",
+        "heard": "ेशयाम"
+       }
+      ],
+      "missingTail": 0,
+      "own": 3,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.557,
+      "rock": 0.043,
+      "western": 0.043
+     },
+     "seconds": 46,
+     "lufs": -14.41,
+     "true_peak": -0.53,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "श्याम नाम की जोट जलाले जुम जुम के गाले रे रे शयाम धनी का नाम जपाले खटू नगरी धाम निराला दर्शन से मिले उजियारा हारे को जो गले लगाये मुह में मेरा शिष का दानी श्यम नम की जोट जलाले जो मज़ूते गाले शयम धरी का नाम जपाले"
+    },
+    {
+     "seed": 13497,
+     "ok": true,
+     "why": [],
+     "cer": 0.211,
+     "names": {
+      "checked": 4,
+      "right": 4,
+      "wrong": [],
+      "missingTail": 0,
+      "own": 4,
+      "ok": true
+     },
+     "clap": {
+      "indian": 0.509,
+      "rock": 0.041,
+      "western": 0.041
+     },
+     "seconds": 46,
+     "lufs": -13.96,
+     "true_peak": -0.68,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "श्याम नाम की जोट जलाले जूम जूम के गाले रहे श्याम धनीता नम जपला नाम जपले खटू नगरी धाम निराला दर्शन से मिले ले उजियारा हारे को जो कले लगाए वो है मेरा शीष का दानी श्याम नाम की जोट जलाले जूम जूम के गाले श्याम दनी का नम जपला नाम जपले"
+    }
+   ]
+  },
+  {
+   "id": "b-2026w52-08-krishna",
+   "deity": "krishna",
+   "mood": "bhaavuk",
+   "festival": null,
+   "winner": null,
+   "takes": [
+    {
+     "seed": 2222,
+     "ok": false,
+     "why": [
+      "deity name wrong: कान्हा->\"कानाहा\", कान्हा->\"ईआनाहा\"",
+      "CLAP hears western rock/pop (0.403)"
+     ],
+     "cer": 0.204,
+     "names": {
+      "checked": 2,
+      "right": 0,
+      "wrong": [
+       {
+        "word": "कान्हा",
+        "heard": "कानाहा"
+       },
+       {
+        "word": "कान्हा",
+        "heard": "ईआनाहा"
+       }
+      ],
+      "missingTail": 0,
+      "own": 0,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.531,
+      "rock": 0.046,
+      "western": 0.403
+     },
+     "seconds": 65,
+     "lufs": -16.53,
+     "true_peak": -0.78,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "उम्नामो भगवते वसुदे आई कानाहा मेरे मन में बस जाँ तेरी पासुरी की धन सुनू यमना के नारे संज घली है गयालो की राह तकी है मोर मुकुट सिर पर सोहे मन मन मेरा तुझ में खो जाए बोनामो भगवते वासुने वाई आना हाँ मेरे मन में बसे जा तेरी बाव सुरी की धन सुनू"
+    },
+    {
+     "seed": 5572,
+     "ok": false,
+     "why": [
+      "deity name wrong: कान्हा->\"एखंधा\"",
+      "CER 0.253 above the batch median 0.211",
+      "CLAP hears western rock/pop (0.433)"
+     ],
+     "cer": 0.253,
+     "names": {
+      "checked": 2,
+      "right": 1,
+      "wrong": [
+       {
+        "word": "कान्हा",
+        "heard": "एखंधा"
+       }
+      ],
+      "missingTail": 0,
+      "own": 1,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.475,
+      "rock": 0.057,
+      "western": 0.433
+     },
+     "seconds": 65,
+     "lufs": -14.83,
+     "true_peak": -1,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "नम भगवत वासु देवाए कन्हा मेरे मन में बस जा तेरी बासुरी के धुन्द सुनू यमुना के नारे संज ढली है गया लोटी राहत की है मोर मुंपुट सिर पर सोहे मन मेरा आद जब खो जाए पुन्दमों भद्वते वासुते वाए खंधा मेरे मन में बस जा तेरी बासुरी की"
+    },
+    {
+     "seed": 13500,
+     "ok": false,
+     "why": [
+      "deity name wrong: कान्हा->\"पुना\", कान्हा->\"काना\"",
+      "CER 0.226 above the batch median 0.211",
+      "CLAP hears western rock/pop (0.434)"
+     ],
+     "cer": 0.226,
+     "names": {
+      "checked": 2,
+      "right": 0,
+      "wrong": [
+       {
+        "word": "कान्हा",
+        "heard": "पुना"
+       },
+       {
+        "word": "कान्हा",
+        "heard": "काना"
+       }
+      ],
+      "missingTail": 0,
+      "own": 0,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.475,
+      "rock": 0.062,
+      "western": 0.434
+     },
+     "seconds": 65,
+     "lufs": -16.85,
+     "true_peak": -1,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "भूनम बासु देवाल पुना में मन में बस जाए तेरी बासुरी की धुन सुनू यमुना के नारे सांज धली है गया लोटी राह तकी है मोर मुकुट सिर पर सोहे मन मेरा तुझ में खो जाए ओम्नमो भगवत्ते वासु दिवाई काना मेरी मन में बस जाना तेरी बासुरी के धुनसु"
+    }
+   ]
+  },
+  {
+   "id": "b-2026w52-09-ganesh",
+   "deity": "ganesh",
+   "mood": "thaath",
+   "festival": null,
+   "winner": null,
+   "takes": [
+    {
+     "seed": 2222,
+     "ok": false,
+     "why": [
+      "deity name wrong: गणपति->\"गलपटी\"",
+      "CER 0.299 above the batch median 0.211"
+     ],
+     "cer": 0.299,
+     "names": {
+      "checked": 2,
+      "right": 1,
+      "wrong": [
+       {
+        "word": "गणपति",
+        "heard": "गलपटी"
+       }
+      ],
+      "missingTail": 0,
+      "own": 1,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.851,
+      "rock": 0.019,
+      "western": 0.019
+     },
+     "seconds": 46,
+     "lufs": -13.85,
+     "true_peak": -0.98,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "गनपटी आए आज हमारे पारबदी के लाल दुलारे सिंदुरी रंग तन पे साजे मुश्चट की सवारी प्यारी उत्थी देते सबको दाता शुभ लाभ का वरदान दो गलपटी आये आज हमारे परवती के लाल दुलारे"
+    },
+    {
+     "seed": 5573,
+     "ok": false,
+     "why": [
+      "deity name wrong: गणपति->\"चलपती\""
+     ],
+     "cer": 0.169,
+     "names": {
+      "checked": 2,
+      "right": 1,
+      "wrong": [
+       {
+        "word": "गणपति",
+        "heard": "चलपती"
+       }
+      ],
+      "missingTail": 0,
+      "own": 1,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.423,
+      "rock": 0.039,
+      "western": 0.039
+     },
+     "seconds": 46,
+     "lufs": -17.46,
+     "true_peak": -0.8,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "चलपती आए आज हमारी पारवती के लाल दुलारे जैहो इकडम्त की सिंदूरी रंग तनर पे साजे मूश की सवारी प्यारी उद्धी देते सबको जाता आता शुब लाभ का वरदान दो गनपति आए आज हमारे पारवती के लाल बुलारे जय हो एक नंग की"
+    },
+    {
+     "seed": 13503,
+     "ok": false,
+     "why": [
+      "deity name wrong: गणपति->\"गनकती\""
+     ],
+     "cer": 0.169,
+     "names": {
+      "checked": 2,
+      "right": 1,
+      "wrong": [
+       {
+        "word": "गणपति",
+        "heard": "गनकती"
+       }
+      ],
+      "missingTail": 0,
+      "own": 1,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.654,
+      "rock": 0.028,
+      "western": 0.028
+     },
+     "seconds": 46,
+     "lufs": -15.47,
+     "true_peak": -0.4,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "गनकती आए आज हमारे पारवती के लाल दुलारे जय हो एक दंगत की सिंदूरी रंग तन ते साजे मूश्यत की सवारी प्यारी उद्धी देचे सब तो दाचा शुभ लाभ का वर्दान दो गनपती आये आज हमारे आर्वती के लाल दुलारे चै हो एक दंप की"
+    }
+   ]
+  },
+  {
+   "id": "b-2026w52-10-khatu",
+   "deity": "khatu",
+   "mood": "bhaavuk",
+   "festival": null,
+   "winner": null,
+   "takes": [
+    {
+     "seed": 2222,
+     "ok": false,
+     "why": [
+      "deity name wrong: श्याम->\"शाम\", श्याम->\"शाम\"",
+      "CER 0.228 above the batch median 0.211"
+     ],
+     "cer": 0.228,
+     "names": {
+      "checked": 2,
+      "right": 0,
+      "wrong": [
+       {
+        "word": "श्याम",
+        "heard": "शाम"
+       },
+       {
+        "word": "श्याम",
+        "heard": "शाम"
+       }
+      ],
+      "missingTail": 0,
+      "own": 0,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.69,
+      "rock": 0.03,
+      "western": 0.259
+     },
+     "seconds": 68,
+     "lufs": -14.72,
+     "true_peak": -0.93,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "मेरे शाम सुनले बुकार दिन तेरे कोई नहीं मेरा बाबा तुही मेरा सहारा मेरे शाम बाबा तुही मेरा सहारा ठक गया हूँ चलते चलते पूट गई थी सारी आशा तेरा नाम लिया जब दिल से मिल गई मुझे को नई राहा मेरे शाम सुनले पुकारे बिन तेरे कोई नहीं मेरा बाबा तू ही मेरा सहारा शाओ"
+    },
+    {
+     "seed": 5574,
+     "ok": false,
+     "why": [
+      "deity name wrong: श्याम->\"शम्म\", श्याम->\"शाम\"",
+      "CER 0.222 above the batch median 0.211",
+      "CLAP hears western rock/pop (0.473)"
+     ],
+     "cer": 0.222,
+     "names": {
+      "checked": 2,
+      "right": 0,
+      "wrong": [
+       {
+        "word": "श्याम",
+        "heard": "शम्म"
+       },
+       {
+        "word": "श्याम",
+        "heard": "शाम"
+       }
+      ],
+      "missingTail": 0,
+      "own": 0,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.397,
+      "rock": 0.044,
+      "western": 0.473
+     },
+     "seconds": 68,
+     "lufs": -14.06,
+     "true_peak": -0.9,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "मेरे शम्म सुनले पुखार बिन तेरे कोई नहीं मेरा बाबा तू ही मेरा सहर ठक गया हूँ चलते चलते तूट गई थी सारी आशा तेरा नाम लिया जब दिल से मेरे शाम सुनले पुकार बिन तेरे कोई नहीं मेरा बापा तू ही मेरा सहारा प्रश्न प्रश्न"
+    },
+    {
+     "seed": 13506,
+     "ok": false,
+     "why": [
+      "deity name wrong: श्याम->\"\", श्याम->\"शैम\"",
+      "CER 0.275 above the batch median 0.211",
+      "CLAP hears western rock/pop (0.437)"
+     ],
+     "cer": 0.275,
+     "names": {
+      "checked": 2,
+      "right": 0,
+      "wrong": [
+       {
+        "word": "श्याम",
+        "heard": ""
+       },
+       {
+        "word": "श्याम",
+        "heard": "शैम"
+       }
+      ],
+      "missingTail": 0,
+      "own": 0,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.478,
+      "rock": 0.034,
+      "western": 0.437
+     },
+     "seconds": 68,
+     "lufs": -15.79,
+     "true_peak": -1,
+     "clip_share": 0,
+     "chorus_at": 42.04,
+     "whisper": "सुन ले पुकार ये न तिर कोई नहीं मेरा भावतो ही मेरा सहारा तक गया हूँ चलते चलते टोट गई थी साड़ी आशार तेरा नाम लिया जब दिल से मिल गई मुझको निरा मेरी शैम सुन ले पुकार पिन तिर कोई नहीं रही मेरा बाबा तुहे मेरा सहारा प्रभाव प्रभाव"
+    }
+   ]
+  },
+  {
+   "id": "b-2026w52-11-shiv",
+   "deity": "shiv",
+   "mood": "bhaavuk",
+   "festival": null,
+   "winner": null,
+   "takes": [
+    {
+     "seed": 2222,
+     "ok": false,
+     "why": [
+      "deity name wrong: भोले->\"बोले\"",
+      "CLAP hears western rock/pop (0.447)"
+     ],
+     "cer": 0.162,
+     "names": {
+      "checked": 4,
+      "right": 3,
+      "wrong": [
+       {
+        "word": "भोले",
+        "heard": "बोले"
+       }
+      ],
+      "missingTail": 0,
+      "own": 3,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.442,
+      "rock": 0.042,
+      "western": 0.447
+     },
+     "seconds": 75,
+     "lufs": -14.29,
+     "true_peak": -1.5,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "बोले मेरे सुनले बात तो ही मेरा सच्चा साथी शिव शंभू मुझे संभालो मन के भीतर अंधियारा है तेरे नाम का दीपक जलता चुपके से आँसू बह जाके तेरी कृपा से मुस्काता हूँ भोले मेरे सुनले बात तु ही मेरा सच्चा साथी शिव शंभू मुझे संभालो कर दो कि अ कर दो कर दो कर दो कर दो"
+    },
+    {
+     "seed": 5575,
+     "ok": false,
+     "why": [
+      "deity name wrong: भोले->\"गोले\"",
+      "CER 0.387 above the batch median 0.211",
+      "CLAP hears western rock/pop (0.559)"
+     ],
+     "cer": 0.387,
+     "names": {
+      "checked": 4,
+      "right": 3,
+      "wrong": [
+       {
+        "word": "भोले",
+        "heard": "गोले"
+       }
+      ],
+      "missingTail": 0,
+      "own": 3,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.304,
+      "rock": 0.086,
+      "western": 0.559
+     },
+     "seconds": 75,
+     "lufs": -15.4,
+     "true_peak": -0.72,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "गोले मेरे सुनले पात तु ही मेरा सच्चा साथी शिवशंभू मुझे संभालू मन के भीतर अंधियारा तेरे नाम का दीपक जलता चुपके से अन्सू बह जाते तेरी खिरपा से मुस्काता हूँ भाले मेरे सुनले बात तू ही मेरा सच्चा साथी शिव शम्भू मुझे संभालू भोले मेरे सुनले बाते तू ही मेरा सच्चा साथी शिव शम्भू मुझे संभालू"
+    },
+    {
+     "seed": 13509,
+     "ok": false,
+     "why": [
+      "deity name wrong: भोले->\"बोले\"",
+      "CLAP hears western rock/pop (0.575)"
+     ],
+     "cer": 0.127,
+     "names": {
+      "checked": 4,
+      "right": 3,
+      "wrong": [
+       {
+        "word": "भोले",
+        "heard": "बोले"
+       }
+      ],
+      "missingTail": 0,
+      "own": 3,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.307,
+      "rock": 0.076,
+      "western": 0.575
+     },
+     "seconds": 75,
+     "lufs": -15.36,
+     "true_peak": -1,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "भोले मेरे सुनले बात तू ही मेरा सच्चा साधी शिव शभू मुझे संभालो मन के भीतर अंधि आ रहे तेरे नाम का दीपक जलता छुपके से आसुं बह जाते तेरी कृपा से मुस्काता हूँ बोले मेरे संलेवाद तू ही मेरा सच्चा साथी पी शिवर्षंपुमुझे संभालो"
+    }
+   ]
+  },
+  {
+   "id": "b-2026w52-12-hanuman",
+   "deity": "hanuman",
+   "mood": "bhaavuk",
+   "festival": null,
+   "winner": null,
+   "takes": [
+    {
+     "seed": 2222,
+     "ok": false,
+     "why": [
+      "deity name wrong: हनुमान->\"हनूमा\", हनुमान->\"ा\"",
+      "CLAP hears western rock/pop (0.476)"
+     ],
+     "cer": 0.133,
+     "names": {
+      "checked": 6,
+      "right": 4,
+      "wrong": [
+       {
+        "word": "हनुमान",
+        "heard": "हनूमा"
+       },
+       {
+        "word": "हनुमान",
+        "heard": "ा"
+       }
+      ],
+      "missingTail": 0,
+      "own": 4,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.406,
+      "rock": 0.058,
+      "western": 0.476
+     },
+     "seconds": 65,
+     "lufs": -15.01,
+     "true_peak": -0.99,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "मेरे बालाजी रख लो लाज बजरंग बली मेरे दाता हनूमा तुही सहारा तर लगता है जब राहों में लाम नाम तब याद आता तेरी छाया सिर पर रहती हिम्मत मुझको मिल जाती है मेरे बाला जी रख लोला बजरंग भली मेरे दाता"
+    },
+    {
+     "seed": 5576,
+     "ok": false,
+     "why": [
+      "CLAP hears western rock/pop (0.334)"
+     ],
+     "cer": 0.103,
+     "names": {
+      "checked": 6,
+      "right": 6,
+      "wrong": [],
+      "missingTail": 0,
+      "own": 6,
+      "ok": true
+     },
+     "clap": {
+      "indian": 0.574,
+      "rock": 0.049,
+      "western": 0.334
+     },
+     "seconds": 65,
+     "lufs": -13.85,
+     "true_peak": -1,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "मेरे बालाजी रख लोला बजरंग बली मेरे दाता हनुमान तुही सहारा दर लगता है जब राहों में राम नाम दब याद आता तेरी छाया सिर पर रहती हिम्मत मुझे को मिल जाती है मेरे बाला जी रख लोला बजरंग बली मेरे दाता हनमा"
+    },
+    {
+     "seed": 13512,
+     "ok": false,
+     "why": [
+      "CLAP hears western rock/pop (0.419)"
+     ],
+     "cer": 0.055,
+     "names": {
+      "checked": 6,
+      "right": 6,
+      "wrong": [],
+      "missingTail": 0,
+      "own": 6,
+      "ok": true
+     },
+     "clap": {
+      "indian": 0.521,
+      "rock": 0.076,
+      "western": 0.419
+     },
+     "seconds": 65,
+     "lufs": -13.66,
+     "true_peak": -0.86,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "मेरे बाला जी रख लो लाज बजरंग बली मेरे दाता हनुमान तू ही सहारा दर लगता है जब राहों में राम नाम तब याद राधा तेरी छया सिर पर रहती हिमत मुझे को मिल जाती है मेरे बाला जी रख लो लाज बजरंग बली मेरे दाता हनुमान तू ही सहरा"
+    }
+   ]
+  },
+  {
+   "id": "b-2026w52-13-khatu",
+   "deity": "khatu",
+   "mood": "thaath",
+   "festival": null,
+   "winner": null,
+   "takes": [
+    {
+     "seed": 2222,
+     "ok": false,
+     "why": [
+      "deity name wrong: श्याम->\"तम\", श्याम->\"शियां\", श्याम->\"शम\", श्याम->\"शियां\""
+     ],
+     "cer": 0.108,
+     "names": {
+      "checked": 4,
+      "right": 0,
+      "wrong": [
+       {
+        "word": "श्याम",
+        "heard": "तम"
+       },
+       {
+        "word": "श्याम",
+        "heard": "शियां"
+       },
+       {
+        "word": "श्याम",
+        "heard": "शम"
+       },
+       {
+        "word": "श्याम",
+        "heard": "शियां"
+       }
+      ],
+      "missingTail": 0,
+      "own": 0,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.385,
+      "rock": 0.048,
+      "western": 0.048
+     },
+     "seconds": 45,
+     "lufs": -13.06,
+     "true_peak": -0.97,
+     "clip_share": 0,
+     "chorus_at": 30,
+     "whisper": "तमशियां बोलो मस्ताने, खाटू वाले के गुन गाओ, जय जय शीश के दानी। निशन उठाके चलते जाएं, पैदल पैदल गाते जाएं, बाबा के दर्शन पाएं, बन में खुशियां भल जाएं। शमशियां बुलुमस्ताने, खाटू वाले के गुन गाओ, जय जय शीश के दानी"
+    },
+    {
+     "seed": 5577,
+     "ok": false,
+     "why": [
+      "deity name wrong: श्याम->\"\", श्याम->\"\", श्याम->\"\", श्याम->\"\"",
+      "CER 0.359 above the batch median 0.211",
+      "CLAP hears little Indian devotional music (0.186)"
+     ],
+     "cer": 0.359,
+     "names": {
+      "checked": 4,
+      "right": 0,
+      "wrong": [
+       {
+        "word": "श्याम",
+        "heard": ""
+       },
+       {
+        "word": "श्याम",
+        "heard": ""
+       },
+       {
+        "word": "श्याम",
+        "heard": ""
+       },
+       {
+        "word": "श्याम",
+        "heard": ""
+       }
+      ],
+      "missingTail": 0,
+      "own": 0,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.186,
+      "rock": 0.082,
+      "western": 0.082
+     },
+     "seconds": 45,
+     "lufs": -17.29,
+     "true_peak": -0.96,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "खैटू वाले के गुण दाओ जैय जैशी शिष के दानी जीशन उठाके चलते जाए पैदल पैदल गाते जाए पापा के दर्शन पाएं पन में खुशियां भर जाएं बोलो मस्ताने खतुबालिके गुनदाओ शैर शिष्ट के दानी"
+    },
+    {
+     "seed": 13515,
+     "ok": false,
+     "why": [
+      "deity name wrong: श्याम->\"\", श्याम->\"\", श्याम->\"\", श्याम->\"\"",
+      "CER 0.677 > 0.4"
+     ],
+     "cer": 0.677,
+     "names": {
+      "checked": 4,
+      "right": 0,
+      "wrong": [
+       {
+        "word": "श्याम",
+        "heard": ""
+       },
+       {
+        "word": "श्याम",
+        "heard": ""
+       },
+       {
+        "word": "श्याम",
+        "heard": ""
+       },
+       {
+        "word": "श्याम",
+        "heard": ""
+       }
+      ],
+      "missingTail": 0,
+      "own": 0,
+      "ok": false
+     },
+     "clap": {
+      "indian": 0.349,
+      "rock": 0.034,
+      "western": 0.034
+     },
+     "seconds": 45,
+     "lufs": -16.7,
+     "true_peak": -0.96,
+     "clip_share": 0,
+     "chorus_at": 0,
+     "whisper": "पाएं खतुवा लेके जजय शिर्षि के दानू निशन उठाकर चलता रहे चलता रहे पिल तेबल काती जाने बाबा के दर्शन पाने बनों बेरे खुश के दाने"
+    }
+   ]
+  }
+ ]
+}
