@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-22",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "hanuman-garhi",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/hanuman-garhi/commons-hanuman-garhi-temple-19-4df990.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-22T01:00:00.000Z",
+      "igAt": "2026-12-22T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-22-1-1.jpg"
+      ],
+      "caption": "सुप्रभात 🙏 जय बजरंगबली!\nआज मंगलवार है, हनुमान जी का दिन।\nAyodhya ki Hanuman Garhi ke darshan se din ki shuruaat karte hain.\nसंकट मोचन हनुमान जी सब पर कृपा करें।\nAapke yahan mangalvar ko Hanuman ji ki puja kaise hoti hai?\n\n📷 Photo: Immanuelle, CC BY 4.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Hanuman_Garhi_Temple-19.jpg\n\n#HanumanGarhi #Ayodhya #JaiHanuman #Bajrangbali #Mangalvar",
+      "fbCaption": "सुप्रभात 🙏 जय बजरंगबली। क्या आपने कभी अयोध्या की हनुमान गढ़ी के दर्शन किए हैं?\nआज मंगलवार है, हनुमान जी की भक्ति का दिन।\nसंकट मोचन हनुमान जी की कृपा सब पर बनी रहे।\n\n📷 Photo: Immanuelle, CC BY 4.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Hanuman_Garhi_Temple-19.jpg\n\n#Hanuman #JaiBajrangbali #HanumanGarhi",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1649083543901276",
+        "scheduled": "2026-12-22T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-22T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": "shyam-baba-pandal-darshan",
+      "quote": 22,
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/shyam-baba-pandal-darshan/safed-shringar-07.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-22T03:30:00.000Z",
+      "igAt": "2026-12-22T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-22-2-1.jpg"
+      ],
+      "caption": "आज का विचार 🪔\n\"पायो जी मैंने राम रतन धन पायो।\" - मीराबाई\nPayo ji maine Ram ratan dhan payo.\nMatlab: Bhagwan ke naam ka dhan sabse bada dhan hai, jo kabhi kam nahi hota.\nShyam Baba ki yeh tasveer unke asli darshan hain, pandal ki sajavat mein.\nAapke liye sabse bada dhan kya hai?\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#JaiShreeShyam #KhatuShyam #AajKaVichar #Meerabai #Suvichar",
+      "fbCaption": "आज का विचार 🪔 इस विचार की कौन सी बात आज आपके मन को छू गई?\n“पायो जी मैंने राम रतन धन पायो।” — मीराबाई\nBhagwan ke naam ka dhan sabse bada dhan hai, jo kabhi kam nahi hota.\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1649083610567936",
+        "scheduled": "2026-12-22T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-22T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
