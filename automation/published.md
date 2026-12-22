@@ -992,3 +992,4 @@
 - 2026-12-21-evening-salasar-balaji-emotional | instagram: https://www.instagram.com/reel/DhNlro0NSwT/ (question comment posted)
 - 2026-12-21-chintu-04-gita-pariksha | instagram: https://www.instagram.com/reel/DhNv-xJpCOt/ (question comment posted)
 - 2026-12-22-morning-mangalvar-salasar-balaji | instagram: skipped (not the darshan Reel (3 a day: darshan remix, tathya, bhakt kahani; owner 21 Dec 2026))
+- 2026-12-22-evening-krishna-janmabhoomi-mathura-darshan | claim: 2026-12-22 evening by run 50978909895.1 at 2026-12-22T06:40:55.920Z
