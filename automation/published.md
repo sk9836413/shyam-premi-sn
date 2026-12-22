@@ -993,3 +993,4 @@
 - 2026-12-21-chintu-04-gita-pariksha | instagram: https://www.instagram.com/reel/DhNv-xJpCOt/ (question comment posted)
 - 2026-12-22-morning-mangalvar-salasar-balaji | instagram: skipped (not the darshan Reel (3 a day: darshan remix, tathya, bhakt kahani; owner 21 Dec 2026))
 - 2026-12-22-evening-krishna-janmabhoomi-mathura-darshan | claim: 2026-12-22 evening by run 50978909895.1 at 2026-12-22T06:40:55.920Z
+- 2026-12-22-evening-krishna-janmabhoomi-mathura-darshan | youtube: https://youtube.com/shorts/oKfy0DMgAi4 (public at 2026-12-23T04:00:00.000Z) | social: fb: https://www.facebook.com/reel/5573645039527254 (scheduled 2026-12-22T15:00:00.000Z) | ig: skipped (paused by the owner on 21 Dec 2026: darshan and Ramayan Reels were flagged on Instagram) | animated 4/4

@@ -1,0 +1,88 @@
+{
+  "slug": "2026-12-22-evening-krishna-janmabhoomi-mathura-darshan",
+  "title": "Krishna Janmabhoomi Darshan",
+  "kicker": "Mathura · UP",
+  "playlist": "Vishnu ji aur Krishna ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "temple": "krishna-janmabhoomi",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "hook": "Krishna Janmabhoomi: Kanha kahan aaye?",
+  "cover": "कृष्ण जन्मभूमि दर्शन",
+  "scenes": [
+    {
+      "prompt": "Close-up darshan of baby Shri Krishna Laddu Gopal murti, dark blue-skinned Lord Krishna as a child with a golden crown, peacock feather, yellow silk and flower garlands, brass diyas glowing softly behind, front-facing, centred face, warm golden light",
+      "tts": "श्री कृष्ण जन्मभूमि, मथुरा। यहाँ कान्हा का जन्म हुआ?",
+      "sub": "Shri Krishna Janmabhoomi, Mathura. Yahan Kanha ka janm hua?",
+      "motion": "in",
+      "deity": true,
+      "hero": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the soft golden glow of the diyas gently pulses, a few marigold petals lie still in the foreground",
+      "video": "clips/0.mp4"
+    },
+    {
+      "prompt": "Mathura temple town at golden dusk beside the Yamuna river, a carved sandstone temple shikhar with a saffron flag, devotees with folded hands on the ghat steps, soft diya light",
+      "tts": "यमुना किनारे मथुरा, सात पुरियों में से एक है।",
+      "sub": "Yamuna kinare Mathura, saat puriyon mein se ek hai.",
+      "motion": "pan",
+      "animate": "the saffron flag sways gently, soft clouds drift slowly, diya flames on the river flicker, devotees walk slowly",
+      "video": "clips/1.mp4"
+    },
+    {
+      "prompt": "A small dark stone prison cell lit by one brass diya, a cradle with baby blue-skinned Krishna glowing softly, warm golden light, peaceful sacred mood, no violence",
+      "tts": "मान्यता है, कान्हा का जन्म कारागार में हुआ था।",
+      "sub": "Manyata hai, Kanha ka janm karagar mein hua tha.",
+      "motion": "in",
+      "mood": "wonder",
+      "deity": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the soft golden glow of the diya gently pulses, a few petals drift in the foreground",
+      "video": "clips/2.mp4"
+    },
+    {
+      "prompt": "A devotee in simple clothes standing with folded hands before a glowing baby Krishna Laddu Gopal murti, rows of brass diyas, marigold garlands, calm peaceful mood",
+      "tts": "आज भी भक्त यहाँ दर्शन करने आते हैं।",
+      "sub": "Aaj bhi bhakt yahan darshan karne aate hain.",
+      "motion": "out",
+      "mood": "calm",
+      "animate": "the glow of the brass diyas gently flickers, soft marigold petals fall slowly, the devotee breathes calmly",
+      "video": "clips/3.mp4"
+    },
+    {
+      "endcard": true,
+      "tts": "लाइक, शेयर और सब्सक्राइब करें। जय श्री कृष्ण, जय मथुरा!",
+      "sub": "Like, Share aur Subscribe karein · Shyam Premi SN. Jai Shri Krishna, Jai Mathura!",
+      "motion": "out"
+    }
+  ],
+  "youtube_title": "Krishna Janmabhoomi Mathura Darshan | कृष्ण जन्मभूमि मथुरा दर्शन #Shorts",
+  "youtube_description": "Shri Krishna Janmabhoomi, Mathura (Uttar Pradesh) ke darshan. Manyata hai ki Kanha ka janm Mathura ke karagar mein hua; Mathura Sapta Puri mein se ek hai.\nश्री कृष्ण जन्मभूमि मथुरा दर्शन, उत्तर प्रदेश 🙏\nChitra AI dwara banaye gaye hain (sanketik).\nJai Shree Shyam 🙏\nVideo achha laga ho to Like, Share aur Subscribe karein.\n#KrishnaJanmabhoomi #Mathura #ShriKrishna #Bhakti\n\nभजन: मौलिक रचना, AI द्वारा गाया गया (ACE-Step)",
+  "youtube_tags": "Krishna Janmabhoomi darshan, कृष्ण जन्मभूमि दर्शन, Mathura mandir, मथुरा मंदिर, Mathura darshan, मथुरा दर्शन, Shri Krishna janm sthan, श्री कृष्ण जन्म स्थान, Sapta Puri, सप्त पुरी, Kanha, कान्हा, Uttar Pradesh temple",
+  "instagram_caption": "Krishna Janmabhoomi, Mathura: kahan hua Kanha ka janm? 🙏 Manyata hai, Mathura ke karagar mein (chitra AI se banaye gaye hain, sanketik).\nJai Shri Krishna!\nLike, Share aur Follow karein.\n#KrishnaJanmabhoomi #Mathura #ShriKrishna #JaiShriKrishna #Bhakti\n\nभजन: मौलिक रचना, AI द्वारा गाया गया (ACE-Step)",
+  "facebook_caption": "जय श्री कृष्ण 🙏 क्या आपने मथुरा में कृष्ण जन्मभूमि के दर्शन किए हैं?\nमान्यता है कि कान्हा का जन्म मथुरा के कारागार में हुआ था।\nचित्र AI से बनाए गए हैं (सांकेतिक)।\n#KrishnaJanmabhoomi #ShriKrishna #Bhakti",
+  "music": {
+    "id": "cc-veena-kiravani-alapana-2",
+    "mood": "calm",
+    "title": "Veena alapana in Kiravani (L. Ramakrishnan), part 2",
+    "licence": "Public Domain Dedication (excerpt, loudness-normalised; Internet Archive)",
+    "licence_url": "https://creativecommons.org/licenses/publicdomain/",
+    "attribution": null,
+    "reused": false
+  },
+  "bhajan": {
+    "id": "bhajan-2026w46-09-krishna",
+    "title": "Hare Krishna Ki Dhun",
+    "title_hi": "हरे कृष्ण की धुन",
+    "deity": "krishna",
+    "mood": "bhaavuk",
+    "festival": null,
+    "match": "deity",
+    "mode": "outro",
+    "licence": "original, generated by ACE-Step 1.5 (MIT)",
+    "model": "ACE-Step 1.5 (acestep-v15-turbo DiT fp32 + acestep-5Hz-lm-1.7B)",
+    "singer": "AI (ACE-Step 1.5), no real singer cloned",
+    "from": 0,
+    "start": 20.82,
+    "seconds": 12,
+    "narration": true
+  }
+}
