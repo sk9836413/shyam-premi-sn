@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-23",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "ashtavinayak-pali",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/ashtavinayak-pali/commons-pali-shri-ballaleshwar-31f2d4.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-23T01:00:00.000Z",
+      "igAt": "2026-12-23T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-23-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Budhvar Shri Ganesh ji ka din hai.\nAshtavinayak mein se ek, Pali ke Ballaleshwar ke darshan.\nगणपति बप्पा मोरया, विघ्नहर्ता सबके काम सरल करें।\nAapne Ashtavinayak ke kitne mandir dekhe hain?\n\n📷 Photo: Borayin Maitreya Larios, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Pali-_Shri_Ballaleshwar.jpg\n\n#GaneshJi #GanpatiBappaMorya #Ashtavinayak #Ballaleshwar #Pali",
+      "fbCaption": "सुप्रभात 🙏 गणपति बप्पा मोरया। क्या आपने कभी अष्टविनायक के दर्शन किए हैं?\nबुधवार गणेश जी का दिन है, पाली के बल्लालेश्वर अष्टविनायक में से एक हैं।\n\n📷 Photo: Borayin Maitreya Larios, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Pali-_Shri_Ballaleshwar.jpg\n\n#GaneshJi #Ashtavinayak #Ballaleshwar",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1650215413788089",
+        "scheduled": "2026-12-23T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-23T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": "shyam-baba-pandal-darshan",
+      "quote": 23,
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/shyam-baba-pandal-darshan/safed-shringar-08.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-23T03:30:00.000Z",
+      "igAt": "2026-12-23T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-23-2-1.jpg"
+      ],
+      "caption": "Aaj ka vichar 🪔\nसर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।\n(श्रीमद्भगवद्गीता 18.66)\nSab chintaayein chhodkar Bhagwan ki sharan mein aaiye. Sharanagati hi bhakti ka saar hai.\nYeh Shyam Baba ke asli darshan hain, pandal ki sajavat ke.\nAaj aap kis chinta ko Shyam Baba ke charanon mein rakhna chahenge?\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#JaiShreeShyam #KhatuShyam #AajKaVichar #BhagavadGita #Bhakti",
+      "fbCaption": "आज का विचार 🪔 आज आप इस विचार को अपने जीवन में कैसे उतारेंगे?\n“सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।” — श्रीमद्भगवद्गीता 18.66\nSab chintaayein chhodkar Bhagwan ki sharan mein aaiye. Sharanagati hi bhakti ka saar hai.\n\n📷 Asli darshan: Shyam Baba ka pandal (sajavat), Shyam Premi SN ne khud record kiya; Khatu mandir nahi\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1650215473788083",
+        "scheduled": "2026-12-23T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-23T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
