@@ -58,6 +58,7 @@ upload hour, so this is a tie-breaker about when the audience is awake and searc
 
 Three EXTRA Shorts a day from 1 Dec 2026 (owner, 30 Nov 2026; scripts/daily-darshan.mjs): Khatu Shyam ji 06:30 (real pandal stills), Rani Sati Dadi 08:30 and Dhandhan / Tida Gela Dadi 10:30 IST (AI picture banks). Missed (caught up the same day) or failed Shorts are listed here, newest first.
 
+- 2026-12-23 darshanremix: FAILED (daily darshan run 51067129939; the next daily.yml trigger retries it today) (run 51067129939)
 - 2026-12-22 darshanremix: FAILED (daily darshan run 50809097568; the next daily.yml trigger retries it today) (run 50809097568)
 
 ## Daily darshan series
