@@ -996,3 +996,4 @@
 - 2026-12-22-evening-krishna-janmabhoomi-mathura-darshan | youtube: https://youtube.com/shorts/oKfy0DMgAi4 (public at 2026-12-23T04:00:00.000Z) | social: fb: https://www.facebook.com/reel/5573645039527254 (scheduled 2026-12-22T15:00:00.000Z) | ig: skipped (paused by the owner on 21 Dec 2026: darshan and Ramayan Reels were flagged on Instagram) | animated 4/4
 - 2026-12-23-status-margashirsha-purnima | claim: 2026-12-23 status by run 50978909895.1 at 2026-12-22T07:28:53.015Z
 - 2026-12-23-status-margashirsha-purnima | youtube: https://youtube.com/shorts/jWPvg_KWH0g (public at 2026-12-22T19:00:00.000Z) | status variant, made 22 Dec 12:59 IST | social: fb: https://www.facebook.com/reel/2269834827212718 (scheduled 2026-12-22T19:00:00.000Z) | ig: pending 2026-12-23T01:09:00.000Z
+- 2026-12-23-facts-ramayan-25-shiv-dhanush | claim: 2026-12-23 facts by run 50978909895.1 at 2026-12-22T08:33:54.775Z
