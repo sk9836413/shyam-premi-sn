@@ -15,6 +15,23 @@
         "recovered": true,
         "at": "2026-12-22T03:44:08.282Z"
       }
+    },
+    {
+      "key": "video",
+      "type": "video",
+      "source": "2026-12-22-morning-mangalvar-salasar-balaji",
+      "fb": {
+        "claim": {
+          "run": "50974533130.1",
+          "at": "2026-12-22T04:44:52.230Z"
+        }
+      },
+      "ig": {
+        "claim": {
+          "run": "50974533130.1",
+          "at": "2026-12-22T04:44:52.230Z"
+        }
+      }
     }
   ]
 }
