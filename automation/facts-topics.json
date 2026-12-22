@@ -7450,6 +7450,90 @@
     "added": "2026-12-21"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-hanuman-samudra-langhan",
+   "p": 2,
+   "deity": "hanuman",
+   "name": "Hanuman ji (samudra langhan)",
+   "playlist": "Hanuman ji ki Kathayein",
+   "label": "scripture",
+   "hook": "Hanuman ji ne samudra kaise langha?",
+   "hook_hi": "हनुमान जी ने समुद्र कैसे लांघा?",
+   "angle": "Sundar Kand: Surasa ne Hanuman ji ki shakti ki pareeksha li, Simhika ne chhaya pakdi, aur parvat Mainak ne vishram ka nyota diya; Hanuman ji ne Ram kaaj ka sankalp liya. Check the Valmiki Sundar Kand sarg 1 text for Surasa, Simhika and Mainak before using.",
+   "cite": {
+    "work": "TODO: verify (Valmiki Ramayan, Sundar Kand, sarg 1)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "samudra langhan",
+    "sundar kand"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-22",
+    "refs": [
+     "https://youtube.com/shorts/AZc8uzdyFLA"
+    ],
+    "added": "2026-12-22"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-krishna-panchajanya-shankh",
+   "p": 2,
+   "deity": "krishna",
+   "name": "Krishna (Panchajanya shankh)",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "hook": "Krishna ke shankh ka naam kya tha?",
+   "hook_hi": "कृष्ण के शंख का नाम क्या था?",
+   "angle": "Bhagavad Gita 1.15-16 (Mahabharat, Bhishma Parva): Krishna ka shankh Panchajanya, Arjun ka Devadatta, Bhima ka Paundra, Yudhishthir ka Anantavijaya. Tell each conch with its owner, then end on Krishna's Panchajanya.",
+   "cite": {
+    "work": "TODO: verify (Bhagavad Gita 1.15-16, Mahabharat Bhishma Parva)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "panchajanya",
+    "shankh naad"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-22",
+    "refs": [
+     "https://youtube.com/shorts/jKSw9XtPjTQ"
+    ],
+    "added": "2026-12-22"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-ram-shiv-dhanush",
+   "p": 2,
+   "deity": "ram",
+   "name": "Ram (Shiv ka dhanush)",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "hook": "Ram ne Shiv ka dhanush kaise uthaya?",
+   "hook_hi": "राम ने शिव का धनुष कैसे उठाया?",
+   "angle": "Valmiki Bala Kand (Janak ke Swayamvar): Shiv ka dhanush itna bhari tha ki bade-bade veer hil nahi paate the; Ram ji ne use uthakar chadhaya aur woh toot gaya. Check the sarg and the Janak's words before using.",
+   "cite": {
+    "work": "TODO: verify (Valmiki Ramayan, Bala Kand, Janak Swayamvar sarg)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "shiv dhanush",
+    "swayamvar"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-22",
+    "refs": [
+     "https://youtube.com/shorts/ppsQeDHY4EM"
+    ],
+    "added": "2026-12-22"
+   },
+   "status": "idea"
   }
  ]
 }
