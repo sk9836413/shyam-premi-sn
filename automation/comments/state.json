@@ -279,29 +279,16 @@
    "reply": "Jai Shree Shyam 🙏 Baba Shyam aapke jeevan mein sada ujala rakhein.",
    "source": "template",
    "replyId": "17915458413405141"
+  },
+  "ig:18136820365877269": {
+   "at": "2026-12-22T03:44:27.148Z",
+   "action": "replied",
+   "reply": "Baba Shyam aapke ghar mein sukh-shanti banaye rakhein. Jai Shree Shyam 🙏",
+   "source": "template",
+   "replyId": "17987544042140264"
   }
  },
  "recent": [
-  {
-   "text": "आपके घर-आँगन में बाबा श्याम की कृपा बनी रहे। जय श्री श्याम 🙏",
-   "at": "2026-12-12T03:44:28.068Z"
-  },
-  {
-   "text": "आप और आपके परिवार पर बाबा श्याम की कृपा बरसती रहे। हारे का सहारा, बाबा श्याम हमारा 🙏",
-   "at": "2026-12-12T13:17:17.567Z"
-  },
-  {
-   "text": "Baba Shyam ki kripa se aapka har din mangalmay ho. Haare ka sahara, Baba Shyam hamara 🙏",
-   "at": "2026-12-12T13:17:35.026Z"
-  },
-  {
-   "text": "Jai Surya Dev 🙏 Surya Dev aapke ghar mein sukh-shanti banaye rakhein.",
-   "at": "2026-12-13T13:17:24.991Z"
-  },
-  {
-   "text": "Aapka aabhaar 🙏",
-   "at": "2026-12-13T13:17:49.475Z"
-  },
   {
    "text": "Baba Shyam aapke jeevan mein sada ujala rakhein. Haare ka sahara, Baba Shyam hamara 🙏",
    "at": "2026-12-14T13:17:21.234Z"
@@ -321,20 +308,14 @@
   {
    "text": "Jai Shree Shyam 🙏 Baba Shyam aapke jeevan mein sada ujala rakhein.",
    "at": "2026-12-20T03:44:46.907Z"
+  },
+  {
+   "text": "Baba Shyam aapke ghar mein sukh-shanti banaye rakhein. Jai Shree Shyam 🙏",
+   "at": "2026-12-22T03:44:27.148Z"
   }
  ],
  "flags": [],
  "daily": {
-  "2026-12-13": {
-   "yt": 1,
-   "fb": 0,
-   "ig": 1
-  },
-  "2026-12-14": {
-   "yt": 1,
-   "fb": 0,
-   "ig": 0
-  },
   "2026-12-15": {
    "yt": 1,
    "fb": 0,
@@ -349,7 +330,12 @@
    "yt": 0,
    "fb": 0,
    "ig": 2
+  },
+  "2026-12-22": {
+   "yt": 0,
+   "fb": 0,
+   "ig": 1
   }
  },
- "lastRun": "2026-12-20T03:44:46.907Z"
+ "lastRun": "2026-12-22T03:44:27.148Z"
 }
