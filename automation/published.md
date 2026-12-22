@@ -997,3 +997,4 @@
 - 2026-12-23-status-margashirsha-purnima | claim: 2026-12-23 status by run 50978909895.1 at 2026-12-22T07:28:53.015Z
 - 2026-12-23-status-margashirsha-purnima | youtube: https://youtube.com/shorts/jWPvg_KWH0g (public at 2026-12-22T19:00:00.000Z) | status variant, made 22 Dec 12:59 IST | social: fb: https://www.facebook.com/reel/2269834827212718 (scheduled 2026-12-22T19:00:00.000Z) | ig: pending 2026-12-23T01:09:00.000Z
 - 2026-12-23-facts-ramayan-25-shiv-dhanush | claim: 2026-12-23 facts by run 50978909895.1 at 2026-12-22T08:33:54.775Z
+- 2026-12-23-facts-ramayan-25-shiv-dhanush | youtube: https://youtube.com/shorts/nWv8NYCTD9A (public at 2026-12-23T06:00:00.000Z) | facts ramayan/cinematic, 35 s, made 22 Dec 14:04 IST | social: fb: https://www.facebook.com/reel/29334240596275517 (scheduled 2026-12-23T11:30:00.000Z) | ig: pending 2026-12-23T06:46:00.000Z

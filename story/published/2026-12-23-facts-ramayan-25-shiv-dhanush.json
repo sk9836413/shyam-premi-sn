@@ -1,0 +1,99 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "cinematic",
+  "release": "2026-12-23",
+  "publish_at": "17:00",
+  "topic": "ramayan-25-shiv-dhanush",
+  "slug": "2026-12-23-facts-ramayan-25-shiv-dhanush",
+  "title": "Shiv ji ka dhanush",
+  "kicker": "Ramayan Tathya 25/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Ram",
+  "style": "hyper-real cinematic devotional art, soft golden light, warm colours, gentle depth, traditional Indian setting, peaceful mood, no text, no letters, no writing",
+  "hook": "Janak ka dhanush Shiv ji ka tha!",
+  "cover": "शिव जी का धनुष",
+  "cover_lines": [
+    "जनक का धनुष",
+    "किसका था?"
+  ],
+  "source": "Valmiki Ramayan, Bal Kand, Sarga 66-67",
+  "deity": "Shri Ram / Shiv ji ka dhanush",
+  "summary": "Ramayan Tathya 25/60: Raja Janak ke paas Shiv ji ka dhanush tha, jo Shri Ram ke chadhane par beech se toot gaya (Bal Kand)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of a huge ancient divine bow resting in an ornate iron casket in the royal hall of Mithila, golden light glinting on the bow, regal court softly blurred behind, respectful framing, no text",
+      "tts": "क्या आप जानते हैं? राजा जनक का धनुष असल में शिव जी का था!",
+      "sub": "Kya aap jaante hain? Raja Janak ka dhanush asal mein Shiv ji ka tha!",
+      "motion": "in",
+      "animate": "golden light glints along the bow",
+      "video": "clips/0.mp4"
+    },
+    {
+      "beat": "fact",
+      "prompt": "King Janak in royal robes and crown showing the great bow of Shiv ji to sage Vishwamitra in the grand court of Mithila, respectful framing, warm golden light, no text",
+      "tts": "राजा जनक के पास जो धनुष था, वह शिव जी का था।",
+      "sub": "Raja Janak ke paas jo dhanush tha, woh Shiv ji ka tha.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "radiant devtas in a celestial hall of light handing a great divine bow to royal ancestor Devrat of Mithila, who receives it with folded reverence, soft golden glow, respectful framing, no text",
+      "tts": "देवताओं ने यह धनुष जनक जी के पूर्वज देवरात को सौंपा था।",
+      "sub": "Devtaon ne yeh dhanush Janak ji ke purvaj Devrat ko saunpa tha.",
+      "motion": "in",
+      "mood": "emotional"
+    },
+    {
+      "beat": "fact",
+      "prompt": "dark blue-complexioned young Shri Ram with yellow pitambar and golden mukut stringing and drawing the huge bow in the royal hall of Mithila, the bow cracking in the middle with sparks of golden light, Lakshman ji and sage Vishwamitra standing nearby, awestruck court, respectful framing, no text",
+      "tts": "श्री राम ने जब इसे चढ़ाकर खींचा, तो वह बीच से टूट गया।",
+      "sub": "Shri Ram ne jab ise chadhakar kheencha, to woh beech se toot gaya.",
+      "motion": "in",
+      "animate": "golden sparks scatter from the bow",
+      "video": "clips/3.mp4"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Bal Kand, Sarga 66-67",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के बालकांड में है।",
+      "sub": "Valmiki Ramayan, Bal Kand, Sarga 66-67",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "a brass diya with a steady flame beside a pair of folded hands and white lotus flowers, serene devotional mood, soft divine light, no text, no letters, no writing",
+      "tts": "जो सहज भाव से काम करे, उसके लिए कठिन भी सरल हो जाता है।",
+      "sub": "Jo sahaj bhav se kaam kare, uske liye kathin bhi saral ho jaata hai.",
+      "motion": "in",
+      "animate": "the diya flame flickers softly",
+      "video": "clips/5.mp4"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री राम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Shri Ram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Valmiki Ramayan, Bal Kand, Sarga 66: Janaka tells Vishvamitra the bow is Shiva's (Rudra drew it against the gods; Shiva gave it to the gods), and the gods entrusted it to Devarata, his ancestor (1.66.8-13). Sarga 67: Rama strings it, draws the string and the bow breaks in the middle (1.67.16-17: 'aaropayitvaa maurviim ca puurayaamaasa viiryavaan | tat babhanja dhanur madhye'). The heritage.iitk.ac.in 1.67.17 page shows via WebFetch the verse 'आरोपयित्वा धर्मात्मा पूरयामास तद्धनु:' under 'Rama strings and breaks the bow'; the repo's verse command could not fetch the page (HTTP failed), so that page's translation and commentary were not read.",
+      "source": "Valmiki Ramayan, Bal Kand, Sarga 66-67",
+      "sources": [
+        "https://heritage.iitk.ac.in/VRAM/1.67.17",
+        "https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga67/balaitrans67.htm",
+        "https://www.valmikiramayan.net/utf8/baala/sarga66/balaitrans66.htm"
+      ]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 25/60: Shiv ji ka dhanush | रामायण तथ्य 25: शिव जी का धनुष #Shorts",
+  "youtube_description": "Ramayan Tathya 25/60: Raja Janak ka dhanush asal mein kiska tha?\nValmiki Ramayan ke anusaar Janak ji ke paas Shiv ji ka dhanush tha, jo devtaon ne unke purvaj Devrat ko saunpa tha. Shri Ram ne ise chadhakar kheencha to woh beech se toot gaya.\nवाल्मीकि रामायण, बालकांड: शिव जी का धनुष और श्री राम।\nSource: Valmiki Ramayan, Bal Kand, Sarga 66-67\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Shri Ram 🙏\n#ramayan #facts #shivji",
+  "youtube_tags": "Shiv ji ka dhanush, शिव जी का धनुष, Raja Janak, राजा जनक, Shri Ram, श्री राम, Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, बालकांड, Bal Kand, Ramayan Tathya",
+  "instagram_caption": "Raja Janak ka dhanush asal mein kiska tha? Valmiki Ramayan ke anusaar woh Shiv ji ka dhanush tha, jo devtaon ne Devrat ko saunpa tha. Shri Ram ne ise chadhakar kheencha to woh beech se toot gaya (Bal Kand, Sarga 66-67). Aisi rochak baaton ke liye follow karein.\n#Ramayan #JaiShreeRam #ShivJi #RamayanFacts",
+  "facebook_caption": "जय श्री राम 🙏 राजा जनक का धनुष असल में किसका था?\nवाल्मीकि रामायण, बालकांड का प्रसंग।\nValmiki Ramayan, Bal Kand, Sarga 66-67.\n#Mahadev #HarHarMahadev #Bhakti"
+}
