@@ -21,17 +21,18 @@
       "type": "video",
       "source": "2026-12-22-morning-mangalvar-salasar-balaji",
       "fb": {
-        "claim": {
-          "run": "50974533130.1",
-          "at": "2026-12-22T04:44:52.230Z"
-        }
+        "id": "4575711595907585",
+        "at": "2026-12-22T04:45:10.246Z"
       },
       "ig": {
-        "claim": {
-          "run": "50974533130.1",
-          "at": "2026-12-22T04:44:52.230Z"
-        }
-      }
+        "id": "17869695237689472",
+        "at": "2026-12-22T04:46:37.498Z"
+      },
+      "seconds": {
+        "source": 18,
+        "story": 17.8
+      },
+      "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-22-video.mp4"
     }
   ]
 }
