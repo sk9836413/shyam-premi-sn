@@ -991,3 +991,4 @@
 - 2026-12-22-owner-bholenath-baidyanath-dham-darshan-13 | youtube: https://youtube.com/shorts/HVnfQUBjICE (public now) | owner-footage Short (clip 13, real footage), made 21 Dec 18:47 IST
 - 2026-12-21-evening-salasar-balaji-emotional | instagram: https://www.instagram.com/reel/DhNlro0NSwT/ (question comment posted)
 - 2026-12-21-chintu-04-gita-pariksha | instagram: https://www.instagram.com/reel/DhNv-xJpCOt/ (question comment posted)
+- 2026-12-22-morning-mangalvar-salasar-balaji | instagram: skipped (not the darshan Reel (3 a day: darshan remix, tathya, bhakt kahani; owner 21 Dec 2026))
