@@ -1002,3 +1002,4 @@
 - 2026-12-23-owner-bholenath-baidyanath-dham-darshan-14 | youtube: https://youtube.com/shorts/T3Y32BcNu68 (public at 2026-12-23T01:45:00.000Z) | owner-footage Short (clip 14, real footage), made 22 Dec 18:47 IST | social: fb: https://www.facebook.com/reel/1523847556344275 (scheduled 2026-12-23T01:45:00.000Z) | ig: skipped (paused by the owner on 21 Dec 2026: darshan and Ramayan Reels were flagged on Instagram)
 - 2026-12-22-kahani-09-draupadi-patta | instagram: https://www.instagram.com/reel/DhQOd8YhFLr/ (question comment posted)
 - 2026-12-23-status-margashirsha-purnima | instagram: https://www.instagram.com/reel/DhRad8vPKRr/ (question comment posted)
+- 2026-12-23-morning-annapurna-devi-kashi-darshan | claim: 2026-12-23 morning by run 51240332395.1 at 2026-12-23T04:47:16.535Z
