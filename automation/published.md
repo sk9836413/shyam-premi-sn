@@ -1008,3 +1008,4 @@
 - 2026-12-23-facts-ramayan-25-shiv-dhanush | instagram: https://www.instagram.com/reel/DhSBCP0u3hK/ (question comment posted)
 - 2026-12-24-morning-guruvar-vishnu | claim: 2026-12-24 morning by run 51254087894.1 at 2026-12-23T07:29:58.221Z
 - 2026-12-24-morning-guruvar-vishnu | youtube: https://youtube.com/shorts/yP01Da88bcE (public at 2026-12-24T00:30:00.000Z) | status variant, made 23 Dec 13:00 IST | social: fb: https://www.facebook.com/reel/2674600022982705 (scheduled 2026-12-24T00:30:00.000Z) | ig: skipped (not one of the 3 daily Instagram Reels (darshan remix, tathya, bhakt kahani; owner 21 Dec 2026))
+- 2026-12-24-facts-ramayan-26-bharat-ka-man | claim: 2026-12-24 facts by run 51254087894.1 at 2026-12-23T07:33:42.861Z
