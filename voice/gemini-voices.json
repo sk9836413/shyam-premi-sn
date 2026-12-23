@@ -32,23 +32,25 @@
       "style": "Say in Hindi in a gentle, humble, devoted male voice: warm and calm"
     },
     "narrator": {
-      "voice": "Rasalgethi",
+      "voice": "Achird",
       "style": "Say in Hindi, as a deep, warm devotional storyteller telling a katha he loves: rich and close to the listener, a hush for the secret, strength at the turning point, natural pauses, real feeling, never like reading",
       "mix": [
+        "Achird",
         "Sadaltager",
-        "Gacrux",
-        "Achird"
-      ]
+        "Gacrux"
+      ],
+      "lead": true
     },
     "facts": {
-      "voice": "Enceladus",
+      "voice": "Achird",
       "style": "Say in Hindi, as a dramatic mystery storyteller revealing a little-known fact: curious and intriguing, building suspense, lowering the voice for secrets and lifting it for the reveal, at a lively, brisk pace",
       "tempo": 1.15,
       "mix": [
+        "Achird",
         "Sadaltager",
-        "Gacrux",
-        "Achird"
-      ]
+        "Gacrux"
+      ],
+      "lead": true
     },
     "jaikara": {
       "voice": "Alnilam",
@@ -63,7 +65,7 @@
       "style": "Say in Hindi in the voice of a gentle elderly village grandmother: slow, soft, loving and a little shaky with feeling"
     },
     "bhakt-male": {
-      "voice": "Achird",
+      "voice": "Rasalgethi",
       "style": "Say in Hindi in a humble, sincere, devoted village man's voice: warm and simple, with feeling"
     },
     "bhakt-old-male": {
@@ -83,13 +85,14 @@
       "style": "Say in Hindi in a calm, gentle, deeply loving and reassuring male voice: unhurried, warm, with a soft smile"
     },
     "leela": {
-      "voice": "Sadaltager",
+      "voice": "Achird",
       "style": "Say in Hindi, as a wise old companion telling what he saw with his own eyes: a warm, rich film storyteller, close to the listener. Proud at the start, a hush for the secret, a slight tremble at the sacrifice, strong and joyful at the end; natural pauses, real feeling, never like reading",
       "mix": [
+        "Achird",
         "Sadaltager",
-        "Gacrux",
-        "Achird"
-      ]
+        "Gacrux"
+      ],
+      "lead": true
     }
   },
   "ab_2026_11_15": {

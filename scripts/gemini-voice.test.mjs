@@ -103,16 +103,16 @@ test('split_at_pauses cuts a take at the pauses that match the lines', { skip },
   assert.equal(o.too_few, null);
 });
 
-test('a storyteller with a mix tries a second good voice before the old one; the deep voice leads every second day', { skip }, () => {
+test('a storyteller with a mix tries a second good voice before the old one; the owner's voice always leads', { skip }, () => {
   const o = run('mix,mixbad');
   assert.deepEqual(o.mix.made, [0, 1, 2]);
   assert.match(o.mix.roles.mahadev, /^gemini [ABC]$/);
   assert.equal(o.mixbad.roles.mahadev, 'edge-tts (fallback)');   // both voices failed: the checks are not loosened
   const py = `import sys, json; sys.path.insert(0, "voice"); import humanize as H
 p = json.load(open("voice/gemini-voices.json", encoding="utf-8"))["roles"]["narrator"]
-print(json.dumps([[H.voice_order(p, "narrator", day=d)[0] for d in range(1000, 1008)], H.voice_order(p, "narrator", {"Sadaltager"}, day=1001)]))`;
-  const [first, without] = JSON.parse(spawnSync(PY, ['-c', py], { encoding: 'utf8' }).stdout);
-  assert.equal(first.filter((v) => v === 'Sadaltager').length, 4);
-  assert.deepEqual(new Set(first), new Set(['Sadaltager', 'Gacrux', 'Achird']));
-  assert.ok(!without.includes('Sadaltager'));                     // never the voice of another character in the video
+print(json.dumps([[H.voice_order(p, "narrator", day=d)[0] for d in range(1000, 1008)], H.voice_order(p, "narrator", {"Achird"}, day=1001), sorted({H.voice_order({"voice": "A", "mix": ["A", "B", "C"]}, "x", day=d)[0] for d in range(8)})]))`;
+  const [first, without, turning] = JSON.parse(spawnSync(PY, ['-c', py], { encoding: 'utf8' }).stdout);
+  assert.deepEqual(new Set(first), new Set(['Achird']));
+  assert.deepEqual(turning, ['A', 'B', 'C']);                      // a mix without `lead` still turns with the day
+  assert.ok(!without.includes('Achird'));                     // never the voice of another character in the video
 });

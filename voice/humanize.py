@@ -414,15 +414,15 @@ GEMINI_VOICE_TRIES = 2
 
 
 def voice_order(prof, name, others=(), day=None):
-    """The role's voices in the order to try today: a `mix` turns with the day (its first voice leads every second day),
-    never a voice another character of the same video has."""
+    """The role's voices in the order to try today, never a voice another character of the same video has. With `lead` the
+    first voice of the `mix` is always tried first (owner, 23 Dec 2026: Achird); else the mix turns with the day."""
     mix = list(dict.fromkeys(prof.get("mix") or [prof["voice"]]))
     if len(mix) == 1:
         return mix
     if day is None:
         day = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=5.5)).toordinal()
     n = day + sum(map(ord, name))
-    first = mix[0] if n % 2 == 0 else mix[1 + (n // 2) % (len(mix) - 1)]
+    first = mix[0] if prof.get("lead") or n % 2 == 0 else mix[1 + (n // 2) % (len(mix) - 1)]
     order = [first] + [v for v in mix if v != first]
     return [v for v in order if v not in others] or [prof["voice"]]
 
