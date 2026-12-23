@@ -36,6 +36,8 @@ are visible to anyone; never print or commit secrets or private data.
 - **Amazon.in affiliate tag `shyam0414-21`** (never `epifive-21`): 2-3 respectful puja-samagri links on long videos
   only, with the Associates disclosure line; never on Shorts, status Shorts, owner footage or Rani Sati content; no
   miracle or "abhimantrit" claims. Switch: repo variable `AMAZON_LINKS`.
+- **Series Shorts once a week** from 25 Dec 2026 (owner, 23 Dec 2026, brand audit: series 0-10 views, festival status
+  200-950): `scripts/day-plan.mjs` WEEKLY_DAY, one series a day; status, day status, darshan, remix and long unchanged.
 - Respect the caps (4 YouTube Shorts a day IN ALL, series Shorts included, from 22 Dec 2026 (owner, 21 Dec 2026: "video
   sankhya kam, quality badhao"; `scripts/day-plan.mjs` CAP_4 / CAP_4_FROM, `scripts/upload-guard.mjs` DAILY_CAP_4); 8 from 25 Nov 2026 (owner, 24 Nov
   2026; 3 before; a ceiling, not a target: each slot keeps its own days and switches), 1 long video, 1 owner-footage

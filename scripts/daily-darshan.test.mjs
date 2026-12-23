@@ -484,6 +484,26 @@ describe('daily remix (owner, 21 Dec 2026: one Short of Khatu Shyam ji, Rani Sat
   });
 });
 
+describe('daily remix with figureless top-up pictures (every remix of 22-23 Dec 2026 failed validation on them)', () => {
+  test('their prompts name the objects only, they are not deity scenes, and the spec is valid', async () => {
+    const { buildRemixSpec, objectsOnly } = await import('./daily-darshan.mjs');
+    const p = objectsOnly('A brass lamp in a Shyam Baba darbar, no deity figure, no people, at dawn; no people, no face, no text');
+    assert.equal(p, 'A brass lamp in a Shyam Baba darbar, at dawn; a still life of these objects only, nobody in the picture');
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'remix-topup-'));
+    try {
+      const s = buildRemixSpec('2026-12-24', { outDir: dir, stills: [], used: new Set() }); // no fresh owner still: a top-up
+      const top = s.scenes.filter((sc) => /topup-/.test(sc.image || ''));
+      assert.ok(top.length >= 1);
+      assert.ok(top.every((sc) => !sc.deity && !/\bno (face|text|deity)\b/.test(sc.prompt)));
+      assert.equal(s.scenes[0].deity, true);
+      const f = path.join(dir, `${s.slug}.json`);
+      fs.writeFileSync(f, JSON.stringify(s));
+      const r = spawnSync(process.execPath, ['scripts/validate.mjs', f], { cwd: ROOT, encoding: 'utf8' });
+      assert.equal(r.status, 0, `${r.stdout}${r.stderr}`);
+    } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+  });
+});
+
 describe('remix motion (owner, 21 Dec 2026: "slideshow band", the second Kaggle account)', () => {
   test('only AI temple pictures of the bank get a clip, named after the scene\'s final place; never the Khatu still or an owner picture; no face in the prompt', async () => {
     const { buildRemixSpec, remixAnimatable } = await import('./daily-darshan.mjs');

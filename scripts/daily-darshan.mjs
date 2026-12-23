@@ -669,6 +669,9 @@ function remixLead(slot, n, { stills, real, own, used, root }) {
   return null;
 }
 
+/** A figureless top-up prompt without its "no ..." clauses: the objects only. */
+export const objectsOnly = (prompt) => `${prompt.replace(/[,;]\s*no\s[^,;]+/gi, '').trim()}; a still life of these objects only, nobody in the picture`;
+
 /** The daily remix spec: one status loop with Khatu Shyam ji, Rani Sati Dadi and Dhandhan Dadi (REMIX_PARTS order). */
 export function buildRemixSpec(date, { outDir = path.join(ROOT, 'story', 'daily-darshan', 'work'), stills, real, own, used, root = ROOT } = {}) {
   const n = dayNo(date);
@@ -688,6 +691,14 @@ export function buildRemixSpec(date, { outDir = path.join(ROOT, 'story', 'daily-
       sc.real_photo = p.name;
     } else {
       sc.prompt = p.prompt || t.pictures.lead[0].prompt;
+      // A top-up picture is a lamp, garland or temple without any figure (AI_ROLES, NO_FIGURE), so it is not a deity scene:
+      // no "the deity's face large" is added and a picture with the deity opens the video. Its list of "no ..." words is
+      // said the other way round, because the validator reads the bare words "text" and "face" as a request for them
+      // (22-23 Dec 2026: every remix failed on this); the picture itself is already made and checked.
+      if (/^topup-/.test(p.file)) {
+        delete sc.deity;
+        sc.prompt = objectsOnly(sc.prompt);
+      }
       sc.image = posix(path.relative(outDir, path.join(root, 'brand', 'photo-bank', p.dir || t.bank, `${p.file}.jpg`)));
       // Motion (owner, 21 Dec 2026: "slideshow band", the second Kaggle account's GPU): an AI temple picture of the bank
       // (never a still or photo of the owner's, never Khatu Shyam ji's face) becomes a 5 s Wan 2.2 clip

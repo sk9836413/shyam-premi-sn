@@ -536,3 +536,13 @@ describe('Khatu Phalgun mela 2027 (automation/phalgun-mela-2027.md)', () => {
     assert.equal(festivalLongFor('2027-03-09', inputs), null);
   });
 });
+
+test('from 25 Dec 2026 every series Short goes out once a week, one series a day; status and darshan stay daily', async () => {
+  const m = await import('./day-plan.mjs');
+  const c = (slot, logged) => ({ slot, logged });
+  assert.equal(m.weeklyOk(c('facts'), '2026-12-24'), true); // before WEEKLY_FROM
+  assert.equal(m.weeklyOk(c('facts'), '2026-12-25'), false); // Friday
+  assert.equal(m.weeklyOk(c('facts'), '2026-12-26'), true); // Saturday
+  assert.equal(m.weeklyOk(c('facts', true), '2026-12-25'), true); // already made
+  for (const slot of ['status', 'statusday', 'eve', 'morning', 'evening']) assert.equal(m.weeklyOk(c(slot), '2026-12-25'), true);
+});

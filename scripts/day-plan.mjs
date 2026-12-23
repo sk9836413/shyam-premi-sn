@@ -113,6 +113,13 @@ export const CAP_4 = 4;
 export const CAP_4_FROM = '2026-12-22';
 /** The Shorts cap of an IST date (without the owner's EXTRA_UPLOAD_DAY exception). */
 export const capFor = (date, cap4From = CAP_4_FROM) => (date >= cap4From ? CAP_4 : date >= CAP_FROM ? CAP : CAP_BEFORE);
+// Owner, 23 Dec 2026 (brand audit, "Haan, plan lagao"): the series Shorts get 0-10 views while festival status Shorts get
+// 200-950, so from WEEKLY_FROM each series goes out ONCE A WEEK, one series a day. Kahani and jab take turns by date, so
+// they share Thursday. Status, day status, darshan, the daily remix and the long videos are unchanged.
+export const WEEKLY_FROM = '2026-12-25';
+export const WEEKLY_DAY = { chintu: 0, sawaal: 1, kalyug: 2, noon: 3, kahani: 4, jab: 4, kaka: 5, facts: 6 };
+/** False for a series Short on a day that is not its weekday (from WEEKLY_FROM); a logged upload always counts. */
+export const weeklyOk = (c, date) => c.logged || date < WEEKLY_FROM || !(c.slot in WEEKLY_DAY) || WEEKLY_DAY[c.slot] === weekday(date);
 export const LONG_CAP = 1; // at most 1 long video a day (mantra jaap / festival jukebox), never counted against CAP
 export const LONG_REPEAT_DAYS = 30; // a festival told by a long video (katha or jukebox) within this many days is not repeated
 export const NOON_DAYS = [3]; // Wednesday
@@ -412,6 +419,7 @@ export function planDay(date, inputs = {}) {
   // inputs.cap4From: tests that check the rules before 22 Dec 2026 on later dates pass a later date here
   const cap4From = inputs.cap4From || CAP_4_FROM;
   const cap = capFor(date, cap4From) + (inputs.extraDay && inputs.extraDay === date ? 1 : 0);
+  if (!inputs.cap4From) for (let i = cands.length - 1; i >= 0; i--) if (!weeklyOk(cands[i], date)) cands.splice(i, 1);
   const rank = (c) => (c.logged ? 0.5 : c.rank ?? PRIORITY[c.slot]);
   // The daily katha Short (`ownCap`: kahani or jab from 12 Dec 2026, kahani-series.mjs KATHA_FROM) has its own cap of 1
   // (upload-guard.mjs kind 'katha'), so it stays outside the YouTube Shorts cap and never takes a planned Short's place.
