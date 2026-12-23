@@ -293,13 +293,16 @@
    "reply": "Haare ka sahara, Baba Shyam hamara 🙏 Baba Shyam aapke ghar mein sukh-shanti banaye rakhein.",
    "source": "template",
    "replyId": "18207858412376981"
+  },
+  "yt:Ugw4vAgZQFsICkB5sZl4AaABAg": {
+   "at": "2026-12-23T03:44:37.508Z",
+   "action": "replied",
+   "reply": "Mahadev ki kripa se aapka har din mangalmay ho. Om Namah Shivaya 🙏",
+   "source": "template",
+   "replyId": "Ugw4vAgZQFsICkB5sZl4AaABAg.Aek9Ky_7Oa-AekC89nh0aJ"
   }
  },
  "recent": [
-  {
-   "text": "बाबा श्याम आपके जीवन में सदा उजाला रखें। हारे का सहारा, बाबा श्याम हमारा 🙏",
-   "at": "2026-12-15T03:44:24.564Z"
-  },
   {
    "text": "Aap aur aapke parivar par Baba Shyam ki kripa barasti rahe. Haare ka sahara, Baba Shyam hamara 🙏",
    "at": "2026-12-17T04:44:15.749Z"
@@ -319,15 +322,14 @@
   {
    "text": "Haare ka sahara, Baba Shyam hamara 🙏 Baba Shyam aapke ghar mein sukh-shanti banaye rakhein.",
    "at": "2026-12-22T13:17:31.293Z"
+  },
+  {
+   "text": "Mahadev ki kripa se aapka har din mangalmay ho. Om Namah Shivaya 🙏",
+   "at": "2026-12-23T03:44:37.508Z"
   }
  ],
  "flags": [],
  "daily": {
-  "2026-12-15": {
-   "yt": 1,
-   "fb": 0,
-   "ig": 0
-  },
   "2026-12-17": {
    "yt": 0,
    "fb": 0,
@@ -342,7 +344,12 @@
    "yt": 0,
    "fb": 0,
    "ig": 2
+  },
+  "2026-12-23": {
+   "yt": 1,
+   "fb": 0,
+   "ig": 0
   }
  },
- "lastRun": "2026-12-22T13:17:31.293Z"
+ "lastRun": "2026-12-23T03:44:37.508Z"
 }
