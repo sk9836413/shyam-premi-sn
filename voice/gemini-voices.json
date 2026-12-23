@@ -71,6 +71,18 @@
     "bhagwan": {
       "voice": "Algieba",
       "style": "Say in Hindi in a calm, gentle, deeply loving and reassuring male voice: unhurried, warm, with a soft smile"
+    },
+    "leela": {
+      "voice": "Gacrux",
+      "style": "Say in Hindi, as a wise old companion telling what he saw with his own eyes: a warm, rich film storyteller, close to the listener. Proud at the start, a hush for the secret, a slight tremble at the sacrifice, strong and joyful at the end; natural pauses, real feeling, never like reading"
+    },
+    "leela-b": {
+      "voice": "Achird",
+      "style": "Say in Hindi, as a wise old companion telling what he saw with his own eyes: a warm, rich film storyteller, close to the listener. Proud at the start, a hush for the secret, a slight tremble at the sacrifice, strong and joyful at the end; natural pauses, real feeling, never like reading"
+    },
+    "leela-c": {
+      "voice": "Sadaltager",
+      "style": "Say in Hindi, as a wise old companion telling what he saw with his own eyes: a warm, rich film storyteller, close to the listener. Proud at the start, a hush for the secret, a slight tremble at the sacrifice, strong and joyful at the end; natural pauses, real feeling, never like reading"
     }
   },
   "ab_2026_11_15": {
