@@ -11,9 +11,13 @@ on:
         description: Only the three voice samples
         type: boolean
         default: false
+      reuse:
+        description: Run id whose pictures and clips to use again (only the voice and the edit are new, no GPU)
+        default: ''
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: leela-pilot
@@ -25,6 +29,7 @@ env:
 
 jobs:
   voices:
+    if: ${{ !inputs.reuse }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -38,8 +43,9 @@ jobs:
         run: |
           mkdir -p voices
           text=$(node -p "require('./story/leela/pilot-1.json').scenes.map((s) => s.tts).join(' ')")
-          for r in leela leela-b leela-c; do
-            python voice/gemini_tts.py say --role "$r" --text "$text" --out "voices/$r.wav" || { echo "::warning::$r failed"; continue; }
+          style=$(node -p "require('./voice/gemini-voices.json').roles.leela.style")
+          for r in $(node -p "require('./voice/gemini-voices.json').roles.leela.mix.join(' ')"); do
+            python voice/gemini_tts.py say --voice "$r" --style "$style" --text "$text" --out "voices/$r.wav" || { echo "::warning::$r failed"; continue; }
             ffmpeg -v error -y -i "voices/$r.wav" -af loudnorm=I=-15:TP=-1.5 -b:a 160k "voices/$r.mp3" && rm "voices/$r.wav"
           done
           ls -la voices; ls voices/*.mp3 > /dev/null
@@ -47,7 +53,7 @@ jobs:
         with: { name: leela-voices, path: voices, retention-days: 14 }
 
   video:
-    if: ${{ !inputs.voices_only }}
+    if: ${{ !cancelled() && !inputs.voices_only }}
     needs: voices
     runs-on: ubuntu-latest
     timeout-minutes: 300
@@ -79,13 +85,23 @@ jobs:
           path: ~/.cache/sps-gemini-tts
           key: gemini-tts-leela-${{ github.run_id }}
           restore-keys: gemini-tts-leela-
+      - name: Pictures and clips of an earlier run
+        if: inputs.reuse != ''
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh run download "${{ inputs.reuse }}" -n leela-video -D "$W"
+          cp story/leela/pilot-1.json "$W/scenes.json"
+          node -e 'const fs=require("fs"),f=process.argv[1],s=JSON.parse(fs.readFileSync(f));s.scenes.forEach((x,i)=>{if(fs.existsSync(`${process.argv[2]}/clips/${i}.mp4`))x.video=`clips/${i}.mp4`});fs.writeFileSync(f,JSON.stringify(s,null,1))' "$W/scenes.json" "$W"
+          ls -R "$W" | head -30
       - name: Pictures (Kaggle first)
+        if: inputs.reuse == ''
         env: { SPS_SLOT: leela }
         run: |
           mkdir -p "$W" && cp story/leela/pilot-1.json "$W/scenes.json"
           echo "SLUG=$(node -p "require('./story/leela/pilot-1.json').slug")" >> "$GITHUB_ENV"
           node animate/frames.mjs "$W/scenes.json" --kaggle-first --wait 40
       - name: Animate every scene
+        if: inputs.reuse == ''
         env: { SPS_SLOT: leela }
         run: |
           node animate/kaggle.mjs quota --min 4 | tee -a "$GITHUB_STEP_SUMMARY"

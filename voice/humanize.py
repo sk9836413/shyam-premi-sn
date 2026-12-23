@@ -26,6 +26,7 @@
 # renderers' own pronunciation gates are unchanged (never loosened). SPS_GEMINI_TTS=off = edge-tts only.
 import asyncio
 import hashlib
+import datetime
 import json
 import os
 import re
@@ -409,6 +410,23 @@ def split_at_pauses(x, n, weights):
     return [(bounds[i], bounds[i + 1]) for i in range(n)]
 
 
+GEMINI_VOICE_TRIES = 2
+
+
+def voice_order(prof, name, others=(), day=None):
+    """The role's voices in the order to try today: a `mix` turns with the day (its first voice leads every second day),
+    never a voice another character of the same video has."""
+    mix = list(dict.fromkeys(prof.get("mix") or [prof["voice"]]))
+    if len(mix) == 1:
+        return mix
+    if day is None:
+        day = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=5.5)).toordinal()
+    n = day + sum(map(ord, name))
+    first = mix[0] if n % 2 == 0 else mix[1 + (n // 2) % (len(mix) - 1)]
+    order = [first] + [v for v in mix if v != first]
+    return [v for v in order if v not in others] or [prof["voice"]]
+
+
 def _chunk_style(prof, n):
     st = prof.get("style", "").rstrip(": ").strip()
     if n > 1:
@@ -437,79 +455,94 @@ def gemini_prepass(items, plans, tmp, G=None):
         if r:
             groups.setdefault(r, []).append(i)
     out = {}
+    def make_role(r, idx, prof):
+        chunks = [idx[k:k + GEMINI_LINES_PER_REQ] for k in range(0, len(idx), GEMINI_LINES_PER_REQ)]
+        model, left, pieces = None, {}, {}
+        for m in G.models_for(prof):  # the first model of the chain that can make ALL of this role's lines today
+            need = sum(0 if G.cached(_chunk_body([items[i]["text"] for i in c]), prof["voice"], _chunk_style(prof, len(c)), model=m) else 1
+                       for c in chunks)
+            left[m] = G.budget_left(m)
+            if need > left[m]:
+                continue
+            try:
+                pieces = {}
+                for c in chunks:
+                    texts = [items[i]["text"] for i in c]
+                    try:
+                        x = G.read_wav(G.synth(_chunk_body(texts), prof["voice"], _chunk_style(prof, len(texts)), model=m))
+                    except G.Unavailable as e:
+                        if "SAFETY" not in str(e) or len(c) == 1:
+                            raise
+                        # a safety block on a multi-line take: line by line (a line that is blocked alone -> edge-tts)
+                        for i in c:
+                            pieces[i] = _trim(G.read_wav(G.synth(items[i]["text"], prof["voice"], _chunk_style(prof, 1), model=m)))
+                        continue
+                    cuts = split_at_pauses(x, len(c), [max(4, len(re.sub(r"\s", "", t))) for t in texts])
+                    if not cuts:
+                        raise G.Unavailable(f"could not cut the take into {len(c)} lines")
+                    for i, (a_, b_) in zip(c, cuts):
+                        pieces[i] = _trim(x[a_:b_])
+                model = m
+                break
+            except G.Unavailable as e:  # the quota ran out mid-role (429): the next model makes the WHOLE role again
+                if "429" not in str(e) and "budget" not in str(e) and "no audio" not in str(e):
+                    raise
+                left[m] = str(e)[:80]
+        if not model:
+            raise G.Unavailable(f"needs {len(chunks)} requests; left today: {left}")
+        # Whisper pre-check of every piece: names exact (the gates' rule) and CER (a wrong cut shows up here). A line that
+        # misses a name (or was cut short: CER) is made ONCE more alone, with the names spelled out in the style prompt (GEMINI_LINE_RETRIES).
+        checks, retries = [], int(os.environ.get("GEMINI_LINE_RETRIES") or 3)
+
+        def judge(i, piece):
+            f = os.path.join(tmp, f"g{i:03d}.wav")
+            _write(f, piece / (np.max(np.abs(piece)) + 1e-9) * 0.7, SR)
+            heard = G.transcribe(f)
+            os.remove(f)
+            if os.environ.get("GEMINI_CHECK") == "facts":  # the facts gate's own rule (scripts/facts.mjs lineNames)
+                return heard, facts_missed(items[i]["text"], heard), G.cer(items[i]["text"], heard)
+            names = [n for n in dict.fromkeys(list(items[i].get("names") or []) + check_names()) if n in items[i]["text"]]
+            return heard, G.missed(names, heard), G.cer(items[i]["text"], heard)
+
+        for i in idx:
+            heard, miss, ce = judge(i, pieces[i])
+            if (miss or ce > GEMINI_MAX_CER) and retries > 0 and G.budget_left(model) > 0:
+                retries -= 1
+                hint = _chunk_style(prof, 1) + (". Pronounce these names slowly, fully and exactly as written, every letter clear: "
+                                                + ", ".join(miss) if miss else ". Say every word clearly, to the very end")
+                alt = _trim(G.read_wav(G.synth(items[i]["text"], prof["voice"], hint, model=model)))
+                h2, m2, c2 = judge(i, alt)
+                if not m2 and c2 <= GEMINI_MAX_CER:
+                    pieces[i], heard, miss, ce = alt, h2, m2, c2
+            checks.append({"i": i, "cer": ce, "missed": miss})
+            if miss or ce > GEMINI_MAX_CER:
+                raise G.Unavailable(f"line {i}: {'missed ' + ', '.join(miss) if miss else f'CER {ce}'} (heard: {heard[:60]})")
+        tempo = float(prof.get("tempo") or 1.0)
+        if abs(tempo - 1.0) > 0.01:  # e.g. the facts narrator: Gemini tells it ~30 % slower than edge-tts
+            pieces = {i: _tempo(x, tempo) for i, x in pieces.items()}
+        out.update(pieces)
+        report["roles"][r] = {"engine": f"gemini {prof['voice']}", "model": model, "lines": len(idx), "requests": len(chunks),
+                              "mean_cer": round(sum(ch["cer"] for ch in checks) / len(checks), 4)}
+
     # the role with the most lines first: when the day's free requests run short, the lead characters get them
     for r, idx in sorted(groups.items(), key=lambda kv: -len(kv[1])):
+        why = ""
         try:
             prof = G.role(r)
-            chunks = [idx[k:k + GEMINI_LINES_PER_REQ] for k in range(0, len(idx), GEMINI_LINES_PER_REQ)]
-            model, left, pieces = None, {}, {}
-            for m in G.models_for(prof):  # the first model of the chain that can make ALL of this role's lines today
-                need = sum(0 if G.cached(_chunk_body([items[i]["text"] for i in c]), prof["voice"], _chunk_style(prof, len(c)), model=m) else 1
-                           for c in chunks)
-                left[m] = G.budget_left(m)
-                if need > left[m]:
-                    continue
-                try:
-                    pieces = {}
-                    for c in chunks:
-                        texts = [items[i]["text"] for i in c]
-                        try:
-                            x = G.read_wav(G.synth(_chunk_body(texts), prof["voice"], _chunk_style(prof, len(texts)), model=m))
-                        except G.Unavailable as e:
-                            if "SAFETY" not in str(e) or len(c) == 1:
-                                raise
-                            # a safety block on a multi-line take: line by line (a line that is blocked alone -> edge-tts)
-                            for i in c:
-                                pieces[i] = _trim(G.read_wav(G.synth(items[i]["text"], prof["voice"], _chunk_style(prof, 1), model=m)))
-                            continue
-                        cuts = split_at_pauses(x, len(c), [max(4, len(re.sub(r"\s", "", t))) for t in texts])
-                        if not cuts:
-                            raise G.Unavailable(f"could not cut the take into {len(c)} lines")
-                        for i, (a_, b_) in zip(c, cuts):
-                            pieces[i] = _trim(x[a_:b_])
-                    model = m
-                    break
-                except G.Unavailable as e:  # the quota ran out mid-role (429): the next model makes the WHOLE role again
-                    if "429" not in str(e) and "budget" not in str(e):
-                        raise
-                    left[m] = str(e)[:80]
-            if not model:
-                raise G.Unavailable(f"needs {len(chunks)} requests; left today: {left}")
-            # Whisper pre-check of every piece: names exact (the gates' rule) and CER (a wrong cut shows up here). A line that
-            # misses a name is made ONCE more alone, with the names spelled out in the style prompt (GEMINI_LINE_RETRIES).
-            checks, retries = [], int(os.environ.get("GEMINI_LINE_RETRIES") or 2)
-
-            def judge(i, piece):
-                f = os.path.join(tmp, f"g{i:03d}.wav")
-                _write(f, piece / (np.max(np.abs(piece)) + 1e-9) * 0.7, SR)
-                heard = G.transcribe(f)
-                os.remove(f)
-                if os.environ.get("GEMINI_CHECK") == "facts":  # the facts gate's own rule (scripts/facts.mjs lineNames)
-                    return heard, facts_missed(items[i]["text"], heard), G.cer(items[i]["text"], heard)
-                names = [n for n in dict.fromkeys(list(items[i].get("names") or []) + check_names()) if n in items[i]["text"]]
-                return heard, G.missed(names, heard), G.cer(items[i]["text"], heard)
-
-            for i in idx:
-                heard, miss, ce = judge(i, pieces[i])
-                if miss and retries > 0 and G.budget_left(model) > 0:
-                    retries -= 1
-                    hint = (_chunk_style(prof, 1) + ". Pronounce these names slowly, fully and exactly as written, every letter clear: "
-                            + ", ".join(miss))
-                    alt = _trim(G.read_wav(G.synth(items[i]["text"], prof["voice"], hint, model=model)))
-                    h2, m2, c2 = judge(i, alt)
-                    if not m2 and c2 <= GEMINI_MAX_CER:
-                        pieces[i], heard, miss, ce = alt, h2, m2, c2
-                checks.append({"i": i, "cer": ce, "missed": miss})
-                if miss or ce > GEMINI_MAX_CER:
-                    raise G.Unavailable(f"line {i}: {'missed ' + ', '.join(miss) if miss else f'CER {ce}'} (heard: {heard[:60]})")
-            tempo = float(prof.get("tempo") or 1.0)
-            if abs(tempo - 1.0) > 0.01:  # e.g. the facts narrator: Gemini tells it ~30 % slower than edge-tts
-                pieces = {i: _tempo(x, tempo) for i, x in pieces.items()}
-            out.update(pieces)
-            report["roles"][r] = {"engine": f"gemini {prof['voice']}", "model": model, "lines": len(idx), "requests": len(chunks),
-                                  "mean_cer": round(sum(ch["cer"] for ch in checks) / len(checks), 4)}
-        except Exception as e:  # noqa: BLE001  (Unavailable, Whisper missing, anything): this role -> edge-tts
-            why = f"{type(e).__name__}: {str(e)[:200]}"
+            others = {G.role(x)["voice"] for x in groups if x != r}
+            tries = voice_order(prof, r, others)
+        except Exception as e:  # noqa: BLE001
+            tries, why = [], f"{type(e).__name__}: {str(e)[:200]}"
+        # a role with a mix (voice/gemini-voices.json) tries its next good voice before the old edge-tts one (owner, 23 Dec
+        # 2026: 6 of the last 7 stories had silently gone out in the edge voice). Every take passes the same checks.
+        for v in tries[:GEMINI_VOICE_TRIES]:
+            try:
+                make_role(r, idx, {**prof, "voice": v})
+                why = ""
+                break
+            except Exception as e:  # noqa: BLE001  (Unavailable, Whisper missing, anything): the next voice, then edge-tts
+                why = (why + " | " if why else "") + f"{v}: {type(e).__name__}: {str(e)[:160]}"
+        if r not in report["roles"]:
             report["roles"][r] = {"engine": "edge-tts (fallback)", "lines": len(idx), "why": why}
             print(f"gemini voice for {r}: falling back to edge-tts ({why})", file=sys.stderr, flush=True)
     if out:

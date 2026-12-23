@@ -55,6 +55,8 @@ are visible to anyone; never print or commit secrets or private data.
   `owner` clip has its own `poster` hook, `peak` (best second, shown first) and `focus` in automation/owner-footage.json.
 - **Devotional words** (owner, 23 Dec 2026): name the ritual (जलाभिषेक, दुग्धाभिषेक, शृंगार, झांकी) with respect (पधारे), never a plain
   description of a murti ("भीगे शिवलिंग", "दूध की धार" were refused). Only a ritual the footage really shows.
+- **Storyteller voices** (owner, 23 Dec 2026: "gambhir ... mila jula ke"): `mix` in voice/gemini-voices.json, deep Sadaltager every second day,
+  Gacrux / Achird in between; a second good voice is tried before edge-tts; the name checks are unchanged.
 - **Facebook: ONE Reel a day** from 23 Dec 2026 (owner: "Haan, plan lagao"; 341 Reels had 655 plays): `scripts/fb.mjs`
   FB_MAX_REELS = 1, a festival status first, then the owner's real footage (its place is kept while a clip is due), else
   the day's best Short; no long video there. YouTube still gets every video.

@@ -28,6 +28,7 @@ class G:
     def enabled(self): return self.mode != "off"
     def role(self, r):
         if r == "nobody": raise Unavailable("no profile")
+        if self.mode in ("mix", "mixbad") and r == "mahadev": return {"voice": "A", "mix": ["A", "B", "C"], "style": "warm"}
         return {"voice": "Charon", "style": "warm"}
     def models_for(self, prof): return ["m1", "m2"]
     def cached(self, *a, **k): return False
@@ -35,6 +36,9 @@ class G:
     def synth(self, text, voice, style, model=None):
         self.model = model
         self.calls += 1
+        self.voices = getattr(self, "voices", []) + [voice]
+        if self.mode == "mix" and voice != "Charon" and len({v for v in self.voices if v != "Charon"}) == 1: raise Unavailable("Gemini TTS: no audio (OTHER)")
+        if self.mode == "mixbad" and voice != "Charon": raise Unavailable("Gemini TTS: no audio (OTHER)")
         if self.mode == "429": raise Unavailable("Gemini TTS 429 (quota)")
         n = len(text.split("\\n\\n"))
         self.last = text.split("\\n\\n")
@@ -97,4 +101,18 @@ test('split_at_pauses cuts a take at the pauses that match the lines', { skip },
   // each piece = its line + about half of the pauses around it
   [1.0, 2.5, 0.8, 1.8, 1.2].forEach((s, k) => assert.ok(Math.abs(o.cuts_s[k] - s - 0.7) < 0.45, `piece ${k}: ${o.cuts_s[k]} vs ${s}`));
   assert.equal(o.too_few, null);
+});
+
+test('a storyteller with a mix tries a second good voice before the old one; the deep voice leads every second day', { skip }, () => {
+  const o = run('mix,mixbad');
+  assert.deepEqual(o.mix.made, [0, 1, 2]);
+  assert.match(o.mix.roles.mahadev, /^gemini [ABC]$/);
+  assert.equal(o.mixbad.roles.mahadev, 'edge-tts (fallback)');   // both voices failed: the checks are not loosened
+  const py = `import sys, json; sys.path.insert(0, "voice"); import humanize as H
+p = json.load(open("voice/gemini-voices.json", encoding="utf-8"))["roles"]["narrator"]
+print(json.dumps([[H.voice_order(p, "narrator", day=d)[0] for d in range(1000, 1008)], H.voice_order(p, "narrator", {"Sadaltager"}, day=1001)]))`;
+  const [first, without] = JSON.parse(spawnSync(PY, ['-c', py], { encoding: 'utf8' }).stdout);
+  assert.equal(first.filter((v) => v === 'Sadaltager').length, 4);
+  assert.deepEqual(new Set(first), new Set(['Sadaltager', 'Gacrux', 'Achird']));
+  assert.ok(!without.includes('Sadaltager'));                     // never the voice of another character in the video
 });

@@ -33,12 +33,22 @@
     },
     "narrator": {
       "voice": "Rasalgethi",
-      "style": "Say in Hindi, as a warm devotional storyteller (sutradhar): calm, clear and gentle, with feeling"
+      "style": "Say in Hindi, as a deep, warm devotional storyteller telling a katha he loves: rich and close to the listener, a hush for the secret, strength at the turning point, natural pauses, real feeling, never like reading",
+      "mix": [
+        "Sadaltager",
+        "Gacrux",
+        "Achird"
+      ]
     },
     "facts": {
       "voice": "Enceladus",
       "style": "Say in Hindi, as a dramatic mystery storyteller revealing a little-known fact: curious and intriguing, building suspense, lowering the voice for secrets and lifting it for the reveal, at a lively, brisk pace",
-      "tempo": 1.15
+      "tempo": 1.15,
+      "mix": [
+        "Sadaltager",
+        "Gacrux",
+        "Achird"
+      ]
     },
     "jaikara": {
       "voice": "Alnilam",
@@ -73,16 +83,13 @@
       "style": "Say in Hindi in a calm, gentle, deeply loving and reassuring male voice: unhurried, warm, with a soft smile"
     },
     "leela": {
-      "voice": "Gacrux",
-      "style": "Say in Hindi, as a wise old companion telling what he saw with his own eyes: a warm, rich film storyteller, close to the listener. Proud at the start, a hush for the secret, a slight tremble at the sacrifice, strong and joyful at the end; natural pauses, real feeling, never like reading"
-    },
-    "leela-b": {
-      "voice": "Achird",
-      "style": "Say in Hindi, as a wise old companion telling what he saw with his own eyes: a warm, rich film storyteller, close to the listener. Proud at the start, a hush for the secret, a slight tremble at the sacrifice, strong and joyful at the end; natural pauses, real feeling, never like reading"
-    },
-    "leela-c": {
       "voice": "Sadaltager",
-      "style": "Say in Hindi, as a wise old companion telling what he saw with his own eyes: a warm, rich film storyteller, close to the listener. Proud at the start, a hush for the secret, a slight tremble at the sacrifice, strong and joyful at the end; natural pauses, real feeling, never like reading"
+      "style": "Say in Hindi, as a wise old companion telling what he saw with his own eyes: a warm, rich film storyteller, close to the listener. Proud at the start, a hush for the secret, a slight tremble at the sacrifice, strong and joyful at the end; natural pauses, real feeling, never like reading",
+      "mix": [
+        "Sadaltager",
+        "Gacrux",
+        "Achird"
+      ]
     }
   },
   "ab_2026_11_15": {

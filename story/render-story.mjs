@@ -209,7 +209,7 @@ function ttsHuman() {
   // Gemini role and edge voice (narrator / bhakt / Bhagwan / saathi); other scenes keep the spec's narrator.
   const items = spec.scenes.map((s, i) => {
     const sp = speakerVoice(spec, s);
-    const g = sp.gemini || gemini;
+    const g = s.gemini_voice || sp.gemini || gemini; // a scene may name its own character voice (Leela series)
     return { text: s.tts, voice: sp.voice || s.voice || spec.voice || 'hm_omega', mood: s.mood, out: path.join(work, `voice-${i}.wav`), lead: i === 0 ? 0 : HUMAN_LEAD,
       ...(g ? { gemini: g } : {}) };
   });
