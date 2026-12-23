@@ -19,6 +19,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { chrome } from './status-overlays.mjs';
 import { DISPLAY, displayFaces, displayGate, fitInkScript } from './glyphs.mjs';
+import { posterStyle } from './poster-styles.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const FONTS = path.join(ROOT, 'brand/fonts');
@@ -92,6 +93,7 @@ export function makeCover(spec, png, layout = 'story') {
   const words = coverWords(spec);
   if (!words) return null;
   const ls = lines(words);
+  const c = posterStyle(spec.slug || '').colours; // changes with the day and the slot (owner, 23 Dec 2026)
   // Safe area: x 60-940 (YouTube's buttons sit on the right), y 1040-1440: the lower part of the scene picture and just
   // below it, so the deity's face (the middle of the square, y ~500-1000) stays clear, and above YouTube's title block.
   const html = `<!doctype html><html><head><meta charset="utf-8"><style>${fontCss}
@@ -100,8 +102,8 @@ export function makeCover(spec, png, layout = 'story') {
       background:radial-gradient(ellipse at 46% 50%,rgba(24,6,0,.72) 0%,rgba(24,6,0,.45) 45%,rgba(24,6,0,0) 72%)}
     .box{position:absolute;left:60px;width:880px;top:${top}px;height:${height}px;display:flex;flex-direction:column;justify-content:center}
     .l{font-weight:700;font-family:${DISPLAY},sans-serif;line-height:1.12;text-align:center;white-space:nowrap;height:${Math.floor(height / ls.length)}px;
-      color:#FFD54A;-webkit-text-stroke:12px #2a0900;paint-order:stroke fill;
-      text-shadow:0 0 34px rgba(255,120,0,.75),0 10px 24px rgba(0,0,0,.95)}
+      color:${c.gold};-webkit-text-stroke:14px ${c.deep};paint-order:stroke fill;
+      text-shadow:0 0 34px ${c.bright},0 10px 24px rgba(0,0,0,.95)}
     .l:nth-child(2){color:#FFFFFF}
   </style></head><body><div class="glow"></div><div class="box">${ls.map((l) => `<div class="l">${esc(l)}</div>`).join('')}</div>
   ${fitInkScript('.l', ls.length === 1 ? 210 : 170, 80)}</body></html>`;

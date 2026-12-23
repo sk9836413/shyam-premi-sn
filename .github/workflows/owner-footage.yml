@@ -87,7 +87,9 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           mkdir -p "$W/out"
           gh release download "$REL" -p "$ASSET" -D "$W" --clobber
-          mv "$W/$ASSET" "$W/out/$SLUG.mp4"
+          # The best moment first with the hook on it, and a poster of its own (owner, 23 Dec 2026); the plain reel if that fails.
+          node scripts/owner-footage.mjs opening --clip "$CLIP" --day "$DAY" --in "$W/$ASSET" --out "$W/out/$SLUG.mp4" \
+            || { echo "::warning::opening failed: the reel goes out as recorded"; rm -f "$W/out/$SLUG-cover.jpg"; mv "$W/$ASSET" "$W/out/$SLUG.mp4"; }
           secs=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$W/out/$SLUG.mp4")
           node -e "process.exit(Number('$secs') >= 3 && Number('$secs') <= 90 ? 0 : 1)" || { echo "::error::$ASSET is $secs s: a Short / Facebook Reel must be 3-90 s. Replace the release asset (scripts/owner-footage.mjs prepare)"; exit 1; }
           node scripts/owner-footage.mjs spec --clip "$CLIP" --day "$DAY" --out "$W/scenes.json" | tee "$RUNNER_TEMP/spec.json"

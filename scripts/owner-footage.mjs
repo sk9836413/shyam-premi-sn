@@ -19,6 +19,7 @@
 // Upload cap: slot `owner` has its own cap of 1 a day (scripts/upload-guard.mjs OWNER_CAP), outside the daily Shorts cap (8 from 25 Nov 2026).
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { aiDisclosure } from './ai-disclosure.mjs';
@@ -182,6 +183,36 @@ export function prepareClip(c, { src, out }) {
   return { clip: c.id, status: 'ok', file: dst, seconds: dur, mb: +(fs.statSync(dst).size / 1e6).toFixed(1), music: t.id, lufs };
 }
 
+// ---------------------------------------------------------------- opening (workflow; owner, 23 Dec 2026)
+
+export const TEASER = 1.7; // seconds of the best moment before the reel starts
+/**
+ * The upload copy of a clip: its best moment (clip.peak) for TEASER s, then the reel from after its fade-in. The reels fade
+ * in from black, so their first frame (what people swipe past, and the poster) was black. The hook stands on the picture
+ * for the first 2.6 s. Same length and sound as before. Also writes <out>-cover.jpg (the poster).
+ */
+export async function opening(c, { src, dst, slug }) {
+  const { makeShortThumb } = await import('../story/short-thumb.mjs');
+  // a new inbox clip has no hook of its own yet: its first line, without emoji
+  const words = c.poster || String(c.line || '').split(/[,।]/)[0].replace(/[\p{Extended_Pictographic}\u{FE0F}]/gu, '').trim();
+  const { hookOverlay } = await import('../story/poster-styles.mjs');
+  const d = duration(src);
+  const work = fs.mkdtempSync(path.join(os.tmpdir(), 'sps-owner-'));
+  const still = path.join(work, 'peak.png');
+  const at = Math.min(Math.max(0.6, Number(c.peak) || 2), d - TEASER - 1);
+  const ff = (args) => { const r = spawnSync(FF, ['-hide_banner', '-loglevel', 'error', '-y', ...args], { encoding: 'utf8' }); if (r.status !== 0) throw new Error(`opening ${c.id}: ${(r.stderr || '').slice(-400)}`); };
+  ff(['-ss', String(at), '-i', src, '-frames:v', '1', still]);
+  const hook = hookOverlay({ words, slug, png: path.join(work, 'hook.png'), faceLow: (c.focus?.y || 0) > 0.5 });
+  const v = 'fps=30,format=yuv420p,setsar=1';
+  ff(['-i', src, '-loop', '1', '-t', '2.6', '-framerate', '30', '-i', hook, '-filter_complex',
+    `[0:v]split[a][b];[a]trim=${at}:${at + TEASER},setpts=PTS-STARTPTS,${v}[t];[b]trim=0.6:${(0.6 + d - TEASER).toFixed(3)},setpts=PTS-STARTPTS,${v}[m];[t][m]concat=n=2:v=1[r];`
+    + '[1:v]format=rgba,fade=t=out:st=2.3:d=0.3:alpha=1[h];[r][h]overlay=0:0:eof_action=pass[o]',
+    '-map', '[o]', '-map', '0:a?', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', '-shortest', dst]);
+  const cover = makeShortThumb({ slug, poster: words }, still, dst.replace(/\.mp4$/i, '-cover.jpg'), { focus: c.focus, ffmpeg: FF });
+  fs.rmSync(work, { recursive: true, force: true });
+  return { status: 'ok', file: dst, seconds: duration(dst), was: d, cover: Boolean(cover) };
+}
+
 // ---------------------------------------------------------------- photos (Instagram carousel)
 
 async function photos({ now = Date.now(), dryRun = false, check = false } = {}) {
@@ -225,6 +256,11 @@ async function main() {
     const now = opt('--now') ? Date.parse(opt('--now')) : Date.now();
     const assets = opt('--assets') !== undefined ? String(opt('--assets')).split(',').map((s) => s.trim()).filter(Boolean) : null;
     return nextClip(plan, { day: opt('--day') || istDate(now), log: read(path.join(ROOT, 'automation', 'log.md')), pub: read(path.join(ROOT, 'automation', 'published.md')), skip: read(SKIP_FILE), assets, now });
+  }
+  if (cmd === 'opening') {
+    const c = loadPlan().clips.find((x) => x.id === opt('--clip'));
+    if (!c) throw new Error(`clip ${opt('--clip')} is not in the plan`);
+    return opening(c, { src: opt('--in'), dst: opt('--out'), slug: slugOf(c, opt('--day')) });
   }
   if (cmd === 'spec') {
     const spec = buildSpec(plan, opt('--clip'), opt('--day'));

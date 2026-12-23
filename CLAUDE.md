@@ -50,6 +50,11 @@ are visible to anyone; never print or commit secrets or private data.
 - **Instagram: real footage only** from 23 Dec 2026 (owner: "AI Reels roko"; Instagram stopped recommending the account for
   unoriginal content): `scripts/meta.mjs` igOriginalOnly, one `owner` clip a day, no AI Reel and no AI Story. Never resume without the owner.
   This overrides the 3-a-day Instagram plan below; YouTube goes on.
+- **Posters and hooks differ** (owner, 23 Dec 2026): `story/poster-styles.mjs` picks one of 8 designs and 8 colour sets by
+  day and slot (never one template for all); `scripts/hook-repeat.mjs` refuses an opening used in the last 21 days; every
+  `owner` clip has its own `poster` hook, `peak` (best second, shown first) and `focus` in automation/owner-footage.json.
+- **Devotional words** (owner, 23 Dec 2026): name the ritual (जलाभिषेक, दुग्धाभिषेक, शृंगार, झांकी) with respect (पधारे), never a plain
+  description of a murti ("भीगे शिवलिंग", "दूध की धार" were refused). Only a ritual the footage really shows.
 - **Facebook: ONE Reel a day** from 23 Dec 2026 (owner: "Haan, plan lagao"; 341 Reels had 655 plays): `scripts/fb.mjs`
   FB_MAX_REELS = 1, a festival status first, then the owner's real footage (its place is kept while a clip is due), else
   the day's best Short; no long video there. YouTube still gets every video.

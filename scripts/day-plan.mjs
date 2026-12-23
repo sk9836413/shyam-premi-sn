@@ -375,7 +375,7 @@ export function planDay(date, inputs = {}) {
   // days of the month the darshan Short leads with a relatable emotional line instead of the temple name (hook_style).
   const emo = date >= '2026-11-21' && Number(date.slice(8, 10)) % 2 === 1; // after the Janmotsav countdown evenings
   cands.push({ slot: 'evening', kind: 'temple', ...(emo ? { hook: 'emotional' } : {}),
-    what: `${emo ? 'famous-temple darshan Short, EMOTIONAL-HOOK arm of the A/B: "hook_style": "emotional", a relatable line as title, hook and cover (e.g. "सब साथ छोड़ दें… पर महादेव नहीं छोड़ते 🔱"), 20-25 s, dark diya-lit sanctum, slow push-in (STORY.md "Evening hook A/B")'
+    what: `${emo ? 'famous-temple darshan Short, EMOTIONAL-HOOK arm of the A/B: "hook_style": "emotional", a relatable line as title, hook and cover, a NEW pattern each time (e.g. "जब नींद न आए, तब हनुमान जी का नाम लो", "घर से दूर हो? माँ सब देख रही हैं", "मेहनत का फल नहीं मिल रहा? शनि देव देख रहे हैं"; not "सब साथ छोड़ दें… पर ..." again: validate.mjs refuses an opening used in the last 21 days), 20-25 s, dark diya-lit sanctum, slow push-in (STORY.md "Evening hook A/B")'
       : 'famous-temple darshan Short (a well-known, searched temple; name first; STORY.md)'}; ${DARSHAN_PREFER}` });
   // A date-scoped override day (automation/chhath-2026.json: "every upload of those dates Chhath themed") and a movie day
   // carry no Kalyug episode, no pauranik facts Short and no Dadi-Chhotu (like the Ramayan and the Kailash / POV series):

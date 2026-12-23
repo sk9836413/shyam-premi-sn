@@ -200,7 +200,12 @@ export function hookFor(p) {
   // a countdown (season status days before the festival) never says "आज है"; festivals.json usually sets its own hook
   if (p.countdown || p.offset < 0) return { hi: `${hi} की तैयारी 🙏`, say: `${hi} की तैयारी!`, roman: `${en} ki taiyari 🙏` };
   if (p.slot === 'statusday') return { hi: `${hi} की बधाई 🙏`, say: `${hi} की बधाई!`, roman: `${en} ki badhai 🙏` };
-  return { hi: `आज है ${hi} 🙏`, say: `आज है ${hi}!`, roman: `Aaj hai ${en} 🙏` };
+  // Three openings in turn (owner, 23 Dec 2026: "hook different rakho sabhi ka"); mourning and eclipse days keep the plain one.
+  const plain = { hi: `आज है ${hi} 🙏`, say: `आज है ${hi}!`, roman: `Aaj hai ${en} 🙏` };
+  const day = p.date || p.festival?.date;
+  if (!day || day < '2026-12-25' || /amavas|pitru|pitr|shradd?h|grahan|sutak|bhairav/i.test(en) || /^(shubh|happy|शुभ)/i.test(en)) return plain;
+  const pick = [plain, { hi: `शुभ ${hi} 🙏`, say: `शुभ ${hi}!`, roman: `Shubh ${en} 🙏` }, { hi: `${hi} की शुभकामनाएं 🙏`, say: `${hi} की शुभकामनाएं!`, roman: `${en} ki shubhkamnayein 🙏` }][Math.floor(Date.parse(day) / 864e5) % 3];
+  return [...pick.hi].length <= 34 ? pick : plain; // still readable on the first frame
 }
 
 // Never "Happy" before these, whatever the theme: vrat / fasting days, mourning and austerity tithis (Amavasya, Pitru

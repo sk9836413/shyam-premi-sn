@@ -11,6 +11,7 @@ import { checkFbCaption } from './fb.mjs';
 import { thirdPartyNames } from './bhakti-seo.mjs';
 import { checkMantraSpec, loadMantras } from './mantra.mjs';
 import { SHEESH_LOOK } from './shyam-darshan.mjs';
+import { sameOpening } from './hook-repeat.mjs';
 
 const longMode = process.argv.includes('--long');
 const file = process.argv.slice(2).find((a) => !a.startsWith('--')) || 'story/today/scenes.json';
@@ -987,6 +988,10 @@ checkHook(s.hook);
 const CURIOUS = /[?!]|\b(kyun|kyon|kaun|kya|kaise|kahan|kab|kitn[aei]|rahasya|raaz|khaas|anokh[aei]|adbhut|ajab|chamatkar|pehl[aei]|ekmatra|ikl[aou]ta|sabse|akel[aei]|jagrit|sach)\b/i;
 if (/-evening-/.test(s.slug || '') && s.hook_style !== 'emotional') {
   need(CURIOUS.test(s.hook || ''), `hook: name the temple AND give a reason to keep watching (a question or a striking true fact), e.g. "Neele ghode ka asvar kaun?", "Salasar Balaji ki daadhi kyun?", "Somnath: pehla Jyotirlinga" (is "${s.hook}"); a plain "<Temple> darshan" loses the Shorts feed`);
+}
+{
+  const same = sameOpening(s);
+  need(!same, `scene 1 opens with the same words as ${same} (last 21 days): write a new opening and a new hook`);
 }
 checkOpening(scenes[0]?.sub, scenes[0]?.tts);
 checkCover();
