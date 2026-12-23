@@ -1017,3 +1017,4 @@
 - 2026-12-24-owner-bholenath-baidyanath-dham-darshan-15 | claim: 2026-12-24 owner by run 51341614466.1 at 2026-12-23T13:17:43.501Z
 - 2026-12-24-owner-bholenath-baidyanath-dham-darshan-15 | youtube: https://youtube.com/shorts/P7aYp-1C0zY (public at 2026-12-24T01:45:00.000Z) | owner-footage Short (clip 15, real footage), made 23 Dec 18:47 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-24T01:40:00.000Z
 - 2026-12-24-darshanremix-shyam-dadi-darshan | claim: 2026-12-24 darshanremix by run 51341614466.1 at 2026-12-23T13:39:07.062Z
+- 2026-12-24-darshanremix-shyam-dadi-darshan | youtube: https://youtube.com/shorts/yu2uunamL-g (public at 2026-12-24T01:00:00.000Z) | daily darshan Short (darshanremix), made 23 Dec 19:09 IST | social: fb: skipped (not in the Facebook plan) | ig: skipped (paused by the owner on 23 Dec 2026: only the owner's real footage and the story series without a repeated picture go to Instagram)

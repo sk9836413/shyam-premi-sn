@@ -1,0 +1,93 @@
+{
+  "slug": "2026-12-24-darshanremix-shyam-dadi-darshan",
+  "format": "status",
+  "loop": true,
+  "date": "2026-12-24",
+  "festival": "Rani Sati Dadi Khatu Shyam",
+  "family": "daily-darshan-remix",
+  "title": "Shyam Premi SN",
+  "kicker": "Rani Sati Dadi Khatu",
+  "playlist": "Khatu Shyam ji ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm festive colours, glowing diyas, vertical friendly centred composition, no text, no letters, no writing",
+  "cta": "स्टेटस पर लगाएं 📲",
+  "share_line": "📲 अपने WhatsApp स्टेटस पर लगाएं और परिवार में शेयर करें 🙏",
+  "send": {
+    "pre": "आपका दिन शुभ हो",
+    "big": "जय श्री श्याम, बाबा की कृपा बनी रहे 🙏",
+    "pill": null,
+    "seconds": 3
+  },
+  "greeting": "आपका दिन शुभ हो, जय श्री श्याम, बाबा की कृपा बनी रहे 🙏",
+  "status_name": {
+    "en": "Rani Sati Dadi Khatu Shyam",
+    "hi": "रानी सती दादी, खाटू श्याम"
+  },
+  "deity": "Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani); Rani Sati Dadi ji (Jhunjhunu, Narayani Devi); Tida Gela Dadi ji, Dhandhan Dham (Dhandhanwali Dadi, kul devi)",
+  "daily_darshan": "darshanremix",
+  "slot": "darshanremix",
+  "publish_at": "06:30",
+  "no_bhajan": true,
+  "title_name": "Rani Sati Dadi Khatu Shyam",
+  "scenes": [
+    {
+      "big": "बाबा और दादी जी के दर्शन 🙏",
+      "line": "नारायणी दादी",
+      "tts": "बाबा और दादी जी के दर्शन! मान्यता है, दादी जी को नारायणी देवी भी कहते हैं।",
+      "sub": "Baba aur Dadi ji ke darshan! Manyata hai, Dadi ji ko Narayani Devi bhi kehte hain.",
+      "motion": "out",
+      "hold": 6,
+      "deity": true,
+      "face": false,
+      "prompt": "Close-up darshan of a silver trishul adorned with a red chunari with a gold border, a red bindi and a gold nath, red rose and marigold garlands, an ornate silver-framed sanctum, small brass diyas",
+      "image": "../../../brand/photo-bank/rani-sati-dadi/owner-20261201-06d321-01.jpg"
+    },
+    {
+      "big": "श्याम नाम",
+      "line": "नाम में ही सबसे बड़ी शक्ति",
+      "tts": "श्याम नाम में ही सबसे बड़ी शक्ति है।",
+      "sub": "Shyam naam mein hi sabse badi shakti hai.",
+      "motion": "in",
+      "hold": 6,
+      "prompt": "Rows of small clay diyas glowing on white marble temple steps with flower rangoli, in gentle afternoon light through a carved window, with orange marigold garlands, slightly low angle view; a still life of these objects only, nobody in the picture",
+      "image": "../../../brand/photo-bank/khatu-darshan/topup-2026-12-21-shyamdaily-other-06.jpg",
+      "animate": "diya flames flicker softly, the red chunari ripples gently in a light breeze, a few marigold petals drift down, warm light shimmers on the silver and gold",
+      "motion_prompt": "Rows of small clay diyas glowing on white marble temple steps with flower rangoli, in gentle afternoon light through a carved window, with orange marigold garlands, slightly low angle view; a still life of these objects only, nobody in the picture. The camera slowly and smoothly dollies in, steady and continuous, no cut, no shake. Motion: diya flames flicker softly, the red chunari ripples gently in a light breeze, a few marigold petals drift down, warm light shimmers on the silver and gold. Only the light, the flames, the cloth and the petals move; the trishul, the altar and the shrine stay perfectly still and keep their shape. No face, no person, no figure and no hands appear at any time. Photorealistic temple detail, warm diya light, smooth natural motion",
+      "video": "clips/2026-12-24-darshanremix/1.mp4"
+    },
+    {
+      "big": "धांधन धाम",
+      "line": "धांधन, सीकर, राजस्थान",
+      "tts": "राजस्थान के सीकर ज़िले के धांधन गाँव में दादी जी का धाम है।",
+      "sub": "Rajasthan ke Sikar zile ke Dhandhan gaon mein Dadi ji ka dham hai.",
+      "motion": "pan",
+      "hold": 6,
+      "prompt": "A red chunari with gold gota and sequins folded on a brass thali with bangles, a sindoor box, a coconut in red cloth and marigolds, in gentle afternoon light through a carved window, with orange marigold garlands, slightly low angle view; a still life of these objects only, nobody in the picture",
+      "image": "../../../brand/photo-bank/dhandhan-sati-dadi/topup-2026-12-21-dhandhan-rest-03.jpg",
+      "animate": "diya flames flicker softly, the red chunari ripples gently in a light breeze, a few marigold petals drift down, warm light shimmers on the silver and gold",
+      "motion_prompt": "A red chunari with gold gota and sequins folded on a brass thali with bangles, a sindoor box, a coconut in red cloth and marigolds, in gentle afternoon light through a carved window, with orange marigold garlands, slightly low angle view; a still life of these objects only, nobody in the picture. The camera slowly and smoothly dollies in, steady and continuous, no cut, no shake. Motion: diya flames flicker softly, the red chunari ripples gently in a light breeze, a few marigold petals drift down, warm light shimmers on the silver and gold. Only the light, the flames, the cloth and the petals move; the trishul, the altar and the shrine stay perfectly still and keep their shape. No face, no person, no figure and no hands appear at any time. Photorealistic temple detail, warm diya light, smooth natural motion",
+      "video": "clips/2026-12-24-darshanremix/2.mp4"
+    }
+  ],
+  "youtube_title": "Rani Sati Dadi Khatu Shyam Status | रानी सती दादी, खाटू श्याम स्टेटस वीडियो #Shorts",
+  "youtube_description": "Baba aur Dadi ji ke darshan! Shyam Baba (Khatu Shyam ji) ke roz ke darshan: Haare ka Sahara, Sheesh ke Dani, Lakhdatar. Rani Sati Dadi ji (Jhunjhunu, Rajasthan) ke roz ke darshan aur jaikare; manyata hai ki Dadi ji ko Narayani Devi bhi kehte hain. Dhandhan Dham (Dhandhan, Sikar, Rajasthan) ki Tida Gela Dadi ji (Teda Gela Dadi, Dhandhanwali Dadi) ke roz ke darshan aur jaikare. WhatsApp status ke liye sundar video.\nबाबा और दादी जी के दर्शन 🙏 नारायणी दादी\nआपका दिन शुभ हो, जय श्री श्याम, बाबा की कृपा बनी रहे 🙏\n\nStatus video download karein (7 din tak, free): https://shyam-premi-media.sk9836413.workers.dev/m/2026-12-24-darshanremix-shyam-dadi-darshan.mp4\n\nIs status video ko download karke apne WhatsApp / Instagram status par lagayein.\n\nShyam Premi SN ki taraf se aapko aur aapke parivaar ko dher saari shubhkamnayein. Jai Shree Shyam 🙏\nAchha lage to apno ko bhejein 🙏\n#KhatuShyam #JaiShreeShyam #RaniSatiDadi #JaiDadiMaa #TidaGelaDadi #DhandhanDham\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.",
+  "youtube_tags": "Rani Sati Dadi Khatu Shyam status, रानी सती दादी, खाटू श्याम स्टेटस, Rani Sati Dadi Khatu Shyam whatsapp status, Rani Sati Dadi Khatu Shyam status video, रानी सती दादी, खाटू श्याम स्टेटस वीडियो, रानी सती दादी, खाटू श्याम व्हाट्सएप स्टेटस, Shyam Baba status, Jai Dadi Maa, Tida Gela Dadi, Shyam Premi SN",
+  "instagram_caption": "Rani Sati Dadi Khatu Shyam Status | Baba aur Dadi ji ke darshan\nआपका दिन शुभ हो, जय श्री श्याम, बाबा की कृपा बनी रहे 🙏\nChitra AI dwara banaye gaye hain (sanketik).\n#KhatuShyam #JaiShreeShyam #RaniSatiDadi #JaiDadiMaa #TidaGelaDadi\n\nStatus video download karein (7 din tak, free): https://shyam-premi-media.sk9836413.workers.dev/m/2026-12-24-darshanremix-shyam-dadi-darshan.mp4",
+  "facebook_caption": "Baba aur Dadi ji ke darshan\nManyata hai, Dadi ji ko Narayani Devi bhi kehte hain.\n#KhatuShyam #JaiShreeShyam #RaniSatiDadi\n\nStatus video download karein (7 din tak, free): https://shyam-premi-media.sk9836413.workers.dev/m/2026-12-24-darshanremix-shyam-dadi-darshan.mp4",
+  "look": "kesar",
+  "picture_prints": [
+    "8db4cd8c670fac5c",
+    "1a1a1a4639d30d11",
+    "70303036cdacf0c7"
+  ],
+  "music": {
+    "id": "cc-veena-bhairavi-varnam-2",
+    "mood": "calm",
+    "title": "Bhairavi varnam on veena (Pushpa Srivatsan), part 2",
+    "licence": "CC0 1.0 (excerpt, loudness-normalised; Internet Archive)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": false
+  }
+}
