@@ -75,8 +75,7 @@ export const MOTION_SETS = [['in', 'pan', 'out'], ['out', 'in', 'pan'], ['pan', 
 // flowers, framing), never a copy of an earlier picture; Khatu Shyam ji only in the SHEESH darshan prompt, the Dadi
 // series never an idol, a human figure or fire. AI pictures carry the AI (sanketik) picture line like the Dadi banks.
 export const DARSHAN_TOPUP_PER_DAY = 6;
-// With the second Kaggle account (owner, 18 Dec 2026: "2nd kaggle account jo The Agarwals ke liye diya tha wo bhi use kar
-// sakte ho"; secret KAGGLE_API_TOKEN_2, the workflow passes it as KAGGLE_API_TOKEN with DARSHAN_KAGGLE=1) the pictures
+// With Kaggle (secret KAGGLE_API_TOKEN and DARSHAN_KAGGLE=1; one account for the channel since 23 Dec 2026, owner) the pictures
 // are made on its GPU first (animate/frames.mjs, kernel sps-frames-darshan, FLUX klein / schnell) and Workers AI only
 // makes what Kaggle did not, within the budget allowance; no neurons used means a higher daily cap.
 export const DARSHAN_TOPUP_PER_DAY_KAGGLE = 12;

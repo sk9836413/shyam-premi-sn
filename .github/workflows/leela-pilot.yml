@@ -1,6 +1,6 @@
 # SAMPLE ONLY (owner, 23 Dec 2026: "aise animated video banao ... story telling ... kuch unique ... voice quality bhi
 # sudharo"): "Leele Ghode Ki Zubaani", the story of Khatu Shyam ji told by his blue horse. Every scene moves (Wan 2.2 on
-# the second Kaggle account, so the daily Shorts keep theirs) and the narrator is a Gemini voice (role "leela").
+# Kaggle, above the daily Shorts' reserve) and the narrator is a Gemini voice (role "leela").
 # Nothing is uploaded, posted or logged: the voices and the video are the run's artifacts.
 name: Leela pilot (sample)
 
@@ -58,8 +58,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 300
     env:
-      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN_2 }}
-      KAGGLE_USER: ${{ secrets.KAGGLE_USER_2 }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
       KOKORO_DIR: ${{ github.workspace }}/.kokoro
       SUB_FONT: /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
       MEDIA_URL: https://shyam-premi-media.sk9836413.workers.dev
@@ -104,10 +103,13 @@ jobs:
         if: inputs.reuse == ''
         env: { SPS_SLOT: leela }
         run: |
-          node animate/kaggle.mjs quota --min 4 | tee -a "$GITHUB_STEP_SUMMARY"
+          set -o pipefail
+          node animate/kaggle.mjs quota --min 4 | tee "$RUNNER_TEMP/quota.json" | tee -a "$GITHUB_STEP_SUMMARY"
+          node scripts/resource-budget.mjs gpu --quota "$RUNNER_TEMP/quota.json" --min 4 | tee -a "$GITHUB_STEP_SUMMARY"
           node story/render-story.mjs "$W/scenes.json" --prepare
           plan="$W/build/$SLUG/plan.json"
           node animate/kaggle.mjs prepare "$W/scenes.json" --plan "$plan" --max 7
+          node animate/kaggle.mjs lock --minutes 45
           node animate/kaggle.mjs push --queue-minutes 30 --retry-minutes 30
           node animate/kaggle.mjs wait --minutes 190 --queue-minutes 30 || echo "::warning::Kaggle did not finish: using the clips it made"
           node animate/kaggle.mjs fetch --to "$W/clips" --stills-to "$W/stills" | tee -a "$GITHUB_STEP_SUMMARY"

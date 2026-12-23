@@ -61,11 +61,11 @@ const CODE = S2V ? path.join(DIR, 'kaggle', 's2v_kernel.py') : MOVIE ? path.join
   : FRAMES ? path.join(DIR, 'kaggle', 'frames_kernel.py') : path.join(DIR, 'kaggle', 'animate.py');
 // Every GPU kernel of both channels (one Kaggle account): `lock` waits while any other one runs.
 // (facts: the "pauranik facts" Short, scripts/facts.mjs; loop: the bhajan loop / veer Shorts, scripts/loop.mjs)
-// (darshan: the daily darshan remix's motion clips and its picture top-up, on the second Kaggle account; listing them
-// here only makes `lock` wait for them there)
-const ALL_KERNELS = [...['morning', 'evening', 'noon', 'status', 'daily', 'facts', 'loop', 'darshan'].map((x) => `sps-animate-${x}`), 'sps-tts-long',
+// (darshan: the daily darshan remix's motion clips and its picture top-up; leela: the blue horse's story, a sample so far.
+// Shyam uses one Kaggle account for everything since 23 Dec 2026, owner)
+const ALL_KERNELS = [...['morning', 'evening', 'noon', 'status', 'daily', 'facts', 'loop', 'darshan', 'leela'].map((x) => `sps-animate-${x}`), 'sps-tts-long',
   'sps-char-shyam', 'sps-char-epifive', 'sps-char-anim', 'sps-pilot-s2v', 'sps-movie', 'sps-kalyug', 'sps-kailash', 'sps-krishna-pov', 'sps-music',
-  ...['morning', 'evening', 'noon', 'status', 'long', 'photos', 'veo', 'pilot', 'facts', 'loop', 'darshan'].map((x) => `sps-frames-${x}`)];
+  ...['morning', 'evening', 'noon', 'status', 'long', 'photos', 'veo', 'pilot', 'facts', 'loop', 'darshan', 'leela'].map((x) => `sps-frames-${x}`)];
 const stateOf = (out) => (out.match(/status "(?:KernelWorkerStatus\.)?(\w+)"/i)?.[1] || '').toUpperCase();
 const args = process.argv.slice(2);
 const cmd = args[0] || 'status';

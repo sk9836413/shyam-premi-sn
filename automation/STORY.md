@@ -1211,7 +1211,7 @@ never a repeat. The overlay colours (LOOKS: gold, chandan, neel, kesar) and scen
 Short takes its title, hooks and lines from all four Khatu themes. Never loosen these to fill a day.
 AI top-up (owner, 18 Dec 2026: "fresh pictures na hon to AI se image banwa lo"): the job's first step (`daily-darshan.mjs
 topup`) makes the pictures the next 3 days lack into the series' bank (`topup-*.jpg`, varied prompts, labelled AI sanketik):
-the second Kaggle account's GPU first (secret KAGGLE_API_TOKEN_2, optional KAGGLE_USER_2; max 12 a day), else / then
+the Kaggle GPU first (secret KAGGLE_API_TOKEN; max 12 a day), else / then
 Workers AI within resource-budget's `darshan` allowance (max 6 a day, never before the evening darshan is logged).
 Owner check of the first top-up (18 Dec 2026: a Krishna figure in a Dhandhan picture, Khatu with neck and chest): AI makes
 only pictures WITHOUT any figure (AI_ROLES: Khatu darbar / jyot, Rani Sati trishul and temple, Dhandhan temple), never

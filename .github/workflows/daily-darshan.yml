@@ -83,18 +83,17 @@ jobs:
           node-version: 22
 
       # Plan A top-up (owner, 18 Dec 2026: "fresh pictures na hon to ai se image banwa lo"): new Workers AI pictures into the
-      # series' banks when the next 3 days lack fresh ones (scripts/daily-darshan.mjs topup): the second Kaggle account's
-      # GPU first when secret KAGGLE_API_TOKEN_2 is set (max 12 a day), else / then Workers AI (max 6 a day, none before
+      # series' banks when the next 3 days lack fresh ones (scripts/daily-darshan.mjs topup): the Kaggle
+      # GPU first when secret KAGGLE_API_TOKEN is set (max 12 a day), else / then Workers AI (max 6 a day, none before
       # the day's evening darshan is logged). A failure never stops the Shorts.
       - name: Fresh AI pictures (Plan A top-up)
         if: ${{ !inputs.dry_run }}
         continue-on-error: true
         timeout-minutes: 50
         env:
-          # the second Kaggle account (owner, 18 Dec 2026): its GPU first, Workers AI only for what it did not make
-          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN_2 }}
-          KAGGLE_USER: ${{ secrets.KAGGLE_USER_2 }}
-          DARSHAN_KAGGLE: ${{ secrets.KAGGLE_API_TOKEN_2 != '' && '1' || '0' }}
+          # the channel's own Kaggle account (owner, 23 Dec 2026: one account for Shyam), Workers AI only for the rest
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          DARSHAN_KAGGLE: ${{ secrets.KAGGLE_API_TOKEN != '' && '1' || '0' }}
           SPS_WORKERS_AI: '1'
           SPS_SLOT: darshan
         run: |
@@ -145,30 +144,31 @@ jobs:
           [ -f .kokoro/kokoro-v1.0.onnx ] || curl -sSL -o .kokoro/kokoro-v1.0.onnx $base/kokoro-v1.0.onnx
           [ -f .kokoro/voices-v1.0.bin ] || curl -sSL -o .kokoro/voices-v1.0.bin $base/voices-v1.0.bin
 
-      # Motion clips for the daily remix (owner, 21 Dec 2026: "slideshow band", the second Kaggle account's GPU): the
+      # Motion clips for the daily remix (owner, 21 Dec 2026: "slideshow band", the Kaggle GPU): the
       # remix's AI temple pictures (never Khatu Shyam ji's still, never a picture the owner sent) become 5 s Wan 2.2 clips
-      # (animate/kaggle.mjs, kernel sps-animate-darshan on KAGGLE_API_TOKEN_2), only for a remix scheduled ahead (not a
+      # (animate/kaggle.mjs, kernel sps-animate-darshan), only for a remix scheduled ahead (not a
       # catch-up). The spec is written here and reused by the Shorts step, so clips and pictures match. Any failure:
       # the renderer keeps the stills with their camera moves.
-      - name: Motion clips (remix, second Kaggle account)
+      - name: Motion clips (remix)
         if: steps.due.outputs.count != '0' && !inputs.dry_run
         continue-on-error: true
         timeout-minutes: 75
         env:
-          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN_2 }}
-          KAGGLE_USER: ${{ secrets.KAGGLE_USER_2 }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
           SPS_SLOT: darshan
         run: |
           skip() { echo "- Remix motion: $1 (stills with camera moves)" >> "$GITHUB_STEP_SUMMARY"; echo "::notice::Remix motion: $1"; exit 0; }
           line=$(awk -F'\t' '$1 == "darshanremix" && $4 != ""' "$RUNNER_TEMP/items.tsv" | head -1)
           [ -n "$line" ] || skip "no scheduled remix in this run"
-          [ -n "$KAGGLE_API_TOKEN" ] || skip "no KAGGLE_API_TOKEN_2 secret"
+          [ -n "$KAGGLE_API_TOKEN" ] || skip "no KAGGLE_API_TOKEN secret"
           day=$(printf '%s' "$line" | cut -f2); file="$W/$day-darshanremix.json"
           node scripts/daily-darshan.mjs spec --slot darshanremix --day "$day" --out "$file" > /dev/null || skip "spec failed"
           n=$(node -p "JSON.parse(require('fs').readFileSync('$file','utf8')).scenes.filter((s) => s.video).length")
           [ "$n" -gt 0 ] || { rm -f "$file"; skip "$day: no AI temple picture to animate"; }
           pip install -q 'kaggle>=2.2' six || skip "kaggle CLI install failed"
           node animate/kaggle.mjs quota --min 2 > "$RUNNER_TEMP/quota2.json" || skip "under 2 GPU hours left this week ($(cat "$RUNNER_TEMP/quota2.json"))"
+          # the evening and morning Shorts share this account now: the remix only uses hours above their reserve
+          node scripts/resource-budget.mjs gpu --quota "$RUNNER_TEMP/quota2.json" --min 2 > "$RUNNER_TEMP/gpu2.txt" || skip "GPU reserve: $(cat "$RUNNER_TEMP/gpu2.txt")"
           node animate/kaggle.mjs prepare "$file" > "$RUNNER_TEMP/prep2.json" || skip "dataset upload failed"
           node animate/kaggle.mjs lock --minutes 10 || skip "the account's GPU is busy"
           node animate/kaggle.mjs push --queue-minutes 15 --retry-minutes 10 || skip "kernel push failed"
