@@ -32,3 +32,7 @@ jobs:
           mkdir -p o; timeout 90 kaggle kernels output "$u/sps-animate-$SPS_SLOT" -p o > /dev/null 2>&1 || echo "no output yet"
           ls -la o | tail -15
           f=$(ls o/*.log 2>/dev/null | head -1); [ -n "$f" ] && tail -c 5000 "$f" | tr -d '\r' | sed "s/$u/<account>/g" | tail -40 || true
+          mkdir -p pics; timeout 90 kaggle kernels output "$u/sps-frames-$SPS_SLOT" -p pics > /dev/null 2>&1 || true
+          find pics -type f ! -iname '*.jpg' ! -iname '*.png' -delete; ls pics | head -20
+      - uses: actions/upload-artifact@v4
+        with: { name: pictures, path: pics, retention-days: 3, if-no-files-found: ignore }
