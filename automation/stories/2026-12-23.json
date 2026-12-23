@@ -21,17 +21,18 @@
       "type": "video",
       "source": "2026-12-23-status-margashirsha-purnima",
       "fb": {
-        "claim": {
-          "run": "51249540722.1",
-          "at": "2026-12-23T04:51:35.349Z"
-        }
+        "id": "1727451255662509",
+        "at": "2026-12-23T04:51:51.470Z"
       },
       "ig": {
-        "claim": {
-          "run": "51249540722.1",
-          "at": "2026-12-23T04:51:35.349Z"
-        }
-      }
+        "id": "18161762515521432",
+        "at": "2026-12-23T04:53:03.428Z"
+      },
+      "seconds": {
+        "source": 18,
+        "story": 17.8
+      },
+      "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-23-video.mp4"
     }
   ]
 }
