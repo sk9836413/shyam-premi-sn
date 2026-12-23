@@ -255,8 +255,18 @@ export function captionQuestion(caption) {
 export const IG_PAUSED = /darshan|ramayan/i;
 // owner, 21 Dec 2026 (the 3-a-day plan): the daily darshan remix and the tathya (Ramayan facts) Short go to Instagram
 export const IG_PAUSE_EXEMPT = new Set(['darshanremix', 'facts']);
-export const igPaused = (slug) => IG_PAUSED.test(String(slug || '')) && !IG_PAUSE_EXEMPT.has(igKind(slug));
-export const IG_PAUSE_NOTE = 'paused by the owner on 21 Dec 2026: darshan and Ramayan Reels were flagged on Instagram';
+/**
+ * Owner, 23 Dec 2026 ("Haan, AI Reels roko"): Instagram stopped recommending the whole account for unoriginal content, so
+ * from IG_ORIGINAL_FROM only the owner's own real footage (kind `owner`) goes to Instagram, one a day in the darshan slot.
+ * No end date on purpose: the owner decides after about 14 days and an account review (then set IG_ORIGINAL_UNTIL to the
+ * last day). YouTube and Facebook are unchanged.
+ */
+export const IG_ORIGINAL_FROM = Date.parse('2026-12-23T00:00:00+05:30');
+export const IG_ORIGINAL_UNTIL = Infinity;
+export const igOriginalOnly = (now = Date.now()) => now >= IG_ORIGINAL_FROM && now < IG_ORIGINAL_UNTIL;
+export const igPaused = (slug, now = Date.now()) => (igOriginalOnly(now) ? igKind(slug) !== 'owner'
+  : IG_PAUSED.test(String(slug || '')) && !IG_PAUSE_EXEMPT.has(igKind(slug)));
+export const IG_PAUSE_NOTE = 'paused by the owner on 23 Dec 2026: only the owner\'s real footage goes to Instagram until the account review';
 
 /** Queued Instagram posts in published.md: [{ slug, at, attempts }] not yet published or given up. */
 export function igQueue(text) {
@@ -666,8 +676,8 @@ export function igDue(text, now = Date.now(), festivalOf = () => '') {
       if (igRank(q.slug, slot) < 0) { out.push({ ...q, skip: `not the ${slot.key} Reel (3 a day: darshan remix, tathya, bhakt kahani; owner 21 Dec 2026)` }); continue; }
       const fest = festivalOf(q.slug);
       if (fest && postedFest.has(`${istDay(key)}|${fest}`)) { out.push({ ...q, skip: `the ${fest} post is already on Instagram today (one post a subject)` }); continue; }
-      if (open && !igPaused(q.slug)) { out.push(q); open = false; if (fest) postedFest.add(`${istDay(key)}|${fest}`); continue; }
-      out.push(igPaused(q.slug) ? q : { ...q, skip: 'another Reel took this Instagram slot (3 a day, owner 21 Dec 2026)' });
+      if (open && !igPaused(q.slug, now)) { out.push(q); open = false; if (fest) postedFest.add(`${istDay(key)}|${fest}`); continue; }
+      out.push(igPaused(q.slug, now) ? q : { ...q, skip: 'another Reel took this Instagram slot (3 a day, owner 21 Dec 2026)' });
     }
   }
   return out.sort((a, b) => Boolean(a.skip) - Boolean(b.skip) || Date.parse(a.at) - Date.parse(b.at));

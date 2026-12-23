@@ -198,7 +198,8 @@ describe('fbVideoResumable', () => {
 
 describe('Instagram pause (owner, 21 Dec 2026)', () => {
   test('darshan and Ramayan Reels are paused on Instagram, others are not', async () => {
-    const { igPaused } = await import('./meta.mjs');
+    const meta = await import('./meta.mjs');
+    const igPaused = (s) => meta.igPaused(s, Date.parse('2026-12-22T12:00:00+05:30')); // the rules before 23 Dec 2026
     for (const s of ['2026-12-21-morning-bhimashankar-jyotirlinga-darshan', '2026-12-18-shyamdaily-khatu-shyam-darshan',
       '2026-12-21-owner-bholenath-baidyanath-dham-darshan-12']) assert.equal(igPaused(s), true, s);
     // the 3-a-day plan (owner, 21 Dec 2026): the remix and the tathya Short are not paused
@@ -211,6 +212,21 @@ describe('Instagram pause (owner, 21 Dec 2026)', () => {
   });
 });
 
+describe('Instagram: only real footage from 23 Dec 2026 (owner: "AI Reels roko")', async () => {
+  const m = await import('./meta.mjs');
+  const now = Date.parse('2026-12-24T00:30:00+05:30');
+  test('AI Shorts are paused, the owner\'s own clip is not, even with "darshan" in its name', () => {
+    for (const s of ['2026-12-24-darshanremix-shyam-dadi-darshan', '2026-12-24-facts-ramayan-26-x', '2026-12-24-kahani-10-x', '2026-12-24-status-y']) assert.equal(m.igPaused(s, now), true, s);
+    assert.equal(m.igPaused('2026-12-24-owner-bholenath-baidyanath-dham-darshan-15', now), false);
+  });
+  test('in one slot the owner\'s clip is posted although the AI remix ranks first', () => {
+    const [dm] = m.igSlots('2026-12-24');
+    const at = new Date(dm.at).toISOString();
+    const log = ['darshanremix-z', 'owner-khatu-darshan-15'].map((x) => `- 2026-12-24-${x} | youtube: y | social: fb: z | ig: pending ${at}`).join('\n');
+    const post = m.igDue(log, dm.at - 5 * 60e3).filter((q) => !q.skip && !m.igPaused(q.slug, dm.at));
+    assert.deepEqual(post.map((q) => q.slug), ['2026-12-24-owner-khatu-darshan-15']);
+  });
+});
 describe('Instagram 2-a-day plan and clean captions (owner, 21 Dec 2026: the family\'s rules after the Instagram flag)', async () => {
   const m = await import('./meta.mjs');
   const { cleanSocial, socialProblems } = await import('./fb.mjs');
@@ -236,8 +252,8 @@ describe('Instagram 2-a-day plan and clean captions (owner, 21 Dec 2026: the fam
     assert.equal(m.igSlotFor(ist('2026-12-22T06:00'), now, '2026-12-22-morning-mangalvar-salasar-balaji'), null);
     assert.equal(m.igSlotFor(ist('2026-12-22T06:30'), ist('2026-12-22T07:30'), '2026-12-22-darshanremix-x'), null); // passed
     // the remix and the tathya Short are no longer paused on Instagram; other darshan / Ramayan Reels still are
-    assert.ok(!m.igPaused('2026-12-22-darshanremix-shyam-dadi-darshan') && !m.igPaused('2026-12-22-facts-ramayan-24-shabari-phal'));
-    assert.ok(m.igPaused('2026-12-22-owner-bholenath-baidyanath-dham-darshan-12') && m.igPaused('2026-12-22-evening-dwarka-darshan'));
+    assert.ok(!m.igPaused('2026-12-22-darshanremix-shyam-dadi-darshan', ist('2026-12-22T12:00')) && !m.igPaused('2026-12-22-facts-ramayan-24-shabari-phal', ist('2026-12-22T12:00')));
+    assert.ok(m.igPaused('2026-12-22-owner-bholenath-baidyanath-dham-darshan-12', ist('2026-12-22T12:00')) && m.igPaused('2026-12-22-evening-dwarka-darshan', ist('2026-12-22T12:00')));
   });
   test('flush posts one Reel per slot, its kind first, and skips the rest', () => {
     const [dm] = m.igSlots('2026-12-22');

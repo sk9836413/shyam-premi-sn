@@ -47,6 +47,9 @@ are visible to anyone; never print or commit secrets or private data.
   30 Nov 2026; `scripts/daily-darshan.mjs`, STORY.md section 12; no sati disclaimer on them by the owner's decision, so
   they never mention the practice), Facebook Reels 90 min apart, the Kaggle GPU / Workers AI guards in `scripts/resource-budget.mjs`); never
   raise a cap yourself, change a cron or the scheduler, repo variables or secrets. No fake views, bots or engagement bait.
+- **Instagram: real footage only** from 23 Dec 2026 (owner: "AI Reels roko"; Instagram stopped recommending the account for
+  unoriginal content): `scripts/meta.mjs` igOriginalOnly, one `owner` clip a day, no AI Reel. Never resume without the owner.
+  This overrides the 3-a-day Instagram plan below; YouTube and Facebook go on.
 - **Instagram / Facebook rules (owner, 21 Dec 2026: the family's plan after the Instagram flag):** from 22 Dec 2026
   Instagram gets 3 Reels a day (owner: "1 bhakt wala, 1 daily darshan jisme remix ho, 1 tathya wala"), each at a
   minute that changes daily (`scripts/meta.mjs` igSlots / igDue): the darshan remix 06:30-07:30 (else owner footage or a
