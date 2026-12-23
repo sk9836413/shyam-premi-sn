@@ -103,7 +103,7 @@ test('split_at_pauses cuts a take at the pauses that match the lines', { skip },
   assert.equal(o.too_few, null);
 });
 
-test('a storyteller with a mix tries a second good voice before the old one; the owner's voice always leads', { skip }, () => {
+test('a storyteller with a mix tries a second good voice before the old one; the lead voice is always first', { skip }, () => {
   const o = run('mix,mixbad');
   assert.deepEqual(o.mix.made, [0, 1, 2]);
   assert.match(o.mix.roles.mahadev, /^gemini [ABC]$/);
