@@ -1015,3 +1015,4 @@
 - 2026-12-24-kahani-10-phal-wali | claim: 2026-12-24 kahani by run 51277207748.1 at 2026-12-23T09:27:54.702Z
 - 2026-12-24-kahani-10-phal-wali | youtube: https://youtube.com/shorts/aSG0Oy4ie8w (public at 2026-12-24T05:30:00.000Z) | facts kahani/3d, 58 s, made 23 Dec 14:58 IST | social: fb: https://www.facebook.com/reel/1710126947281962 (scheduled 2026-12-24T12:30:00.000Z) | ig: pending 2026-12-24T14:57:00.000Z
 - 2026-12-24-owner-bholenath-baidyanath-dham-darshan-15 | claim: 2026-12-24 owner by run 51341614466.1 at 2026-12-23T13:17:43.501Z
+- 2026-12-24-owner-bholenath-baidyanath-dham-darshan-15 | youtube: https://youtube.com/shorts/P7aYp-1C0zY (public at 2026-12-24T01:45:00.000Z) | owner-footage Short (clip 15, real footage), made 23 Dec 18:47 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-24T01:40:00.000Z
