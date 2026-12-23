@@ -49,6 +49,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { DISPLAY, displayFaces } from '../story/glyphs.mjs';
 import { metaAiParam } from './ai-disclosure.mjs';
+import { igOriginalOnly } from './meta.mjs';
 import { esc, renderCards } from './photo-cards.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -186,6 +187,8 @@ export function dayPlan({ date, photos, pubText = '', uploads = [], now = Date.n
 }
 
 const PLATFORMS = ['fb', 'ig'];
+/** Instagram takes only the owner's real footage since 23 Dec 2026 (meta.mjs igOriginalOnly); these stories are AI cards and Shorts. */
+export const storyPlatforms = (now = Date.now()) => (igOriginalOnly(now) ? ['fb'] : PLATFORMS);
 const posted = (x) => Boolean(x && (x.id || x.recovered));
 
 /** Posts of `platform` counted against the cap: posted ones and live claims. */
@@ -212,7 +215,7 @@ export function nextDue({ plan, state, now = Date.now(), only = null }) {
   for (const item of plan) {
     if (only && item.key !== only) continue;
     const rec = stories.find((s) => s.key === item.key);
-    const need = Object.fromEntries(PLATFORMS.map((p) => [p, platformNeed(rec?.[p], now)]));
+    const need = Object.fromEntries(storyPlatforms(now).map((p) => [p, platformNeed(rec?.[p], now)]));
     const open = PLATFORMS.filter((p) => need[p] && (need[p] === 'recover' || used(state, p, now) < CAP));
     if (!open.length) { notes.push(`${item.key}: done`); continue; }
     if (now < item.from) { notes.push(`${item.key}: at ${hm(item.from)} IST`); continue; }

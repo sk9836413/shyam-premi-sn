@@ -189,3 +189,9 @@ describe('dawn bhajan morning (bhajan Short public 05:45)', () => {
     assert.ok(plan.find((p) => p.key === 'video').from >= at('07:30'));
   });
 });
+
+test('Instagram gets no AI stories from 23 Dec 2026, Facebook still does', async () => {
+  const { storyPlatforms } = await import('./stories.mjs');
+  assert.deepEqual(storyPlatforms(Date.parse('2026-12-22T12:00:00+05:30')), ['fb', 'ig']);
+  assert.deepEqual(storyPlatforms(Date.parse('2026-12-24T06:45:00+05:30')), ['fb']);
+});
