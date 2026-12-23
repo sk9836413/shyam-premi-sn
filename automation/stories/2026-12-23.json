@@ -15,6 +15,23 @@
         "recovered": true,
         "at": "2026-12-23T03:44:04.893Z"
       }
+    },
+    {
+      "key": "video",
+      "type": "video",
+      "source": "2026-12-23-status-margashirsha-purnima",
+      "fb": {
+        "claim": {
+          "run": "51249540722.1",
+          "at": "2026-12-23T04:51:35.349Z"
+        }
+      },
+      "ig": {
+        "claim": {
+          "run": "51249540722.1",
+          "at": "2026-12-23T04:51:35.349Z"
+        }
+      }
     }
   ]
 }
