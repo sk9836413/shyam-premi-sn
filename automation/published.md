@@ -1012,3 +1012,4 @@
 - 2026-12-24-facts-ramayan-26-bharat-ka-man | youtube: https://youtube.com/shorts/qCHT1GeYFTU (public at 2026-12-24T06:00:00.000Z) | facts ramayan/illustrated, 31 s, made 23 Dec 13:04 IST | social: fb: https://www.facebook.com/reel/1700246791637583 (scheduled 2026-12-24T11:30:00.000Z) | ig: pending 2026-12-24T07:17:00.000Z
 - 2026-12-23-darshanremix-shyam-dadi-darshan | claim: 2026-12-23 darshanremix by run 51277207748.1 at 2026-12-23T08:27:58.152Z
 - 2026-12-23-darshanremix-shyam-dadi-darshan | youtube: https://youtube.com/shorts/n9Kt4Qz7t40 (public now) | daily darshan Short (darshanremix), made 23 Dec 13:58 IST | social: fb: https://www.facebook.com/reel/1196690086197624 | ig: skipped (not one of the 3 daily Instagram Reels (darshan remix, tathya, bhakt kahani; owner 21 Dec 2026))
+- 2026-12-24-kahani-10-phal-wali | claim: 2026-12-24 kahani by run 51277207748.1 at 2026-12-23T09:27:54.702Z
