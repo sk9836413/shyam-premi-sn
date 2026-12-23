@@ -411,6 +411,39 @@ if (process.argv.includes('--prepare')) {
 // stand-in, or whose first picture is, is not rendered (exit 3): the job fails, nothing is uploaded, and a later run
 // retries with fresh neurons or a free GPU. Scenes with a clip, a real photo or the end card need no picture.
 // plainGate() is unit-tested (story/picture-gate.mjs); SPS_PLAIN_OK=1 skips the gate for a local test render.
+// NO PICTURE TWICE (owner, 23 Dec 2026; scripts/picture-prints.mjs). A real photo an earlier Short showed gives its scene to
+// a new picture; any other repeat shows one of this Short's own new pictures instead. Mostly repeats: not rendered.
+let prints = null;
+if (process.env.SPS_PRINTS !== '0' && !process.argv.includes('--prepare')) {
+  prints = await import('../scripts/picture-prints.mjs');
+  const known = prints.knownPrints(spec.slug);
+  for (const [i, photo] of [...shyamReal]) {
+    const slug = prints.seenIn(prints.printOf(photo.file, FF), known);
+    if (slug) { console.log(`::warning::scene ${i + 1}: this real still was already in ${slug}; a new picture is made instead`); shyamReal.delete(i); }
+  }
+  for (let k = photos.length - 1; k >= 0; k--) if (prints.seenIn(prints.printOf(photos[k].file, FF), known)) photos.splice(k, 1);
+  const items = [];
+  for (const [i, s] of spec.scenes.entries()) {
+    if (s.endcard) continue;
+    const file = photoFor(i)?.file || videoFor(s) || await image(s, i);
+    items.push({ i, file, print: prints.printOf(file, FF) });
+  }
+  const g = prints.printGate(items, known);
+  if (!g.ok) {
+    console.error(`::error::repeated pictures: ${g.why}; not rendered (nothing is uploaded; a later run makes new ones)`);
+    process.exit(3);
+  }
+  for (const [i, j] of Object.entries(g.swap)) {
+    console.log(`::warning::scene ${Number(i) + 1}: repeated picture (${g.why}); shows this Short's scene ${j + 1} picture`);
+    const from = items.find((x) => x.i === j);
+    const still = videoFor(spec.scenes[j]) ? await image(spec.scenes[j], j) : from.file;
+    delete spec.scenes[i].video;
+    delete spec.scenes[i].image;
+    fellBack.set(Number(i), { file: still, source: `scene ${j + 1}` });
+  }
+  spec.picture_prints = [...new Set(items.filter((x) => !(x.i in g.swap)).map((x) => x.print).filter(Boolean))];
+  fs.writeFileSync(specFile, `${JSON.stringify(spec, null, 2)}\n`);
+}
 if (process.env.SPS_PLAIN_OK !== '1') {
   const { plainGate } = await import('./picture-gate.mjs');
   const need = spec.scenes.map((s, i) => i).filter((i) => !spec.scenes[i].endcard && !photoFor(i) && !videoFor(spec.scenes[i]));

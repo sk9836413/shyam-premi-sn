@@ -353,7 +353,14 @@ export function compose({ base, scenes, hook, slug, date, title, name, desc, has
 export function buildVariant(base, p, { dir } = {}) {
   const content = base.scenes.filter((s) => !s.endcard);
   const picks = picksFor(content, p);
-  const scenes = picks.map((j) => reuseAssets(clone(content[j]), j, base, dir));
+  // Each Short of a festival has its own pictures (owner, 23 Dec 2026: no picture twice): a family picture belongs to the
+  // first variant that shows it, a later one gets that scene made new in another composition (`look`, fresh-look.mjs).
+  const taken = new Set(placements([p.festival]).filter((x) => (x.k || 0) < (p.k || 0)).flatMap((x) => picksFor(content, x)));
+  const scenes = picks.map((j) => {
+    if (!taken.has(j)) return reuseAssets(clone(content[j]), j, base, dir);
+    const { video, image, ...own } = clone(content[j]);
+    return { ...own, look: p.k };
+  });
   const f = p.festival;
   const t = THEMES[f.theme] || {};
   const desc = base.desc || t.desc || String(base.youtube_description || '').split('\n')[0].replace(/\.?\s*WhatsApp status ke liye\.?$/i, '');

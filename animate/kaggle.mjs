@@ -34,6 +34,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { lookLine } from '../scripts/speakers.mjs';
+import { freshPrompt } from '../scripts/fresh-look.mjs';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const CLI = process.env.KAGGLE_CLI || 'kaggle';
@@ -225,7 +226,9 @@ export function motionPrompt(s) {
 }
 // Start-frame prompt (FLUX): the scene + the spec's style + lighting, lens and composition; iconography stays as written.
 export function framePrompt(s, spec) {
-  return `${s.prompt}.${lookLine(s, spec)} ${spec.style || '3D animated devotional movie style, no text'}. Cinematic composition with a clear main subject, ` +
+  // never the picture of an earlier Short again (scripts/fresh-look.mjs); a series' fixed characters keep their look line
+  const prompt = freshPrompt(s.prompt, { slug: spec.slug, look: s.look, first: spec.scenes?.[0]?.prompt === s.prompt });
+  return `${prompt}.${lookLine(s, spec)} ${spec.style || '3D animated devotional movie style, no text'}. Cinematic composition with a clear main subject, ` +
     '50mm lens, soft volumetric light rays, warm diya key light and gentle rim light, shallow depth of field, rich detail, ' +
     'traditional Hindu iconography exactly as described, full-frame square image without black bars, no text, no letters, no watermark';
 }

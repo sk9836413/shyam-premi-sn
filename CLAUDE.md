@@ -57,6 +57,9 @@ are visible to anyone; never print or commit secrets or private data.
   description of a murti ("भीगे शिवलिंग", "दूध की धार" were refused). Only a ritual the footage really shows.
 - **Storyteller voice** (owner, 23 Dec 2026: "awaaz-2-achird achha hai"): Gemini Achird tells every story (`lead` in voice/gemini-voices.json);
   Sadaltager, then Gacrux are the backup before edge-tts; the name checks are unchanged.
+- **No picture twice** (owner, 23 Dec 2026: "image repeat mat karna warna flag hota h"): `scripts/fresh-look.mjs` asks for another
+  composition when a prompt was used in the last 60 days; every Short of a festival makes its own pictures.
+  `scripts/picture-prints.mjs` is the lock: a picture (or real photo) an earlier Short showed is refused at render. Never weaken it.
 - **Facebook: ONE Reel a day** from 23 Dec 2026 (owner: "Haan, plan lagao"; 341 Reels had 655 plays): `scripts/fb.mjs`
   FB_MAX_REELS = 1, a festival status first, then the owner's real footage (its place is kept while a clip is due), else
   the day's best Short; no long video there. YouTube still gets every video.

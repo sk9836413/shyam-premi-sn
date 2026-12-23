@@ -64,7 +64,7 @@ export const DAILY_DARSHAN_PAUSED_FROM = '';
 //   Khatu Short draws its title, hooks and lines from all four Khatu themes (20 hooks), so text repeats only after weeks.
 export const PLAN_A_FROM = '2026-12-19';
 export const DARSHAN_WEEKDAYS = { shyamdaily: [0, 1, 2, 3, 4, 5, 6], ranisati: [2, 5], dhandhan: [3, 6] };
-export const PIC_GAP_DAYS = 30;
+export const PIC_GAP_DAYS = 3650; // never again (owner, 23 Dec 2026: "koi photo repeat nahi karni h"); 30 days before
 export const LOOKS = ['gold', 'chandan', 'neel', 'kesar'];
 export const MOTION_SETS = [['in', 'pan', 'out'], ['out', 'in', 'pan'], ['pan', 'out', 'in'], ['in', 'out', 'pan']];
 // AI TOP-UP (owner, 18 Dec 2026: "fresh pictures na hon to ai se image banwa lo"): when the next TOPUP_LOOKAHEAD days of
