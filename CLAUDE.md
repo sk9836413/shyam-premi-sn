@@ -49,7 +49,10 @@ are visible to anyone; never print or commit secrets or private data.
   raise a cap yourself, change a cron or the scheduler, repo variables or secrets. No fake views, bots or engagement bait.
 - **Instagram: real footage only** from 23 Dec 2026 (owner: "AI Reels roko"; Instagram stopped recommending the account for
   unoriginal content): `scripts/meta.mjs` igOriginalOnly, one `owner` clip a day, no AI Reel and no AI Story. Never resume without the owner.
-  This overrides the 3-a-day Instagram plan below; YouTube and Facebook go on.
+  This overrides the 3-a-day Instagram plan below; YouTube goes on.
+- **Facebook: ONE Reel a day** from 23 Dec 2026 (owner: "Haan, plan lagao"; 341 Reels had 655 plays): `scripts/fb.mjs`
+  FB_MAX_REELS = 1, a festival status first, then the owner's real footage (its place is kept while a clip is due), else
+  the day's best Short; no long video there. YouTube still gets every video.
 - **Instagram / Facebook rules (owner, 21 Dec 2026: the family's plan after the Instagram flag):** from 22 Dec 2026
   Instagram gets 3 Reels a day (owner: "1 bhakt wala, 1 daily darshan jisme remix ho, 1 tathya wala"), each at a
   minute that changes daily (`scripts/meta.mjs` igSlots / igDue): the darshan remix 06:30-07:30 (else owner footage or a

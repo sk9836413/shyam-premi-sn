@@ -78,13 +78,15 @@ export const gapMin = (env = process.env) => (env.SPS_FB_GAP_MIN && Number.isFin
 // Reels a day on Facebook: 3 (owner, 9 Dec 2026: "Haan, 2-3 daalo") until 11 Dec 2026; then NO CAP (owner, 11 Dec 2026:
 // "same count instagram facebook youtube chalu karo"): every Short goes to YouTube, Instagram and Facebook. 0 = no cap;
 // env SPS_FB_MAX_REELS overrides (e.g. 3 brings the cap back). FB_RANK still orders them when a cap is set.
-export const FB_MAX_REELS = 0;
+// 23 Dec 2026 (owner: "Haan, plan lagao"): ONE Reel a day, festival status or the owner's real footage first (341 Reels
+// had 655 plays in all, most of them 0). YouTube is not changed.
+export const FB_MAX_REELS = 1;
 // Which Shorts get those places, best first (YouTube medians, 9 Dec 2026: festival status 122, day status next, owner
 // footage 36-47, jab 67 for its best, then the rest). A day-status Short in the morning slot (kind daystatus) counts as
 // statusday. Slots not listed (anything new) come last.
 // 11 Dec 2026 (owner: "dono jagah le aao"): the daily katha Short (kahani or jab) ranks with jab (kahani-series.mjs
 // KATHA_FROM; on Instagram these two are watched longest).
-export const FB_RANK = ['status', 'eve', 'statusday', 'owner', 'jab', 'kahani', 'kaka', 'chintu', 'shyamdaily', 'darshanremix', 'facts', 'sawaal', 'shyamsandhya', 'shyamkripa', 'shyamvachan', 'bhajan', 'movie', 'ranisati',
+export const FB_RANK = ['status', 'eve', 'owner', 'statusday', 'jab', 'kahani', 'kaka', 'chintu', 'shyamdaily', 'darshanremix', 'facts', 'sawaal', 'shyamsandhya', 'shyamkripa', 'shyamvachan', 'bhajan', 'movie', 'ranisati',
   'dhandhan', 'evening', 'morning', 'kalyug', 'noon', 'kailash', 'pov'];
 export const fbRank = (it) => {
   const key = it.kind === 'daystatus' ? 'statusday' : it.slot;
@@ -197,9 +199,11 @@ export function fbPosted(text) {
  * The Facebook decision for one Short (or the long video): { post, at: 'YYYY-MM-DDTHH:MM' | 'now' | null, why }.
  * posted: fbPosted(published.md), the Reels already on Facebook (or scheduled there).
  */
-export function fbDecision({ date, slot, festivalDate = null, now = Date.now(), inputs, posted = [], at: wantAt = null, env = process.env }) {
+export function fbDecision({ date, slot, festivalDate = null, now = Date.now(), inputs, posted = [], at: wantAt = null, ownerDue = false, env = process.env }) {
   const day = fbDay(date, inputs);
   if (slot === 'long') {
+    // Owner, 23 Dec 2026: one video a day on Facebook, so no long feed video (SPS_FB_LONG=on brings it back).
+    if (String(env.SPS_FB_LONG || '') !== 'on') return { post: false, at: null, why: 'long videos are off on Facebook (one video a day since 23 Dec 2026)' };
     const v0 = day.feed[0];
     if (!v0) return { post: false, at: null, why: `${date}: no long video in the plan` };
     // --at: the video's own time (the long job's katha keeps 12:30 even on a jukebox / mantra day when that one failed)
@@ -222,6 +226,8 @@ export function fbDecision({ date, slot, festivalDate = null, now = Date.now(), 
     const onFb = (s) => posted.some((p) => p.date === date && p.slot === s);
     const already = posted.filter((p) => p.date === date && p.slot !== slot);
     const better = day.videos.filter((x) => x.slot !== slot && !onFb(x.slot) && fbRank(x) < mine && istAt(date, x.at) > now - RESERVE_H * 3600e3);
+    // The owner's own footage is not in the day plan: while a clip is due that day (ownerDue) its place is kept too.
+    if (ownerDue && slot !== 'owner' && !onFb('owner') && FB_RANK.indexOf('owner') < mine && istAt(date, REEL_AT.owner) > now - RESERVE_H * 3600e3) better.push({ slot: 'owner' });
     if (already.length >= max) return { post: false, at: null, why: `${slot}: Facebook already has ${already.length} Reels for ${date} (max ${max} a day)` };
     if (already.length + better.length >= max) {
       return { post: false, at: null, why: `${slot}: Facebook's ${max} Reels for ${date} are kept for better formats (${[...already.map((p) => p.slot), ...better.map((x) => x.slot)].join(', ')})` };
@@ -715,7 +721,14 @@ async function main() {
     const inputs = loadInputs(opt('--root') || '.');
     const pub = path.join(opt('--root') || '.', opt('--published') || 'automation/published.md');
     const posted = fs.existsSync(pub) ? fbPosted(fs.readFileSync(pub, 'utf8')) : [];
-    const d = fbDecision({ date: opt('--date') || istToday(), slot: opt('--slot'), festivalDate: opt('--festival-date') || null, now: opt('--now') ? Date.parse(opt('--now')) : Date.now(), inputs, posted, at: opt('--at') || null });
+    const day = opt('--date') || istToday();
+    let ownerDue = false;
+    try {
+      const o = await import('./owner-footage.mjs');
+      const read = (f) => { const p = path.join(opt('--root') || '.', f); return fs.existsSync(p) ? fs.readFileSync(p, 'utf8') : ''; };
+      ownerDue = o.nextClip(o.loadPlan(), { day, log: read('automation/log.md'), pub: read('automation/published.md'), skip: read('automation/owner-footage-skip.txt') }).go;
+    } catch (e) { console.error(`owner footage not checked: ${e.message}`); }
+    const d = fbDecision({ date: day, slot: opt('--slot'), ownerDue, festivalDate: opt('--festival-date') || null, now: opt('--now') ? Date.parse(opt('--now')) : Date.now(), inputs, posted, at: opt('--at') || null });
     console.error(`facebook: ${d.why}`);
     console.log(d.post ? `--fb-at ${d.at}` : '--no-fb');
     return 0;

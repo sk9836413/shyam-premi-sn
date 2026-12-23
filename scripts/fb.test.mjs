@@ -24,6 +24,9 @@ const at = (date, hm) => istAt(date, hm);
 // These tests pin the placement mechanism at the 90-minute gap they were written for (owner, 13 Nov 2026); the
 // production gap is GAP_MIN (30 min from 11 Dec 2026, every Short on Facebook again) and is tested on its own below.
 process.env.SPS_FB_GAP_MIN = '90';
+// the spacing and feed tests were written for every Short + the long video on Facebook (before 23 Dec 2026)
+process.env.SPS_FB_MAX_REELS = '0';
+process.env.SPS_FB_LONG = 'on';
 const NO_CAP = { SPS_FB_MAX_REELS: '0', SPS_FB_GAP_MIN: '90' }; // spacing tests written before the 3-a-day cap (9 Dec 2026)
 const CAP3 = { SPS_FB_MAX_REELS: '3', SPS_FB_GAP_MIN: '90' }; // the 3-a-day cap (9-11 Dec 2026), still available by env
 
@@ -491,9 +494,9 @@ describe('Facebook cap by env (SPS_FB_MAX_REELS=3, the 9-11 Dec 2026 rule): at m
     `- ${date}-${s}-x${n} | claim: ${date} ${s} by run ${n} at ${new Date(at(date, '06:00') + n * 3600e3).toISOString()}`,
     `- ${date}-${s}-x${n} | youtube: https://youtube.com/shorts/${n} | social: fb: https://www.facebook.com/reel/${n}`]).flat().join('\n');
   test('the default and the order (owner, 11 Dec 2026: "same count instagram facebook youtube chalu karo")', () => {
-    assert.equal(FB_MAX_REELS, 0, 'no cap: every Short is a Facebook Reel');
+    assert.equal(FB_MAX_REELS, 1, 'one Reel a day (owner, 23 Dec 2026)');
     assert.equal(GAP_MIN, 30);
-    assert.deepEqual(FB_RANK.slice(0, 5), ['status', 'eve', 'statusday', 'owner', 'jab']);
+    assert.deepEqual(FB_RANK.slice(0, 5), ['status', 'eve', 'owner', 'statusday', 'jab']);
   });
   test('three Reels already on Facebook for the date: the fourth Short stays off Facebook (YouTube + Instagram only)', () => {
     const posted = fbPosted(md('2026-12-10', ['morning', 'jab', 'facts']));
@@ -522,5 +525,24 @@ describe('Facebook cap by env (SPS_FB_MAX_REELS=3, the 9-11 Dec 2026 rule): at m
   test('SPS_FB_MAX_REELS=0 turns the cap off (every Short a Reel, as from 13 Nov to 9 Dec 2026)', () => {
     const posted = fbPosted(md('2026-12-10', ['morning', 'jab', 'facts']));
     assert.equal(fbDecision({ date: '2026-12-10', slot: 'evening', now: at('2026-12-10', '12:00'), inputs: i, posted, env: NO_CAP }).post, true);
+  });
+});
+
+describe('one Facebook video a day (owner, 23 Dec 2026)', () => {
+  const i = synth([]);
+  const go = (slot, hm, o = {}) => fbDecision({ date: '2026-12-10', slot, now: at('2026-12-10', hm), inputs: i, posted: [], env: {}, ...o });
+  test("the owner's footage gets the place while a clip is due; nothing else does", () => {
+    for (const v of fbDay('2026-12-10', i).videos) assert.equal(go(v.slot, '00:10', { ownerDue: true }).post, false, v.slot);
+    assert.equal(go('owner', '00:10', { ownerDue: true }).post, true);
+  });
+  test('no owner clip, or it failed (3 h past): exactly one planned Short goes out', () => {
+    const slots = fbDay('2026-12-10', i).videos.map((v) => v.slot);
+    assert.equal(slots.filter((s) => go(s, '00:10').post).length, 1);
+    assert.ok(slots.some((s) => go(s, '10:30', { ownerDue: true }).post));
+  });
+  test('a second Reel and the long video stay off Facebook', () => {
+    const posted = [{ slug: 'x', date: '2026-12-10', slot: 'owner', at: at('2026-12-10', '07:15') }];
+    assert.equal(go('morning', '12:00', { posted }).post, false);
+    assert.equal(go('long', '10:00').post, false);
   });
 });

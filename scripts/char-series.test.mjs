@@ -206,8 +206,8 @@ describe('the character Short rules (scripts/char-rules.mjs)', () => {
 });
 
 describe('same count on YouTube, Instagram and Facebook (owner, 11 Dec 2026: "same count instagram facebook youtube chalu karo")', () => {
-  test('no Facebook cap by default: every planned Short of a day is a Facebook Reel, at least GAP_MIN (30) apart', () => {
-    assert.equal(FB_MAX_REELS, 0);
+  test('the Facebook cap off (SPS_FB_MAX_REELS=0): every planned Short of a day is a Facebook Reel, at least GAP_MIN (30) apart', () => {
+    assert.equal(FB_MAX_REELS, 1); // one a day from 23 Dec 2026; the plan still lists every Short
     assert.equal(GAP_MIN, 30);
     const i = loadInputs('.');
     for (const d of ['2026-12-13', '2026-12-15', '2026-12-16']) {
@@ -217,14 +217,14 @@ describe('same count on YouTube, Instagram and Facebook (owner, 11 Dec 2026: "sa
       const mins = fb.map((v) => Number(v.at.slice(0, 2)) * 60 + Number(v.at.slice(3, 5))).sort((a, b) => a - b);
       mins.slice(1).forEach((m, k) => assert.ok(m - mins[k] >= GAP_MIN, `${d}: ${fb.map((v) => v.slot + ' ' + v.at).join(', ')}`));
       for (const v of fb) {
-        const r = fbDecision({ date: d, slot: v.slot, now: istAt(addDays(d, -1), '19:00'), inputs: i, posted: [], env: {} });
+        const r = fbDecision({ date: d, slot: v.slot, now: istAt(addDays(d, -1), '19:00'), inputs: i, posted: [], env: { SPS_FB_MAX_REELS: '0' } });
         assert.equal(r.post, true, `${d} ${v.slot}: ${r.why}`);
       }
     }
   });
   test('a daily darshan Short (not in the day plan) goes to Facebook too, near its own time', () => {
     const i = loadInputs('.');
-    const r = fbDecision({ date: '2026-12-15', slot: 'shyamkripa', now: istAt('2026-12-14', '19:00'), inputs: i, posted: [], at: '07:00', env: {} });
+    const r = fbDecision({ date: '2026-12-15', slot: 'shyamkripa', now: istAt('2026-12-14', '19:00'), inputs: i, posted: [], at: '07:00', env: { SPS_FB_MAX_REELS: '0' } });
     assert.equal(r.post, true, r.why);
   });
 });
