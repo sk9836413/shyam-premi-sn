@@ -44,6 +44,7 @@ import { IG_TAGS_MAX, checkFbCaption, cleanSocial, fbPhotoCaption, fbSubject, ig
 import { cardHtml, imageSize, renderCards } from './photo-cards.mjs';
 import { photosFor, FOOTAGE } from './real-photos.mjs';
 import { KHATU_DARSHAN_PROMPT, KHATU_PLACE_CLAIM, SHYAM_REAL_SLUG, focusCss, shyamStills } from './shyam-darshan.mjs';
+import { usedPictures } from './daily-darshan.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const STATE = path.join(ROOT, 'automation', 'photos');
@@ -246,12 +247,15 @@ export const ownerBankFiles = (key) => bankFiles(key).filter((f) => {
 /** The Shyam Baba picture of the vichar card (post 2): the owner's own mailed pictures and his real pandal stills take
  *  turns (least used first, his mailed one on a tie), else the Khatu AI bank, else none (the quote card alone). */
 export function vicharPicture(h, date) {
-  const own = pickBank(['khatu'], h, ownerBankFiles);
+  // Never a picture an earlier post or a Short already showed (owner, 23 Dec 2026): with none left, the quote card alone.
+  const shown = new Set(['shyamdaily', 'ranisati', 'dhandhan'].flatMap((x) => [...usedPictures(x, date)]));
+  const fresh = (f) => !h.photo[f] && !shown.has(path.basename(f).replace(/\.jpe?g$/i, ''));
+  const only = (list) => (key) => list(key).filter(fresh);
+  const own = pickBank(['khatu'], h, only(ownerBankFiles));
+  if (own) return { templeName: 'Shyam Baba', bank: own };
   const real = shyamStills().length ? pandalPost(h, `${date}-2`) : null;
-  const used = (f) => h.photo[f] || 0;
-  if (own && (!real?.photos.length || used(own) <= used(real.photos[0].file))) return { templeName: 'Shyam Baba', bank: own };
-  if (real?.photos.length) return real;
-  const bank = pickBank(['khatu'], h);
+  if (real?.photos.length && fresh(real.photos[0].file)) return real;
+  const bank = pickBank(['khatu'], h, only(bankFiles));
   return bank ? { templeName: 'Shyam Baba', bank } : {};
 }
 
