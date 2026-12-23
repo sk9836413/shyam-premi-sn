@@ -1,0 +1,90 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "illustrated",
+  "release": "2026-12-24",
+  "publish_at": "17:00",
+  "topic": "ramayan-26-bharat-ka-man",
+  "slug": "2026-12-24-facts-ramayan-26-bharat-ka-man",
+  "title": "Bharat ji ka man",
+  "kicker": "Ramayan Tathya 26/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Ram",
+  "style": "warm hand-drawn illustration, clean outlines, soft sunset light, expressive faces, traditional Indian setting, devotional mood, no text, no letters, no writing",
+  "hook": "Ram ne Hanuman ji ko kyon bheja?",
+  "cover": "भरत जी का मन",
+  "cover_lines": ["हनुमान जी को", "आगे क्यों भेजा?"],
+  "source": "Valmiki Ramayan, Yuddha Kand, Sarga 128",
+  "deity": "Shri Ram / Bharat ji / Hanuman ji",
+  "summary": "Ramayan Tathya 26/60: Ayodhya lautne se pehle Shri Ram ne Hanuman ji ko aage bhejkar Bharat ji ka man jaanna chaha (Yuddha Kand)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Hanuman ji in his traditional vanara form, orange-vermilion body, golden mukut, gada on shoulder, clean-shaven vanara face, no beard, looking ahead with a devoted attentive gaze, soft sunset sky behind, respectful framing, no text",
+      "tts": "अयोध्या लौटने से पहले श्री राम ने हनुमान जी को क्यों भेजा?",
+      "sub": "Ayodhya lautne se pehle Shri Ram ne Hanuman ji ko kyon bheja?",
+      "motion": "in",
+      "animate": "a soft breeze moves the sunset clouds"
+    },
+    {
+      "beat": "fact",
+      "prompt": "dark blue-complexioned Shri Ram with yellow pitambar and golden mukut seated in the Pushpak Vimana, calling Hanuman ji, clean-shaven vanara face, no beard, to come forward, Mata Sita and Lakshman ji beside him, evening sky, respectful framing, no text",
+      "tts": "लौटते समय श्री राम ने हनुमान जी को आगे भेजा।",
+      "sub": "Lautte samay Shri Ram ne Hanuman ji ko aage bheja.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "dark blue-complexioned Shri Ram with yellow pitambar and golden mukut speaking gently to Hanuman ji, clean-shaven vanara face, no beard, who listens with folded hands, soft golden evening light, respectful framing, no text",
+      "tts": "उन्होंने कहा, भरत के चेहरे और बातों से उनका मन समझना।",
+      "sub": "Unhone kaha, Bharat ke chehre aur baaton se unka man samajhna.",
+      "motion": "in",
+      "mood": "calm"
+    },
+    {
+      "beat": "fact",
+      "prompt": "Bharat ji in simple ascetic dress with a jata mukut, sitting calmly at Nandigram in front of the sandals (Padukas) of dark blue-complexioned Shri Ram, a gentle noble expression, warm sunset light, respectful framing, no text",
+      "tts": "यदि भरत स्वयं राज्य चाहते हों, तो वही पूरी पृथ्वी पर शासन करें।",
+      "sub": "Yadi Bharat swayam rajya chahte hon, to woh hi poori prithvi par shasan karein.",
+      "motion": "in",
+      "mood": "emotional",
+      "animate": "the diya flame beside the Padukas flickers softly"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Yuddha Kand, Sarga 128",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के युद्धकांड में है।",
+      "sub": "Valmiki Ramayan, Yuddha Kand, Sarga 128",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "a brass diya with a steady flame beside a pair of folded hands and white lotus flowers, serene devotional mood, soft divine light, no text, no letters, no writing",
+      "tts": "अपनों की खुशी के आगे राज्य भी छोटा है।",
+      "sub": "Apno ki khushi ke aage rajya bhi chhota hai.",
+      "motion": "in",
+      "animate": "the diya flame flickers softly"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री राम! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Shri Ram! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Valmiki Ramayan, Yuddha Kand: Rama tells Hanuman to go ahead to Ayodhya and learn Bharata's mind. The heritage.iitk.ac.in page 6.128.15 (read with the repo's verse command) says everything about Bharata's intention is to be ascertained truly by his facial colour, expression and speech; 6.128.16 asks whose mind would not be tempted by the father's and grandfather's kingdom; 6.128.17 says that if the glorious Bharata himself wants the kingdom, let him rule the entire earth (Tirupati translation). The valmikiramayan.net edition numbers the same passage 6-125-14 to 6-125-18 (its 6-125-17: 'if the illustrious Bharata is longing for it himself, let Bharata rule the entire kingdom'), a different sarga numbering from the IITK text, which the item's source line follows.",
+      "source": "Valmiki Ramayan, Yuddha Kand, Sarga 128",
+      "sources": ["https://heritage.iitk.ac.in/VRAM/6.128.17", "https://www.valmikiramayan.net/utf8/yuddha/sarga125/yuddhaitrans125.htm"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 26/60: Bharat ji ka man | रामायण तथ्य 26: भरत जी का मन #Shorts",
+  "youtube_description": "Ramayan Tathya 26/60: Ayodhya lautne se pehle Shri Ram ne Hanuman ji ko kyon bheja?\nValmiki Ramayan ke anusaar Shri Ram ne Hanuman ji ko aage bheja, taaki woh Bharat ji ke chehre aur baaton se unka man samjhein. Shri Ram ne kaha, yadi Bharat swayam rajya chahte hon, to woh hi poori prithvi par shasan karein.\nवाल्मीकि रामायण, युद्धकांड: श्री राम, भरत जी और हनुमान जी।\nSource: Valmiki Ramayan, Yuddha Kand, Sarga 128\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Shri Ram 🙏\n#ramayan #facts #hanumanji",
+  "youtube_tags": "Bharat ji ka man, भरत जी का मन, Shri Ram, श्री राम, Hanuman ji, हनुमान जी, Bharat, Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, युद्धकांड, Yuddha Kand, Ramayan Tathya",
+  "instagram_caption": "Ayodhya lautne se pehle Shri Ram ne Hanuman ji ko kyon bheja? Valmiki Ramayan ke anusaar unhone Hanuman ji se kaha ki Bharat ke chehre aur baaton se unka man samajhna. Yadi Bharat swayam rajya chahte hon, to woh hi poori prithvi par shasan karein (Yuddha Kand, Sarga 128). Aapko Bharat ji ka kaun sa gun sabse badhkar lagta hai?\n#Ramayan #JaiShreeRam #HanumanJi #RamayanFacts",
+  "facebook_caption": "जय श्री राम 🙏 अयोध्या लौटने से पहले श्री राम ने हनुमान जी को क्यों भेजा?\nवाल्मीकि रामायण, युद्धकांड का प्रसंग।\nValmiki Ramayan, Yuddha Kand, Sarga 128.\n#HanumanJi #JaiHanuman #Bhakti"
+}
