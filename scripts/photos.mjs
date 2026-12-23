@@ -218,7 +218,9 @@ const rel = (f) => path.relative(ROOT, f).split(path.sep).join('/');
 
 function pickTemple(list, h, date, avoid = [], minPhotos = 1) {
   const pool = list.filter((t) => !avoid.includes(t.slug) && t.photos.length >= minPhotos);
-  return pool.sort((a, b) => (h.temple[a.slug] || '0').localeCompare(h.temple[b.slug] || '0') || (hash(date + a.slug) - hash(date + b.slug)))[0];
+  // a temple with a photo never posted yet comes first (owner, 23 Dec 2026: no photo twice)
+  const old = (t) => (t.photos || []).length > 0 && t.photos.every((x) => h.photo[rel(x.file)]);
+  return pool.sort((a, b) => Number(old(a)) - Number(old(b)) || (h.temple[a.slug] || '0').localeCompare(h.temple[b.slug] || '0') || (hash(date + a.slug) - hash(date + b.slug)))[0];
 }
 function pickPhotos(t, h, date, n) {
   return [...t.photos].sort((a, b) => (h.photo[rel(a.file)] || 0) - (h.photo[rel(b.file)] || 0) || hash(date + a.file) - hash(date + b.file)).slice(0, n);
@@ -386,7 +388,7 @@ export function plan(date, slots = [1, 2, 3, 4]) {
       const i = quoteIndex(date, qs.length);
       posts.push({ ...base, kind: 'vichar', quote: i, quoteText: qs[i], ...vicharPicture(h, date), write: ['caption', 'hashtags'] });
     } else if (n === 3) {
-      const t = recentVideoTemple(date, list.filter((x) => !used.includes(x.slug) && (h.temple[x.slug] || '0') < addDays(date, -21)))
+      const t = recentVideoTemple(date, list.filter((x) => !used.includes(x.slug) && (h.temple[x.slug] || '0') < addDays(date, -21) && (x.photos || []).some((y) => !h.photo[rel(y.file)])))
         || pickTemple(inCats.length > 1 ? inCats : list, h, date, used, 3) || pickTemple(list, h, date, used, 2);
       used.push(t.slug);
       posts.push({ ...base, kind: 'facts', temple: t.slug, templeName: t.name, category: t.category, photos: pickPhotos(t, h, date, 4).map(photoInfo), write: ['title', 'line', 'facts', 'sources', 'caption', 'hashtags'] });
