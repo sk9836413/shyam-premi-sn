@@ -1,0 +1,21 @@
+{
+  "temple": "shirdi-sai-baba",
+  "name": "shirdi-sai-baba",
+  "searched": "2026-12-23",
+  "candidates": 0,
+  "usable": 0,
+  "saved": 0,
+  "rejected": {},
+  "openverse": {
+    "query": "shirdi-sai-baba",
+    "results": 2,
+    "result_count": 2,
+    "usable": 0,
+    "rejected": {
+      "title does not name the temple": 1,
+      "title does not name a temple building": 1
+    },
+    "saved": 0
+  },
+  "files": []
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "2026-12-23-evening-shirdi-sai-baba-emotional",
+  "title": "Shirdi Sai Baba Darshan",
+  "kicker": "Shirdi · Maharashtra",
+  "playlist": "Vishnu ji aur Krishna ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "hook_style": "emotional",
+  "temple": "shirdi-sai-baba",
+  "deity": "sai-baba",
+  "hook": "Sab chhod dein, Sai Baba nahi",
+  "cover": "शिरडी साईं बाबा",
+  "scenes": [
+    {
+      "prompt": "Close-up of Shirdi Sai Baba, an elderly kind saint in a plain white kafni and a white head cloth, calm gentle eyes, sitting serenely in a dark sanctum lit only by many small brass diyas, marigold garland, deep shadows, warm golden glow, centred",
+      "tts": "सब साथ छोड़ दें… पर साईं बाबा नहीं छोड़ते।",
+      "sub": "Sab saath chhod dein… par Sai Baba nahi chhodte.",
+      "mood": "emotional",
+      "motion": "in",
+      "deity": true,
+      "hero": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the diya flames flicker softly and the warm golden glow gently pulses",
+      "video": "clips/0.mp4"
+    },
+    {
+      "prompt": "Shirdi Sai Baba temple in Maharashtra at dusk, a quiet courtyard with a white marble shrine, small brass diyas glowing along the steps, marigold petals on the ground, calm and devotional, no crowd",
+      "tts": "महाराष्ट्र का शिरडी धाम। यहाँ साईं बाबा का मंदिर है।",
+      "sub": "Maharashtra ka Shirdi Dham. Yahan Sai Baba ka mandir hai.",
+      "motion": "pan",
+      "animate": "the diya flames flicker softly, a few marigold petals drift slowly, the warm glow gently pulses",
+      "video": "clips/1.mp4"
+    },
+    {
+      "prompt": "A devotee woman with folded hands and closed eyes sitting before a brass diya and a small Sai Baba photo-style murti in a dark temple, soft golden light on her face, tears of relief, quiet and peaceful, small diyas glowing around",
+      "tts": "थके मन से एक दीया जलाओ… और कहो, श्रद्धा और सबूरी।",
+      "sub": "Thake man se ek diya jalao… aur kaho, Shraddha aur Saburi.",
+      "mood": "emotional",
+      "motion": "in",
+      "animate": "the diya flames flicker softly, a thin line of incense smoke rises slowly, the woman breathes gently",
+      "video": "clips/2.mp4"
+    },
+    {
+      "endcard": true,
+      "tts": "ॐ साईं नमो नमः! अच्छा लगे तो लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें। जय साईं बाबा!",
+      "sub": "Om Sai Namo Namah! Achha lage to Like, Share aur Shyam Premi SN ko Subscribe karein. Jai Sai Baba!"
+    }
+  ],
+  "youtube_title": "Sab Chhode Sai Baba Shirdi Darshan | सब छोड़ें, साईं बाबा शिरडी दर्शन #Shorts",
+  "youtube_description": "Shirdi Sai Baba Darshan, Shirdi, Maharashtra: jab koi saath na de, Sai Baba par bharosa. Shraddha aur Saburi ka sandesh.\nशिरडी साईं बाबा दर्शन। जब कोई साथ न दे, तब साईं बाबा पर भरोसा 🙏\nॐ साईं नमो नमः, जय साईं बाबा।\nJai Shree Shyam 🙏\nYeh sabhi drishya AI se bani sanketik chitra hain.\nVideo pasand aaye to like, share aur subscribe karein.\n#SaiBaba #Shirdi #OmSaiRam #SaiBabaDarshan",
+  "youtube_tags": "Sai Baba, साईं बाबा, Shirdi Sai Baba, शिरडी साईं बाबा, Shirdi darshan, शिरडी दर्शन, Sai Baba mandir, साईं मंदिर, Shirdi Maharashtra, Om Sai Ram, Shraddha Saburi, Jai Sai Baba",
+  "instagram_caption": "Sab saath chhod dein… par Sai Baba nahi chhodte 🙏 Shirdi ka Sai Dham.\nThake man se ek diya jalaiye, Shraddha aur Saburi rakhiye.\nKya aapne kabhi Shirdi ke darshan kiye hain?\n#SaiBaba #Shirdi #OmSaiRam #SaiBabaDarshan #Maharashtra",
+  "facebook_caption": "ॐ साईं राम 🙏 जब मन थक जाए, तब आप किस मंदिर में जाकर सुकून पाते हैं?\nमहाराष्ट्र के शिरडी में साईं बाबा के दर्शन, श्रद्धा और सबूरी का संदेश।\n#SaiBaba #Shirdi #OmSaiRam",
+  "music": {
+    "id": "cc-veena-kiravani-tanam",
+    "mood": "emotional",
+    "title": "Veena tanam in Kiravani (L. Ramakrishnan)",
+    "licence": "Public Domain Dedication (excerpt, loudness-normalised; Internet Archive)",
+    "licence_url": "https://creativecommons.org/licenses/publicdomain/",
+    "attribution": null,
+    "reused": false
+  }
+}
