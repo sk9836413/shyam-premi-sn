@@ -1,0 +1,34 @@
+# Read-only: what a Kaggle GPU session of this repo is doing (state, GPU hours left, the end of its log so far).
+name: Kaggle status
+on:
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Kernel slot (leela, evening, facts, darshan ...)'
+        default: leela
+      second:
+        description: The session runs on the second account (only the 23 Dec 2026 sample does)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      KAGGLE_API_TOKEN: ${{ inputs.second && secrets.KAGGLE_API_TOKEN_2 || secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USER: ${{ inputs.second && secrets.KAGGLE_USER_2 || '' }}
+      SPS_SLOT: ${{ inputs.slot }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q 'kaggle>=2.2' six
+      - name: State
+        run: |
+          node animate/kaggle.mjs quota || true
+          node animate/kaggle.mjs status || true
+          SPS_SLOT="frames-$SPS_SLOT" node animate/kaggle.mjs status || true
+          u="$KAGGLE_USER"; [ -n "$u" ] || u=$(kaggle kernels list --mine --csv --page-size 1 | sed -n 2p | cut -d/ -f1)
+          mkdir -p o; timeout 90 kaggle kernels output "$u/sps-animate-$SPS_SLOT" -p o > /dev/null 2>&1 || echo "no output yet"
+          ls -la o | tail -15
+          f=$(ls o/*.log 2>/dev/null | head -1); [ -n "$f" ] && tail -c 5000 "$f" | tr -d '\r' | sed "s/$u/<account>/g" | tail -40 || true
