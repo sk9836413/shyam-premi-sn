@@ -515,13 +515,19 @@ def gemini_prepass(items, plans, tmp, G=None):
                 if not m2 and c2 <= GEMINI_MAX_CER:
                     pieces[i], heard, miss, ce = alt, h2, m2, c2
             checks.append({"i": i, "cer": ce, "missed": miss})
+            if (miss or ce > GEMINI_MAX_CER) and i == len(items) - 1 and len(idx) > 3 and len(items[i]["text"]) <= 24:
+                # the closing jaikara ("जय श्री श्याम!") alone failed: only it is said by the usual voice, like a crowd's
+                # answer; the story keeps its teller (23 Dec 2026: this one line had thrown whole stories back to edge-tts)
+                del pieces[i]
+                checks.pop()
+                continue
             if miss or ce > GEMINI_MAX_CER:
                 raise G.Unavailable(f"line {i}: {'missed ' + ', '.join(miss) if miss else f'CER {ce}'} (heard: {heard[:60]})")
         tempo = float(prof.get("tempo") or 1.0)
         if abs(tempo - 1.0) > 0.01:  # e.g. the facts narrator: Gemini tells it ~30 % slower than edge-tts
             pieces = {i: _tempo(x, tempo) for i, x in pieces.items()}
         out.update(pieces)
-        report["roles"][r] = {"engine": f"gemini {prof['voice']}", "model": model, "lines": len(idx), "requests": len(chunks),
+        report["roles"][r] = {"engine": f"gemini {prof['voice']}", "model": model, "lines": len([i for i in idx if i in pieces]), "requests": len(chunks),
                               "mean_cer": round(sum(ch["cer"] for ch in checks) / len(checks), 4)}
 
     # the role with the most lines first: when the day's free requests run short, the lead characters get them

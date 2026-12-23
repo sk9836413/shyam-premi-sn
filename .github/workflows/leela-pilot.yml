@@ -89,6 +89,7 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           gh run download "${{ inputs.reuse }}" -n leela-video -D "$W"
+          rm -f "$W"/images/*.check.json  # sample only, never posted: the story's own pictures instead of the stand-ins
           cp story/leela/pilot-1.json "$W/scenes.json"
           node -e 'const fs=require("fs"),f=process.argv[1],s=JSON.parse(fs.readFileSync(f));s.scenes.forEach((x,i)=>{if(fs.existsSync(`${process.argv[2]}/clips/${i}.mp4`))x.video=`clips/${i}.mp4`});fs.writeFileSync(f,JSON.stringify(s,null,1))' "$W/scenes.json" "$W"
           ls -R "$W" | head -30
