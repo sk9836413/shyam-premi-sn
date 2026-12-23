@@ -1014,3 +1014,4 @@
 - 2026-12-23-darshanremix-shyam-dadi-darshan | youtube: https://youtube.com/shorts/n9Kt4Qz7t40 (public now) | daily darshan Short (darshanremix), made 23 Dec 13:58 IST | social: fb: https://www.facebook.com/reel/1196690086197624 | ig: skipped (not one of the 3 daily Instagram Reels (darshan remix, tathya, bhakt kahani; owner 21 Dec 2026))
 - 2026-12-24-kahani-10-phal-wali | claim: 2026-12-24 kahani by run 51277207748.1 at 2026-12-23T09:27:54.702Z
 - 2026-12-24-kahani-10-phal-wali | youtube: https://youtube.com/shorts/aSG0Oy4ie8w (public at 2026-12-24T05:30:00.000Z) | facts kahani/3d, 58 s, made 23 Dec 14:58 IST | social: fb: https://www.facebook.com/reel/1710126947281962 (scheduled 2026-12-24T12:30:00.000Z) | ig: pending 2026-12-24T14:57:00.000Z
+- 2026-12-24-owner-bholenath-baidyanath-dham-darshan-15 | claim: 2026-12-24 owner by run 51341614466.1 at 2026-12-23T13:17:43.501Z
