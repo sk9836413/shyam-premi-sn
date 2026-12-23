@@ -221,7 +221,7 @@ export function igSlots(day) {
   return [
     { key: 'darshan', at: at(6, 30 + (dayHash(`${day}m`) % 61)), kinds: ['darshanremix', 'owner', 'status', 'statusday'] },
     { key: 'tathya', at: at(12, dayHash(`${day}t`) % 61), kinds: ['facts'] },
-    { key: 'bhakt', at: at(19, dayHash(`${day}e`) % 91), kinds: ['kahani', 'jab'] },
+    { key: 'bhakt', at: at(19, dayHash(`${day}e`) % 91), kinds: ['leela', 'kahani', 'jab', 'chintu', 'kaka'] },
   ];
 }
 /** The slot of a Short (its kind's slot on the day of `base`, epoch ms), at least 15 min after `now`; else null. */
@@ -264,9 +264,22 @@ export const IG_PAUSE_EXEMPT = new Set(['darshanremix', 'facts']);
 export const IG_ORIGINAL_FROM = Date.parse('2026-12-23T00:00:00+05:30');
 export const IG_ORIGINAL_UNTIL = Infinity;
 export const igOriginalOnly = (now = Date.now()) => now >= IG_ORIGINAL_FROM && now < IG_ORIGINAL_UNTIL;
-export const igPaused = (slug, now = Date.now()) => (igOriginalOnly(now) ? igKind(slug) !== 'owner'
+/**
+ * AI again on Instagram (owner, 23 Dec 2026, later the same day: "ai se dalo lekin repeat images mat karo"): only the story
+ * series with their own characters (of 11 such Reels from 15 to 23 Dec, 9 stayed; the darshan, status and Sawaal Reels were
+ * the flagged ones), one a day in the evening slot, and only a Short that passed the picture lock (scripts/picture-prints.mjs
+ * leaves `picture_prints` in its spec; no lock, no Instagram).
+ */
+export const IG_STORY_KINDS = new Set(['leela', 'kahani', 'jab', 'chintu', 'kaka']);
+export function igStoryOk(slug, spec = null) {
+  if (!IG_STORY_KINDS.has(igKind(slug))) return false;
+  let s = spec;
+  if (!s) { try { s = JSON.parse(fs.readFileSync(new URL(`../story/published/${slug}.json`, import.meta.url), 'utf8')); } catch { return false; } }
+  return Array.isArray(s.picture_prints) && s.picture_prints.length > 0;
+}
+export const igPaused = (slug, now = Date.now(), spec = null) => (igOriginalOnly(now) ? igKind(slug) !== 'owner' && !igStoryOk(slug, spec)
   : IG_PAUSED.test(String(slug || '')) && !IG_PAUSE_EXEMPT.has(igKind(slug)));
-export const IG_PAUSE_NOTE = 'paused by the owner on 23 Dec 2026: only the owner\'s real footage goes to Instagram until the account review';
+export const IG_PAUSE_NOTE = 'paused by the owner on 23 Dec 2026: only the owner\'s real footage and the story series without a repeated picture go to Instagram';
 
 /** Queued Instagram posts in published.md: [{ slug, at, attempts }] not yet published or given up. */
 export function igQueue(text) {
@@ -581,7 +594,7 @@ async function shortUnsafe({ video, spec, videoUrl, publishAt, fbAt, igAt, noFb 
     }));
   }
   // Instagram 2-a-day plan (IG_PLAN_FROM): queued for its day's morning or evening slot, never posted straight away
-  if (plan.ig === 'reel' && !igPaused(spec.slug)) {
+  if (plan.ig === 'reel' && !igPaused(spec.slug, Date.now(), spec)) {
     const base = istAt(publishAt) || Date.now();
     if (inPlan(base)) {
       const slot = spec.ig_trial ? null : igSlotFor(base, Date.now(), spec.slug);
@@ -590,7 +603,7 @@ async function shortUnsafe({ video, spec, videoUrl, publishAt, fbAt, igAt, noFb 
       plan.igWhy = spec.ig_trial ? 'no trial Reels (owner, 21 Dec 2026: no duplicate posts)' : slot ? null : 'not one of the 3 daily Instagram Reels (darshan remix, tathya, bhakt kahani; owner 21 Dec 2026)';
     }
   }
-  const igOff = igPaused(spec.slug);
+  const igOff = igPaused(spec.slug, Date.now(), spec);
   const igDup = !igOff && plan.ig === 'reel' && env.IG_USER_ID ? await orNull(igExisting(text.instagram)) : null;
   if (igOff && plan.ig === 'reel') r.instagram = { skipped: IG_PAUSE_NOTE };
   else if (plan.igWhy) r.instagram = { skipped: plan.igWhy };

@@ -290,3 +290,15 @@ describe('Instagram 2-a-day plan and clean captions (owner, 21 Dec 2026: the fam
     assert.equal(m.captionQuestion('a\nKya aap gaye hain?\n#x'), 'Kya aap gaye hain?');
   });
 });
+
+test('Instagram takes the AI story series again, only with the picture lock; darshan, status and Sawaal stay off', async () => {
+  const meta = await import('./meta.mjs');
+  const now = Date.parse('2026-12-26T12:00:00+05:30');
+  const locked = { picture_prints: ['0123456789abcdef'] };
+  for (const k of ['leela-01-x', 'kahani-10-x', 'jab-10-x', 'chintu-05-x']) {
+    assert.equal(meta.igPaused(`2026-12-26-${k}`, now, locked), false, k);
+    assert.equal(meta.igPaused(`2026-12-26-${k}`, now, { picture_prints: [] }), true, k);
+    assert.equal(meta.igPaused(`2026-12-26-${k}`, now), true, k);
+  }
+  for (const k of ['darshanremix-x', 'status-x', 'sawaal-12-x', 'facts-ramayan-28-x', 'evening-x']) assert.equal(meta.igPaused(`2026-12-26-${k}`, now, locked), true, k);
+});

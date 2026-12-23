@@ -47,8 +47,9 @@ are visible to anyone; never print or commit secrets or private data.
   30 Nov 2026; `scripts/daily-darshan.mjs`, STORY.md section 12; no sati disclaimer on them by the owner's decision, so
   they never mention the practice), Facebook Reels 90 min apart, the Kaggle GPU / Workers AI guards in `scripts/resource-budget.mjs`); never
   raise a cap yourself, change a cron or the scheduler, repo variables or secrets. No fake views, bots or engagement bait.
-- **Instagram: real footage only** from 23 Dec 2026 (owner: "AI Reels roko"; Instagram stopped recommending the account for
-  unoriginal content): `scripts/meta.mjs` igOriginalOnly, one `owner` clip a day, no AI Reel and no AI Story. Never resume without the owner.
+- **Instagram: the owner's real footage + ONE AI story a day** (owner, 23 Dec 2026: "ai se dalo lekin repeat images mat karo"): the
+  story series with their own characters (`scripts/meta.mjs` IG_STORY_KINDS), only with `picture_prints` in the spec (the no-repeat
+  lock); no darshan / status / Sawaal / facts Reel and no AI Story there (37 of 70 Reels were flagged 15-23 Dec).
   This overrides the 3-a-day Instagram plan below; YouTube goes on.
 - **Posters and hooks differ** (owner, 23 Dec 2026): `story/poster-styles.mjs` picks one of 8 designs and 8 colour sets by
   day and slot (never one template for all); `scripts/hook-repeat.mjs` refuses an opening used in the last 21 days; every
