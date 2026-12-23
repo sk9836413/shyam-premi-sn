@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-24",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "tirupati-balaji",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/tirupati-balaji/commons-golden-vimana-tirumala-ap-panoramio-2da14c.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-24T01:00:00.000Z",
+      "igAt": "2026-12-24T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-24-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Guruvar ka din Shri Vishnu ke naam.\nTirumala ke Shri Venkateswara, yaani Tirupati Balaji, ke mandir ka swarna vimana.\nजय श्री वेंकटेश, गोविंदा गोविंदा।\nPrabhu ka naam lekar din ki shuruaat karein.\nAapne Tirupati Balaji ke darshan kabhi kiye hain?\n\n📷 Photo: rajaraman sundaram, CC BY 3.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:GOLDEN_VIMANA_TIRUMALA_AP_-_panoramio.jpg\n\n#TirupatiBalaji #Venkateswara #Tirumala #Govinda #SuprabhatDarshan",
+      "fbCaption": "सुप्रभात 🙏 गोविंदा गोविंदा। क्या आपने कभी तिरुपति बालाजी के दर्शन किए हैं?\nगुरुवार का दिन श्री विष्णु को समर्पित है। तिरुमला के श्री वेंकटेश्वर मंदिर का स्वर्ण विमान।\n\n📷 Photo: rajaraman sundaram, CC BY 3.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:GOLDEN_VIMANA_TIRUMALA_AP_-_panoramio.jpg\n\n#TirupatiBalaji #Venkateswara #Govinda",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1651364073673223",
+        "scheduled": "2026-12-24T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-24T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": null,
+      "quote": 24,
+      "ai": false,
+      "bank": null,
+      "photos": [],
+      "source": "claude",
+      "fbAt": "2026-12-24T03:30:00.000Z",
+      "igAt": "2026-12-24T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-24-2-1.jpg"
+      ],
+      "caption": "Aaj ka vichar 🪔\nरहिमन देखि बड़ेन को, लघु न दीजिए डारि।\nजहाँ काम आवे सुई, कहा करे तरवारि॥ - रहीम\nMatlab: badi cheez ke liye chhoti cheez ko mat thukraiye. Jahan sui kaam aati hai, wahan talwar kuchh nahi kar sakti.\nHar insaan aur har chhota kaam apni jagah zaroori hai.\nAapne kabhi kisi chhoti si madad ya cheez ko badi zaroorat par kaam aate dekha hai?\n\n#JaiShreeShyam #KhatuShyam #AajKaVichar #Rahim #RahimKeDohe",
+      "fbCaption": "आज का विचार 🪔 आज आप इस विचार को अपने जीवन में कैसे उतारेंगे?\n“रहिमन देखि बड़ेन को, लघु न दीजिए डारि। जहाँ काम आवे सुई, कहा करे तरवारि॥” — रहीम\nBadi cheez ke liye chhoti cheez ko mat thukraiye. Jahan sui kaam aati hai, wahan talwar kuchh nahi kar sakti.\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1651364160339881",
+        "scheduled": "2026-12-24T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-24T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
