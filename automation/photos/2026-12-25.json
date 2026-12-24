@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-25",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "vaishno-devi",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/vaishno-devi/commons-maa-vaishno-devi-3-fb22f3.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-25T01:00:00.000Z",
+      "igAt": "2026-12-25T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-25-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Jai Mata Di.\nAaj Shukravar ki subah Mata Vaishno Devi ke darshan karein, Katra, Trikuta parvat.\nजय माता दी, मां सबके घर में सुख और शांति बनाए रखें।\nMaa ke naam se din ki shuruaat shant aur sundar hoti hai.\nAapne Maa Vaishno Devi ke darshan kab kiye the?\n\n📷 Photo: Erdeepakjangra, CC0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Maa_Vaishno_Devi_3.jpg\n\n#VaishnoDevi #JaiMataDi #MataRani #Katra #Suprabhat",
+      "fbCaption": "सुप्रभात 🙏 जय माता दी। क्या आपने कभी मां वैष्णो देवी के दर्शन किए हैं?\nत्रिकूट पर्वत पर कटरा के पास विराजमान मां के चरणों में आज की सुबह को प्रणाम।\nमां की कृपा सब पर बनी रहे।\n\n📷 Photo: Erdeepakjangra, CC0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Maa_Vaishno_Devi_3.jpg\n\n#VaishnoDevi #JaiMataDi #MataRani",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1652494563560174",
+        "scheduled": "2026-12-25T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-25T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": null,
+      "quote": 25,
+      "ai": false,
+      "bank": null,
+      "photos": [],
+      "source": "claude",
+      "fbAt": "2026-12-25T03:30:00.000Z",
+      "igAt": "2026-12-25T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-25-2-1.jpg"
+      ],
+      "caption": "Aaj ka vichar 🪔\nहोइहि सोइ जो राम रचि राखा।\n— रामचरितमानस (बालकांड)\nMatlab: jo Prabhu ne racha hai, wahi hoga. Apna karm karein aur chinta Prabhu par chhod dein.\nAapke jeevan mein kaunsa vichar mushkil samay mein aapko sahara deta hai?\n\n#AajKaVichar #KhatuShyam #JaiShreeShyam #Ramcharitmanas #Suvichar",
+      "fbCaption": "आज का विचार 🪔 यह विचार आपको किस अनुभव की याद दिलाता है?\n“होइहि सोइ जो राम रचि राखा।” — रामचरितमानस (बालकांड)\nJo Prabhu ne racha hai, wahi hoga. Apna karm karein aur chinta Prabhu par chhod dein.\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1652494610226836",
+        "scheduled": "2026-12-25T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-25T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
