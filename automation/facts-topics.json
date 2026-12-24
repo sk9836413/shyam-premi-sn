@@ -7590,6 +7590,91 @@
     "added": "2026-12-23"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-krishna-mathura-kyon-chhodi",
+   "p": 2,
+   "deity": "krishna",
+   "name": "Krishna aur Mathura",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "hook": "Krishna ne Mathura kyon chhodi?",
+   "hook_hi": "कृष्ण ने मथुरा क्यों छोड़ी?",
+   "angle": "Bhagavata Purana (Skandha 10, the Dwarka parva, adhyaya 50-51) and Harivamsha: Jarasandha ke baar-baar hamle se praja ki raksha ke liye Krishna ne Dwarka basaya. Ran chhodna yahan niti aur karuna ki kahani hai; no violence shown on screen, ends with bhakti.",
+   "cite": {
+    "work": "TODO: verify (likely Shrimad Bhagavata Purana, Skandha 10, adhyaya 50-51)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "mathura chhodi",
+    "dwarka basaya"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-24",
+    "refs": [
+     "https://youtube.com/shorts/KQY_sFAZoHw"
+    ],
+    "added": "2026-12-24"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-annapurna-rasoi-pehla-bhog",
+   "p": 2,
+   "deity": "devi",
+   "name": "Maa Annapurna",
+   "playlist": "Maa Durga aur Devi ki Kathayein",
+   "label": "tradition",
+   "hook": "Annapurna Maa ki rasoi ka niyam",
+   "hook_hi": "अन्नपूर्णा माँ की रसोई का नियम",
+   "angle": "Kashi ki parampara: Maa Annapurna ne bhiksha dene ka mahatva Mahadev ko samjhaya; isi se rasoi mein pehla bhog dusron ke liye rakhne ka bhaav aaya. Say 'मान्यता है' and 'parampara', never a fear line, never a claim that food is wasted otherwise.",
+   "cite": {
+    "work": "TODO: verify (likely Skanda Purana, Kashi Khand, Annapurna prasang)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "annapurna rasoi",
+    "pehla bhog"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-24",
+    "refs": [
+     "https://youtube.com/shorts/daXjQL1B2-4"
+    ],
+    "added": "2026-12-24"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-lok-kitne-kahan",
+   "p": 2,
+   "deity": "vishnu",
+   "name": "Saat Lok aur Patal",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "hook": "Lok kitne hain, aur kahan?",
+   "hook_hi": "लोक कितने हैं और कहाँ?",
+   "angle": "Bhagavata Purana Skandha 5 (the description of the worlds above and below the earth) and the Puranic list of lok: told as the scripture's own map of the worlds, not as a measured fact; the viewer's bhakti stays the point, with a closing line of Vishnu naam.",
+   "cite": {
+    "work": "TODO: verify (likely Shrimad Bhagavata Purana, Skandha 5, adhyaya 16-24)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "saat lok",
+    "patal lok"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-24",
+    "refs": [
+     "https://youtube.com/shorts/HFuV8ibEfJE"
+    ],
+    "added": "2026-12-24"
+   },
+   "status": "idea"
   }
  ]
 }

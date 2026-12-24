@@ -10,6 +10,46 @@ Which devotional Shorts are TRULY viral in India each week, and why (scripts/vir
 - Ideas go into the banks as "status": "idea" with a citation to verify (`node scripts/topic-banks.mjs promote`).
   Our own words only: titles and scripts of other channels are never copied.
 
+## Week of 2026-12-24
+
+Runs: 2026-12-18 daily, 2026-12-19 daily, 2026-12-20 daily, 2026-12-21 sweep, 2026-12-22 daily, 2026-12-23 daily, 2026-12-24 daily; quota used 2373 units (cap 900/day).
+
+### Top 10 truly viral references
+
+| # | Title | Channel | Views | x median | Age | Length | Hook | Format | Deity | Art / cover |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | [महाभारत युद्ध के बाद अर्जुन का रथ अचानक क्यों जल गया? 😱 श्रीकृष्ण ने ](https://youtube.com/shorts/4NxET-iSqrk) | Divya Ved Vaani | 14.8 L | 5934.2 | 6.1 d | 121 s | 😱 क्यों? | facts | krishna | illustrated: Krishna close-up smiling, no text, sunset glow |
+| 2 | [Krishna laye Radha ki payal🦚🪷 Radhe Radhe #krishnaradha #radheradhe ](https://youtube.com/shorts/QRjwrF32BOc) | Nature Se Relax | 99.4 L | 4809.4 | 6.6 d | 15 s | name / plain | other | krishna | cinematic: triptych: Radha seated on a rock by water, Krishn |
+| 3 | [Ja Par Kripa Ram Ki Hoi 🙏 Hanuman Ji Ki Adbhut Bhakti / Underwater Ra](https://youtube.com/shorts/CbIUxSEK4ic) | Cinematic Time Machine | 20.9 L | 3233.7 | 1.4 d | 11 s | strange visual ("X क्या कर रहे हैं? 😱") | katha | hanuman | cinematic: goldfish with a lit wick in its mouth underwater, |
+| 4 | [जय श्री राम 🚩 #viralvideo #shortvideo #trending #](https://youtube.com/shorts/o06oL2kGBns) | Narayan soni 2021 | 10.9 L | 2220.3 | 2.3 d | 29 s | name / plain | other | hanuman | cinematic: muscular warrior seen from behind vs green sea mo |
+| 5 | [Radha Ki Tamanna Hai 💗🕉️🦚// Pure Krishna Love Vibes✨#ytshorts #radh](https://youtube.com/shorts/FphnIjiZrFo) | Sushma Devi1710 | 45.4 L | 2065.3 | 5.1 d | 11 s | name / plain | other | krishna | cinematic: three vertical panels: smiling Radha in red-gold  |
+| 6 | [केवट ने श्रीराम के चरण धोने की जिद क्यों की? 😍 / रामायण का अनोखा प्रस](https://youtube.com/shorts/_cFkN95gE-o) | 🎵 HARI VANEE 🎵
+भक्ति • संगीत • सनातन संस्कृति | 5.5 L | 1387.9 | 6.6 d | 51 s | 😱 क्यों? | facts | ram | illustrated: huge Hindi question across the top with a red ' |
+| 7 | [शिव पार्वती जी का प्रेम वो अटूट बंधन है, जिसे न समय मिटा सकता है, न जन](https://youtube.com/shorts/0asOv2EZGFs) | Shalini ki bhakti  | 2.0 L | 1383.6 | 7 d | 21 s | emotional-motivational line | other | shiv | cinematic: Parvati in red saree, Shiv and an old sage in a m |
+| 8 | [Jab Zid Pe Aa Gayi Parvati / Parvati Full Song / #Hanuman Ansh / #Shiv](https://youtube.com/shorts/xUsjugq5SJw) | Toon Joy AI Bakhti  | 17.0 L | 1329.5 | 7.1 d | 21 s | जब… | loop | shiv | cartoon-3d: cute 3D baby Shiv and Parvati in a cockpit, snow |
+| 9 | [जहाँ कृपा श्री राम जी की होती है, वहाँ हर मुश्किल आसान हो जाती है। ❤️�](https://youtube.com/shorts/Bu7fsaI0pf4) | Divya_Bhakti1 | 23.0 L | 1266.9 | 5.8 d | 11 s | strange visual ("X क्या कर रहे हैं? 😱") | other | ram | cinematic: a carp holds a lit match to a diya before a Ram m |
+| 10 | [हनुमान जी को चांद पर क्यों बैठना पड़ा? 😱 जानिए रहस्यमयी कथा!#hanuman ](https://youtube.com/shorts/vU_50azncog) | Factrox | 14.5 L | 998.8 | 5.7 d | 55 s | 😱 क्यों? | facts | hanuman | cinematic: Hanuman on a glowing crescent moon, big two-line  |
+
+### What's working
+
+- 149 truly viral devotional Shorts in 7 days (>= 100k or 30k in 3 days, >= 5x their channel's median).
+- Hooks: name / plain 78, emotional-motivational line 16, 😱 क्यों? 10, other question 10.
+- Formats: other 62, facts 29, katha 24, loop 16; deities: krishna 38, devi 37, ram 24, hanuman 20.
+- Art: cinematic 26, real-photo 18, illustrated 17, cartoon-3d 4; length: <=30 s 78, 121-180 s 32, 31-60 s 23, 61-120 s 16.
+- Best: "महाभारत युद्ध के बाद अर्जुन का रथ अचानक क्यों जल गया? 😱 श्र" 14.8 L (5934.2x, 😱 क्यों?); "Krishna laye Radha ki payal🦚🪷 Radhe Radhe #krishnaradha #r" 99.4 L (4809.4x, name / plain); "Ja Par Kripa Ram Ki Hoi 🙏 Hanuman Ji Ki Adbhut Bhakti / Und" 20.9 L (3233.7x, strange visual ("X क्या कर रहे हैं? 😱")).
+- New ideas in the banks (status "idea", citation to verify): facts:radar-chandrama-patniyan, facts:radar-saraswati-hans-vahan, facts:radar-vishnu-shesh-shaiya, kailash:radar-raazai-gayab, pov:radar-sur-bhaav-bhajan, facts:radar-shiv-mandir-taali, facts:radar-garuda-angootha, facts:radar-kalahasti-makdi-haathi-sarp, kailash:radar-kailash-taali-ki-goonj, pov:radar-dhwaj-roz-badle, facts:radar-arjun-rath-jala, facts:radar-gilahri-peeth-ram, facts:radar-ramayan-java-tak, pov:radar-rath-sarthi-kaun, facts:radar-guha-ganga-paar, facts:radar-hanuman-shivling-kahan, facts:radar-sheetla-basoda-kyun, kailash:radar-payal-chham-chham, pov:radar-mann-do-maango-kya, facts:radar-hanuman-samudra-langhan, facts:radar-krishna-panchajanya-shankh, facts:radar-ram-shiv-dhanush, kailash:radar-mahadev-chashma-gayab, pov:radar-peeth-peeche-baat, facts:radar-gajendra-pukar, facts:radar-markandeya-kaal, kailash:radar-pair-fisla-nadi, pov:radar-ruthe-kaun-manaye, facts:radar-krishna-mathura-kyon-chhodi, facts:radar-annapurna-rasoi-pehla-bhog, facts:radar-lok-kitne-kahan, kailash:radar-itna-pyaar-kyon, pov:radar-maa-ki-god-mandir.
+
+### Consistently strong channels (median >= 40k: style to learn from, not outliers)
+
+- Subholina Tales: "हे जगदंबिका आदि भवानी 🙏 माँ दुर्गा की सुंदर प्रार्थना 🌺 | " 1.7 L (channel median 1.0 L)
+- Decent Bhaskar: "केदारनाथ मंदिर की 3 रहस्यमयी बातें, #amazingfacts #shorts #m" 4.2 L (channel median 1.8 L)
+- Ankur Uncovers: "केदारनाथ से भी ऊँचा तुंगनाथ का रहस्य 🤯🚩 #mysterious #short" 3.4 L (channel median 78k)
+- Bengali Bhomra By Sanchita: "Ram Ji Making With Super Clay #ramayan #ramayana #ram #short" 46.8 L (channel median 27.2 L)
+- The Vedic Variable: "Mahabharat mein Airavat haathi ke 4 daant the" 2.1 L (channel median 1.1 L)
+- Nirmal Mahato Verse: "अभिमन्यु वध का सबसे दर्दनाक दृश्य: 💔 Shri Krishna 1993 vs M" 1.2 L (channel median 1.1 L)
+- @itsakshaya: "Radha Krishna Dance on AEROPLANE Song! ✈️😍 | Trending Dance" 30.7 L (channel median 20.1 L)
+- Sandhya Jaiswal : "दुर्गा माँ और काली लड़की || माता रानी और भक्त ||सृष्टि के सा" 88k (channel median 88k)
+
 ## Week of 2026-12-23
 
 Runs: 2026-12-17 daily, 2026-12-18 daily, 2026-12-19 daily, 2026-12-20 daily, 2026-12-21 sweep, 2026-12-22 daily, 2026-12-23 daily; quota used 2373 units (cap 900/day).
