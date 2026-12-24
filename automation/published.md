@@ -1027,3 +1027,4 @@
 - 2026-12-25-morning-shukravar-lakshmi | youtube: https://youtube.com/shorts/3QVSrPF_6_Q (public at 2026-12-25T00:30:00.000Z) | status variant, made 24 Dec 13:04 IST | social: fb: skipped (not in the Facebook plan) | ig: skipped (paused by the owner on 23 Dec 2026: only the owner's real footage and the story series without a repeated picture go to Instagram)
 - 2026-12-25-owner-bal-krishna-darshan-22 | claim: 2026-12-25 owner by run 51592894803.1 at 2026-12-24T13:18:18.107Z
 - 2026-12-25-owner-bal-krishna-darshan-22 | youtube: https://youtube.com/shorts/fGcBkk8cMPo (public at 2026-12-25T01:45:00.000Z) | owner-footage Short (clip 22, real footage), made 24 Dec 18:48 IST | social: fb: https://www.facebook.com/reel/1800630534364173 (scheduled 2026-12-25T01:45:00.000Z) | ig: pending 2026-12-25T01:10:00.000Z
+- 2026-12-25-darshanremix-shyam-dadi-darshan | claim: 2026-12-25 darshanremix by run 51592894803.1 at 2026-12-24T13:19:28.516Z
