@@ -303,10 +303,10 @@ test('Instagram takes the AI story series again, only with the picture lock; dar
   for (const k of ['darshanremix-x', 'status-x', 'sawaal-12-x', 'facts-ramayan-28-x', 'evening-x']) assert.equal(meta.igPaused(`2026-12-26-${k}`, now, locked), true, k);
 });
 
-test('the owner\'s real clips are off Instagram from 24 Dec 2026 (a Shivling Reel was flagged)', async () => {
+test('the owner\'s Shivling clips are off Instagram from 24 Dec 2026, the Kanha clips go on', async () => {
   const meta = await import('./meta.mjs');
-  for (const s of ['2026-12-25-owner-bal-krishna-darshan-22', '2026-12-28-owner-baidyanath-belpatra-genda-shringar']) {
-    assert.equal(meta.igPaused(s, Date.parse('2026-12-24T19:00:00+05:30')), true, s);
-    assert.equal(meta.igPaused(s, Date.parse('2027-03-06T07:00:00+05:30')), true, s);
+  const { loadPlan } = await import('./owner-footage.mjs');
+  for (const now of ['2026-12-24T19:00:00+05:30', '2027-03-06T07:00:00+05:30'].map(Date.parse)) {
+    for (const c of loadPlan().clips) assert.equal(meta.igPaused(`2026-12-28-owner-${c.name}`, now), c.deity_key === 'shiv' || /baidyanath/.test(c.name), c.name);
   }
 });

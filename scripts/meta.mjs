@@ -278,15 +278,17 @@ export function igStoryOk(slug, spec = null) {
   return Array.isArray(s.picture_prints) && s.picture_prints.length > 0;
 }
 /**
- * Owner, 24 Dec 2026: that day's real Shivling Reel was flagged too ("aaj ka shivling wala post bhi archive karna para flaag
- * ho gya", "sirf instagram me rokna h"): from IG_OWNER_PAUSED_FROM the owner's own clips stay off Instagram as well. YouTube
- * and Facebook are unchanged. Set it to Infinity when the owner says so.
+ * Owner, 24 Dec 2026: that day's real Shivling Reel was flagged too, "kyoki kai channel same video dalti h": from
+ * IG_SHIVLING_PAUSED_FROM the owner's Shivling / Baidyanath Dham clips stay off Instagram; the owner's other clips (the Kanha
+ * videos: "Kanha dal sakte ho wo mera personal content h") go on. YouTube and Facebook are unchanged. Set it to Infinity
+ * when the owner says so.
  */
-export const IG_OWNER_PAUSED_FROM = Date.parse('2026-12-24T12:00:00+05:30');
-const igOwnerOk = (slug, now) => igKind(slug) === 'owner' && now < IG_OWNER_PAUSED_FROM;
+export const IG_SHIVLING_PAUSED_FROM = Date.parse('2026-12-24T12:00:00+05:30');
+export const IG_SHIVLING = /baidyanath|bholenath|mahadev|shiv|jyotirling|mahakal/i;
+const igOwnerOk = (slug, now) => igKind(slug) === 'owner' && !(now >= IG_SHIVLING_PAUSED_FROM && IG_SHIVLING.test(String(slug)));
 export const igPaused = (slug, now = Date.now(), spec = null) => (igOriginalOnly(now) ? !igOwnerOk(slug, now) && !igStoryOk(slug, spec)
   : IG_PAUSED.test(String(slug || '')) && !IG_PAUSE_EXEMPT.has(igKind(slug)));
-export const IG_PAUSE_NOTE = 'paused by the owner on 24 Dec 2026: only the story series without a repeated picture goes to Instagram';
+export const IG_PAUSE_NOTE = 'paused by the owner on 24 Dec 2026: only the owner\'s real footage (no Shivling clip) and the story series without a repeated picture go to Instagram';
 
 /** Queued Instagram posts in published.md: [{ slug, at, attempts }] not yet published or given up. */
 export function igQueue(text) {
