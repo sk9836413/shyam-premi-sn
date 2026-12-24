@@ -69,7 +69,9 @@ export function nextClip(plan, { day, log = '', pub = '', skip = '', assets = nu
   const done = publishedClips(plan, { log, pub });
   const skip_ = skipped(skip);
   const have = assets ? new Set(assets) : null;
-  const order = first ? [plan.clips.find((c) => c.id === first), ...plan.clips.filter((c) => c.id !== first)] : plan.clips;
+  // a clip with `on` belongs to that day only: first in line on it, never due on any other day
+  const pool = [...plan.clips.filter((c) => c.on === day), ...plan.clips.filter((c) => !c.on)];
+  const order = first ? [plan.clips.find((c) => c.id === first), ...pool.filter((c) => c.id !== first)] : pool;
   const why = [];
   for (const c of order.filter(Boolean)) {
     if (done.has(c.id)) continue;

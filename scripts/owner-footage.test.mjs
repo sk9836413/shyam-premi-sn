@@ -114,3 +114,21 @@ describe('upload guard: slot owner has its own cap of 1', () => {
     assert.equal(d.cap, true);
   });
 });
+
+describe('clips with a day of their own (`on`)', () => {
+  const now = Date.parse('2026-12-27T12:00:00Z');
+  const clip = (id, on) => ({ id, name: `c${id}`, music: 'cc-x', ...(on ? { on } : {}) });
+  const p = { start: '2026-11-21', at: '07:15', clips: [clip('01'), clip('02', '2026-12-28'), clip('03')] };
+  test('first in line on its day, the queue goes on the other days', () => {
+    assert.equal(nextClip(p, { day: '2026-12-28', now }).clip, '02');
+    assert.equal(nextClip(p, { day: '2026-12-29', now }).clip, '01');
+  });
+  test('never on another day, even when the queue is empty', () => {
+    assert.equal(nextClip(p, { day: '2026-12-29', skip: '01\n03\n', now }).go, false);
+  });
+  test('every dated clip of the plan has its own day', () => {
+    const on = plan.clips.filter((c) => c.on).map((c) => c.on);
+    assert.equal(new Set(on).size, on.length);
+    for (const d of on) assert.match(d, /^\d{4}-\d{2}-\d{2}$/);
+  });
+});
