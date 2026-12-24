@@ -45,14 +45,14 @@
   {
    "tts": "बाण चला... और सीधा उन ब्राह्मण के पैर पर जाकर रुक गया! एक पत्ता वहीं छिपा था।",
    "sub": "Baan chala... aur seedha un brahmin ke pair par jaakar ruk gaya! Ek patta wahin chhipa tha.",
-   "prompt": "low angle at ground level: one long glowing golden arrow with a bright metal tip hangs in the air pointing down at an old man's sandalled foot, one green peepal leaf sticks out from under the sandal, blurred green forest behind, no lamps, no text, no letters",
+   "prompt": "low angle at ground level in a sunlit forest: one long glowing golden arrow with a bright metal tip hangs in the air pointing down at the bare foot of an old Indian sage in a simple wooden padukas sandal, the hem of his white cotton dhoti and his bare ankle above it, one green heart-shaped peepal leaf sticks out from under the foot, no trousers, no boots, no lamps, no text, no letters",
    "animate": "lively natural movement of the characters",
    "motion_prompt": "The glowing golden arrow flies down into the picture and stops in mid-air just above the foot, humming with light, the foot lifts a little and uncovers the green peepal leaf, dust sparkles; the camera moves closer. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
   },
   {
    "tts": "मैं समझ गया... ये तो स्वयं श्री कृष्ण हैं!",
    "sub": "Main samajh gaya... ye to swayam Shri Krishna hain!",
-   "prompt": "young Shri Krishna with a smooth clean-shaven boyish face without any beard or moustache, dark blue skin, peacock-feather crown, yellow silk dhoti and flute at the waist, standing in a burst of golden light under the peepal tree with a gentle smile, the same sky-blue horse as in the reference picture (bright sky-blue coat, white mane, golden bridle, marigold garland) bowing its head before him, no text, no letters",
+   "prompt": "tall adult young Shri Krishna about twenty years old, long slim adult body and adult proportions, smooth clean-shaven face without any beard or moustache, dark blue skin, long black hair, golden crown with one peacock feather, yellow silk dhoti, flute in his hand, standing in a burst of golden light under a peepal tree with a calm gentle smile, taller than the horse's back; the same sky-blue horse as in the reference picture bows its head before him, no text, no letters",
    "animate": "lively natural movement of the characters",
    "motion_prompt": "Golden light swirls and grows around Shri Krishna, his yellow silk and peacock feather move in the breeze, he smiles gently and raises one hand in blessing, the blue horse lowers its head. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
   },
