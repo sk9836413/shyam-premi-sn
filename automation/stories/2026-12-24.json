@@ -16,11 +16,14 @@
       "type": "video",
       "source": "2026-12-24-morning-guruvar-vishnu",
       "fb": {
-        "claim": {
-          "run": "51511497736.1",
-          "at": "2026-12-24T04:44:38.963Z"
-        }
-      }
+        "id": "1643324963734058",
+        "at": "2026-12-24T04:45:03.797Z"
+      },
+      "seconds": {
+        "source": 18,
+        "story": 18.3
+      },
+      "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-24-video.mp4"
     }
   ]
 }
