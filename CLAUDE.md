@@ -47,6 +47,8 @@ are visible to anyone; never print or commit secrets or private data.
   30 Nov 2026; `scripts/daily-darshan.mjs`, STORY.md section 12; no sati disclaimer on them by the owner's decision, so
   they never mention the practice), Facebook Reels 90 min apart, the Kaggle GPU / Workers AI guards in `scripts/resource-budget.mjs`); never
   raise a cap yourself, change a cron or the scheduler, repo variables or secrets. No fake views, bots or engagement bait.
+- **Instagram: the owner's real clips are paused too** (owner, 24 Dec 2026: a real Shivling Reel was flagged; "sirf instagram me rokna h"):
+  `IG_OWNER_PAUSED_FROM` in scripts/meta.mjs. They still go to YouTube and Facebook. This overrides the next line's "real footage".
 - **Instagram: the owner's real footage + ONE AI story a day** (owner, 23 Dec 2026: "ai se dalo lekin repeat images mat karo"): the
   story series with their own characters (`scripts/meta.mjs` IG_STORY_KINDS), only with `picture_prints` in the spec (the no-repeat
   lock); no darshan / status / Sawaal / facts Reel and no AI Story there (37 of 70 Reels were flagged 15-23 Dec).

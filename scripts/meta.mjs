@@ -277,9 +277,16 @@ export function igStoryOk(slug, spec = null) {
   if (!s) { try { s = JSON.parse(fs.readFileSync(new URL(`../story/published/${slug}.json`, import.meta.url), 'utf8')); } catch { return false; } }
   return Array.isArray(s.picture_prints) && s.picture_prints.length > 0;
 }
-export const igPaused = (slug, now = Date.now(), spec = null) => (igOriginalOnly(now) ? igKind(slug) !== 'owner' && !igStoryOk(slug, spec)
+/**
+ * Owner, 24 Dec 2026: that day's real Shivling Reel was flagged too ("aaj ka shivling wala post bhi archive karna para flaag
+ * ho gya", "sirf instagram me rokna h"): from IG_OWNER_PAUSED_FROM the owner's own clips stay off Instagram as well. YouTube
+ * and Facebook are unchanged. Set it to Infinity when the owner says so.
+ */
+export const IG_OWNER_PAUSED_FROM = Date.parse('2026-12-24T12:00:00+05:30');
+const igOwnerOk = (slug, now) => igKind(slug) === 'owner' && now < IG_OWNER_PAUSED_FROM;
+export const igPaused = (slug, now = Date.now(), spec = null) => (igOriginalOnly(now) ? !igOwnerOk(slug, now) && !igStoryOk(slug, spec)
   : IG_PAUSED.test(String(slug || '')) && !IG_PAUSE_EXEMPT.has(igKind(slug)));
-export const IG_PAUSE_NOTE = 'paused by the owner on 23 Dec 2026: only the owner\'s real footage and the story series without a repeated picture go to Instagram';
+export const IG_PAUSE_NOTE = 'paused by the owner on 24 Dec 2026: only the story series without a repeated picture goes to Instagram';
 
 /** Queued Instagram posts in published.md: [{ slug, at, attempts }] not yet published or given up. */
 export function igQueue(text) {
