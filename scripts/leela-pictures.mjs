@@ -31,9 +31,10 @@ for (const [i, s] of spec.scenes.entries()) {
       const j = await r.json().catch(() => ({}));
       if (!j.success || !j.result?.image) throw new Error(`HTTP ${r.status} ${JSON.stringify(j.errors || '').slice(0, 120)}`);
       fs.writeFileSync(file, Buffer.from(j.result.image, 'base64'));
+      if (only) fs.copyFileSync(file, file.replace(/\.jpg$/, `-v${k + 1}.jpg`)); // asked for again: every version, to choose by eye
       const c = await checkPicture(file, s.prompt, { log: () => {} }).catch(() => null);
-      done = c?.ok !== false;
-      console.log(`scene ${i + 1}, try ${k + 1}: ${done ? 'ok' : `wrong look (${(c.problems || []).join('; ').slice(0, 140)})`}`);
+      done = c?.ok !== false && !(only && k < TRIES - 1);
+      console.log(`scene ${i + 1}, try ${k + 1}: ${c?.ok !== false ? 'ok' : `wrong look (${(c.problems || []).join('; ').slice(0, 140)})`}`);
     } catch (e) { console.log(`scene ${i + 1}, try ${k + 1}: ${e.message}`); }
   }
   if (!done) failed++;
