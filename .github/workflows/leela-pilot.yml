@@ -11,6 +11,13 @@ on:
         description: Only the three voice samples
         type: boolean
         default: false
+      pictures_only:
+        description: Only the start pictures (artifact leela-pictures), to look at before the GPU is used
+        type: boolean
+        default: false
+      only:
+        description: 'With pictures_only: only these scenes (0-based, e.g. 4,5)'
+        default: ''
       reuse:
         description: Run id whose pictures and clips to use again (only the voice and the edit are new, no GPU)
         default: ''
@@ -28,8 +35,24 @@ env:
   W: story/facts/work
 
 jobs:
+  pictures:
+    if: inputs.pictures_only
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      MEDIA_URL: https://shyam-premi-media.sk9836413.workers.dev
+      MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      ONLY: ${{ inputs.only }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - run: node scripts/leela-pictures.mjs story/leela/pilot-1.json pics ${ONLY:+--only "$ONLY"} || echo "::warning::some pictures still have a wrong look"
+      - uses: actions/upload-artifact@v4
+        with: { name: leela-pictures, path: pics, retention-days: 14 }
+
   voices:
-    if: ${{ !inputs.reuse }}
+    if: ${{ !inputs.reuse && inputs.voices_only }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -53,7 +76,7 @@ jobs:
         with: { name: leela-voices, path: voices, retention-days: 14 }
 
   video:
-    if: ${{ !cancelled() && !inputs.voices_only }}
+    if: ${{ !cancelled() && !inputs.voices_only && !inputs.pictures_only }}
     needs: voices
     runs-on: ubuntu-latest
     timeout-minutes: 300
@@ -99,7 +122,8 @@ jobs:
         run: |
           mkdir -p "$W" && cp story/leela/pilot-1.json "$W/scenes.json"
           echo "SLUG=$(node -p "require('./story/leela/pilot-1.json').slug")" >> "$GITHUB_ENV"
-          node animate/frames.mjs "$W/scenes.json" --kaggle-first --wait 40
+          # the pictures chosen by eye (story/leela/images); none missing, so nothing is made here
+          mkdir -p "$W/images" && cp story/leela/images/*.jpg "$W/images/"
       - name: Animate every scene
         if: inputs.reuse == ''
         env: { SPS_SLOT: leela }
@@ -112,7 +136,7 @@ jobs:
           node animate/kaggle.mjs prepare "$W/scenes.json" --plan "$plan" --max 7
           node animate/kaggle.mjs lock --minutes 45
           node animate/kaggle.mjs push --queue-minutes 30 --retry-minutes 30
-          node animate/kaggle.mjs wait --minutes 190 --queue-minutes 30 || echo "::warning::Kaggle did not finish: using the clips it made"
+          node animate/kaggle.mjs wait --minutes 230 --queue-minutes 30 || echo "::warning::Kaggle did not finish: using the clips it made"
           node animate/kaggle.mjs fetch --to "$W/clips" --stills-to "$W/stills" | tee -a "$GITHUB_STEP_SUMMARY"
           node animate/check-clips.mjs "$W/scenes.json" --clips "$W/clips" --plan "$plan" --stills "$W/stills" --summary "$GITHUB_STEP_SUMMARY"
       - name: Render

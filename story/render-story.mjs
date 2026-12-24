@@ -619,9 +619,9 @@ for (const [i, scene] of spec.scenes.entries()) {
           `[0:v]setpts=${slow.toFixed(3)}*PTS,fps=${FPS},tpad=stop_mode=clone:stop_duration=${seconds.toFixed(2)},` +
             `trim=duration=${seconds.toFixed(2)},setpts=PTS-STARTPTS,format=yuv420p,split[a][b]`,
           `[a]scale=${H}:${H},crop=${W}:${H},boxblur=28:4,eq=brightness=-0.18[bgl]`,
-          `[b]scale=${W}:${W}:flags=lanczos,${big ? 'unsharp=3:3:0.3' : 'unsharp=5:5:0.6'}${LOOK}${GRAIN}${punchFilter(frames, W, W)}[fg]`,
+          `[b]${spec.full_frame ? `scale=${W}:${H}:force_original_aspect_ratio=increase:flags=lanczos,crop=${W}:${H}` : `scale=${W}:${W}:flags=lanczos`},${big ? 'unsharp=3:3:0.3' : 'unsharp=5:5:0.6'}${LOOK}${GRAIN}${punchFilter(frames, W, spec.full_frame ? H : W)}[fg]`,
           ...(LOGO ? [`[1:v]scale=124:124[lg]`] : []),
-          `[bgl][fg]overlay=0:250${LOGO ? '[base];[base][lg]overlay=36:110' : ''},` +
+          `[bgl][fg]overlay=0:${spec.full_frame ? 0 : 250}${LOGO ? '[base];[base][lg]overlay=36:110' : ''},` +
             `drawtext=fontfile='${FONT}':textfile='${esc(titleFile)}':expansion=none:fontsize=${titleSize(`${spec.kicker}  |  ${spec.title}`)}:fontcolor=0xFFE7A8:x=${LOGO ? 180 : '(w-text_w)/2'}:y=152,${subtitle}${hook}${badge}${withOverlay(LOGO ? 2 : 1)}${withCover(coverAt)}[v]`,
         ].join(';'), ...encode]);
         animated = true;
@@ -665,10 +665,10 @@ for (const [i, scene] of spec.scenes.entries()) {
       }
       run(['-i', img, ...(LOGO ? ['-i', LOGO] : []), ...ovIn, ...sendIn, ...coverIn, '-filter_complex', [
         `[0:v]${cover(W, H)},boxblur=28:4,eq=brightness=-0.18[bg]`,
-        `[0:v]${anyAspect ? cover(2160, 2160) : 'scale=2160:2160:flags=lanczos'},zoompan=${motion(scene.motion, frames)}:d=${frames}:s=${W}x${W}:fps=${FPS}${shot ? '' : `,unsharp=3:3:0.3${LOOK}${GRAIN}`}[fg]`,
+        `[0:v]${spec.full_frame ? `scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,setsar=1` : anyAspect ? cover(2160, 2160) : 'scale=2160:2160:flags=lanczos'},zoompan=${motion(scene.motion, frames)}:d=${frames}:s=${W}x${spec.full_frame ? H : W}:fps=${FPS}${shot ? '' : `,unsharp=3:3:0.3${LOOK}${GRAIN}`}[fg]`,
         `[bg]loop=loop=${frames}:size=1,fps=${FPS}[bgl]`,
         ...(LOGO ? [`[1:v]scale=124:124[lg]`] : []),
-        `[bgl][fg]overlay=0:250:shortest=1${LOGO ? '[base];[base][lg]overlay=36:110' : ''},` +
+        `[bgl][fg]overlay=0:${spec.full_frame ? 0 : 250}:shortest=1${LOGO ? '[base];[base][lg]overlay=36:110' : ''},` +
           `drawtext=fontfile='${FONT}':textfile='${esc(titleFile)}':expansion=none:fontsize=${titleSize(`${spec.kicker}  |  ${spec.title}`)}:fontcolor=0xFFE7A8:x=${LOGO ? 180 : '(w-text_w)/2'}:y=152${credit},${subtitle}${hook}${badge}${withOverlay(LOGO ? 2 : 1)}${withCover(coverAt)}[v]`,
       ].join(';'), ...encode]);
     }

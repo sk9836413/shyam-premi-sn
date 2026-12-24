@@ -6,7 +6,7 @@
  "release": "2026-12-23",
  "publish_at": "18:00",
  "topic": "leela-pilot-1",
- "slug": "2026-12-23-facts-leela-pilot-1",
+ "slug": "2026-12-25-leela-01-sheesh-daan",
  "title": "Leele Ghode Ki Zubaani",
  "kicker": "Bhaag 1",
  "playlist": "Leele Ghode Ki Zubaani",
@@ -14,7 +14,7 @@
  "gemini_voice": "leela",
  "signoff": "Jai Shree Shyam",
  "bed": "devotional",
- "style": "polished 3D animated family film look of our own design, expressive characters with big warm eyes, cinematic golden light, rich Indian colours, no text, no letters",
+ "style": "polished 3D animated family film of our own design, expressive characters with big warm eyes, cinematic golden light, rich Indian colours",
  "hook": "Khatu Shyam ke ghode ki zubaani",
  "cover": "लीले घोड़े की ज़ुबानी",
  "poster": "मैंने वो शीश दान अपनी आँखों से देखा!",
@@ -24,56 +24,62 @@
   {
    "tts": "मैं उस वीर का घोड़ा हूँ... जिसने हँसते-हँसते अपना शीश दे दिया!",
    "sub": "Main us veer ka ghoda hoon, jisne hanste hanste apna sheesh de diya!",
-   "prompt": "close-up portrait of a noble sky-blue horse with a flowing white mane, big expressive kind eyes, a golden bridle and a marigold garland, looking straight at the camera on a hill at golden sunrise, wind in the mane, no text",
+   "prompt": "extreme close-up of the same sky-blue horse as in the reference picture (bright sky-blue coat, white mane, golden bridle, marigold garland), face filling the upper half of the picture, looking straight at the camera with big kind eyes, golden sunrise behind, mane in the wind, no text, no letters",
    "animate": "lively natural movement of the characters",
-   "motion_prompt": "The sky-blue horse turns its head to the camera, its white mane blowing in the wind, it blinks and snorts softly, its mouth moves as if speaking; slow push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+   "motion_prompt": "The sky-blue horse blinks, turns its head slightly and speaks to the camera, mouth and jaw moving naturally, ears flicking, white mane blowing in the wind; slow push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
   },
   {
    "tts": "मेरा नाम लीला है। मेरे स्वामी बर्बरीक के पास बस तीन बाण थे।",
    "sub": "Mera naam Leela hai. Mere swami Barbarik ke paas bas teen baan the.",
-   "prompt": "young warrior Barbarik, a handsome teenage prince with a small golden crown, saffron dhoti, silver armour and a bow, exactly three golden arrows in his quiver riding a noble sky-blue horse with a flowing white mane, big expressive kind eyes, a golden bridle and a marigold garland across a green valley, dust in golden light, side view, no text",
+   "prompt": "the same young warrior Barbarik as in the reference picture (clean-shaven teenage prince, golden crown, silver armour, saffron dhoti) riding the same sky-blue horse as in the reference picture (bright sky-blue coat, white mane, golden bridle, marigold garland) at a full gallop towards the camera through a green valley, three arrows in his quiver, dust and golden light, low angle, no text, no letters",
    "animate": "lively natural movement of the characters",
-   "motion_prompt": "The sky-blue horse gallops across the valley carrying the young warrior, legs moving in a full natural gallop, mane and saffron cloth streaming; the camera tracks alongside. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+   "motion_prompt": "The sky-blue horse gallops towards the camera with full natural leg movement, mane and saffron cloth streaming, dust flying; the camera pulls back in front of them. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
   },
   {
    "tts": "रास्ते में एक ब्राह्मण मिले। बोले, एक ही बाण से इस पीपल के सारे पत्ते बींध दो!",
    "sub": "Raaste mein ek brahmin mile. Bole, ek hi baan se is peepal ke saare patte beendh do!",
-   "prompt": "an elderly brahmin with a white beard, white dhoti and a wooden staff standing under a huge green peepal tree and pointing up at its leaves, young warrior Barbarik, a handsome teenage prince with a small golden crown, saffron dhoti, silver armour and a bow, exactly three golden arrows in his quiver beside a noble sky-blue horse with a flowing white mane, big expressive kind eyes, a golden bridle and a marigold garland listening, no text",
+   "prompt": "under a huge peepal tree an elderly brahmin with a long white beard and white dhoti points up at the leaves with one hand, the same young warrior Barbarik as in the reference picture (clean-shaven teenage prince, golden crown, silver armour, saffron dhoti) looks up beside the same sky-blue horse as in the reference picture (bright sky-blue coat, white mane, golden bridle, marigold garland), tall trunk and green leaves filling the top, no text, no letters",
    "animate": "lively natural movement of the characters",
-   "motion_prompt": "The old brahmin raises his staff and points up at the tree, the young warrior looks up, the blue horse tilts its head and flicks its ears, leaves flutter; gentle camera arc. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+   "motion_prompt": "The old brahmin raises his arm and points up, the young warrior looks up at the leaves, the blue horse tilts its head and flicks its ears, leaves flutter in the wind; the camera tilts up slowly. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
   },
   {
    "tts": "बाण चला... और सीधा उन ब्राह्मण के पैर पर जाकर रुक गया! एक पत्ता वहीं छिपा था।",
    "sub": "Baan chala... aur seedha un brahmin ke pair par jaakar ruk gaya! Ek patta wahin chhipa tha.",
-   "prompt": "a single glowing golden arrow hovering in the air close to the sandalled foot of an elderly brahmin with a white beard, white dhoti and a wooden staff, one green leaf half hidden under the foot, peepal leaves in the air, low angle, no text",
+   "prompt": "low angle at ground level: one long glowing golden arrow with a bright metal tip hangs in the air pointing down at an old man's sandalled foot, one green peepal leaf sticks out from under the sandal, blurred green forest behind, no lamps, no text, no letters",
    "animate": "lively natural movement of the characters",
-   "motion_prompt": "The glowing golden arrow flies in and stops in mid-air beside the foot, trembling with light, peepal leaves drift down, the foot lifts slightly and shows the green leaf; low angle. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+   "motion_prompt": "The glowing golden arrow flies down into the picture and stops in mid-air just above the foot, humming with light, the foot lifts a little and uncovers the green peepal leaf, dust sparkles; the camera moves closer. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
   },
   {
    "tts": "मैं समझ गया... ये तो स्वयं श्री कृष्ण हैं!",
    "sub": "Main samajh gaya... ye to swayam Shri Krishna hain!",
-   "prompt": "dark-blue-skinned Shri Krishna with a peacock-feather crown, yellow silk dhoti and gentle smile appearing in a burst of golden light under the peepal tree, a noble sky-blue horse with a flowing white mane, big expressive kind eyes, a golden bridle and a marigold garland looking on in wonder, no text",
+   "prompt": "young Shri Krishna with a smooth clean-shaven boyish face without any beard or moustache, dark blue skin, peacock-feather crown, yellow silk dhoti and flute at the waist, standing in a burst of golden light under the peepal tree with a gentle smile, the same sky-blue horse as in the reference picture (bright sky-blue coat, white mane, golden bridle, marigold garland) bowing its head before him, no text, no letters",
    "animate": "lively natural movement of the characters",
-   "motion_prompt": "Golden light swirls and brightens around Shri Krishna, his yellow silk and peacock feather move in the breeze, he smiles gently, the blue horse steps back and lowers its head in wonder. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+   "motion_prompt": "Golden light swirls and grows around Shri Krishna, his yellow silk and peacock feather move in the breeze, he smiles gently and raises one hand in blessing, the blue horse lowers its head. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
   },
   {
    "tts": "कृष्ण ने दान में शीश माँगा। मेरे स्वामी मुस्कुराए... और दे दिया।",
    "sub": "Krishna ne daan mein sheesh maanga. Mere swami muskuraye... aur de diya.",
-   "prompt": "young warrior Barbarik, a handsome teenage prince with a small golden crown, saffron dhoti, silver armour and a bow, exactly three golden arrows in his quiver kneeling with folded hands and a calm smile before a pillar of golden divine light at sunset, a noble sky-blue horse with a flowing white mane, big expressive kind eyes, a golden bridle and a marigold garland behind him with a tear in its eye, no wound, no weapon, no text",
+   "prompt": "the same young warrior Barbarik as in the reference picture (clean-shaven teenage prince, golden crown, silver armour, saffron dhoti) on his knees with both palms pressed together in front of his chest in prayer, eyes closed, a calm smile, a tall pillar of golden divine light rising before him at sunset, the same sky-blue horse as in the reference picture (bright sky-blue coat, white mane, golden bridle, marigold garland) standing behind with a tear on its cheek, no weapon in the hands, no text, no letters",
    "animate": "lively natural movement of the characters",
-   "motion_prompt": "The young warrior folds his hands and bows his head with a calm smile as golden light rises around him, the blue horse behind him lowers its head and a tear rolls down; slow push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+   "motion_prompt": "The young warrior slowly bows his head with joined palms and a calm smile, golden light rises and wraps around him, his cloth moves softly, the blue horse behind lowers its head and a tear rolls down; slow push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
   },
   {
    "tts": "तभी से दुनिया उन्हें पुकारती है... हारे का सहारा, बाबा श्याम!",
    "sub": "Tabhi se duniya unhe pukarti hai... haare ka sahara, Baba Shyam!",
-   "prompt": "a noble sky-blue horse with a flowing white mane, big expressive kind eyes, a golden bridle and a marigold garland standing on a hill at dawn looking at a glowing white Rajasthani marble temple with saffron flags and thousands of small diyas, no people close, no idol, no text",
+   "prompt": "the same sky-blue horse as in the reference picture (bright sky-blue coat, white mane, golden bridle, marigold garland) standing proudly on a hill at dawn, full body, below it a white marble Rajasthani temple with tall shikhara, saffron flags and countless small diyas, wide sky with the rising sun, no text, no letters",
    "animate": "lively natural movement of the characters",
-   "motion_prompt": "The blue horse rears up proudly and then stands, mane flying, saffron flags wave on the temple and the diyas flicker, the sun rises behind; the camera slowly rises. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+   "motion_prompt": "The sky-blue horse rears up on its hind legs, neighs and lands again, white mane flying, saffron flags wave on the temple, diyas flicker, the sun rises; the camera rises slowly. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
   },
   {
    "endcard": true,
    "tts": "जय श्री श्याम!",
    "sub": "Jai Shree Shyam!"
   }
- ]
+ ],
+ "full_frame": true,
+ "animate_settings": {
+  "width": 576,
+  "height": 1024,
+  "max_minutes": 170
+ }
 }
