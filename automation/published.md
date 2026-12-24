@@ -1023,3 +1023,4 @@
 - 2026-12-24-evening-mehandipur-balaji-darshan | youtube: https://youtube.com/shorts/UgG6cWRagF8 (public at 2026-12-25T04:00:00.000Z) | social: fb: skipped (not in the Facebook plan) | ig: skipped (paused by the owner on 23 Dec 2026: only the owner's real footage and the story series without a repeated picture go to Instagram)
 - 2026-12-24-facts-ramayan-26-bharat-ka-man | instagram: skipped (paused by the owner on 23 Dec 2026: only the owner's real footage and the story series without a repeated picture go to Instagram)
 - 2026-12-25-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 24 Dec 12:48 IST
+- 2026-12-25-morning-shukravar-lakshmi | claim: 2026-12-25 morning by run 51515715819.1 at 2026-12-24T07:34:05.785Z
