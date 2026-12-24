@@ -33,7 +33,8 @@
    "sub": "Mera naam Leela hai. Mere swami Barbarik ke paas bas teen baan the.",
    "prompt": "the same young warrior Barbarik as in the reference picture (clean-shaven teenage prince, golden crown, silver armour, saffron dhoti) riding the same sky-blue horse as in the reference picture (bright sky-blue coat, white mane, golden bridle, marigold garland) at a full gallop towards the camera through a green valley, three arrows in his quiver, dust and golden light, low angle, no text, no letters",
    "animate": "lively natural movement of the characters",
-   "motion_prompt": "The sky-blue horse gallops towards the camera with full natural leg movement, mane and saffron cloth streaming, dust flying; the camera pulls back in front of them. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+   "motion_prompt": "The sky-blue horse gallops towards the camera with full natural leg movement, mane and saffron cloth streaming, dust flying; the camera pulls back in front of them. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text",
+   "clip_end": 5.0
   },
   {
    "tts": "रास्ते में एक ब्राह्मण मिले। बोले, एक ही बाण से इस पीपल के सारे पत्ते बींध दो!",
@@ -47,7 +48,8 @@
    "sub": "Baan chala... aur seedha un brahmin ke pair par jaakar ruk gaya! Ek patta wahin chhipa tha.",
    "prompt": "low angle at ground level in a sunlit forest: one long glowing golden arrow with a bright metal tip hangs in the air pointing down at the bare foot of an old Indian sage in a simple wooden padukas sandal, the hem of his white cotton dhoti and his bare ankle above it, one green heart-shaped peepal leaf sticks out from under the foot, no trousers, no boots, no lamps, no text, no letters",
    "animate": "lively natural movement of the characters",
-   "motion_prompt": "The glowing golden arrow flies down into the picture and stops in mid-air just above the foot, humming with light, the foot lifts a little and uncovers the green peepal leaf, dust sparkles; the camera moves closer. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+   "motion_prompt": "The camera glides slowly towards the foot. The foot stays flat and still on the wooden sandal, the golden arrow hangs still in the air and shimmers softly, sunbeams and tiny dust motes drift, the white cloth and the fern leaves sway a little in the breeze. 3D animated family film, one continuous shot, gentle realistic movement, stable shapes, no text, no symbols",
+   "seed": 2412
   },
   {
    "tts": "मैं समझ गया... ये तो स्वयं श्री कृष्ण हैं!",
@@ -68,7 +70,8 @@
    "sub": "Tabhi se duniya unhe pukarti hai... haare ka sahara, Baba Shyam!",
    "prompt": "the same sky-blue horse as in the reference picture (bright sky-blue coat, white mane, golden bridle, marigold garland) standing proudly on a hill at dawn, full body, below it a white marble Rajasthani temple with tall shikhara, saffron flags and countless small diyas, wide sky with the rising sun, no text, no letters",
    "animate": "lively natural movement of the characters",
-   "motion_prompt": "The sky-blue horse rears up on its hind legs, neighs and lands again, white mane flying, saffron flags wave on the temple, diyas flicker, the sun rises; the camera rises slowly. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+   "motion_prompt": "The sky-blue horse stands proudly on the hill and slowly turns its head towards the temple, its white mane and tail stream in the wind, the saffron flags wave, the diyas flicker, clouds drift slowly in the clear empty sky; the camera rises slowly. 3D animated family film, one continuous shot, gentle realistic movement, stable shapes, no text, no symbols",
+   "seed": 2413
   },
   {
    "endcard": true,
@@ -80,6 +83,10 @@
  "animate_settings": {
   "width": 576,
   "height": 1024,
-  "max_minutes": 170
+  "max_minutes": 170,
+  "out_size": [
+   1920,
+   1080
+  ]
  }
 }
