@@ -1,0 +1,91 @@
+{
+  "format": "facts",
+  "series": "ramayan",
+  "variant": "ramayan",
+  "art": "cinematic",
+  "release": "2026-12-26",
+  "publish_at": "17:00",
+  "topic": "ramayan-27-surasa-pariksha",
+  "slug": "2026-12-26-facts-ramayan-27-surasa-pariksha",
+  "title": "Surasa ki pariksha",
+  "kicker": "Ramayan Tathya 27/60",
+  "playlist": "Ramayan Ke Rochak Tathya",
+  "voice": "hm_omega",
+  "signoff": "Jai Bajrangbali",
+  "style": "hyper-real cinematic epic devotional film still, golden divine light, deep blue dramatic sky, rich saturated colours, traditional iconography, no text, no letters, no writing",
+  "hook": "Hanuman ji ki pariksha kisne li?",
+  "cover": "सुरसा की परीक्षा",
+  "cover_lines": ["हनुमान जी की", "परीक्षा किसने ली?"],
+  "source": "Valmiki Ramayan, Sundar Kand, Sarga 1",
+  "deity": "Hanuman ji / Surasa",
+  "summary": "Ramayan Tathya 27/60: devtaon ne Surasa ko Hanuman ji ki pariksha ke liye bheja (Sundar Kand)",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "dramatic close-up of Hanuman ji in his traditional vanara form, orange-vermilion body, golden mukut, gada on shoulder, clean-shaven vanara face, no beard, flying over a vast ocean at golden hour with a determined gaze, deep blue dramatic sky, respectful framing, no text",
+      "tts": "हनुमान जी की परीक्षा लेने समुद्र में कौन आई थीं?",
+      "sub": "Hanuman ji ki pariksha lene samudra mein kaun aayi thin?",
+      "motion": "in",
+      "animate": "the ocean waves move softly below him"
+    },
+    {
+      "beat": "fact",
+      "prompt": "divine gods, gandharvas and sages gathered on glowing clouds in golden light, speaking to a radiant serpent-mother goddess Surasa with a majestic nagini form glowing like the sun, the sea far below, epic devotional mood, respectful framing, no text",
+      "tts": "देवताओं ने हनुमान जी की परीक्षा के लिए नागमाता सुरसा को भेजा।",
+      "sub": "Devtaon ne Hanuman ji ki pariksha ke liye naagmata Surasa ko bheja.",
+      "motion": "pan"
+    },
+    {
+      "beat": "fact",
+      "prompt": "a vast mountain-sized divine serpent-mother Surasa rising from the ocean with her mouth opened wide like a great cavern before Hanuman ji, clean-shaven vanara face, no beard, hovering in the sky, stormy golden light, epic and dignified, no gore, no text",
+      "tts": "सुरसा ने अपना मुख बहुत बड़ा कर लिया।",
+      "sub": "Surasa ne apna mukh bahut bada kar liya.",
+      "motion": "in",
+      "mood": "serious",
+      "animate": "dark storm clouds drift behind her"
+    },
+    {
+      "beat": "fact",
+      "prompt": "tiny Hanuman ji, clean-shaven vanara face, no beard, in a very small form flying swiftly past the great open mouth of divine Surasa, then emerging free and bright, Surasa smiling and raising her hand in blessing, golden divine light, respectful framing, no text",
+      "tts": "हनुमान जी तुरंत छोटे रूप में मुख में जाकर बाहर आ गए, और सुरसा ने उन्हें आशीर्वाद दिया।",
+      "sub": "Hanuman ji turant chhote roop mein mukh mein jaakar baahar aa gaye, aur Surasa ne unhe aashirvaad diya.",
+      "motion": "out",
+      "mood": "emotional",
+      "animate": "golden light shimmers around the blessing hand"
+    },
+    {
+      "beat": "source",
+      "source_line": "Valmiki Ramayan, Sundar Kand, Sarga 1",
+      "prompt": "a closed bundle of palm-leaf manuscripts tied with red thread on a carved wooden stand, a small brass diya glowing beside it, warm light, no text, no letters, no writing",
+      "tts": "यह प्रसंग वाल्मीकि रामायण के सुंदरकांड में है।",
+      "sub": "Valmiki Ramayan, Sundar Kand, Sarga 1",
+      "motion": "out"
+    },
+    {
+      "beat": "lesson",
+      "moral": true,
+      "prompt": "a brass diya with a steady flame beside folded hands and white lotus flowers, serene devotional mood, soft divine light, no text, no letters, no writing",
+      "tts": "हर जगह बल नहीं, कभी बुद्धि से रास्ता निकलता है।",
+      "sub": "Har jagah bal nahi, kabhi buddhi se raasta nikalta hai.",
+      "motion": "in",
+      "animate": "the diya flame flickers softly"
+    },
+    {
+      "endcard": true,
+      "tts": "जय बजरंगबली! ऐसे ही रोचक तथ्य के लिए लाइक, शेयर और श्याम प्रेमी एसएन को सब्सक्राइब करें।",
+      "sub": "Jai Bajrangbali! Aise hi rochak tathya ke liye Like, Share aur Shyam Premi SN ko Subscribe karein."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Valmiki Ramayan, Sundara Kanda, Sarga 1: the gods, gandharvas, siddhas and sages approach Surasa, the mother of the nagas, and ask her to obstruct Hanuman (5.1.145-147, Tirupati translation); Hanuman shrinks to the size of a thumb, enters her enlarged mouth and comes out (5.1.167-169); Surasa, seeing him released from her mouth, takes her true form (5.1.170) and tells him to go happily and achieve his purpose, to unite Vaidehi with Raghava (5.1.171). The sanskritdocuments.org prose edition of Sundara Kanda Sarga 1 says the same: the Devas with Gandharvas, Siddhas and sages speak to Surasa, she opens her wide mouth, Hanuman becomes thumb-sized and quickly enters and comes out of her mouth. Retellings differ on details, and this Short follows only the Valmiki text.",
+      "source": "Valmiki Ramayan, Sundar Kand, Sarga 1",
+      "sources": ["https://heritage.iitk.ac.in/VRAM/5.1.171", "https://sanskritdocuments.org/sites/valmikiramayan/sundara/sarga1/sundara_1_prose.htm"]
+    }
+  ],
+  "youtube_title": "Ramayan Tathya 27/60: Surasa ki pariksha | रामायण तथ्य 27: सुरसा की परीक्षा #Shorts",
+  "youtube_description": "Ramayan Tathya 27/60: Hanuman ji ki pariksha lene samudra mein kaun aayi thin?\nValmiki Ramayan ke anusaar devtaon ne naagmata Surasa ko Hanuman ji ki pariksha ke liye bheja. Surasa ne apna mukh bahut bada kar liya, Hanuman ji turant chhote roop mein mukh mein jaakar baahar aa gaye, aur Surasa ne unhe aashirvaad diya.\nवाल्मीकि रामायण, सुंदरकांड: हनुमान जी और सुरसा।\nSource: Valmiki Ramayan, Sundar Kand, Sarga 1\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nRamayan ki aisi rochak baatein dekhne ke liye Like, Share aur Subscribe karein. Jai Bajrangbali 🙏\n#ramayan #facts #hanumanji",
+  "youtube_tags": "Surasa ki pariksha, सुरसा की परीक्षा, Hanuman ji, हनुमान जी, Surasa, सुरसा, Ramayan facts, रामायण तथ्य, Ramayan ke rochak tathya, रामायण के रोचक तथ्य, Valmiki Ramayan, सुंदरकांड, Sundar Kand, Ramayan Tathya",
+  "instagram_caption": "Hanuman ji ki pariksha lene samudra mein kaun aayi thin? Valmiki Ramayan ke anusaar devtaon ne naagmata Surasa ko bheja. Surasa ne mukh bahut bada kiya, Hanuman ji chhote roop mein mukh mein jaakar baahar aa gaye aur Surasa ne unhe aashirvaad diya (Sundar Kand, Sarga 1). Aapko Hanuman ji ka kaun sa gun sabse pyara lagta hai?\n#Ramayan #JaiBajrangbali #HanumanJi #RamayanFacts",
+  "facebook_caption": "जय बजरंगबली 🙏 हनुमान जी की परीक्षा लेने समुद्र में कौन आई थीं?\nवाल्मीकि रामायण, सुंदरकांड का प्रसंग।\nValmiki Ramayan, Sundar Kand, Sarga 1.\n#HanumanJi #JaiHanuman #Bhakti"
+}
