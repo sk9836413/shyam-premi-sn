@@ -24,7 +24,7 @@
         "scheduled": "2026-12-25T01:00:00.000Z"
       },
       "ig": {
-        "pending": "2026-12-25T03:43:00.000Z"
+        "skipped": "paused by the owner on 21 Dec 2026: darshan posts flagged on Instagram"
       }
     },
     {
@@ -49,7 +49,7 @@
         "scheduled": "2026-12-25T03:30:00.000Z"
       },
       "ig": {
-        "pending": "2026-12-25T05:13:00.000Z"
+        "skipped": "Instagram: 3 Reels a day, no photo posts (owner, 21 Dec 2026)"
       }
     }
   ],
