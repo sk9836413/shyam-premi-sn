@@ -335,6 +335,20 @@
    "reply": "आपका हृदय से आभार 🙏 श्री कृष्ण का आशीर्वाद सदा आपके साथ रहे।",
    "source": "template",
    "replyId": "18262764388309056"
+  },
+  "yt:UgyOoYkG8q_4cP-0X-J4AaABAg": {
+   "at": "2026-12-25T13:17:44.561Z",
+   "action": "replied",
+   "reply": "Jai Maa Lakshmi 🙏 Shukravar par Maa Lakshmi, Santoshi Mata, Durga Maa aur Vishnu ji ki kripa aap par bani rahe.",
+   "source": "claude",
+   "replyId": "UgyOoYkG8q_4cP-0X-J4AaABAg.AeqHcDk7ZVQAeqNJWICJem"
+  },
+  "ig:17894030106479584": {
+   "at": "2026-12-25T13:18:06.658Z",
+   "action": "replied",
+   "reply": "Jai Shree Shyam 🙏 Baba Shyam ki kripa aap aur aapke parivar par sada bani rahe.",
+   "source": "template",
+   "replyId": "18134859631842755"
   }
  },
  "recent": [
@@ -377,6 +391,14 @@
   {
    "text": "आपका हृदय से आभार 🙏 श्री कृष्ण का आशीर्वाद सदा आपके साथ रहे।",
    "at": "2026-12-25T05:13:56.886Z"
+  },
+  {
+   "text": "Jai Maa Lakshmi 🙏 Shukravar par Maa Lakshmi, Santoshi Mata, Durga Maa aur Vishnu ji ki kripa aap par bani rahe.",
+   "at": "2026-12-25T13:17:44.561Z"
+  },
+  {
+   "text": "Jai Shree Shyam 🙏 Baba Shyam ki kripa aap aur aapke parivar par sada bani rahe.",
+   "at": "2026-12-25T13:18:06.658Z"
   }
  ],
  "flags": [],
@@ -402,10 +424,10 @@
    "ig": 2
   },
   "2026-12-25": {
-   "yt": 0,
+   "yt": 1,
    "fb": 0,
-   "ig": 3
+   "ig": 4
   }
  },
- "lastRun": "2026-12-25T05:13:56.886Z"
+ "lastRun": "2026-12-25T13:18:06.658Z"
 }
