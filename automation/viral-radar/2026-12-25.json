@@ -1,0 +1,562 @@
+{
+ "date": "2026-12-25",
+ "mode": "daily",
+ "queries": [
+  "रहस्य मंदिर",
+  "गरुड़ पुराण"
+ ],
+ "thresholds": {
+  "views": 100000,
+  "fastViews": 30000,
+  "fastDays": 3,
+  "multiple": 5,
+  "minShorts": 3,
+  "strongMedian": 40000,
+  "maxSeconds": 180
+ },
+ "quota": {
+  "searches": 2,
+  "list_calls": 26,
+  "units": 226,
+  "cap": 900
+ },
+ "counts": {
+  "found": 100,
+  "shorts": 94,
+  "over_threshold": 15,
+  "viral": 9,
+  "strong": 0,
+  "likely_reuploads": 5
+ },
+ "viral": [
+  {
+   "id": "EIm327LJTIM",
+   "url": "https://youtube.com/shorts/EIm327LJTIM",
+   "title": "20 फुट के लेटे हुए हनुमान जी का रहस्य! 😱 | प्रयागराज मंदिर की अद्भुत कथा #shorts #facts",
+   "channel": "AI Bhakti001",
+   "channelId": "UCmLLYVmc76wS5rrrXUUzKsA",
+   "published": "2026-12-22T15:13:16Z",
+   "ageDays": 2.5,
+   "seconds": 178,
+   "views": 934213,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/EIm327LJTIM/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 4810,
+   "median": 1909.5,
+   "n_shorts": 30,
+   "multiple": 489.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "hanuman",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "strange-visual",
+    "hooks": [
+     "strange-visual",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "hanuman",
+    "topic": "प्रयागराज के लेटे हनुमान जी",
+    "cover_style": "wide temple hall, huge orange Hanuman lying in a water tank, devotees on both sides",
+    "art_style": "real-photo",
+    "why": "one odd scene (giant reclining Hanuman in water) plus a 'रहस्य' title; 489x channel median; our topic is already in facts ideas (radar-leta-hanuman-prayagraj)",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "bBIdmyBUryg",
+   "url": "https://youtube.com/shorts/bBIdmyBUryg",
+   "title": "माँ ज्वाला देवी मंदिर का रहस्य 😱 बिना तेल-बाती के कैसे जलती हैं ज्योतियाँ? #Shorts",
+   "channel": "Divya Chetana Bhakti | दिव्य चेतना भक्ति ",
+   "channelId": "UCXzoB0BmEzMsaBZJKGMnFdg",
+   "published": "2026-12-21T14:02:28Z",
+   "ageDays": 3.6,
+   "seconds": 23,
+   "views": 123782,
+   "likes": 4293,
+   "thumb": "https://i.ytimg.com/vi/bBIdmyBUryg/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 779,
+   "median": 322,
+   "n_shorts": 29,
+   "multiple": 384.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "tiny channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "devi",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "devi",
+    "topic": "ज्वाला देवी अखंड ज्योति",
+    "cover_style": "single blue-tipped flame on dark carved stone, two-line Hindi title across the top, sparks",
+    "art_style": "cinematic",
+    "why": "'रहस्य' plus a 'कैसे' question in the title over one bold image; 384x median; topic already in the bank (ज्वाला जी की ज्योति बिना तेल कैसे जलती है?)",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "l5M8O-bBNfg",
+   "url": "https://youtube.com/shorts/l5M8O-bBNfg",
+   "title": "मरने के 13वें दिन आत्मा के साथ क्या होता है? 😱 गरुड़ पुराण का रहस्य | #shorts #facts #explore",
+   "channel": "इतिहास ग्रंथ",
+   "channelId": "UCK1Yal0rjd1v4m2tsMiaCEg",
+   "published": "2026-12-18T05:20:30Z",
+   "ageDays": 6.9,
+   "seconds": 180,
+   "views": 206103,
+   "likes": 3297,
+   "thumb": "https://i.ytimg.com/vi/l5M8O-bBNfg/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 2720,
+   "median": 891,
+   "n_shorts": 29,
+   "multiple": 231.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "vishnu",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "vishnu",
+    "topic": "मृत्यु के 13 दिन, गरुड़ पुराण",
+    "cover_style": "pale kneeling figure between two horned dark figures, golden palace in clouds, round channel badge bottom centre",
+    "art_style": "cinematic",
+    "why": "231x median on a fear-tinged afterlife topic; our rules allow only a respectful 'मान्यता' angle, never a scare",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "QH1zu0PGOQc",
+   "url": "https://youtube.com/shorts/QH1zu0PGOQc",
+   "title": "ज्वाला देवी मंदिर का रहस्य 🔥 बिना तेल-बाती के कैसे जलती हैं अखंड ज्योतियाँ? 😱",
+   "channel": "Thedivinefaiths",
+   "channelId": "UC6Vh-ijEYFY-EnvyHQ7Bajg",
+   "published": "2026-12-18T10:30:07Z",
+   "ageDays": 6.7,
+   "seconds": 11,
+   "views": 158923,
+   "likes": 1894,
+   "thumb": "https://i.ytimg.com/vi/QH1zu0PGOQc/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 268,
+   "median": 694,
+   "n_shorts": 29,
+   "multiple": 229,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "tiny channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "devi",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "devi",
+    "topic": "ज्वाला देवी अखंड ज्योति",
+    "cover_style": "no text: flame in a silver arched niche on dark stone, centred in frame",
+    "art_style": "cinematic",
+    "why": "pure visual mystery with no cover text; the title carries the hook; 229x median; same topic as bBIdmyBUryg from another channel",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "nhQhKBmfShI",
+   "url": "https://youtube.com/shorts/nhQhKBmfShI",
+   "title": "मृत्यु के बाद आत्मा का क्या होता है?😱 गरुड़ पुराण की सच्ची कथा! #facts #shorts #youtubeshorts #पुराण",
+   "channel": "सनातन पौराणिक कथाएँ",
+   "channelId": "UCRRRsxsoinZU0OpL5IZI0vw",
+   "published": "2026-12-20T04:00:54Z",
+   "ageDays": 5,
+   "seconds": 143,
+   "views": 206825,
+   "likes": 5764,
+   "thumb": "https://i.ytimg.com/vi/nhQhKBmfShI/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 11600,
+   "median": 2573,
+   "n_shorts": 29,
+   "multiple": 80.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "other",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question"
+    ],
+    "format": "katha",
+    "deity": "vishnu",
+    "topic": "मृत्यु के बाद आत्मा, गरुड़ पुराण की कथा",
+    "cover_style": "deathbed scene with family in grief, glowing soul figure rising, Yamraj figure behind, Hindi title band at top",
+    "art_style": "illustrated",
+    "why": "'सच्ची कथा' with a question title; 80x median; the deathbed image is emotional and sits close to fear, so keep it respectful",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "a7GYUh9VV3w",
+   "url": "https://youtube.com/shorts/a7GYUh9VV3w",
+   "title": "मृत्यु के बाद 13 दिनों तक आत्मा के साथ क्या होता है? 😱 | Garud Puran  Yamraj #shorts #facts #explore",
+   "channel": "इतिहास ग्रंथ",
+   "channelId": "UCK1Yal0rjd1v4m2tsMiaCEg",
+   "published": "2026-12-23T05:20:37Z",
+   "ageDays": 1.9,
+   "seconds": 173,
+   "views": 60895,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/a7GYUh9VV3w/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 2720,
+   "median": 891,
+   "n_shorts": 29,
+   "multiple": 68.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "question"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "vishnu",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "vishnu",
+    "topic": "13 दिन आत्मा, गरुड़ पुराण, यमराज",
+    "cover_style": "same template as l5M8O: ghostly kneeling figure between two horned demons, palace in clouds, round badge",
+    "art_style": "cinematic",
+    "why": "question title with 😱 and a number; 68x median; the same cover and channel as l5M8O, so one template performing",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "zuA8E15XSxM",
+   "url": "https://youtube.com/shorts/zuA8E15XSxM",
+   "title": "आपके दीये का मुँह किस तरफ़ है? गरुड़ पुराण का जवाब 🪔",
+   "channel": "Granth Katha | ग्रंथ कथा",
+   "channelId": "UC5nL7a3tGnkMCbsPjWayESA",
+   "published": "2026-12-23T00:37:52Z",
+   "ageDays": 2.1,
+   "seconds": 33,
+   "views": 34756,
+   "likes": 178,
+   "thumb": "https://i.ytimg.com/vi/zuA8E15XSxM/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 62,
+   "median": 675,
+   "n_shorts": 4,
+   "multiple": 51.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "tiny channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "vishnu",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "varjit",
+    "hooks": [
+     "varjit",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "vishnu",
+    "topic": "दीये की बत्ती की दिशा, पूजा नियम",
+    "cover_style": "lit clay diya with flame, large white Hindi title band 'एक दिशा देवताओं की नहीं!', circled question mark badge",
+    "art_style": "text-card",
+    "why": "a pooja rule asked as a question on a clean card; 51x median from a 33-second Short; a cheap-to-make format",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "anPSF5-X-0I",
+   "url": "https://youtube.com/shorts/anPSF5-X-0I",
+   "title": "पैर के अंगूठे क्यों बांधते हैं? 😨 | गरुड़ पुराण #shorts",
+   "channel": "KathaLok – Pauranik Kahaniyan",
+   "channelId": "UCzELo9RhdadSL75VtWhR9Dg",
+   "published": "2026-12-18T03:45:23Z",
+   "ageDays": 7,
+   "seconds": 70,
+   "views": 126924,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/anPSF5-X-0I/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 2430,
+   "median": 4684,
+   "n_shorts": 29,
+   "multiple": 27.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "hook": "kyon",
+    "format": "facts",
+    "deity": "vishnu",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "vishnu",
+    "topic": "मरने के बाद अंगूठे क्यों बांधते हैं",
+    "cover_style": "flat cartoon body on a bed, red band 'असली वजह 😨', two-line Hindi question, 'गरुड़ पुराण' tag top-left",
+    "art_style": "illustrated",
+    "why": "'क्यों?' question with a shock emoji and a red 'असली वजह' band; 27x median; a simple cartoon explainer look",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "9E-pVoR69YU",
+   "url": "https://youtube.com/shorts/9E-pVoR69YU",
+   "title": "मुंबई के सिद्धिविनायक मंदिर के 5 अनसुने रहस्य 😱| गणपति बप्पा के इस मंदिर की खास बातें, Siddhivinayak",
+   "channel": "इतिहास कथा 360",
+   "channelId": "UC2RarsIEwiAihySddmB6LIw",
+   "published": "2026-12-23T02:30:00Z",
+   "ageDays": 2.1,
+   "seconds": 180,
+   "views": 69894,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/9E-pVoR69YU/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 29800,
+   "median": 11793,
+   "n_shorts": 29,
+   "multiple": 5.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "ganesh",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "listicle",
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "ganesh",
+    "topic": "सिद्धिविनायक मंदिर के अनसुने रहस्य",
+    "cover_style": "temple façade above a Ganesh idol close-up with flowers, three yellow Hindi bands, top tag 'मुंबई का प्रसिद्ध'",
+    "art_style": "cinematic",
+    "why": "a list promise with 'रहस्य' and a big deity close-up; only 5.9x median (70k views), the weakest of the ten",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  }
+ ],
+ "strong": [],
+ "near": [],
+ "reuploads": [
+  {
+   "id": "Krh5g4zLfMo",
+   "url": "https://youtube.com/shorts/Krh5g4zLfMo",
+   "title": "केदारनाथ मंदिर 2013 की बाढ़ में कैसे बचा? 😱 भीमशिला का रहस्य #shorts",
+   "channel": "DUNIYA DECODE",
+   "views": 248276,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "07-d_qMFPiQ",
+   "url": "https://youtube.com/shorts/07-d_qMFPiQ",
+   "title": "मरने के बाद 13 दिन आत्मा कहाँ रहती है? 😨 गरुड़ पुराण | Part 1",
+   "channel": "Raaz Tumhare",
+   "views": 186754,
+   "signals": [
+    "tiny channel",
+    "new channel",
+    "random topics"
+   ]
+  },
+  {
+   "id": "YfNQ1Q4_O6s",
+   "url": "https://youtube.com/shorts/YfNQ1Q4_O6s",
+   "title": "जगन्नाथ पुरी के 3 अद्भुत रहस्य! 😱 आज तक कोई पक्षी ऊपर से क्यों नहीं उड़ा? #shorts",
+   "channel": "Satya vachan",
+   "views": 52077,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "KjtgrwHSJ40",
+   "url": "https://youtube.com/shorts/KjtgrwHSJ40",
+   "title": "वैष्णो देवी यात्रा का असली पहला दर्शन: कोल कंडोली मंदिर का रहस्य! 🙏🚩 #Shorts",
+   "channel": "DOGRA WARRIORS",
+   "views": 39207,
+   "signals": [
+    "tiny channel",
+    "random topics"
+   ]
+  },
+  {
+   "id": "wjEOgE2Laj0",
+   "url": "https://youtube.com/shorts/wjEOgE2Laj0",
+   "title": "गरुड पुराणानुसार मृत व्यक्तीच्या कोणत्या वस्तूंचा वापर करू नये? #marathishorts #शोर्ट्स #viralvideo",
+   "channel": "MarathiSakhivlog 💞",
+   "views": 38583,
+   "signals": [
+    "random topics",
+    "spammy title",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "MBfSYDCVah0",
+   "url": "https://youtube.com/shorts/MBfSYDCVah0",
+   "title": "Ahobilam Mandir Ka Rahasya Kya Hai?",
+   "channel": "Viral Sakhiya",
+   "views": 227768,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  }
+ ],
+ "ideas_added": [
+  "facts:radar-ahobilam-nau-narsimha",
+  "facts:radar-diya-mukh-disha",
+  "facts:radar-siddhivinayak-anjane-raaz",
+  "kailash:radar-baghambar-kahan-gaya",
+  "pov:radar-sawaal-poochho"
+ ],
+ "analysis_problems": []
+}

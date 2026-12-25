@@ -7675,6 +7675,95 @@
     "added": "2026-12-24"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-ahobilam-nau-narsimha",
+   "p": 2,
+   "deity": "vishnu",
+   "name": "Ahobilam Narsimha (Andhra Pradesh)",
+   "playlist": "Prasiddh Mandir",
+   "label": "tradition",
+   "hook": "Ahobilam ke nau Narsimha kyun?",
+   "hook_hi": "अहोबिलम के नौ नरसिंह एक ही पहाड़ पर क्यों?",
+   "angle": "The Ahobilam hill temple in the Nallamala range and the tradition of nine Narasimha shrines spread over its hills (Navanarasimha); say 'मान्यता है' and tell the temple's own account of the nine forms, with no claims about cures, powers or wishes granted.",
+   "cite": {
+    "work": "TODO: verify (Ahobila Mahatmyam, Brahmanda Purana parampara, as told by the Ahobilam mutt)",
+    "ref": "TODO: verify the list of the nine Narasimha shrines in the temple's own account"
+   },
+   "sources": [],
+   "keywords": [
+    "ahobilam",
+    "navanarasimha"
+   ],
+   "numbers_ok": [
+    "nau",
+    "नौ"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-25",
+    "refs": [
+     "https://youtube.com/shorts/MBfSYDCVah0"
+    ],
+    "added": "2026-12-25"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-diya-mukh-disha",
+   "p": 2,
+   "deity": "other",
+   "name": "Deep ka mukh (diya direction in puja)",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "tradition",
+   "kind": "jigyasa",
+   "hook": "Diya ka mooh kis disha mein?",
+   "hook_hi": "दीये का मुँह किस दिशा में रखें?",
+   "angle": "The belief that a puja lamp's flame is set facing a particular direction (the reasons given in the tradition, e.g. east or north for the gods), with the rule told as 'मान्यता है' and tied only to the text it comes from once checked; no fear, no claim that a wrong direction harms anyone.",
+   "cite": {
+    "work": "TODO: verify (which text, if any, gives the lamp direction; likely a pooja-vidhi or Garud Puran passage)",
+    "ref": "TODO: verify the exact verse or the tradition's own wording"
+   },
+   "sources": [],
+   "keywords": [
+    "diya direction",
+    "pooja niyam"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-25",
+    "refs": [
+     "https://youtube.com/shorts/zuA8E15XSxM"
+    ],
+    "added": "2026-12-25"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-siddhivinayak-anjane-raaz",
+   "p": 2,
+   "deity": "ganesh",
+   "name": "Siddhivinayak (Prabhadevi, Mumbai)",
+   "playlist": "Prasiddh Mandir",
+   "label": "tradition",
+   "hook": "Mumbai ke Bappa ki mannat ka raaz",
+   "hook_hi": "मुंबई के बप्पा की मन्नत का राज़",
+   "angle": "The history of Mumbai's Siddhivinayak temple in Prabhadevi as the temple trust tells it (who founded it and when, checked on the trust's own page first) and the local belief that devotees bring their wishes to Ganesh; say 'मान्यता है', no miracle or cure claims.",
+   "cite": {
+    "work": "TODO: verify (Shri Siddhivinayak Ganapati Mandir trust's own history page)",
+    "ref": "TODO: verify the founding details and the wording of the belief"
+   },
+   "sources": [],
+   "keywords": [
+    "siddhivinayak",
+    "prabhadevi"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-25",
+    "refs": [
+     "https://youtube.com/shorts/9E-pVoR69YU"
+    ],
+    "added": "2026-12-25"
+   },
+   "status": "idea"
   }
  ]
 }
