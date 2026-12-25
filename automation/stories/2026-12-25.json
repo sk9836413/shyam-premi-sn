@@ -16,11 +16,14 @@
       "type": "video",
       "source": "2026-12-25-morning-shukravar-lakshmi",
       "fb": {
-        "claim": {
-          "run": "51726472751.1",
-          "at": "2026-12-25T04:53:20.686Z"
-        }
-      }
+        "id": "2675111256306595",
+        "at": "2026-12-25T04:53:38.299Z"
+      },
+      "seconds": {
+        "source": 18,
+        "story": 18.4
+      },
+      "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-25-video.mp4"
     }
   ]
 }
