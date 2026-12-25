@@ -1031,3 +1031,4 @@
 - 2026-12-25-darshanremix-shyam-dadi-darshan | youtube: https://youtube.com/shorts/XbFVrgRpRkc (public at 2026-12-25T01:00:00.000Z) | daily darshan Short (darshanremix), made 24 Dec 18:49 IST | social: fb: skipped (not in the Facebook plan) | ig: skipped (paused by the owner on 24 Dec 2026: only the owner's real footage (no Shivling clip) and the story series without a repeated picture go to Instagram)
 - 2026-12-25-kaka-01-thand-ki-shawl | skipped: pronunciation gate (only 0 name position(s) checked (needs 2: the narration names the deity)) 24 Dec 19:26 IST
 - 2026-12-24-kahani-10-phal-wali | instagram: skipped (paused by the owner on 24 Dec 2026: only the owner's real footage (no Shivling clip) and the story series without a repeated picture go to Instagram)
+- 2026-12-25-owner-bal-krishna-darshan-22 | instagram: https://www.instagram.com/reel/DhWkMgbTjP-/ (question comment posted)
