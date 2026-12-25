@@ -10,6 +10,17 @@
         "recovered": true,
         "at": "2026-12-25T03:44:10.060Z"
       }
+    },
+    {
+      "key": "video",
+      "type": "video",
+      "source": "2026-12-25-morning-shukravar-lakshmi",
+      "fb": {
+        "claim": {
+          "run": "51726472751.1",
+          "at": "2026-12-25T04:53:20.686Z"
+        }
+      }
     }
   ]
 }
