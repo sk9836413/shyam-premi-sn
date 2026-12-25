@@ -3,18 +3,20 @@
 // reference picture (story/leela/ref.jpg), so the blue horse and Barbarik stay the same in every scene (owner, 24 Dec 2026:
 // "video a6a bana h"; the first sample had a grey horse in the last scene). FLUX.2 klein through the media Worker; a picture
 // with a wrong deity look is made again (scripts/deity-check.mjs), at most TRIES times.
-//   node scripts/leela-pictures.mjs <spec.json> <out dir> [--only 4,5]      Env: MEDIA_URL, MEDIA_TOKEN, GEMINI_API_KEY
+//   node scripts/leela-pictures.mjs <spec.json> <out dir> [--only 4,5] [--ref picture.jpg] [--tries 1]
+//   Another series' story too (story/kaka/ref.jpg, 25 Dec 2026: Gopal Kaka had a new face in every scene).      Env: MEDIA_URL, MEDIA_TOKEN, GEMINI_API_KEY
 import fs from 'node:fs';
 import path from 'node:path';
 import { checkPicture } from './deity-check.mjs';
 import { MODELS } from './flux.mjs';
 
-const TRIES = 3;
+const arg = (n) => { const k = process.argv.indexOf(n); return k > 0 ? process.argv[k + 1] : undefined; };
+const TRIES = Number(arg('--tries')) || 3;
 const [specFile, out] = process.argv.slice(2);
 const at = process.argv.indexOf('--only');
 const only = at > 0 ? new Set(process.argv[at + 1].split(',').map(Number)) : null;
 const spec = JSON.parse(fs.readFileSync(specFile, 'utf8'));
-const ref = fs.readFileSync(path.join(path.dirname(specFile), 'ref.jpg')).toString('base64');
+const ref = fs.readFileSync(arg('--ref') || path.join(path.dirname(specFile), 'ref.jpg')).toString('base64');
 fs.mkdirSync(out, { recursive: true });
 let failed = 0;
 for (const [i, s] of spec.scenes.entries()) {

@@ -1,0 +1,179 @@
+{
+ "format": "facts",
+ "series": "kaka",
+ "variant": "kaka",
+ "slot": "kaka",
+ "art": "3d",
+ "release": "2026-12-25",
+ "publish_at": "12:30",
+ "topic": "kaka-01-thand-ki-shawl",
+ "slug": "2026-12-25-kaka-01-thand-ki-shawl",
+ "title": "Kaka ki Shawl",
+ "kicker": "Gopal Kaka Kahani 1",
+ "playlist": "Gopal Kaka Ki Seva",
+ "voice": "hm_omega",
+ "signoff": "Jai Shri Krishna",
+ "bed": "devotional",
+ "style": "soft 3D animated family-film look of our own design, rounded friendly characters with big expressive eyes and gentle smiles, warm cinematic golden light, cozy traditional Indian village and temple setting, no text, no letters, no writing",
+ "hook": "Gopal Kaka ki Shawl",
+ "cover": "काका की शॉल",
+ "deity": "Laddu Gopal (Shri Krishna)",
+ "summary": "Gopal Kaka Kahani 1: Kaka ne apni shawl ek thithurte musafir ko di; sabak: jo pyaar Bhagwan ko dete hain, wahi thithurte insaan ko bhi dein",
+ "scenes": [
+  {
+   "beat": "hook",
+   "prompt": "warm close-up of the same Gopal Kaka as in the reference picture (thin smiling Indian man of about seventy, white hair, white moustache and short beard, round gold-rimmed spectacles, white kurta and dhoti, bare wrists) standing in his foggy winter courtyard, holding out his folded red-checked shawl in both hands with a warm smile, Kaki, a round-faced Indian village woman of about sixty-five, grey hair in a bun, big red bindi, yellow cotton saree with a green border watching from the doorway behind him with a surprised hand on her cheek, mud-brick village house, tulsi plant, soft cold morning light, no text, no letters, no writing",
+   "tts": "कड़कती ठंड में गोपाल काका ने अपनी शॉल उतार दी... और काकी देखती रह गईं!",
+   "sub": "Kadakti thand mein Gopal Kaka ne apni shawl utaar di... aur Kaki dekhti reh gayin!",
+   "motion": "in",
+   "speaker": "narrator",
+   "chars": [
+    "bhakt"
+   ]
+  },
+  {
+   "beat": "ghar",
+   "prompt": "the same Gopal Kaka as in the reference picture (thin smiling Indian man of about seventy, white hair, white moustache and short beard, round gold-rimmed spectacles, white kurta and dhoti, bare wrists) wearing his red-checked shawl, kneeling at dawn before a small carved wooden home mandir and gently waking the same Laddu Gopal as in the reference picture (small baby form of Shri Krishna, dark blue skin, tiny golden crown with one peacock feather, yellow silk clothes), who sits on a tiny cushioned swing inside it, one oil lamp glowing, mist outside the window, no text, no letters, no writing",
+   "tts": "सर्दी की कोहरे वाली सुबह थी। गोपाल काका अपने लड्डू गोपाल को जगा रहे थे।",
+   "sub": "Sardi ki kohre wali subah thi. Gopal Kaka apne Laddu Gopal ko jaga rahe the.",
+   "motion": "in",
+   "speaker": "narrator",
+   "chars": [
+    "bhakt",
+    "bhagwan"
+   ]
+  },
+  {
+   "beat": "ghar",
+   "prompt": "the same Gopal Kaka as in the reference picture (thin smiling Indian man of about seventy, white hair, white moustache and short beard, round gold-rimmed spectacles, white kurta and dhoti, bare wrists) tenderly wrapping a tiny cream hand-knitted woollen shawl around the shoulders of the same Laddu Gopal as in the reference picture (small baby form of Shri Krishna, dark blue skin, tiny golden crown with one peacock feather, yellow silk clothes) sitting on a small cushion, both smiling at each other, warm lamp light, close view, no text, no letters, no writing",
+   "tts": "उठो लाला, आज बहुत ठंड है! लो, काकी की बुनी शॉल पहन लो।",
+   "sub": "Utho Lalla, aaj bahut thand hai! Lo, Kaki ki buni shawl pehen lo.",
+   "motion": "in",
+   "speaker": "bhakt",
+   "chars": [
+    "bhakt",
+    "bhagwan"
+   ]
+  },
+  {
+   "beat": "mushkil",
+   "prompt": "the same Gopal Kaka as in the reference picture (thin smiling Indian man of about seventy, white hair, white moustache and short beard, round gold-rimmed spectacles, white kurta and dhoti, bare wrists) walking alone with a wooden stick on a misty village path, his red-checked shawl wrapped around him, thick white winter fog, bare trees, a pond and thatched huts faint in the distance, only one person in the picture, no text, no letters, no writing",
+   "tts": "फिर काका तालाब की ओर चले। चारों तरफ घना कोहरा था।",
+   "sub": "Phir Kaka talaab ki or chale. Charon taraf ghana kohra tha.",
+   "motion": "pan",
+   "speaker": "narrator",
+   "chars": [
+    "bhakt"
+   ]
+  },
+  {
+   "beat": "mushkil",
+   "prompt": "an old poor Indian traveller of about seventy with a thin grey beard and a faded turban, in a thin worn cotton kurta, sitting under a bare tree beside a foggy village road, hugging himself and shivering, a small cloth bundle next to him, kind tired eyes, only one person in the picture, no text, no letters, no writing",
+   "tts": "रास्ते में एक बूढ़ा मुसाफ़िर ठिठुर रहा था। उसके पास कोई गरम कपड़ा नहीं था।",
+   "sub": "Raaste mein ek boodha musafir thithur raha tha. Uske paas koi garam kapda nahi tha.",
+   "motion": "in",
+   "speaker": "narrator"
+  },
+  {
+   "beat": "bharosa",
+   "prompt": "the same Gopal Kaka as in the reference picture (thin smiling Indian man of about seventy, white hair, white moustache and short beard, round gold-rimmed spectacles, white kurta and dhoti, bare wrists) bending down on the foggy road and putting his red-checked shawl around the shoulders of an old poor Indian traveller with a thin grey beard and a faded turban, who looks up with grateful wet eyes, exactly two people in the picture, no text, no letters, no writing",
+   "tts": "काका पल भर रुके। फिर बोले, लो भैया, ये शॉल तुम ओढ़ लो।",
+   "sub": "Kaka pal bhar ruke. Phir bole, lo bhaiya, ye shawl tum odh lo.",
+   "motion": "in",
+   "speaker": "bhakt",
+   "chars": [
+    "bhakt"
+   ]
+  },
+  {
+   "beat": "leela",
+   "reveal": true,
+   "prompt": "the same Gopal Kaka as in the reference picture (thin smiling Indian man of about seventy, white hair, white moustache and short beard, round gold-rimmed spectacles, white kurta and dhoti, bare wrists) without any shawl, wrapped in an old patched colourful quilt on a charpai cot in his courtyard, holding a steaming glass of ginger tea, Kaki, a round-faced Indian village woman of about sixty-five, grey hair in a bun, big red bindi, yellow cotton saree with a green border standing beside him with one hand on her hip, scolding him lovingly with a smile, exactly two people in the picture, no text, no letters, no writing",
+   "tts": "काका काँपते घर लौटे। काकी बोलीं, अब खुद काँपो! फिर रज़ाई और गरम अदरक वाली चाय दी।",
+   "sub": "Kaka kaanpte ghar laute. Kaki boli, ab khud kaanpo! Phir razai aur garam adrak wali chai di.",
+   "motion": "in",
+   "speaker": "saathi",
+   "chars": [
+    "saathi",
+    "bhakt"
+   ]
+  },
+  {
+   "beat": "leela",
+   "prompt": "the same Gopal Kaka as in the reference picture (thin smiling Indian man of about seventy, white hair, white moustache and short beard, round gold-rimmed spectacles, white kurta and dhoti, bare wrists) with an old patched quilt around his shoulders, sitting before the small wooden home mandir with joined palms and happy moist eyes, looking at the same Laddu Gopal as in the reference picture (small baby form of Shri Krishna, dark blue skin, tiny golden crown with one peacock feather, yellow silk clothes), who wears a tiny cream woollen shawl and smiles back, golden lamp glow at night, no text, no letters, no writing",
+   "tts": "तूने अपनी शॉल पहनी, लाला, और मैंने तेरे एक बंदे को पहना दी!",
+   "sub": "Tune apni shawl pehni, Lalla, aur maine tere ek bande ko pehna di!",
+   "motion": "in",
+   "speaker": "bhakt",
+   "chars": [
+    "bhakt",
+    "bhagwan"
+   ]
+  },
+  {
+   "beat": "sabak",
+   "moral": true,
+   "prompt": "close still life: a small folded cream hand-knitted woollen shawl, one glowing clay diya and a steaming glass of ginger tea on a wooden window sill, winter fog and a village sunrise outside the window, no people, no text, no letters, no writing",
+   "tts": "सीख: जो प्यार हम भगवान को देते हैं, वही किसी ठिठुरते इंसान को भी दें।",
+   "sub": "Sabak: jo pyaar hum Bhagwan ko dete hain, wahi kisi thithurte insaan ko bhi dein.",
+   "motion": "in",
+   "speaker": "narrator"
+  },
+  {
+   "endcard": true,
+   "tts": "जय श्री कृष्ण! इस ठंड में आपके आस-पास किसे एक गरम कपड़े की ज़रूरत है? ऐसी कहानियों के लिए लाइक, शेयर और सब्सक्राइब करें।",
+   "sub": "Jai Shri Krishna! Is thand mein aapke aas-paas kise ek garam kapde ki zaroorat hai? Like, Share aur Subscribe karein.",
+   "speaker": "narrator"
+  }
+ ],
+ "youtube_title": "Gopal Kaka ki Shawl | गोपाल काका की शॉल | Gopal Kaka Kahani 1 #Shorts",
+ "youtube_description": "Laddu Gopal ki kahani: Gopal Kaka ne apne Thakur ji ko shawl odhayi, phir raaste mein ek thithurte musafir ko apni shawl de di.\nSardi ki is kahani mein Kaki ka pyaar aur Kaka ki seva dono hain.\nलड्डू गोपाल की कहानी: जो प्यार हम भगवान को देते हैं, वही किसी ठिठुरते इंसान को भी दें।\nYe ek kalpanik kahani hai.\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi kahaniyon ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#bhakti #kahani #gopalkaka #laddugopal",
+ "youtube_tags": "laddu gopal ki kahani, लड्डू गोपाल की कहानी, laddu gopal ki kahaniyan, krishna bhakt ki kahani, कृष्ण भक्त की कहानी, Gopal Kaka Ki Seva, गोपाल काका, लड्डू गोपाल, Thakur ji seva, bhakti kahani, भक्ति कहानी, thand ki kahani",
+ "instagram_caption": "Laddu Gopal ki kahani: Kaka ne apni shawl ek thithurte musafir ko pehna di. Ye hamari apni kalpanik kahani hai. Sabak: jo pyaar hum Bhagwan ko dete hain, wahi kisi thithurte insaan ko bhi dein.\nJai Shri Krishna 🙏\n#LadduGopal #GopalKaka #Bhakti #BhaktKahani",
+ "facebook_caption": "जय श्री कृष्ण 🙏 लड्डू गोपाल की कहानी: काका ने अपनी शॉल मुसाफ़िर को दे दी। आपके आस-पास कौन ठिठुर रहा है?\nयह हमारी अपनी काल्पनिक कहानी है।\n#JaiShriKrishna #LadduGopal #GopalKaka",
+ "characters": {
+  "bhakt": "Gopal Kaka, a cheerful thin Indian village man of about seventy in soft 3D animated style, warm brown skin, neat white hair, a thick white moustache, round gold-rimmed spectacles, a big kind smile, a white kurta and dhoti, a red-checked gamchha on his shoulder",
+  "saathi": "Kaki, Gopal Kaka's wife, a round-faced Indian village woman of about sixty-five in soft 3D animated style, warm brown skin, grey hair in a bun, a big red bindi, a teasing warm smile, a yellow cotton saree with a green border, silver bangles",
+  "bhagwan": "Laddu Gopal, the small crawling baby form of Shri Krishna as a living child, dark blue-black complexion, big shining eyes, a tiny golden crown with a peacock feather, yellow silk clothes, a laddoo in his hand, a sweet smile"
+ },
+ "cast": {
+  "bhakt": "old-male",
+  "saathi": "old-female",
+  "bhagwan": "bal-bhagwan"
+ },
+ "voice_engine": {
+  "roles": {
+   "narrator": {
+    "engine": "gemini Achird",
+    "model": "gemini-2.5-flash-preview-tts",
+    "lines": 6,
+    "requests": 1,
+    "mean_cer": 0.0477
+   },
+   "bhakt-old-male": {
+    "engine": "gemini Sadaltager",
+    "model": "gemini-2.5-flash-preview-tts",
+    "lines": 3,
+    "requests": 1,
+    "mean_cer": 0.0702
+   },
+   "bhakt-old-female": {
+    "engine": "gemini Despina",
+    "model": "gemini-2.5-flash-preview-tts",
+    "lines": 1,
+    "requests": 1,
+    "mean_cer": 0.0984
+   }
+  },
+  "engine": "gemini"
+ },
+ "picture_prints": [
+  "616e6c2c6b33321c",
+  "e96e2f456d6d6f37",
+  "1f0f377775613333",
+  "87b7353474eed6dd",
+  "25c7969497949819"
+ ],
+ "full_frame": true,
+ "no_kaggle": true
+}

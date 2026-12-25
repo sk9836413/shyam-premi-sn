@@ -686,6 +686,8 @@ export const FACTS_NAMES = {
   दशरथ: { deity: 'ram', ok: '^द[शस]' },
   अंगद: { deity: 'ram', ok: '^अं?ग' },
   शबरी: { deity: 'ram', ok: '^[शस]ब' },
+  // Gopal Kaka Ki Seva (25 Dec 2026): its Shorts name only गोपाल काका and लड्डू गोपाल, so the gate had no name to check
+  गोपाल: { deity: 'krishna', ok: '^गो?प' },
   // Bhakt aur Bhagwan Ki Kahani (4 Dec 2026): the bhakts and forms its Shorts name, so the gate checks them too
   करमाबाई: { deity: 'krishna', ok: '^क[रऱ]?्?म' },
   विदुर: { deity: 'krishna', ok: '^[वब]ि?द' },

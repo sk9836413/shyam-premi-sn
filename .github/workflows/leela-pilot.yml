@@ -18,6 +18,15 @@ on:
       only:
         description: 'With pictures_only: only these scenes (0-based, e.g. 4,5)'
         default: ''
+      spec:
+        description: 'With pictures_only: another story file, e.g. story/facts/2026-12-25-kaka-01-thand-ki-shawl.json'
+        default: story/leela/pilot-1.json
+      ref:
+        description: 'With pictures_only: the reference picture of its characters'
+        default: story/leela/ref.jpg
+      tries:
+        description: 'With pictures_only: at most this many tries per picture'
+        default: '3'
       reuse:
         description: Run id whose pictures and clips to use again (only the voice and the edit are new, no GPU)
         default: ''
@@ -47,10 +56,13 @@ jobs:
       MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       ONLY: ${{ inputs.only }}
+      SPEC: ${{ inputs.spec }}
+      REF: ${{ inputs.ref }}
+      TRIES: ${{ inputs.tries }}
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-      - run: node scripts/leela-pictures.mjs story/leela/pilot-1.json pics ${ONLY:+--only "$ONLY"} || echo "::warning::some pictures still have a wrong look"
+      - run: node scripts/leela-pictures.mjs "$SPEC" pics --ref "$REF" --tries "$TRIES" ${ONLY:+--only "$ONLY"} || echo "::warning::some pictures still have a wrong look"
       - uses: actions/upload-artifact@v4
         with: { name: leela-pictures, path: pics, retention-days: 14 }
 
