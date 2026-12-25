@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-26",
+  "weekday": "Shanivar",
+  "festival": null,
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-12-26T01:00:00.000Z",
+      "igAt": "2026-12-26T03:43:00.000Z",
+      "kind": "darshan",
+      "temple": "navagraha-vaitheeswaran-koil",
+      "templeName": "Vaitheeswaran Koil (Angaraka/Mangal)",
+      "category": "shani",
+      "photos": [
+        {
+          "file": "footage/navagraha-vaitheeswaran-koil/commons-vaitheeswaran-koil-panoramio-9641a9.jpg",
+          "credit": "Photo: raguleo, CC BY 3.0, via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:VAITHEESWARAN_KOIL_-_panoramio.jpg",
+          "licence": "CC BY 3.0",
+          "author": "raguleo",
+          "title": "File:VAITHEESWARAN KOIL - panoramio.jpg"
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    },
+    {
+      "n": 2,
+      "fbAt": "2026-12-26T03:30:00.000Z",
+      "igAt": "2026-12-26T05:13:00.000Z",
+      "kind": "vichar",
+      "quote": 26,
+      "quoteText": {
+        "dev": "बड़ा हुआ तो क्या हुआ, जैसे पेड़ खजूर।\nपंथी को छाया नहीं, फल लागे अति दूर॥",
+        "source": "संत कबीर",
+        "roman": "Bada hua to kya hua, jaise ped khajoor",
+        "meaning": "Bada hona kaafi nahi, kisi ke kaam aana zaroori hai."
+      },
+      "write": [
+        "caption",
+        "hashtags"
+      ]
+    }
+  ]
+}

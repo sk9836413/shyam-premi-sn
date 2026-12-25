@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-26",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "navagraha-vaitheeswaran-koil",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/navagraha-vaitheeswaran-koil/commons-vaitheeswaran-koil-panoramio-9641a9.jpg"
+      ],
+      "source": "fallback",
+      "fbAt": "2026-12-26T01:00:00.000Z",
+      "igAt": "2026-12-26T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-26-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Jai Shree Shyam\nAaj subah ke darshan: Vaitheeswaran Koil (Angaraka/Mangal).\nसुप्रभात! आपका दिन मंगलमय हो।\n\nKya aap kabhi Vaitheeswaran Koil (Angaraka/Mangal) gaye hain?\n\n📷 Photo: raguleo, CC BY 3.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:VAITHEESWARAN_KOIL_-_panoramio.jpg\n\n#JaiShreeShyam #KhatuShyam #ShyamBaba #ShaniDev #Navagraha",
+      "fbCaption": "सुप्रभात 🙏 जय श्री श्याम। आपके घर के मंदिर में आज कौन सा फूल चढ़ा?\nआपका दिन मंगलमय हो।\nAaj subah ke darshan: Vaitheeswaran Koil (Angaraka/Mangal).\n\n📷 Photo: raguleo, CC BY 3.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:VAITHEESWARAN_KOIL_-_panoramio.jpg\n\n#KhatuShyam #JaiShreeShyam #Bhakti",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1653672936775670",
+        "scheduled": "2026-12-26T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-26T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": null,
+      "quote": 26,
+      "ai": false,
+      "bank": null,
+      "photos": [],
+      "source": "claude",
+      "fbAt": "2026-12-26T03:30:00.000Z",
+      "igAt": "2026-12-26T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-26-2-1.jpg"
+      ],
+      "caption": "Aaj ka vichar 🪔\nबड़ा हुआ तो क्या हुआ, जैसे पेड़ खजूर।\nपंथी को छाया नहीं, फल लागे अति दूर॥\n— संत कबीर\nMatlab: bada hona kaafi nahi, kisi ke kaam aana zaroori hai.\nAapne haal mein kisi ki kaise madad ki?\n\n#AajKaVichar #KhatuShyam #JaiShreeShyam #Kabir #Suvichar",
+      "fbCaption": "आज का विचार 🪔 इस विचार की कौन सी बात आज आपके मन को छू गई?\n“बड़ा हुआ तो क्या हुआ, जैसे पेड़ खजूर। पंथी को छाया नहीं, फल लागे अति दूर॥” — संत कबीर\nBada hona kaafi nahi, kisi ke kaam aana zaroori hai.\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1653672976775666",
+        "scheduled": "2026-12-26T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-26T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
