@@ -328,13 +328,16 @@
    "reply": "Baba Shyam ka aashirwad sada aapke saath rahe. Jai Shree Shyam 🙏",
    "source": "template",
    "replyId": "18154231555568829"
+  },
+  "ig:18355049692286836": {
+   "at": "2026-12-25T05:13:56.886Z",
+   "action": "replied",
+   "reply": "आपका हृदय से आभार 🙏 श्री कृष्ण का आशीर्वाद सदा आपके साथ रहे।",
+   "source": "template",
+   "replyId": "18262764388309056"
   }
  },
  "recent": [
-  {
-   "text": "Aap aur aapke parivar par Baba Shyam ki kripa barasti rahe. Haare ka sahara, Baba Shyam hamara 🙏",
-   "at": "2026-12-17T04:44:15.749Z"
-  },
   {
    "text": "Baba Shyam ki kripa se aapka har din mangalmay ho. Jai Shree Shyam 🙏",
    "at": "2026-12-20T03:44:25.957Z"
@@ -370,6 +373,10 @@
   {
    "text": "Baba Shyam ka aashirwad sada aapke saath rahe. Jai Shree Shyam 🙏",
    "at": "2026-12-25T03:44:43.094Z"
+  },
+  {
+   "text": "आपका हृदय से आभार 🙏 श्री कृष्ण का आशीर्वाद सदा आपके साथ रहे।",
+   "at": "2026-12-25T05:13:56.886Z"
   }
  ],
  "flags": [],
@@ -397,8 +404,8 @@
   "2026-12-25": {
    "yt": 0,
    "fb": 0,
-   "ig": 2
+   "ig": 3
   }
  },
- "lastRun": "2026-12-25T03:44:43.095Z"
+ "lastRun": "2026-12-25T05:13:56.886Z"
 }
