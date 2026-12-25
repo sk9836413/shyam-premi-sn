@@ -1,0 +1,78 @@
+{
+  "slug": "2026-12-25-evening-rani-sati-dadi-thak-gaye-emotional",
+  "title": "Rani Sati Dadi Darshan",
+  "kicker": "Jhunjhunu · Darshan",
+  "playlist": "Maa Durga aur Devi ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "hook_style": "emotional",
+  "temple": "rani-sati-dadi",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "hook": "Thak gaye ho? Dadi ji ka sahara hai",
+  "cover": "थके मन को दादी",
+  "scenes": [
+    {
+      "prompt": "Close-up darshan of Rani Sati Dadi ji (Narayani Devi) in a dark quiet sanctum of the Jhunjhunu temple, a serene goddess murti in a deep red chunari with gold shringar, a silver trishul beside her, rows of small brass diyas glowing softly in the dark, centred face, warm golden light",
+      "tts": "थक गए हो? दादी जी का सहारा है ना।",
+      "sub": "Thak gaye ho? Dadi ji ka sahara hai na.",
+      "motion": "in",
+      "deity": true,
+      "hero": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the soft golden glow of the diyas gently pulses, a few marigold petals drift in the foreground",
+      "video": "clips/0.mp4"
+    },
+    {
+      "prompt": "A tired devotee man in a simple kurta sitting quietly with folded hands and closed eyes before the Rani Sati Dadi ji murti in a dark Jhunjhunu temple sanctum, rows of glowing brass diyas, red chunari, calm peaceful mood",
+      "tts": "झुंझुनूं में दादी जी का दरबार, कई घरों की कुल देवी।",
+      "sub": "Jhunjhunu mein Dadi ji ka darbar, kai gharon ki kul devi (manyata).",
+      "motion": "out",
+      "mood": "emotional",
+      "animate": "the glow of the brass diyas gently flickers, soft marigold petals fall slowly, the devotee breathes calmly",
+      "real_image": "footage/rani-sati-dadi/owner-shringar-02.jpg"
+    },
+    {
+      "prompt": "Rani Sati Dadi ji murti in a red chunari with a silver trishul, a single brass diya glowing in front, marigold garland, dark sanctum with soft golden light, front-facing darshan",
+      "tts": "यहाँ बैठो, तो मन का बोझ हल्का हो जाता है।",
+      "sub": "Yahan baitho, to man ka bojh halka ho jata hai.",
+      "motion": "in",
+      "mood": "emotional",
+      "deity": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the soft golden glow gently pulses, a few petals drift in the foreground",
+      "video": "clips/2.mp4"
+    },
+    {
+      "prompt": "Quiet temple courtyard of the Rani Sati Dadi Mandir in Jhunjhunu at dusk, marble arches, rows of small diyas glowing along the wall, warm calm light, no people",
+      "tts": "सती प्रथा कानून से प्रतिबंधित है। वीडियो सिर्फ आस्था के लिए।",
+      "sub": "Sati pratha Bharat mein kanoon (Sati Nivaran Adhiniyam 1987) dwara pratibandhit hai; yeh video sirf aastha ke liye.",
+      "motion": "pan",
+      "animate": "the small diya flames flicker softly and a gentle breeze moves the marigold garlands",
+      "video": "clips/3.mp4"
+    },
+    {
+      "endcard": true,
+      "tts": "लाइक, शेयर और सब्सक्राइब करें। जय रानी सती दादी!",
+      "sub": "Like, Share aur Subscribe karein · Shyam Premi SN. Jai Rani Sati Dadi!",
+      "motion": "out"
+    }
+  ],
+  "youtube_title": "Rani Sati Dadi Darshan, Jhunjhunu | थक गए हो? दादी जी हैं 🙏 #Shorts",
+  "youtube_description": "Thak gaye ho? Dadi ji ka sahara hai. Jhunjhunu (Rajasthan) ke Rani Sati Dadi Mandir ke darshan, Dadi ji Narayani Devi roop mein (manyata).\nरानी सती दादी जी के दर्शन, झुंझुनूं: थके मन को दादी जी का सहारा 🙏\nSati pratha Bharat mein kanoon (Sati Nivaran Adhiniyam 1987) dwara pratibandhit hai; yeh video sirf itihas aur aastha ki jaankari ke liye hai, is pratha ko badhava nahi deta.\nChitra AI dwara banaye gaye hain (sanketik).\nJai Shree Shyam 🙏\nVideo accha laga ho to Like, Share aur Subscribe karein.\n#RaniSatiDadi #Jhunjhunu #DadiJi #Bhakti\n\nAsli darshan chitra: Rani Sati Dadi ji ka shringar (channel owner ne bheja)",
+  "youtube_tags": "Rani Sati Dadi darshan, रानी सती दादी दर्शन, Rani Sati Dadi Jhunjhunu, झुंझुनूं रानी सती दादी, Narayani Devi, नारायणी देवी, Rani Sati Mandir, रानी सती मंदिर, Dadi ji darshan, दादी जी दर्शन, Jhunjhunu temple, Rajasthan temple darshan, kul devi",
+  "instagram_caption": "Thak gaye ho? Dadi ji ka sahara hai 🙏\nJhunjhunu ke Rani Sati Dadi Mandir ke darshan (chitra AI se banaye gaye hain, sanketik). Sati pratha kanoon (Sati Nivaran Adhiniyam 1987) dwara pratibandhit hai; yeh video sirf aastha ki jaankari ke liye hai.\nLike, Share aur Follow karein.\n#RaniSatiDadi #Jhunjhunu #DadiJi #Bhakti\n\nAsli darshan chitra: Rani Sati Dadi ji ka shringar (channel owner ne bheja)",
+  "facebook_caption": "थके मन को दादी जी का सहारा 🙏 क्या कभी मुश्किल घड़ी में आपने अपनी कुल देवी को याद किया है?\nझुंझुनूं, राजस्थान के रानी सती दादी मंदिर के दर्शन।\nचित्र AI से बनाए गए हैं (सांकेतिक)।\n#RaniSatiDadi #Jhunjhunu #Bhakti\n\nAsli darshan chitra: Rani Sati Dadi ji ka shringar (channel owner ne bheja)",
+  "picture_prints": [
+    "8e8e8e8e164d4cd2",
+    "f8ae4ddfcc4d51cd",
+    "0f0e8f17170f0f73",
+    "ccd473636a48cc6f"
+  ],
+  "music": {
+    "id": "gen-i-calm-bansuri-bhupali",
+    "mood": "calm",
+    "title": "i-calm-bansuri-bhupali",
+    "licence": "original, generated by ACE-Step 1.5 (MIT; commercial use of outputs allowed per the model card)",
+    "licence_url": "https://huggingface.co/ACE-Step/Ace-Step1.5",
+    "attribution": null,
+    "reused": false
+  }
+}
