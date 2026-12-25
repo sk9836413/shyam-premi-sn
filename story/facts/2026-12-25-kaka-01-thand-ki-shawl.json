@@ -45,7 +45,7 @@
   },
   {
    "beat": "ghar",
-   "prompt": "the same Gopal Kaka as in the reference picture (thin smiling Indian man of about seventy, white hair, white moustache and short beard, round gold-rimmed spectacles, white kurta and dhoti, bare wrists) tenderly wrapping a tiny cream hand-knitted woollen shawl around the shoulders of the same Laddu Gopal as in the reference picture (small baby form of Shri Krishna, dark blue skin, tiny golden crown with one peacock feather, yellow silk clothes) sitting on a small cushion, both smiling at each other, warm lamp light, close view, no text, no letters, no writing",
+   "prompt": "the same Gopal Kaka as in the reference picture (thin smiling Indian man of about seventy, white hair, white moustache and short beard, round gold-rimmed spectacles, white kurta and dhoti, bare wrists) tenderly wrapping a tiny cream hand-knitted woollen shawl around the same Laddu Gopal as in the reference picture (small baby form of Shri Krishna, dark blue skin, thick curly black hair, tiny golden crown with one peacock feather, yellow silk clothes), who sits on a small cushion in the home mandir, both smiling at each other, warm lamp light, close view, no text, no letters, no writing",
    "tts": "उठो लाला, आज बहुत ठंड है! लो, काकी की बुनी शॉल पहन लो।",
    "sub": "Utho Lalla, aaj bahut thand hai! Lo, Kaki ki buni shawl pehen lo.",
    "motion": "in",
@@ -76,7 +76,7 @@
   },
   {
    "beat": "bharosa",
-   "prompt": "the same Gopal Kaka as in the reference picture (thin smiling Indian man of about seventy, white hair, white moustache and short beard, round gold-rimmed spectacles, white kurta and dhoti, bare wrists) bending down on the foggy road and putting his red-checked shawl around the shoulders of an old poor Indian traveller with a thin grey beard and a faded turban, who looks up with grateful wet eyes, exactly two people in the picture, no text, no letters, no writing",
+   "prompt": "on a foggy village road the same Gopal Kaka as in the reference picture (thin smiling Indian man of about seventy, white hair, white moustache and short beard, round gold-rimmed spectacles, white kurta and dhoti, bare wrists) in only his white kurta, his own shoulders bare of any shawl, leans down and drapes a big red-checked shawl around an old poor Indian traveller with a thin grey beard and a faded turban, who sits on the ground under a bare tree wrapped in that red shawl and looks up with grateful wet eyes, exactly two people in the picture, full scene to the bottom edge, no text, no letters, no writing",
    "tts": "काका पल भर रुके। फिर बोले, लो भैया, ये शॉल तुम ओढ़ लो।",
    "sub": "Kaka pal bhar ruke. Phir bole, lo bhaiya, ye shawl tum odh lo.",
    "motion": "in",
@@ -113,7 +113,7 @@
   {
    "beat": "sabak",
    "moral": true,
-   "prompt": "close still life: a small folded cream hand-knitted woollen shawl, one glowing clay diya and a steaming glass of ginger tea on a wooden window sill, winter fog and a village sunrise outside the window, no people, no text, no letters, no writing",
+   "prompt": "still life on a wooden window sill: on the left a folded cream hand-knitted woollen shawl, in the middle one small round clay diya with a flame, on the right a separate clear glass of brown ginger tea with steam and no flame, thick winter fog and an Indian village sunrise outside the window, green fields, no snow, no people, no text, no letters, no writing",
    "tts": "सीख: जो प्यार हम भगवान को देते हैं, वही किसी ठिठुरते इंसान को भी दें।",
    "sub": "Sabak: jo pyaar hum Bhagwan ko dete hain, wahi kisi thithurte insaan ko bhi dein.",
    "motion": "in",
