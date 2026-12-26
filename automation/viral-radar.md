@@ -10,6 +10,46 @@ Which devotional Shorts are TRULY viral in India each week, and why (scripts/vir
 - Ideas go into the banks as "status": "idea" with a citation to verify (`node scripts/topic-banks.mjs promote`).
   Our own words only: titles and scripts of other channels are never copied.
 
+## Week of 2026-12-26
+
+Runs: 2026-12-20 daily, 2026-12-21 sweep, 2026-12-22 daily, 2026-12-23 daily, 2026-12-24 daily, 2026-12-25 daily, 2026-12-26 daily; quota used 2361 units (cap 900/day).
+
+### Top 10 truly viral references
+
+| # | Title | Channel | Views | x median | Age | Length | Hook | Format | Deity | Art / cover |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | [जहां पर कृपा राम की हुई 🙏 हनुमान जी की अद्भुत भक्ति#अंडरग्राउंड वाटर ](https://youtube.com/shorts/tztDWPV9eeo) | Rohit Sharma Universe | 8.2 L | 205506 | 4 d | 11 s | strange visual ("X क्या कर रहे हैं? 😱") | other | hanuman | cinematic: underwater AI scene: fish around a glowing flame, |
+| 2 | [महाभारत युद्ध के बाद अर्जुन का रथ अचानक क्यों जल गया? 😱 श्रीकृष्ण ने ](https://youtube.com/shorts/4NxET-iSqrk) | Divya Ved Vaani | 14.8 L | 5934.2 | 6.1 d | 121 s | 😱 क्यों? | facts | krishna | illustrated: Krishna close-up smiling, no text, sunset glow |
+| 3 | [Krishna laye Radha ki payal🦚🪷 Radhe Radhe #krishnaradha #radheradhe ](https://youtube.com/shorts/QRjwrF32BOc) | Nature Se Relax | 99.4 L | 4809.4 | 6.6 d | 15 s | name / plain | other | krishna | cinematic: triptych: Radha seated on a rock by water, Krishn |
+| 4 | [Ja Par Kripa Ram Ki Hoi 🙏 Hanuman Ji Ki Adbhut Bhakti / Underwater Ra](https://youtube.com/shorts/CbIUxSEK4ic) | Cinematic Time Machine | 22.5 L | 3482.9 | 5.4 d | 11 s | strange visual ("X क्या कर रहे हैं? 😱") | other | hanuman | cinematic: goldfish with a lit wick underwater, big fish at  |
+| 5 | [जय श्री राम 🚩 #viralvideo #shortvideo #trending #](https://youtube.com/shorts/o06oL2kGBns) | Narayan soni 2021 | 10.9 L | 2220.3 | 2.3 d | 29 s | name / plain | other | hanuman | cinematic: muscular warrior seen from behind vs green sea mo |
+| 6 | [Radha Ki Tamanna Hai 💗🕉️🦚// Pure Krishna Love Vibes✨#ytshorts #radh](https://youtube.com/shorts/FphnIjiZrFo) | Sushma Devi1710 | 45.4 L | 2065.3 | 5.1 d | 11 s | name / plain | other | krishna | cinematic: three vertical panels: smiling Radha in red-gold  |
+| 7 | [Ramayan #ram](https://youtube.com/shorts/kHMbl0OGJiY) | Vickysaw | 21.6 L | 1429.4 | 6.8 d | 15 s | name / plain | other | ram | cinematic: Ram, Sita, Lakshman by a pool with fish under the |
+| 8 | [केवट ने श्रीराम के चरण धोने की जिद क्यों की? 😍 / रामायण का अनोखा प्रस](https://youtube.com/shorts/_cFkN95gE-o) | 🎵 HARI VANEE 🎵
+भक्ति • संगीत • सनातन संस्कृति | 5.5 L | 1387.9 | 6.6 d | 51 s | 😱 क्यों? | facts | ram | illustrated: huge Hindi question across the top with a red ' |
+| 9 | [शिव पार्वती जी का प्रेम वो अटूट बंधन है, जिसे न समय मिटा सकता है, न जन](https://youtube.com/shorts/0asOv2EZGFs) | Shalini ki bhakti  | 2.0 L | 1383.6 | 7 d | 21 s | emotional-motivational line | other | shiv | cinematic: Parvati in red saree, Shiv and an old sage in a m |
+| 10 | [Jab Zid Pe Aa Gayi Parvati / Parvati Full Song / #Hanuman Ansh / #Shiv](https://youtube.com/shorts/xUsjugq5SJw) | Toon Joy AI Bakhti  | 17.0 L | 1329.5 | 7.1 d | 21 s | जब… | loop | shiv | cartoon-3d: cute 3D baby Shiv and Parvati in a cockpit, snow |
+
+### What's working
+
+- 149 truly viral devotional Shorts in 7 days (>= 100k or 30k in 3 days, >= 5x their channel's median).
+- Hooks: name / plain 76, emotional-motivational line 17, other question 13, 😱 क्यों? 10.
+- Formats: other 66, facts 29, katha 24, loop 15; deities: krishna 37, ram 30, devi 28, hanuman 24.
+- Art: cinematic 31, illustrated 17, real-photo 15, cartoon-3d 4; length: <=30 s 81, 121-180 s 31, 31-60 s 22, 61-120 s 15.
+- Best: "जहां पर कृपा राम की हुई 🙏 हनुमान जी की अद्भुत भक्ति#अंडरग्र" 8.2 L (205506x, strange visual ("X क्या कर रहे हैं? 😱")); "महाभारत युद्ध के बाद अर्जुन का रथ अचानक क्यों जल गया? 😱 श्र" 14.8 L (5934.2x, 😱 क्यों?); "Krishna laye Radha ki payal🦚🪷 Radhe Radhe #krishnaradha #r" 99.4 L (4809.4x, name / plain).
+- New ideas in the banks (status "idea", citation to verify): facts:radar-arjun-rath-jala, facts:radar-gilahri-peeth-ram, facts:radar-ramayan-java-tak, pov:radar-rath-sarthi-kaun, facts:radar-guha-ganga-paar, facts:radar-hanuman-shivling-kahan, facts:radar-sheetla-basoda-kyun, kailash:radar-payal-chham-chham, pov:radar-mann-do-maango-kya, facts:radar-hanuman-samudra-langhan, facts:radar-krishna-panchajanya-shankh, facts:radar-ram-shiv-dhanush, kailash:radar-mahadev-chashma-gayab, pov:radar-peeth-peeche-baat, facts:radar-gajendra-pukar, facts:radar-markandeya-kaal, kailash:radar-pair-fisla-nadi, pov:radar-ruthe-kaun-manaye, facts:radar-krishna-mathura-kyon-chhodi, facts:radar-annapurna-rasoi-pehla-bhog, facts:radar-lok-kitne-kahan, kailash:radar-itna-pyaar-kyon, pov:radar-maa-ki-god-mandir, facts:radar-ahobilam-nau-narsimha, facts:radar-diya-mukh-disha, facts:radar-siddhivinayak-anjane-raaz, kailash:radar-baghambar-kahan-gaya, pov:radar-sawaal-poochho, facts:radar-bakasur-bhojan, facts:radar-kamdev-bhasm-shiv, facts:radar-ganesh-vahan-mooshak, kailash:radar-jhoola-dor-tooti, pov:radar-naye-saal-sankalp.
+
+### Consistently strong channels (median >= 40k: style to learn from, not outliers)
+
+- Bengali Bhomra By Sanchita: "Ram Ji Making With Super Clay #ramayan #ramayana #ram #short" 46.8 L (channel median 27.2 L)
+- The Vedic Variable: "Mahabharat mein Airavat haathi ke 4 daant the" 2.1 L (channel median 1.1 L)
+- Nirmal Mahato Verse: "अभिमन्यु वध का सबसे दर्दनाक दृश्य: 💔 Shri Krishna 1993 vs M" 1.2 L (channel median 1.1 L)
+- @itsakshaya: "Radha Krishna Dance on AEROPLANE Song! ✈️😍 | Trending Dance" 30.7 L (channel median 20.1 L)
+- Decent Bhaskar: "केदारनाथ मंदिर की 3 रहस्यमयी बातें, #amazingfacts #shorts #m" 5.4 L (channel median 1.8 L)
+- Sandhya Jaiswal : "दुर्गा माँ और काली लड़की || माता रानी और भक्त ||सृष्टि के सा" 88k (channel median 88k)
+- Priyansh Shukla: "जब एक भक्त ने भगवान श्री कृष्ण की तरफ फेंक दी थी ईंट! 😱 #fa" 3.8 L (channel median 7.5 L)
+- Yogendra Vrindavan 🌸: "श्री कृष्ण नगरी प्रेम मंदिर Vrindavan 🦚🖇️" 2.5 L (channel median 74k)
+
 ## Week of 2026-12-25
 
 Runs: 2026-12-19 daily, 2026-12-20 daily, 2026-12-21 sweep, 2026-12-22 daily, 2026-12-23 daily, 2026-12-24 daily, 2026-12-25 daily; quota used 2345 units (cap 900/day).

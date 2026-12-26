@@ -7764,6 +7764,86 @@
     "added": "2026-12-25"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-bakasur-bhojan",
+   "p": 2,
+   "deity": "mahabharat",
+   "name": "Bakasur (Mahabharat, Vana Parva)",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "hook": "Bakasur ko roz bhojan kyon jata tha?",
+   "hook_hi": "बकासुर को रोज़ भोजन क्यों जाता था?",
+   "angle": "Vana Parva: Ekachakra nagri ke log Bakasur se bachne ke liye roz ek gaadi bhojan aur ek manushya ka karar karte the; text mein dekhein ki yeh vyavastha kyon bani aur Bheem ne ise kaise khatm kiya (Bakavadha Parva).",
+   "cite": {
+    "work": "TODO: verify (likely Mahabharat, Vana Parva, Bakavadha Parva)",
+    "ref": "TODO: verify adhyay"
+   },
+   "sources": [],
+   "keywords": [
+    "Bakasur",
+    "Bheem katha"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-26",
+    "refs": [
+     "https://www.youtube.com/watch?v=508bBeWYR7g"
+    ],
+    "added": "2026-12-26"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-kamdev-bhasm-shiv",
+   "p": 2,
+   "deity": "shiv",
+   "name": "Shiv ji aur Kamdev",
+   "playlist": "Shiv ji ki Kathayein",
+   "label": "scripture",
+   "hook": "Shiv ne Kamdev ko kyon bhasm kiya?",
+   "hook_hi": "शिव ने कामदेव को भस्म क्यों किया?",
+   "angle": "Shiv Purana ki katha: Shiv ji ki tapasya mein Kamdev ne vighn daala; text mein dekhein ki Shiv ji ne aisa kyon kiya aur granth ne tapasya ka arth kya bataya. Dhyan, sanyam aur dharm par zor, koi bhi drishya nahi.",
+   "cite": {
+    "work": "TODO: verify (likely Shiv Purana, Rudra Samhita)",
+    "ref": "TODO: verify adhyay"
+   },
+   "sources": [],
+   "keywords": [
+    "Shiv tapasya",
+    "Kamdev"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-26",
+    "refs": [],
+    "added": "2026-12-26"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-ganesh-vahan-mooshak",
+   "p": 2,
+   "deity": "ganesh",
+   "name": "Ganesh ji aur Mooshak",
+   "playlist": "Ganesh ji ki Kathayein",
+   "label": "scripture",
+   "hook": "Ganesh ji ka vahan chooha kyon?",
+   "hook_hi": "गणेश जी का वाहन चूहा क्यों?",
+   "angle": "Ganesh Purana: Krauncha naam ke gandharv ko shaap se mooshak banna pada aur phir woh Ganesh ji ka vahan bana; text mein dekhein shaap aur vardan ka kram, aur sandesh ki chhote mein bhi bal hai.",
+   "cite": {
+    "work": "TODO: verify (likely Ganesh Purana)",
+    "ref": "TODO: verify adhyay"
+   },
+   "sources": [],
+   "keywords": [
+    "Ganesh vahan",
+    "Mooshak"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-26",
+    "refs": [],
+    "added": "2026-12-26"
+   },
+   "status": "idea"
   }
  ]
 }
