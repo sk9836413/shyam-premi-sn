@@ -1047,3 +1047,4 @@
 - 2026-12-25-kaka-01-thand-ki-shawl | instagram: https://www.instagram.com/reel/DhX78s5sOsN/ (question comment posted)
 - 2026-12-26-morning-siddhivinayak-mumbai-darshan | claim: 2026-12-26 morning by run 51892095250.1 at 2026-12-26T04:01:54.218Z
 - 2026-12-26-morning-siddhivinayak-mumbai-darshan | youtube: https://youtube.com/shorts/clGjFpLA-rc | social: fb: skipped (not in the Facebook plan) | ig: skipped (paused by the owner on 24 Dec 2026: only the owner's real footage (no Shivling clip) and the story series without a repeated picture go to Instagram)
+- 2026-12-26-long-kahani-10-phal-wali | claim: 2026-12-26 long by run 51892095250.1 at 2026-12-26T04:47:53.904Z
