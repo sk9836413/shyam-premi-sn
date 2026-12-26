@@ -1,0 +1,216 @@
+{
+  "format": "facts",
+  "series": "chintu",
+  "variant": "chintu",
+  "slot": "chintu",
+  "art": "3d",
+  "release": "2026-12-27",
+  "publish_at": "20:30",
+  "topic": "chintu-05-kevat-prem",
+  "slug": "2026-12-27-chintu-05-kevat-prem",
+  "title": "Didi se Badtameezi",
+  "kicker": "Chintu Kahani 5",
+  "playlist": "Chintu Ki Seekh",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Ram",
+  "bed": "devotional",
+  "style": "soft 3D animated family-film look of our own design, rounded friendly characters with big expressive eyes and gentle smiles, warm cinematic light, cozy modern Indian home, no text, no letters, no writing",
+  "hook": "Didi se badtameezi, Kevat ki kahani",
+  "cover": "केवट का प्रेम",
+  "source": "Shri Ramcharitmanas, Ayodhya Kand",
+  "deity": "Shri Ram",
+  "summary": "Chintu Kahani 5: Chintu ne Kamla didi se badtameezi ki; Mummy ne Ramcharitmanas ke Kevat ki kahani sunayi; sabak: madad karne walon ki izzat karo",
+  "scenes": [
+    {
+      "beat": "hook",
+      "prompt": "warm close-up of Chintu, a ten-year-old schoolboy in a light blue school shirt, standing in a modern Indian apartment on a winter morning with a sulky, stubborn face, muddy socks lying on the floor beside him, no text",
+      "tts": "चिंटू ने घर में काम करने वाली दीदी से बदतमीज़ी की... फिर मम्मी ने सुनाई केवट की कहानी!",
+      "sub": "Chintu ne ghar mein kaam karne wali didi se badtameezi ki... phir Mummy ne sunayi Kevat ki kahani!",
+      "motion": "in",
+      "animate": "Chintu crosses his arms and looks away, soft morning light",
+      "speaker": "narrator",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "beat": "ghar",
+      "prompt": "Chintu in a light blue school shirt tossing his muddy socks on the living room floor of a modern Indian apartment on a winter morning, a laundry basket standing nearby, a kind house-help didi in a simple salwar suit and cardigan standing beside it, gentle and calm, no text",
+      "tts": "चिंटू, मोज़े टोकरी में रख देना बेटा।",
+      "sub": "Chintu, moze tokri mein rakh dena beta.",
+      "motion": "in",
+      "speaker": "saathi",
+      "chars": [
+        "bhakt",
+        "saathi"
+      ]
+    },
+    {
+      "beat": "mushkil",
+      "prompt": "Chintu in a light blue school shirt answering rudely with a shrug, the kind house-help didi in a simple salwar suit and cardigan holding a broom, lowering her eyes and going quiet, muddy socks on the floor, modern Indian apartment, soft morning light, no text",
+      "tts": "ये तो आपका काम है!",
+      "sub": "Yeh to aapka kaam hai!",
+      "motion": "in",
+      "speaker": "bhakt",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "beat": "mushkil",
+      "prompt": "Mummy in a green cotton saree standing at the kitchen doorway of a modern Indian apartment, looking thoughtfully and a little sadly at Chintu, in the background the kind house-help didi quietly sweeping, no text",
+      "tts": "कमला दीदी चुप हो गईं। रात को मम्मी बोलीं, चिंटू, आज मैं तुम्हें केवट की कहानी सुनाती हूँ।",
+      "sub": "Kamla didi chup ho gayin. Raat ko Mummy boli, Chintu, aaj main tumhe Kevat ki kahani sunati hoon.",
+      "motion": "in",
+      "speaker": "saathi",
+      "chars": [
+        "saathi",
+        "bhakt"
+      ]
+    },
+    {
+      "beat": "katha",
+      "prompt": "the bank of the Ganga at dawn, a wooden boat tied at the shore, Shri Ram, dark-complexioned, in simple forest clothes, smiling gently as he speaks to a humble boatman with folded hands, Sita ji and Lakshman ji standing beside him, soft golden light, no text",
+      "tts": "वनवास के रास्ते में गंगा किनारे राजकुमार राम ने केवट से प्यार से नाव माँगी।",
+      "sub": "Vanvas ke raaste mein Ganga kinaare Rajkumar Ram ne Kevat se pyaar se naav maangi.",
+      "motion": "pan",
+      "speaker": "narrator",
+      "chars": [
+        "bhagwan"
+      ]
+    },
+    {
+      "beat": "katha",
+      "prompt": "Kevat, a humble boatman, kneeling at the Ganga bank and washing the feet of Shri Ram, dark-complexioned, in simple forest clothes, in a wooden basin with love, Shri Ram smiling kindly, Sita ji and Lakshman ji beside them, dawn light, no text",
+      "tts": "केवट बोला, पहले मैं आपके चरण धोऊँगा, फिर नाव में बिठाऊँगा। राम मुस्कुराए और मान गए।",
+      "sub": "Kevat bola, pehle main aapke charan dhoonga, phir naav mein bithaunga. Ram muskuraye aur maan gaye.",
+      "motion": "in",
+      "speaker": "narrator",
+      "chars": [
+        "bhagwan"
+      ]
+    },
+    {
+      "beat": "katha",
+      "prompt": "the far bank of the Ganga at dawn, Sita ji taking a small shining ring off her finger to offer it, Kevat the humble boatman folding his hands and gently refusing, Shri Ram, dark-complexioned, smiling beside them, the wooden boat behind, soft golden light, no text",
+      "tts": "उस पार सीता जी ने उतराई में अपनी अँगूठी दी। पर केवट ने हाथ जोड़कर कुछ नहीं लिया।",
+      "sub": "Us paar Sita ji ne utrai mein apni anguthi di. Par Kevat ne haath jodkar kuch nahi liya.",
+      "motion": "in",
+      "speaker": "narrator",
+      "chars": [
+        "bhagwan"
+      ]
+    },
+    {
+      "beat": "source",
+      "source_line": "Shri Ramcharitmanas, Ayodhya Kand",
+      "prompt": "an old manuscript beside a diya on a wooden desk, calm warm light, no text, no letters, no writing",
+      "tts": "ये प्रसंग श्री रामचरितमानस के अयोध्या कांड में है।",
+      "sub": "Shri Ramcharitmanas, Ayodhya Kand",
+      "motion": "out",
+      "speaker": "narrator"
+    },
+    {
+      "beat": "badlav",
+      "reveal": true,
+      "prompt": "Chintu in his light blue school shirt on a winter morning in a modern Indian apartment, picking up his muddy socks from the floor himself and putting them in the laundry basket, the kind house-help didi in a salwar suit and cardigan watching with a surprised smile, no text",
+      "tts": "कमला दीदी, सॉरी। प्रभु राम ने केवट को अपना माना, और मैंने आपसे बदतमीज़ी की।",
+      "sub": "Kamla didi, sorry. Prabhu Ram ne Kevat ko apna maana, aur maine aapse badtameezi ki.",
+      "motion": "in",
+      "animate": "Chintu drops the socks in the basket and folds his hands in apology",
+      "speaker": "bhakt",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "beat": "badlav",
+      "prompt": "in a bright kitchen, Chintu in a light blue school shirt and Mummy in a green cotton saree handing a cup of tea to the kind house-help didi in a salwar suit and cardigan, who sips it with a big smile, a sugar jar on the counter, warm morning light, no text",
+      "tts": "शाबाश बेटा! देखो, दीदी ने सारी चाय पी ली, बस चीनी बहुत ज़्यादा थी!",
+      "sub": "Shabaash beta! Dekho, didi ne saari chai pee li, bas cheeni bahut zyada thi!",
+      "motion": "in",
+      "speaker": "saathi",
+      "chars": [
+        "bhakt",
+        "saathi"
+      ]
+    },
+    {
+      "beat": "sabak",
+      "moral": true,
+      "prompt": "a lit diya beside a folded cotton towel and a steaming cup of tea on a wooden table, soft golden morning light, peaceful still life, no text",
+      "tts": "सीख: जो हमारी मदद करते हैं, उनकी इज़्ज़त करो, जैसे प्रभु राम ने केवट की की।",
+      "sub": "Sabak: jo hamari madad karte hain, unki izzat karo, jaise Prabhu Ram ne Kevat ki ki.",
+      "motion": "in",
+      "speaker": "narrator"
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री राम! आपके घर या मोहल्ले में किसकी मेहनत पर आपका ध्यान कम जाता है? लाइक, शेयर, सब्सक्राइब करें।",
+      "sub": "Jai Shri Ram! Aapke ghar ya mohalle mein kiski mehnat par aapka dhyan kam jata hai? Like, Share, Subscribe karein.",
+      "speaker": "narrator"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Ramcharitmanas (Ayodhya Kand), on the bank of the Ganga the boatman Kevat agrees to ferry Shri Ram, Sita ji and Lakshman ji only after washing Ram's feet, and Ram smiles and agrees. After the crossing Sita ji takes off her ring (mudari) to pay the fare, but Kevat refuses to take anything.",
+      "source": "Shri Ramcharitmanas, Ayodhya Kand",
+      "sources": [
+        "https://sanskritdocuments.org/doc_z_otherlang_hindi/manas2_i.html",
+        "https://www.dailyexcelsior.com/ram-on-his-way-to-jungle/"
+      ]
+    }
+  ],
+  "youtube_title": "Ramayan ki Kahani: Kevat ka Prem | केवट का प्रेम | Chintu Kahani 5 #Shorts",
+  "youtube_description": "Ramayan ki kahani: Chintu ne Kamla didi se badtameezi ki. Tab Mummy ne sunayi Kevat ki kahani, jisme Prabhu Ram ne ek naavik ko apna maana.\nबच्चों की कहानी: जो हमारी मदद करते हैं, उनकी इज़्ज़त करो, जैसे प्रभु राम ने केवट की की।\nSource: Shri Ramcharitmanas, Ayodhya Kand\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi kahaniyon ke liye Like, Share aur Subscribe karein. Jai Shri Ram 🙏\n#bhakti #kahani #chintukiseekh #ramayan #bachonkikahani",
+  "youtube_tags": "ramayan ki kahani, ramayan ki kahaniyan, रामायण की कहानी, केवट की कहानी, kevat ram kahani, bachon ki kahani, बच्चों की कहानी हिंदी, moral story in hindi, chintu ki seekh, चिंटू की सीख, ramcharitmanas ayodhya kand",
+  "instagram_caption": "Ramayan ki kahani: Chintu ne Kamla didi se badtameezi ki... tab Mummy ne sunayi Kevat ki kahani (Ramcharitmanas, Ayodhya Kand). Sabak: jo hamari madad karte hain, unki izzat karo, jaise Prabhu Ram ne Kevat ki ki.\nAapke ghar ya mohalle mein kiski mehnat par aapka dhyan kam jata hai?\n#ChintuKiSeekh #Ramayan #BachonKiKahani #JaiShriRam",
+  "facebook_caption": "रामायण की कहानी: चिंटू, कमला दीदी और केवट का प्रेम (श्री रामचरितमानस, अयोध्या कांड)। आपके घर या मोहल्ले में किसकी मेहनत पर आपका ध्यान कम जाता है?\nSabak: jo hamari madad karte hain, unki izzat karo, jaise Prabhu Ram ne Kevat ki ki.\n#ChintuKiSeekh #JaiShreeRam #ShreeRam",
+  "characters": {
+    "bhakt": "Chintu, a cute ten-year-old Indian schoolboy in 3D animated style, warm brown skin, neat short black hair, big round expressive brown eyes, a friendly round face, a light blue school shirt",
+    "saathi": "Chintu's mother, a kind Indian woman of about thirty-five in 3D animated style, warm brown skin, black hair in a neat bun, a small red bindi, a gentle smile, a simple green cotton saree",
+    "bhagwan": "Shri Ram as a young prince in forest clothes in 3D animated style, dark-complexioned, big lotus eyes, a calm kind smile, simple forest dress, a bow on his shoulder"
+  },
+  "cast": {
+    "bhagwan": "bhagwan",
+    "bhakt": "child",
+    "saathi": "female"
+  },
+  "voice_engine": {
+    "roles": {
+      "narrator": {
+        "engine": "gemini Achird",
+        "model": "gemini-2.5-flash-preview-tts",
+        "lines": 7,
+        "requests": 2,
+        "mean_cer": 0.0469
+      },
+      "bhakt-female": {
+        "engine": "gemini Sulafat",
+        "model": "gemini-2.5-flash-preview-tts",
+        "lines": 3,
+        "requests": 1,
+        "mean_cer": 0.0761
+      },
+      "bhakt-child": {
+        "engine": "gemini Achernar",
+        "model": "gemini-2.5-flash-preview-tts",
+        "lines": 2,
+        "requests": 1,
+        "mean_cer": 0.0351
+      }
+    },
+    "engine": "gemini"
+  },
+  "picture_prints": [
+    "316161d1b787a7a2",
+    "d174627626630793",
+    "f17d647622e24a58",
+    "75c5c58cddd7d7c4",
+    "010343cec2d3c1c0",
+    "af232b6c48c8e8f1",
+    "030d4d4c6ccbc34d",
+    "8d9f4a1c130e0987",
+    "f1b7b5353555c4f4"
+  ]
+}

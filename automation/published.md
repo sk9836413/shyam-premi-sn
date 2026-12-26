@@ -1054,3 +1054,4 @@
 - 2026-12-27-morning-ravivar-surya-dev | claim: 2026-12-27 morning by run 51901430610.1 at 2026-12-26T06:09:44.185Z
 - 2026-12-27-morning-ravivar-surya-dev | youtube: https://youtube.com/shorts/rQcVgt5Kgp8 (public at 2026-12-27T00:30:00.000Z) | status variant, made 26 Dec 11:39 IST | social: fb: skipped (not in the Facebook plan) | ig: skipped (paused by the owner on 24 Dec 2026: only the owner's real footage (no Shivling clip) and the story series without a repeated picture go to Instagram)
 - 2026-12-27-chintu-05-kevat-prem | claim: 2026-12-27 chintu by run 51901430610.1 at 2026-12-26T06:42:01.906Z
+- 2026-12-27-chintu-05-kevat-prem | youtube: https://youtube.com/shorts/_UKc-o0x2MQ (public at 2026-12-27T15:00:00.000Z) | facts chintu/3d, 74 s, made 26 Dec 12:12 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-27T14:59:00.000Z
