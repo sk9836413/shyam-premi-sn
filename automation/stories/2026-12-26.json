@@ -16,11 +16,14 @@
       "type": "video",
       "source": "2026-12-26-status-sankashti-chaturthi",
       "fb": {
-        "claim": {
-          "run": "51898367837.1",
-          "at": "2026-12-26T04:49:09.053Z"
-        }
-      }
+        "id": "983019378075814",
+        "at": "2026-12-26T04:49:27.530Z"
+      },
+      "seconds": {
+        "source": 19,
+        "story": 18.8
+      },
+      "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-26-video.mp4"
     }
   ]
 }
