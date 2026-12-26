@@ -1057,3 +1057,4 @@
 - 2026-12-27-chintu-05-kevat-prem | youtube: https://youtube.com/shorts/_UKc-o0x2MQ (public at 2026-12-27T15:00:00.000Z) | facts chintu/3d, 74 s, made 26 Dec 12:12 IST | social: fb: skipped (not in the Facebook plan) | ig: pending 2026-12-27T14:59:00.000Z
 - 2026-12-27-owner-bal-krishna-darshan-24 | claim: 2026-12-27 owner by run 51953118138.1 at 2026-12-26T13:17:42.172Z
 - 2026-12-27-owner-bal-krishna-darshan-24 | youtube: https://youtube.com/shorts/sIz-_ldpHHs (public at 2026-12-27T01:45:00.000Z) | owner-footage Short (clip 24, real footage), made 26 Dec 18:48 IST | social: fb: https://www.facebook.com/reel/1737892904586896 (scheduled 2026-12-27T01:45:00.000Z) | ig: pending 2026-12-27T01:11:00.000Z
+- 2026-12-27-darshanremix-shyam-dadi-darshan | claim: 2026-12-27 darshanremix by run 51953118138.1 at 2026-12-26T13:35:47.721Z
