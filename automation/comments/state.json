@@ -349,6 +349,27 @@
    "reply": "Jai Shree Shyam 🙏 Baba Shyam ki kripa aap aur aapke parivar par sada bani rahe.",
    "source": "template",
    "replyId": "18134859631842755"
+  },
+  "ig:18674323702035363": {
+   "at": "2026-12-26T13:17:55.246Z",
+   "action": "replied",
+   "reply": "Haare ka sahara, Baba Shyam hamara 🙏 Baba Shyam aapki bhakti sada banaye rakhein.",
+   "source": "template",
+   "replyId": "18121243961333160"
+  },
+  "ig:18215630065371880": {
+   "at": "2026-12-26T13:18:14.360Z",
+   "action": "replied",
+   "reply": "Aap aur aapke parivar par Baba Shyam ki kripa barasti rahe. Haare ka sahara, Baba Shyam hamara 🙏",
+   "source": "template",
+   "replyId": "18112256899973487"
+  },
+  "ig:17957397357350993": {
+   "at": "2026-12-26T13:18:40.211Z",
+   "action": "replied",
+   "reply": "Baba Shyam aapki bhakti sada banaye rakhein. Haare ka sahara, Baba Shyam hamara 🙏",
+   "source": "template",
+   "replyId": "18104970398672364"
   }
  },
  "recent": [
@@ -399,6 +420,18 @@
   {
    "text": "Jai Shree Shyam 🙏 Baba Shyam ki kripa aap aur aapke parivar par sada bani rahe.",
    "at": "2026-12-25T13:18:06.658Z"
+  },
+  {
+   "text": "Haare ka sahara, Baba Shyam hamara 🙏 Baba Shyam aapki bhakti sada banaye rakhein.",
+   "at": "2026-12-26T13:17:55.246Z"
+  },
+  {
+   "text": "Aap aur aapke parivar par Baba Shyam ki kripa barasti rahe. Haare ka sahara, Baba Shyam hamara 🙏",
+   "at": "2026-12-26T13:18:14.360Z"
+  },
+  {
+   "text": "Baba Shyam aapki bhakti sada banaye rakhein. Haare ka sahara, Baba Shyam hamara 🙏",
+   "at": "2026-12-26T13:18:40.211Z"
   }
  ],
  "flags": [],
@@ -427,7 +460,12 @@
    "yt": 1,
    "fb": 0,
    "ig": 4
+  },
+  "2026-12-26": {
+   "yt": 0,
+   "fb": 0,
+   "ig": 3
   }
  },
- "lastRun": "2026-12-25T13:18:06.658Z"
+ "lastRun": "2026-12-26T13:18:40.211Z"
 }
