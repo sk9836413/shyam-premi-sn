@@ -1,0 +1,997 @@
+{
+  "slug": "2026-12-26-long-kahani-10-phal-wali",
+  "format": "long",
+  "series": "kahani",
+  "topic": "kahani-10-phal-wali",
+  "art": "3d",
+  "title": "Phal Wali aur Bal Krishna ki Poori Kahani",
+  "kicker": "Bhakt Kahani 10",
+  "playlist": "Bhakt aur Bhagwan Ki Kahani",
+  "voice": "hm_omega",
+  "signoff": "Jai Shri Krishna",
+  "style": "soft 3D animated family-film look of our own design, rounded friendly characters with big expressive eyes and gentle smiles, warm cinematic golden light, cozy traditional Indian village and temple setting, wide scene with the main subject in the middle, no text, no letters, no writing",
+  "hook": "Phal Wali aur Bal Krishna",
+  "source": "Shrimad Bhagavat Mahapuran, Skandh 10, Adhyay 11",
+  "deity": "Bal Krishna / Phal wali",
+  "summary": "Bhakt Kahani 10 poori kahani: Gokul ki phal wali ne Bal Krishna ke chhote haathon mein prem se phal diye; tokri heere-moti se bhar gayi",
+  "characters": {
+    "bhakt": "an elderly Gokul fruit seller, small round-faced woman with big kind eyes, grey hair in a bun, simple green cotton saree, a woven basket of fruits",
+    "bhagwan": "Bal Krishna, a chubby dark-complexioned toddler with big shining eyes, a peacock feather in his hair, yellow dhoti, soft golden divine glow"
+  },
+  "cast": {
+    "bhakt": "old-female",
+    "bhagwan": "bal-bhagwan"
+  },
+  "thumbnail": {
+    "image": 1,
+    "focus": "center",
+    "text": "Phal Wali aur Krishna",
+    "hi": "फल वाली और कृष्ण"
+  },
+  "images": [
+    {
+      "prompt": "warm close-up portrait of the elderly fruit seller smiling kindly beside her basket of fruits in a sunny Gokul lane, golden light, no text, no letters",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "warm close-up portrait of tiny dark-complexioned Bal Krishna with a peacock feather smiling brightly, a few grains in his little cupped hands, soft golden glow, no text, no letters",
+      "chars": [
+        "bhagwan"
+      ]
+    },
+    {
+      "prompt": "wide view of a peaceful Gokul village lane at sunrise with cottages, cows and a banyan tree, soft golden light, no text, no letters, no writing",
+      "chars": []
+    },
+    {
+      "prompt": "the elderly fruit seller walking down a Gokul lane with a basket of fruits on her head, cottages and cows around, morning light, no text, no letters",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "the elderly fruit seller calling out with one hand raised near her mouth, basket of fruits on her head, Gokul lane, no text, no letters",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "tiny dark-complexioned Bal Krishna with a peacock feather standing in a cottage courtyard, a handful of grain in his small hands, listening with bright eyes, no text, no letters",
+      "chars": [
+        "bhagwan"
+      ]
+    },
+    {
+      "prompt": "tiny dark-complexioned Bal Krishna running joyfully down a Gokul lane with grain in his little cupped hands, grains spilling behind him, no text, no letters",
+      "chars": [
+        "bhagwan"
+      ]
+    },
+    {
+      "prompt": "the little dark-complexioned Bal Krishna holding out his small hands to the elderly fruit seller, smiling brightly, only a few grains left in his palms, Gokul lane, no text, no letters",
+      "chars": [
+        "bhagwan",
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "the elderly fruit seller gazing lovingly down at the child, his hands nearly empty, grains scattered on the ground, tender moment, no text, no letters",
+      "chars": [
+        "bhakt",
+        "bhagwan"
+      ]
+    },
+    {
+      "prompt": "the elderly fruit seller smiling warmly with tears of love, placing fruits into the little dark-complexioned Bal Krishna's cupped hands, no text, no letters",
+      "chars": [
+        "bhakt",
+        "bhagwan"
+      ]
+    },
+    {
+      "prompt": "little dark-complexioned Bal Krishna happily eating a sweet fruit, laughing, the elderly fruit seller smiling beside him, golden light, no text, no letters",
+      "chars": [
+        "bhagwan",
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "the elderly fruit seller's basket overflowing with glowing jewels and gold, her astonished joyful face, soft golden glow, no text, no letters",
+      "chars": [
+        "bhakt"
+      ]
+    },
+    {
+      "prompt": "the elderly fruit seller bowing with folded hands toward dark blue-complexioned Bal Krishna in the Gokul lane, golden light, peaceful, no text, no letters",
+      "chars": [
+        "bhakt",
+        "bhagwan"
+      ]
+    },
+    {
+      "prompt": "a small basket of fresh fruits with a single marigold beside a glowing diya, soft warm light, peaceful devotional still life, no text, no letters, no writing",
+      "chars": []
+    },
+    {
+      "prompt": "the elderly fruit seller walking home through a Gokul lane at evening with her basket on her head, warm sunset light, a gentle smile, no text, no letters",
+      "chars": [
+        "bhakt"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Phal Wali aur Bal Krishna",
+      "scenes": [
+        {
+          "img": 0,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "बाल कृष्ण ने फल वाली की टोकरी हीरे-मोतियों से भर दी!",
+          "sub": "Bal Krishna ne phal wali ki tokri heere-moti se bhar di!"
+        },
+        {
+          "img": 1,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "यह है बाल कृष्ण और गोकुल की फल वाली की पूरी कहानी। मुट्ठी भर अनाज की कहानी।",
+          "sub": "Yeh hai Bal Krishna aur Gokul ki phal wali ki poori kahani. Mutthi bhar anaaj ki kahani."
+        },
+        {
+          "img": 11,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "इस कथा में जानिए, छोटे हाथों का अनाज कहाँ गया, और टोकरी में क्या आया।",
+          "sub": "Is katha mein jaaniye, chhote haathon ka anaaj kahan gaya, aur tokri mein kya aaya."
+        }
+      ]
+    },
+    {
+      "title": "Gokul ki Gali",
+      "scenes": [
+        {
+          "img": 2,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "गोकुल। यमुना किनारे का प्यारा गाँव। सुबह की धूप में गायों की घंटियाँ बज रही थीं।",
+          "sub": "Gokul. Yamuna kinare ka pyaara gaon. Subah ki dhoop mein gaayon ki ghantiyaan baj rahi thin."
+        },
+        {
+          "img": 2,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "इसी गोकुल में एक नन्हे कृष्ण की हँसी हर आँगन में गूँजती थी।",
+          "sub": "Isi Gokul mein ek nanhe Krishna ki hansi har aangan mein goonjti thi."
+        },
+        {
+          "img": 3,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "उन्हीं गलियों में रोज़ एक बूढ़ी फल वाली आती थी।",
+          "sub": "Unhin galiyon mein roz ek boodhi phal wali aati thi."
+        },
+        {
+          "img": 3,
+          "focus": "bottom",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "सिर पर फलों की टोकरी। पाँव में थकान, पर चेहरे पर मुस्कान।",
+          "sub": "Sir par phalon ki tokri. Paanv mein thakaan, par chehre par muskaan."
+        },
+        {
+          "img": 14,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "वह गाँव-गाँव घूमकर फल बेचती थी। कभी फल बिकते, कभी नहीं।",
+          "sub": "Vah gaanv-gaanv ghoomkar phal bechti thi. Kabhi phal bikte, kabhi nahin."
+        },
+        {
+          "img": 0,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "भागवत के भाष्य बताते हैं कि ऐसे फल बेचने वालों को कृष्ण से गहरा लगाव था।",
+          "sub": "Bhagavat ke bhashya batate hain ki aise phal bechne walon ko Krishna se gehra lagaav tha."
+        },
+        {
+          "img": 0,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "bhakt",
+          "tts": "हे कृष्ण, आज तेरी गली में मेरे फल बिक जाएँ। बस इतनी कृपा करना।",
+          "sub": "He Krishna, aaj teri gali mein mere phal bik jaayein. Bas itni kripa karna."
+        },
+        {
+          "img": 14,
+          "focus": "bottom",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "थकी हुई, पर उम्मीद से भरी, वह गली-गली आगे बढ़ती गई।",
+          "sub": "Thaki hui, par ummeed se bhari, vah gali-gali aage badhti gayi."
+        },
+        {
+          "img": 2,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "गायें आँगनों में बँधी थीं। हवा में तुलसी की भीनी खुशबू थी।",
+          "sub": "Gaayen aanganon mein bandhi thin. Hawa mein tulsi ki bheeni khushboo thi."
+        },
+        {
+          "img": 3,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "वह जानती थी कि हर आँगन में फल नहीं बिकते। फिर भी वह हर आँगन के आगे रुकती थी।",
+          "sub": "Vah jaanti thi ki har aangan mein phal nahin bikte. Phir bhi vah har aangan ke aage rukti thi."
+        },
+        {
+          "img": 4,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "उसकी आवाज़ में थकान थी, पर एक मिठास भी थी। वह मिठास गोकुल को अपनी-सी लगती थी।",
+          "sub": "Uski awaaz mein thakaan thi, par ek mithaas bhi thi. Vah mithaas Gokul ko apni-si lagti thi."
+        },
+        {
+          "img": 4,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "पर उसी दिन गोकुल में कुछ ऐसा होने वाला था, जो आज तक याद किया जाता है। आगे देखिए।",
+          "sub": "Par usi din Gokul mein kuchh aisa hone wala tha, jo aaj tak yaad kiya jaata hai. Aage dekhiye.",
+          "teaser": true
+        }
+      ]
+    },
+    {
+      "title": "Phal Lo, Meethe Phal Lo",
+      "scenes": [
+        {
+          "img": 4,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "एक मोड़ पर वह रुकी। सिर की टोकरी सँभाली। फिर ज़ोर से पुकारा।",
+          "sub": "Ek mod par vah ruki. Sir ki tokri sambhali. Phir zor se pukara."
+        },
+        {
+          "img": 4,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "bhakt",
+          "tts": "फल लो, मीठे फल लो! गोकुल वालो, ताज़े फल लो!",
+          "sub": "Phal lo, meethe phal lo! Gokul walo, taaze phal lo!"
+        },
+        {
+          "img": 4,
+          "focus": "bottom",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "आवाज़ गलियों में गूँजी। आँगनों तक पहुँची।",
+          "sub": "Awaaz galiyon mein goonji. Aanganon tak pahunchi."
+        },
+        {
+          "img": 2,
+          "focus": "center",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "किसी ने सुना। किसी ने अनसुना कर दिया। पर एक नन्हे कान ने सुन लिया।",
+          "sub": "Kisi ne suna. Kisi ne ansuna kar diya. Par ek nanhe kaan ne sun liya."
+        },
+        {
+          "img": 5,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "घर के आँगन में नन्हे कृष्ण खेल रहे थे। उनके सिर पर मोर पंख लहरा रहा था।",
+          "sub": "Ghar ke aangan mein nanhe Krishna khel rahe the. Unke sir par mor pankh lehra raha tha."
+        },
+        {
+          "img": 5,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "भागवत कहती है, यह पुकार सुनते ही कृष्ण तुरंत उठ खड़े हुए।",
+          "sub": "Bhagavat kehti hai, yeh pukaar sunte hi Krishna turant uth khade hue."
+        },
+        {
+          "img": 5,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "bhagwan",
+          "tts": "अरे, फल वाली आई! मुझे भी फल चाहिए!",
+          "sub": "Are, phal wali aayi! Mujhe bhi phal chahiye!"
+        },
+        {
+          "img": 5,
+          "focus": "center",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "उन्होंने इधर देखा, उधर देखा। फिर नन्हे पाँव आँगन के दरवाज़े की ओर बढ़ चले।",
+          "sub": "Unhone idhar dekha, udhar dekha. Phir nanhe paanv aangan ke darwaze ki or badh chale."
+        },
+        {
+          "img": 1,
+          "focus": "bottom",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "चेहरे पर वही भोली शरारत थी, जिस पर पूरा गोकुल न्योछावर था।",
+          "sub": "Chehre par vahi bholi shararat thi, jis par poora Gokul nyochhavar tha."
+        },
+        {
+          "img": 1,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "सोचिए। कृष्ण तो सबको फल देने वाले हैं। आज वे खुद फल लेने चले।",
+          "sub": "Sochiye. Krishna to sabko phal dene wale hain. Aaj ve khud phal lene chale."
+        },
+        {
+          "img": 1,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "यह उनकी एक मीठी लीला थी।",
+          "sub": "Yeh unki ek meethi leela thi."
+        },
+        {
+          "img": 5,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "उन्होंने मुट्ठी में थोड़ा अनाज उठाया। फल के बदले देने के लिए।",
+          "sub": "Unhone mutthi mein thoda anaaj uthaya. Phal ke badle dene ke liye."
+        },
+        {
+          "img": 6,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "और फिर नन्हे कृष्ण दौड़ पड़े। आगे देखिए, रास्ते में क्या हुआ।",
+          "sub": "Aur phir nanhe Krishna daud pade. Aage dekhiye, raaste mein kya hua.",
+          "teaser": true
+        }
+      ]
+    },
+    {
+      "title": "Nanhe Paanv Daude",
+      "scenes": [
+        {
+          "img": 5,
+          "focus": "bottom",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "ज़रा सोचिए। जो पूरे संसार का पालन करते हैं, वे आज एक फल वाली की ओर दौड़ रहे थे।",
+          "sub": "Zara sochiye. Jo poore sansaar ka paalan karte hain, ve aaj ek phal wali ki or daud rahe the."
+        },
+        {
+          "img": 6,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "गोकुल की गली में नन्हे पाँव दौड़ पड़े। छम-छम, छम-छम।",
+          "sub": "Gokul ki gali mein nanhe paanv daud pade. Cham-cham, cham-cham."
+        },
+        {
+          "img": 6,
+          "focus": "center",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "हाथ छोटे थे। मुट्ठी में अनाज भरा था।",
+          "sub": "Haath chhote the. Mutthi mein anaaj bhara tha."
+        },
+        {
+          "img": 6,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "दौड़ते-दौड़ते दाने उँगलियों से फिसलने लगे।",
+          "sub": "Daudte-daudte daane ungliyon se fisalne lage."
+        },
+        {
+          "img": 6,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "एक दाना गिरा। फिर और, फिर और। रास्ता दानों से भर गया।",
+          "sub": "Ek daana gira. Phir aur, phir aur. Raasta daanon se bhar gaya."
+        },
+        {
+          "img": 6,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "bhagwan",
+          "tts": "रुको फल वाली मैया! मैं आ रहा हूँ!",
+          "sub": "Ruko phal wali Maiya! Main aa raha hoon!"
+        },
+        {
+          "img": 2,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "गायें उन्हें दौड़ते देखती रहीं। हवा में घंटियाँ बजती रहीं।",
+          "sub": "Gaayen unhe daudte dekhti rahin. Hawa mein ghantiyaan bajti rahin."
+        },
+        {
+          "img": 4,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "bhakt",
+          "tts": "अरे! कौन आ रहा है मेरी ओर दौड़ता हुआ?",
+          "sub": "Are! Kaun aa raha hai meri or daudta hua?"
+        },
+        {
+          "img": 7,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "कुछ ही पल में कृष्ण उसके सामने खड़े थे।",
+          "sub": "Kuchh hi pal mein Krishna uske saamne khade the."
+        },
+        {
+          "img": 7,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "साँस फूली हुई। आँखें चमकती हुई। और हाथ… लगभग खाली।",
+          "sub": "Saans phooli hui. Aankhen chamakti hui. Aur haath… lagbhag khaali."
+        },
+        {
+          "img": 7,
+          "focus": "bottom",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "फल वाली ने टोकरी सिर से उतारकर नीचे रख दी। उसकी नज़र बालक के चेहरे पर टिक गई।",
+          "sub": "Phal wali ne tokri sir se utaarkar neeche rakh di. Uski nazar baalak ke chehre par tik gayi."
+        },
+        {
+          "img": 7,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "इतना सुंदर, इतना भोला चेहरा। और इतनी उम्मीद भरी आँखें।",
+          "sub": "Itna sundar, itna bhola chehra. Aur itni ummeed bhari aankhen."
+        },
+        {
+          "img": 7,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "bhagwan",
+          "tts": "मैया, ये लो अनाज। मुझे बदले में फल दे दो!",
+          "sub": "Maiya, ye lo anaaj. Mujhe badle mein phal de do!"
+        },
+        {
+          "img": 8,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "अब फल वाली क्या करेगी? आगे देखिए, यही इस कथा का सबसे कोमल क्षण है।",
+          "sub": "Ab phal wali kya karegi? Aage dekhiye, yahi is katha ka sabse komal kshan hai.",
+          "teaser": true
+        }
+      ]
+    },
+    {
+      "title": "Chhote Haath",
+      "scenes": [
+        {
+          "img": 8,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "फल वाली ने नीचे देखा। उसकी आँखें भर आईं।",
+          "sub": "Phal wali ne neeche dekha. Uski aankhen bhar aayin."
+        },
+        {
+          "img": 8,
+          "focus": "bottom",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "अनाज तो रास्ते में लगभग सारा गिर चुका था।",
+          "sub": "Anaaj to raaste mein lagbhag saara gir chuka tha."
+        },
+        {
+          "img": 8,
+          "focus": "center",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "हथेली में बस कुछ ही दाने बचे थे।",
+          "sub": "Hatheli mein bas kuchh hi daane bache the."
+        },
+        {
+          "img": 8,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "bhakt",
+          "tts": "हाय मेरे लल्ला, तेरे नन्हे हाथों में तो कुछ बचा ही नहीं!",
+          "sub": "Haay mere Lalla, tere nanhe haathon mein to kuchh bacha hi nahin!"
+        },
+        {
+          "img": 7,
+          "focus": "bottom",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "पर कृष्ण को इसकी चिंता कहाँ थी? वे तो मुस्कुरा रहे थे।",
+          "sub": "Par Krishna ko iski chinta kahan thi? Ve to muskura rahe the."
+        },
+        {
+          "img": 1,
+          "focus": "bottom",
+          "motion": "pan",
+          "speaker": "bhagwan",
+          "tts": "जितना है, उतना ले लो मैया। मेरे पास बस यही है।",
+          "sub": "Jitna hai, utna le lo Maiya. Mere paas bas yahi hai."
+        },
+        {
+          "img": 7,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "भागवत के भाष्य में गीता की बात याद की गई है।",
+          "sub": "Bhagavat ke bhashya mein Geeta ki baat yaad ki gayi hai."
+        },
+        {
+          "img": 13,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "पत्ता, फूल, फल या जल। जो भी प्रेम से दो, भगवान उसे स्वीकार करते हैं।",
+          "sub": "Patta, phool, phal ya jal. Jo bhi prem se do, Bhagwan use sweekar karte hain."
+        },
+        {
+          "img": 13,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "बात बड़ी सरल है। पर इसी में पूरी भक्ति का सार छिपा है।",
+          "sub": "Baat badi saral hai. Par isi mein poori bhakti ka saar chhipa hai."
+        },
+        {
+          "img": 13,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "भगवान को न महल चाहिए, न मेवे। उन्हें चाहिए एक सच्चा, भरा हुआ मन।",
+          "sub": "Bhagwan ko na mahal chahiye, na meve. Unhe chahiye ek sachcha, bhara hua man."
+        },
+        {
+          "img": 8,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "फल वाली का मन पिघल गया। उसने हिसाब लगाना छोड़ दिया।",
+          "sub": "Phal wali ka man pighal gaya. Usne hisaab lagana chhod diya."
+        },
+        {
+          "img": 0,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "उसके मन में बस प्रेम उमड़ा। बाक़ी सब पीछे रह गया।",
+          "sub": "Uske man mein bas prem umda. Baaki sab peechhe reh gaya."
+        },
+        {
+          "img": 8,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "फल वाली ने फिर क्या किया? आगे देखिए।",
+          "sub": "Phal wali ne phir kya kiya? Aage dekhiye.",
+          "teaser": true
+        }
+      ]
+    },
+    {
+      "title": "Prem ke Phal",
+      "scenes": [
+        {
+          "img": 9,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "उसने टोकरी नीचे उतारी। सबसे मीठे फल चुने।",
+          "sub": "Usne tokri neeche utaari. Sabse meethe phal chune."
+        },
+        {
+          "img": 9,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "काँपते हाथों से वह फल उठाती गई।",
+          "sub": "Kaanpte haathon se vah phal uthati gayi."
+        },
+        {
+          "img": 9,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "bhakt",
+          "tts": "आ जा मेरे लल्ला, ले, ये सब फल तेरे!",
+          "sub": "Aa ja mere Lalla, le, ye sab phal tere!"
+        },
+        {
+          "img": 9,
+          "focus": "bottom",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "फल वाली की उँगलियाँ फलों को सहला रही थीं, जैसे वह अपने ही बालक को खिला रही हो।",
+          "sub": "Phal wali ki ungliyaan phalon ko sehla rahi thin, jaise vah apne hi baalak ko khila rahi ho."
+        },
+        {
+          "img": 9,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "आज उसकी टोकरी के सबसे मीठे फल, सबसे पहले कृष्ण के हाथों में गए।",
+          "sub": "Aaj uski tokri ke sabse meethe phal, sabse pehle Krishna ke haathon mein gaye."
+        },
+        {
+          "img": 9,
+          "focus": "bottom",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "उसने कृष्ण की छोटी हथेलियाँ फलों से भर दीं।",
+          "sub": "Usne Krishna ki chhoti hatheliyaan phalon se bhar deen."
+        },
+        {
+          "img": 10,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "कृष्ण की आँखें खुशी से चमक उठीं।",
+          "sub": "Krishna ki aankhen khushi se chamak uthin."
+        },
+        {
+          "img": 10,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "bhagwan",
+          "tts": "कितने मीठे फल हैं मैया! मुझे बहुत अच्छे लगे!",
+          "sub": "Kitne meethe phal hain Maiya! Mujhe bahut achhe lage!"
+        },
+        {
+          "img": 10,
+          "focus": "bottom",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "वे हँसे। और उनकी हँसी से पूरी गली खिल उठी।",
+          "sub": "Ve hanse. Aur unki hansi se poori gali khil uthi."
+        },
+        {
+          "img": 10,
+          "focus": "center",
+          "motion": "panl",
+          "speaker": "bhakt",
+          "tts": "खा ले मेरे लाल, खा ले। आज मेरा जन्म सफल हो गया।",
+          "sub": "Kha le mere laal, kha le. Aaj mera janm safal ho gaya."
+        },
+        {
+          "img": 9,
+          "focus": "top",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "उसके लिए यह सौदा नहीं था। यह तो प्रेम का दान था।",
+          "sub": "Uske liye yeh sauda nahin tha. Yeh to prem ka daan tha."
+        },
+        {
+          "img": 0,
+          "focus": "bottom",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "फल वाली बस देखती रही। उस पल उसे अपनी थकान, अपनी ग़रीबी, कुछ याद नहीं रहा।",
+          "sub": "Phal wali bas dekhti rahi. Us pal use apni thakaan, apni gareebi, kuchh yaad nahin raha."
+        },
+        {
+          "img": 10,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "कृष्ण ने फल लिए, और फल वाली को अपनी मुस्कान दी।",
+          "sub": "Krishna ne phal liye, aur phal wali ko apni muskaan di."
+        },
+        {
+          "img": 14,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "पर असली चमत्कार अभी बाकी था। टोकरी में कुछ और ही इंतज़ार कर रहा था।",
+          "sub": "Par asli chamatkar abhi baaki tha. Tokri mein kuchh aur hi intezaar kar raha tha.",
+          "teaser": true
+        }
+      ]
+    },
+    {
+      "title": "Tokri mein Heere-Moti",
+      "scenes": [
+        {
+          "img": 14,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "कृष्ण मुस्कुराकर अपने घर लौटे। फल वाली भी अपनी राह चली।",
+          "sub": "Krishna muskurakar apne ghar laute. Phal wali bhi apni raah chali."
+        },
+        {
+          "img": 3,
+          "focus": "bottom",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "रास्ते भर वह बस कृष्ण की हँसी याद करती रही। आज किसी और को फल बेचने का मन ही नहीं था।",
+          "sub": "Raaste bhar vah bas Krishna ki hansi yaad karti rahi. Aaj kisi aur ko phal bechne ka man hi nahin tha."
+        },
+        {
+          "img": 3,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "मन हल्का था। पाँव में जैसे पंख लग गए थे।",
+          "sub": "Man halka tha. Paanv mein jaise pankh lag gaye the."
+        },
+        {
+          "img": 3,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "टोकरी सिर पर रखी, तो कुछ अलग लगा।",
+          "sub": "Tokri sir par rakhi, to kuchh alag laga."
+        },
+        {
+          "img": 11,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "उसने टोकरी नीचे उतारी। और उसकी आँखें फटी रह गईं।",
+          "sub": "Usne tokri neeche utaari. Aur uski aankhen phati reh gayin."
+        },
+        {
+          "img": 11,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "भागवत कहती है, टोकरी हीरे-मोतियों और सोने से भर गई थी।",
+          "sub": "Bhagavat kehti hai, tokri heere-moti aur sone se bhar gayi thi."
+        },
+        {
+          "img": 11,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "bhakt",
+          "tts": "ये क्या! मेरी टोकरी में हीरे, मोती और सोना?",
+          "sub": "Ye kya! Meri tokri mein heere, moti aur sona?"
+        },
+        {
+          "img": 11,
+          "focus": "bottom",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "जिस टोकरी में अभी फल थे, वही रत्नों से झिलमिला रही थी।",
+          "sub": "Jis tokri mein abhi phal the, vahi ratnon se jhilmila rahi thi."
+        },
+        {
+          "img": 11,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "bhakt",
+          "tts": "मेरे कृष्ण! तूने मुट्ठी भर फल के बदले मुझे सब कुछ दे दिया!",
+          "sub": "Mere Krishna! Tune mutthi bhar phal ke badle mujhe sab kuchh de diya!"
+        },
+        {
+          "img": 1,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "चमकते रत्नों के बीच भी, उसे सबसे प्यारा वही नन्हा चेहरा याद आ रहा था।",
+          "sub": "Chamakte ratnon ke beech bhi, use sabse pyaara vahi nanha chehra yaad aa raha tha."
+        },
+        {
+          "img": 12,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "उसके हाथ अपने आप जुड़ गए। आँखों से आँसू बह निकले।",
+          "sub": "Uske haath apne aap jud gaye. Aankhon se aansoo bah nikle."
+        },
+        {
+          "img": 12,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "सामने गोकुल की गली थी, और मन में कृष्ण की वही मुस्कान।",
+          "sub": "Saamne Gokul ki gali thi, aur man mein Krishna ki vahi muskaan."
+        },
+        {
+          "img": 12,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "bhakt",
+          "tts": "जय हो गोकुल के कन्हैया की! जय हो मेरे लल्ला की!",
+          "sub": "Jai ho Gokul ke Kanhaiya ki! Jai ho mere Lalla ki!"
+        },
+        {
+          "img": 12,
+          "focus": "center",
+          "motion": "panl",
+          "speaker": "narrator",
+          "tts": "प्रेम से दिया मुट्ठी भर फल। और बदले में… भगवान ने उसे सब कुछ दे दिया।",
+          "sub": "Prem se diya mutthi bhar phal. Aur badle mein… Bhagwan ne use sab kuchh de diya."
+        }
+      ]
+    },
+    {
+      "title": "Is Leela ka Arth",
+      "scenes": [
+        {
+          "img": 13,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "अब ज़रा सोचिए। कृष्ण तो सबको फल देने वाले हैं।",
+          "sub": "Ab zara sochiye. Krishna to sabko phal dene wale hain."
+        },
+        {
+          "img": 13,
+          "focus": "bottom",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "भागवत में उन्हें सबको फल देने वाला कहा गया है।",
+          "sub": "Bhagavat mein unhe sabko phal dene wala kaha gaya hai."
+        },
+        {
+          "img": 13,
+          "focus": "center",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "फिर भी वे फल माँगने गए। क्यों?",
+          "sub": "Phir bhi ve phal maangne gaye. Kyon?"
+        },
+        {
+          "img": 2,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "भाष्य कहते हैं, वे अपनी कृपा दिखाने आए थे, उन पर जो उनसे बहुत प्रेम करते थे।",
+          "sub": "Bhashya kehte hain, ve apni kripa dikhane aaye the, un par jo unse bahut prem karte the."
+        },
+        {
+          "img": 1,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "बीच रास्ते अनाज गिर गया। पर प्रेम की डोर नहीं टूटी।",
+          "sub": "Beech raaste anaaj gir gaya. Par prem ki dor nahin tooti."
+        },
+        {
+          "img": 14,
+          "focus": "bottom",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "दान की कीमत उसकी मात्रा से नहीं होती। उसकी कीमत उसके भाव से होती है।",
+          "sub": "Daan ki keemat uski maatra se nahin hoti. Uski keemat uske bhaav se hoti hai."
+        },
+        {
+          "img": 5,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "जब कोई सच्चे मन से कुछ देता है, तो भगवान छोटे-बड़े का फ़र्क नहीं देखते।",
+          "sub": "Jab koi sachche man se kuchh deta hai, to Bhagwan chhote-bade ka farq nahin dekhte."
+        },
+        {
+          "img": 3,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "फल वाली के पास देने को बस फल थे। पर उसने मन खोलकर दे दिए।",
+          "sub": "Phal wali ke paas dene ko bas phal the. Par usne man kholkar de diye."
+        },
+        {
+          "img": 6,
+          "focus": "center",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "और नन्हे कृष्ण की वह दौड़… आज भी गोकुल की गलियों में गूँजती-सी लगती है।",
+          "sub": "Aur nanhe Krishna ki vah daud… aaj bhi Gokul ki galiyon mein goonjti-si lagti hai."
+        },
+        {
+          "img": 4,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "हम भी जो अर्पित करें, पूरे प्रेम से करें। यही इस कथा की मीठी याद है।",
+          "sub": "Hum bhi jo arpit karein, poore prem se karein. Yahi is katha ki meethi yaad hai."
+        },
+        {
+          "img": 0,
+          "focus": "top",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "और आज भी यह कथा हमें यही याद दिलाती है।",
+          "sub": "Aur aaj bhi yeh katha hamein yahi yaad dilati hai."
+        },
+        {
+          "img": 12,
+          "focus": "top",
+          "motion": "in",
+          "speaker": "narrator",
+          "tts": "कि भगवान के आगे सबसे बड़ी चीज़ प्रेम का भाव है।",
+          "sub": "Ki Bhagwan ke aage sabse badi cheez prem ka bhaav hai."
+        }
+      ]
+    },
+    {
+      "title": "Sabak aur Jaikara",
+      "scenes": [
+        {
+          "img": 14,
+          "focus": "top",
+          "motion": "pan",
+          "speaker": "narrator",
+          "tts": "तो यह थी गोकुल की फल वाली और नन्हे कृष्ण की कथा। सुनकर मन कितना भर आता है, है ना?",
+          "sub": "To yeh thi Gokul ki phal wali aur nanhe Krishna ki katha. Sunkar man kitna bhar aata hai, hai na?"
+        },
+        {
+          "img": 2,
+          "focus": "bottom",
+          "motion": "out",
+          "speaker": "narrator",
+          "tts": "यह प्रसंग श्रीमद्भागवत महापुराण के दशम स्कंध में है।",
+          "sub": "Yeh prasang Shrimad Bhagavat Mahapuran ke dasham skandh mein hai."
+        },
+        {
+          "img": 13,
+          "focus": "center",
+          "motion": "pan",
+          "speaker": "narrator",
+          "moral": true,
+          "tts": "सीख: भगवान को प्रेम से दिया कुछ भी कभी खाली नहीं जाता।",
+          "sub": "Sabak: Bhagwan ko prem se diya kuch bhi kabhi khali nahi jaata."
+        },
+        {
+          "endcard": true,
+          "speaker": "narrator",
+          "tts": "जय श्री कृष्ण! आपको बाल कृष्ण की कौन सी लीला सबसे प्यारी लगती है? ऐसी भक्त कथाओं के लिए लाइक, शेयर और सब्सक्राइब करें।",
+          "sub": "Jai Shri Krishna! Aapko Bal Krishna ki kaun si leela sabse pyaari lagti hai? Like, Share aur Subscribe karein."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the Bhagavata Purana a fruit seller calls out to the residents of Vraja; Krishna quickly takes some grain and goes to barter for fruit, acting as if He needed some, though He is the giver of all fruits.",
+      "source": "Shrimad Bhagavat Mahapuran, Skandh 10, Adhyay 11",
+      "sources": [
+        "https://prabhupadabooks.com/sb/10/11/10",
+        "https://vedabase.net/sb/10/11/10.htm"
+      ]
+    },
+    {
+      "claim": "Most of the grain spills from His hands as He hurries, yet the fruit seller fills His hands with fruit, and her basket is immediately filled with jewels and gold. The commentary links the episode to the Gita verse in which Krishna accepts a leaf, flower, fruit or water offered with love, and says He went to show His favour to those devoted to Him.",
+      "source": "Shrimad Bhagavat Mahapuran, Skandh 10, Adhyay 11",
+      "sources": [
+        "https://prabhupadabooks.com/sb/10/11/11",
+        "https://www.greenmesg.org/bharatavarsha/scriptures/puranas/srimad_bhagavatam/krishna/gokula-krishna_fruit_seller.php"
+      ]
+    }
+  ],
+  "youtube_title": "Bal Krishna aur Phal Wali | फल वाली और कृष्ण | Bhakt Kahani 10 (Poori Kahani)",
+  "youtube_description": "Poori kahani: Gokul ki phal wali ne Bal Krishna ke chhote haathon mein prem se phal diye, aur uski tokri heere-moti se bhar gayi.\nIs katha mein phal wali ki pukaar, Krishna ki daud, gire hue anaaj aur prem ke daan ka poora prasang hai.\nफल वाली और बाल कृष्ण की पूरी कहानी: भगवान को प्रेम से दिया कुछ भी कभी खाली नहीं जाता।\nSource: Shrimad Bhagavat Mahapuran, Skandh 10, Adhyay 11\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi hi bhakt kathaon ke liye Like, Share aur Subscribe karein. Jai Shri Krishna 🙏\n#bhakti #kahani #balkrishna #pauranikkatha",
+  "youtube_tags": "Bal Krishna phal wali, बाल कृष्ण फल वाली, krishna aur bhakt ki kahani, कृष्ण और भक्त की कहानी, Bhagavat Mahapuran katha, भागवत कथा, Krishna leela, कृष्ण लीला, bhakt aur bhagwan ki kahani, भक्त और भगवान की कहानी, bhakti kahani, भक्ति कहानी, Gokul katha",
+  "music": {
+    "id": "cc-sitar-room-harmonium",
+    "mood": "emotional",
+    "title": "Sitar with harmonium drone",
+    "licence": "original arrangement of CC0 / public-domain-dedicated recordings (Shyam Premi SN, music/build-library.mjs)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": false
+  }
+}

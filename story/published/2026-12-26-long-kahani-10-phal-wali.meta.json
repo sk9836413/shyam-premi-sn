@@ -1,0 +1,66 @@
+{
+  "slug": "2026-12-26-long-kahani-10-phal-wali",
+  "seconds": 552.4,
+  "scenes": 99,
+  "chapters": [
+    {
+      "title": "Phal Wali aur Bal Krishna",
+      "start": 0
+    },
+    {
+      "title": "Gokul ki Gali",
+      "start": 18.37
+    },
+    {
+      "title": "Phal Lo, Meethe Phal Lo",
+      "start": 94.9
+    },
+    {
+      "title": "Nanhe Paanv Daude",
+      "start": 167.73
+    },
+    {
+      "title": "Chhote Haath",
+      "start": 241.93
+    },
+    {
+      "title": "Prem ke Phal",
+      "start": 307.17
+    },
+    {
+      "title": "Tokri mein Heere-Moti",
+      "start": 379
+    },
+    {
+      "title": "Is Leela ka Arth",
+      "start": 456.9
+    },
+    {
+      "title": "Sabak aur Jaikara",
+      "start": 522.6
+    }
+  ],
+  "images": 15,
+  "images_generated": 0,
+  "neurons": 0,
+  "render_seconds": 871,
+  "real_photos": 0,
+  "ref_photos": 0,
+  "thumbnail_variants": {
+    "winner": "b",
+    "scores": [
+      {
+        "kind": "a",
+        "score": 68,
+        "contrast": 0.658,
+        "face": 0.36
+      },
+      {
+        "kind": "b",
+        "score": 76,
+        "contrast": 0.74,
+        "face": 0.39
+      }
+    ]
+  }
+}
