@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-27",
+  "weekday": "Ravivar",
+  "festival": null,
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-12-27T01:00:00.000Z",
+      "igAt": "2026-12-27T03:43:00.000Z",
+      "kind": "darshan",
+      "temple": "har-ki-pauri",
+      "templeName": "Har Ki Pauri, Haridwar",
+      "category": "other",
+      "photos": [
+        {
+          "file": "footage/har-ki-pauri/commons-clock-tower-at-har-ki-pauri-haridwar-6116d6.jpg",
+          "credit": "Photo: mckaysavage, CC BY 2.0, via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Clock_Tower,_at_Har-ki-Pauri,_Haridwar.jpg",
+          "licence": "CC BY 2.0",
+          "author": "mckaysavage",
+          "title": "File:Clock Tower, at Har-ki-Pauri, Haridwar.jpg"
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    },
+    {
+      "n": 2,
+      "fbAt": "2026-12-27T03:30:00.000Z",
+      "igAt": "2026-12-27T05:13:00.000Z",
+      "kind": "vichar",
+      "quote": 27,
+      "quoteText": {
+        "dev": "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च।",
+        "source": "श्रीमद्भगवद्गीता 12.13",
+        "roman": "Adveshta sarva-bhutanam maitrah karuna eva cha",
+        "meaning": "Jo kisi se dvesh nahi karta, sabse mitrata aur karuna rakhta hai, wo bhakt Bhagwan ko priya hai."
+      },
+      "write": [
+        "caption",
+        "hashtags"
+      ]
+    }
+  ]
+}

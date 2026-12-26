@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-27",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "har-ki-pauri",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/har-ki-pauri/commons-clock-tower-at-har-ki-pauri-haridwar-6116d6.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-27T01:00:00.000Z",
+      "igAt": "2026-12-27T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-27-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Har Har Gange.\nRavivar ki subah Har Ki Pauri, Haridwar ke darshan karein.\nगंगा के घाट पर सुबह की शांति मन को छू लेती है।\nमां गंगा का नाम लेकर दिन की शुरुआत करें।\nAapne Haridwar mein Gange ke tat par kab darshan kiye the?\n\n📷 Photo: mckaysavage, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Clock_Tower,_at_Har-ki-Pauri,_Haridwar.jpg\n\n#HarKiPauri #Haridwar #MaaGanga #HarHarGange #Suprabhat",
+      "fbCaption": "सुप्रभात 🙏 हर हर गंगे। क्या आपने कभी हरिद्वार में हर की पौड़ी के दर्शन किए हैं?\nगंगा तट का यह प्रसिद्ध घाट श्रद्धालुओं की आस्था का केंद्र है।\nमां गंगा की कृपा सब पर बनी रहे।\n\n📷 Photo: mckaysavage, CC BY 2.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Clock_Tower,_at_Har-ki-Pauri,_Haridwar.jpg\n\n#HarKiPauri #Haridwar #MaaGanga",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1654774573332173",
+        "scheduled": "2026-12-27T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-27T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": null,
+      "quote": 27,
+      "ai": false,
+      "bank": null,
+      "photos": [],
+      "source": "claude",
+      "fbAt": "2026-12-27T03:30:00.000Z",
+      "igAt": "2026-12-27T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-27-2-1.jpg"
+      ],
+      "caption": "Aaj ka vichar 🪔\nअद्वेष्टा सर्वभूतानां मैत्रः करुण एव च।\n— श्रीमद्भगवद्गीता 12.13\nMatlab: jo kisi se dvesh nahi karta, sabse mitrata aur karuna rakhta hai, wo bhakt Bhagwan ko priya hai.\nAaj aap kisi ke saath karuna se kaise pesh aaye?\n\n#AajKaVichar #KhatuShyam #JaiShreeShyam #Gita #Suvichar",
+      "fbCaption": "आज का विचार 🪔 आज आप इस विचार को अपने जीवन में कैसे उतारेंगे?\n“अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च।” — श्रीमद्भगवद्गीता 12.13\nJo kisi se dvesh nahi karta, sabse mitrata aur karuna rakhta hai, wo bhakt Bhagwan ko priya hai.\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1654774619998835",
+        "scheduled": "2026-12-27T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-27T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}
