@@ -1,0 +1,73 @@
+{
+  "slug": "2026-12-26-evening-shakambhari-mata-sakrai-darshan",
+  "title": "Shakambhari Mata Sakrai Darshan",
+  "kicker": "Sakrai · Sikar",
+  "playlist": "Maa Durga aur Devi ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "temple": "shakambhari-mata-sakrai",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "hook": "Shakambhari Mata naam kaise pada?",
+  "cover": "शाकंभरी माता दर्शन",
+  "scenes": [
+    {
+      "prompt": "Close-up darshan of Shakambhari Mata murti, a serene goddess with a golden crown, red chunari, gold jewellery, garlands of green leaves and red hibiscus, brass diyas glowing softly behind, front-facing, centred face, warm golden light",
+      "tts": "शाकंभरी माता, सकराय, सीकर। नाम कैसे पड़ा?",
+      "sub": "Shakambhari Mata, Sakrai, Sikar. Naam kaise pada?",
+      "motion": "in",
+      "deity": true,
+      "hero": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the soft golden glow of the diyas gently pulses, a few green leaves and petals lie still in the foreground"
+    },
+    {
+      "prompt": "A temple with a carved shikhar and a saffron flag in a green Aravalli valley near Sikar, Rajasthan at golden dusk, devotees walking with folded hands, soft diya light",
+      "tts": "अरावली की हरी घाटी में, राजस्थान के सीकर ज़िले में।",
+      "sub": "Aravalli ki hari ghati mein, Rajasthan ke Sikar zile mein.",
+      "motion": "pan",
+      "animate": "the saffron flag sways gently, soft clouds drift slowly, devotees walk slowly, diya flames flicker"
+    },
+    {
+      "prompt": "Maa Shakambhari seated on a lotus holding fresh green vegetables, leaves and fruits, a gentle blessing glow, soft golden light, brass diyas, peaceful sacred mood",
+      "tts": "मान्यता है, माँ ने सब्ज़ियों से भक्तों का पेट भरा।",
+      "sub": "Manyata hai, Maa ne sabziyon se bhakton ka pet bhara.",
+      "motion": "in",
+      "mood": "wonder",
+      "deity": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the soft golden glow gently pulses, a few green leaves drift in the foreground"
+    },
+    {
+      "prompt": "A devotee in simple clothes standing with folded hands before a glowing Shakambhari Mata murti, rows of brass diyas, green and marigold garlands, calm peaceful mood",
+      "tts": "भक्त आज भी माँ के दर्शन को आते हैं।",
+      "sub": "Bhakt aaj bhi Maa ke darshan ko aate hain.",
+      "motion": "out",
+      "mood": "calm",
+      "animate": "the glow of the brass diyas gently flickers, soft marigold petals fall slowly, the devotee breathes calmly"
+    },
+    {
+      "endcard": true,
+      "tts": "लाइक, शेयर और सब्सक्राइब करें। कल फिर दर्शन होंगे। जय शाकंभरी माता!",
+      "sub": "Like, Share aur Subscribe karein. Kal phir darshan honge. Jai Shakambhari Mata!",
+      "motion": "out"
+    }
+  ],
+  "youtube_title": "Shakambhari Mata Sakrai Darshan | शाकंभरी माता सकराय दर्शन #Shorts",
+  "youtube_description": "Shakambhari Mata Mandir, Sakrai (Sikar, Rajasthan) ke darshan. Manyata hai ki Maa Shakambhari ne akaal ke samay sabziyon aur phalon se bhakton ka pet bhara, isliye naam Shakambhari pada.\nशाकंभरी माता मंदिर सकराय, सीकर के दर्शन 🙏\nChitra AI dwara banaye gaye hain (sanketik).\nJai Shree Shyam 🙏\nVideo achha laga ho to Like, Share aur Subscribe karein.\n#ShakambhariMata #Sakrai #Bhakti",
+  "youtube_tags": "Shakambhari Mata darshan, शाकंभरी माता दर्शन, Shakambhari Mata Sakrai, शाकंभरी माता सकराय, Sakrai mandir, सकराय मंदिर, Sikar temple, सीकर मंदिर, Maa Shakambhari, माँ शाकंभरी, Rajasthan temple, Jai Shakambhari Mata",
+  "instagram_caption": "Shakambhari Mata, Sakrai: naam kaise pada? 🙏 Manyata hai, Maa ne akaal mein sabziyon se bhakton ka pet bhara (chitra AI se banaye gaye hain, sanketik).\nJai Shakambhari Mata!\nLike, Share aur Follow karein.\n#ShakambhariMata #Sakrai #JaiMataDi #Sikar #Bhakti",
+  "facebook_caption": "जय माता दी 🙏 क्या आपने शाकंभरी माता, सकराय के दर्शन किए हैं?\nमान्यता है कि माँ ने अकाल में सब्ज़ियों और फलों से भक्तों का पेट भरा, सीकर, राजस्थान।\nचित्र AI से बनाए गए हैं (सांकेतिक)।\n#ShakambhariMata #JaiMataDi #Sakrai",
+  "picture_prints": [
+    "1809d393db999591",
+    "b73637236323c6c7",
+    "0f17134b337549e0",
+    "49434555555d8d4d"
+  ],
+  "music": {
+    "id": "cc-sitar-tune-tambura",
+    "mood": "calm",
+    "title": "Sitar tune with tambura",
+    "licence": "original arrangement of CC0 / public-domain-dedicated recordings (Shyam Premi SN, music/build-library.mjs)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": false
+  }
+}
