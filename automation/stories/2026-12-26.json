@@ -10,6 +10,17 @@
         "recovered": true,
         "at": "2026-12-26T03:44:12.843Z"
       }
+    },
+    {
+      "key": "video",
+      "type": "video",
+      "source": "2026-12-26-status-sankashti-chaturthi",
+      "fb": {
+        "claim": {
+          "run": "51898367837.1",
+          "at": "2026-12-26T04:49:09.053Z"
+        }
+      }
     }
   ]
 }
