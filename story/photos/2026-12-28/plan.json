@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-28",
+  "weekday": "Somvar",
+  "festival": null,
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-12-28T01:00:00.000Z",
+      "igAt": "2026-12-28T03:43:00.000Z",
+      "kind": "darshan",
+      "temple": "bhimashankar",
+      "templeName": "Bhimashankar Jyotirlinga, Pune",
+      "category": "shiv",
+      "photos": [
+        {
+          "file": "footage/bhimashankar/commons-bhimashankar-panoramio-6-24be64.jpg",
+          "credit": "Photo: Udaykumar PR, CC BY 3.0, via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:BhimaShankar_-_panoramio_(6).jpg",
+          "licence": "CC BY 3.0",
+          "author": "Udaykumar PR",
+          "title": "File:BhimaShankar - panoramio (6).jpg"
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    },
+    {
+      "n": 2,
+      "fbAt": "2026-12-28T03:30:00.000Z",
+      "igAt": "2026-12-28T05:13:00.000Z",
+      "kind": "vichar",
+      "quote": 28,
+      "quoteText": {
+        "dev": "जाति न पूछो साधु की, पूछ लीजिए ज्ञान।\nमोल करो तरवार का, पड़ा रहन दो म्यान॥",
+        "source": "संत कबीर",
+        "roman": "Jaati na poochho sadhu ki, poochh lijiye gyan",
+        "meaning": "Insaan ki jaati nahi, uska gyan aur guna dekhiye."
+      },
+      "write": [
+        "caption",
+        "hashtags"
+      ]
+    }
+  ]
+}
