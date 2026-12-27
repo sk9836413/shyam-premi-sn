@@ -1,0 +1,94 @@
+{
+  "slug": "2026-12-27-evening-badrinath-badri-vishal-emotional",
+  "title": "Badrinath Dham Darshan",
+  "kicker": "Badrinath · Darshan",
+  "playlist": "Vishnu ji aur Krishna ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "hook_style": "emotional",
+  "temple": "badrinath",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm colours, no text, no letters, no writing",
+  "hook": "Man bhaari? Badrinath sunta hai",
+  "cover": "मन भारी? बद्री विशाल",
+  "scenes": [
+    {
+      "prompt": "Close-up darshan of Badri Vishal, Lord Vishnu as a dark shaligram stone murti seated in meditation with four arms, a tulsi garland and a golden crown, in a dark quiet Badrinath temple sanctum, rows of small brass diyas glowing softly, centred face, warm golden light",
+      "tts": "मन भारी है? बद्रीनाथ में बद्री विशाल सुनते हैं।",
+      "sub": "Man bhaari hai? Badrinath mein Badri Vishal sunte hain.",
+      "motion": "in",
+      "deity": true,
+      "hero": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the soft golden glow gently pulses, a few marigold petals drift in the foreground"
+    },
+    {
+      "prompt": "A tired devotee in a simple kurta sitting quietly with folded hands and closed eyes in a dark Badrinath temple sanctum before a dark Badri Vishal Vishnu murti, glowing brass diyas, calm peaceful mood",
+      "tts": "अलकनंदा किनारे, बद्रीनाथ धाम में।",
+      "sub": "Alaknanda kinare, Badrinath Dham mein.",
+      "motion": "out",
+      "mood": "emotional",
+      "animate": "the glow of the brass diyas gently flickers, soft marigold petals fall slowly, the devotee breathes calmly",
+      "real_image": "footage/badrinath/commons-badrinath-temple-uttarakhand-photo-vishw-5f09d0.jpg"
+    },
+    {
+      "prompt": "Badri Vishal, Lord Vishnu as a dark shaligram stone murti with four arms in padmasana, a single brass diya glowing in front, tulsi and marigold garlands, dark sanctum with soft golden light, front-facing darshan",
+      "tts": "चार धामों में से एक, मान्यता है।",
+      "sub": "Char Dhamon mein se ek, manyata hai.",
+      "motion": "in",
+      "mood": "calm",
+      "deity": true,
+      "animate": "a very slow gentle camera push-in, the face stays still and serene, the soft golden glow gently pulses, a few marigold petals drift in the foreground",
+      "real_image": "footage/badrinath/commons-badrinath-temple-tapt-kund-hot-springs-42e2ee.jpg"
+    },
+    {
+      "prompt": "Quiet Badrinath temple courtyard at dusk with the Himalayan peaks behind, rows of small diyas glowing along the wall, warm calm light, no people",
+      "tts": "चरणों में रख दो, मन का बोझ।",
+      "sub": "Charnon mein rakh do, man ka bojh.",
+      "motion": "pan",
+      "mood": "emotional",
+      "animate": "the small diya flames flicker softly and a gentle breeze moves the marigold garlands"
+    },
+    {
+      "endcard": true,
+      "tts": "जय बद्री विशाल! लाइक, शेयर और सब्सक्राइब करें। जय बद्री विशाल!",
+      "sub": "Jai Badri Vishal! Like, Share aur Subscribe karein · Shyam Premi SN. Jai Badri Vishal!",
+      "motion": "out"
+    }
+  ],
+  "youtube_title": "Badrinath Dham Darshan | मन भारी है? बद्री विशाल हैं 🙏 #Shorts",
+  "youtube_description": "Man bhaari hai? Badri Vishal sunte hain. Uttarakhand ke Badrinath Dham ke darshan, Char Dham ke ek dham mein Bhagwan Vishnu Badri Vishal roop mein (manyata).\nबद्रीनाथ धाम दर्शन: मन भारी हो तो बद्री विशाल के चरणों में रख दो 🙏\nॐ नमो भगवते वासुदेवाय\nChitra AI dwara banaye gaye hain (sanketik).\nJai Shree Shyam 🙏\nVideo accha laga ho to Like, Share aur Subscribe karein.\n#Badrinath #BadriVishal #Vishnu #Bhakti\n\nभजन: मौलिक रचना, AI द्वारा गाया गया (ACE-Step)\n\nPhoto: Vishwanath Negi, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Badrinath_Temple,_Uttarakhand_(Photo-_Vishwanath_Negi).jpg)\nPhoto: Shobhit Gosain, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Badrinath_Temple_Tapt_Kund_hot_springs.jpg)",
+  "youtube_tags": "Badrinath darshan, बद्रीनाथ दर्शन, Badrinath Dham, बद्रीनाथ धाम, Badri Vishal, बद्री विशाल, Char Dham, चार धाम, Vishnu ji darshan, विष्णु जी दर्शन, Badrinath temple, Uttarakhand temple darshan",
+  "instagram_caption": "Man bhaari hai? Badri Vishal sunte hain 🙏\nBadrinath Dham, Uttarakhand ke darshan (chitra AI se banaye gaye hain, sanketik). Om Namo Bhagavate Vasudevaya.\nLike, Share aur Follow karein.\n#Badrinath #BadriVishal #CharDham #Vishnu\n\nभजन: मौलिक रचना, AI द्वारा गाया गया (ACE-Step)\n\nPhoto: Vishwanath Negi, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Badrinath_Temple,_Uttarakhand_(Photo-_Vishwanath_Negi).jpg)\nPhoto: Shobhit Gosain, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Badrinath_Temple_Tapt_Kund_hot_springs.jpg)",
+  "facebook_caption": "मन भारी हो तो बद्री विशाल के चरणों में 🙏 क्या आपने कभी बद्रीनाथ धाम के दर्शन किए हैं?\nउत्तराखंड के बद्रीनाथ धाम के दर्शन, चार धामों में से एक (मान्यता)।\nचित्र AI से बनाए गए हैं (सांकेतिक)।\n#BadriVishal #Badrinath #Bhakti\n\nPhoto: Vishwanath Negi, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Badrinath_Temple,_Uttarakhand_(Photo-_Vishwanath_Negi).jpg)\nPhoto: Shobhit Gosain, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Badrinath_Temple_Tapt_Kund_hot_springs.jpg)",
+  "picture_prints": [
+    "0e0e9a0f2b96cacc",
+    "12180e4c73d4518a",
+    "8f1b1c8e2a8ca432",
+    "101047332b2bce69"
+  ],
+  "music": {
+    "id": "cc-eastern-loop-shruti",
+    "mood": "calm",
+    "title": "Eastern instrumental loop with shruti",
+    "licence": "original arrangement of CC0 / public-domain-dedicated recordings (Shyam Premi SN, music/build-library.mjs)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": null,
+    "reused": false
+  },
+  "bhajan": {
+    "id": "bhajan-2026w46-09-krishna",
+    "title": "Hare Krishna Ki Dhun",
+    "title_hi": "हरे कृष्ण की धुन",
+    "deity": "krishna",
+    "mood": "bhaavuk",
+    "festival": null,
+    "match": "deity",
+    "mode": "outro",
+    "licence": "original, generated by ACE-Step 1.5 (MIT)",
+    "model": "ACE-Step 1.5 (acestep-v15-turbo DiT fp32 + acestep-5Hz-lm-1.7B)",
+    "singer": "AI (ACE-Step 1.5), no real singer cloned",
+    "from": 0,
+    "start": 19.48,
+    "seconds": 12,
+    "narration": true
+  }
+}
