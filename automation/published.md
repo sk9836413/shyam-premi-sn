@@ -1064,3 +1064,4 @@
 - 2026-12-27-evening-badrinath-badri-vishal-emotional | youtube: https://youtube.com/shorts/Ln5wWyFjJN4 (public at 2026-12-28T04:00:00.000Z) | social: fb: skipped (not in the Facebook plan) | ig: skipped (paused by the owner on 24 Dec 2026: only the owner's real footage (no Shivling clip) and the story series without a repeated picture go to Instagram)
 - 2026-12-28-morning-somvar-mahadev | claim: 2026-12-28 morning by run 52061313145.1 at 2026-12-27T06:04:27.120Z
 - 2026-12-28-morning-somvar-mahadev | youtube: https://youtube.com/shorts/dzv9je8U-WI (public at 2026-12-28T00:30:00.000Z) | status variant, made 27 Dec 11:34 IST | social: fb: skipped (not in the Facebook plan) | ig: skipped (paused by the owner on 24 Dec 2026: only the owner's real footage (no Shivling clip) and the story series without a repeated picture go to Instagram)
+- 2026-12-28-owner-baidyanath-belpatra-genda-shringar | claim: 2026-12-28 owner by run 52114241536.1 at 2026-12-27T13:18:24.821Z
