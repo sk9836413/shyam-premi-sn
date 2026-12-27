@@ -7844,6 +7844,35 @@
     "added": "2026-12-26"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-shiv-trishul-kisne",
+   "p": 2,
+   "deity": "shiv",
+   "name": "Shiv ji ka Trishul",
+   "playlist": "Shiv ji ki Kathayein",
+   "label": "scripture",
+   "kind": "astra",
+   "hook": "Shiv ji ka trishul kisne banaya?",
+   "hook_hi": "शिव जी का त्रिशूल किसने बनाया?",
+   "angle": "Trishul ki utpatti: kaun sa granth kya kehta hai (Shiv Purana ya Mahabharat ke sandarbh mein), trishul kisne banaya ya paaya, aur teen shool ka arth jo parampara batati hai. Pehle text check karna, phir likhna.",
+   "cite": {
+    "work": "TODO: verify (likely Shiv Purana, Rudra Samhita / Mahabharat)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "shiv trishul",
+    "trishul utpatti"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-27",
+    "refs": [
+     "https://youtube.com/shorts/CdnRc0grUYs"
+    ],
+    "added": "2026-12-27"
+   },
+   "status": "idea"
   }
  ]
 }

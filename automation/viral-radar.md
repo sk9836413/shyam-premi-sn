@@ -10,6 +10,44 @@ Which devotional Shorts are TRULY viral in India each week, and why (scripts/vir
 - Ideas go into the banks as "status": "idea" with a citation to verify (`node scripts/topic-banks.mjs promote`).
   Our own words only: titles and scripts of other channels are never copied.
 
+## Week of 2026-12-27
+
+Runs: 2026-12-21 sweep, 2026-12-22 daily, 2026-12-23 daily, 2026-12-24 daily, 2026-12-25 daily, 2026-12-26 daily, 2026-12-27 daily; quota used 2361 units (cap 900/day).
+
+### Top 10 truly viral references
+
+| # | Title | Channel | Views | x median | Age | Length | Hook | Format | Deity | Art / cover |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | [जहां पर कृपा राम की हुई 🙏 हनुमान जी की अद्भुत भक्ति#अंडरग्राउंड वाटर ](https://youtube.com/shorts/tztDWPV9eeo) | Rohit Sharma Universe | 8.2 L | 205506 | 4 d | 11 s | strange visual ("X क्या कर रहे हैं? 😱") | other | hanuman | cinematic: underwater AI scene: fish around a glowing flame, |
+| 2 | [ॐ नमः शिवाय 🙏✨ सुबह-सुबह महादेव के दर्शन करें 🕉️🔱 / Har Har Mahadev](https://youtube.com/shorts/X42Y9ymar24) | SimmarBhaktiSagar | 9.3 L | 9528.1 | 4.1 d | 26 s | name / plain | darshan | shiv | real-photo: wide shot, devotee bowing before a giant stone f |
+| 3 | [Krishna laye Radha ki payal🦚🪷 Radhe Radhe #krishnaradha #radheradhe ](https://youtube.com/shorts/QRjwrF32BOc) | Nature Se Relax | 99.4 L | 4809.4 | 6.6 d | 15 s | name / plain | other | krishna | cinematic: triptych: Radha seated on a rock by water, Krishn |
+| 4 | [जब मौत के मुंह में था बजरंगी, तब प्रकट हुए महादेव! 😱🔱 / Har Har Maha](https://youtube.com/shorts/eSiLo9grSdI) | jungalstorys | 13.3 L | 4768.1 | 6 d | 26 s | जब… | katha | hanuman | cinematic: wide shot, monkey in orange hugging a Shivling in |
+| 5 | [Ja Par Kripa Ram Ki Hoi 🙏 Hanuman Ji Ki Adbhut Bhakti / Underwater Ra](https://youtube.com/shorts/CbIUxSEK4ic) | Cinematic Time Machine | 22.5 L | 3482.9 | 5.4 d | 11 s | strange visual ("X क्या कर रहे हैं? 😱") | other | hanuman | cinematic: goldfish with a lit wick underwater, big fish at  |
+| 6 | [जय श्री राम 🚩 #viralvideo #shortvideo #trending #](https://youtube.com/shorts/o06oL2kGBns) | Narayan soni 2021 | 10.9 L | 2220.3 | 2.3 d | 29 s | name / plain | other | hanuman | cinematic: muscular warrior seen from behind vs green sea mo |
+| 7 | [Radha Ki Tamanna Hai 💗🕉️🦚// Pure Krishna Love Vibes✨#ytshorts #radh](https://youtube.com/shorts/FphnIjiZrFo) | Sushma Devi1710 | 45.4 L | 2065.3 | 5.1 d | 11 s | name / plain | other | krishna | cinematic: three vertical panels: smiling Radha in red-gold  |
+| 8 | [har har Mahadev 💐💐💐💐😍🌺🌺🌹🌹🌺🌺😍](https://youtube.com/shorts/PZuKRFKiz0o) | ai studio 0001 | 37.2 L | 1659.7 | 6.9 d | 10 s | name / plain | loop | shiv | cinematic: centre Shiv with two women in red saree, Himalaya |
+| 9 | [Ramayan #ram](https://youtube.com/shorts/kHMbl0OGJiY) | Vickysaw | 21.6 L | 1429.4 | 6.8 d | 15 s | name / plain | other | ram | cinematic: Ram, Sita, Lakshman by a pool with fish under the |
+| 10 | [जब शक्ति ने छुआ महादेव का त्रिशूल, तो पूरी सृष्टि ने देखी शिवशक्ति की ](https://youtube.com/shorts/CdnRc0grUYs) | गीत भक्ति धारा | 10.3 L | 1423.8 | 2.9 d | 25 s | जब… | katha | shiv | cinematic: child Ganesh holding a golden trident taller than |
+
+### What's working
+
+- 148 truly viral devotional Shorts in 7 days (>= 100k or 30k in 3 days, >= 5x their channel's median).
+- Hooks: name / plain 81, emotional-motivational line 11, strange visual ("X क्या कर रहे हैं? 😱") 9, 😱 क्यों? 9.
+- Formats: other 60, katha 29, facts 25, loop 17; deities: krishna 36, devi 28, hanuman 24, ram 22.
+- Art: cinematic 37, real-photo 15, illustrated 11, cartoon-3d 5; length: <=30 s 81, 121-180 s 26, 31-60 s 21, 61-120 s 20.
+- Best: "जहां पर कृपा राम की हुई 🙏 हनुमान जी की अद्भुत भक्ति#अंडरग्र" 8.2 L (205506x, strange visual ("X क्या कर रहे हैं? 😱")); "ॐ नमः शिवाय 🙏✨ सुबह-सुबह महादेव के दर्शन करें 🕉️🔱 / Har H" 9.3 L (9528.1x, name / plain); "Krishna laye Radha ki payal🦚🪷 Radhe Radhe #krishnaradha #r" 99.4 L (4809.4x, name / plain).
+- New ideas in the banks (status "idea", citation to verify): facts:radar-guha-ganga-paar, facts:radar-hanuman-shivling-kahan, facts:radar-sheetla-basoda-kyun, kailash:radar-payal-chham-chham, pov:radar-mann-do-maango-kya, facts:radar-hanuman-samudra-langhan, facts:radar-krishna-panchajanya-shankh, facts:radar-ram-shiv-dhanush, kailash:radar-mahadev-chashma-gayab, pov:radar-peeth-peeche-baat, facts:radar-gajendra-pukar, facts:radar-markandeya-kaal, kailash:radar-pair-fisla-nadi, pov:radar-ruthe-kaun-manaye, facts:radar-krishna-mathura-kyon-chhodi, facts:radar-annapurna-rasoi-pehla-bhog, facts:radar-lok-kitne-kahan, kailash:radar-itna-pyaar-kyon, pov:radar-maa-ki-god-mandir, facts:radar-ahobilam-nau-narsimha, facts:radar-diya-mukh-disha, facts:radar-siddhivinayak-anjane-raaz, kailash:radar-baghambar-kahan-gaya, pov:radar-sawaal-poochho, facts:radar-bakasur-bhojan, facts:radar-kamdev-bhasm-shiv, facts:radar-ganesh-vahan-mooshak, kailash:radar-jhoola-dor-tooti, pov:radar-naye-saal-sankalp, facts:radar-shiv-trishul-kisne, kailash:radar-dwar-par-taala, pov:radar-darshan-reel-pehle.
+
+### Consistently strong channels (median >= 40k: style to learn from, not outliers)
+
+- @itsakshaya: "Radha Krishna Dance on AEROPLANE Song! ✈️😍 | Trending Dance" 30.7 L (channel median 20.1 L)
+- Decent Bhaskar: "केदारनाथ मंदिर की 3 रहस्यमयी बातें, #amazingfacts #shorts #m" 5.4 L (channel median 1.8 L)
+- Sandhya Jaiswal : "दुर्गा माँ और काली लड़की || माता रानी और भक्त ||सृष्टि के सा" 88k (channel median 88k)
+- Bengali Bhomra By Sanchita: "How To Make Hanuman Ji With Clay #hanuman #hanumanji #shorts" 22.5 L (channel median 27.4 L)
+- Priyansh Shukla: "जब एक भक्त ने भगवान श्री कृष्ण की तरफ फेंक दी थी ईंट! 😱 #fa" 3.8 L (channel median 7.5 L)
+- Yogendra Vrindavan 🌸: "श्री कृष्ण नगरी प्रेम मंदिर Vrindavan 🦚🖇️" 2.5 L (channel median 74k)
+- Kaalchakra Edits: "कैसे श्रीकृष्ण ने बचाई भीम की जान?  | Kaalchakra Edits | #sa" 4.0 L (channel median 2.8 L)
+
 ## Week of 2026-12-26
 
 Runs: 2026-12-20 daily, 2026-12-21 sweep, 2026-12-22 daily, 2026-12-23 daily, 2026-12-24 daily, 2026-12-25 daily, 2026-12-26 daily; quota used 2361 units (cap 900/day).
