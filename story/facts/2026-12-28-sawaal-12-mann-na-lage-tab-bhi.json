@@ -1,0 +1,138 @@
+{
+  "format": "facts",
+  "series": "sawaal",
+  "variant": "sawaal",
+  "slot": "sawaal",
+  "art": "cinematic",
+  "release": "2026-12-28",
+  "publish_at": "15:30",
+  "topic": "sawaal-12-mann-na-lage-tab-bhi",
+  "item": 12,
+  "total": 60,
+  "slug": "2026-12-28-sawaal-12-mann-na-lage-tab-bhi",
+  "title": "Mann na lage tab bhi",
+  "kicker": "Bhakt ka Sawaal",
+  "playlist": "Bhakt ka Sawaal",
+  "voice": "hm_omega",
+  "signoff": "Jai Siya Ram",
+  "bed": "devotional",
+  "style": "hyper-real cinematic devotional art, soft golden light, warm colours, gentle depth, traditional Indian setting, peaceful mood, no text, no letters, no writing",
+  "hook": "",
+  "cover": "मन न लगे तो?",
+  "no_kaggle": true,
+  "no_bhajan": true,
+  "question": "पूजा में मन नहीं लगता, फिर भी करूँ?",
+  "source": "Shri Ramcharitmanas, Baal Kand 28 (chaupai)",
+  "source_hi": "श्रीरामचरितमानस, बालकांड 28 (चौपाई)",
+  "deity": "Shri Ram / Hanuman ji",
+  "summary": "Bhakt ka Sawaal 12: Pooja mein mann nahi lagta, phir bhi karun? (Shri Ramcharitmanas, Baal Kand 28 (chaupai))",
+  "shloka": {
+    "text": "भायँ कुभायँ अनख आलसहूँ। नाम जपत मंगल दिसि दसहूँ।।",
+    "ref": "Shri Ramcharitmanas, Baal Kand 28 (chaupai)",
+    "ref_hi": "श्रीरामचरितमानस, बालकांड 28 (चौपाई)",
+    "sources": [
+      "https://heritage.iitk.ac.in/RCM/1.28",
+      "https://manas.gitasupersite.in/ramcharitmanas?tid=1&tid_1=11&tid_2=8&page=0%2C27"
+    ]
+  },
+  "scenes": [
+    {
+      "beat": "question",
+      "card": {
+        "kind": "question",
+        "label": "भक्त का सवाल",
+        "text": "पूजा में मन नहीं लगता, फिर भी करूँ?"
+      },
+      "tts": "पूजा में मन नहीं लगता, फिर भी करूँ?",
+      "sub": "Pooja mein mann nahi lagta, phir bhi karun?",
+      "prompt": "close-up portrait of Hanuman ji with a clean-shaven vanara face, no beard, saffron-orange complexion, golden crown, folded hands in devotion, soft golden light, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "verse",
+      "shloka": true,
+      "card": {
+        "kind": "verse",
+        "text": "भायँ कुभायँ अनख आलसहूँ।\nनाम जपत मंगल दिसि दसहूँ।।",
+        "ref": "श्रीरामचरितमानस, बालकांड 28 (चौपाई)"
+      },
+      "tts": "भायँ कुभायँ अनख आलसहूँ। नाम जपत मंगल दिसि दसहूँ।।",
+      "tts_meaning": "श्रीरामचरितमानस, बालकांड की चौपाई।",
+      "sub": "Shri Ramcharitmanas, Baal Kand 28 (chaupai)",
+      "prompt": "Shri Ram with a dark blue-grey complexion, golden crown and bow, seated calmly on a rock in a forest at dawn, Hanuman ji with a clean-shaven vanara face, no beard, sitting at his feet with folded hands, no text",
+      "motion": "pan"
+    },
+    {
+      "beat": "meaning",
+      "card": {
+        "kind": "meaning",
+        "label": "मानस का जवाब",
+        "text": "नाम जपने से दसों दिशाओं में मंगल होता है। अच्छे भाव से जपें या बुरे भाव से, गुस्से में या आलस में भी।"
+      },
+      "tts": "मानस में तुलसीदास जी लिखते हैं। नाम जपने से दसों दिशाओं में मंगल होता है। अच्छे भाव से जपें या बुरे भाव से, गुस्से में या आलस में भी।",
+      "prompt": "an ancient stone temple at sunrise with a saffron flag on its spire, soft golden light, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 1,
+            "text": "मन लगे या न लगे, रोज़ थोड़ा नाम जप कीजिए।"
+          },
+          {
+            "n": 2,
+            "text": "चलते-फिरते भी मन में राम नाम दोहराइए।"
+          }
+        ]
+      },
+      "tts": "पहला, मन लगे या न लगे, रोज़ थोड़ा नाम जप कीजिए। दूसरा, चलते-फिरते भी मन में राम नाम दोहराइए।",
+      "prompt": "hands holding a wooden japa mala in prayer, soft morning light, a diya glowing in the background, close view, no text",
+      "motion": "out"
+    },
+    {
+      "beat": "steps",
+      "card": {
+        "kind": "steps",
+        "label": "क्या करें?",
+        "steps": [
+          {
+            "n": 3,
+            "text": "जप की गिनती से ज़्यादा नियम पर ध्यान दीजिए।"
+          }
+        ]
+      },
+      "tts": "और तीसरा, जप की गिनती से ज़्यादा नियम पर ध्यान दीजिए।",
+      "prompt": "a small Hanuman temple on a green hill at sunrise with a saffron flag fluttering, peaceful, no text",
+      "motion": "in"
+    },
+    {
+      "endcard": true,
+      "card": {
+        "kind": "end",
+        "text": "धीरे-धीरे ही सही, हर दिन थोड़ा बेहतर बनिए।",
+        "pill": "लाइक · शेयर · सब्सक्राइब 🙏"
+      },
+      "tts": "धीरे-धीरे ही सही, हर दिन थोड़ा बेहतर बनिए। जय सिया राम! ऐसे सवाल-जवाब के लिए सब्सक्राइब करें।",
+      "sub": "Jai Siya Ram"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Shri Ramcharitmanas, Baal Kand 28 (chaupai): भायँ कुभायँ अनख आलसहूँ। नाम जपत मंगल दिसि दसहूँ।।",
+      "source": "Shri Ramcharitmanas, Baal Kand 28 (chaupai)",
+      "sources": [
+        "https://heritage.iitk.ac.in/RCM/1.28",
+        "https://manas.gitasupersite.in/ramcharitmanas?tid=1&tid_1=11&tid_2=8&page=0%2C27"
+      ]
+    }
+  ],
+  "youtube_title": "पूजा में मन नहीं लगता, फिर भी करूँ? 🙏 मानस का जवाब | Bhakt ka Sawaal #Shorts",
+  "youtube_description": "पूजा में मन नहीं लगता, फिर भी करूँ?\nश्रीरामचरितमानस का जवाब (श्रीरामचरितमानस, बालकांड 28 (चौपाई)):\nभायँ कुभायँ अनख आलसहूँ।\nनाम जपत मंगल दिसि दसहूँ।।\nनाम जपने से दसों दिशाओं में मंगल होता है। अच्छे भाव से जपें या बुरे भाव से, गुस्से में या आलस में भी।\nSource: Shri Ramcharitmanas, Baal Kand 28 (chaupai) (https://heritage.iitk.ac.in/RCM/1.28)\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAise hi sawaal-jawab ke liye Like, Share aur Subscribe karein. Jai Siya Ram 🙏\n#BhaktKaSawaal #Ramcharitmanas #Ram #Bhakti",
+  "youtube_tags": "Bhakt ka Sawaal, भक्त का सवाल, Mann na lage tab bhi, नाम जप, Ramcharitmanas, रामचरितमानस, Tulsidas chaupai, तुलसीदास चौपाई, Manas ki chaupai, मानस की चौपाई, Ram bhakti, राम भक्ति",
+  "instagram_caption": "Pooja mein mann nahi lagta, phir bhi karun? Ramcharitmanas ka jawab (Shri Ramcharitmanas, Baal Kand 28 (chaupai)).\nJai Siya Ram 🙏\n#BhaktKaSawaal #Ramcharitmanas #Ram #Bhakti",
+  "facebook_caption": "पूजा में मन नहीं लगता, फिर भी करूँ? 🙏\nश्रीरामचरितमानस, बालकांड 28 (चौपाई): नाम जपने से दसों दिशाओं में मंगल होता है। अच्छे भाव से जपें या बुरे भाव से, गुस्से में या आलस में भी।\n#JaiShreeRam #Ramcharitmanas #Bhakti"
+}
