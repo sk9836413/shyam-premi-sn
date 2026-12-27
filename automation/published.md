@@ -1062,3 +1062,4 @@
 - 2026-12-27-owner-bal-krishna-darshan-24 | instagram: https://www.instagram.com/reel/Dhbt4Mlpydc/ (question comment posted)
 - 2026-12-27-evening-badrinath-badri-vishal-emotional | claim: 2026-12-27 evening by run 52061313145.1 at 2026-12-27T05:42:57.105Z
 - 2026-12-27-evening-badrinath-badri-vishal-emotional | youtube: https://youtube.com/shorts/Ln5wWyFjJN4 (public at 2026-12-28T04:00:00.000Z) | social: fb: skipped (not in the Facebook plan) | ig: skipped (paused by the owner on 24 Dec 2026: only the owner's real footage (no Shivling clip) and the story series without a repeated picture go to Instagram)
+- 2026-12-28-morning-somvar-mahadev | claim: 2026-12-28 morning by run 52061313145.1 at 2026-12-27T06:04:27.120Z
