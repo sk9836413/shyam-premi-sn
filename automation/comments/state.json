@@ -370,6 +370,13 @@
    "reply": "Baba Shyam aapki bhakti sada banaye rakhein. Haare ka sahara, Baba Shyam hamara 🙏",
    "source": "template",
    "replyId": "18104970398672364"
+  },
+  "ig:18118007519183181": {
+   "at": "2026-12-27T04:44:15.165Z",
+   "action": "replied",
+   "reply": "Baba Shyam ki kripa se aapka har din mangalmay ho. Haare ka sahara, Baba Shyam hamara 🙏",
+   "source": "template",
+   "replyId": "18132372811934278"
   }
  },
  "recent": [
@@ -432,6 +439,10 @@
   {
    "text": "Baba Shyam aapki bhakti sada banaye rakhein. Haare ka sahara, Baba Shyam hamara 🙏",
    "at": "2026-12-26T13:18:40.211Z"
+  },
+  {
+   "text": "Baba Shyam ki kripa se aapka har din mangalmay ho. Haare ka sahara, Baba Shyam hamara 🙏",
+   "at": "2026-12-27T04:44:15.165Z"
   }
  ],
  "flags": [],
@@ -465,7 +476,12 @@
    "yt": 0,
    "fb": 0,
    "ig": 3
+  },
+  "2026-12-27": {
+   "yt": 0,
+   "fb": 0,
+   "ig": 1
   }
  },
- "lastRun": "2026-12-26T13:18:40.211Z"
+ "lastRun": "2026-12-27T04:44:15.165Z"
 }
