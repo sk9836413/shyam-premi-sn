@@ -1060,3 +1060,4 @@
 - 2026-12-27-darshanremix-shyam-dadi-darshan | claim: 2026-12-27 darshanremix by run 51953118138.1 at 2026-12-26T13:35:47.721Z
 - 2026-12-27-darshanremix-shyam-dadi-darshan | youtube: https://youtube.com/shorts/Lm85TPpNw_I (public at 2026-12-27T01:00:00.000Z) | daily darshan Short (darshanremix), made 26 Dec 19:05 IST | social: fb: skipped (not in the Facebook plan) | ig: skipped (paused by the owner on 24 Dec 2026: only the owner's real footage (no Shivling clip) and the story series without a repeated picture go to Instagram)
 - 2026-12-27-owner-bal-krishna-darshan-24 | instagram: https://www.instagram.com/reel/Dhbt4Mlpydc/ (question comment posted)
+- 2026-12-27-evening-badrinath-badri-vishal-emotional | claim: 2026-12-27 evening by run 52061313145.1 at 2026-12-27T05:42:57.105Z
