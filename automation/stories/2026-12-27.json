@@ -16,11 +16,14 @@
       "type": "video",
       "source": "2026-12-27-morning-ravivar-surya-dev",
       "fb": {
-        "claim": {
-          "run": "52058362004.1",
-          "at": "2026-12-27T04:48:44.694Z"
-        }
-      }
+        "id": "1126012660493749",
+        "at": "2026-12-27T04:49:06.566Z"
+      },
+      "seconds": {
+        "source": 17,
+        "story": 17.2
+      },
+      "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-27-video.mp4"
     }
   ]
 }
