@@ -16,6 +16,7 @@ Data API lifetime views: younger videos have had less time, so compare "views pe
 | 2026-12-07 | 64 | 15176 | 248 |
 | 2026-12-14 | 81 | 19040 | 320 |
 | 2026-12-21 | 84 | 21513 | 393 |
+| 2026-12-28 | 88 | 23350 | 432 |
 
 ## Facts review 2026-11-25
 
@@ -69,6 +70,116 @@ Three EXTRA Shorts a day from 1 Dec 2026 (owner, 30 Nov 2026; scripts/daily-dars
 ## Daily darshan series
 
 Three EXTRA Shorts a day from 1 Dec 2026 (owner, 30 Nov 2026; scripts/daily-darshan.mjs): Khatu Shyam ji 06:30 (real pandal stills), Rani Sati Dadi 08:30 and Dhandhan / Tida Gela Dadi 10:30 IST (AI picture banks). Missed (caught up the same day) or failed Shorts are listed here, newest first.
+
+## Daily darshan series
+
+Three EXTRA Shorts a day from 1 Dec 2026 (owner, 30 Nov 2026; scripts/daily-darshan.mjs): Khatu Shyam ji 06:30 (real pandal stills), Rani Sati Dadi 08:30 and Dhandhan / Tida Gela Dadi 10:30 IST (AI picture banks). Missed (caught up the same day) or failed Shorts are listed here, newest first.
+
+## Week of 2026-12-28
+
+| Window | Dates | Uploads | Shorts | Avg views/Short | Avg views/Short/day of age | Shorts with <=15 views | Best Short |
+|---|---|---|---|---|---|---|---|
+| Before (3-6 a day) | 2026-11-02 to 2026-11-08 (7 d) | 0 (0/day) | 0 | 0 | 0 | 0 | - |
+| After (max 3 a day) | 2026-11-10 to 2026-11-16 (7 d) | 0 (0/day) | 0 | 0 | 0 | 0 | - |
+| Last 7 days | 2026-12-21 to 2026-12-27 (7 d) | 41 (5.9/day) | 40 | 41.8 | 11.4 | 26 | 348: Margashirsha Purnima Status 2026 🙏 / मार्गशीर्ष पूर्णिमा स् |
+
+- Average views per Short, after vs before: **no Shorts in the after window yet** (0 vs 0).
+
+By format, videos public 2026-12-14 to 2026-12-27 (facts variant / art / length, loop vs veer and the evening hook A/B are rows of their own):
+
+| Format | Videos | Avg views | Avg views/day of age | Best |
+|---|---|---|---|---|
+| festival status | 7 | 218.9 | 39.8 | 348: Margashirsha Purnima Status 2026 🙏 / मार्गशीर्ष प |
+| time test: statusday 07:30 | 1 | 88 | 8.7 | 88: Happy Gita Jayanti Advance Status 2026 ✨ / गीता जय |
+| shyamvachan | 6 | 67.8 | 5.3 | 117: Jai Shree Shyam Suvichar Status / जय श्री श्याम सु |
+| owner | 6 | 64.5 | 17.4 | 168: Baba Baidyanath Ka Shringar Darshan / बाबा बैद्यना |
+| time test: owner 07:15 | 6 | 64.5 | 17.4 | 168: Baba Baidyanath Ka Shringar Darshan / बाबा बैद्यना |
+| shyamsandhya | 5 | 61 | 5.6 | 192: Shyam Baba Jyot Darshan Status / श्याम बाबा ज्योत  |
+| ranisati | 5 | 41.6 | 3.5 | 57: Jhunjhunu wali Rani Sati Dadi Status / झुंझुनूं वा |
+| shyamkripa | 5 | 38.4 | 2.9 | 96: Khatu Wale Shyam Status / खाटू वाले श्याम स्टेटस व |
+| day status | 9 | 34.2 | 7.7 | 130: Shukravar Maa Lakshmi Status / शुक्रवार माँ लक्ष्म |
+| shyamdaily | 5 | 30.6 | 2.6 | 66: Khatu Naresh Status / खाटू नरेश स्टेटस वीडियो #Sho |
+| evening darshan (emotional hook) | 7 | 21.1 | 5.4 | 117: Sab Chhode Sai Baba Shirdi Darshan / सब छोड़ें, सा |
+| dhandhan | 5 | 18.6 | 1.6 | 37: Dhandhan Sati Dadi ji Status / धांधन सती दादी जी स |
+| darshanremix | 5 | 17 | 4.6 | 55: Khatu Shyam Dhandhan Dadi Darshan Status / खाटू श् |
+| noon | 1 | 11 | 0.9 | 11: Eklingji ki Kahani, Udaipur / एकलिंगजी की कहानी #S |
+| evening darshan (name hook) | 7 | 9.4 | 2.4 | 22: Dwarkadhish Mandir Darshan, Dwarka / द्वारकाधीश मं |
+| facts art illustrated | 7 | 9 | 1.4 | 22: Ramayan Tathya 26/60: Bharat ji ka man / रामायण तथ |
+| morning darshan | 3 | 8 | 2 | 10: Bhimashankar Jyotirlinga Darshan / भीमाशंकर ज्योति |
+| other | 1 | 7 | 1.4 | 7: Annapurna Devi Mandir Darshan, Kashi / अन्नपूर्णा  |
+| facts ramayan | 13 | 6.9 | 1.1 | 22: Ramayan Tathya 26/60: Bharat ji ka man / रामायण तथ |
+| facts 45-65 s | 13 | 6.9 | 1.1 | 22: Ramayan Tathya 26/60: Bharat ji ka man / रामायण तथ |
+| facts art cinematic | 6 | 4.5 | 0.8 | 9: Ramayan Tathya 17/60: Angad ji ka pair / रामायण तथ |
+| kahani | 5 | 3 | 0.3 | 11: Nanhe Namdev aur Vitthal ji ka Doodh / नामदेव और व |
+| jab | 4 | 2 | 0.3 | 5: Jab Duryodhan Krishna ko baandhne chala / जब दुर्य |
+| sawaal manas | 4 | 1.8 | 0.2 | 3: घर में रोज़ कलेश होता है, क्या करूँ? 🙏 मानस का जव |
+| chintu | 5 | 1.2 | 0.1 | 4: Chintu ka Homework / चिंटू का होमवर्क / Chintu Kah |
+| kaka | 1 | 1 | 0.3 | 1: Gopal Kaka ki Shawl / गोपाल काका की शॉल / Gopal Ka |
+| sawaal gita | 3 | 0.3 | 0 | 1: आलस बहुत आता है, काम टालता हूँ? 🙏 गीता का जवाब /  |
+| long | 2 | 0 | 0 | 0: Bal Krishna aur Phal Wali / फल वाली और कृष्ण / Bha |
+
+### Retention (Shorts feed): the last 30 public Shorts, YouTube Analytics to 2026-12-28
+
+"Kept at N s" = audienceWatchRatio at that second (share of views still watching; replays push it above 100%). Relative
+retention 1.0 = like other YouTube videos of that length. "Viewed vs swiped away" is not in the API: see Studio.
+
+| Format | Shorts (with curve) | Avg length | Avg views | Avg % viewed | Kept at 0 s | Kept at 3 s | Drop in first 3 s | End (>100 = replays) | Rel. retention at 3 s | Search % | Shorts feed % | Likes+comments+shares /100 views | Shares | Subs gained |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| darshan | 10 (2) | 25.1 s | 39.9 | 41% | 112.2% | 109.8% | 2.4 pts | 14% | 0.26 | 6.9% | 93.1% | 4.3 | 0 | 3 |
+| status | 11 (1) | 19.3 s | 35.5 | 50% | 138.5% | 115.4% | 23.1 pts | 30.8% | 0.49 | 20.5% | 75.3% | 6.2 | 0 | 0 |
+| facts | 3 (0) | 33 s | 8 | 32.6% | - | - | - | - | - | 9.1% | 86.4% | 12.5 | 0 | 0 |
+| owner | 3 (0) | 25.7 s | 0.7 | 190.9% | - | - | - | - | - | - | - | 50 | 0 | 0 |
+| katha | 1 (0) | 59 s | 2 | 82.6% | - | - | - | - | - | 0% | 0% | 0 | 0 | 0 |
+| kaka | 1 (0) | 69 s | 1 | 0% | - | - | - | - | - | 100% | 0% | 0 | 0 | 0 |
+| chintu | 1 (0) | 74 s | 0 | - | - | - | - | - | - | - | - | - | 0 | 0 |
+
+### Shorts of the last 7 days (2026-12-21 to 2026-12-27, YouTube Analytics to 2026-12-28)
+
+| Short | Format | Length | Views | Engaged views | Avg % viewed | Shorts feed % | Search % |
+|---|---|---|---|---|---|---|---|
+| Ramayan ki Kahani: Kevat ka Prem / केवट का प्रेम / Chin | chintu | 74 s | 0 | - | - | - | - |
+| Shakambhari Mata Sakrai Darshan / शाकंभरी माता सकराय दर | darshan | 22 s | 0 | - | - | - | - |
+| Kanha Ki Madhur Muskaan / कान्हा की मधुर मुस्कान, बाल क | owner | 20 s | 0 | - | - | - | - |
+| Khatu Shyam Dhandhan Dadi Darshan Status / खाटू श्याम,  | status | 18 s | 0 | - | - | - | - |
+| Ravivar Surya Dev Status / रविवार सूर्य देव स्टेटस वीडि | status | 18 s | 0 | - | - | - | - |
+| Ramayan Tathya 27/60: Surasa ki pariksha / रामायण तथ्य  | facts | 32 s | 0 | - | - | - | - |
+| Siddhivinayak Mandir Darshan, Mumbai / सिद्धिविनायक मंद | darshan | 43 s | 2 | 0 | 0% | - | - |
+| Rani Sati Dadi Darshan, Jhunjhunu / थक गए हो? दादी जी ह | darshan | 22 s | 3 | 1 | 24.09% | - | - |
+| Baba Baidyanath Ka Dugdhabhishek / बाबा बैद्यनाथ का दुग | darshan | 16 s | 72 | 8 | 66.05% | - | - |
+| Shyam Baba aur Rani Sati Dadi Status / श्याम बाबा, रानी | status | 18 s | 4 | 1 | 35% | - | - |
+| Sankashti Chaturthi Status 2026 🙏 / संकष्टी चतुर्थी स् | status | 19 s | 241 | 58 | 69.23% | - | - |
+| Gopal Kaka ki Shawl / गोपाल काका की शॉल / Gopal Kaka Ka | kaka | 69 s | 1 | 0 | 0% | 0% | 100% |
+| Mehandipur Balaji Darshan, Dausa / मेहंदीपुर बालाजी दर् | darshan | 23 s | 11 | 4 | 77.76% | 57.1% | 42.9% |
+| Manmohak Bal Gopal / मनमोहक बाल गोपाल की झांकी / Jai Sh | owner | 26 s | 2 | 1 | 190.85% | - | - |
+| Khatu Shyam aur Dadi ji Darshan Status / खाटू श्याम, दा | status | 20 s | 7 | 2 | 29.299999999999997% | 100% | 0% |
+| Shukravar Lakshmi Mata Status / शुक्रवार लक्ष्मी माता स | status | 19 s | 28 | 14 | 23.05% | 12.5% | 87.5% |
+| Ramayan Tathya 26/60: Bharat ji ka man / रामायण तथ्य 26 | facts | 32 s | 22 | 7 | 48.35% | 90% | 5% |
+| Krishna aur Bhakt ki Kahani: Phal Wali / फल वाली और कृष | katha | 59 s | 2 | 1 | 82.64% | 0% | 0% |
+| Sab Chhode Sai Baba Shirdi Darshan / सब छोड़ें, साईं बा | darshan | 23 s | 117 | 36 | 61.6% | 96.7% | 3.3% |
+| Baba Baidyanath Ka Shringar Darshan / बाबा बैद्यनाथ का  | darshan | 17 s | 167 | 50 | 45.96% | 91.3% | 8.8% |
+| Rani Sati Dadi Khatu Shyam Status / रानी सती दादी, खाटू | status | 18 s | 11 | 3 | 130.07% | 100% | 0% |
+| Guruvar Vishnu ji Status / गुरुवार विष्णु जी स्टेटस वीड | status | 19 s | 44 | 14 | 10.56% | 50% | 50% |
+| Khatu Shyam Dhandhan Dadi Darshan Status / खाटू श्याम,  | status | 18 s | 55 | 16 | 52.89% | 85.5% | 9.1% |
+| Ramayan Tathya 25/60: Shiv ji ka dhanush / रामायण तथ्य  | facts | 35 s | 2 | 1 | 16.86% | 50% | 50% |
+| Annapurna Devi Mandir Darshan, Kashi / अन्नपूर्णा देवी  | darshan | 34 s | 3 | 0 | 0% | 66.7% | 33.3% |
+| Krishna Janmabhoomi Mathura Darshan / कृष्ण जन्मभूमि मथ | darshan | 33 s | 5 | 1 | 39.09% | 100% | 0% |
+| Baba Baidyanath Dham Darshan / बाबा बैद्यनाथ धाम दर्शन  | darshan | 18 s | 19 | 6 | 54.63% | 100% | 0% |
+
+- Totals: 818 views, 224 engaged views; average % viewed 50.4% (mean of the Shorts).
+- Top 3 by Shorts feed share (at least 10 views): 1. Baba Baidyanath Dham Darshan / बाबा बैद्यनाथ धाम दर्शन  (100% feed, 19 views, 54.63% viewed); 2. Rani Sati Dadi Khatu Shyam Status / रानी सती दादी, खाटू (100% feed, 11 views, 130.07% viewed); 3. Sab Chhode Sai Baba Shirdi Darshan / सब छोड़ें, साईं बा (96.7% feed, 117 views, 61.6% viewed).
+- **Viewed vs swiped away** is not in the YouTube Analytics API: owner, please send the Studio number (Content -> the Short -> Analytics -> Engagement) for the top 3 above.
+- **Instagram / Facebook insights** are not available through the API (the token lacks the insights permission): owner, please send a screenshot of Instagram Insights (Reels: watch time, sends/reach, likes/reach of the top 3) and the Facebook Professional Dashboard (Reels plays, last 7 days).
+
+### What's working outside (viral radar, last 7 days; automation/viral-radar.md)
+
+- 148 truly viral devotional Shorts in 7 days (>= 100k or 30k in 3 days, >= 5x their channel's median).
+- Hooks: name / plain 81, emotional-motivational line 11, strange visual ("X क्या कर रहे हैं? 😱") 9, 😱 क्यों? 9.
+- Formats: other 60, katha 29, facts 25, loop 17; deities: krishna 36, devi 28, hanuman 24, ram 22.
+- Art: cinematic 37, real-photo 15, illustrated 11, cartoon-3d 5; length: <=30 s 81, 121-180 s 26, 31-60 s 21, 61-120 s 20.
+- Best: "जहां पर कृपा राम की हुई 🙏 हनुमान जी की अद्भुत भक्ति#अंडरग्र" 8.2 L (205506x, strange visual ("X क्या कर रहे हैं? 😱")); "ॐ नमः शिवाय 🙏✨ सुबह-सुबह महादेव के दर्शन करें 🕉️🔱 / Har H" 9.3 L (9528.1x, name / plain); "Krishna laye Radha ki payal🦚🪷 Radhe Radhe #krishnaradha #r" 99.4 L (4809.4x, name / plain).
+- New ideas in the banks (status "idea", citation to verify): facts:radar-guha-ganga-paar, facts:radar-hanuman-shivling-kahan, facts:radar-sheetla-basoda-kyun, kailash:radar-payal-chham-chham, pov:radar-mann-do-maango-kya, facts:radar-hanuman-samudra-langhan, facts:radar-krishna-panchajanya-shankh, facts:radar-ram-shiv-dhanush, kailash:radar-mahadev-chashma-gayab, pov:radar-peeth-peeche-baat, facts:radar-gajendra-pukar, facts:radar-markandeya-kaal, kailash:radar-pair-fisla-nadi, pov:radar-ruthe-kaun-manaye, facts:radar-krishna-mathura-kyon-chhodi, facts:radar-annapurna-rasoi-pehla-bhog, facts:radar-lok-kitne-kahan, kailash:radar-itna-pyaar-kyon, pov:radar-maa-ki-god-mandir, facts:radar-ahobilam-nau-narsimha, facts:radar-diya-mukh-disha, facts:radar-siddhivinayak-anjane-raaz, kailash:radar-baghambar-kahan-gaya, pov:radar-sawaal-poochho, facts:radar-bakasur-bhojan, facts:radar-kamdev-bhasm-shiv, facts:radar-ganesh-vahan-mooshak, kailash:radar-jhoola-dor-tooti, pov:radar-naye-saal-sankalp, facts:radar-shiv-trishul-kisne, kailash:radar-dwar-par-taala, pov:radar-darshan-reel-pehle.
+
+- Subscribers: **88** (+45 since 2026-11-09), +4 since 2026-12-21.
 
 ## Week of 2026-12-21
 
