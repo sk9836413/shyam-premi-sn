@@ -1,0 +1,95 @@
+{
+  "slug": "2026-12-29-darshanremix-shyam-dadi-darshan",
+  "format": "status",
+  "loop": true,
+  "date": "2026-12-29",
+  "festival": "Khatu Shyam aur Dadi ji Darshan",
+  "family": "daily-darshan-remix",
+  "title": "Shyam Premi SN",
+  "kicker": "Khatu Shyam aur Dadi",
+  "playlist": "Khatu Shyam ji ki Kathayein",
+  "voice": "hm_omega",
+  "signoff": "Jai Shree Shyam",
+  "style": "3D animated devotional movie style, Pixar quality, soft cinematic lighting, rich warm festive colours, glowing diyas, vertical friendly centred composition, no text, no letters, no writing",
+  "cta": "स्टेटस पर लगाएं 📲",
+  "share_line": "📲 अपने WhatsApp स्टेटस पर लगाएं और परिवार में शेयर करें 🙏",
+  "send": {
+    "pre": "आपका दिन शुभ हो",
+    "big": "जय श्री श्याम, बाबा की कृपा बनी रहे 🙏",
+    "pill": null,
+    "seconds": 3
+  },
+  "greeting": "आपका दिन शुभ हो, जय श्री श्याम, बाबा की कृपा बनी रहे 🙏",
+  "status_name": {
+    "en": "Khatu Shyam aur Dadi ji Darshan",
+    "hi": "खाटू श्याम, दादी जी दर्शन"
+  },
+  "deity": "Khatu Shyam ji (Shyam Baba, Haare ka Sahara, Sheesh ke Dani); Rani Sati Dadi ji (Jhunjhunu, Narayani Devi); Tida Gela Dadi ji, Dhandhan Dham (Dhandhanwali Dadi, kul devi)",
+  "daily_darshan": "darshanremix",
+  "slot": "darshanremix",
+  "publish_at": "06:30",
+  "no_bhajan": true,
+  "title_name": "Khatu Shyam aur Dadi ji Darshan",
+  "scenes": [
+    {
+      "big": "बाबा और दादी जी के दर्शन 🙏",
+      "line": "जय श्री श्याम",
+      "tts": "बाबा और दादी जी के दर्शन! जय श्री श्याम! आज के सुंदर दिन के लिए बाबा का धन्यवाद।",
+      "sub": "Baba aur Dadi ji ke darshan! Jai Shree Shyam! Aaj ke sundar din ke liye Baba ka dhanyavaad.",
+      "motion": "in",
+      "hold": 6,
+      "prompt": "A carved silver and gold darbar canopy hung with heavy rose and marigold garlands and small hanging bells, the centre softly out of focus, in bright clear morning light, with mixed red and yellow rose petals, wide view; a still life of these objects only, nobody in the picture",
+      "image": "../../../brand/photo-bank/khatu-darshan/topup-2026-12-26-shyamdaily-other-03.jpg",
+      "animate": "diya flames flicker softly, the red chunari ripples gently in a light breeze, a few marigold petals drift down, warm light shimmers on the silver and gold",
+      "motion_prompt": "A carved silver and gold darbar canopy hung with heavy rose and marigold garlands and small hanging bells, the centre softly out of focus, in bright clear morning light, with mixed red and yellow rose petals, wide view; a still life of these objects only, nobody in the picture. The camera slowly and smoothly dollies in, steady and continuous, no cut, no shake. Motion: diya flames flicker softly, the red chunari ripples gently in a light breeze, a few marigold petals drift down, warm light shimmers on the silver and gold. Only the light, the flames, the cloth and the petals move; the trishul, the altar and the shrine stay perfectly still and keep their shape. No face, no person, no figure and no hands appear at any time. Photorealistic temple detail, warm diya light, smooth natural motion",
+      "video": "clips/2026-12-29-darshanremix/0.mp4"
+    },
+    {
+      "big": "जय दादी माँ",
+      "line": "रानी सती दादी के दर्शन",
+      "tts": "रानी सती दादी जी की कृपा आप पर सदा बनी रहे।",
+      "sub": "Rani Sati Dadi ji ki kripa aap par sada bani rahe.",
+      "motion": "pan",
+      "hold": 6,
+      "face": false,
+      "prompt": "Close-up darshan of a silver trishul adorned with a red chunari with a gold border, a red bindi and a gold nath, red rose and marigold garlands, an ornate silver-framed sanctum, small brass diyas, in the warm glow of the evening aarti, with strings of white jasmine, symmetrical frontal view; a still life of these objects only, nobody in the picture",
+      "image": "../../../brand/photo-bank/rani-sati-dadi/topup-2026-12-26-ranisati-lead-02.jpg",
+      "animate": "diya flames flicker softly, the red chunari ripples gently in a light breeze, a few marigold petals drift down, warm light shimmers on the silver and gold",
+      "motion_prompt": "Close-up darshan of a silver trishul adorned with a red chunari with a gold border, red rose and marigold garlands, an ornate silver-framed sanctum, small brass diyas, in the warm glow of the evening aarti, with strings of white jasmine, symmetrical frontal view; a still life of these objects only, nobody in the picture. The camera slowly and smoothly dollies in, steady and continuous, no cut, no shake. Motion: diya flames flicker softly, the red chunari ripples gently in a light breeze, a few marigold petals drift down, warm light shimmers on the silver and gold. Only the light, the flames, the cloth and the petals move; the trishul, the altar and the shrine stay perfectly still and keep their shape. No face, no person, no figure and no hands appear at any time. Photorealistic temple detail, warm diya light, smooth natural motion",
+      "video": "clips/2026-12-29-darshanremix/1.mp4"
+    },
+    {
+      "big": "जय धांधन वाली दादी",
+      "line": "धांधन धाम के दर्शन",
+      "tts": "धांधन वाली दादी जी की कृपा आप पर सदा बनी रहे।",
+      "sub": "Dhandhan wali Dadi ji ki kripa aap par sada bani rahe.",
+      "motion": "out",
+      "hold": 6,
+      "prompt": "White marble temple steps at dusk with marigold garlands, a row of small brass diyas and rose petals, a carved doorway with a red curtain, at dawn in soft golden sunrise light, with red rose petals scattered around, soft depth of field, centred composition; a still life of these objects only, nobody in the picture",
+      "image": "../../../brand/photo-bank/dhandhan-sati-dadi/topup-2026-12-26-dhandhan-rest-03.jpg",
+      "animate": "diya flames flicker softly, the red chunari ripples gently in a light breeze, a few marigold petals drift down, warm light shimmers on the silver and gold",
+      "motion_prompt": "White marble temple steps at dusk with marigold garlands, a row of small brass diyas and rose petals, a carved doorway with a red curtain, at dawn in soft golden sunrise light, with red rose petals scattered around, soft depth of field, centred composition; a still life of these objects only, nobody in the picture. The camera slowly and smoothly dollies in, steady and continuous, no cut, no shake. Motion: diya flames flicker softly, the red chunari ripples gently in a light breeze, a few marigold petals drift down, warm light shimmers on the silver and gold. Only the light, the flames, the cloth and the petals move; the trishul, the altar and the shrine stay perfectly still and keep their shape. No face, no person, no figure and no hands appear at any time. Photorealistic temple detail, warm diya light, smooth natural motion",
+      "video": "clips/2026-12-29-darshanremix/2.mp4"
+    }
+  ],
+  "youtube_title": "Khatu Shyam aur Dadi ji Darshan Status | खाटू श्याम, दादी जी दर्शन स्टेटस वीडियो #Shorts",
+  "youtube_description": "Baba aur Dadi ji ke darshan! Shyam Baba (Khatu Shyam ji) ke roz ke darshan: Haare ka Sahara, Sheesh ke Dani, Lakhdatar. Rani Sati Dadi ji (Jhunjhunu, Rajasthan) ke roz ke darshan aur jaikare; manyata hai ki Dadi ji ko Narayani Devi bhi kehte hain. Dhandhan Dham (Dhandhan, Sikar, Rajasthan) ki Tida Gela Dadi ji (Teda Gela Dadi, Dhandhanwali Dadi) ke roz ke darshan aur jaikare. WhatsApp status ke liye sundar video.\nबाबा और दादी जी के दर्शन 🙏 जय श्री श्याम\nआपका दिन शुभ हो, जय श्री श्याम, बाबा की कृपा बनी रहे 🙏\n\nStatus video download karein (7 din tak, free): https://shyam-premi-media.sk9836413.workers.dev/m/2026-12-29-darshanremix-shyam-dadi-darshan.mp4\n\nIs status video ko download karke apne WhatsApp / Instagram status par lagayein.\n\nShyam Premi SN ki taraf se aapko aur aapke parivaar ko dher saari shubhkamnayein. Jai Shree Shyam 🙏\nAchha lage to apno ko bhejein 🙏\n#KhatuShyam #JaiShreeShyam #RaniSatiDadi #JaiDadiMaa #TidaGelaDadi #DhandhanDham\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.",
+  "youtube_tags": "Khatu Shyam aur Dadi ji Darshan status, खाटू श्याम, दादी जी दर्शन स्टेटस, Khatu Shyam aur Dadi ji Darshan whatsapp status, Khatu Shyam aur Dadi ji Darshan status video, खाटू श्याम, दादी जी दर्शन स्टेटस वीडियो, खाटू श्याम, दादी जी दर्शन व्हाट्सएप स्टेटस, Shyam Baba status, Jai Dadi Maa, Tida Gela Dadi, Shyam Premi SN",
+  "instagram_caption": "Khatu Shyam aur Dadi ji Darshan Status | Baba aur Dadi ji ke darshan\nआपका दिन शुभ हो, जय श्री श्याम, बाबा की कृपा बनी रहे 🙏\nChitra AI dwara banaye gaye hain (sanketik).\n#KhatuShyam #JaiShreeShyam #RaniSatiDadi #JaiDadiMaa #TidaGelaDadi\n\nStatus video download karein (7 din tak, free): https://shyam-premi-media.sk9836413.workers.dev/m/2026-12-29-darshanremix-shyam-dadi-darshan.mp4",
+  "facebook_caption": "Baba aur Dadi ji ke darshan\nJai Shree Shyam! Aaj ke sundar din ke liye Baba ka dhanyavaad.\n#KhatuShyam #JaiShreeShyam #RaniSatiDadi\n\nStatus video download karein (7 din tak, free): https://shyam-premi-media.sk9836413.workers.dev/m/2026-12-29-darshanremix-shyam-dadi-darshan.mp4",
+  "look": "gold",
+  "picture_prints": [
+    "7a79742e4c150d4d",
+    "2b71332aec64cdce",
+    "c07070b271800c1e"
+  ],
+  "music": {
+    "id": "gen-i-aarti-kirtan-groove",
+    "mood": "aarti",
+    "title": "i-aarti-kirtan-groove",
+    "licence": "original, generated by ACE-Step 1.5 (MIT; commercial use of outputs allowed per the model card)",
+    "licence_url": "https://huggingface.co/ACE-Step/Ace-Step1.5",
+    "attribution": null,
+    "reused": false
+  }
+}
