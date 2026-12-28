@@ -16,11 +16,14 @@
       "type": "video",
       "source": "2026-12-28-morning-somvar-mahadev",
       "fb": {
-        "claim": {
-          "run": "52226246381.1",
-          "at": "2026-12-28T04:44:47.881Z"
-        }
-      }
+        "id": "1695327952079820",
+        "at": "2026-12-28T04:45:10.574Z"
+      },
+      "seconds": {
+        "source": 26,
+        "story": 26.3
+      },
+      "media": "https://shyam-premi-media.sk9836413.workers.dev/m/story-2026-12-28-video.mp4"
     }
   ]
 }
