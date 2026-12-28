@@ -7873,6 +7873,96 @@
     "added": "2026-12-27"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-rameshwaram-hanuman-shivling",
+   "p": 2,
+   "deity": "shiv",
+   "name": "Shiv ji",
+   "playlist": "12 Jyotirlinga",
+   "label": "tradition",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Hanuman ji Kailash se shivling laaye?",
+   "hook_hi": "हनुमान जी कैलाश से शिवलिंग लाए?",
+   "angle": "Tell the Rameshwaram legend: after the Lanka war Ram ji wanted a Shivling to be installed, Hanuman ji was sent to Kailash for one, the auspicious hour ran out, and Sita ji made a sand lingam instead. Check the Ramayan and Skanda Purana (Setu Mahatmya) versions before recording, and present it as tradition.",
+   "cite": {
+    "work": "TODO: verify (likely Skanda Purana, Setu Mahatmya; Ramcharitmanas, Lanka Kand, for the war-end Shiv puja)",
+    "ref": "TODO: verify (the Kailash lingam errand and the sand lingam, in both texts)"
+   },
+   "sources": [],
+   "keywords": [
+    "Rameshwaram",
+    "Hanuman ji"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-28",
+    "refs": [
+     "https://youtube.com/shorts/eSiLo9grSdI"
+    ],
+    "added": "2026-12-28"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-omkareshwar-om-aakar",
+   "p": 2,
+   "deity": "shiv",
+   "name": "Shiv ji",
+   "playlist": "12 Jyotirlinga",
+   "label": "tradition",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Nadi ke beech Om ka aakar kyon?",
+   "hook_hi": "नदी के बीच ॐ का आकार क्यों?",
+   "angle": "Tell the Omkareshwar story: Vindhya's tapasya, the Shivling of Omkar in the Narmada, and the island that people read as the shape of Om. Say the Om shape is a belief, not a measured fact, and check the Skanda Purana (Rewa Khand) text and a temple source before recording.",
+   "cite": {
+    "work": "TODO: verify (likely Skanda Purana, Rewa Khand; the Omkareshwar account)",
+    "ref": "TODO: verify (Vindhya's tapasya and the two lingams, Omkar and Mamleshwar)"
+   },
+   "sources": [],
+   "keywords": [
+    "Omkareshwar",
+    "Om ka aakar"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-28",
+    "refs": [
+     "https://youtube.com/shorts/X42Y9ymar24"
+    ],
+    "added": "2026-12-28"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-ganesh-vakratund-kyon",
+   "p": 2,
+   "deity": "ganesh",
+   "name": "Ganesh ji",
+   "playlist": "Ganesh ji ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Ganesh ji Vakratund kyon kehlaye?",
+   "hook_hi": "गणेश जी वक्रतुंड क्यों कहलाए?",
+   "angle": "Tell how Ganesh ji took the Vakratunda form to defeat the demon Matsarasur, who stood for envy (matsarya), then the lesson on ego. Check the Ganesh Purana (Upasana Khand) text in two editions and the Mudgal Purana version before recording, with no date or cure claim.",
+   "cite": {
+    "work": "TODO: verify (likely Ganesh Purana, Upasana Khand; Mudgal Purana)",
+    "ref": "TODO: verify (the Vakratunda avatar and the Matsarasur episode)"
+   },
+   "sources": [],
+   "keywords": [
+    "Vakratund",
+    "Ganesh ji"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-28",
+    "refs": [
+     "https://youtube.com/shorts/xiC0u5fkduM"
+    ],
+    "added": "2026-12-28"
+   },
+   "status": "idea"
   }
  ]
 }
