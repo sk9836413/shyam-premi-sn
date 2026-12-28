@@ -1071,3 +1071,4 @@
 - 2026-12-28-darshanremix-shyam-dadi-darshan | claim: 2026-12-28 darshanremix by run 52114241536.1 at 2026-12-27T13:35:57.800Z
 - 2026-12-28-darshanremix-shyam-dadi-darshan | youtube: https://youtube.com/shorts/yZYBVjG3Cog (public at 2026-12-28T01:00:00.000Z) | daily darshan Short (darshanremix), made 27 Dec 19:06 IST | social: fb: skipped (not in the Facebook plan) | ig: skipped (paused by the owner on 24 Dec 2026: only the owner's real footage (no Shivling clip) and the story series without a repeated picture go to Instagram)
 - 2026-12-27-chintu-05-kevat-prem | instagram: https://www.instagram.com/reel/DhdMovqp6p6/ (question comment posted)
+- 2026-12-28-evening-omkareshwar-jyotirlinga-darshan | claim: 2026-12-28 evening by run 52229804774.1 at 2026-12-28T06:05:15.587Z
