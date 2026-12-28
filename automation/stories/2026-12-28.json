@@ -6,10 +6,9 @@
       "type": "image",
       "source": "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-28-1-1.jpg",
       "fb": {
-        "claim": {
-          "run": "52218984111.1",
-          "at": "2026-12-28T03:44:09.148Z"
-        }
+        "id": "3748357388661911",
+        "recovered": true,
+        "at": "2026-12-28T03:44:09.148Z"
       }
     }
   ]
