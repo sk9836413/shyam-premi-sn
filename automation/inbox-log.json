@@ -403,13 +403,13 @@
         },
         "drive:1jsqnVHUT57qZaU2FpgGbZOSOzmTLB9wj": {
           "name": "757f3a23-d287-4f14-a121-910df318d90e.mov",
-          "status": "waiting",
-          "why": "Drive file private hai (\"Anyone with the link\" nahi). Share -> \"Anyone with the link\" kar dein, apne aap utha lenge"
+          "status": "rejected",
+          "why": "10 din tak file nahi mil payi (Drive private / process nahi hui); dobara bhejein"
         },
         "drive:1PxFjpVoj5Sx944LjjkvnRJxBjKH_oMjf": {
           "name": "a24a1a57-84af-4a5b-82c1-be1dd8d85205.mov",
-          "status": "waiting",
-          "why": "Drive file private hai (\"Anyone with the link\" nahi). Share -> \"Anyone with the link\" kar dein, apne aap utha lenge"
+          "status": "rejected",
+          "why": "10 din tak file nahi mil payi (Drive private / process nahi hui); dobara bhejein"
         },
         "drive:1PDzLo9vtED7uOr56nXebQnfcuOOBlsDa": {
           "name": "c701fecd-b812-471f-9520-db8f17b129d6.mov",
@@ -455,8 +455,8 @@
         "18"
       ],
       "stills": [],
-      "receipts": 1,
-      "status": "waiting"
+      "receipts": 2,
+      "status": "done"
     },
     "1a26f75a5456600e": {
       "subject": "Little Krishna",
@@ -474,8 +474,8 @@
       "files": {
         "drive:168bVcZep6b9HcD9d_gWQ4H1OekQa8hh2": {
           "name": "489980be-4ce1-4fee-83eb-83b4403d2ab6.mp4",
-          "status": "waiting",
-          "why": "Drive file private hai (\"Anyone with the link\" nahi). Share -> \"Anyone with the link\" kar dein, apne aap utha lenge"
+          "status": "rejected",
+          "why": "10 din tak file nahi mil payi (Drive private / process nahi hui); dobara bhejein"
         },
         "drive:1g7RMJNys02hElLmDNP_xYZmYbSEfQzcU": {
           "name": "14052cba-fa59-43fc-89b3-4a632616b5d0.mov",
@@ -546,8 +546,8 @@
         "26"
       ],
       "stills": [],
-      "receipts": 1,
-      "status": "waiting"
+      "receipts": 2,
+      "status": "done"
     },
     "1a270921444c9026": {
       "subject": "Mahadev live darshan",
@@ -649,29 +649,29 @@
       "files": {
         "drive:1Im0KQVyOdgw8gxcDVhCwgB66NMJWkYMU": {
           "name": "IMG_2900.jpeg",
-          "status": "waiting",
-          "why": "Drive file private hai (\"Anyone with the link\" nahi). Share -> \"Anyone with the link\" kar dein, apne aap utha lenge"
+          "status": "rejected",
+          "why": "10 din tak file nahi mil payi (Drive private / process nahi hui); dobara bhejein"
         },
         "drive:1zuMSIMraYsSX1XzTGAKFVvz9VIHRwe32": {
           "name": "IMG_2899.jpeg",
-          "status": "waiting",
-          "why": "Drive file private hai (\"Anyone with the link\" nahi). Share -> \"Anyone with the link\" kar dein, apne aap utha lenge"
+          "status": "rejected",
+          "why": "10 din tak file nahi mil payi (Drive private / process nahi hui); dobara bhejein"
         },
         "drive:1m5vZu-Ezu0PTHM8Q0d7LCSb_Trul-LnO": {
           "name": "IMG_2898.jpeg",
-          "status": "waiting",
-          "why": "Drive file private hai (\"Anyone with the link\" nahi). Share -> \"Anyone with the link\" kar dein, apne aap utha lenge"
+          "status": "rejected",
+          "why": "10 din tak file nahi mil payi (Drive private / process nahi hui); dobara bhejein"
         },
         "drive:1pb505UiujGmxzvUweCIjG1HSZg-APeM-": {
           "name": "IMG_2897.jpeg",
-          "status": "waiting",
-          "why": "Drive file private hai (\"Anyone with the link\" nahi). Share -> \"Anyone with the link\" kar dein, apne aap utha lenge"
+          "status": "rejected",
+          "why": "10 din tak file nahi mil payi (Drive private / process nahi hui); dobara bhejein"
         }
       },
       "clips": [],
       "stills": [],
-      "receipts": 1,
-      "status": "waiting"
+      "receipts": 2,
+      "status": "done"
     }
   }
 }
