@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-29",
+  "posts": [
+    {
+      "n": 1,
+      "kind": "darshan",
+      "temple": "jakhu",
+      "ai": false,
+      "bank": null,
+      "photos": [
+        "footage/jakhu/commons-pavanputra-hanuman-7c03f3.jpg"
+      ],
+      "source": "claude",
+      "fbAt": "2026-12-29T01:00:00.000Z",
+      "igAt": "2026-12-29T03:43:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-29-1-1.jpg"
+      ],
+      "caption": "Suprabhat 🙏 Mangalvar ki subah Jakhu Hanuman, Shimla ke darshan.\nजय बजरंगबली, जय श्री राम।\nHanuman ji ka naam lekar din shuru karna mann ko shaanti aur himmat deta hai.\nAapke ghar mein Mangalvar ko Hanuman ji ki puja kaise hoti hai?\n\n📷 Photo: Prasundaram, CC BY 4.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Pavanputra_Hanuman.jpg\n\n#Hanuman #JaiBajrangbali #JakhuHanuman #Shimla #Mangalvar",
+      "fbCaption": "सुप्रभात 🙏 जय बजरंगबली। क्या आपने कभी शिमला के जाखू हनुमान मंदिर के दर्शन किए हैं?\nमंगलवार की सुबह हनुमान जी का स्मरण मन को शक्ति और शांति देता है।\n\n📷 Photo: Prasundaram, CC BY 4.0, via Wikimedia Commons, cropped: https://commons.wikimedia.org/wiki/File:Pavanputra_Hanuman.jpg\n\n#Hanuman #JaiBajrangbali #JakhuHanuman",
+      "fbSource": "claude",
+      "fb": {
+        "id": "1657043593105271",
+        "scheduled": "2026-12-29T01:00:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-29T03:43:00.000Z"
+      }
+    },
+    {
+      "n": 2,
+      "kind": "vichar",
+      "temple": null,
+      "quote": 0,
+      "ai": false,
+      "bank": null,
+      "photos": [],
+      "source": "claude",
+      "fbAt": "2026-12-29T03:30:00.000Z",
+      "igAt": "2026-12-29T05:13:00.000Z",
+      "images": [
+        "https://shyam-premi-media.sk9836413.workers.dev/m/photo-2026-12-29-2-1.jpg"
+      ],
+      "caption": "आज का विचार 🪔\nकर्मण्येवाधिकारस्ते मा फलेषु कदाचन। (श्रीमद्भगवद्गीता 2.47)\nMatlab: hamara adhikaar sirf karm par hai, phal par nahi. Mann lagakar kaam karein, phal Bhagwan par chhod dein.\nShyam Baba ki yeh tasveer sanketik hai.\nAaj aap kaunsa kaam poore mann se karne ka socha hai?\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar #Geeta #Suvichar",
+      "fbCaption": "आज का विचार 🪔 यह विचार आपको किस अनुभव की याद दिलाता है?\n“कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।” — श्रीमद्भगवद्गीता 2.47\nHamara adhikaar sirf karm par hai, phal par nahi. Mann lagakar kaam karein, phal Bhagwan par chhod dein.\n\n#KhatuShyam #JaiShreeShyam #AajKaVichar",
+      "fbSource": "composed",
+      "fb": {
+        "id": "1657043666438597",
+        "scheduled": "2026-12-29T03:30:00.000Z"
+      },
+      "ig": {
+        "pending": "2026-12-29T05:13:00.000Z"
+      }
+    }
+  ],
+  "neurons": 0
+}

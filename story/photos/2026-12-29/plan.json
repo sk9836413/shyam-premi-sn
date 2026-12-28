@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-29",
+  "weekday": "Mangalvar",
+  "festival": null,
+  "posts": [
+    {
+      "n": 1,
+      "fbAt": "2026-12-29T01:00:00.000Z",
+      "igAt": "2026-12-29T03:43:00.000Z",
+      "kind": "darshan",
+      "temple": "jakhu",
+      "templeName": "Jakhu Hanuman, Shimla",
+      "category": "hanuman",
+      "photos": [
+        {
+          "file": "footage/jakhu/commons-pavanputra-hanuman-7c03f3.jpg",
+          "credit": "Photo: Prasundaram, CC BY 4.0, via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Pavanputra_Hanuman.jpg",
+          "licence": "CC BY 4.0",
+          "author": "Prasundaram",
+          "title": "File:Pavanputra Hanuman.jpg"
+        }
+      ],
+      "write": [
+        "big",
+        "line",
+        "place",
+        "text",
+        "caption",
+        "hashtags",
+        "fb_caption"
+      ]
+    },
+    {
+      "n": 2,
+      "fbAt": "2026-12-29T03:30:00.000Z",
+      "igAt": "2026-12-29T05:13:00.000Z",
+      "kind": "vichar",
+      "quote": 0,
+      "quoteText": {
+        "dev": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।",
+        "source": "श्रीमद्भगवद्गीता 2.47",
+        "roman": "Karmanye vadhikaraste ma phaleshu kadachana",
+        "meaning": "Hamara adhikaar sirf karm par hai, phal par nahi. Mann lagakar kaam karein, phal Bhagwan par chhod dein."
+      },
+      "write": [
+        "caption",
+        "hashtags"
+      ]
+    }
+  ]
+}
