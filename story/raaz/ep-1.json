@@ -27,7 +27,7 @@
    "sub": "Band mandir mein... doodh kaun pee gaya?!",
    "prompt": "close-up inside a small stone temple lit by oil lamps: the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace), mouth open and eyes wide in amazement, holding a round brass bowl upside down in both hands above his chest, its shiny dry brass bottom facing up, nothing inside it and nothing falling out, closed carved wooden temple doors behind him, everyone barefoot in the temple, no text, no letters",
    "animate": "lively natural movement of the characters",
-   "motion_prompt": "The little boy looks into the empty brass bowl, gasps, then looks up at the camera with wide amazed eyes, lamp flames flicker behind him; quick gentle push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+   "motion_prompt": "The little boy holds the empty brass bowl still in both hands, blinks, looks down at it, then looks up at the camera with wide amazed eyes and shakes his head slowly. The bowl stays empty and dry. The small wall lamps far behind him glow steadily. Steady camera with a very gentle push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
   },
   {
    "tts": "पिताजी गाँव से बाहर गए... और पूजा नन्हे नामदेव को सौंप गए।",
@@ -48,21 +48,21 @@
    "sub": "Usne aankhein moond li... aur mandir roshni se bhar gaya.",
    "prompt": "the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) sits with eyes closed and palms joined in prayer, a round brass bowl full of white milk on the stone floor in front of him, golden divine light pouring over him from the side, floating golden dust, everyone barefoot in the temple, no text, no letters",
    "animate": "lively natural movement of the characters",
-   "motion_prompt": "The boy sits still with closed eyes and joined palms while golden light grows and washes over him, tiny golden sparks float up, his cap cloth moves softly in a breeze; slow push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+   "motion_prompt": "The boy sits still with closed eyes and joined palms, breathing softly, a small peaceful smile. A soft warm beam of light from above slowly gets brighter and gently lights his face and the wall behind him, smooth and even. The bowl of milk stays still on the floor. Slow push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
   },
   {
    "tts": "आँखें खोलीं... तो कटोरा ख़ाली!",
    "sub": "Aankhein kholi... to katora khaali!",
    "prompt": "the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) on the temple floor leans forward with both hands on his cheeks in joyful surprise, looking down at a round brass bowl that is completely empty in front of him, glowing diyas around, soft golden light, everyone barefoot in the temple, no text, no letters",
    "animate": "lively natural movement of the characters",
-   "motion_prompt": "The boy opens his eyes, leans forward over the empty bowl, puts both hands on his cheeks and breaks into a joyful smile; the camera lowers gently towards the empty bowl. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+   "motion_prompt": "The boy looks down at the empty bowl with both hands on his cheeks, blinks twice, then breaks into a joyful smile and lifts his shoulders in surprise. The bowl stays still and empty on the floor in the same place. The camera does not move. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
   },
   {
    "tts": "पिताजी लौटे, तो माने ही नहीं। बोले, सच बताओ नामदेव...",
    "sub": "Pitaji laute, to maane hi nahi. Bole, sach batao Namdev...",
    "prompt": "inside the same small stone temple lit by oil lamps, the same father as in the reference picture (black moustache, white Maharashtrian turban, cream kurta, maroon shoulder cloth) kneels beside the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) with a raised doubtful eyebrow and points at a round brass bowl that is completely empty in the boy's hands, closed carved wooden temple doors behind them, everyone barefoot in the temple, no text, no letters",
    "animate": "lively natural movement of the characters",
-   "motion_prompt": "The father raises an eyebrow and points at the empty bowl, asking a question kindly, the boy looks at the bowl and then slowly up at the camera, tilting the empty bowl towards it; slow push-in to the boy's face and the bowl. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+   "motion_prompt": "The father raises an eyebrow, tilts his head and points kindly at the empty brass bowl, the boy looks at the bowl and then up at his father. The boy keeps holding the bowl still in the same place, it stays empty. The camera does not move. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
   }
  ],
  "full_frame": true,

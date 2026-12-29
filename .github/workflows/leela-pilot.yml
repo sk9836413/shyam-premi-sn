@@ -144,7 +144,7 @@ jobs:
           node animate/kaggle.mjs prepare "$W/redo.json" --plan "$plan" --max 7
           node animate/kaggle.mjs lock --minutes 45
           node animate/kaggle.mjs push --queue-minutes 120 --retry-minutes 30
-          node animate/kaggle.mjs wait --minutes 120 --queue-minutes 30 || echo "::warning::Kaggle did not finish: using the clips it made"
+          node animate/kaggle.mjs wait --minutes 230 --queue-minutes 120 || echo "::warning::Kaggle did not finish: using the clips it made"
           node animate/kaggle.mjs fetch --to "$W/new-clips" --stills-to "$W/stills" | tee -a "$GITHUB_STEP_SUMMARY"
           node animate/check-clips.mjs "$W/redo.json" --clips "$W/new-clips" --plan "$plan" --stills "$W/stills" --summary "$GITHUB_STEP_SUMMARY"
           node scripts/leela-clips.mjs add "$W/scenes.json" "$W/redo.json" "$W/new-clips"
