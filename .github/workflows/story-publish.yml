@@ -57,7 +57,9 @@ jobs:
       # the usual gate (names right, error rate) decides.
       - name: Pronunciation gate (Whisper, never loosened)
         run: |
-          python voice/video_asr.py --spec "$SPEC" --video "$W/out/v.mp4" --out "$W/asr.json"
+          secs=$(gh run view "${{ inputs.run }}" --log | grep -oE 'scene [0-9]+/[0-9]+: [0-9.]+s' | sed -E 's/.*: ([0-9.]+)s/\1/' | paste -sd, -)
+          echo "scene lengths: $secs"
+          python voice/video_asr.py --spec "$SPEC" --video "$W/out/v.mp4" --out "$W/asr.json" --secs "$secs"
           node scripts/facts.mjs qa --spec "$SPEC" --asr "$W/asr.json" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Picture lock
         run: node scripts/story-prints.mjs "$SPEC" "$W/out/v.mp4" "$W/scenes.json" | tee -a "$GITHUB_STEP_SUMMARY"
