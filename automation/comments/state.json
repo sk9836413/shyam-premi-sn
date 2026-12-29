@@ -391,17 +391,23 @@
    "reply": "Haare ka sahara, Baba Shyam hamara 🙏 Baba Shyam ka aashirwad sada aapke saath rahe.",
    "source": "template",
    "replyId": "18111999896342622"
+  },
+  "ig:18029466449931939": {
+   "at": "2026-12-29T03:44:29.582Z",
+   "action": "replied",
+   "reply": "Saath jude rehne ke liye dhanyavaad 🙏",
+   "source": "template",
+   "replyId": "17998715456855773"
+  },
+  "ig:18132826522932988": {
+   "at": "2026-12-29T03:44:52.349Z",
+   "action": "replied",
+   "reply": "Jai Shree Shyam 🙏 Baba Shyam aapke jeevan mein sada ujala rakhein.",
+   "source": "template",
+   "replyId": "18157527541536888"
   }
  },
  "recent": [
-  {
-   "text": "Baba Shyam ki kripa se aapka har din mangalmay ho. Jai Shree Shyam 🙏",
-   "at": "2026-12-20T03:44:25.957Z"
-  },
-  {
-   "text": "Jai Shree Shyam 🙏 Baba Shyam aapke jeevan mein sada ujala rakhein.",
-   "at": "2026-12-20T03:44:46.907Z"
-  },
   {
    "text": "Baba Shyam aapke ghar mein sukh-shanti banaye rakhein. Jai Shree Shyam 🙏",
    "at": "2026-12-22T03:44:27.148Z"
@@ -465,15 +471,18 @@
   {
    "text": "Haare ka sahara, Baba Shyam hamara 🙏 Baba Shyam ka aashirwad sada aapke saath rahe.",
    "at": "2026-12-27T13:17:46.713Z"
+  },
+  {
+   "text": "Saath jude rehne ke liye dhanyavaad 🙏",
+   "at": "2026-12-29T03:44:29.582Z"
+  },
+  {
+   "text": "Jai Shree Shyam 🙏 Baba Shyam aapke jeevan mein sada ujala rakhein.",
+   "at": "2026-12-29T03:44:52.349Z"
   }
  ],
  "flags": [],
  "daily": {
-  "2026-12-20": {
-   "yt": 0,
-   "fb": 0,
-   "ig": 2
-  },
   "2026-12-22": {
    "yt": 0,
    "fb": 0,
@@ -503,7 +512,12 @@
    "yt": 0,
    "fb": 0,
    "ig": 3
+  },
+  "2026-12-29": {
+   "yt": 0,
+   "fb": 0,
+   "ig": 2
   }
  },
- "lastRun": "2026-12-27T13:17:46.713Z"
+ "lastRun": "2026-12-29T03:44:52.349Z"
 }
