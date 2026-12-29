@@ -1,0 +1,109 @@
+# Publishes ONE finished story Short that was looked at first (owner, 29 Dec 2026): the video of a "Leela pilot" run goes to
+# YouTube, Facebook and Instagram as the day's one video (scripts/one-a-day.mjs). Before the upload: the same pronunciation
+# gate as every story Short (never loosened), the picture lock and the upload guard. dry_run (default) uploads nothing.
+name: Story publish
+
+on:
+  workflow_dispatch:
+    inputs:
+      run: { description: 'Run id of the Leela pilot whose video goes out', required: true }
+      spec: { description: 'The publish spec (texts, slug, day, time)', default: story/leela/ep-1.json }
+      dry_run: { description: 'Checks only, no upload', type: boolean, default: true }
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: story-publish
+
+env:
+  FFMPEG_PATH: ffmpeg
+  PYTHON: python
+  W: story/facts/work
+  SPEC: ${{ inputs.spec }}
+  GH_TOKEN: ${{ github.token }}
+  MEDIA_URL: https://shyam-premi-media.sk9836413.workers.dev
+  MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install -q edge-tts numpy faster-whisper six
+      - uses: actions/cache/restore@v4
+        with: { path: ~/.cache/huggingface, key: faster-whisper-large-v3 }
+      - name: The finished video
+        run: |
+          for k in slug slot release publish_at; do echo "$k=$(node -p "require('./$SPEC').$k")" >> "$GITHUB_ENV"; done
+          gh run download "${{ inputs.run }}" -n leela-video -D "$RUNNER_TEMP/in"
+          f=$(find "$RUNNER_TEMP/in" -path '*out/*' -name '*.mp4' ! -name '*loop*' | head -1); [ -s "$f" ] || { echo "::error::no video"; exit 1; }
+          mkdir -p "$W/out/small" "$W/voices" && cp "$f" "$W/out/v.mp4"
+          s=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$W/out/v.mp4"); echo "secs=$s" >> "$GITHUB_ENV"
+          echo "- Video: $(basename "$f"), $s s" >> "$GITHUB_STEP_SUMMARY"
+      # The finished sound is checked itself: Whisper hears the whole video, its words are laid on the scenes in order, then
+      # the usual gate (names right, error rate) decides.
+      - name: Pronunciation gate (Whisper, never loosened)
+        run: |
+          python voice/video_asr.py --spec "$SPEC" --video "$W/out/v.mp4" --out "$W/asr.json"
+          node scripts/facts.mjs qa --spec "$SPEC" --asr "$W/asr.json" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Picture lock
+        run: node scripts/story-prints.mjs "$SPEC" "$W/out/v.mp4" "$W/scenes.json" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Host the copy for Instagram
+        if: ${{ !inputs.dry_run }}
+        run: |
+          ffmpeg -y -loglevel error -i "$W/out/v.mp4" -vf scale=720:-2 -c:v libx264 -crf 27 -preset veryfast -c:a aac -b:a 128k -movflags +faststart "$W/out/small/$slug.mp4"
+          node scripts/publish.mjs --host-only --video "$W/out/small/$slug.mp4" --scenes "$W/scenes.json"
+      - name: Claim the day's one upload
+        if: ${{ !inputs.dry_run }}
+        id: claim
+        run: node scripts/upload-guard.mjs claim --day "$release" --slot "$slot" --slug "$slug"
+      - name: YouTube
+        id: yt
+        if: steps.claim.outputs.go == 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          cp "$W/out/v.mp4" "$W/out/$slug.mp4"
+          node scripts/youtube.mjs upload --video "$W/out/$slug.mp4" --scenes "$W/scenes.json" --publish-at "${release}T${publish_at}" | tee "$RUNNER_TEMP/yt.json"
+          grep -q '"status":"ok"' "$RUNNER_TEMP/yt.json"
+      - name: Release the claim after a failed upload
+        if: always() && steps.claim.outputs.go == 'true' && steps.yt.outcome != 'success'
+        run: node scripts/upload-guard.mjs release --day "$release" --slot "$slot" --slug "$slug" --reason "YouTube failed"
+      - name: Facebook and Instagram
+        if: steps.yt.outcome == 'success'
+        continue-on-error: true
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: node scripts/meta.mjs short --video "$W/out/$slug.mp4" --scenes "$W/scenes.json" --video-url "$MEDIA_URL/m/$slug.mp4" --publish-at "${release}T${publish_at}" --fb-at "${release}T${publish_at}" | tee "$RUNNER_TEMP/meta.json"
+      - name: Record
+        if: steps.yt.outcome == 'success'
+        run: |
+          mkdir -p story/published && cp "$W/scenes.json" "story/published/$slug.json"
+          yt=$(node -p "const y=JSON.parse(require('fs').readFileSync(process.env.RUNNER_TEMP+'/yt.json','utf8')).youtube; y.url+(y.publishAt?' (public at '+y.publishAt+')':'')")
+          social=$(node -p "try{' | social: '+JSON.parse(require('fs').readFileSync(process.env.RUNNER_TEMP+'/meta.json','utf8')).summary}catch{''}")
+          git fetch -q origin main && git checkout -q origin/main -- automation/log.md automation/published.md
+          echo "$release | $slot | $slug | $(node -p "require('./$SPEC').deity") | $(node -p "require('./$SPEC').summary") ($(printf '%.0f' "$secs") s)" >> automation/log.md
+          echo "- $slug | youtube: $yt | story $slot, $(printf '%.0f' "$secs") s$social" >> automation/published.md
+          echo "- $yt$social" >> "$GITHUB_STEP_SUMMARY"
+          git config user.name "shyam-premi-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add automation/log.md automation/published.md "story/published/$slug.json"
+          git commit -qm "Story $slug scheduled for $release $publish_at"
+          ok=; for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && { ok=1; break; }; sleep 8; done
+          [ -n "$ok" ] || { echo "::error::$slug is uploaded but not recorded"; exit 1; }
+          bash scripts/ig-timer-start.sh || true
