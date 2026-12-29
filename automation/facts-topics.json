@@ -7963,6 +7963,64 @@
     "added": "2026-12-28"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-krishna-mitti-brahmand",
+   "p": 2,
+   "deity": "krishna",
+   "name": "Bal Krishna aur mitti",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Krishna ne mitti kyun khayi?",
+   "hook_hi": "कान्हा ने मिट्टी क्यों खाई?",
+   "angle": "Shrimad Bhagavata Purana, Dashama Skandha (adhyay 8): Bal Krishna ne mitti khayi, Yashoda ne mukh mein saara brahmand dekha; tell the lila as the text gives it, and the bhaav as the answer.",
+   "cite": {
+    "work": "TODO: verify (likely Shrimad Bhagavata Purana, Dashama Skandha, adhyay 8)",
+    "ref": "TODO: verify (mrittika-bhakshan lila)"
+   },
+   "sources": [],
+   "keywords": [
+    "krishna mitti",
+    "yashoda brahmand"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-29",
+    "refs": [
+     "https://www.youtube.com/shorts/77tRLWHGj_M"
+    ],
+    "added": "2026-12-29"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-ahilya-charan-shila",
+   "p": 2,
+   "deity": "ram",
+   "name": "Ram ke charan aur Ahilya",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "hook": "Ram ke charan lage, shila jaag uthi!",
+   "hook_hi": "राम के चरण लगे, शिला जाग उठी!",
+   "angle": "Valmiki Ramayana, Bala Kanda (sarga 48-49, Ahalya): Gautam ke shaap se shila bani Ahalya; Ram ke charan lagte hi woh jaag uthi; tell the lila as the text gives it, then the bhaav of kshama and seva.",
+   "cite": {
+    "work": "TODO: verify (likely Valmiki Ramayana, Bala Kanda, sarga 48-49)",
+    "ref": "TODO: verify (Ahalya uddhar)"
+   },
+   "sources": [],
+   "keywords": [
+    "ram charan",
+    "ahalya uddhar"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-29",
+    "refs": [
+     "https://www.youtube.com/shorts/xFm8lINrGcM"
+    ],
+    "added": "2026-12-29"
+   },
+   "status": "idea"
   }
  ]
 }
