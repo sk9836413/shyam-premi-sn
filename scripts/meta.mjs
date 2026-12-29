@@ -221,7 +221,7 @@ export function igSlots(day) {
   return [
     { key: 'darshan', at: at(6, 30 + (dayHash(`${day}m`) % 61)), kinds: ['darshanremix', 'owner', 'status', 'statusday'] },
     { key: 'tathya', at: at(12, dayHash(`${day}t`) % 61), kinds: ['facts'] },
-    { key: 'bhakt', at: at(19, dayHash(`${day}e`) % 91), kinds: ['leela', 'kahani', 'jab', 'chintu', 'kaka'] },
+    { key: 'bhakt', at: at(19, dayHash(`${day}e`) % 91), kinds: ['leela', 'raaz', 'kahani', 'jab', 'chintu', 'kaka'] },
   ];
 }
 /** The slot of a Short (its kind's slot on the day of `base`, epoch ms), at least 15 min after `now`; else null. */
@@ -270,7 +270,7 @@ export const igOriginalOnly = (now = Date.now()) => now >= IG_ORIGINAL_FROM && n
  * the flagged ones), one a day in the evening slot, and only a Short that passed the picture lock (scripts/picture-prints.mjs
  * leaves `picture_prints` in its spec; no lock, no Instagram).
  */
-export const IG_STORY_KINDS = new Set(['leela', 'kahani', 'jab', 'chintu', 'kaka']);
+export const IG_STORY_KINDS = new Set(['leela', 'raaz', 'kahani', 'jab', 'chintu', 'kaka']);
 export function igStoryOk(slug, spec = null) {
   if (!IG_STORY_KINDS.has(igKind(slug))) return false;
   let s = spec;
