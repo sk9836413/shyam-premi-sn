@@ -1,4 +1,5 @@
 // scripts/owner-footage.mjs + its upload-guard / fb.mjs / ai-disclosure rules. Run: node --test scripts/owner-footage.test.mjs
+import './old-plan.test-env.mjs';
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { SEND_LINE, assetName, buildSpec, checkSpec, loadPlan, nextClip, publishedClips, skipped } from './owner-footage.mjs';

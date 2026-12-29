@@ -1,5 +1,6 @@
 // scripts/resource-budget.mjs: the Workers AI neuron and Kaggle GPU guards for the 8-Shorts day (owner, 24 Nov 2026:
 // "8 ka limit rakho daily"). Run: node --test scripts/resource-budget.test.mjs
+import './old-plan.test-env.mjs';
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';

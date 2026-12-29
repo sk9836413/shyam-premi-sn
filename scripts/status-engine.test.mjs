@@ -1,5 +1,6 @@
 // scripts/status-engine.mjs: festival status variants, titles, de-dup, what the status job makes now, and that every
 // generated spec passes scripts/validate.mjs. Run: node --test scripts/status-engine.test.mjs
+import './old-plan.test-env.mjs';
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';

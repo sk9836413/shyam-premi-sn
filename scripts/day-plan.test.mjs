@@ -4,6 +4,7 @@
 // non-festival day at 06:00, facts at most 2 a week until the 25 Nov review, and the long slot without the plain katha
 // (mantra jaap / festival jukebox only).
 // Run: node --test scripts/day-plan.test.mjs
+import './old-plan.test-env.mjs';
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { decide } from './upload-guard.mjs';

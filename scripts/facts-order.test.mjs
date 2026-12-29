@@ -1,6 +1,7 @@
 // The order in which the facts job makes its Shorts (fix of 6 Dec 2026): the 6 Dec kahani Short was never made because
 // the fixed order jab -> facts -> kahani let a failed Ramayan Short take both facts-job runs of the day. Now a slot that
 // failed the pronunciation gate waits behind the fresh ones, then the earliest public time goes first.
+import './old-plan.test-env.mjs';
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';

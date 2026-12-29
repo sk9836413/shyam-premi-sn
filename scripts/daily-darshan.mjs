@@ -34,6 +34,7 @@
 //   node scripts/daily-darshan.mjs notice --line "..." [--key K]   one owner notice line into automation/growth.md
 //   node scripts/daily-darshan.mjs spec --slot S --day D --out <dir>/<slug>.json   the spec (picture paths relative to it)
 //   node scripts/daily-darshan.mjs plan [--from D] [--days N]   titles and pictures per day (dry overview)
+import { ONE_FROM } from './one-a-day.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -52,7 +53,7 @@ export const DAILY_DARSHAN_FROM = '2026-12-01';
 // day on no daily darshan Short and no special is made, catch-ups included, until the series are rebuilt with real
 // variety and the owner switches them back on (set it to '' then). dueSeries({ pausedFrom: '' }) ignores it (tests).
 // Off again since Plan A (below, owner 18 Dec 2026), whose picture rule makes nothing until fresh pictures exist.
-export const DAILY_DARSHAN_PAUSED_FROM = '';
+export const DAILY_DARSHAN_PAUSED_FROM = ONE_FROM; // one video a day (one-a-day.mjs)
 
 // PLAN A (owner, 18 Dec 2026: "Plan A: kam aur alag"), for days from PLAN_A_FROM:
 // - Fewer: Khatu Shyam ji ONE Short a day (shyamdaily, 06:30; shyamkripa / shyamvachan / shyamsandhya stop), Rani Sati

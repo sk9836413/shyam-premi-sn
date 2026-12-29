@@ -100,6 +100,7 @@ import { ramayanLogDates, seriesState } from './ramayan-series.mjs';
 import { KAHANI_AT, KAHANI_RANK, kahaniCandidate, kahaniLogDates, kahaniLongFor, kahaniShortsOf, seriesState as kahaniState, KATHA_ALT_AT } from './kahani-series.mjs';
 import { JAB_AT, JAB_RANK, jabCandidate, jabLogDates, seriesState as jabState } from './jab-series.mjs';
 import { CHARS, CHAR_SLOTS, charCandidate, charInputs } from './char-series.mjs';
+import { keepOne, ONE_FROM, oneADay } from './one-a-day.mjs';
 import { SAWAAL_AT, SAWAAL_ORDER, SAWAAL_RANK, sawaalCandidate, sawaalLogDates, seriesState as sawaalState } from './sawaal-series.mjs';
 
 const WEEKDAY = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
@@ -214,7 +215,7 @@ export function loadInputs(root = '.') {
   let factsReview = null;
   try { factsReview = JSON.parse(read(path.join(root, FACTS_REVIEW_FILE))); } catch { /* not reviewed yet */ }
   const seriesIn = allSeriesInputs(root, list, log);
-  return { ...seriesIn, festivals, festivalList: list, placements: placements(list), movies, kalyug: process.env.KALYUG === 'on', kalyugLogged, longs: longsOf(log), today: istToday(),
+  return { ...seriesIn, oneFrom: ONE_FROM, festivals, festivalList: list, placements: placements(list), movies, kalyug: process.env.KALYUG === 'on', kalyugLogged, longs: longsOf(log), today: istToday(),
     override, extraDay: (process.env.EXTRA_UPLOAD_DAY || '').trim(), mantras: loadMantras(root), facts: process.env.FACTS !== 'off', factsLogged, factsReview,
     ramayan: { ...seriesState(root), logged: ramayanLogged },
     kahani: { ...kahaniState(root), logged: kahaniLogDates(log), shorts: kahaniShortsOf(log) }, // Bhakt aur Bhagwan Ki Kahani (KAHANI=off pauses it)
@@ -441,6 +442,12 @@ export function planDay(date, inputs = {}) {
   } else noLong = longWhyNot(date, inputs);
   // time order (publish time; dawn uploads: 05:30 long, 05:45 bhajan, 06:00 day status; "on render, ~10:30" = 10:30)
   kept.sort((a, b) => minuteOf(a) - minuteOf(b) || ORDER[a.slot] - ORDER[b.slot]);
+  // One video a day (owner, 29 Dec 2026; one-a-day.mjs). inputs.oneFrom comes from loadInputs; hand-made test inputs leave it out.
+  if (oneADay(date, inputs.oneFrom || '')) {
+    const one = keepOne(kept);
+    dropped.push(...kept.filter((u) => !one.includes(u)).map((u) => u.slot));
+    kept.splice(0, kept.length, ...one);
+  }
   const type = movie ? 'movie' : fest ? 'festival' : kept.some((c) => c.slot === 'kalyug') ? 'kalyug' : 'normal';
   return { date, day: WEEKDAY[wd], type, festival: f?.name, uploads: kept.map(({ logged, ...u }) => ({ ...u, at: u.at || AT[u.slot] })), dropped,
     ...(noLong ? { noLong } : {}) };

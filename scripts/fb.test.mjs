@@ -1,6 +1,7 @@
 // Facebook reach plan (owner, 11 Nov 2026: monetization challenge): scripts/fb.mjs (plan, times, caption template),
 // the Facebook side of meta.mjs and photos.mjs, and scripts/fb-daily.mjs (insights progress, share kit rotation).
 // Run: node --test scripts/fb.test.mjs
+import './old-plan.test-env.mjs';
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';

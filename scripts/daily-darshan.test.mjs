@@ -1,4 +1,5 @@
 // scripts/daily-darshan.mjs: the three daily darshan series (owner, 30 Nov 2026). Run: node --test scripts/daily-darshan.test.mjs
+import './old-plan.test-env.mjs';
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';

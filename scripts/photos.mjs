@@ -45,6 +45,7 @@ import { cardHtml, imageSize, renderCards } from './photo-cards.mjs';
 import { photosFor, FOOTAGE } from './real-photos.mjs';
 import { KHATU_DARSHAN_PROMPT, KHATU_PLACE_CLAIM, SHYAM_REAL_SLUG, focusCss, shyamStills } from './shyam-darshan.mjs';
 import { usedPictures } from './daily-darshan.mjs';
+import { oneADay } from './one-a-day.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const STATE = path.join(ROOT, 'automation', 'photos');
@@ -107,6 +108,7 @@ export const enabledSlots = (v = process.env.PHOTO_SLOTS) => {
 };
 
 export function slotsToBuild(date, now = Date.now(), done = []) {
+  if (oneADay(date)) return []; // photo posts stopped with the mass production (owner, 29 Dec 2026; one-a-day.mjs)
   return SLOTS.filter((s) => enabledSlots().includes(s.n) && !done.includes(s.n))
     .filter((s) => istAt(date, s.ig) >= now - IG_EARLY || (s.fb && istAt(date, s.fb) >= now + FB_LEAD))
     .map((s) => s.n);

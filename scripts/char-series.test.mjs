@@ -1,5 +1,6 @@
 // Tests of the two recurring character series (scripts/char-series.mjs, scripts/char-rules.mjs; STORY.md section 16;
 // owner, 11 Dec 2026: "Dono bna do 2 video kar do").
+import './old-plan.test-env.mjs';
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { CHAR_FROM, CHAR_SLOTS, CHARS, charBrief, charCandidate, checkSeries, KICKER, LOOKS, loadSeries, nextItem, seriesState } from './char-series.mjs';

@@ -2,6 +2,7 @@
 // which Saturday tells which item (scripts/kahani-series.mjs kahaniLongFor, scripts/day-plan.mjs) and the long-video
 // rules of the episode (scripts/kahani-rules.mjs checkKahaniLong + scripts/validate.mjs sizes).
 //   node --test scripts/kahani-long.test.mjs
+import './old-plan.test-env.mjs';
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';

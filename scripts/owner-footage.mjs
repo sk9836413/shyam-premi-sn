@@ -26,6 +26,7 @@ import { aiDisclosure } from './ai-disclosure.mjs';
 import { checkFbCaption } from './fb.mjs';
 import { thirdPartyNames } from './bhakti-seo.mjs';
 import { loadLibrary } from '../music/engine.mjs';
+import { ONE_FROM, oneADay } from './one-a-day.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const PLAN_FILE = path.join(ROOT, 'automation', 'owner-footage.json');
@@ -61,7 +62,8 @@ export function publishedClips(plan, { log = '', pub = '' } = {}) {
  * The clip due on `day`: the first clip in plan order that is not published, not skipped and (with `assets`) uploaded to
  * the release. Nothing before plan.start (except plan.first's own day), nothing when the day already has its owner Short.
  */
-export function nextClip(plan, { day, log = '', pub = '', skip = '', assets = null, now = Date.now() } = {}) {
+export function nextClip(plan, { day, log = '', pub = '', skip = '', assets = null, now = Date.now(), oneFrom = '' } = {}) {
+  if (oneADay(day, oneFrom)) return { go: false, reason: `one video a day since ${oneFrom}: the owner-footage lane is stopped (scripts/one-a-day.mjs)` };
   if (new RegExp(`^${day} \\| owner \\|`, 'm').test(log)) return { go: false, reason: `${day} already has its owner-footage Short (log.md)` };
   if (new RegExp(`^- ${day}-owner-\\S+ \\| youtube: https?:`, 'm').test(pub)) return { go: false, reason: `${day} already has its owner-footage Short (published.md)` };
   const first = plan.first && plan.first.day === day ? plan.first.clip : null;
@@ -257,7 +259,7 @@ async function main() {
   if (cmd === 'next') {
     const now = opt('--now') ? Date.parse(opt('--now')) : Date.now();
     const assets = opt('--assets') !== undefined ? String(opt('--assets')).split(',').map((s) => s.trim()).filter(Boolean) : null;
-    return nextClip(plan, { day: opt('--day') || istDate(now), log: read(path.join(ROOT, 'automation', 'log.md')), pub: read(path.join(ROOT, 'automation', 'published.md')), skip: read(SKIP_FILE), assets, now });
+    return nextClip(plan, { day: opt('--day') || istDate(now), log: read(path.join(ROOT, 'automation', 'log.md')), pub: read(path.join(ROOT, 'automation', 'published.md')), skip: read(SKIP_FILE), oneFrom: ONE_FROM, assets, now });
   }
   if (cmd === 'opening') {
     const c = loadPlan().clips.find((x) => x.id === opt('--clip'));

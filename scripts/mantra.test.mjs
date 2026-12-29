@@ -1,5 +1,6 @@
 // Weekly mantra-jaap long video (automation/mantras.json, scripts/mantra.mjs, music/mantra-takes.mjs,
 // scripts/mantra-long.mjs). Run: node --test scripts/mantra.test.mjs
+import './old-plan.test-env.mjs';
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';

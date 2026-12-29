@@ -2,6 +2,7 @@
 // file, the spec rules, the day plan (Kailash / POV retired after 6 Dec 2026) and the facts job's choice of what to make
 // (scripts/jab-series.mjs, scripts/jab-rules.mjs, scripts/series-plan.mjs, scripts/facts.mjs).
 //   node --test scripts/jab-series.test.mjs
+import './old-plan.test-env.mjs';
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';

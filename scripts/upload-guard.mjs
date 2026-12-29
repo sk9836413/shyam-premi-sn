@@ -35,6 +35,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { isKatha } from './kahani-series.mjs';
+import { ONE_FROM, ONE_SLOTS, oneADay } from './one-a-day.mjs';
 import { CHAR_FROM, CHAR_SLOTS } from './char-series.mjs';
 
 export const CLAIM_TTL_MS = 2 * 3600e3;
@@ -90,7 +91,7 @@ const kindLabel = (kind) => (kind === 'long' ? 'long video' : kind === 'owner' ?
 const esc = (s) => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 /** Pure decision from the two files' text (unit-tested). */
-export function decide({ log = '', pub = '', day, slot, slug, run, now = Date.now(), ttl = CLAIM_TTL_MS, cap = dailyCap(day), longCap = LONG_CAP, ownerCap = OWNER_CAP, darshanCap = DARSHAN_CAP }) {
+export function decide({ log = '', pub = '', day, slot, slug, run, now = Date.now(), ttl = CLAIM_TTL_MS, cap = dailyCap(day), longCap = LONG_CAP, ownerCap = OWNER_CAP, darshanCap = DARSHAN_CAP, oneFrom = '' }) {
   // A REMAKE (2 Dec 2026: Ramayan Tathya 5 was uploaded with no pictures and taken back before it went public): an upload
   // marked "- <slug> | withheld: ..." frees its slot and its slug, so the same Short can be made again (same slug and
   // slot; the old video stays private and renamed). Any other upload still blocks them.
@@ -114,6 +115,13 @@ export function decide({ log = '', pub = '', day, slot, slug, run, now = Date.no
     if (key.startsWith(`${day} `) && !withheld(pub).has(s)) done.set(s, key.slice(day.length + 1)); // another slot of the day, uploading right now
   }
   // Daily cap per kind (scripts/day-plan.mjs): at most `cap` Shorts and `longCap` long videos go public per IST date.
+  // One video a day in all (owner, 29 Dec 2026; one-a-day.mjs): only the festival status or the story, and only once.
+  if (oneADay(day, oneFrom)) {
+    if (!ONE_SLOTS.includes(slot)) return { go: false, cap: true, reason: `one video a day since ${oneFrom}: the ${slot} slot is stopped (scripts/one-a-day.mjs)` };
+    const other = [...done].filter(([s, sl]) => s !== slug && ONE_SLOTS.includes(sl));
+    if (other.length) return { go: false, cap: true, reason: `one video a day: ${day} already has ${other[0][0]}` };
+    return { go: true };
+  }
   const kind = kindOf(slot, day);
   const max = kind === 'long' ? longCap : kind === 'owner' ? ownerCap : kind === VICHAR_SLOT ? VICHAR_CAP : kind === 'katha' ? KATHA_CAP : CHAR_SLOTS.includes(kind) ? CHAR_CAP
     : DARSHAN_SLOTS.includes(kind) ? darshanCap : cap;
@@ -233,7 +241,7 @@ function main() {
     }
   }
   const cap = shortsCap(day);
-  const check = () => decide({ log: show('automation/log.md'), pub: show('automation/published.md'), day, slot, slug, run, cap });
+  const check = () => decide({ log: show('automation/log.md'), pub: show('automation/published.md'), day, slot, slug, run, cap, oneFrom: ONE_FROM });
   try {
     const r = pushLine(claimLine({ day, slot, slug, run }), `Claim ${day} ${slot}: ${slug}`, check);
     if (r.go) return { go: true, claimed: `${day} ${slot}`, slug, run };

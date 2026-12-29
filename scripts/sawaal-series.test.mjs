@@ -1,6 +1,7 @@
 // Bhakt ka Sawaal (owner, 9 Dec 2026; STORY.md section 15): the bank, the spec built from it, its rules, the day plan,
 // the facts job and the Whisper name gate.
 //   node --test scripts/sawaal-series.test.mjs
+import './old-plan.test-env.mjs';
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';

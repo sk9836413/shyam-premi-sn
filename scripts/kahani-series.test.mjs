@@ -1,6 +1,7 @@
 // "Bhakt aur Bhagwan Ki Kahani" (owner, 4 Dec 2026; STORY.md section 13): the series file, the spec rules, the day plan
 // and the facts job's choice of what to make (scripts/kahani-series.mjs, scripts/kahani-rules.mjs, scripts/facts.mjs).
 //   node --test scripts/kahani-series.test.mjs
+import './old-plan.test-env.mjs';
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
