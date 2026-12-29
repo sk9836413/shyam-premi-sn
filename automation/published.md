@@ -1080,3 +1080,4 @@
 - 2026-12-29-darshanremix-shyam-dadi-darshan | claim: 2026-12-29 darshanremix by run 52302959991.1 at 2026-12-28T13:36:07.876Z
 - 2026-12-29-darshanremix-shyam-dadi-darshan | youtube: https://youtube.com/shorts/vW-HoTZhIV0 (public at 2026-12-29T01:00:00.000Z) | daily darshan Short (darshanremix), made 28 Dec 19:06 IST | social: fb: skipped (not in the Facebook plan) | ig: skipped (paused by the owner on 24 Dec 2026: only the owner's real footage (no Shivling clip) and the story series without a repeated picture go to Instagram)
 - 2026-12-29-leela-01-sheesh-daan | claim: 2026-12-29 leela by run 52490795964.1 at 2026-12-29T09:35:10.804Z
+- 2026-12-29-leela-01-sheesh-daan | youtube: https://youtube.com/shorts/U44u-if469A (public at 2026-12-29T13:30:00.000Z) | story leela, 48 s | social: fb: https://www.facebook.com/reel/2305854843309847 (scheduled 2026-12-29T13:30:00.000Z) | ig: pending 2026-12-29T14:30:00.000Z

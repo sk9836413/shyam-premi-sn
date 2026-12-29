@@ -1,0 +1,112 @@
+{
+  "format": "facts",
+  "variant": "leela",
+  "slot": "leela",
+  "art": "3d",
+  "release": "2026-12-29",
+  "publish_at": "19:00",
+  "topic": "leela-01-sheesh-daan",
+  "slug": "2026-12-29-leela-01-sheesh-daan",
+  "title": "Leele Ghode Ki Zubaani",
+  "kicker": "Bhaag 1",
+  "playlist": "Leele Ghode Ki Zubaani",
+  "voice": "hm_omega",
+  "gemini_voice": "leela",
+  "signoff": "Jai Shree Shyam",
+  "bed": "devotional",
+  "style": "polished 3D animated family film of our own design, expressive characters with big warm eyes, cinematic golden light, rich Indian colours",
+  "hook": "Khatu Shyam ke ghode ki zubaani",
+  "cover": "लीले घोड़े की ज़ुबानी",
+  "poster": "मैंने वो शीश दान अपनी आँखों से देखा!",
+  "deity": "Khatu Shyam ji (Barbarik)",
+  "youtube_title": "Khatu Shyam ka Ghoda Bola: Sheesh Kyun Diya?! | लीले घोड़े की ज़ुबानी #Shorts",
+  "scenes": [
+    {
+      "tts": "मैं उस वीर का घोड़ा हूँ... जिसने हँसते-हँसते अपना शीश दे दिया!",
+      "sub": "Main us veer ka ghoda hoon, jisne hanste hanste apna sheesh de diya!",
+      "prompt": "extreme close-up of the same sky-blue horse as in the reference picture (bright sky-blue coat, white mane, golden bridle, marigold garland), face filling the upper half of the picture, looking straight at the camera with big kind eyes, golden sunrise behind, mane in the wind, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The sky-blue horse blinks, turns its head slightly and speaks to the camera, mouth and jaw moving naturally, ears flicking, white mane blowing in the wind; slow push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    },
+    {
+      "tts": "मेरा नाम लीला है। मेरे स्वामी बर्बरीक के पास बस तीन बाण थे।",
+      "sub": "Mera naam Leela hai. Mere swami Barbarik ke paas bas teen baan the.",
+      "prompt": "the same young warrior Barbarik as in the reference picture (clean-shaven teenage prince, golden crown, silver armour, saffron dhoti) riding the same sky-blue horse as in the reference picture (bright sky-blue coat, white mane, golden bridle, marigold garland) at a full gallop towards the camera through a green valley, three arrows in his quiver, dust and golden light, low angle, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The sky-blue horse gallops towards the camera with full natural leg movement, mane and saffron cloth streaming, dust flying; the camera pulls back in front of them. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text",
+      "clip_end": 5
+    },
+    {
+      "tts": "रास्ते में एक ब्राह्मण मिले। बोले, एक ही बाण से इस पीपल के सारे पत्ते बींध दो!",
+      "sub": "Raaste mein ek brahmin mile. Bole, ek hi baan se is peepal ke saare patte beendh do!",
+      "prompt": "under a huge peepal tree an elderly brahmin with a long white beard and white dhoti points up at the leaves with one hand, the same young warrior Barbarik as in the reference picture (clean-shaven teenage prince, golden crown, silver armour, saffron dhoti) looks up beside the same sky-blue horse as in the reference picture (bright sky-blue coat, white mane, golden bridle, marigold garland), tall trunk and green leaves filling the top, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The old brahmin raises his arm and points up, the young warrior looks up at the leaves, the blue horse tilts its head and flicks its ears, leaves flutter in the wind; the camera tilts up slowly. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    },
+    {
+      "tts": "बाण चला... और सीधा उन ब्राह्मण के पैर पर जाकर रुक गया! एक पत्ता वहीं छिपा था।",
+      "sub": "Baan chala... aur seedha un brahmin ke pair par jaakar ruk gaya! Ek patta wahin chhipa tha.",
+      "prompt": "low angle at ground level in a sunlit forest: one long glowing golden arrow with a bright metal tip hangs in the air pointing down at the bare foot of an old Indian sage in a simple wooden padukas sandal, the hem of his white cotton dhoti and his bare ankle above it, one green heart-shaped peepal leaf sticks out from under the foot, no trousers, no boots, no lamps, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The camera glides slowly towards the foot. The foot stays flat and still on the wooden sandal, the golden arrow hangs still in the air and shimmers softly, sunbeams and tiny dust motes drift, the white cloth and the fern leaves sway a little in the breeze. 3D animated family film, one continuous shot, gentle realistic movement, stable shapes, no text, no symbols",
+      "seed": 2412
+    },
+    {
+      "tts": "मैं समझ गया... ये तो स्वयं श्री कृष्ण हैं!",
+      "sub": "Main samajh gaya... ye to swayam Shri Krishna hain!",
+      "prompt": "Lord Shri Krishna as a handsome young man of about twenty, clearly male: broad shoulders, strong bare flat male chest with only a flower garland, gold necklaces and a yellow uttariya scarf over one shoulder, no blouse, no saree, clean-shaven face without any beard or moustache, dark blue skin, shoulder-length black curly hair, golden mukut crown with one peacock feather, yellow pitambar dhoti tied at the waist down to the ankles, a bamboo flute held at his side, one hand raised in blessing, standing in a burst of golden light under a peepal tree with a calm gentle smile; the same sky-blue horse as in the reference picture bows its head before him, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "Golden light swirls and grows around Shri Krishna, his yellow scarf and peacock feather move in the breeze, he smiles gently and strokes the blue horse's head, the horse nods softly and closes its eyes; slow push-in. 3D animated family film, one continuous shot, stable calm face, natural weight, no text"
+    },
+    {
+      "tts": "कृष्ण ने दान में शीश माँगा। मेरे स्वामी मुस्कुराए... और दे दिया।",
+      "sub": "Krishna ne daan mein sheesh maanga. Mere swami muskuraye... aur de diya.",
+      "prompt": "the same young warrior Barbarik as in the reference picture (clean-shaven teenage prince, golden crown, silver armour, saffron dhoti) on his knees with both palms pressed together in front of his chest in prayer, eyes closed, a calm smile, a tall pillar of golden divine light rising before him at sunset, the same sky-blue horse as in the reference picture (bright sky-blue coat, white mane, golden bridle, marigold garland) standing behind with a tear on its cheek, no weapon in the hands, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The young warrior slowly bows his head with joined palms and a calm smile, golden light rises and wraps around him, his cloth moves softly, the blue horse behind lowers its head and a tear rolls down; slow push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    },
+    {
+      "tts": "तभी से दुनिया उन्हें पुकारती है... हारे का सहारा, बाबा श्याम!",
+      "sub": "Tabhi se duniya unhe pukarti hai... haare ka sahara, Baba Shyam!",
+      "prompt": "the same sky-blue horse as in the reference picture (bright sky-blue coat, white mane, golden bridle, marigold garland) standing proudly on a hill at dawn, full body, below it a white marble Rajasthani temple with tall shikhara, saffron flags and countless small diyas, wide sky with the rising sun, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The sky-blue horse stands proudly on the hill and slowly turns its head towards the temple, its white mane and tail stream in the wind, the saffron flags wave, the diyas flicker, clouds drift slowly in the clear empty sky; the camera rises slowly. 3D animated family film, one continuous shot, gentle realistic movement, stable shapes, no text, no symbols",
+      "seed": 2413
+    },
+    {
+      "endcard": true,
+      "tts": "जय श्री श्याम!",
+      "sub": "Jai Shree Shyam!"
+    }
+  ],
+  "full_frame": true,
+  "animate_settings": {
+    "width": 576,
+    "height": 1024,
+    "max_minutes": 170,
+    "out_size": [
+      1920,
+      1080
+    ]
+  },
+  "series": "leela",
+  "summary": "Leele Ghode Ki Zubaani 1: Khatu Shyam ji ka leela ghoda Barbarik ke teen baan aur sheesh daan ki katha sunata hai (lok katha)",
+  "source": "Khatu Shyam ji ki prachalit lok katha",
+  "youtube_description": "Khatu Shyam ji ke leele ghode ki zubaani: mere swami Barbarik ne hanste hanste apna sheesh kyun de diya?\nTeen baan, ek peepal ka ped aur ek anjaan brahmin... phir jo hua, wahi hai sheesh daan ki katha.\nखाटू श्याम जी के लीले घोड़े की ज़ुबानी: बर्बरीक के शीश दान की कथा।\nYe katha lok parampara mein aise hi sunai jaati hai.\nChitra AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAgli kahani ke liye Subscribe karein. Jai Shree Shyam 🙏\n#bhakti #kahani #khatushyam #barbarik",
+  "youtube_tags": "khatu shyam ki kahani, खाटू श्याम की कहानी, barbarik sheesh daan, बर्बरीक शीश दान, khatu shyam ka ghoda, लीला घोड़ा, leele ghode ki zubaani, teen baan dhari, हारे का सहारा, khatu shyam katha, bhakti kahani, 3d bhakti kahani",
+  "instagram_caption": "Khatu Shyam ji ka leela ghoda bola: mere swami ne hanste hanste apna sheesh kyun de diya? Teen baan, ek peepal aur ek anjaan brahmin ki katha.\nYe katha lok parampara mein aise hi sunai jaati hai.\nAapko is katha ka kaunsa pal sabse zyada chhoo gaya?\nJai Shree Shyam 🙏\n#KhatuShyam #Barbarik #SheeshDaan #BhaktiKahani",
+  "facebook_caption": "जय श्री श्याम 🙏 खाटू श्याम जी के लीले घोड़े की ज़ुबानी: मेरे स्वामी ने हँसते-हँसते अपना शीश क्यों दे दिया?\nयह कथा लोक परंपरा में ऐसे ही सुनाई जाती है। आपको कौन सा पल सबसे ज़्यादा छू गया?\n#KhatuShyam #JaiShreeShyam #SheeshDaan",
+  "picture_prints": [
+    "06561ccc68c2a881",
+    "272396b274e2a891",
+    "619c8cc6a69039e5",
+    "92218d3830b67a1a",
+    "3825ad3a32bb7a98",
+    "030b070f4d8ba7c0",
+    "0b0b3307c1df5fd0",
+    "55333773333d5b2b",
+    "0f0f0b8fc771911c",
+    "0f0f0f53c759d014",
+    "3c172c32bf1f674b"
+  ]
+}
