@@ -50,6 +50,8 @@ jobs:
           f=$(find "$RUNNER_TEMP/in" -path '*out/*' -name '*.mp4' ! -name '*loop*' | head -1); [ -s "$f" ] || { echo "::error::no video"; exit 1; }
           mkdir -p "$W/out/small" "$W/voices" && cp "$f" "$W/out/v.mp4"
           s=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$W/out/v.mp4"); echo "secs=$s" >> "$GITHUB_ENV"
+          # 29 Dec 2026: one line of a narrator take hung for 42 s; a story Short is 15-60 s
+          node -e "process.exit($s >= 15 && $s <= 60 ? 0 : 1)" || { echo "::error::$s s: a story Short is 15-60 s (a narrator line may have hung)"; exit 1; }
           echo "- Video: $(basename "$f"), $s s" >> "$GITHUB_STEP_SUMMARY"
       # The finished sound is checked itself: Whisper hears the whole video, its words are laid on the scenes in order, then
       # the usual gate (names right, error rate) decides.

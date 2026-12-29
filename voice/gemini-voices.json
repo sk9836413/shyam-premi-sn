@@ -85,6 +85,7 @@
       "style": "Say in Hindi in a calm, gentle, deeply loving and reassuring male voice: unhurried, warm, with a soft smile"
     },
     "leela": {
+      "model": "gemini-3.1-flash-tts-preview",
       "voice": "Achird",
       "style": "Say in Hindi, as a wise old companion telling what he saw with his own eyes: a warm, rich film storyteller, close to the listener. Proud at the start, a hush for the secret, a slight tremble at the sacrifice, strong and joyful at the end; natural pauses, real feeling, never like reading",
       "mix": [
