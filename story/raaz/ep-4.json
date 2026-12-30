@@ -39,7 +39,7 @@
     {
       "tts": "सामने विट्ठल जी... मुस्कुरा रहे थे।",
       "sub": "Saamne Vitthal ji... muskura rahe the.",
-      "prompt": "inside the lamp-lit temple sanctum: Lord Vitthal of Pandharpur as a sacred black stone murti: very dark complexion, tall conical crown, fish-shaped earrings, tulsi garland, yellow silk pitambar, both hands on his hips, feet together standing on a single brick, serene dignified face with a gentle loving smile, soft golden divine light around him, marigold flowers and glowing diyas at his feet, no text, no letters",
+      "prompt": "inside the lamp-lit temple sanctum: the same sacred black stone murti of Lord Vitthal as in the reference picture (same dark face, same dark carved crown, same marigold and tulsi garlands, same yellow silk pitambar, both hands on his hips, feet together on the same brick altar) with a gentle loving smile, soft golden divine light around him, marigold flowers and glowing diyas at his feet, no text, no letters",
       "animate": "lively natural movement of the characters",
       "motion_prompt": "The murti stays still with a gentle loving smile while soft golden light around it slowly and evenly grows warmer, thin incense smoke drifts upwards. Very slow push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
     },
@@ -53,7 +53,7 @@
     {
       "tts": "कहते हैं, भगवान भोग नहीं, भाव देखते हैं।",
       "sub": "Kehte hain, bhagwan bhog nahi, bhaav dekhte hain.",
-      "prompt": "inside the lamp-lit temple sanctum seen from behind: the same father as in the reference picture (black moustache and beard, white Maharashtrian turban, cream kurta, maroon shoulder cloth) and the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) sit side by side with joined palms before Lord Vitthal of Pandharpur as a sacred black stone murti: very dark complexion, tall conical crown, fish-shaped earrings, tulsi garland, yellow silk pitambar, both hands on his hips, feet together standing on a single brick, serene dignified face, soft golden light, marigold flowers and diyas, everyone barefoot in the temple, no text, no letters",
+      "prompt": "inside the lamp-lit temple sanctum seen from behind: the same father as in the reference picture (black moustache and beard, white Maharashtrian turban, cream kurta, maroon shoulder cloth) and the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) sit side by side with joined palms before the same sacred black stone murti of Lord Vitthal as in the reference picture (same dark face, same dark carved crown, same marigold and tulsi garlands, same yellow silk pitambar, both hands on his hips, feet together on the same brick altar), soft golden light, marigold flowers and diyas, everyone barefoot in the temple, no text, no letters",
       "animate": "lively natural movement of the characters",
       "motion_prompt": "The father and the boy bow their heads together with joined palms, then look up. The murti stays perfectly still, soft warm light glows steadily. Slow push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
     },
