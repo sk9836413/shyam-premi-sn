@@ -34,7 +34,7 @@
       "sub": "Pitaji bole, murat doodh nahi peeti beta.",
       "prompt": "inside a small stone temple lit by oil lamps, the same father as in the reference picture (black moustache and beard, white Maharashtrian turban, cream kurta, maroon shoulder cloth) kneels beside the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) with a kind hand on the boy's shoulder, a round brass bowl full of white milk on the floor in front of them, everyone barefoot in the temple, no text, no letters",
       "animate": "lively natural movement of the characters",
-      "motion_prompt": "The father gently shakes his head and pats the boy's shoulder, the boy looks up at him in disbelief. The bowl stays still. The camera does not move. Nothing new enters the picture. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+      "motion_prompt": "The father speaks softly and slowly shakes his head. His near hand rests on his own knee the whole time and never lifts, his other arm stays around the boy's back; his hands never go near the boy's neck, chest or face. The boy looks up at him in disbelief and blinks. The bowl stays still. The camera does not move. Nothing new enters the picture. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
     },
     {
       "tts": "नामदेव रो पड़ा... मैं झूठ नहीं बोलता!",
@@ -48,7 +48,7 @@
       "sub": "Aur usne Vitthal ji ke charan pakad liye.",
       "prompt": "inside a small ancient stone temple sanctum, lit only by small clay diyas with real flames, plain stone walls, seen from the side: the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) kneels at a low brick altar, bows deeply and holds the two feet of the murti with both small hands, his forehead resting on the feet, eyes closed; above him stands the same sacred black stone murti of Lord Vitthal as in the reference picture (same dark carved crown, same marigold and tulsi garlands, same long yellow silk pitambar down to the ankles, both hands on his hips, feet together on the same brick altar), the murti's face calm and divine with a gentle serene closed-lip smile and relaxed brows, marigold flowers around, everyone barefoot in the temple, no text, no letters",
       "animate": "lively natural movement of the characters",
-      "motion_prompt": "The boy bows down and rests his forehead at the feet of the murti, his shoulders move with a soft breath. The murti stays perfectly still. The murti is solid stone: its face, eyes and body never move and never blink. Nothing new enters the picture. Slow gentle push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+      "motion_prompt": "The boy stays bowed low the whole time with his eyes closed, he bends a little deeper towards the feet of the murti and his shoulders move with a soft crying breath; he never lifts his head and never looks up. His hands stay where they are. The murti stays perfectly still. The murti is solid stone: its face, eyes and body never move and never blink. Nothing new enters the picture. Slow gentle push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
     },
     {
       "tts": "तभी... पूरा मंदिर रोशनी से भर गया!",
