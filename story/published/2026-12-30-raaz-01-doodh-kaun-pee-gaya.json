@@ -1,0 +1,93 @@
+{
+  "format": "facts",
+  "variant": "raaz",
+  "slot": "raaz",
+  "art": "3d",
+  "release": "2026-12-30",
+  "publish_at": "19:30",
+  "topic": "raaz-01-doodh",
+  "slug": "2026-12-30-raaz-01-doodh-kaun-pee-gaya",
+  "title": "Doodh Kaun Pee Gaya?",
+  "kicker": "Bhaag 1/4",
+  "playlist": "Bhakti Ka Raaz",
+  "voice": "hm_omega",
+  "gemini_voice": "leela",
+  "signoff": "",
+  "bed": "devotional",
+  "style": "polished 3D animated family film of our own design, expressive characters with big warm eyes, cinematic golden light, rich Indian colours, devotional and dignified",
+  "hook": "Band mandir mein doodh kaun pee gaya?",
+  "cover": "दूध कौन पी गया?",
+  "poster": "बंद मंदिर में दूध कौन पी गया?!",
+  "deity": "Vitthal ji (Sant Namdev)",
+  "youtube_title": "Band Mandir me Doodh Kaun Pee Gaya?! | संत नामदेव की कथा | Bhaag 1 #Shorts",
+  "source": "Varkari sant parampara ki prachalit katha (Sant Namdev aur Vitthal ji ka doodh)",
+  "scenes": [
+    {
+      "tts": "बंद मंदिर में... दूध कौन पी गया?!",
+      "sub": "Band mandir mein... doodh kaun pee gaya?!",
+      "prompt": "close-up inside a small stone temple lit by oil lamps: the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace), mouth open and eyes wide in amazement, holding a round brass bowl upside down in both hands above his chest, its shiny dry brass bottom facing up, nothing inside it and nothing falling out, closed carved wooden temple doors behind him, everyone barefoot in the temple, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The little boy holds the empty brass bowl still in both hands, blinks, looks down at it, then looks up at the camera with wide amazed eyes and shakes his head slowly. The bowl stays empty and dry. The small wall lamps far behind him glow steadily. Steady camera with a very gentle push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    },
+    {
+      "tts": "पिताजी गाँव से बाहर गए... और पूजा नन्हे नामदेव को सौंप गए।",
+      "sub": "Pitaji gaon se bahar gaye... aur pooja nanhe Namdev ko saunp gaye.",
+      "prompt": "in the courtyard of a Maharashtrian village house at sunrise, the same father as in the reference picture (black moustache, white Maharashtrian turban, cream kurta, maroon shoulder cloth) with a cloth travel bag on his shoulder bends down and hands a round brass bowl full of white milk to the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace), no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The father bends down, places the bowl of milk in the boy's hands and pats his head, the boy nods proudly; warm morning light, slow sideways camera move. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    },
+    {
+      "tts": "विट्ठल जी, पी लीजिए ना... नहीं तो मैं भी भूखा रहूँगा!",
+      "sub": "Vitthal ji, pee lijiye na... nahi to main bhi bhookha rahunga!",
+      "prompt": "inside the lamp-lit temple sanctum, the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) kneels and holds up a round brass bowl full of white milk with both hands towards Lord Vitthal of Pandharpur as a sacred black stone murti: very dark complexion, tall conical crown, fish-shaped earrings, tulsi garland, yellow silk pitambar, both hands on his hips, feet together standing on a single brick, serene dignified face, marigold flowers and glowing diyas around, everyone barefoot in the temple, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The kneeling boy lifts the bowl a little higher and pleads sweetly, speaking, his eyes moist, the diya flames sway; the murti stays perfectly still; slow push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    },
+    {
+      "tts": "उसने आँखें मूँद लीं... और मंदिर रोशनी से भर गया।",
+      "sub": "Usne aankhein moond li... aur mandir roshni se bhar gaya.",
+      "prompt": "the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) sits with eyes closed and palms joined in prayer, a round brass bowl full of white milk on the stone floor in front of him, golden divine light pouring over him from the side, floating golden dust, everyone barefoot in the temple, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The boy sits still with closed eyes and joined palms, breathing softly, a small peaceful smile. A soft warm beam of light from above slowly gets brighter and gently lights his face and the wall behind him, smooth and even. The bowl of milk stays still on the floor. Slow push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    },
+    {
+      "tts": "आँखें खोलीं... तो कटोरा ख़ाली!",
+      "sub": "Aankhein kholi... to katora khaali!",
+      "prompt": "the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) on the temple floor leans forward with both hands on his cheeks in joyful surprise, looking down at a round brass bowl that is completely empty in front of him, glowing diyas around, soft golden light, everyone barefoot in the temple, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The boy looks down at the empty bowl with both hands on his cheeks, blinks twice, then breaks into a joyful smile and lifts his shoulders in surprise. The bowl stays still and empty on the floor in the same place. The camera does not move. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    },
+    {
+      "tts": "पिताजी लौटे, तो माने ही नहीं। बोले, सच बताओ नामदेव...",
+      "sub": "Pitaji laute, to maane hi nahi. Bole, sach batao Namdev...",
+      "prompt": "inside the same small stone temple lit by oil lamps, the same father as in the reference picture (black moustache, white Maharashtrian turban, cream kurta, maroon shoulder cloth) kneels beside the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) with a raised doubtful eyebrow and points at a round brass bowl that is completely empty in the boy's hands, closed carved wooden temple doors behind them, everyone barefoot in the temple, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The father raises an eyebrow, tilts his head and points kindly at the empty brass bowl, the boy looks at the bowl and then up at his father. The boy keeps holding the bowl still in the same place, it stays empty. The camera does not move. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    }
+  ],
+  "full_frame": true,
+  "animate_settings": {
+    "width": 576,
+    "height": 1024,
+    "max_minutes": 170,
+    "out_size": [
+      1920,
+      1080
+    ]
+  },
+  "series": "raaz",
+  "summary": "Bhakti Ka Raaz, Sant Namdev 1/4: band mandir mein Vitthal ji ko chadhaya doodh kaun pee gaya, pitaji maante nahi (sant katha)",
+  "youtube_description": "Nanhe Namdev ne Vitthal ji ko doodh chadhaya, aankhein moondi... aur katora khaali! Par pitaji maane hi nahi.\nAb sach saamne kaise aayega? Yeh 4 bhaag ki katha hai, agla bhaag jald.\nसंत नामदेव और विट्ठल जी की कथा: बंद मंदिर में दूध कौन पी गया?\nYeh katha Varkari sant parampara mein aise hi sunai jaati hai.\nChitra aur video AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAgla bhaag dekhne ke liye Subscribe karein. Jai Shree Shyam 🙏\n#bhakti #kahani #santnamdev #vitthal",
+  "youtube_tags": "sant namdev ki kahani, संत नामदेव की कथा, namdev vitthal doodh, विट्ठल जी की कथा, vitthal ki kahani, pandharpur vitthal, bhakt namdev, नामदेव महाराज, bhakti kahani, 3d bhakti kahani, bhagwan ki kahani, doodh kaun pee gaya",
+  "instagram_caption": "Band mandir mein doodh kaun pee gaya?! Nanhe Namdev ne aankhein kholi to katora khaali tha... par pitaji maane hi nahi. (Bhaag 1/4)\nYeh katha Varkari sant parampara mein aise hi sunai jaati hai.\nAap hote to Namdev ki baat maante?\nJai Shree Shyam 🙏\n#SantNamdev #Vitthal #BhaktiKahani #Pandharpur",
+  "facebook_caption": "जय श्री श्याम 🙏 नन्हे नामदेव ने आँखें खोलीं तो कटोरा ख़ाली था... बंद मंदिर में दूध कौन पी गया?\nपिताजी तो माने ही नहीं। यह कथा वारकरी संत परंपरा में ऐसे ही सुनाई जाती है (भाग 1/4)। आप होते तो नामदेव की बात मानते?\n#SantNamdev #Vitthal #BhaktiKahani",
+  "picture_prints": [
+    "ab8ccece1f9e1f96",
+    "072b0f353367e43e",
+    "2ce4e4e6a7b89a89",
+    "60c0c48486238d61",
+    "a080848ca6239de1",
+    "ecc686d7c693f18a",
+    "ad003ab1b3c163e1"
+  ]
+}
