@@ -25,44 +25,45 @@
     {
       "tts": "कटोरे का दूध... कम कैसे हो रहा है?!",
       "sub": "Katore ka doodh... kam kaise ho raha hai?!",
-      "prompt": "inside a small stone temple lit by oil lamps in soft golden light: the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) kneels behind a round brass bowl half full of white milk on the stone floor and looks down at it with wide amazed eyes and open mouth, everyone barefoot in the temple, no text, no letters",
+      "prompt": "inside a small stone temple lit by oil lamps in soft golden light: the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) kneels behind a round brass bowl half full of white milk on the stone floor and both hands on his knees, looks down at it with wide amazed eyes and open mouth, everyone barefoot in the temple, no text, no letters",
       "animate": "lively natural movement of the characters",
-      "motion_prompt": "The boy looks down into the bowl with wide amazed eyes, blinks and leans closer, then looks up at the camera in wonder. The bowl stays still. Very gentle push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+      "motion_prompt": "The boy looks down into the bowl with wide amazed eyes, blinks and leans a little closer. His hands stay on his knees and never touch the bowl. The bowl and the milk stay still. Nothing new enters the picture. Very gentle push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
     },
     {
       "tts": "पिताजी की आँखें खुली रह गईं।",
       "sub": "Pitaji ki aankhein khuli reh gayi.",
       "prompt": "close-up inside a small stone temple lit by oil lamps in soft golden light: the same father as in the reference picture (black moustache and beard, white Maharashtrian turban, cream kurta, maroon shoulder cloth) on his knees with wide open eyes, raised eyebrows and one hand on his chest in awe, everyone barefoot in the temple, no text, no letters",
       "animate": "lively natural movement of the characters",
-      "motion_prompt": "The father's eyes grow wide, he slowly puts his hand on his chest and breathes out in awe. The camera does not move. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+      "motion_prompt": "The father's eyes grow wide, he breathes out in awe and slowly shakes his head a little. His hand stays resting on his chest the whole time. The camera does not move. Nothing new enters the picture. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
     },
     {
       "tts": "सामने विट्ठल जी... मुस्कुरा रहे थे।",
       "sub": "Saamne Vitthal ji... muskura rahe the.",
-      "prompt": "inside the lamp-lit temple sanctum: the same sacred black stone murti of Lord Vitthal as in the reference picture (same dark face, same dark carved crown, same marigold and tulsi garlands, same yellow silk pitambar, both hands on his hips, feet together on the same brick altar) with a gentle loving smile, soft golden divine light around him, marigold flowers and glowing diyas at his feet, no text, no letters",
+      "prompt": "inside a small ancient stone temple sanctum, lit only by small clay diyas with real flames, plain stone walls, seen from the front: the same sacred black stone murti of Lord Vitthal as in the reference picture (same dark carved crown, same marigold and tulsi garlands, same long yellow silk pitambar down to the ankles, both hands on his hips, feet together on the same brick altar), the murti's face calm and divine with a gentle serene closed-lip smile and relaxed brows, stands upright facing the front, soft warm golden light around the murti, marigold flowers and small clay diyas on the brick altar at his feet, nobody else in the picture, no text, no letters",
       "animate": "lively natural movement of the characters",
-      "motion_prompt": "The murti stays still with a gentle loving smile while soft golden light around it slowly and evenly grows warmer, thin incense smoke drifts upwards. Very slow push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+      "motion_prompt": "The murti stays perfectly still. The murti is solid stone: its face, eyes and body never move and never blink. Nothing new enters the picture. Very slow push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text",
+      "still": true
     },
     {
       "tts": "पिताजी ने नामदेव को गले लगा लिया।",
       "sub": "Pitaji ne Namdev ko gale laga liya.",
-      "prompt": "inside a small stone temple lit by oil lamps in soft golden light, the same father as in the reference picture (black moustache and beard, white Maharashtrian turban, cream kurta, maroon shoulder cloth) kneels and hugs the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) tightly, both with happy tears, an empty round brass bowl on the floor beside them, everyone barefoot in the temple, no text, no letters",
+      "prompt": "inside a small stone temple lit by oil lamps in soft golden light, the same father as in the reference picture (black moustache and beard, white Maharashtrian turban, cream kurta, maroon shoulder cloth) kneels and hugs the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace), both arms around the boy's back, the boy's head resting on his father's shoulder, both with happy tears and soft smiles, one empty round brass bowl on the floor beside them, everyone barefoot in the temple, no text, no letters",
       "animate": "lively natural movement of the characters",
-      "motion_prompt": "The father hugs the boy close and rocks him softly, the boy smiles and closes his eyes. The bowl stays still. The camera does not move. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+      "motion_prompt": "The father holds the boy close and rocks him very softly, the boy smiles with closed eyes. The father's hands stay on the boy's back the whole time, never on his neck or face. The bowl stays still. The camera does not move. Nothing new enters the picture. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
     },
     {
       "tts": "कहते हैं, भगवान भोग नहीं, भाव देखते हैं।",
       "sub": "Kehte hain, bhagwan bhog nahi, bhaav dekhte hain.",
-      "prompt": "inside the lamp-lit temple sanctum seen from behind: the same father as in the reference picture (black moustache and beard, white Maharashtrian turban, cream kurta, maroon shoulder cloth) and the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) sit side by side with joined palms before the same sacred black stone murti of Lord Vitthal as in the reference picture (same dark face, same dark carved crown, same marigold and tulsi garlands, same yellow silk pitambar, both hands on his hips, feet together on the same brick altar), soft golden light, marigold flowers and diyas, everyone barefoot in the temple, no text, no letters",
+      "prompt": "inside a small ancient stone temple sanctum, lit only by small clay diyas with real flames, plain stone walls, seen from behind the two people: in the foreground the same father as in the reference picture (black moustache and beard, white Maharashtrian turban, cream kurta, maroon shoulder cloth) and the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) sit side by side on the floor with joined palms, their backs to the camera, before the same sacred black stone murti of Lord Vitthal as in the reference picture (same dark carved crown, same marigold and tulsi garlands, same long yellow silk pitambar down to the ankles, both hands on his hips, feet together on the same brick altar), the murti's face calm and divine with a gentle serene closed-lip smile and relaxed brows, stands upright facing the front on the altar, marigold flowers around, everyone barefoot in the temple, no text, no letters",
       "animate": "lively natural movement of the characters",
-      "motion_prompt": "The father and the boy bow their heads together with joined palms, then look up. The murti stays perfectly still, soft warm light glows steadily. Slow push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+      "motion_prompt": "The father and the boy, seen from behind, slowly bow their heads together with joined palms and stay bowed. They never turn around. The murti stays perfectly still. The murti is solid stone: its face, eyes and body never move and never blink. Nothing new enters the picture. Very gentle push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
     },
     {
       "tts": "सच्चे मन से पुकारो... फिर देखो...",
       "sub": "Sachche mann se pukaro... phir dekho...",
       "prompt": "inside a small stone temple lit by oil lamps: the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) smiles warmly at the camera and holds out a round brass bowl full of white milk with both hands, soft golden light behind him, everyone barefoot in the temple, no text, no letters",
       "animate": "lively natural movement of the characters",
-      "motion_prompt": "The boy smiles warmly, holds the bowl of milk a little forward and then looks down at it with curious eyes. The milk stays in the bowl. The camera does not move. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+      "motion_prompt": "The boy smiles warmly and blinks, tilts his head a little, then looks down at the milk with curious eyes. He holds the bowl level with both hands and it stays in the same place, no milk spills. The camera does not move. Nothing new enters the picture. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
     }
   ],
   "full_frame": true,
