@@ -1087,3 +1087,4 @@
 - 2026-12-31-raaz-02-khambhe-ke-peeche | claim: 2026-12-31 raaz by run 52706711500.1 at 2026-12-30T08:00:24.232Z
 - 2026-12-31-raaz-02-khambhe-ke-peeche | youtube: https://youtube.com/shorts/1RLeAfs6sGw (public at 2026-12-31T14:00:00.000Z) | story raaz, 23 s | social: fb: https://www.facebook.com/reel/4690706477914993 (scheduled 2026-12-31T14:00:00.000Z) | ig: pending 2026-12-31T14:15:00.000Z
 - 2027-01-02-raaz-03-chup-kyun-hain | claim: 2027-01-02 raaz by run 52745227395.1 at 2026-12-30T12:01:00.107Z
+- 2027-01-02-raaz-03-chup-kyun-hain | youtube: https://youtube.com/shorts/LYiyuySKPqU (public at 2027-01-02T14:00:00.000Z) | story raaz, 20 s | social: fb: https://www.facebook.com/reel/2033535148050905 (scheduled 2027-01-02T14:00:00.000Z) | ig: pending 2027-01-02T14:27:00.000Z
