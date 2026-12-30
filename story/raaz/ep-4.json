@@ -15,7 +15,7 @@
   "signoff": "",
   "bed": "devotional",
   "style": "polished 3D animated family film of our own design, expressive characters with big warm eyes, cinematic golden light, rich Indian colours, devotional and dignified",
-  "hook": "Katore ka doodh kam kaise ho raha hai?",
+  "hook": "Doodh kam kaise ho raha hai?",
   "cover": "दूध कम कैसे हुआ?",
   "poster": "कटोरे का दूध कम कैसे हो रहा है?!",
   "deity": "Vitthal ji (Sant Namdev)",
@@ -25,6 +25,8 @@
     {
       "tts": "कटोरे का दूध... कम कैसे हो रहा है?!",
       "sub": "Katore ka doodh... kam kaise ho raha hai?!",
+      "clip_end": 2.1,
+      "clip_bounce": true,
       "prompt": "inside a small stone temple lit by oil lamps in soft golden light: the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) kneels behind a round brass bowl half full of white milk on the stone floor and both hands on his knees, looks down at it with wide amazed eyes and open mouth, everyone barefoot in the temple, no text, no letters",
       "animate": "lively natural movement of the characters",
       "motion_prompt": "The boy looks down into the bowl with wide amazed eyes, blinks and leans a little closer. His hands stay on his knees and never touch the bowl. The bowl and the milk stay still. Nothing new enters the picture. Very gentle push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
@@ -54,6 +56,7 @@
     {
       "tts": "कहते हैं, भगवान भोग नहीं, भाव देखते हैं।",
       "sub": "Kehte hain, bhagwan bhog nahi, bhaav dekhte hain.",
+      "still": true,
       "prompt": "inside a small ancient stone temple sanctum, lit only by small clay diyas with real flames, plain stone walls, seen from behind the two people: in the foreground the same father as in the reference picture (black moustache and beard, white Maharashtrian turban, cream kurta, maroon shoulder cloth) and the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) sit side by side on the floor with joined palms, their backs to the camera, before the same sacred black stone murti of Lord Vitthal as in the reference picture (same dark carved crown, same marigold and tulsi garlands, same long yellow silk pitambar down to the ankles, both hands on his hips, feet together on the same brick altar), the murti's face calm and divine with a gentle serene closed-lip smile and relaxed brows, stands upright facing the front on the altar, marigold flowers around, everyone barefoot in the temple, no text, no letters",
       "animate": "lively natural movement of the characters",
       "motion_prompt": "The father and the boy, seen from behind, slowly bow their heads together with joined palms and stay bowed. They never turn around. The murti stays perfectly still. The murti is solid stone: its face, eyes and body never move and never blink. Nothing new enters the picture. Very gentle push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
