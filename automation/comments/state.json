@@ -405,17 +405,16 @@
    "reply": "Jai Shree Shyam 🙏 Baba Shyam aapke jeevan mein sada ujala rakhein.",
    "source": "template",
    "replyId": "18157527541536888"
+  },
+  "ig:18112826417577518": {
+   "at": "2026-12-30T13:17:36.511Z",
+   "action": "replied",
+   "reply": "Baba Shyam aapke ghar mein sukh-shanti banaye rakhein. Jai Shree Shyam 🙏",
+   "source": "template",
+   "replyId": "18125061232767605"
   }
  },
  "recent": [
-  {
-   "text": "Baba Shyam aapke ghar mein sukh-shanti banaye rakhein. Jai Shree Shyam 🙏",
-   "at": "2026-12-22T03:44:27.148Z"
-  },
-  {
-   "text": "Haare ka sahara, Baba Shyam hamara 🙏 Baba Shyam aapke ghar mein sukh-shanti banaye rakhein.",
-   "at": "2026-12-22T13:17:31.293Z"
-  },
   {
    "text": "Mahadev ki kripa se aapka har din mangalmay ho. Om Namah Shivaya 🙏",
    "at": "2026-12-23T03:44:37.508Z"
@@ -479,15 +478,14 @@
   {
    "text": "Jai Shree Shyam 🙏 Baba Shyam aapke jeevan mein sada ujala rakhein.",
    "at": "2026-12-29T03:44:52.349Z"
+  },
+  {
+   "text": "Baba Shyam aapke ghar mein sukh-shanti banaye rakhein. Jai Shree Shyam 🙏",
+   "at": "2026-12-30T13:17:36.511Z"
   }
  ],
  "flags": [],
  "daily": {
-  "2026-12-22": {
-   "yt": 0,
-   "fb": 0,
-   "ig": 2
-  },
   "2026-12-23": {
    "yt": 1,
    "fb": 0,
@@ -517,7 +515,12 @@
    "yt": 0,
    "fb": 0,
    "ig": 2
+  },
+  "2026-12-30": {
+   "yt": 0,
+   "fb": 0,
+   "ig": 1
   }
  },
- "lastRun": "2026-12-29T03:44:52.349Z"
+ "lastRun": "2026-12-30T13:17:36.512Z"
 }
