@@ -1,0 +1,84 @@
+{
+  "format": "facts",
+  "variant": "raaz",
+  "slot": "raaz",
+  "art": "3d",
+  "release": "2026-12-31",
+  "publish_at": "19:30",
+  "topic": "raaz-02-khambhe-ke-peeche",
+  "slug": "2026-12-31-raaz-02-khambhe-ke-peeche",
+  "title": "Khambhe Ke Peeche Kaun?",
+  "kicker": "Bhaag 2/4",
+  "playlist": "Bhakti Ka Raaz",
+  "voice": "hm_omega",
+  "gemini_voice": "leela",
+  "signoff": "",
+  "bed": "devotional",
+  "style": "polished 3D animated family film of our own design, expressive characters with big warm eyes, cinematic golden light, rich Indian colours, devotional and dignified",
+  "hook": "Khambhe ke peeche kaun chhupa hai?",
+  "cover": "पीछे कौन छुपा है?",
+  "poster": "खंभे के पीछे कौन छुपा है?!",
+  "deity": "Vitthal ji (Sant Namdev)",
+  "youtube_title": "Khambhe ke Peeche Kaun Chhupa Hai?! | संत नामदेव की कथा | Bhaag 2 #Shorts",
+  "source": "Varkari sant parampara ki prachalit katha (Sant Namdev aur Vitthal ji ka doodh)",
+  "scenes": [
+    {
+      "tts": "खंभे के पीछे... कौन छुपा है?!",
+      "sub": "Khambhe ke peeche... kaun chhupa hai?!",
+      "prompt": "inside a small stone temple lit by oil lamps: the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) stands in the foreground holding a round brass bowl full of white milk and looks sideways with wide curious eyes, behind him a thick carved stone pillar with the dark shadow of a man in a turban falling on the floor beside it, everyone barefoot in the temple, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The little boy slowly turns his head towards the pillar behind him with wide curious eyes, the man's shadow on the floor moves a little and stops. The bowl stays still in the boy's hands. Very gentle push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    },
+    {
+      "tts": "पिताजी ने सोचा, आज छुपकर देखूँगा।",
+      "sub": "Pitaji ne socha, aaj chhupkar dekhunga.",
+      "prompt": "in the courtyard of a Maharashtrian village house at sunrise, the same father as in the reference picture (black moustache and beard, white Maharashtrian turban, cream kurta, maroon shoulder cloth) stands with a finger on his chin and a doubtful thoughtful look, in the background the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) walks happily away carrying a round brass bowl full of white milk, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The father strokes his beard, narrows his eyes in thought and nods to himself while the boy walks away with small careful steps in the background. The camera does not move. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    },
+    {
+      "tts": "नामदेव ने दूध रखा... विट्ठल जी, पी लीजिए!",
+      "sub": "Namdev ne doodh rakha... Vitthal ji, pee lijiye!",
+      "prompt": "inside the lamp-lit temple sanctum, the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) sits on his knees and places a round brass bowl full of white milk on the stone floor in front of Lord Vitthal of Pandharpur as a sacred black stone murti: very dark complexion, tall conical crown, fish-shaped earrings, tulsi garland, yellow silk pitambar, both hands on his hips, feet together standing on a single brick, serene dignified face, marigold flowers and glowing diyas around, everyone barefoot in the temple, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The boy gently sets the bowl of milk down, joins his palms and looks up with a hopeful smile. The murti stays perfectly still, lamp light glows steadily. Slow sideways camera move. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    },
+    {
+      "tts": "पर आज... मूरत हिली ही नहीं।",
+      "sub": "Par aaj... murat hili hi nahi.",
+      "prompt": "low angle inside the temple sanctum: Lord Vitthal of Pandharpur as a sacred black stone murti: very dark complexion, tall conical crown, fish-shaped earrings, tulsi garland, yellow silk pitambar, both hands on his hips, feet together standing on a single brick, serene dignified face, calm and still, in the foreground a round brass bowl full of white milk untouched on the stone floor, one small diya glowing, quiet blue and gold light, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The murti stays perfectly still, the milk stays still, soft lamp light glows on the stone and thin incense smoke drifts slowly upwards. Very slow push-in towards the murti. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    },
+    {
+      "tts": "कल तो पिया था ना? आज क्यों नहीं?",
+      "sub": "Kal to piya tha na? Aaj kyun nahi?",
+      "prompt": "close-up inside a small stone temple lit by oil lamps: the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) sits on the floor with teary eyes and lowered eyebrows, both hands on his knees, looking up sadly, a round brass bowl full of white milk in front of him, everyone barefoot in the temple, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The boy looks up, his lower lip trembles, he blinks with teary eyes and slowly tilts his head. The bowl stays still. The camera does not move. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    },
+    {
+      "tts": "तभी उसे लगा... कोई देख रहा है...",
+      "sub": "Tabhi use laga... koi dekh raha hai...",
+      "prompt": "inside the same small stone temple lit by oil lamps, the same father as in the reference picture (black moustache and beard, white Maharashtrian turban, cream kurta, maroon shoulder cloth) hides behind a thick carved stone pillar and peeks out with one hand on the pillar, in front the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) sits on the floor beside a round brass bowl full of white milk and starts to turn his head towards the pillar, everyone barefoot in the temple, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The father leans out a little from behind the pillar, watching, the boy stops and slowly turns his head towards the pillar. The bowl stays still. The camera does not move. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    }
+  ],
+  "full_frame": true,
+  "animate_settings": {
+    "width": 576,
+    "height": 1024,
+    "max_minutes": 170,
+    "out_size": [
+      1920,
+      1080
+    ]
+  },
+  "series": "raaz",
+  "summary": "Bhakti Ka Raaz, Sant Namdev 2/4: Namdev phir doodh lekar aata hai, pitaji khambhe ke peeche se dekhte hain, murti hilti nahi (sant katha)",
+  "youtube_description": "Pitaji ne socha, aaj chhupkar dekhunga. Namdev ne phir doodh rakha... par aaj murti hili hi nahi!\nYeh 4 bhaag ki katha hai, agla bhaag jald.\nखंभे के पीछे कौन छुपा है? संत नामदेव और विट्ठल जी की कथा, भाग 2।\nYeh katha Varkari sant parampara mein aise hi sunai jaati hai.\nChitra aur video AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAgla bhaag dekhne ke liye Subscribe karein. Jai Shree Shyam 🙏\n#bhakti #kahani #santnamdev #vitthal",
+  "youtube_tags": "sant namdev ki kahani, संत नामदेव की कथा, namdev vitthal doodh, विट्ठल जी की कथा, vitthal ki kahani, pandharpur vitthal, bhakt namdev, नामदेव महाराज, bhakti kahani, 3d bhakti kahani, bhagwan ki kahani, doodh kaun pee gaya",
+  "instagram_caption": "Khambhe ke peeche kaun chhupa hai?! Namdev ne phir doodh rakha, par aaj murti hili hi nahi... (Bhaag 2/4)\nYeh katha Varkari sant parampara mein aise hi sunai jaati hai.\nAapko kya lagta hai, aaj Vitthal ji doodh piyenge?\nJai Shree Shyam 🙏\n#SantNamdev #Vitthal #BhaktiKahani #Pandharpur",
+  "facebook_caption": "जय श्री श्याम 🙏 नामदेव फिर दूध लेकर आया, पर आज खंभे के पीछे कौन छुपा है?\nआपको क्या लगता है, आज विट्ठल जी दूध पिएँगे? यह कथा वारकरी संत परंपरा में ऐसे ही सुनाई जाती है (भाग 2/4)।\n#SantNamdev #Vitthal #BhaktiKahani"
+}
