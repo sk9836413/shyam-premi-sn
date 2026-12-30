@@ -8021,6 +8021,94 @@
     "added": "2026-12-29"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-shani-pair-kyun-toota",
+   "p": 2,
+   "deity": "shani",
+   "name": "Shani dev ka pair",
+   "playlist": "Shani Dev ki Kathayein",
+   "label": "tradition",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Shani dev ka pair kyun toota?",
+   "hook_hi": "शनि देव का पैर क्यों टूटा?",
+   "angle": "Pippalad Rishi aur Shani dev ki katha: Shani ke saath jo hua aur unka pair kaise prabhavit hua, sirf wahi bataye jo text ya lok-katha mein hai; 'मान्यता है' kehkar, daava nahi.",
+   "cite": {
+    "work": "TODO: verify (Pippalad Rishi katha in the Shani-related Puranic telling; find the text)",
+    "ref": "TODO: verify (Pippalad and Shani episode)"
+   },
+   "sources": [],
+   "keywords": [
+    "shani dev",
+    "pippalad rishi"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-30",
+    "refs": [
+     "https://youtube.com/shorts/Q01b4S_4fMk"
+    ],
+    "added": "2026-12-30"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-durga-aankh-aakhir-mein",
+   "p": 2,
+   "deity": "devi",
+   "name": "Maa Durga ki aankhein",
+   "playlist": "Maa Durga aur Devi ki Kathayein",
+   "label": "tradition",
+   "kind": "jigyasa",
+   "variant_only": "kyun",
+   "hook": "Maa ki aankh sabse aakhir mein kyun?",
+   "hook_hi": "माँ की आँख सबसे आख़िर में क्यों?",
+   "angle": "Durga murti ki aankhein murti banne ke baad, puja se theek pehle banti hain: kalakaar chakshu-daan jaisi rasm karte hain. Bataye ki yeh Bengal ki parampara hai, 'मान्यता है' kehkar, bina chamatkar ke daave ke.",
+   "cite": {
+    "work": "TODO: verify (folk ritual of Durga murti making, Bengal chakshu-daan; no scripture)",
+    "ref": "TODO: verify (murti-making tradition, eyes painted last)"
+   },
+   "sources": [],
+   "keywords": [
+    "maa durga aankh",
+    "chakshu daan"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-30",
+    "refs": [
+     "https://youtube.com/shorts/UOk07sDt_1g"
+    ],
+    "added": "2026-12-30"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-garud-ghamand-toda",
+   "p": 2,
+   "deity": "vishnu",
+   "name": "Garud, Hanuman aur Sudarshan",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "tradition",
+   "hook": "Garud ka ghamand kisne toda?",
+   "hook_hi": "गरुड़ का घमंड किसने तोड़ा?",
+   "angle": "Krishna ke dwar par Garud ko ghamand hua ki wahi sabse balwaan hain; ek chatur lila se unka ghamand toota. Lok katha ke roop mein bataye, Garud ka apmaan nahi, aur kisi text ka hawala tabhi dein jo sach mein mile.",
+   "cite": {
+    "work": "TODO: verify (Krishna-lore katha of Garud, Hanuman and the Sudarshan; find a text)",
+    "ref": "TODO: verify (Garud ka ghamand episode)"
+   },
+   "sources": [],
+   "keywords": [
+    "garud ghamand",
+    "hanuman garud"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-30",
+    "refs": [
+     "https://youtube.com/shorts/WOAV9cEQid4"
+    ],
+    "added": "2026-12-30"
+   },
+   "status": "idea"
   }
  ]
 }

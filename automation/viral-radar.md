@@ -10,6 +10,45 @@ Which devotional Shorts are TRULY viral in India each week, and why (scripts/vir
 - Ideas go into the banks as "status": "idea" with a citation to verify (`node scripts/topic-banks.mjs promote`).
   Our own words only: titles and scripts of other channels are never copied.
 
+## Week of 2026-12-30
+
+Runs: 2026-12-24 daily, 2026-12-25 daily, 2026-12-26 daily, 2026-12-27 daily, 2026-12-28 sweep, 2026-12-29 daily, 2026-12-30 daily; quota used 2361 units (cap 900/day).
+
+### Top 10 truly viral references
+
+| # | Title | Channel | Views | x median | Age | Length | Hook | Format | Deity | Art / cover |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | [जहां पर कृपा राम की हुई 🙏 हनुमान जी की अद्भुत भक्ति#अंडरग्राउंड वाटर ](https://youtube.com/shorts/tztDWPV9eeo) | Rohit Sharma Universe | 8.2 L | 205506 | 4 d | 11 s | strange visual ("X क्या कर रहे हैं? 😱") | other | hanuman | cinematic: underwater AI scene: fish around a glowing flame, |
+| 2 | [ॐ नमः शिवाय 🙏✨ सुबह-सुबह महादेव के दर्शन करें 🕉️🔱 / Har Har Mahadev](https://youtube.com/shorts/X42Y9ymar24) | SimmarBhaktiSagar | 9.3 L | 9533 | 5.1 d | 26 s | name / plain | darshan | shiv | murti-darshan: giant stone foot of a statue, monk prostrate  |
+| 3 | [Jodi Ho To Aisi Ho, Radhe Shyam Jaisi Ho ❤️ / Radha Krishna Love Story](https://youtube.com/shorts/jv-ZmUAWaC4) | @priyasuneel ki duniya 😍 | 36.1 L | 5184.7 | 7.2 d | 21 s | emotional-motivational line | katha | krishna | cinematic: two figures by a campfire, crying woman, dusk vil |
+| 4 | [जब मौत के मुंह में था बजरंगी, तब प्रकट हुए महादेव! 😱🔱 / Har Har Maha](https://youtube.com/shorts/eSiLo9grSdI) | jungalstorys | 13.3 L | 4768.4 | 7 d | 26 s | जब… | katha | hanuman | cinematic: monkey-Hanuman hugging a Shivling by a waterfall, |
+| 5 | [Ja Par Kripa Ram Ki Hoi 🙏 Hanuman Ji Ki Adbhut Bhakti / Underwater Ra](https://youtube.com/shorts/CbIUxSEK4ic) | Cinematic Time Machine | 22.5 L | 3482.9 | 5.4 d | 11 s | strange visual ("X क्या कर रहे हैं? 😱") | other | hanuman | cinematic: goldfish with a lit wick underwater, big fish at  |
+| 6 | [हनुमान जी की कृपा मिलने वाली है 🙏 नाम का पहला अक्षर देखिए / Jai Hanum](https://youtube.com/shorts/drJv6EtY-gI) | Bhakti 555 Shakti | 29.8 L | 2735.1 | 6.4 d | 37 s | listicle | veer | hanuman | illustrated: cartoon Hanuman in a sunburst, big Hindi number |
+| 7 | [राधे कृष्णा की जोड़ी 💕😎 #love #viral #laddugopal #radhakrishna #bhak](https://youtube.com/shorts/vkMxrPJYGtc) | 🕉️ देव स्वर संसार 🎵 | 18.9 L | 2644.7 | 5.1 d | 21 s | name / plain | other | krishna | cinematic: two child Radha-Krishna figures, petals falling,  |
+| 8 | [जहां पर कृपा राम कीही #song #nature 🙏🔱🌺💝🌹🙏🔱🙏💖🌹💞💝](https://youtube.com/shorts/YUcvUFMDFQ4) | Shiva Kumar342 | 36.9 L | 2166 | 4 d | 21 s | strange visual ("X क्या कर रहे हैं? 😱") | loop | ram | cinematic: Ram statue standing in water, fish and lotus over |
+| 9 | [har har Mahadev 💐💐💐💐😍🌺🌺🌹🌹🌺🌺😍](https://youtube.com/shorts/PZuKRFKiz0o) | ai studio 0001 | 37.2 L | 1659.7 | 6.9 d | 10 s | name / plain | loop | shiv | cinematic: centre Shiv with two women in red saree, Himalaya |
+| 10 | [जब शक्ति ने छुआ महादेव का त्रिशूल, तो पूरी सृष्टि ने देखी शिवशक्ति की ](https://youtube.com/shorts/CdnRc0grUYs) | गीत भक्ति धारा | 11.5 L | 1597.8 | 3.9 d | 25 s | जब… | katha | shiv | cinematic: child Ganesh holding a trishul, Shiva behind him  |
+
+### What's working
+
+- 130 truly viral devotional Shorts in 7 days (>= 100k or 30k in 3 days, >= 5x their channel's median).
+- Hooks: name / plain 64, listicle 11, other question 11, emotional-motivational line 9.
+- Formats: other 46, katha 33, facts 19, loop 15; deities: devi 32, ram 25, hanuman 19, krishna 17.
+- Art: cinematic 35, real-photo 14, illustrated 11, cartoon-3d 3; length: <=30 s 64, 121-180 s 23, 31-60 s 22, 61-120 s 21.
+- Best: "जहां पर कृपा राम की हुई 🙏 हनुमान जी की अद्भुत भक्ति#अंडरग्र" 8.2 L (205506x, strange visual ("X क्या कर रहे हैं? 😱")); "ॐ नमः शिवाय 🙏✨ सुबह-सुबह महादेव के दर्शन करें 🕉️🔱 / Har H" 9.3 L (9533x, name / plain); "Jodi Ho To Aisi Ho, Radhe Shyam Jaisi Ho ❤️ / Radha Krishna " 36.1 L (5184.7x, emotional-motivational line).
+- New ideas in the banks (status "idea", citation to verify): facts:radar-krishna-mathura-kyon-chhodi, facts:radar-annapurna-rasoi-pehla-bhog, facts:radar-lok-kitne-kahan, kailash:radar-itna-pyaar-kyon, pov:radar-maa-ki-god-mandir, facts:radar-ahobilam-nau-narsimha, facts:radar-diya-mukh-disha, facts:radar-siddhivinayak-anjane-raaz, kailash:radar-baghambar-kahan-gaya, pov:radar-sawaal-poochho, facts:radar-bakasur-bhojan, facts:radar-kamdev-bhasm-shiv, facts:radar-ganesh-vahan-mooshak, kailash:radar-jhoola-dor-tooti, pov:radar-naye-saal-sankalp, facts:radar-shiv-trishul-kisne, kailash:radar-dwar-par-taala, pov:radar-darshan-reel-pehle, facts:radar-rameshwaram-hanuman-shivling, facts:radar-omkareshwar-om-aakar, facts:radar-ganesh-vakratund-kyon, kailash:radar-ganesh-pathshala-pehla-din, pov:radar-bade-jo-karte, facts:radar-krishna-mitti-brahmand, facts:radar-ahilya-charan-shila, kailash:radar-parvati-pehli-jhaadu, pov:radar-intezaar-dhairya, facts:radar-shani-pair-kyun-toota, facts:radar-durga-aankh-aakhir-mein, facts:radar-garud-ghamand-toda, kailash:radar-bijli-gul-kailash.
+
+### Consistently strong channels (median >= 40k: style to learn from, not outliers)
+
+- Sandhya Jaiswal : "दुर्गा माँ और काली लड़की || माता रानी और भक्त || भैंस को ये " 1.5 L (channel median 88k)
+- Kaalchakra Edits: "कैसे श्रीकृष्ण ने बचाई भीम की जान?  | Kaalchakra Edits | #sa" 4.0 L (channel median 2.8 L)
+- Priyansh Shukla: "जब महाभारत में श्री कृष्ण ने दुल्हन बनकर की थी शादी! 😱  #fa" 1.6 L (channel median 7.5 L)
+- Bengali Bhomra By Sanchita: "Cute Hanuman Ji Making With Super Clay #hanumanji #hanuman #" 37.5 L (channel median 27.3 L)
+- Krishna Marg: "जब नंदी ने स्कूल जाने से महादेव और माता पार्वती को मना कर दि" 5.9 L (channel median 1.2 L)
+- Parthona VFX: "Radha Krishna Holi special" 18.7 L (channel median 5.1 L)
+- video maker: "artist meking #mata rani mitti murti meking #* shorts video�" 16.7 L (channel median 8.0 L)
+- Divy Aradhna Bhakti: "Durga Mata Chalisa Superfast With Lyrics 3 Minutes | दुर्गा " 3.6 L (channel median 100k)
+
 ## Week of 2026-12-29
 
 Runs: 2026-12-23 daily, 2026-12-24 daily, 2026-12-25 daily, 2026-12-26 daily, 2026-12-27 daily, 2026-12-28 sweep, 2026-12-29 daily; quota used 2361 units (cap 900/day).
