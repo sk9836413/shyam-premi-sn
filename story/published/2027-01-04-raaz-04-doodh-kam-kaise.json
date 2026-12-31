@@ -1,0 +1,95 @@
+{
+  "format": "facts",
+  "variant": "raaz",
+  "slot": "raaz",
+  "art": "3d",
+  "release": "2027-01-04",
+  "publish_at": "19:30",
+  "topic": "raaz-04-doodh-kam-kaise",
+  "slug": "2027-01-04-raaz-04-doodh-kam-kaise",
+  "title": "Doodh Kam Kaise Hua?",
+  "kicker": "Bhaag 4/4",
+  "playlist": "Bhakti Ka Raaz",
+  "voice": "hm_omega",
+  "gemini_voice": "leela",
+  "signoff": "",
+  "bed": "devotional",
+  "style": "polished 3D animated family film of our own design, expressive characters with big warm eyes, cinematic golden light, rich Indian colours, devotional and dignified",
+  "hook": "Doodh kam kaise ho raha hai?",
+  "cover": "दूध कम कैसे हुआ?",
+  "poster": "कटोरे का दूध कम कैसे हो रहा है?!",
+  "deity": "Vitthal ji (Sant Namdev)",
+  "youtube_title": "Katore ka Doodh Kam Kaise Ho Raha Hai?! | संत नामदेव की कथा | Bhaag 4 #Shorts",
+  "source": "Varkari sant parampara ki prachalit katha (Sant Namdev aur Vitthal ji ka doodh)",
+  "scenes": [
+    {
+      "tts": "कटोरे का दूध... कम कैसे हो रहा है?!",
+      "sub": "Katore ka doodh... kam kaise ho raha hai?!",
+      "clip_end": 2.1,
+      "clip_bounce": true,
+      "prompt": "inside a small stone temple lit by oil lamps in soft golden light: the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) kneels behind a round brass bowl half full of white milk on the stone floor and both hands on his knees, looks down at it with wide amazed eyes and open mouth, everyone barefoot in the temple, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The boy looks down into the bowl with wide amazed eyes, blinks and leans a little closer. His hands stay on his knees and never touch the bowl. The bowl and the milk stay still. Nothing new enters the picture. Very gentle push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    },
+    {
+      "tts": "पिताजी की आँखें खुली रह गईं।",
+      "sub": "Pitaji ki aankhein khuli reh gayi.",
+      "prompt": "close-up inside a small stone temple lit by oil lamps in soft golden light: the same father as in the reference picture (black moustache and beard, white Maharashtrian turban, cream kurta, maroon shoulder cloth) on his knees with wide open eyes, raised eyebrows and one hand on his chest in awe, everyone barefoot in the temple, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The father's eyes grow wide, he breathes out in awe and slowly shakes his head a little. Both hands stay resting on his chest the whole time. The camera does not move. Nothing new enters the picture. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    },
+    {
+      "tts": "सामने विट्ठल जी... मुस्कुरा रहे थे।",
+      "sub": "Saamne Vitthal ji... muskura rahe the.",
+      "prompt": "inside a small ancient stone temple sanctum, lit only by small clay diyas with real flames, plain stone walls, seen from the front: the same sacred black stone murti of Lord Vitthal as in the reference picture (same dark carved crown, same marigold and tulsi garlands, same long yellow silk pitambar down to the ankles, both hands on his hips, feet together on the same brick altar), the murti's face calm and divine with a gentle serene closed-lip smile and relaxed brows, stands upright facing the front, soft warm golden light around the murti, marigold flowers and small clay diyas on the brick altar at his feet, nobody else in the picture, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The murti stays perfectly still. The murti is solid stone: its face, eyes and body never move and never blink. Nothing new enters the picture. Very slow push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text",
+      "still": true
+    },
+    {
+      "tts": "पिताजी ने नामदेव को गले लगा लिया।",
+      "sub": "Pitaji ne Namdev ko gale laga liya.",
+      "prompt": "inside a small stone temple lit by oil lamps in soft golden light, the same father as in the reference picture (black moustache and beard, white Maharashtrian turban, cream kurta, maroon shoulder cloth) kneels and hugs the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace), both arms around the boy's back, the boy's head resting on his father's shoulder, both with happy tears and soft smiles, one empty round brass bowl on the floor beside them, everyone barefoot in the temple, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The father holds the boy close and rocks him very softly, the boy smiles with closed eyes. The father's hands stay on the boy's back the whole time, never on his neck or face. The bowl stays still. The camera does not move. Nothing new enters the picture. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    },
+    {
+      "tts": "कहते हैं, भगवान भोग नहीं, भाव देखते हैं।",
+      "sub": "Kehte hain, bhagwan bhog nahi, bhaav dekhte hain.",
+      "still": true,
+      "prompt": "inside a small ancient stone temple sanctum, lit only by small clay diyas with real flames, plain stone walls, seen from behind the two people: in the foreground the same father as in the reference picture (black moustache and beard, white Maharashtrian turban, cream kurta, maroon shoulder cloth) and the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) sit side by side on the floor with joined palms, their backs to the camera, before the same sacred black stone murti of Lord Vitthal as in the reference picture (same dark carved crown, same marigold and tulsi garlands, same long yellow silk pitambar down to the ankles, both hands on his hips, feet together on the same brick altar), the murti's face calm and divine with a gentle serene closed-lip smile and relaxed brows, stands upright facing the front on the altar, marigold flowers around, everyone barefoot in the temple, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The father and the boy, seen from behind, slowly bow their heads together with joined palms and stay bowed. They never turn around. The murti stays perfectly still. The murti is solid stone: its face, eyes and body never move and never blink. Nothing new enters the picture. Very gentle push-in. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    },
+    {
+      "tts": "सच्चे मन से पुकारो... फिर देखो...",
+      "sub": "Sachche mann se pukaro... phir dekho...",
+      "prompt": "inside a small stone temple lit by oil lamps: the same little boy Namdev as in the reference picture (round face, big brown eyes, small saffron cloth cap, cream cotton kurta, white dhoti, thin tulsi bead necklace) smiles warmly at the camera and holds out a round brass bowl full of white milk with both hands, soft golden light behind him, everyone barefoot in the temple, no text, no letters",
+      "animate": "lively natural movement of the characters",
+      "motion_prompt": "The boy smiles warmly and blinks, tilts his head a little, then looks down at the milk with curious eyes. He holds the bowl level with both hands and it stays in the same place, no milk spills. The camera does not move. Nothing new enters the picture. 3D animated family film, one continuous shot, real lively movement, stable faces, natural weight, no text"
+    }
+  ],
+  "full_frame": true,
+  "animate_settings": {
+    "width": 576,
+    "height": 1024,
+    "max_minutes": 170,
+    "out_size": [
+      1920,
+      1080
+    ]
+  },
+  "series": "raaz",
+  "summary": "Bhakti Ka Raaz, Sant Namdev 4/4: Vitthal ji Namdev ka doodh sweekar karte hain, pitaji Namdev ko gale lagate hain; sabak: bhagwan bhaav dekhte hain (sant katha)",
+  "youtube_description": "Katore ka doodh apne aap kam hone laga... aur Vitthal ji muskura rahe the! Pitaji ne Namdev ko gale laga liya.\nYeh is katha ka aakhri bhaag hai.\nकटोरे का दूध कम कैसे हो रहा है? संत नामदेव और विट्ठल जी की कथा, अंतिम भाग।\nYeh katha Varkari sant parampara mein aise hi sunai jaati hai.\nChitra aur video AI dwara banaye gaye hain (sanketik). Awaaz AI se.\nAisi aur kathaon ke liye Subscribe karein. Jai Shree Shyam 🙏\n#bhakti #kahani #santnamdev #vitthal",
+  "youtube_tags": "sant namdev ki kahani, संत नामदेव की कथा, namdev vitthal doodh, विट्ठल जी की कथा, vitthal ki kahani, pandharpur vitthal, bhakt namdev, नामदेव महाराज, bhakti kahani, 3d bhakti kahani, bhagwan ki kahani, doodh kaun pee gaya",
+  "instagram_caption": "Katore ka doodh kam kaise ho raha hai?! Kehte hain, bhagwan bhog nahi, bhaav dekhte hain. (Bhaag 4/4)\nYeh katha Varkari sant parampara mein aise hi sunai jaati hai.\nAapne kabhi sachche mann se Vitthal ji ko pukara hai?\nJai Shree Shyam 🙏\n#SantNamdev #Vitthal #BhaktiKahani #Pandharpur",
+  "facebook_caption": "जय श्री श्याम 🙏 पिताजी देखते रह गए... कटोरे का दूध अपने आप कम कैसे हो रहा है?\nकहते हैं, भगवान भोग नहीं, भाव देखते हैं। आपका क्या अनुभव है? यह कथा वारकरी संत परंपरा में ऐसे ही सुनाई जाती है (भाग 4/4)।\n#SantNamdev #Vitthal #BhaktiKahani",
+  "picture_prints": [
+    "3a7159594b4f4c71",
+    "aa86ca11bd9b3355",
+    "e98e9696ab962b9a",
+    "aeb2b2acba4e0686",
+    "aeb0328e968e0730"
+  ]
+}
