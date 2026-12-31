@@ -388,3 +388,4 @@
 2026-12-31 | raaz | 2026-12-31-raaz-02-khambhe-ke-peeche | Vitthal ji (Sant Namdev) | Bhakti Ka Raaz, Sant Namdev 2/4: Namdev phir doodh lekar aata hai, pitaji khambhe ke peeche se dekhte hain, murti hilti nahi (sant katha) (23 s)
 2027-01-02 | raaz | 2027-01-02-raaz-03-chup-kyun-hain | Vitthal ji (Sant Namdev) | Bhakti Ka Raaz, Sant Namdev 3/4: pitaji saamne aate hain, Namdev ro padta hai aur charan pakad leta hai, mandir roshni se bhar jaata hai (sant katha) (20 s)
 2027-01-04 | raaz | 2027-01-04-raaz-04-doodh-kam-kaise | Vitthal ji (Sant Namdev) | Bhakti Ka Raaz, Sant Namdev 4/4: Vitthal ji Namdev ka doodh sweekar karte hain, pitaji Namdev ko gale lagate hain; sabak: bhagwan bhaav dekhte hain (sant katha) (21 s)
+2027-01-01 | status | 2027-01-01-status-new-year-shyam-baba | Naya Saal 2027 (New Year, 1 January) | status Short variant 2 "Happy New Year Shyam Baba Status 2027 ✨" (12-20 s loop, download link), public 00:30 IST
