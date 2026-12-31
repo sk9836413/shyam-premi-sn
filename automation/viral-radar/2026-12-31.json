@@ -1,0 +1,669 @@
+{
+ "date": "2026-12-31",
+ "mode": "daily",
+ "queries": [
+  "रहस्य मंदिर",
+  "गरुड़ पुराण"
+ ],
+ "thresholds": {
+  "views": 100000,
+  "fastViews": 30000,
+  "fastDays": 3,
+  "multiple": 5,
+  "minShorts": 3,
+  "strongMedian": 40000,
+  "maxSeconds": 180
+ },
+ "quota": {
+  "searches": 2,
+  "list_calls": 38,
+  "units": 238,
+  "cap": 900
+ },
+ "counts": {
+  "found": 100,
+  "shorts": 94,
+  "over_threshold": 22,
+  "viral": 10,
+  "strong": 0,
+  "likely_reuploads": 6
+ },
+ "viral": [
+  {
+   "id": "Lc5Cf8N8RP4",
+   "url": "https://youtube.com/shorts/Lc5Cf8N8RP4",
+   "title": "गिरनार पर्वत पर ऐसा क्या है?! 😱 | 10,000 सीढ़ियों का रहस्य | Girnar Parvat Mystery #shorts",
+   "channel": "Mandir Yaatra",
+   "channelId": "UCWNPLjjaZY-H5Ev8_-RsbBw",
+   "published": "2026-12-28T15:30:10Z",
+   "ageDays": 2.5,
+   "seconds": 21,
+   "views": 121575,
+   "likes": 1363,
+   "thumb": "https://i.ytimg.com/vi/Lc5Cf8N8RP4/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 1370,
+   "median": 87,
+   "n_shorts": 29,
+   "multiple": 1397.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "other",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "other",
+    "topic": "Girnar parvat ki seedhiyan",
+    "cover_style": "monk in orange on stone stairs climbing into clouds, one big Hindi question across the top, channel name at the bottom",
+    "art_style": "cinematic",
+    "why": "One question on a single moody place photo; the stairs make the viewer ask what is at the top, so people finish the 21 s clip.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "SJfKCFu8Nds",
+   "url": "https://youtube.com/shorts/SJfKCFu8Nds",
+   "title": "पानी के पास जलती है नीली आग?! 😱 | मुक्तिनाथ मंदिर का रहस्य | #shorts",
+   "channel": "Mandir Yaatra",
+   "channelId": "UCWNPLjjaZY-H5Ev8_-RsbBw",
+   "published": "2026-12-25T13:45:24Z",
+   "ageDays": 5.6,
+   "seconds": 21,
+   "views": 110990,
+   "likes": 1616,
+   "thumb": "https://i.ytimg.com/vi/SJfKCFu8Nds/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 1370,
+   "median": 92.5,
+   "n_shorts": 30,
+   "multiple": 1199.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "other",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "strange-visual",
+    "hooks": [
+     "strange-visual",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "other",
+    "topic": "pani ke paas blue aag, temple ka rahasya",
+    "cover_style": "blue flame rising from a stone spout beside running water, temple and snow peaks in the left half, bold 'पानी के पास जलती है आग?!' text",
+    "art_style": "cinematic",
+    "why": "The odd scene (fire beside water) is the hook by itself; the question text only names it. Its claim is a natural mystery, which we must not copy as science.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "G3yyIsTx9w0",
+   "url": "https://youtube.com/shorts/G3yyIsTx9w0",
+   "title": "मृत्यु के बाद आत्मा के साथ क्या होता है? | यमलोक का रहस्य | Part 1",
+   "channel": "GURUKUL 2.0",
+   "channelId": "UCIO1JpB2JS7M0NRkGx6OXpw",
+   "published": "2026-12-24T03:30:03Z",
+   "ageDays": 7,
+   "seconds": 83,
+   "views": 696112,
+   "likes": 11685,
+   "thumb": "https://i.ytimg.com/vi/G3yyIsTx9w0/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 4850,
+   "median": 721,
+   "n_shorts": 29,
+   "multiple": 965.5,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "series",
+     "rahasya",
+     "question"
+    ],
+    "hook": "series",
+    "format": "series",
+    "deity": "vishnu",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "series",
+    "hooks": [
+     "series",
+     "question"
+    ],
+    "format": "series",
+    "deity": "vishnu",
+    "topic": "mrityu ke baad atma, Yamlok (Part 1)",
+    "cover_style": "fierce Yamraj face at top, glowing soul in the centre, weeping family at the bottom, two-line question and 'Part 1' tag",
+    "art_style": "illustrated",
+    "why": "Part numbering plus a question about death gives a reason to watch the next part; the dark art pulls the eye.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "sLj9-HB4ZBY",
+   "url": "https://youtube.com/shorts/sLj9-HB4ZBY",
+   "title": "Jagannath mandir ki chauthi murti ka rahasya 😱 | sudarshan stambh",
+   "channel": "Rahul Chagan",
+   "channelId": "UCzM0PNjH7AZaFMq3hRA7abQ",
+   "published": "2026-12-25T17:53:13Z",
+   "ageDays": 5.4,
+   "seconds": 122,
+   "views": 140870,
+   "likes": 4575,
+   "thumb": "https://i.ytimg.com/vi/sLj9-HB4ZBY/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 1130,
+   "median": 467,
+   "n_shorts": 16,
+   "multiple": 301.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "darshan",
+    "deity": "other",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "krishna",
+    "topic": "Jagannath ke saath teesri murti, Sudarshan",
+    "cover_style": "three temple idols under a golden arch with light rays, no text, a gold frame with side idols",
+    "art_style": "illustrated",
+    "why": "A calm sacred image with a 'rahasya' title; the missing fourth figure makes the curiosity without any text.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "NiIrDcCGTg8",
+   "url": "https://youtube.com/shorts/NiIrDcCGTg8",
+   "title": "जीवनसाथी भी मिलते हैं पिछले जन्मों के कर्मों से।🔱",
+   "channel": "Kathavandan",
+   "channelId": "UCIlzwz9mGbvdyVr6UPWmN2g",
+   "published": "2026-12-25T14:21:05Z",
+   "ageDays": 5.6,
+   "seconds": 135,
+   "views": 328103,
+   "likes": 15680,
+   "thumb": "https://i.ytimg.com/vi/NiIrDcCGTg8/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 2560,
+   "median": 2115,
+   "n_shorts": 29,
+   "multiple": 155.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "other",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question"
+    ],
+    "format": "other",
+    "deity": "other",
+    "topic": "jeevan-saathi aur pichhle janm ke karm",
+    "cover_style": "two figures facing each other on a night riverbank, big Hindi question, a comment-bait poll with numbers 1-4 in orange circles",
+    "art_style": "illustrated",
+    "why": "A soulmate poll that asks viewers to comment a number: the 328k views come from comment bait, not devotion; we do not copy that prompt.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "9L8IwyK9qMw",
+   "url": "https://youtube.com/shorts/9L8IwyK9qMw",
+   "title": "मरने के बाद क्या होता है? आत्मा की रहस्यमयी यात्रा | Part 3",
+   "channel": "GURUKUL 2.0",
+   "channelId": "UCIO1JpB2JS7M0NRkGx6OXpw",
+   "published": "2026-12-26T03:00:43Z",
+   "ageDays": 5,
+   "seconds": 95,
+   "views": 109393,
+   "likes": 1839,
+   "thumb": "https://i.ytimg.com/vi/9L8IwyK9qMw/hqdefault.jpg",
+   "query": "गरुड़ पुराण",
+   "subs": 4850,
+   "median": 721,
+   "n_shorts": 29,
+   "multiple": 151.7,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "series",
+     "rahasya",
+     "question"
+    ],
+    "hook": "series",
+    "format": "series",
+    "deity": "vishnu",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "series",
+    "hooks": [
+     "series",
+     "question"
+    ],
+    "format": "series",
+    "deity": "vishnu",
+    "topic": "Garuda Puran: mrityu ke baad (Part 3)",
+    "cover_style": "Garuda figure pointing at a scroll, sage and a soul in white below, big 'गरुड़ पुराण' title with 'Part-3' tag",
+    "art_style": "illustrated",
+    "why": "Series tag plus a named scripture in the title; the bold text bands carry the cover without any face close-up.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "sSVTMpuBsOE",
+   "url": "https://youtube.com/shorts/sSVTMpuBsOE",
+   "title": "मां बम्लेश्वरी के दो मंदिरों का रहस्य 😱 #shorts",
+   "channel": "SECRET VISION ",
+   "channelId": "UCYA3iijFsgR0VCNIOw4MVCw",
+   "published": "2026-12-30T01:15:02Z",
+   "ageDays": 1.1,
+   "seconds": 11,
+   "views": 46517,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/sSVTMpuBsOE/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 351,
+   "median": 360,
+   "n_shorts": 23,
+   "multiple": 129.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "tiny channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "rahasya"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "other",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "listicle"
+    ],
+    "format": "facts",
+    "deity": "devi",
+    "topic": "Bamleshwari Maa ke do mandir",
+    "cover_style": "pilgrims climbing stone steps to a hilltop temple with red flags, small text 'दो मंदिर, एक आस्था' at the bottom",
+    "art_style": "cinematic",
+    "why": "An 11 s 'two temples' listicle with a calm temple scene; the number in the cover is what makes it a list, the image is plain.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "z63B2K9XEnE",
+   "url": "https://youtube.com/shorts/z63B2K9XEnE",
+   "title": "दुनिया की एकमात्र उल्टी हनुमान मूर्ति का अद्भुत रहस्य! 😱🚩 | Ulte Hanuman Mandir Sanwer #shorts",
+   "channel": "Explore India with Kanha",
+   "channelId": "UC9ClL-TftA_8-J_7PaXQG0g",
+   "published": "2026-12-28T13:57:37Z",
+   "ageDays": 2.6,
+   "seconds": 93,
+   "views": 68387,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/z63B2K9XEnE/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 987,
+   "median": 731,
+   "n_shorts": 29,
+   "multiple": 93.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "tiny channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "hanuman",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "strange-visual",
+    "hooks": [
+     "strange-visual",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "hanuman",
+    "topic": "ulti (upside-down) Hanuman murti",
+    "cover_style": "one upside-down Hanuman murti in a silver shrine, large red 'पाताल लोक रहस्य!' band across the middle",
+    "art_style": "real-photo",
+    "why": "A single inverted murti is an odd scene that raises the question alone; the red text band repeats the mystery.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "YWYEv6HWLL8",
+   "url": "https://youtube.com/shorts/YWYEv6HWLL8",
+   "title": "बरसाना का वो रहस्य! कैसे प्रकट हुईं राधा रानी? 😱 | पूरा इतिहास #barsana #radharani #sanatandharma",
+   "channel": "Vinod Unseen",
+   "channelId": "UCAUM5Gt130zBhymy1XlKoMg",
+   "published": "2026-12-24T12:49:06Z",
+   "ageDays": 6.6,
+   "seconds": 101,
+   "views": 102229,
+   "likes": 4702,
+   "thumb": "https://i.ytimg.com/vi/YWYEv6HWLL8/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 574,
+   "median": 5932,
+   "n_shorts": 7,
+   "multiple": 17.2,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "tiny channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "krishna",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "krishna",
+    "topic": "Barsana: Radha Rani kaise prakat hui",
+    "cover_style": "creator's shocked face in the lower centre, Radha deity at the top right, sketch inset, big red 'बरसाना का वो रहस्य!' text band",
+    "art_style": "cinematic",
+    "why": "Face plus shock plus a 'kaise' question: a classic reaction cover; our own version should show the place or murti, not a shocked presenter.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "LwtfyLWJzaY",
+   "url": "https://youtube.com/shorts/LwtfyLWJzaY",
+   "title": "नकटा मंदिर का रहस्य! आखिर सदियों से अधूरा क्यों है जांजगीर का यह मंदिर? 😱",
+   "channel": "Sanatan_bhakti",
+   "channelId": "UCkb_tkBctAxyJZjnYYU_GfQ",
+   "published": "2026-12-24T06:00:32Z",
+   "ageDays": 6.9,
+   "seconds": 163,
+   "views": 143104,
+   "likes": 2374,
+   "thumb": "https://i.ytimg.com/vi/LwtfyLWJzaY/hqdefault.jpg",
+   "query": "रहस्य मंदिर",
+   "subs": 9970,
+   "median": 8926.5,
+   "n_shorts": 30,
+   "multiple": 16,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "kyon",
+     "rahasya",
+     "question"
+    ],
+    "hook": "kyon",
+    "format": "facts",
+    "deity": "other",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "other",
+    "topic": "Nakta mandir Janjgir adhoora kyun",
+    "cover_style": "temple photo with a red arrow, huge yellow 'नकटा मंदिर' text, a mythic warrior and sage at the bottom, a question line at the top",
+    "art_style": "illustrated",
+    "why": "'Adhoora kyun?' is an unfinished-thing question that a temple shot explains in one glance; the red arrow points the eye to the subject.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  }
+ ],
+ "strong": [],
+ "near": [
+  {
+   "id": "kt52JUkfdqM",
+   "url": "https://youtube.com/shorts/kt52JUkfdqM",
+   "title": "गरुड़ पुराण के अनुसार इन 5 लक्ष्मी नामों का जाप करने से होती है धन की प्राप्ति!",
+   "channel": "Astro Rahul",
+   "views": 1654163,
+   "multiple": 1888.3,
+   "why_not": []
+  },
+  {
+   "id": "0scArbuwpnA",
+   "url": "https://youtube.com/shorts/0scArbuwpnA",
+   "title": "Pati Se Asantushti Aur Garud Puran Ka Niti Saar #shorts",
+   "channel": "Gyan Peeth",
+   "views": 1072431,
+   "multiple": 59.6,
+   "why_not": []
+  },
+  {
+   "id": "91oVsedJD0A",
+   "url": "https://youtube.com/shorts/91oVsedJD0A",
+   "title": "घर में मौत के बाद 13 दिन भगवान से दूरी क्यों? सूतक का रहस्य...",
+   "channel": "Tantra Gatha | तंत्र गाथा",
+   "views": 187598,
+   "multiple": 8.8,
+   "why_not": []
+  },
+  {
+   "id": "rckHgewuIas",
+   "url": "https://youtube.com/shorts/rckHgewuIas",
+   "title": "Deoghar Baidyanath Dham Ka Rahasya | Ravan Aur Baidyanath Jyotirling Ki Kahani l Shivganga Ki Kahani",
+   "channel": "I AM INDIA",
+   "views": 80474,
+   "multiple": 61.7,
+   "why_not": []
+  },
+  {
+   "id": "-Y1gHHn9M3w",
+   "url": "https://youtube.com/shorts/-Y1gHHn9M3w",
+   "title": "मृत्यु के ठीक बाद आत्मा के साथ क्या होता है?  | Garud Puran Myestry",
+   "channel": "Bhagwan._.Tales4",
+   "views": 52835,
+   "multiple": 1.7,
+   "why_not": [
+    "1.7x the channel median (needs 5x)"
+   ]
+  },
+  {
+   "id": "yJYxiWVn0zc",
+   "url": "https://youtube.com/shorts/yJYxiWVn0zc",
+   "title": "भारत का सबसे अमीर मंदिर और उसके छठे बंद तहखाने का रहस्य! 😱🕉️ #shorts #padmanabhaswamy##kerala",
+   "channel": "factosandip",
+   "views": 50526,
+   "multiple": 3,
+   "why_not": [
+    "3.0x the channel median (needs 5x)"
+   ]
+  }
+ ],
+ "reuploads": [
+  {
+   "id": "WgScdMV2co0",
+   "url": "https://youtube.com/shorts/WgScdMV2co0",
+   "title": "भगवान जगन्नाथ  मंदिर के 5 चौंकाने वाले रहस्य, जानिए क्यों है यह मंदिर खास!",
+   "channel": "Infinite Zone",
+   "views": 490101,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "07-d_qMFPiQ",
+   "url": "https://youtube.com/shorts/07-d_qMFPiQ",
+   "title": "मरने के बाद 13 दिन आत्मा कहाँ रहती है? 😨 गरुड़ पुराण | Part 1",
+   "channel": "2D ANIMATION STORIES ",
+   "views": 233088,
+   "signals": [
+    "tiny channel",
+    "new channel",
+    "random topics"
+   ]
+  },
+  {
+   "id": "EUXGaMPLEJI",
+   "url": "https://youtube.com/shorts/EUXGaMPLEJI",
+   "title": "संगम नगरी का एक नया रहस्य #mysterytemple #rahasyamayimandir #viralmandir #trending #viral",
+   "channel": "Vlogs sagar sahu",
+   "views": 109453,
+   "signals": [
+    "random topics",
+    "spammy title",
+    "non-devotional channel"
+   ]
+  },
+  {
+   "id": "hDaY3Zeqoek",
+   "url": "https://youtube.com/shorts/hDaY3Zeqoek",
+   "title": "मृत्यु के बाद 13 दिन आत्मा कहाँ रहती है? 😱 | गरुड़ पुराण भाग 1 #Shorts",
+   "channel": "सनातन रहस्य",
+   "views": 75293,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "CHFN9H-rjEM",
+   "url": "https://youtube.com/shorts/CHFN9H-rjEM",
+   "title": "बंद मंदिर का डरावना सच: सोमवार रात का रहस्य 🛕 #mystery #shorts",
+   "channel": "UNKNOWN RAAZ",
+   "views": 31724,
+   "signals": [
+    "tiny channel",
+    "new channel",
+    "random topics"
+   ]
+  },
+  {
+   "id": "xgtqk4GCStk",
+   "url": "https://youtube.com/shorts/xgtqk4GCStk",
+   "title": "उज्जैन महाकालेश्वर का वो रहस्य जो ज़मीन के नीचे छिपा है! 🔱 | Mahakaleshwar Jyotirlinga 3D",
+   "channel": "Hindunidhi",
+   "views": 30491,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  }
+ ],
+ "ideas_added": [
+  "facts:radar-girnar-dattatreya",
+  "facts:radar-janjgir-adhoora-mandir",
+  "facts:radar-ulti-hanuman-murti",
+  "kailash:radar-purana-diya-kailash",
+  "pov:radar-akhir-mein-kya-saath"
+ ],
+ "analysis_problems": []
+}

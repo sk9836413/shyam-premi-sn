@@ -8109,6 +8109,93 @@
     "added": "2026-12-30"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-girnar-dattatreya",
+   "p": 2,
+   "deity": "vishnu",
+   "name": "Girnar parvat aur Guru Dattatreya",
+   "playlist": "Prasiddh Mandir",
+   "label": "tradition",
+   "variant_only": "kyun",
+   "hook": "Girnar par Dattatreya ka dham kyun?",
+   "hook_hi": "गिरनार पर दत्तात्रेय का धाम क्यों?",
+   "angle": "Girnar parvat ki parampara: Guru Dattatreya ka tapobhoomi maana jata hai, aur pahad par chadhai ko tap aur bhakti se jodne ki lok manyata. Seedhiyon ki sankhya ya kisi ganana ka dava na karein; sirf sthal ki manyata aur katha batayein, aur text se check hone tak 'kehte hain' kahein.",
+   "cite": {
+    "work": "TODO: verify (Girnar parvat ki sthal-katha; Dattatreya ka Girnar se sambandh, Girnar Mahatmya ya Skanda Purana ki parampara)",
+    "ref": "TODO: verify (Girnar par Dattatreya ka tap, Girnar Mahatmya ka adhyay)"
+   },
+   "sources": [],
+   "keywords": [
+    "girnar parvat",
+    "dattatreya dham"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-31",
+    "refs": [
+     "https://youtube.com/shorts/Lc5Cf8N8RP4"
+    ],
+    "added": "2026-12-31"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-janjgir-adhoora-mandir",
+   "p": 2,
+   "deity": "other",
+   "name": "Janjgir ka Nakta mandir",
+   "playlist": "Mandir Itihas",
+   "label": "tradition",
+   "variant_only": "kyun",
+   "hook": "Janjgir ka adhoora mandir kyun?",
+   "hook_hi": "जांजगीर का अधूरा मंदिर क्यों?",
+   "angle": "Janjgir (Chhattisgarh) ke Nakta mandir ke adhoore hone par sthaniya lok manyatayein aur itihaas: kaun se shilpkar aur kis kaal ka zikr, aur kaam kyun ruka, ye pehle pustak aur puratatv ke bayan se check karo; jo sirf manyata ho use manyata hi kaho, aur mandir ki khubi ko dhyan se batao.",
+   "cite": {
+    "work": "TODO: verify (Nakta mandir Janjgir ka itihaas, puratatvik vivaran aur sthaniya lok katha)",
+    "ref": "TODO: verify (Nakta mandir ka adhoora nirman, ASI ya Chhattisgarh rajya ke prakashan)"
+   },
+   "sources": [],
+   "keywords": [
+    "nakta mandir",
+    "janjgir mandir"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-31",
+    "refs": [
+     "https://youtube.com/shorts/LwtfyLWJzaY"
+    ],
+    "added": "2026-12-31"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-ulti-hanuman-murti",
+   "p": 2,
+   "deity": "hanuman",
+   "name": "Ulti (oondhi) Hanuman murti",
+   "playlist": "Hanuman ji ke Prasiddh Mandir",
+   "label": "tradition",
+   "variant_only": "kyun",
+   "hook": "Ulti Hanuman murti kyun?",
+   "hook_hi": "उल्टी हनुमान मूर्ति क्यों?",
+   "angle": "Ulti (oondhi) Hanuman murti wale sthal ki lok manyata: bhakt ki manokamna, sthal ki katha aur mandir ki parampara. Sthal ka naam aur katha mandir ke apne bayan se check karo; kisi doosre mandir ki khaas baat yahan na milaao aur kisi chamatkar ka dava na karo.",
+   "cite": {
+    "work": "TODO: verify (ulti Hanuman murti wale sthal ki lok katha, mandir ka apna bayan)",
+    "ref": "TODO: verify (sthal ki katha ka adhyay ya mandir ka prakashit itihaas)"
+   },
+   "sources": [],
+   "keywords": [
+    "ulti hanuman",
+    "hanuman murti"
+   ],
+   "from": {
+    "source": "viral-radar 2026-12-31",
+    "refs": [
+     "https://youtube.com/shorts/z63B2K9XEnE"
+    ],
+    "added": "2026-12-31"
+   },
+   "status": "idea"
   }
  ]
 }
