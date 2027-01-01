@@ -112090,110 +112090,150 @@
  },
  "UCzTLOxxtSGSBqqAL7gast3w": {
   "title": "Almost Relevant",
-  "subs": 60900,
+  "subs": 95500,
   "hiddenSubs": false,
   "created": "2026-11-24T14:20:13.594134Z",
-  "at": "2026-12-15T20:51:44.419Z",
+  "at": "2027-01-01T03:44:26.232Z",
   "shorts": [
    {
+    "id": "OKdHqXrSQ8Q",
+    "views": 18508,
+    "at": "2026-12-29T09:30:26Z"
+   },
+   {
+    "id": "oBHTxqPVFAg",
+    "views": 1163490,
+    "at": "2026-12-28T09:30:26Z"
+   },
+   {
+    "id": "o9eLTZyjG50",
+    "views": 1131936,
+    "at": "2026-12-28T02:30:06Z"
+   },
+   {
+    "id": "Ggp_u3M3ESs",
+    "views": 363084,
+    "at": "2026-12-25T12:04:12Z"
+   },
+   {
+    "id": "jFa8-E9wBYE",
+    "views": 1308176,
+    "at": "2026-12-24T02:30:05Z"
+   },
+   {
+    "id": "XPcH9ZeRCnQ",
+    "views": 2296049,
+    "at": "2026-12-23T02:10:18Z"
+   },
+   {
+    "id": "KEU_QqPPvAc",
+    "views": 67244,
+    "at": "2026-12-22T16:45:38Z"
+   },
+   {
+    "id": "cvSiy1dUG_U",
+    "views": 1836899,
+    "at": "2026-12-20T11:30:33Z"
+   },
+   {
+    "id": "2Nsbq95rJTQ",
+    "views": 2587527,
+    "at": "2026-12-19T10:00:31Z"
+   },
+   {
+    "id": "L5mm0qn_hT8",
+    "views": 373823,
+    "at": "2026-12-17T02:00:00Z"
+   },
+   {
     "id": "Uhqfm8M5BuI",
-    "views": 75427,
+    "views": 1302483,
     "at": "2026-12-15T15:07:39Z"
    },
    {
     "id": "B-Y04viWjos",
-    "views": 30091,
+    "views": 97516,
     "at": "2026-12-15T03:00:05Z"
    },
    {
     "id": "dq6WGBzIo4k",
-    "views": 106975,
+    "views": 217059,
     "at": "2026-12-14T03:17:59Z"
    },
    {
     "id": "bwTAvLougt8",
-    "views": 3180808,
+    "views": 4207467,
     "at": "2026-12-11T16:00:11Z"
    },
    {
     "id": "_YbIWheuXPk",
-    "views": 1082152,
+    "views": 1237702,
     "at": "2026-12-10T13:00:39Z"
    },
    {
     "id": "w_MQg6_Olek",
-    "views": 12172012,
+    "views": 17522647,
     "at": "2026-12-10T02:30:02Z"
    },
    {
     "id": "CUr9pJ71VSc",
-    "views": 90010,
+    "views": 107857,
     "at": "2026-12-05T08:43:50Z"
    },
    {
     "id": "bTvBbuYmCns",
-    "views": 284152,
+    "views": 353229,
     "at": "2026-12-04T02:00:12Z"
    },
    {
     "id": "y2dSCOnYSTo",
-    "views": 191785,
+    "views": 240696,
     "at": "2026-12-03T18:59:44Z"
    },
    {
     "id": "v5tl7Fcfhng",
-    "views": 109712,
+    "views": 134483,
     "at": "2026-12-03T02:30:13Z"
    },
    {
     "id": "r-CJFyO_IAA",
-    "views": 558570,
+    "views": 664678,
     "at": "2026-11-29T13:13:04Z"
    },
    {
     "id": "_-EIOp-TWgs",
-    "views": 380443,
+    "views": 488955,
     "at": "2026-11-29T02:50:47Z"
    },
    {
     "id": "8zjTGD64trk",
-    "views": 78246,
+    "views": 115520,
     "at": "2026-11-28T08:08:00Z"
    },
    {
     "id": "A850N7y3RgU",
-    "views": 2221624,
+    "views": 2597548,
     "at": "2026-11-28T03:12:52Z"
    },
    {
     "id": "tL9FV0DkW60",
-    "views": 65535,
+    "views": 97540,
     "at": "2026-11-27T17:21:22Z"
    },
    {
     "id": "laj6AcvYjWw",
-    "views": 18981,
+    "views": 25545,
     "at": "2026-11-27T08:56:35Z"
    },
    {
     "id": "J51WLtjfF5U",
-    "views": 37596,
+    "views": 50469,
     "at": "2026-11-27T02:00:12Z"
    },
    {
     "id": "FTYNixYDxN4",
-    "views": 275372,
+    "views": 327159,
     "at": "2026-11-26T03:53:21Z"
-   },
-   {
-    "id": "ChG4LkfOigI",
-    "views": 19376,
-    "at": "2026-11-25T08:20:40Z"
-   },
-   {
-    "id": "51_W36lTSIM",
-    "views": 23662,
-    "at": "2026-11-24T20:43:38Z"
    }
   ],
   "dev_share": {
@@ -159063,6 +159103,3248 @@
   "dev_share": {
    "n": 20,
    "share": 0.9
+  }
+ },
+ "UC1GsZ4ZR6iBVl6rO6fmo0-Q": {
+  "title": "Mahrabit",
+  "subs": 98300,
+  "hiddenSubs": false,
+  "created": "2017-01-22T03:45:44Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "5Lu36aZvyPA",
+    "views": 5952,
+    "at": "2027-01-01T01:36:40Z"
+   },
+   {
+    "id": "VokJ0zZS_Vs",
+    "views": 14582,
+    "at": "2026-12-31T17:23:37Z"
+   },
+   {
+    "id": "IEMqf0kPs4M",
+    "views": 456788,
+    "at": "2026-12-31T09:33:19Z"
+   },
+   {
+    "id": "ZS-IM8poa08",
+    "views": 35407,
+    "at": "2026-12-31T01:43:04Z"
+   },
+   {
+    "id": "6l3SkoBgrkA",
+    "views": 223288,
+    "at": "2026-12-30T09:33:11Z"
+   },
+   {
+    "id": "XqWVcSouaCQ",
+    "views": 5735978,
+    "at": "2026-12-30T01:33:27Z"
+   },
+   {
+    "id": "DleuEzR-U8E",
+    "views": 5943752,
+    "at": "2026-12-29T09:33:57Z"
+   },
+   {
+    "id": "KIA12ORLDx8",
+    "views": 1052340,
+    "at": "2026-12-29T08:08:46Z"
+   },
+   {
+    "id": "Vjq9tiLuCsk",
+    "views": 568408,
+    "at": "2026-12-29T02:45:53Z"
+   },
+   {
+    "id": "SuGqLe4gT78",
+    "views": 48440,
+    "at": "2026-12-28T11:33:30Z"
+   },
+   {
+    "id": "haI-8Gg1k7M",
+    "views": 32589,
+    "at": "2026-12-28T09:33:33Z"
+   },
+   {
+    "id": "IOLiTM6CSqg",
+    "views": 829762,
+    "at": "2026-12-28T08:04:00Z"
+   },
+   {
+    "id": "Dib1t0nm6o0",
+    "views": 23086,
+    "at": "2026-12-28T01:33:36Z"
+   },
+   {
+    "id": "qCFaMpuT8cM",
+    "views": 10511,
+    "at": "2026-12-27T16:33:08Z"
+   },
+   {
+    "id": "5IMmn7wZE6E",
+    "views": 577072,
+    "at": "2026-12-27T15:33:33Z"
+   },
+   {
+    "id": "Z41tRzrbXHk",
+    "views": 607133,
+    "at": "2026-12-27T09:33:32Z"
+   },
+   {
+    "id": "JGp9tnPSHw4",
+    "views": 5299,
+    "at": "2026-12-27T04:33:09Z"
+   },
+   {
+    "id": "p8IjGhexe1k",
+    "views": 682655,
+    "at": "2026-12-27T01:33:01Z"
+   },
+   {
+    "id": "5TY5FN28Zgg",
+    "views": 27680,
+    "at": "2026-12-26T09:33:14Z"
+   },
+   {
+    "id": "Pq178ThuceI",
+    "views": 7868,
+    "at": "2026-12-26T01:33:28Z"
+   },
+   {
+    "id": "NIYgwesYjJ0",
+    "views": 2620334,
+    "at": "2026-12-25T14:41:47Z"
+   },
+   {
+    "id": "SucRiOlNcIU",
+    "views": 20622,
+    "at": "2026-12-25T13:33:36Z"
+   },
+   {
+    "id": "Pd-ytZFfNMo",
+    "views": 541302,
+    "at": "2026-12-25T09:33:07Z"
+   },
+   {
+    "id": "i9046miMAZ4",
+    "views": 20623,
+    "at": "2026-12-25T07:33:33Z"
+   },
+   {
+    "id": "P3lIPNdfuaQ",
+    "views": 34539,
+    "at": "2026-12-25T01:33:09Z"
+   },
+   {
+    "id": "bgQMMj6MPf8",
+    "views": 88128,
+    "at": "2026-12-24T15:33:08Z"
+   },
+   {
+    "id": "nAnNdNVvrpE",
+    "views": 115203,
+    "at": "2026-12-24T13:33:02Z"
+   },
+   {
+    "id": "q4N38l5kdU8",
+    "views": 2764730,
+    "at": "2026-12-24T11:33:19Z"
+   },
+   {
+    "id": "r1nhAXP9P4Y",
+    "views": 33278,
+    "at": "2026-12-24T09:33:19Z"
+   },
+   {
+    "id": "ku3wDgZXnxI",
+    "views": 36786,
+    "at": "2026-12-24T07:03:19Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.2
+  }
+ },
+ "UCLNFIb0wTUkM_9RZvWzbwYw": {
+  "title": "🪔 “भक्ति धुनि” — Bhakti Dhuni",
+  "subs": 29700,
+  "hiddenSubs": false,
+  "created": "2026-09-30T05:01:20.17508Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "QLAqlJ7kkDA",
+    "views": 382,
+    "at": "2027-01-01T01:09:03Z"
+   },
+   {
+    "id": "AKBJZ869gyw",
+    "views": 1997,
+    "at": "2026-12-31T13:09:04Z"
+   },
+   {
+    "id": "IxLD5KeYSTw",
+    "views": 3581,
+    "at": "2026-12-31T01:09:38Z"
+   },
+   {
+    "id": "yDabLM2-Wwc",
+    "views": 2566,
+    "at": "2026-12-30T01:09:38Z"
+   },
+   {
+    "id": "V6y2VVke0us",
+    "views": 2980,
+    "at": "2026-12-29T13:09:11Z"
+   },
+   {
+    "id": "_h5AIo4nucc",
+    "views": 3935486,
+    "at": "2026-12-29T01:09:15Z"
+   },
+   {
+    "id": "8gdZORFpoNs",
+    "views": 127655,
+    "at": "2026-12-28T01:09:27Z"
+   },
+   {
+    "id": "YHIvrocnIq4",
+    "views": 5279,
+    "at": "2026-12-27T13:09:20Z"
+   },
+   {
+    "id": "oB9pAfUXEmU",
+    "views": 7935,
+    "at": "2026-12-26T13:39:39Z"
+   },
+   {
+    "id": "8bULdr6kib4",
+    "views": 5912,
+    "at": "2026-12-24T13:39:06Z"
+   },
+   {
+    "id": "Mkg9DqMdbIY",
+    "views": 2530,
+    "at": "2026-12-23T13:39:28Z"
+   },
+   {
+    "id": "TgJ9VzoFJJ0",
+    "views": 3595,
+    "at": "2026-12-22T13:09:28Z"
+   },
+   {
+    "id": "VzO1MdFvA3A",
+    "views": 2459,
+    "at": "2026-12-21T13:39:29Z"
+   },
+   {
+    "id": "L_0OiaCALy8",
+    "views": 19360,
+    "at": "2026-12-21T01:09:30Z"
+   },
+   {
+    "id": "M2Jet51s0xM",
+    "views": 43892,
+    "at": "2026-12-19T13:39:14Z"
+   },
+   {
+    "id": "5x06DVu7Ov8",
+    "views": 4025,
+    "at": "2026-12-18T13:49:30Z"
+   },
+   {
+    "id": "yutm1J9SrQ4",
+    "views": 5704,
+    "at": "2026-12-16T13:39:24Z"
+   },
+   {
+    "id": "6ySM-uzRf78",
+    "views": 1737,
+    "at": "2026-12-15T13:39:21Z"
+   },
+   {
+    "id": "lCrj00nbfGs",
+    "views": 9503,
+    "at": "2026-12-14T13:39:39Z"
+   },
+   {
+    "id": "A-hDLd0DP_E",
+    "views": 2604,
+    "at": "2026-12-12T13:39:30Z"
+   },
+   {
+    "id": "RYAq-Sq_ryE",
+    "views": 4970,
+    "at": "2026-12-08T13:39:05Z"
+   },
+   {
+    "id": "kl7u2kdoulw",
+    "views": 4355,
+    "at": "2026-12-07T13:39:00Z"
+   },
+   {
+    "id": "hwk1dfCtYug",
+    "views": 200071,
+    "at": "2026-12-06T13:39:35Z"
+   },
+   {
+    "id": "YyTwPzAk2yw",
+    "views": 636467,
+    "at": "2026-12-05T13:39:19Z"
+   },
+   {
+    "id": "LL66WvuY_rM",
+    "views": 1251,
+    "at": "2026-12-02T13:09:28Z"
+   },
+   {
+    "id": "SJvb3Nmes-0",
+    "views": 3488,
+    "at": "2026-11-29T13:09:21Z"
+   },
+   {
+    "id": "TU5M7S5hGwA",
+    "views": 3269,
+    "at": "2026-11-28T13:39:20Z"
+   },
+   {
+    "id": "kP5UTmBT0Es",
+    "views": 1344,
+    "at": "2026-11-26T13:39:10Z"
+   },
+   {
+    "id": "f4HNRokfrnI",
+    "views": 1673,
+    "at": "2026-11-25T13:32:03Z"
+   },
+   {
+    "id": "M-9Xg33ng1U",
+    "views": 1388,
+    "at": "2026-11-23T13:39:26Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.9
+  }
+ },
+ "UCcT1Vs25W99vpiQ6YkFBugg": {
+  "title": "Stoner Explains ",
+  "subs": 32700,
+  "hiddenSubs": false,
+  "created": "2019-11-16T17:16:47.909218Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "cxZKJXco1qY",
+    "views": 311165,
+    "at": "2026-12-29T13:08:34Z"
+   },
+   {
+    "id": "x1zF6KIRkKU",
+    "views": 137627,
+    "at": "2026-12-29T06:11:04Z"
+   },
+   {
+    "id": "UPLrAVh-e9k",
+    "views": 127274,
+    "at": "2026-12-28T13:59:48Z"
+   },
+   {
+    "id": "8h3GLe4foRw",
+    "views": 145015,
+    "at": "2026-12-28T03:25:39Z"
+   },
+   {
+    "id": "C8f3z1ydo3U",
+    "views": 3073489,
+    "at": "2026-12-27T10:26:16Z"
+   },
+   {
+    "id": "0v6fON-Ot_U",
+    "views": 55184,
+    "at": "2026-12-27T05:17:35Z"
+   },
+   {
+    "id": "UUhf0qdbyOg",
+    "views": 307721,
+    "at": "2026-12-27T04:14:27Z"
+   },
+   {
+    "id": "UHCmugr9YhY",
+    "views": 88950,
+    "at": "2026-12-26T09:58:02Z"
+   },
+   {
+    "id": "2mY_kKfuWPc",
+    "views": 482288,
+    "at": "2026-12-26T05:19:54Z"
+   },
+   {
+    "id": "42ypFowDhoY",
+    "views": 2324416,
+    "at": "2026-12-25T13:21:55Z"
+   },
+   {
+    "id": "TuYc0hZU-s4",
+    "views": 2537883,
+    "at": "2026-12-25T05:28:05Z"
+   },
+   {
+    "id": "ZJIMUwpht40",
+    "views": 1062474,
+    "at": "2026-12-24T17:13:52Z"
+   },
+   {
+    "id": "xMlbF7X1i_c",
+    "views": 361155,
+    "at": "2026-12-24T14:19:23Z"
+   },
+   {
+    "id": "uPYfLjDWRmE",
+    "views": 720042,
+    "at": "2026-12-24T06:20:03Z"
+   },
+   {
+    "id": "dTmed2Rh_aY",
+    "views": 1660266,
+    "at": "2026-12-23T14:28:47Z"
+   },
+   {
+    "id": "BOeTMlbTfng",
+    "views": 565746,
+    "at": "2026-12-23T03:16:45Z"
+   },
+   {
+    "id": "ZGCzLMfwYDs",
+    "views": 376142,
+    "at": "2026-12-21T05:51:28Z"
+   },
+   {
+    "id": "TLunECrXZyE",
+    "views": 297076,
+    "at": "2026-12-16T16:59:49Z"
+   },
+   {
+    "id": "9b8hyatNIng",
+    "views": 691589,
+    "at": "2026-12-16T11:33:38Z"
+   },
+   {
+    "id": "1v2JMhJMf8o",
+    "views": 333509,
+    "at": "2026-12-16T04:24:31Z"
+   },
+   {
+    "id": "rjMnnPCRYFM",
+    "views": 195387,
+    "at": "2026-12-15T18:05:45Z"
+   },
+   {
+    "id": "2jKxatYII9Y",
+    "views": 13527,
+    "at": "2026-12-14T10:03:34Z"
+   },
+   {
+    "id": "UxykdjdRrAY",
+    "views": 104168,
+    "at": "2026-12-13T12:41:30Z"
+   },
+   {
+    "id": "bjO1dzL-QVk",
+    "views": 11387,
+    "at": "2026-12-13T09:07:30Z"
+   },
+   {
+    "id": "G7XK7HR8T_c",
+    "views": 5477779,
+    "at": "2026-12-12T16:21:59Z"
+   },
+   {
+    "id": "sIVsD6ifVjw",
+    "views": 21392,
+    "at": "2026-12-12T06:38:39Z"
+   },
+   {
+    "id": "8b7TGwuEUco",
+    "views": 6411674,
+    "at": "2026-12-10T13:38:13Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.05
+  }
+ },
+ "UCvQdZ8L2QdGnbpfln8M60CA": {
+  "title": "Infinity Epics",
+  "subs": 3750,
+  "hiddenSubs": false,
+  "created": "2026-11-17T13:48:42.522041Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "yOcDm-jkIuQ",
+    "views": 1814,
+    "at": "2026-12-30T11:43:04Z"
+   },
+   {
+    "id": "b0QYB6M-8bk",
+    "views": 4423,
+    "at": "2026-12-29T11:47:10Z"
+   },
+   {
+    "id": "ZcidnK4DDoA",
+    "views": 5371,
+    "at": "2026-12-28T12:27:26Z"
+   },
+   {
+    "id": "ZSKVRAIBCTw",
+    "views": 1229,
+    "at": "2026-12-28T07:33:30Z"
+   },
+   {
+    "id": "0dr1UzTNq7k",
+    "views": 2651,
+    "at": "2026-12-27T12:53:12Z"
+   },
+   {
+    "id": "-SERyMzR_wE",
+    "views": 67021,
+    "at": "2026-12-26T12:33:06Z"
+   },
+   {
+    "id": "FjDugpyfXiA",
+    "views": 1949613,
+    "at": "2026-12-26T07:03:20Z"
+   },
+   {
+    "id": "22SikJFfg-k",
+    "views": 6128,
+    "at": "2026-12-25T12:33:17Z"
+   },
+   {
+    "id": "1h6WZ9j6ipQ",
+    "views": 4117,
+    "at": "2026-12-23T12:33:01Z"
+   },
+   {
+    "id": "4gWP7cdyyYk",
+    "views": 1937,
+    "at": "2026-12-21T13:01:20Z"
+   },
+   {
+    "id": "DcGXHiJYjkA",
+    "views": 1335,
+    "at": "2026-12-20T07:31:34Z"
+   },
+   {
+    "id": "ZyfRHgu1x64",
+    "views": 259,
+    "at": "2026-12-19T13:13:10Z"
+   },
+   {
+    "id": "xIBh0z4t8ZM",
+    "views": 263,
+    "at": "2026-12-17T10:00:36Z"
+   },
+   {
+    "id": "IiF-sMQYHzU",
+    "views": 288,
+    "at": "2026-12-14T12:00:23Z"
+   },
+   {
+    "id": "mIYNzCkqDOk",
+    "views": 320,
+    "at": "2026-12-13T06:03:12Z"
+   },
+   {
+    "id": "nYmBd_mE4jo",
+    "views": 622,
+    "at": "2026-12-12T17:10:04Z"
+   }
+  ],
+  "dev_share": {
+   "n": 16,
+   "share": 0.94
+  }
+ },
+ "UCvOJBPeS5AJuCCw6mYLyjlw": {
+  "title": "Lore Latch Stories",
+  "subs": 1630,
+  "hiddenSubs": false,
+  "created": "2014-05-08T05:08:56Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "rOeCii6Qdzo",
+    "views": 51,
+    "at": "2026-12-31T12:30:13Z"
+   },
+   {
+    "id": "FC2j4ooO5y0",
+    "views": 286,
+    "at": "2026-12-30T11:30:27Z"
+   },
+   {
+    "id": "l2zykPC-Pq4",
+    "views": 46489,
+    "at": "2026-12-29T00:30:25Z"
+   },
+   {
+    "id": "s2zv84ZF81E",
+    "views": 64000,
+    "at": "2026-12-28T11:30:03Z"
+   },
+   {
+    "id": "NvEXGLEW05w",
+    "views": 3506,
+    "at": "2026-12-28T01:00:38Z"
+   },
+   {
+    "id": "y52M_EKdabk",
+    "views": 10250,
+    "at": "2026-12-27T01:00:15Z"
+   },
+   {
+    "id": "vQsLRnIl4SY",
+    "views": 447462,
+    "at": "2026-12-26T00:30:26Z"
+   },
+   {
+    "id": "6kpIzgh8sR0",
+    "views": 18087,
+    "at": "2026-12-25T04:46:38Z"
+   },
+   {
+    "id": "-SiDft4gqTE",
+    "views": 1768480,
+    "at": "2026-12-25T01:37:44Z"
+   },
+   {
+    "id": "dgCW82bkj2k",
+    "views": 10140,
+    "at": "2026-12-24T16:55:52Z"
+   },
+   {
+    "id": "DriTNx5I-2c",
+    "views": 9561,
+    "at": "2026-12-24T02:11:21Z"
+   },
+   {
+    "id": "rqH7thfcsqE",
+    "views": 34367,
+    "at": "2026-12-23T12:10:14Z"
+   },
+   {
+    "id": "k3hQr5MAbfM",
+    "views": 1922,
+    "at": "2026-12-23T03:42:32Z"
+   },
+   {
+    "id": "KctjG6cBkOs",
+    "views": 34767,
+    "at": "2026-12-23T02:06:59Z"
+   },
+   {
+    "id": "ZyK2O61EXn8",
+    "views": 1923,
+    "at": "2026-12-21T14:35:23Z"
+   },
+   {
+    "id": "IouvaWUaoJo",
+    "views": 1264,
+    "at": "2026-12-20T15:57:01Z"
+   },
+   {
+    "id": "FqkYSpFRuGI",
+    "views": 1220,
+    "at": "2026-12-20T15:53:03Z"
+   },
+   {
+    "id": "bOO-1pWGCDo",
+    "views": 410,
+    "at": "2026-12-20T15:00:25Z"
+   },
+   {
+    "id": "QYDTE9jqsNw",
+    "views": 1317,
+    "at": "2026-12-20T14:32:41Z"
+   },
+   {
+    "id": "X-CQIAWrq74",
+    "views": 1790,
+    "at": "2026-12-20T14:26:58Z"
+   },
+   {
+    "id": "YCAfxeGpTyM",
+    "views": 1306,
+    "at": "2026-12-20T13:16:54Z"
+   },
+   {
+    "id": "Ax1aRprHNfE",
+    "views": 1424,
+    "at": "2026-12-19T16:42:27Z"
+   },
+   {
+    "id": "d5aJug_aqOs",
+    "views": 1406,
+    "at": "2026-12-19T16:37:54Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.35
+  }
+ },
+ "UC4tvopu5cP7iJ40Q2I7sFVA": {
+  "title": "Prachin Bharat Ki Kathayen",
+  "subs": 14300,
+  "hiddenSubs": false,
+  "created": "2026-08-08T09:30:00.598621Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "cyNvQEDsBWk",
+    "views": 28325,
+    "at": "2026-12-31T13:09:01Z"
+   },
+   {
+    "id": "U_TBztwsq_s",
+    "views": 408378,
+    "at": "2026-12-30T13:38:20Z"
+   },
+   {
+    "id": "GETMZlwAwEI",
+    "views": 67675,
+    "at": "2026-12-29T13:50:50Z"
+   },
+   {
+    "id": "rRcc7ZuipC0",
+    "views": 79344,
+    "at": "2026-12-28T14:06:09Z"
+   },
+   {
+    "id": "uC_TpP0kPxU",
+    "views": 815145,
+    "at": "2026-12-27T13:08:37Z"
+   },
+   {
+    "id": "ukBoY3VEPws",
+    "views": 13293,
+    "at": "2026-12-27T06:27:07Z"
+   },
+   {
+    "id": "UgCMclZCqH0",
+    "views": 184881,
+    "at": "2026-12-26T13:56:05Z"
+   },
+   {
+    "id": "1emJKO5j5p8",
+    "views": 62727,
+    "at": "2026-12-26T08:22:37Z"
+   },
+   {
+    "id": "k95r376C9qQ",
+    "views": 168139,
+    "at": "2026-12-25T13:54:20Z"
+   },
+   {
+    "id": "b-6oXPzh4nU",
+    "views": 1727176,
+    "at": "2026-12-25T06:38:33Z"
+   },
+   {
+    "id": "Z-EqdoL8m58",
+    "views": 104065,
+    "at": "2026-12-24T13:13:01Z"
+   },
+   {
+    "id": "J03MSABaioM",
+    "views": 670932,
+    "at": "2026-12-23T13:42:38Z"
+   },
+   {
+    "id": "zjQ2qH98U3Y",
+    "views": 3143,
+    "at": "2026-12-22T13:28:54Z"
+   },
+   {
+    "id": "1u1DhJaOurU",
+    "views": 3501,
+    "at": "2026-12-21T13:33:14Z"
+   },
+   {
+    "id": "1q7hNzCKMQw",
+    "views": 1125707,
+    "at": "2026-12-20T11:13:29Z"
+   },
+   {
+    "id": "8sPW0AyqjsI",
+    "views": 3108,
+    "at": "2026-12-19T14:02:07Z"
+   },
+   {
+    "id": "RY2aYBzOH0w",
+    "views": 5545,
+    "at": "2026-12-18T13:51:27Z"
+   },
+   {
+    "id": "bG6FNgCaDxM",
+    "views": 72013,
+    "at": "2026-12-17T16:11:33Z"
+   },
+   {
+    "id": "HbJ37i5OyMU",
+    "views": 3576,
+    "at": "2026-12-16T13:10:58Z"
+   },
+   {
+    "id": "5GM-uHQdVn8",
+    "views": 7268,
+    "at": "2026-12-15T14:24:27Z"
+   },
+   {
+    "id": "ObpCm2iRUxA",
+    "views": 1017,
+    "at": "2026-12-14T13:43:45Z"
+   },
+   {
+    "id": "mJCsYP2fsV4",
+    "views": 66999,
+    "at": "2026-12-13T09:28:21Z"
+   },
+   {
+    "id": "1j0t8HrpLIs",
+    "views": 2648,
+    "at": "2026-12-12T13:29:36Z"
+   },
+   {
+    "id": "_CpteIlq2eE",
+    "views": 3789,
+    "at": "2026-12-11T13:52:56Z"
+   },
+   {
+    "id": "k3MOnobFyD0",
+    "views": 747,
+    "at": "2026-12-10T13:17:19Z"
+   },
+   {
+    "id": "Lj_kLFCDnes",
+    "views": 5447,
+    "at": "2026-12-09T13:59:55Z"
+   },
+   {
+    "id": "mfV9CLXv_TE",
+    "views": 881,
+    "at": "2026-12-08T04:24:31Z"
+   },
+   {
+    "id": "bSl23FoDoy0",
+    "views": 31,
+    "at": "2026-12-07T13:56:21Z"
+   },
+   {
+    "id": "FfKpdpBlc9U",
+    "views": 217,
+    "at": "2026-12-06T14:06:08Z"
+   },
+   {
+    "id": "qgnxjkn2pqY",
+    "views": 217,
+    "at": "2026-12-05T14:47:08Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.95
+  }
+ },
+ "UC3j2uXXxpXd-hWaT88b9tOQ": {
+  "title": "श्रद्धा दीप",
+  "subs": 99700,
+  "hiddenSubs": false,
+  "created": "2025-07-30T15:16:05.673758Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "A4VLtXC-j0E",
+    "views": 2702,
+    "at": "2026-12-31T14:58:06Z"
+   },
+   {
+    "id": "L4zP0fGy1YE",
+    "views": 3744,
+    "at": "2026-12-31T06:42:06Z"
+   },
+   {
+    "id": "Pv1PG7w9NxU",
+    "views": 5373,
+    "at": "2026-12-30T14:39:11Z"
+   },
+   {
+    "id": "wk9JjsvqZEQ",
+    "views": 1689832,
+    "at": "2026-12-30T07:50:16Z"
+   },
+   {
+    "id": "uBhTZ0XE9DU",
+    "views": 29490,
+    "at": "2026-12-29T14:15:13Z"
+   },
+   {
+    "id": "Esl6fbp4TJA",
+    "views": 29654,
+    "at": "2026-12-29T06:00:25Z"
+   },
+   {
+    "id": "OT5hJUfvFIg",
+    "views": 18254,
+    "at": "2026-12-28T14:35:58Z"
+   },
+   {
+    "id": "qv3owq6MSqM",
+    "views": 10060,
+    "at": "2026-12-28T07:29:54Z"
+   },
+   {
+    "id": "ksD4xz3gqM8",
+    "views": 282326,
+    "at": "2026-12-27T14:42:49Z"
+   },
+   {
+    "id": "bYE0HGHbOaI",
+    "views": 90509,
+    "at": "2026-12-27T06:40:28Z"
+   },
+   {
+    "id": "4H8xLRVHqjg",
+    "views": 5936,
+    "at": "2026-12-26T14:22:24Z"
+   },
+   {
+    "id": "sYNWnk7aP3Y",
+    "views": 201449,
+    "at": "2026-12-26T06:04:22Z"
+   },
+   {
+    "id": "iDoopL1oiLQ",
+    "views": 997361,
+    "at": "2026-12-25T14:43:29Z"
+   },
+   {
+    "id": "yJwaQR5phvU",
+    "views": 10269,
+    "at": "2026-12-25T06:31:31Z"
+   },
+   {
+    "id": "RhqgdxgiHQ8",
+    "views": 10393,
+    "at": "2026-12-24T15:05:31Z"
+   },
+   {
+    "id": "leF-6wl-ahk",
+    "views": 33968,
+    "at": "2026-12-24T06:13:22Z"
+   },
+   {
+    "id": "zDJkXYjXACs",
+    "views": 4929,
+    "at": "2026-12-23T13:36:00Z"
+   },
+   {
+    "id": "2QqpyvnDloQ",
+    "views": 17653,
+    "at": "2026-12-23T07:20:03Z"
+   },
+   {
+    "id": "QUIhQulwsO8",
+    "views": 11111,
+    "at": "2026-12-23T01:13:27Z"
+   },
+   {
+    "id": "8-QiY4YK3dk",
+    "views": 8560,
+    "at": "2026-12-22T13:51:52Z"
+   },
+   {
+    "id": "qiZlJDUEAY0",
+    "views": 10570,
+    "at": "2026-12-22T06:42:48Z"
+   },
+   {
+    "id": "coE49s-vAts",
+    "views": 134791,
+    "at": "2026-12-21T13:38:33Z"
+   },
+   {
+    "id": "t_F0and3xtE",
+    "views": 981628,
+    "at": "2026-12-21T07:21:14Z"
+   },
+   {
+    "id": "XYEYeL7EdyU",
+    "views": 8220,
+    "at": "2026-12-20T13:13:50Z"
+   },
+   {
+    "id": "sigolvzWgsU",
+    "views": 7385,
+    "at": "2026-12-20T06:15:10Z"
+   },
+   {
+    "id": "p0phtaZAQVM",
+    "views": 3840,
+    "at": "2026-12-20T00:48:17Z"
+   },
+   {
+    "id": "YjiNpkhhi5A",
+    "views": 19528,
+    "at": "2026-12-19T15:09:53Z"
+   },
+   {
+    "id": "bcDMa648vcY",
+    "views": 6930,
+    "at": "2026-12-19T11:00:14Z"
+   },
+   {
+    "id": "uj0xRKdS-sI",
+    "views": 19102,
+    "at": "2026-12-19T06:01:00Z"
+   },
+   {
+    "id": "_9RBqQT6D34",
+    "views": 19692,
+    "at": "2026-12-18T13:55:47Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.85
+  }
+ },
+ "UCShmZCgDOYJs74F0pTlmxbA": {
+  "title": "Katha Kosh Puran",
+  "subs": 37900,
+  "hiddenSubs": false,
+  "created": "2020-10-07T17:23:33.169811Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "DIbnkyUkQSI",
+    "views": 535638,
+    "at": "2026-12-31T14:38:54Z"
+   },
+   {
+    "id": "jwkhIrbVqBE",
+    "views": 1537791,
+    "at": "2026-12-31T03:48:48Z"
+   },
+   {
+    "id": "EGuPA5FnsA8",
+    "views": 10267797,
+    "at": "2026-12-30T04:35:31Z"
+   },
+   {
+    "id": "kFhpvblKRHY",
+    "views": 13729588,
+    "at": "2026-12-29T02:37:59Z"
+   },
+   {
+    "id": "JzL9V49v2Ww",
+    "views": 118035,
+    "at": "2026-12-28T03:22:27Z"
+   },
+   {
+    "id": "Id6sECaWUlQ",
+    "views": 26430,
+    "at": "2026-12-27T13:29:39Z"
+   },
+   {
+    "id": "j6JOPZskFrw",
+    "views": 1621837,
+    "at": "2026-12-27T03:18:30Z"
+   },
+   {
+    "id": "NQhYlH2rssQ",
+    "views": 921544,
+    "at": "2026-12-26T02:21:10Z"
+   },
+   {
+    "id": "pN5xMGCQGQs",
+    "views": 1094937,
+    "at": "2026-12-25T12:44:55Z"
+   },
+   {
+    "id": "mqktwB-NjOI",
+    "views": 20011,
+    "at": "2026-12-25T03:33:16Z"
+   },
+   {
+    "id": "L_FiTNONkb8",
+    "views": 249589,
+    "at": "2026-12-24T03:44:52Z"
+   },
+   {
+    "id": "09vRj0BZUq4",
+    "views": 14008,
+    "at": "2026-12-23T14:26:40Z"
+   },
+   {
+    "id": "9mShpwfivF0",
+    "views": 562897,
+    "at": "2026-12-23T03:36:47Z"
+   },
+   {
+    "id": "RjHOFXoP6W0",
+    "views": 11870,
+    "at": "2026-12-03T14:44:34Z"
+   },
+   {
+    "id": "YpxyjzA3t6Y",
+    "views": 15902,
+    "at": "2026-11-30T12:58:05Z"
+   },
+   {
+    "id": "zjSIUFzQIIs",
+    "views": 8449,
+    "at": "2026-11-30T07:33:29Z"
+   },
+   {
+    "id": "eEPut6gj5co",
+    "views": 44297,
+    "at": "2026-11-29T13:13:58Z"
+   },
+   {
+    "id": "1yCqLXkAmrM",
+    "views": 36632,
+    "at": "2026-11-28T14:03:31Z"
+   },
+   {
+    "id": "YQ_6pRP_8yI",
+    "views": 34569,
+    "at": "2026-11-27T15:50:33Z"
+   },
+   {
+    "id": "rAAu8CKtCKg",
+    "views": 10444,
+    "at": "2026-11-26T13:18:07Z"
+   },
+   {
+    "id": "ecucbYK6v6o",
+    "views": 7959,
+    "at": "2026-11-25T14:23:30Z"
+   },
+   {
+    "id": "c7kXv_eqld0",
+    "views": 14233,
+    "at": "2026-11-25T04:09:45Z"
+   },
+   {
+    "id": "j-zgPBZfTeY",
+    "views": 3945,
+    "at": "2026-11-24T04:42:19Z"
+   },
+   {
+    "id": "y7Ug3y85RGc",
+    "views": 5627,
+    "at": "2026-11-23T13:22:04Z"
+   },
+   {
+    "id": "HzO_BMSzPvw",
+    "views": 5801,
+    "at": "2026-11-23T03:37:42Z"
+   },
+   {
+    "id": "Aco_y2OBkEY",
+    "views": 5323,
+    "at": "2026-11-22T02:44:31Z"
+   },
+   {
+    "id": "QIKOmqmA5ZQ",
+    "views": 4967,
+    "at": "2026-11-21T13:28:25Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.3
+  }
+ },
+ "UCpF5v--yxEGaR9CF_bHbs9g": {
+  "title": "Retro Stories ",
+  "subs": 13300,
+  "hiddenSubs": false,
+  "created": "2023-09-26T15:24:21.509433Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "JgMtqacCxcI",
+    "views": 1599232,
+    "at": "2026-12-28T16:14:11Z"
+   },
+   {
+    "id": "Wi7cj4xIK3o",
+    "views": 112334,
+    "at": "2026-12-26T13:42:51Z"
+   },
+   {
+    "id": "lDJU4zjH9YY",
+    "views": 1811,
+    "at": "2026-12-21T09:45:26Z"
+   },
+   {
+    "id": "p3DNxmXPC2c",
+    "views": 479,
+    "at": "2026-12-13T14:31:07Z"
+   },
+   {
+    "id": "Z1EjEcVALnM",
+    "views": 1773,
+    "at": "2026-12-01T13:31:28Z"
+   },
+   {
+    "id": "AblI1N0dKfg",
+    "views": 1778,
+    "at": "2026-11-15T17:11:27Z"
+   },
+   {
+    "id": "qJJCuG39d3w",
+    "views": 4440,
+    "at": "2026-11-08T16:32:09Z"
+   },
+   {
+    "id": "kJRFtyMt19U",
+    "views": 2176,
+    "at": "2026-10-31T16:33:11Z"
+   },
+   {
+    "id": "XXEiDLVdiBE",
+    "views": 1275,
+    "at": "2026-10-30T16:37:00Z"
+   },
+   {
+    "id": "IhJwF_FJbjQ",
+    "views": 1883,
+    "at": "2026-10-28T17:12:44Z"
+   },
+   {
+    "id": "C3_sIwU8yvg",
+    "views": 529,
+    "at": "2026-10-24T14:35:13Z"
+   },
+   {
+    "id": "xmdUaikeSOE",
+    "views": 1703,
+    "at": "2026-10-09T13:22:58Z"
+   },
+   {
+    "id": "VXnwu5AUCLQ",
+    "views": 432,
+    "at": "2026-10-04T13:26:45Z"
+   },
+   {
+    "id": "JlXv_S54rPU",
+    "views": 699,
+    "at": "2026-09-02T14:00:19Z"
+   },
+   {
+    "id": "b1HyYBiRiGg",
+    "views": 1362,
+    "at": "2026-08-29T17:04:21Z"
+   },
+   {
+    "id": "1nf_OaPKxBU",
+    "views": 139,
+    "at": "2026-08-28T06:28:37Z"
+   },
+   {
+    "id": "IokMyNaU04g",
+    "views": 322,
+    "at": "2026-08-20T16:48:46Z"
+   },
+   {
+    "id": "-OCpBjn2E3M",
+    "views": 183,
+    "at": "2026-08-10T12:30:14Z"
+   },
+   {
+    "id": "H-I2XrXvnIc",
+    "views": 249,
+    "at": "2026-08-05T06:09:35Z"
+   },
+   {
+    "id": "aoi6LC_ZylQ",
+    "views": 304,
+    "at": "2026-07-09T16:42:15Z"
+   },
+   {
+    "id": "XV0LsF4W5sQ",
+    "views": 974,
+    "at": "2026-06-19T16:07:35Z"
+   },
+   {
+    "id": "p3NL4ymcHqs",
+    "views": 87,
+    "at": "2026-06-14T17:25:59Z"
+   },
+   {
+    "id": "PQNMnosuISI",
+    "views": 1577,
+    "at": "2026-06-03T15:59:29Z"
+   },
+   {
+    "id": "8KfVYIlA8G8",
+    "views": 1804,
+    "at": "2026-05-03T15:48:26Z"
+   },
+   {
+    "id": "D8oODQiMjTM",
+    "views": 735,
+    "at": "2026-04-19T17:13:14Z"
+   },
+   {
+    "id": "aqFqaqXKgJ8",
+    "views": 227,
+    "at": "2026-04-17T15:30:03Z"
+   },
+   {
+    "id": "Jsr0SCvrLlw",
+    "views": 652,
+    "at": "2026-04-12T12:54:40Z"
+   },
+   {
+    "id": "sfQ4Uv_O3BU",
+    "views": 1915,
+    "at": "2026-04-05T17:30:02Z"
+   },
+   {
+    "id": "9skeiY97BLQ",
+    "views": 445,
+    "at": "2026-03-27T16:43:44Z"
+   },
+   {
+    "id": "v_swPYDwRSk",
+    "views": 2038,
+    "at": "2026-03-25T18:06:56Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.1
+  }
+ },
+ "UCDbSl3p47ZBk_-llQk1FWnQ": {
+  "title": "Mythic Mind",
+  "subs": 27600,
+  "hiddenSubs": false,
+  "created": "2019-12-11T13:06:21.939817Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "lCrgrUfHHX4",
+    "views": 1561,
+    "at": "2026-12-29T13:31:17Z"
+   },
+   {
+    "id": "W9XD9vI2yTA",
+    "views": 1417444,
+    "at": "2026-12-27T13:38:03Z"
+   },
+   {
+    "id": "RGyxNqu6WLM",
+    "views": 5198,
+    "at": "2026-12-24T13:30:19Z"
+   },
+   {
+    "id": "6hNFs_dSKBw",
+    "views": 1841,
+    "at": "2026-12-22T13:30:03Z"
+   },
+   {
+    "id": "Pii6sIArIdg",
+    "views": 5482,
+    "at": "2026-12-19T13:30:21Z"
+   },
+   {
+    "id": "h3QXEk7Nx-A",
+    "views": 4301,
+    "at": "2026-12-07T13:42:37Z"
+   },
+   {
+    "id": "BbrLBoYgXjY",
+    "views": 5425,
+    "at": "2026-12-02T13:30:08Z"
+   },
+   {
+    "id": "FS0mFnOA-EQ",
+    "views": 533979,
+    "at": "2026-11-25T13:30:31Z"
+   },
+   {
+    "id": "wXj9Eg-Omec",
+    "views": 11725,
+    "at": "2026-11-23T13:30:03Z"
+   },
+   {
+    "id": "hOmjKazlP74",
+    "views": 4839,
+    "at": "2026-11-20T13:30:04Z"
+   },
+   {
+    "id": "qeK2U0RzHb0",
+    "views": 444521,
+    "at": "2026-11-18T13:30:23Z"
+   },
+   {
+    "id": "TLC3vujItmI",
+    "views": 5674,
+    "at": "2026-11-16T13:38:34Z"
+   },
+   {
+    "id": "ruL9tjbKDXk",
+    "views": 7355,
+    "at": "2026-11-13T13:30:10Z"
+   },
+   {
+    "id": "n29bsJjh1c4",
+    "views": 613897,
+    "at": "2026-11-11T13:30:01Z"
+   },
+   {
+    "id": "QEboN27GJoA",
+    "views": 30003,
+    "at": "2026-11-09T13:30:09Z"
+   },
+   {
+    "id": "MmjAsrkMq6M",
+    "views": 4054,
+    "at": "2026-11-06T13:32:36Z"
+   },
+   {
+    "id": "b5Yb8jkBeGg",
+    "views": 2584,
+    "at": "2026-11-04T13:30:36Z"
+   },
+   {
+    "id": "77C2Xmwj8BA",
+    "views": 14543,
+    "at": "2026-11-02T13:37:46Z"
+   },
+   {
+    "id": "tXefech6fBM",
+    "views": 3938,
+    "at": "2026-10-31T14:14:10Z"
+   },
+   {
+    "id": "RQRwqt2vjkI",
+    "views": 3664,
+    "at": "2026-10-29T13:31:05Z"
+   },
+   {
+    "id": "1bClcDXHHz8",
+    "views": 7504,
+    "at": "2026-10-25T13:36:03Z"
+   },
+   {
+    "id": "C9fkIinTD6Y",
+    "views": 1257,
+    "at": "2026-10-23T13:30:02Z"
+   },
+   {
+    "id": "-K2G5UAV6mI",
+    "views": 1909,
+    "at": "2026-10-18T13:30:04Z"
+   },
+   {
+    "id": "AltTsmOmJAw",
+    "views": 2303,
+    "at": "2026-10-15T13:30:27Z"
+   },
+   {
+    "id": "rIOd0CZu9UM",
+    "views": 7415,
+    "at": "2026-10-14T13:30:20Z"
+   },
+   {
+    "id": "YYw2AQCOcPI",
+    "views": 2169,
+    "at": "2026-10-12T13:30:06Z"
+   },
+   {
+    "id": "ZqU9PpdxoNI",
+    "views": 1063,
+    "at": "2026-10-11T13:30:07Z"
+   },
+   {
+    "id": "5tHaHRjj-hQ",
+    "views": 1468,
+    "at": "2026-10-09T13:30:06Z"
+   },
+   {
+    "id": "eKxW_xJ2Zl4",
+    "views": 800,
+    "at": "2026-10-08T13:30:03Z"
+   },
+   {
+    "id": "jebIeUebdLk",
+    "views": 1357,
+    "at": "2026-10-07T13:36:26Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.85
+  }
+ },
+ "UCjoRtAr_nM2lvcjeQYI4emQ": {
+  "title": "Buratoon",
+  "subs": 1630,
+  "hiddenSubs": false,
+  "created": "2026-12-12T22:55:18.60928Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "KCIibci45cc",
+    "views": 2543,
+    "at": "2026-12-28T11:41:40Z"
+   },
+   {
+    "id": "PYK1w4B_C_k",
+    "views": 2704,
+    "at": "2026-12-28T11:31:19Z"
+   },
+   {
+    "id": "p70zsCj_ipE",
+    "views": 13068,
+    "at": "2026-12-27T11:51:29Z"
+   },
+   {
+    "id": "1tCvnSIfVW4",
+    "views": 1633,
+    "at": "2026-12-27T04:14:35Z"
+   },
+   {
+    "id": "2sgQHoDaidA",
+    "views": 1331719,
+    "at": "2026-12-25T13:38:17Z"
+   },
+   {
+    "id": "MD_BXRFt8S8",
+    "views": 335,
+    "at": "2026-12-14T16:32:21Z"
+   },
+   {
+    "id": "AdZYOmnWb88",
+    "views": 298,
+    "at": "2026-12-12T23:01:34Z"
+   }
+  ],
+  "dev_share": {
+   "n": 7,
+   "share": 0.71
+  }
+ },
+ "UCYxNyZ0YDlvtXcawDcKiYYw": {
+  "title": "Shiiv Astra",
+  "subs": 1230,
+  "hiddenSubs": false,
+  "created": "2026-12-28T10:28:26.32532Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "OFDaJGL-wMM",
+    "views": 143,
+    "at": "2026-12-31T16:11:33Z"
+   },
+   {
+    "id": "-nmJzq1ZrJY",
+    "views": 37672,
+    "at": "2026-12-30T16:38:43Z"
+   },
+   {
+    "id": "Sda50RczKMk",
+    "views": 1175788,
+    "at": "2026-12-28T14:57:43Z"
+   }
+  ],
+  "dev_share": {
+   "n": 3,
+   "share": 1
+  }
+ },
+ "UCSrUrQZ54xyQ7aLsxst0tKA": {
+  "title": "Mastermind ASHU",
+  "subs": 21500,
+  "hiddenSubs": false,
+  "created": "2026-09-04T15:54:54.635495Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "PghlGpwCmko",
+    "views": 5923,
+    "at": "2026-12-31T12:53:32Z"
+   },
+   {
+    "id": "YEPpsMQLylw",
+    "views": 1721,
+    "at": "2026-12-30T12:53:18Z"
+   },
+   {
+    "id": "HH9ECkgE8Tk",
+    "views": 28238,
+    "at": "2026-12-29T12:53:04Z"
+   },
+   {
+    "id": "shFZoVIZ4bM",
+    "views": 100658,
+    "at": "2026-12-28T12:53:10Z"
+   },
+   {
+    "id": "gV8Clxp8Ubo",
+    "views": 2989,
+    "at": "2026-12-27T13:03:34Z"
+   },
+   {
+    "id": "4WrnxLpeYHM",
+    "views": 99974,
+    "at": "2026-12-26T12:53:07Z"
+   },
+   {
+    "id": "j4qXHs91_4I",
+    "views": 1175493,
+    "at": "2026-12-25T12:53:00Z"
+   },
+   {
+    "id": "Ozu4RrS8zJY",
+    "views": 11396,
+    "at": "2026-12-23T12:53:19Z"
+   },
+   {
+    "id": "xiHTsNj9dOA",
+    "views": 3204403,
+    "at": "2026-12-21T12:53:18Z"
+   },
+   {
+    "id": "79IkDyosj4o",
+    "views": 8951,
+    "at": "2026-12-19T12:35:14Z"
+   },
+   {
+    "id": "_-4N_PuF8oc",
+    "views": 5280,
+    "at": "2026-12-16T12:53:32Z"
+   },
+   {
+    "id": "sv437tmSBnk",
+    "views": 3161,
+    "at": "2026-12-14T08:07:21Z"
+   },
+   {
+    "id": "91Zx3RQ_d3w",
+    "views": 4849,
+    "at": "2026-12-10T13:03:36Z"
+   },
+   {
+    "id": "wz1ul8z-LOQ",
+    "views": 2499,
+    "at": "2026-12-09T13:35:28Z"
+   },
+   {
+    "id": "QQGhI61o2dQ",
+    "views": 291913,
+    "at": "2026-12-07T12:32:30Z"
+   },
+   {
+    "id": "ICRfeSVwzNc",
+    "views": 3615,
+    "at": "2026-11-20T12:15:10Z"
+   },
+   {
+    "id": "EC-jg1y8hwA",
+    "views": 2236,
+    "at": "2026-11-18T06:45:10Z"
+   },
+   {
+    "id": "W-wyIHfb5Kw",
+    "views": 19580,
+    "at": "2026-11-05T20:36:05Z"
+   },
+   {
+    "id": "ZE04NYxOoNE",
+    "views": 2069,
+    "at": "2026-11-04T00:34:25Z"
+   },
+   {
+    "id": "J3aNI6FL2o4",
+    "views": 1768,
+    "at": "2026-10-31T13:30:03Z"
+   },
+   {
+    "id": "hdApBE9BCzw",
+    "views": 72,
+    "at": "2026-10-31T07:00:31Z"
+   },
+   {
+    "id": "gn4c49bH-dQ",
+    "views": 2616,
+    "at": "2026-10-30T06:35:15Z"
+   },
+   {
+    "id": "Y7503jFe2I8",
+    "views": 1914,
+    "at": "2026-10-29T13:30:19Z"
+   },
+   {
+    "id": "qW_sPMD4PO4",
+    "views": 1978,
+    "at": "2026-10-29T01:30:16Z"
+   },
+   {
+    "id": "DBRrR4N83Gs",
+    "views": 4281,
+    "at": "2026-10-28T12:30:26Z"
+   },
+   {
+    "id": "Qqm8b-L7oKc",
+    "views": 7651,
+    "at": "2026-10-28T05:45:27Z"
+   },
+   {
+    "id": "EzrRZ710QOM",
+    "views": 66,
+    "at": "2026-10-28T01:30:18Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.3
+  }
+ },
+ "UCAj5eikBZlfzKZp6YUGnBlw": {
+  "title": "Bhakti Amrit",
+  "subs": 364,
+  "hiddenSubs": false,
+  "created": "2026-12-13T23:50:47.817409Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "iHF_73kLmKc",
+    "views": 1293,
+    "at": "2026-12-31T10:52:40Z"
+   },
+   {
+    "id": "NaGPMSYp2jU",
+    "views": 1440,
+    "at": "2026-12-30T11:56:18Z"
+   },
+   {
+    "id": "Xy7DAHO6J1E",
+    "views": 3394,
+    "at": "2026-12-29T10:53:14Z"
+   },
+   {
+    "id": "ew2Dc5UndMY",
+    "views": 4749,
+    "at": "2026-12-28T10:39:14Z"
+   },
+   {
+    "id": "bJiREgMgRX0",
+    "views": 956,
+    "at": "2026-12-28T10:07:04Z"
+   },
+   {
+    "id": "bFGSCKBmpMM",
+    "views": 1114150,
+    "at": "2026-12-25T10:48:11Z"
+   },
+   {
+    "id": "FuE8wNr_JfQ",
+    "views": 789,
+    "at": "2026-12-24T09:55:52Z"
+   },
+   {
+    "id": "E8LktvVTueA",
+    "views": 1873,
+    "at": "2026-12-23T12:15:48Z"
+   },
+   {
+    "id": "KVEpiAToOig",
+    "views": 216,
+    "at": "2026-12-23T12:00:14Z"
+   },
+   {
+    "id": "B8F0Xbi5Ugk",
+    "views": 2814,
+    "at": "2026-12-22T11:13:22Z"
+   },
+   {
+    "id": "jYj8wrQJppo",
+    "views": 2869,
+    "at": "2026-12-22T09:35:19Z"
+   },
+   {
+    "id": "QGjHsoY_DVc",
+    "views": 2253,
+    "at": "2026-12-21T10:37:31Z"
+   },
+   {
+    "id": "IIJEN9IK48s",
+    "views": 35,
+    "at": "2026-12-20T09:49:41Z"
+   },
+   {
+    "id": "C1Vuqdgw1sU",
+    "views": 769,
+    "at": "2026-12-20T04:03:23Z"
+   },
+   {
+    "id": "oypFCLrIApo",
+    "views": 2565,
+    "at": "2026-12-19T10:01:30Z"
+   },
+   {
+    "id": "qTaE2mZLOQg",
+    "views": 2206,
+    "at": "2026-12-17T11:21:28Z"
+   },
+   {
+    "id": "TEShKneIwFk",
+    "views": 23,
+    "at": "2026-12-17T08:08:02Z"
+   },
+   {
+    "id": "ZvwDBxtRi2w",
+    "views": 2123,
+    "at": "2026-12-16T11:54:47Z"
+   },
+   {
+    "id": "ekarMF773G4",
+    "views": 2372,
+    "at": "2026-12-15T13:23:18Z"
+   },
+   {
+    "id": "mE3cg8ygDXw",
+    "views": 2924,
+    "at": "2026-12-14T16:14:22Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.65
+  }
+ },
+ "UCgExdzbBZd916MDHhvCu-sg": {
+  "title": "3D Cartoon1",
+  "subs": 1010,
+  "hiddenSubs": false,
+  "created": "2026-11-07T03:33:34.05673Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "TurC2xqaxwc",
+    "views": 73878,
+    "at": "2026-12-31T16:07:05Z"
+   },
+   {
+    "id": "-_QIm3lDtWw",
+    "views": 613810,
+    "at": "2026-12-30T15:56:59Z"
+   },
+   {
+    "id": "rGnix_p1zIg",
+    "views": 34029,
+    "at": "2026-12-30T01:00:22Z"
+   },
+   {
+    "id": "taiudYqu1ZM",
+    "views": 69959,
+    "at": "2026-12-29T09:15:52Z"
+   },
+   {
+    "id": "dKZwtc2ohbA",
+    "views": 1056057,
+    "at": "2026-12-28T16:07:05Z"
+   },
+   {
+    "id": "uw0yU0db9vA",
+    "views": 6028,
+    "at": "2026-12-28T13:47:30Z"
+   },
+   {
+    "id": "7hgAy-JpyxE",
+    "views": 35501,
+    "at": "2026-12-27T15:54:44Z"
+   },
+   {
+    "id": "tGpsuBKSzhE",
+    "views": 10021,
+    "at": "2026-12-27T03:31:32Z"
+   },
+   {
+    "id": "_EKwj5kNFAA",
+    "views": 2709,
+    "at": "2026-12-26T15:37:51Z"
+   },
+   {
+    "id": "somEXztNK2M",
+    "views": 2877,
+    "at": "2026-12-26T01:08:30Z"
+   },
+   {
+    "id": "V2mlCx0AZV8",
+    "views": 39242,
+    "at": "2026-12-25T13:10:22Z"
+   },
+   {
+    "id": "MyNXrRCNOqk",
+    "views": 4700,
+    "at": "2026-12-25T07:11:09Z"
+   },
+   {
+    "id": "JcepN7lfjEc",
+    "views": 6360,
+    "at": "2026-12-24T17:35:46Z"
+   },
+   {
+    "id": "234RKPzeGRk",
+    "views": 39161,
+    "at": "2026-12-24T17:27:50Z"
+   },
+   {
+    "id": "nwxrBX5OWwo",
+    "views": 2713,
+    "at": "2026-12-23T09:35:31Z"
+   },
+   {
+    "id": "QUx_VwmY2YQ",
+    "views": 14027,
+    "at": "2026-12-22T19:05:42Z"
+   },
+   {
+    "id": "X5a6k9x2SL4",
+    "views": 2074,
+    "at": "2026-11-17T11:30:54Z"
+   },
+   {
+    "id": "kcTamocXmxs",
+    "views": 3474,
+    "at": "2026-11-15T04:04:21Z"
+   },
+   {
+    "id": "DcI_LApLwNs",
+    "views": 18941,
+    "at": "2026-11-14T03:41:45Z"
+   },
+   {
+    "id": "TCWY873a-as",
+    "views": 3364,
+    "at": "2026-11-08T12:09:00Z"
+   },
+   {
+    "id": "AW2eRD42NoU",
+    "views": 1896,
+    "at": "2026-11-07T03:40:35Z"
+   },
+   {
+    "id": "hjbkVZRweOs",
+    "views": 916,
+    "at": "2026-11-07T03:36:56Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.8
+  }
+ },
+ "UCaqMz3J0LGPaO6Z_uL4R8pA": {
+  "title": "Sonu_Bhagat",
+  "subs": 53300,
+  "hiddenSubs": false,
+  "created": "2020-03-15T08:07:57.506755Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "MZnYETccnaY",
+    "views": 2560,
+    "at": "2027-01-01T00:30:29Z"
+   },
+   {
+    "id": "PS2GIPNiwHM",
+    "views": 44619,
+    "at": "2026-12-31T00:30:00Z"
+   },
+   {
+    "id": "_9qqwmCyjbY",
+    "views": 10413,
+    "at": "2026-12-30T00:30:12Z"
+   },
+   {
+    "id": "goGKgfqdSgE",
+    "views": 1028756,
+    "at": "2026-12-29T00:30:37Z"
+   },
+   {
+    "id": "1a-dsOdIcEM",
+    "views": 10548,
+    "at": "2026-12-28T00:30:29Z"
+   },
+   {
+    "id": "TJ43gtqezR4",
+    "views": 121,
+    "at": "2026-12-27T12:30:00Z"
+   },
+   {
+    "id": "BazwG4u29rc",
+    "views": 6817,
+    "at": "2026-12-27T00:30:29Z"
+   },
+   {
+    "id": "Kk322uAq1N0",
+    "views": 387837,
+    "at": "2026-12-25T00:30:32Z"
+   },
+   {
+    "id": "FWR9w0W_0E4",
+    "views": 50046,
+    "at": "2026-12-23T00:30:13Z"
+   },
+   {
+    "id": "Lrg_d7_45fs",
+    "views": 5634,
+    "at": "2026-12-21T00:30:19Z"
+   },
+   {
+    "id": "z7sJVQXXy00",
+    "views": 44165,
+    "at": "2026-12-19T00:30:38Z"
+   },
+   {
+    "id": "ovttFyiWTqs",
+    "views": 11049,
+    "at": "2026-12-18T00:30:35Z"
+   },
+   {
+    "id": "86doX6GP0_Y",
+    "views": 12561,
+    "at": "2026-12-16T00:30:27Z"
+   },
+   {
+    "id": "P1l78irkixE",
+    "views": 217244,
+    "at": "2026-12-15T00:30:11Z"
+   },
+   {
+    "id": "9o_9nkW5P1c",
+    "views": 35575,
+    "at": "2026-12-14T00:30:33Z"
+   },
+   {
+    "id": "uusrVM_qRRw",
+    "views": 64063,
+    "at": "2026-12-12T00:30:28Z"
+   },
+   {
+    "id": "p0X1Uu7kyuU",
+    "views": 139585,
+    "at": "2026-12-11T00:30:22Z"
+   },
+   {
+    "id": "YxmZS4B4PWE",
+    "views": 177116,
+    "at": "2026-12-10T00:30:02Z"
+   },
+   {
+    "id": "gtqalFR2Ysc",
+    "views": 12640,
+    "at": "2026-12-09T00:30:09Z"
+   },
+   {
+    "id": "KUfh60N4WD0",
+    "views": 5505192,
+    "at": "2026-12-08T00:30:32Z"
+   },
+   {
+    "id": "0-XMdcK0E3k",
+    "views": 39889,
+    "at": "2026-12-06T00:30:34Z"
+   },
+   {
+    "id": "WZCWHODDC_w",
+    "views": 214165,
+    "at": "2026-12-05T00:30:27Z"
+   },
+   {
+    "id": "iEozP5WJhQE",
+    "views": 7449,
+    "at": "2026-12-04T00:30:26Z"
+   },
+   {
+    "id": "rPTUXHBDsFk",
+    "views": 141328,
+    "at": "2026-12-03T00:30:08Z"
+   },
+   {
+    "id": "DX1lq43VVtE",
+    "views": 38989,
+    "at": "2026-12-01T00:30:13Z"
+   },
+   {
+    "id": "3ClJ2CIq4ak",
+    "views": 87809,
+    "at": "2026-11-30T00:30:24Z"
+   },
+   {
+    "id": "_Lg7nVlz7O0",
+    "views": 58628,
+    "at": "2026-11-29T00:30:19Z"
+   },
+   {
+    "id": "HmG0EmrsU5o",
+    "views": 2178,
+    "at": "2026-11-28T07:00:01Z"
+   },
+   {
+    "id": "fABUruVMC3k",
+    "views": 32352,
+    "at": "2026-11-28T00:30:26Z"
+   },
+   {
+    "id": "A5e2XO56_Q0",
+    "views": 13388,
+    "at": "2026-11-27T00:30:37Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.9
+  }
+ },
+ "UCfNlD623e-uO5Fa8D6Pu-cQ": {
+  "title": "VicharUnplugged",
+  "subs": 727,
+  "hiddenSubs": false,
+  "created": "2026-12-26T07:55:17.053672Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "fNnrn32DyQo",
+    "views": 19798,
+    "at": "2026-12-31T12:30:27Z"
+   },
+   {
+    "id": "HojxLug-kbI",
+    "views": 37896,
+    "at": "2026-12-30T12:30:24Z"
+   },
+   {
+    "id": "ZuK3Hja4jUI",
+    "views": 54622,
+    "at": "2026-12-29T12:30:11Z"
+   },
+   {
+    "id": "qwMowT3zZ1A",
+    "views": 49386,
+    "at": "2026-12-28T12:30:19Z"
+   },
+   {
+    "id": "xsYefk5LP9k",
+    "views": 1000818,
+    "at": "2026-12-27T11:04:12Z"
+   },
+   {
+    "id": "gBpTUjHjyGk",
+    "views": 154562,
+    "at": "2026-12-27T03:33:33Z"
+   },
+   {
+    "id": "anhXMT60KFQ",
+    "views": 61045,
+    "at": "2026-12-26T15:39:25Z"
+   }
+  ],
+  "dev_share": {
+   "n": 11,
+   "share": 0.91
+  }
+ },
+ "UCryO1raSKKEGcu0khEhaFKw": {
+  "title": "Aaruanimation-09 ",
+  "subs": 12000,
+  "hiddenSubs": false,
+  "created": "2026-03-03T12:05:44.115222Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "j-dhrQFNVb4",
+    "views": 2800,
+    "at": "2026-12-28T12:30:14Z"
+   },
+   {
+    "id": "j6dJp30eI_8",
+    "views": 937407,
+    "at": "2026-12-26T12:30:15Z"
+   },
+   {
+    "id": "KAyQ9hQ7SgU",
+    "views": 167292,
+    "at": "2026-12-22T12:30:23Z"
+   },
+   {
+    "id": "qOy5UHdfpX4",
+    "views": 524296,
+    "at": "2026-12-21T12:30:26Z"
+   },
+   {
+    "id": "3mF-qKMPAuQ",
+    "views": 70407,
+    "at": "2026-12-18T12:30:37Z"
+   },
+   {
+    "id": "P7rpDzCWt6c",
+    "views": 69071,
+    "at": "2026-12-16T12:15:09Z"
+   },
+   {
+    "id": "wpaPi9LHnfs",
+    "views": 2689,
+    "at": "2026-12-15T14:45:25Z"
+   },
+   {
+    "id": "bAkYv2MlW00",
+    "views": 1573,
+    "at": "2026-12-04T14:45:03Z"
+   },
+   {
+    "id": "XW34OVwg-ME",
+    "views": 1994,
+    "at": "2026-11-30T13:00:18Z"
+   },
+   {
+    "id": "gmQ1Rbz5TTo",
+    "views": 1918,
+    "at": "2026-11-27T14:45:25Z"
+   },
+   {
+    "id": "Cqksr1zn-3s",
+    "views": 2076,
+    "at": "2026-11-23T14:43:02Z"
+   },
+   {
+    "id": "dLxeWIgyOEM",
+    "views": 2130,
+    "at": "2026-11-19T14:44:04Z"
+   },
+   {
+    "id": "88Z62s2Tu6E",
+    "views": 1538,
+    "at": "2026-11-17T15:24:00Z"
+   },
+   {
+    "id": "PGtDziDWuMU",
+    "views": 1873,
+    "at": "2026-11-16T15:14:44Z"
+   },
+   {
+    "id": "CfTGkyD2fsA",
+    "views": 75,
+    "at": "2026-11-13T15:30:27Z"
+   },
+   {
+    "id": "1So15m6LiJM",
+    "views": 34,
+    "at": "2026-11-08T06:16:20Z"
+   },
+   {
+    "id": "1dyBmoMS0PE",
+    "views": 52,
+    "at": "2026-10-23T05:44:41Z"
+   }
+  ],
+  "dev_share": {
+   "n": 18,
+   "share": 0.94
+  }
+ },
+ "UCjdvW4CJzoQDhjHuHQKUnuQ": {
+  "title": "Filmi Gardan",
+  "subs": 3030,
+  "hiddenSubs": false,
+  "created": "2026-08-31T06:44:56.29775Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "3_vv59RP2jM",
+    "views": 364,
+    "at": "2026-12-31T12:30:09Z"
+   },
+   {
+    "id": "rfmJHUMtDnE",
+    "views": 8746,
+    "at": "2026-12-30T12:49:17Z"
+   },
+   {
+    "id": "lyfb9il-lgg",
+    "views": 1179,
+    "at": "2026-12-29T13:02:20Z"
+   },
+   {
+    "id": "oy6bhSyPG0U",
+    "views": 2102,
+    "at": "2026-12-28T13:08:10Z"
+   },
+   {
+    "id": "oaeQM4FkJx8",
+    "views": 39064,
+    "at": "2026-12-27T12:42:09Z"
+   },
+   {
+    "id": "GDRHWbcW8AM",
+    "views": 3101,
+    "at": "2026-12-26T13:18:11Z"
+   },
+   {
+    "id": "2R1u_C_lTP0",
+    "views": 907543,
+    "at": "2026-12-25T12:46:46Z"
+   },
+   {
+    "id": "rrIMTjcpnSU",
+    "views": 917138,
+    "at": "2026-12-24T13:05:58Z"
+   },
+   {
+    "id": "7_-FnbUsXtE",
+    "views": 4141,
+    "at": "2026-12-23T12:40:05Z"
+   },
+   {
+    "id": "OBCeZtGie9w",
+    "views": 5051,
+    "at": "2026-12-22T12:30:43Z"
+   },
+   {
+    "id": "0fTC9w_IJwA",
+    "views": 7624,
+    "at": "2026-12-21T12:30:03Z"
+   },
+   {
+    "id": "lMh6ep9MhcA",
+    "views": 7175,
+    "at": "2026-12-20T14:24:36Z"
+   },
+   {
+    "id": "htiAP0oQVy8",
+    "views": 9416,
+    "at": "2026-12-19T12:37:31Z"
+   },
+   {
+    "id": "550-wSkZe_g",
+    "views": 3473,
+    "at": "2026-12-17T12:33:01Z"
+   },
+   {
+    "id": "nWrenwCUbg0",
+    "views": 1931,
+    "at": "2026-12-16T12:34:39Z"
+   },
+   {
+    "id": "ZErywyrMkxc",
+    "views": 6510,
+    "at": "2026-12-15T12:36:57Z"
+   },
+   {
+    "id": "EoNxJXZWpkU",
+    "views": 20713,
+    "at": "2026-12-14T12:30:45Z"
+   },
+   {
+    "id": "6bgiTXCNq14",
+    "views": 1797,
+    "at": "2026-12-13T12:38:16Z"
+   },
+   {
+    "id": "Ai9nUUVQP3w",
+    "views": 7637,
+    "at": "2026-12-12T13:52:57Z"
+   },
+   {
+    "id": "5bWSjRNvB-A",
+    "views": 7072,
+    "at": "2026-12-11T12:32:18Z"
+   },
+   {
+    "id": "q8laiLajrcs",
+    "views": 354101,
+    "at": "2026-12-10T12:32:19Z"
+   },
+   {
+    "id": "ldLHmxn8gVM",
+    "views": 33930,
+    "at": "2026-12-09T12:45:24Z"
+   },
+   {
+    "id": "1fN-EcoEVwg",
+    "views": 11381,
+    "at": "2026-12-08T12:31:41Z"
+   },
+   {
+    "id": "bAYM0VHJ_nI",
+    "views": 80122,
+    "at": "2026-12-07T12:30:35Z"
+   },
+   {
+    "id": "TrxYousnZpk",
+    "views": 3859,
+    "at": "2026-12-06T14:29:37Z"
+   },
+   {
+    "id": "FMxL86BHMTw",
+    "views": 38172,
+    "at": "2026-12-05T12:32:56Z"
+   },
+   {
+    "id": "TikQyXBtmek",
+    "views": 15948,
+    "at": "2026-12-04T12:44:19Z"
+   },
+   {
+    "id": "qp2wXvp4Fa8",
+    "views": 400,
+    "at": "2026-12-04T06:57:05Z"
+   },
+   {
+    "id": "CEEQJoRnFOc",
+    "views": 8692,
+    "at": "2026-12-03T12:32:26Z"
+   },
+   {
+    "id": "b_yBfak-LYo",
+    "views": 25557,
+    "at": "2026-12-02T12:47:01Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.15
+  }
+ },
+ "UC9uFug_DR3XquQ9eyEG3K6g": {
+  "title": "HEALING LONELY",
+  "subs": 17400,
+  "hiddenSubs": false,
+  "created": "2025-02-15T14:47:03.058388Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "LmHUr2Y4CO8",
+    "views": 605,
+    "at": "2026-12-31T23:24:42Z"
+   },
+   {
+    "id": "A3pLkhGTE2A",
+    "views": 364,
+    "at": "2026-12-31T23:24:03Z"
+   },
+   {
+    "id": "ltkoUhP8JyI",
+    "views": 365,
+    "at": "2026-12-31T14:50:55Z"
+   },
+   {
+    "id": "1VF6WpODFpM",
+    "views": 513534,
+    "at": "2026-12-31T14:28:29Z"
+   },
+   {
+    "id": "jjR1322Cbro",
+    "views": 2011,
+    "at": "2026-12-31T12:42:26Z"
+   },
+   {
+    "id": "Dx_cO9RneN0",
+    "views": 2811,
+    "at": "2026-12-31T11:13:56Z"
+   },
+   {
+    "id": "ruGlZzQqTc4",
+    "views": 3222,
+    "at": "2026-12-31T10:08:19Z"
+   },
+   {
+    "id": "pWvjk2R8YIQ",
+    "views": 627,
+    "at": "2026-12-31T09:18:03Z"
+   },
+   {
+    "id": "hU_bkKWVOWw",
+    "views": 1989,
+    "at": "2026-12-31T09:13:11Z"
+   },
+   {
+    "id": "UivzS2ThFek",
+    "views": 407,
+    "at": "2026-12-31T06:40:25Z"
+   },
+   {
+    "id": "hYAEfetVqlA",
+    "views": 360,
+    "at": "2026-12-31T06:37:23Z"
+   },
+   {
+    "id": "ZHsMdWk5z3I",
+    "views": 872,
+    "at": "2026-12-31T06:22:39Z"
+   },
+   {
+    "id": "ay-Mk02BN6w",
+    "views": 340,
+    "at": "2026-12-31T05:33:27Z"
+   },
+   {
+    "id": "ya6ejmsEWRI",
+    "views": 334,
+    "at": "2026-12-30T19:55:44Z"
+   },
+   {
+    "id": "MHvVr6pXo3Q",
+    "views": 11587,
+    "at": "2026-12-30T13:06:05Z"
+   },
+   {
+    "id": "aJ-jjTa7gKY",
+    "views": 9701,
+    "at": "2026-12-30T11:33:35Z"
+   },
+   {
+    "id": "3Ad55Kabu7o",
+    "views": 435,
+    "at": "2026-12-30T10:15:11Z"
+   },
+   {
+    "id": "zRrF2U4-RYg",
+    "views": 9799,
+    "at": "2026-12-30T08:22:14Z"
+   },
+   {
+    "id": "0iERdaUgcuo",
+    "views": 300,
+    "at": "2026-12-29T20:13:40Z"
+   },
+   {
+    "id": "__O7B_jAlEU",
+    "views": 21802,
+    "at": "2026-12-28T22:06:12Z"
+   },
+   {
+    "id": "QBvR5VubuE8",
+    "views": 1403,
+    "at": "2026-12-28T19:52:29Z"
+   },
+   {
+    "id": "GUeUZBAivlE",
+    "views": 1676,
+    "at": "2026-12-28T09:59:50Z"
+   },
+   {
+    "id": "52DTPOrlf5s",
+    "views": 31537,
+    "at": "2026-12-28T04:01:05Z"
+   },
+   {
+    "id": "OZR7BH2GXNo",
+    "views": 501,
+    "at": "2026-12-27T18:48:35Z"
+   },
+   {
+    "id": "_kS0TadUAe0",
+    "views": 8160,
+    "at": "2026-12-27T17:21:00Z"
+   },
+   {
+    "id": "HHvO1b_8wSY",
+    "views": 42583,
+    "at": "2026-12-27T15:44:09Z"
+   },
+   {
+    "id": "vIVh3yyhNIg",
+    "views": 2623,
+    "at": "2026-12-27T15:37:14Z"
+   },
+   {
+    "id": "LE4aJIOqp7Q",
+    "views": 14169,
+    "at": "2026-12-27T07:18:38Z"
+   },
+   {
+    "id": "sbmh8TZMGNM",
+    "views": 19489,
+    "at": "2026-12-27T07:14:25Z"
+   },
+   {
+    "id": "MnQrXd0G4Ps",
+    "views": 6332,
+    "at": "2026-12-26T20:50:20Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.8
+  }
+ },
+ "UCduwrY72ClF17n3QjuQzHZA": {
+  "title": "Amarjeet Jha",
+  "subs": 35700,
+  "hiddenSubs": false,
+  "created": "2026-07-08T22:52:05.61443Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "ujfvOmi_uz4",
+    "views": 6,
+    "at": "2027-01-01T03:34:10Z"
+   },
+   {
+    "id": "UZYN4sMfSMI",
+    "views": 587593,
+    "at": "2026-12-30T02:41:41Z"
+   },
+   {
+    "id": "-tVE9nLiP_k",
+    "views": 95291,
+    "at": "2026-12-29T02:44:32Z"
+   },
+   {
+    "id": "D0ZeZfYybRU",
+    "views": 258091,
+    "at": "2026-12-28T03:13:15Z"
+   },
+   {
+    "id": "O51XUksCVFM",
+    "views": 460,
+    "at": "2026-12-27T15:20:47Z"
+   },
+   {
+    "id": "dAbKXr0SdOg",
+    "views": 58068,
+    "at": "2026-12-27T02:14:34Z"
+   },
+   {
+    "id": "yTp8UTG9wGc",
+    "views": 897523,
+    "at": "2026-12-26T04:33:51Z"
+   },
+   {
+    "id": "XJmc3YeLNzw",
+    "views": 162208,
+    "at": "2026-12-25T02:22:27Z"
+   },
+   {
+    "id": "9gVtaBUOpVc",
+    "views": 5951,
+    "at": "2026-12-24T02:49:52Z"
+   },
+   {
+    "id": "zOEHlzS0D90",
+    "views": 5885,
+    "at": "2026-12-23T15:24:36Z"
+   },
+   {
+    "id": "jrHiQqtWUcI",
+    "views": 1387539,
+    "at": "2026-12-23T01:35:54Z"
+   },
+   {
+    "id": "C4lp2pwKZJY",
+    "views": 158669,
+    "at": "2026-12-22T03:23:27Z"
+   },
+   {
+    "id": "5Xy_VDhRJKg",
+    "views": 82336,
+    "at": "2026-12-20T19:32:31Z"
+   },
+   {
+    "id": "ZX9vGAxaUhc",
+    "views": 107946,
+    "at": "2026-12-20T03:47:18Z"
+   },
+   {
+    "id": "MSINOVYOgIk",
+    "views": 80132,
+    "at": "2026-12-19T03:26:54Z"
+   },
+   {
+    "id": "FjmC3PiEhsA",
+    "views": 1792362,
+    "at": "2026-12-18T03:22:48Z"
+   },
+   {
+    "id": "pWDD4izoYuo",
+    "views": 350,
+    "at": "2026-12-16T03:25:27Z"
+   },
+   {
+    "id": "nuYzFFLKChE",
+    "views": 1708026,
+    "at": "2026-12-15T02:33:18Z"
+   },
+   {
+    "id": "nP6WbvnD8us",
+    "views": 3914,
+    "at": "2026-12-14T02:47:44Z"
+   },
+   {
+    "id": "rB6MQHuISD0",
+    "views": 3227,
+    "at": "2026-12-13T02:23:01Z"
+   },
+   {
+    "id": "BnO-StrjESg",
+    "views": 287,
+    "at": "2026-12-12T16:06:30Z"
+   },
+   {
+    "id": "rP_T0RCWGzY",
+    "views": 340,
+    "at": "2026-12-12T14:22:38Z"
+   },
+   {
+    "id": "9wKFhlcTgMI",
+    "views": 86210,
+    "at": "2026-12-11T04:38:24Z"
+   },
+   {
+    "id": "W2-eEtIJkWc",
+    "views": 230063,
+    "at": "2026-12-10T02:47:06Z"
+   },
+   {
+    "id": "xzsBprtZ_ZM",
+    "views": 308827,
+    "at": "2026-12-09T02:39:51Z"
+   },
+   {
+    "id": "TixTp0aq4-c",
+    "views": 7768,
+    "at": "2026-12-07T03:17:21Z"
+   },
+   {
+    "id": "cb8yg0TZ6so",
+    "views": 2578,
+    "at": "2026-12-06T15:12:20Z"
+   },
+   {
+    "id": "3b3Nj0yQSMc",
+    "views": 1425,
+    "at": "2026-12-06T02:47:13Z"
+   },
+   {
+    "id": "eFy9P3tvnlA",
+    "views": 342,
+    "at": "2026-12-05T14:46:58Z"
+   },
+   {
+    "id": "QNv1lKjNfdk",
+    "views": 565,
+    "at": "2026-12-04T14:31:31Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.1
+  }
+ },
+ "UCLeIhJJ0SdIBe_5HcaQwkzg": {
+  "title": "Scientific Monk",
+  "subs": 6100,
+  "hiddenSubs": false,
+  "created": "2026-11-19T01:22:25.214009Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "NQX9MIHjdXQ",
+    "views": 474,
+    "at": "2026-12-31T12:40:12Z"
+   },
+   {
+    "id": "QswrvV1JHWo",
+    "views": 526108,
+    "at": "2026-12-31T04:00:36Z"
+   },
+   {
+    "id": "e9YX5bZU7dM",
+    "views": 974,
+    "at": "2026-12-30T12:30:10Z"
+   },
+   {
+    "id": "1youxtlD0l4",
+    "views": 870179,
+    "at": "2026-12-29T12:30:03Z"
+   },
+   {
+    "id": "dlS_jVGaTzM",
+    "views": 82742,
+    "at": "2026-12-28T12:30:09Z"
+   },
+   {
+    "id": "_AxE9WSFAWQ",
+    "views": 534,
+    "at": "2026-12-27T12:30:07Z"
+   },
+   {
+    "id": "kI5hWz6Q6eo",
+    "views": 568,
+    "at": "2026-12-26T12:30:33Z"
+   },
+   {
+    "id": "OX80p1zEih0",
+    "views": 16576,
+    "at": "2026-12-25T15:20:23Z"
+   },
+   {
+    "id": "lZ55vlDqdZM",
+    "views": 17949,
+    "at": "2026-12-24T16:58:13Z"
+   },
+   {
+    "id": "uvrTMVqEFnY",
+    "views": 100742,
+    "at": "2026-12-22T12:30:04Z"
+   },
+   {
+    "id": "Zdw0AucnCvw",
+    "views": 681,
+    "at": "2026-12-22T03:30:27Z"
+   },
+   {
+    "id": "tLeiancLzro",
+    "views": 31725,
+    "at": "2026-12-21T03:30:25Z"
+   },
+   {
+    "id": "ecegHIRChuQ",
+    "views": 866,
+    "at": "2026-12-20T05:30:16Z"
+   },
+   {
+    "id": "oAzBFQk8EFI",
+    "views": 5059,
+    "at": "2026-12-17T04:30:17Z"
+   },
+   {
+    "id": "K4Newp34aMk",
+    "views": 10261,
+    "at": "2026-12-16T03:30:36Z"
+   },
+   {
+    "id": "OjWu4QzumJg",
+    "views": 945,
+    "at": "2026-12-15T11:05:13Z"
+   },
+   {
+    "id": "-qG11DP-sYg",
+    "views": 68383,
+    "at": "2026-12-13T09:30:19Z"
+   },
+   {
+    "id": "PMiAor8pM0s",
+    "views": 143112,
+    "at": "2026-12-12T03:30:27Z"
+   },
+   {
+    "id": "B8k26n-Ac6I",
+    "views": 905453,
+    "at": "2026-12-11T03:30:15Z"
+   },
+   {
+    "id": "neb9O4uXQ7c",
+    "views": 8377410,
+    "at": "2026-12-09T03:30:29Z"
+   },
+   {
+    "id": "-yH9kEyOFxg",
+    "views": 62274,
+    "at": "2026-12-08T04:00:39Z"
+   },
+   {
+    "id": "SEXjRru4YAI",
+    "views": 1661486,
+    "at": "2026-12-07T04:00:20Z"
+   },
+   {
+    "id": "XEr5_61sd34",
+    "views": 4457,
+    "at": "2026-12-06T04:00:21Z"
+   },
+   {
+    "id": "HlyJqTGZk5A",
+    "views": 2049,
+    "at": "2026-12-05T04:10:09Z"
+   },
+   {
+    "id": "ygW7UDnc7lw",
+    "views": 6348,
+    "at": "2026-12-02T02:30:22Z"
+   },
+   {
+    "id": "wR13hJFfMwg",
+    "views": 2042,
+    "at": "2026-12-01T16:13:13Z"
+   },
+   {
+    "id": "bs23WMKosGI",
+    "views": 4672,
+    "at": "2026-12-01T03:47:36Z"
+   },
+   {
+    "id": "1K6spfCjJPA",
+    "views": 2132,
+    "at": "2026-11-29T03:18:19Z"
+   },
+   {
+    "id": "B8D5iMVV4G0",
+    "views": 1970,
+    "at": "2026-11-28T14:00:07Z"
+   },
+   {
+    "id": "W0fW_99DZvQ",
+    "views": 1915,
+    "at": "2026-11-28T05:30:03Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.6
+  }
+ },
+ "UCAoMlsRgrAid8uNPrraztng": {
+  "title": "allow mix",
+  "subs": 7790,
+  "hiddenSubs": false,
+  "created": "2021-10-15T17:32:21.246921Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "D048_uhA8jI",
+    "views": 11,
+    "at": "2027-01-01T02:00:08Z"
+   },
+   {
+    "id": "0-hcifqSjjY",
+    "views": 17219,
+    "at": "2026-12-31T10:00:23Z"
+   },
+   {
+    "id": "i8mzXbNLUWI",
+    "views": 48070,
+    "at": "2026-12-31T02:00:29Z"
+   },
+   {
+    "id": "UsQwoTQMaM8",
+    "views": 64467,
+    "at": "2026-12-30T10:00:35Z"
+   },
+   {
+    "id": "xPhcrLgmXq0",
+    "views": 21315,
+    "at": "2026-12-30T02:00:30Z"
+   },
+   {
+    "id": "ebkuI2IlNtc",
+    "views": 836971,
+    "at": "2026-12-29T10:00:22Z"
+   },
+   {
+    "id": "NqLsKUXMJgE",
+    "views": 36920,
+    "at": "2026-12-29T02:00:33Z"
+   },
+   {
+    "id": "L4L8zd4O8bs",
+    "views": 1384,
+    "at": "2026-12-28T02:00:09Z"
+   },
+   {
+    "id": "F9OtVITdikA",
+    "views": 29470,
+    "at": "2026-12-27T10:00:29Z"
+   },
+   {
+    "id": "sQy1y0e4ukQ",
+    "views": 5853,
+    "at": "2026-12-27T03:45:35Z"
+   },
+   {
+    "id": "5hq0iNdz57o",
+    "views": 5781,
+    "at": "2026-12-26T10:00:05Z"
+   },
+   {
+    "id": "Y2_053KVxUM",
+    "views": 6241,
+    "at": "2026-12-26T02:00:17Z"
+   },
+   {
+    "id": "KRMdjKAbRMk",
+    "views": 17804,
+    "at": "2026-12-25T01:58:24Z"
+   },
+   {
+    "id": "94EzFVLfOEM",
+    "views": 41389,
+    "at": "2026-12-24T10:00:10Z"
+   },
+   {
+    "id": "YZK6dYp6Heg",
+    "views": 7820,
+    "at": "2026-12-24T02:00:03Z"
+   },
+   {
+    "id": "oGK2xLTw9mo",
+    "views": 5825,
+    "at": "2026-12-23T10:00:02Z"
+   },
+   {
+    "id": "-ebSIIMj04Y",
+    "views": 92800,
+    "at": "2026-12-23T02:00:38Z"
+   },
+   {
+    "id": "aQSMAaaa4h0",
+    "views": 44152,
+    "at": "2026-12-22T10:00:25Z"
+   },
+   {
+    "id": "fseGYz5S0iw",
+    "views": 4681,
+    "at": "2026-12-22T02:00:29Z"
+   },
+   {
+    "id": "Lm7ruxcajlM",
+    "views": 214480,
+    "at": "2026-12-21T10:00:25Z"
+   },
+   {
+    "id": "PZDOEoMm-t4",
+    "views": 3295,
+    "at": "2026-12-21T02:00:34Z"
+   },
+   {
+    "id": "72wSKOG2J1k",
+    "views": 17038,
+    "at": "2026-12-20T10:00:17Z"
+   },
+   {
+    "id": "ZDBHWejgmzY",
+    "views": 114365,
+    "at": "2026-12-20T02:00:18Z"
+   },
+   {
+    "id": "0TWeCp4QyMM",
+    "views": 36723,
+    "at": "2026-12-19T10:00:25Z"
+   },
+   {
+    "id": "bBfS03L3TOg",
+    "views": 10570,
+    "at": "2026-12-19T02:00:16Z"
+   },
+   {
+    "id": "v6no_6CUOkc",
+    "views": 30740,
+    "at": "2026-12-18T10:00:39Z"
+   },
+   {
+    "id": "D_BRh2YAEls",
+    "views": 33513,
+    "at": "2026-12-18T02:00:01Z"
+   },
+   {
+    "id": "xsWXQEFwTik",
+    "views": 13158,
+    "at": "2026-12-17T10:00:33Z"
+   },
+   {
+    "id": "GzJQrAsPUg4",
+    "views": 6360,
+    "at": "2026-12-17T02:00:01Z"
+   },
+   {
+    "id": "5spI_txaBXc",
+    "views": 7002,
+    "at": "2026-12-16T10:00:15Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 0.5
+  }
+ },
+ "UCZwRVsrrSUiXz45c6x1sPxA": {
+  "title": "Bhajan Marg 108",
+  "subs": 4890,
+  "hiddenSubs": false,
+  "created": "2025-10-05T09:59:58.947958Z",
+  "at": "2027-01-01T03:44:26.232Z",
+  "shorts": [
+   {
+    "id": "xg28Dxq6vEY",
+    "views": 3864,
+    "at": "2026-12-31T12:47:31Z"
+   },
+   {
+    "id": "EqjqzLw8sPw",
+    "views": 840,
+    "at": "2026-12-28T06:44:50Z"
+   },
+   {
+    "id": "RKyWtRyc4AU",
+    "views": 234810,
+    "at": "2026-12-26T09:03:12Z"
+   },
+   {
+    "id": "HdQ1fdBi0bQ",
+    "views": 812077,
+    "at": "2026-12-25T08:08:17Z"
+   },
+   {
+    "id": "_WZi5CxyIcw",
+    "views": 14053,
+    "at": "2026-12-24T11:30:09Z"
+   },
+   {
+    "id": "jmjFfgwgGoU",
+    "views": 2958,
+    "at": "2026-12-23T23:30:02Z"
+   },
+   {
+    "id": "PRT7vMj9lRM",
+    "views": 5359,
+    "at": "2026-12-23T11:30:12Z"
+   },
+   {
+    "id": "trIM5AReRGg",
+    "views": 2526,
+    "at": "2026-12-23T00:30:14Z"
+   },
+   {
+    "id": "Q9KBzcL1vdc",
+    "views": 2151,
+    "at": "2026-12-22T11:30:02Z"
+   },
+   {
+    "id": "mYSG-ZuEuYY",
+    "views": 2859,
+    "at": "2026-12-22T00:30:27Z"
+   },
+   {
+    "id": "wegJ_QhV1As",
+    "views": 3548,
+    "at": "2026-12-21T04:14:19Z"
+   },
+   {
+    "id": "nUobt8_slB4",
+    "views": 1790,
+    "at": "2026-12-21T04:05:26Z"
+   },
+   {
+    "id": "9K0Irx4M30k",
+    "views": 3261,
+    "at": "2026-11-26T01:34:51Z"
+   },
+   {
+    "id": "-kj0TCRnTx4",
+    "views": 2027,
+    "at": "2026-10-30T12:00:16Z"
+   },
+   {
+    "id": "9FcqcxEZ_4I",
+    "views": 2558,
+    "at": "2026-10-30T00:00:11Z"
+   },
+   {
+    "id": "9kMBymxh2dQ",
+    "views": 2098,
+    "at": "2026-10-29T12:00:13Z"
+   },
+   {
+    "id": "f7gJ18rvgjs",
+    "views": 2564,
+    "at": "2026-10-29T00:00:10Z"
+   },
+   {
+    "id": "avDdUjUQdAw",
+    "views": 2595,
+    "at": "2026-10-28T12:00:28Z"
+   },
+   {
+    "id": "W0zEoU6Teyc",
+    "views": 5837,
+    "at": "2026-10-28T03:48:31Z"
+   },
+   {
+    "id": "plTm0zqA-Qc",
+    "views": 1498,
+    "at": "2026-10-15T12:00:09Z"
+   },
+   {
+    "id": "qmUguzXY_1g",
+    "views": 2110,
+    "at": "2026-10-14T23:30:32Z"
+   },
+   {
+    "id": "Kua8C7vwBJg",
+    "views": 1498,
+    "at": "2026-10-14T11:55:19Z"
+   },
+   {
+    "id": "C_xJU2C_dGw",
+    "views": 1608,
+    "at": "2026-10-13T23:30:06Z"
+   },
+   {
+    "id": "EbRdtIKwO-k",
+    "views": 420,
+    "at": "2026-10-13T12:00:29Z"
+   },
+   {
+    "id": "AQrZk_kD9MY",
+    "views": 1411,
+    "at": "2026-10-12T23:30:09Z"
+   },
+   {
+    "id": "pZtgth1Tc_s",
+    "views": 1674,
+    "at": "2026-10-12T12:00:24Z"
+   },
+   {
+    "id": "vM8YQ-PQrQQ",
+    "views": 1279,
+    "at": "2026-10-12T12:00:22Z"
+   },
+   {
+    "id": "URd5JNUsVYY",
+    "views": 1926,
+    "at": "2026-10-11T12:00:11Z"
+   },
+   {
+    "id": "v_wGWyF7WPg",
+    "views": 1720,
+    "at": "2026-10-10T23:30:13Z"
+   },
+   {
+    "id": "KtKVXfLhUj0",
+    "views": 1766,
+    "at": "2026-10-10T12:00:11Z"
+   }
+  ],
+  "dev_share": {
+   "n": 20,
+   "share": 1
   }
  }
 }

@@ -8196,6 +8196,93 @@
     "added": "2026-12-31"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-kagbhushundi-kaun",
+   "p": 2,
+   "deity": "ram",
+   "name": "Kaagbhushundi ji (Ram bhakt)",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "hook": "Kaagbhushundi ji kaun the?",
+   "hook_hi": "काकभुशुंडी जी कौन थे?",
+   "angle": "Garud ji ke mann mein Ram katha par shanka aaya; Kaagbhushundi ji ne apni pichhli kahani sunayi: kauve ka roop kyon mila aur Ram naam se unhe kya mila. Sirf Ramcharitmanas Uttar Kand ke Garud-Kagbhushundi samvad mein jo likha hai wahi bolna; shlok ya doha number description mein.",
+   "cite": {
+    "work": "Ramcharitmanas, Uttar Kand (Garud-Kagbhushundi samvad)",
+    "ref": "TODO: verify (Uttar Kand, Kagbhushundi prasang)"
+   },
+   "sources": [],
+   "keywords": [
+    "kaagbhushundi",
+    "garud ram katha"
+   ],
+   "from": {
+    "source": "viral-radar 2027-01-01",
+    "refs": [
+     "https://youtube.com/shorts/j6dJp30eI_8"
+    ],
+    "added": "2027-01-01"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-akshauhini-kya",
+   "p": 2,
+   "deity": "mahabharat",
+   "name": "Mahabharat yuddh",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "hook": "Akshauhini kya hoti thi?",
+   "hook_hi": "अक्षौहिणी सेना किसे कहते थे?",
+   "angle": "Mahabharat mein sena ki ginti ka ek paimana tha: akshauhini mein rath, haathi, ghode aur paidal ek tay anupaat mein hote the, aur Kurukshetra ki dono senaon ka hisaab isi se hota hai. Adi Parva ke vivaran se hi bolna, aur yeh kehna ki sankhya granth ki hai.",
+   "cite": {
+    "work": "Mahabharat, Adi Parva (Akshauhini ka vivaran)",
+    "ref": "TODO: verify (Adi Parva, sena ki ganana)"
+   },
+   "sources": [],
+   "keywords": [
+    "akshauhini",
+    "mahabharat sena"
+   ],
+   "from": {
+    "source": "viral-radar 2027-01-01",
+    "refs": [
+     "https://youtube.com/shorts/53JTO5t1Zlw"
+    ],
+    "added": "2027-01-01"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-ram-janm-yagya",
+   "p": 2,
+   "deity": "ram",
+   "name": "Shri Ram (janm)",
+   "playlist": "Vishnu ji aur Krishna ki Kathayein",
+   "label": "scripture",
+   "kind": "jigyasa",
+   "hook": "Ram ji ka janm kis yagya se?",
+   "hook_hi": "श्री राम का जन्म किस यज्ञ से हुआ?",
+   "angle": "Dasharath ki santaan ke liye kaun sa yagya hua, kis rishi ne use karwaya, aur yagya ka prasad teeno raniyon mein kaise baanta gaya. Valmiki Bal Kand ke putrakameshti prasang se hi bolna; kisi aur katha ko Ram se na jodna.",
+   "cite": {
+    "work": "Valmiki Ramayan, Bal Kand (Putrakameshti yagya)",
+    "ref": "TODO: verify (Bal Kand, Putrakameshti prasang)"
+   },
+   "sources": [],
+   "keywords": [
+    "ram janm",
+    "putrakameshti yagya"
+   ],
+   "from": {
+    "source": "viral-radar 2027-01-01",
+    "refs": [
+     "https://youtube.com/shorts/W9XD9vI2yTA"
+    ],
+    "added": "2027-01-01"
+   },
+   "status": "idea"
   }
  ]
 }

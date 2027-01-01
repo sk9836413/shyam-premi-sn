@@ -1,0 +1,1287 @@
+{
+ "date": "2027-01-01",
+ "mode": "daily",
+ "queries": [
+  "महाभारत",
+  "रामायण"
+ ],
+ "thresholds": {
+  "views": 100000,
+  "fastViews": 30000,
+  "fastDays": 3,
+  "multiple": 5,
+  "minShorts": 3,
+  "strongMedian": 40000,
+  "maxSeconds": 180
+ },
+ "quota": {
+  "searches": 2,
+  "list_calls": 54,
+  "units": 254,
+  "cap": 900
+ },
+ "counts": {
+  "found": 99,
+  "shorts": 94,
+  "over_threshold": 88,
+  "viral": 16,
+  "strong": 2,
+  "likely_reuploads": 24
+ },
+ "viral": [
+  {
+   "id": "_h5AIo4nucc",
+   "url": "https://youtube.com/shorts/_h5AIo4nucc",
+   "title": "विशाल हनुमान जी के कंधे से श्रीराम ने किया राक्षस का अंत! 🔥 जय श्री राम 🚩 | Ram Hanuman",
+   "channel": "🪔 “भक्ति धुनि” — Bhakti Dhuni",
+   "channelId": "UCLNFIb0wTUkM_9RZvWzbwYw",
+   "published": "2026-12-29T01:09:15Z",
+   "ageDays": 3.1,
+   "seconds": 21,
+   "views": 3935486,
+   "likes": 31726,
+   "thumb": "https://i.ytimg.com/vi/_h5AIo4nucc/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 29700,
+   "median": 3581,
+   "n_shorts": 29,
+   "multiple": 1099,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "hanuman",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "hanuman",
+    "topic": "Hanuman ke kandhe par Ram, raakshas ka ant",
+    "cover_style": "Ram on a palace balcony, giant demon over a golden city, 3 split frames, no text",
+    "art_style": "cinematic",
+    "why": "Giant-scale AI scene with a plain 'ant' promise; 21 s loop-friendly; 1099x the channel median.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "j6dJp30eI_8",
+   "url": "https://youtube.com/shorts/j6dJp30eI_8",
+   "title": "कागभुशुंडीः वह रहस्यमयी कौवा जिसने भगवान राम के साथ खेला😱#facts",
+   "channel": "Aaruanimation-09 ",
+   "channelId": "UCryO1raSKKEGcu0khEhaFKw",
+   "published": "2026-12-26T12:30:15Z",
+   "ageDays": 5.6,
+   "seconds": 107,
+   "views": 937407,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/j6dJp30eI_8/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 12000,
+   "median": 2035,
+   "n_shorts": 16,
+   "multiple": 460.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "vishnu",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "ram",
+    "topic": "Kaagbhushundi ji aur Ram katha",
+    "cover_style": "crow-winged man in a glowing energy ring, sage behind, title in the caption only",
+    "art_style": "cinematic",
+    "why": "Secret-character hook (rahasya) plus a creature close-up that raises the question by itself; facts format, 107 s; 461x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "pL6mUDPQwaE",
+   "url": "https://youtube.com/shorts/pL6mUDPQwaE",
+   "title": "जब हनुमान जी की गदा पहुँची श्री राम के चरणों में ❤️🙏 | Hanuman Ji #shorts",
+   "channel": "HEALING LONELY",
+   "channelId": "UC9uFug_DR3XquQ9eyEG3K6g",
+   "published": "2026-12-25T11:53:08Z",
+   "ageDays": 6.7,
+   "seconds": 58,
+   "views": 902643,
+   "likes": 24937,
+   "thumb": "https://i.ytimg.com/vi/pL6mUDPQwaE/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 17400,
+   "median": 2000,
+   "n_shorts": 30,
+   "multiple": 451.3,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "jab"
+    ],
+    "hook": "jab",
+    "format": "other",
+    "deity": "hanuman",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "jab",
+    "hooks": [
+     "jab"
+    ],
+    "format": "other",
+    "deity": "ram",
+    "topic": "Hanuman ki gada Ram ke charno mein",
+    "cover_style": "underwater Ram statue with a mace at a turtle, blue light rays, no text",
+    "art_style": "cinematic",
+    "why": "jab-hook ends on a divine image with a clear payoff; ruin-and-sea look; 58 s; 451x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "HdQ1fdBi0bQ",
+   "url": "https://youtube.com/shorts/HdQ1fdBi0bQ",
+   "title": "रामचरित मानस चौपाई #ramayan #ramayan #chaupai #hanuman #ramcharitmanaspaath #ram #rammandir #akm",
+   "channel": "Bhajan Marg 108",
+   "channelId": "UCZwRVsrrSUiXz45c6x1sPxA",
+   "published": "2026-12-25T08:08:17Z",
+   "ageDays": 6.8,
+   "seconds": 61,
+   "views": 812077,
+   "likes": 10527,
+   "thumb": "https://i.ytimg.com/vi/HdQ1fdBi0bQ/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 4890,
+   "median": 2110,
+   "n_shorts": 29,
+   "multiple": 384.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "hanuman",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "loop",
+    "deity": "hanuman",
+    "topic": "Hanuman Chalisa chaupai recitation",
+    "cover_style": "Chalisa lines over a Hanuman figure, saffron title band, no face close-up",
+    "art_style": "text-card",
+    "why": "Recitation card with the full chaupai on screen; suits a loop for the bhajan crowd; 61 s; 385x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "8dILW-yCXko",
+   "url": "https://youtube.com/shorts/8dILW-yCXko",
+   "title": "Ramayan #ram",
+   "channel": "Vickysaw",
+   "channelId": "UCdEBPOshrzvkYobVhzoZSOw",
+   "published": "2026-12-26T04:36:21Z",
+   "ageDays": 6,
+   "seconds": 15,
+   "views": 614300,
+   "likes": 5983,
+   "thumb": "https://i.ytimg.com/vi/8dILW-yCXko/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 7420,
+   "median": 1630,
+   "n_shorts": 30,
+   "multiple": 376.9,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "ram",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "ram",
+    "topic": "Ram, Sita, Laxman ka prakash aur machhli ka kankal",
+    "cover_style": "three figures in a forest beam of light over a fish skeleton underwater, no text",
+    "art_style": "cinematic",
+    "why": "A visual puzzle with no words asks the question; 15 s loop; 377x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "W9XD9vI2yTA",
+   "url": "https://youtube.com/shorts/W9XD9vI2yTA",
+   "title": "श्रीराम के जन्म का वो राज़ जिसे ऋषि ने छुपा कर रखा! 🤫🚩 #HiddenFacts #shortsfeed",
+   "channel": "Mythic Mind",
+   "channelId": "UCDbSl3p47ZBk_-llQk1FWnQ",
+   "published": "2026-12-27T13:38:03Z",
+   "ageDays": 4.6,
+   "seconds": 153,
+   "views": 1417444,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/W9XD9vI2yTA/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 27600,
+   "median": 4301,
+   "n_shorts": 29,
+   "multiple": 329.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "other",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "rahasya",
+    "hooks": [
+     "rahasya",
+     "question"
+    ],
+    "format": "facts",
+    "deity": "ram",
+    "topic": "Ram ke janm ka raaz, rishi ki bhoomika",
+    "cover_style": "bearded sage close-up with a horned headdress, golden cradle of light behind, 2-line Hindi question band",
+    "art_style": "cinematic",
+    "why": "Who-question plus 'raaz' secret in a single band; sage close-up reads at thumbnail size; 153 s; 330x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "b-6oXPzh4nU",
+   "url": "https://youtube.com/shorts/b-6oXPzh4nU",
+   "title": "Krishna Attacks Bhishma with a Chariot Wheel! 😱🔥 | The Day Krishna Broke His Promise | Mahabharata",
+   "channel": "Prachin Bharat Ki Kathayen",
+   "channelId": "UC4tvopu5cP7iJ40Q2I7sFVA",
+   "published": "2026-12-25T06:38:33Z",
+   "ageDays": 6.9,
+   "seconds": 154,
+   "views": 1727176,
+   "likes": 21462,
+   "thumb": "https://i.ytimg.com/vi/b-6oXPzh4nU/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 14300,
+   "median": 7268,
+   "n_shorts": 29,
+   "multiple": 237.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "121-180 s"
+   },
+   "analysis": {
+    "hook_type": "jab",
+    "hooks": [
+     "jab"
+    ],
+    "format": "katha",
+    "deity": "krishna",
+    "topic": "Krishna ka chakra Bhishma ke virudh",
+    "cover_style": "Krishna mid-run with a chakra, Bhishma below, bold Hindi 'jab' band with gold outline",
+    "art_style": "illustrated",
+    "why": "jab-hook on the cover plus a broken-promise conflict; painted Mahabharat look; 154 s; 238x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "amHtZ6dhYkU",
+   "url": "https://youtube.com/shorts/amHtZ6dhYkU",
+   "title": "चक्रव्यूह का दरवाज़ा किसने बंद किया? 😱 अभिमन्यु की कहानी | Mahabharat #shorts",
+   "channel": "Radha Ras Yatra | राधा रास यात्रा",
+   "channelId": "UCL85cWm4Uy-Nwj8SuR9AZKA",
+   "published": "2026-12-25T06:03:58Z",
+   "ageDays": 6.9,
+   "seconds": 104,
+   "views": 311093,
+   "likes": 2782,
+   "thumb": "https://i.ytimg.com/vi/amHtZ6dhYkU/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 1760,
+   "median": 1343,
+   "n_shorts": 29,
+   "multiple": 231.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "mahabharat",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question"
+    ],
+    "format": "facts",
+    "deity": "mahabharat",
+    "topic": "Chakravyuh ka darwaza aur Abhimanyu",
+    "cover_style": "flat-vector chariot in an army circle, 2-line Hindi question, 'Mahabharat, Drona Parv' tag",
+    "art_style": "infographic-2d",
+    "why": "Who-question plus a scripture tag on a clean flat cover; channel's own logo only; 104 s; 232x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "1youxtlD0l4",
+   "url": "https://youtube.com/shorts/1youxtlD0l4",
+   "title": "Ganesha's Pen Broke in the Middle of the Mahabharata. He Didn't Stop.",
+   "channel": "Scientific Monk",
+   "channelId": "UCLeIhJJ0SdIBe_5HcaQwkzg",
+   "published": "2026-12-29T12:30:03Z",
+   "ageDays": 2.6,
+   "seconds": 29,
+   "views": 870179,
+   "likes": 7720,
+   "thumb": "https://i.ytimg.com/vi/1youxtlD0l4/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 6100,
+   "median": 5059,
+   "n_shorts": 29,
+   "multiple": 172,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "ganesh",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "phir-jo-kiya",
+    "hooks": [
+     "phir-jo-kiya"
+    ],
+    "format": "katha",
+    "deity": "ganesh",
+    "topic": "Ganesh ji ki kalam tooti, phir bhi nahi ruke",
+    "cover_style": "3D Ganesh holding a pen, big English caps 'IF THE PEN STOPS', palm-leaf background",
+    "art_style": "cartoon-3d",
+    "why": "Broken-thing then 'he did not stop' turn is a clear phir-jo-kiya; 3D Ganesh face; 29 s; 172x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "wk9JjsvqZEQ",
+   "url": "https://youtube.com/shorts/wk9JjsvqZEQ",
+   "title": "राम जी के धनुष के नीचे दबा मेंढक चुप क्यों रहा? | राम जी की लोककथा",
+   "channel": "श्रद्धा दीप",
+   "channelId": "UC3j2uXXxpXd-hWaT88b9tOQ",
+   "published": "2026-12-30T07:50:16Z",
+   "ageDays": 1.8,
+   "seconds": 78,
+   "views": 1689832,
+   "likes": 77104,
+   "thumb": "https://i.ytimg.com/vi/wk9JjsvqZEQ/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 99700,
+   "median": 11111,
+   "n_shorts": 29,
+   "multiple": 152.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "hook": "kyon",
+    "format": "facts",
+    "deity": "other",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "kyon",
+    "hooks": [
+     "kyon",
+     "question"
+    ],
+    "format": "katha",
+    "deity": "ram",
+    "topic": "Dhanush ke neeche mendak ki lok katha",
+    "cover_style": "painted Ram with a frog on his hand, 2-line Hindi 'kyon' question, bottom lok-katha tag",
+    "art_style": "illustrated",
+    "why": "kyon question with a lok-katha tag on a calm painted cover; 78 s; 152x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "grxSaQOWfV4",
+   "url": "https://youtube.com/shorts/grxSaQOWfV4",
+   "title": "जा पर कृपा राम की होई 🐿️ ता पर कृपा करहिं सब कोई 🚩Ja Pe Kripa Ram Ki Hoi 🚩#Ram #Shorts #shortsfeed",
+   "channel": "Devpath yatra",
+   "channelId": "UCdhg5lQF9im1Y_f8h9J_9GQ",
+   "published": "2026-12-27T10:00:19Z",
+   "ageDays": 4.7,
+   "seconds": 53,
+   "views": 567976,
+   "likes": 18132,
+   "thumb": "https://i.ytimg.com/vi/grxSaQOWfV4/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 23600,
+   "median": 6927,
+   "n_shorts": 30,
+   "multiple": 82,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "ram",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "katha",
+    "deity": "ram",
+    "topic": "Ram ki kripa, safed gilahri ki katha",
+    "cover_style": "Ram blessing a white squirrel on a stone bridge, monkeys around, 2-line Hindi band",
+    "art_style": "illustrated",
+    "why": "Chaupai line as the title plus a friendly animal story; 53 s; 82x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "pvBvn-uHBJc",
+   "url": "https://youtube.com/shorts/pvBvn-uHBJc",
+   "title": "🙏 जा पर कृपा राम की होई ❤️ | जय श्री राम 🚩 |#Shorts #YouTubeShorts #ViralShorts #TrendingBhajan",
+   "channel": "Vikas Bhakti Sagar",
+   "channelId": "UC5c8qPbsNXdMPBVm2NJQMTg",
+   "published": "2026-12-25T03:01:25Z",
+   "ageDays": 7,
+   "seconds": 11,
+   "views": 682207,
+   "likes": 3507,
+   "thumb": "https://i.ytimg.com/vi/pvBvn-uHBJc/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 4180,
+   "median": 13093,
+   "n_shorts": 29,
+   "multiple": 52.1,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "spammy title"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "loop",
+    "deity": "ram",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "loop",
+    "deity": "ram",
+    "topic": "Ram aur Hanuman setu par, gaay ke saath",
+    "cover_style": "Ram and Hanuman crossing a rope bridge with a white cow, no text, 3 split frames",
+    "art_style": "cinematic",
+    "why": "Short chant-title loop with a travelling scene; 11 s; 52x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "ebkuI2IlNtc",
+   "url": "https://youtube.com/shorts/ebkuI2IlNtc",
+   "title": "हनुमान जी मच्छर बने तो राम जी की अंगूठी कहाँ रखी? 😂 अनिरुद्धाचार्य जी का मजेदार जवाब! 😱🙏🏼",
+   "channel": "allow mix",
+   "channelId": "UCAoMlsRgrAid8uNPrraztng",
+   "published": "2026-12-29T10:00:22Z",
+   "ageDays": 2.7,
+   "seconds": 38,
+   "views": 836971,
+   "likes": 13233,
+   "thumb": "https://i.ytimg.com/vi/ebkuI2IlNtc/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 7790,
+   "median": 17219,
+   "n_shorts": 29,
+   "multiple": 48.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "question"
+    ],
+    "hook": "question",
+    "format": "facts",
+    "deity": "hanuman",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question"
+    ],
+    "format": "other",
+    "deity": "hanuman",
+    "topic": "Ram ki angoothi kahan rakhi? (comedy discourse clip)",
+    "cover_style": "real speaker with a mic on a street, big Hindi laugh caption, 'laugh' emoji",
+    "art_style": "real-photo",
+    "why": "A comic clip of a live speaker, not a devotional hook we can copy; the question is the only device; 38 s; 49x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "53JTO5t1Zlw",
+   "url": "https://youtube.com/shorts/53JTO5t1Zlw",
+   "title": "कुरुक्षेत्र में कितने योद्धा थे? 18 अक्षौहिणी गिनकर देखिए | Mahabharata Army Count #shorts",
+   "channel": "Anant Katha",
+   "channelId": "UCLMTt_Hs_J2BmGzPlesVgxg",
+   "published": "2026-12-28T05:31:29Z",
+   "ageDays": 3.9,
+   "seconds": 113,
+   "views": 600698,
+   "likes": 17932,
+   "thumb": "https://i.ytimg.com/vi/53JTO5t1Zlw/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 14900,
+   "median": 16982,
+   "n_shorts": 30,
+   "multiple": 35.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [
+    "new channel"
+   ],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "listicle",
+     "question"
+    ],
+    "hook": "listicle",
+    "format": "facts",
+    "deity": "mahabharat",
+    "length": "61-120 s"
+   },
+   "analysis": {
+    "hook_type": "question",
+    "hooks": [
+     "question",
+     "listicle"
+    ],
+    "format": "facts",
+    "deity": "mahabharat",
+    "topic": "Mahabharat yuddh mein kitne sainik",
+    "cover_style": "AI wide battlefield with a man on a hill, big question plus number band, 'aap' arrow",
+    "art_style": "cinematic",
+    "why": "Big-number question with an 'aap' arrow makes the viewer the centre; AI battle; 113 s; 35x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "goGKgfqdSgE",
+   "url": "https://youtube.com/shorts/goGKgfqdSgE",
+   "title": "Krodh Agni Se Bhi Tez Hai#geeta #geetagyan #krishna #mahabharat",
+   "channel": "Sonu_Bhagat",
+   "channelId": "UCaqMz3J0LGPaO6Z_uL4R8pA",
+   "published": "2026-12-29T00:30:37Z",
+   "ageDays": 3.1,
+   "seconds": 39,
+   "views": 1028756,
+   "likes": 58705,
+   "thumb": "https://i.ytimg.com/vi/goGKgfqdSgE/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 53300,
+   "median": 38989,
+   "n_shorts": 29,
+   "multiple": 26.4,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": false,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "krishna",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "krishna",
+    "by": "rules"
+   }
+  },
+  {
+   "id": "wKq_ltJEm4g",
+   "url": "https://youtube.com/shorts/wKq_ltJEm4g",
+   "title": "भविष्य जानना खतरनाक हो सकता है | महाभारत | #shorts",
+   "channel": "Glowery Sanatan",
+   "channelId": "UCgpiCzY16OLB9mOIyVbzk2A",
+   "published": "2026-12-28T12:30:11Z",
+   "ageDays": 3.6,
+   "seconds": 31,
+   "views": 394934,
+   "likes": 6910,
+   "thumb": "https://i.ytimg.com/vi/wKq_ltJEm4g/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 31900,
+   "median": 51775.5,
+   "n_shorts": 30,
+   "multiple": 7.6,
+   "viral": true,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "name"
+    ],
+    "hook": "name",
+    "format": "other",
+    "deity": "mahabharat",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "name",
+    "hooks": [
+     "name"
+    ],
+    "format": "other",
+    "deity": "mahabharat",
+    "by": "rules"
+   }
+  }
+ ],
+ "strong": [
+  {
+   "id": "uVn6IJFD8AY",
+   "url": "https://youtube.com/shorts/uVn6IJFD8AY",
+   "title": "महाभारत के इन सबूतों को देखकर आपके होश उड़ जायेंगे 😱 #shorts #facts #mystery #realfacts",
+   "channel": "Decent Bhaskar",
+   "channelId": "UCBWZC3iDZPNpZMxFMsPMWlg",
+   "published": "2026-12-26T00:03:12Z",
+   "ageDays": 6.2,
+   "seconds": 55,
+   "views": 323410,
+   "likes": 0,
+   "thumb": "https://i.ytimg.com/vi/uVn6IJFD8AY/hqdefault.jpg",
+   "query": "महाभारत",
+   "subs": 850000,
+   "median": 223909,
+   "n_shorts": 30,
+   "multiple": 1.4,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "1.4x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "rahasya"
+    ],
+    "hook": "rahasya",
+    "format": "facts",
+    "deity": "mahabharat",
+    "length": "31-60 s"
+   },
+   "analysis": {
+    "hook_type": "strange-visual",
+    "hooks": [
+     "strange-visual",
+     "rahasya"
+    ],
+    "format": "facts",
+    "deity": "mahabharat",
+    "topic": "Mahabharat ke 'sabut' - pathar ka chehra",
+    "cover_style": "real photo of a carved rock face in green hills, red arrow to the ear, Hindi caption band",
+    "art_style": "real-photo",
+    "why": "One odd face in a real photo raises the question on its own; the 'proof' claim needs a source check before any use; 55 s; 1.4x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  },
+  {
+   "id": "Q8kLYtYjvI4",
+   "url": "https://youtube.com/shorts/Q8kLYtYjvI4",
+   "title": "बच्चों को इस चमत्कारी चौपाई से विद्वान बनाइये 🙏 Shri Ram at Gurukul | Ramcharitmanas #shorts",
+   "channel": "Devna Bhardwaj ",
+   "channelId": "UCn-0S3TWS7xjWPO66ftfTiQ",
+   "published": "2026-12-26T11:25:51Z",
+   "ageDays": 5.7,
+   "seconds": 25,
+   "views": 256605,
+   "likes": 4966,
+   "thumb": "https://i.ytimg.com/vi/Q8kLYtYjvI4/hqdefault.jpg",
+   "query": "रामायण",
+   "subs": 27900,
+   "median": 65133,
+   "n_shorts": 30,
+   "multiple": 3.9,
+   "viral": false,
+   "off_topic": false,
+   "strong_channel": true,
+   "why_not": [
+    "3.9x the channel median (needs 5x)"
+   ],
+   "reupload": [],
+   "likely_reupload": false,
+   "heuristic": {
+    "hooks": [
+     "chamatkar"
+    ],
+    "hook": "chamatkar",
+    "format": "other",
+    "deity": "ram",
+    "length": "<=30 s"
+   },
+   "analysis": {
+    "hook_type": "chamatkar",
+    "hooks": [
+     "chamatkar"
+    ],
+    "format": "other",
+    "deity": "ram",
+    "topic": "Bachchon ke liye Ramcharitmanas ki chaupai",
+    "cover_style": "real family photo: a woman with two children on steps, 2-line Hindi caption, no deity image",
+    "art_style": "real-photo",
+    "why": "'Chamatkari' claim on a chaupai is a miracle claim we do not use; the family photo is the hook; 25 s; 3.9x.",
+    "reupload_suspect": false,
+    "by": "claude"
+   }
+  }
+ ],
+ "near": [
+  {
+   "id": "j6JOPZskFrw",
+   "url": "https://youtube.com/shorts/j6JOPZskFrw",
+   "title": "Chori Chhoti Ho To Bhi Paap Hai? 😳🍈 Mahabharat Ki Ansuni Katha",
+   "channel": "Katha Kosh Puran",
+   "views": 1621837,
+   "multiple": 69.8,
+   "why_not": []
+  },
+  {
+   "id": "JgMtqacCxcI",
+   "url": "https://youtube.com/shorts/JgMtqacCxcI",
+   "title": "Bharat ke Hindu Mar Gaye Hain kya Jo Ek Musalman Mahabharat Likhega | #youtubeshorts",
+   "channel": "Retro Stories ",
+   "views": 1599232,
+   "multiple": 1641.9,
+   "why_not": []
+  },
+  {
+   "id": "mbYbf7Dsa6I",
+   "url": "https://youtube.com/shorts/mbYbf7Dsa6I",
+   "title": "❤️‼️जहां पर कृपा राम की ‼️❤️",
+   "channel": "king anupam 08",
+   "views": 797823,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "4mMPIrwmddQ",
+   "url": "https://youtube.com/shorts/4mMPIrwmddQ",
+   "title": "🔥 हनुमानजी ने खोजी माता सीता की खोज में पूरी लंका🫵PART 30|रामायण|#ramayan #ram @apni_story_tv",
+   "channel": "apni story tv",
+   "views": 698232,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "ks-QsrM1Z9k",
+   "url": "https://youtube.com/shorts/ks-QsrM1Z9k",
+   "title": "जा पर कृपा राम जी की होई ता पर कृपा करहिं सब कोई।।🙏🚩🔱#राम #सीताराम #सीता #रामायण #रामभजन #रामभक्ति",
+   "channel": "Ghar se Udan ",
+   "views": 691271,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "RcseiWyodBc",
+   "url": "https://youtube.com/shorts/RcseiWyodBc",
+   "title": "पानी कट सकता नहीं। महाभारत के दोहे। Mahabharat ke dhohe बीके चोपड़ा। Mahender Kapoor #mahabharat",
+   "channel": "Balaji Bhakti",
+   "views": 672684,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "2xNx5W8Ox7c",
+   "url": "https://youtube.com/shorts/2xNx5W8Ox7c",
+   "title": "जा पर कृपा राम की होई ता पर कृपा करहिं सब कोई।।🚩🙏🕉️🔱🌹 जयंत काकासुर प्रसंग 🙏#राम #सीता #सीताराम #",
+   "channel": "Ghar se Udan ",
+   "views": 630518,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  },
+  {
+   "id": "h2Z-PG8jRok",
+   "url": "https://youtube.com/shorts/h2Z-PG8jRok",
+   "title": "द्रोणाचार्य के🏹प्रतिशोध(part - 2)#premanandjimaharaj #bhagwatkatha #mahabharat #shots #dronacharya",
+   "channel": "Mokshya Dhara ",
+   "views": 608958,
+   "multiple": null,
+   "why_not": [
+    "only 0 other Shorts on the channel (needs 3 for a median)"
+   ]
+  }
+ ],
+ "reuploads": [
+  {
+   "id": "jch-CX2bLWM",
+   "url": "https://youtube.com/shorts/jch-CX2bLWM",
+   "title": "♈श्री राम हनुमान जी के कंधे पर चढ़कर चला रहे हैं दिव्य बाण 🚩😱 #Shorts #jaishreeram #hnuman #viral",
+   "channel": "Ranjeet AI World",
+   "views": 4528934,
+   "signals": [
+    "views far beyond subscribers",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "FjDugpyfXiA",
+   "url": "https://youtube.com/shorts/FjDugpyfXiA",
+   "title": "Shree Ram Ki Ek Pukar... Aur Hanuman Ji Aa Gaye! #shorts #ramayan",
+   "channel": "Infinity Epics",
+   "views": 1949613,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "-SiDft4gqTE",
+   "url": "https://youtube.com/shorts/-SiDft4gqTE",
+   "title": "Palace on One Pillar 🏰| Mahabharata",
+   "channel": "Lore Latch Stories",
+   "views": 1768480,
+   "signals": [
+    "views far beyond subscribers",
+    "random topics"
+   ]
+  },
+  {
+   "id": "2sgQHoDaidA",
+   "url": "https://youtube.com/shorts/2sgQHoDaidA",
+   "title": "Draupadi's prayer... and Krishna protected her honour. 🦚#Krishna #Draupadi #Mahabharat #Kanha",
+   "channel": "Buratoon",
+   "views": 1331719,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "Sda50RczKMk",
+   "url": "https://youtube.com/shorts/Sda50RczKMk",
+   "title": "Why Did Krishna Nearly Break His Promise? 😨 #shorts #mahabharat #shrikrishna",
+   "channel": "Shiiv Astra",
+   "views": 1175788,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "j4qXHs91_4I",
+   "url": "https://youtube.com/shorts/j4qXHs91_4I",
+   "title": "Ravan Ka Aakhri Rahasya 😱 Mahalak Ke Neeche Chhupa Darpan | #shorts #youtubeshorts #viral",
+   "channel": "Mastermind ASHU",
+   "views": 1175493,
+   "signals": [
+    "random topics",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "bFGSCKBmpMM",
+   "url": "https://youtube.com/shorts/bFGSCKBmpMM",
+   "title": "🙏 जब हनुमान जी नदी की गहराई में गए श्रीराम की अंगूठी लेने | जय श्री राम 🚩",
+   "channel": "Bhakti Amrit",
+   "views": 1114150,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "dKZwtc2ohbA",
+   "url": "https://youtube.com/shorts/dKZwtc2ohbA",
+   "title": "जब प्रभु श्रीराम चढ़ गए बजरंगबली के कंधों पर 🚩🙏 | जय श्री राम ❤️#hanumanji #ramji #ramsita #hanuman",
+   "channel": "3D Cartoon1",
+   "views": 1056057,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "xsYefk5LP9k",
+   "url": "https://youtube.com/shorts/xsYefk5LP9k",
+   "title": "महाभारत तीसरा दिन: जब कृष्ण ने तोड़ी अपनी कसम 😳 | गरुड़ व्यूह vs अर्धचंद्र व्यूह #shorts",
+   "channel": "VicharUnplugged",
+   "views": 1000818,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "2R1u_C_lTP0",
+   "url": "https://youtube.com/shorts/2R1u_C_lTP0",
+   "title": "Vanar Sena Ka Khaufnaak Look! 😱 Ramayan Ko Milegi Takkar?",
+   "channel": "Filmi Gardan",
+   "views": 907543,
+   "signals": [
+    "views far beyond subscribers",
+    "random topics"
+   ]
+  },
+  {
+   "id": "lr7yjNxARgs",
+   "url": "https://youtube.com/shorts/lr7yjNxARgs",
+   "title": "कुरुक्षेत्र का 5वां दिन: मकर व्यूह vs श्येन व्यूह और सात्यकी के 10 बेटों का बलिदान",
+   "channel": "TheMythvaani",
+   "views": 806801,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "tybHCSZqHEU",
+   "url": "https://youtube.com/shorts/tybHCSZqHEU",
+   "title": "🙏 जा पर कृपा राम की होई ता पर कृपा करो ही सब कोई 🙏 जय श्री राम 🙏 जय बजरंगी 🙏 राम जी का भजन 🙏 cartoon",
+   "channel": "MANOJ MAHTO",
+   "views": 770239,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "Nsy2tqFLXBs",
+   "url": "https://youtube.com/shorts/Nsy2tqFLXBs",
+   "title": "जय श्री राम! जब पूरी अयोध्या नगरी राम नाम के संकीर्तन में झूम उठी! 🚩✨#bajrangbali #sitaram #ayodhya",
+   "channel": "Jitendra Deore",
+   "views": 731204,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "wxUwL95huvc",
+   "url": "https://youtube.com/shorts/wxUwL95huvc",
+   "title": "महाभारत का सबसे बड़ा रहस्य: सिर्फ एक योद्धा में था शांतनु का खून! 😱 | #indianmythology",
+   "channel": "PAURANIQ",
+   "views": 715034,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "vQsLRnIl4SY",
+   "url": "https://youtube.com/shorts/vQsLRnIl4SY",
+   "title": "This King's Hug Could Kill 😳 #shorts",
+   "channel": "Lore Latch Stories",
+   "views": 447462,
+   "signals": [
+    "views far beyond subscribers",
+    "random topics"
+   ]
+  },
+  {
+   "id": "9VHCLxAJLGY",
+   "url": "https://youtube.com/shorts/9VHCLxAJLGY",
+   "title": "\"जिसे बचाने खुद आए नारायण… वो थी द्रौपदी! #DraupadiCheerharan #ShriKrishna #Mahabharat #KrishnaLeela",
+   "channel": "Shree Devansh",
+   "views": 400947,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "Ko_n9pOjEo4",
+   "url": "https://youtube.com/shorts/Ko_n9pOjEo4",
+   "title": "पाप का फल: जयद्रथ के पिता की मृत्यु कैसे हुई? 🚩 #mahabharat #shorts #karma",
+   "channel": "Granth Ki Baat",
+   "views": 394844,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "5OFlU13VqCw",
+   "url": "https://youtube.com/shorts/5OFlU13VqCw",
+   "title": "Lanka Darbar Mein Hanuman Ji Ka Prachand Roop #HanumanJi #JaiShriRam #Ramayan #Lanka #Ravan #Shorts",
+   "channel": "Anokhi Kahaniyan Hindi ",
+   "views": 363792,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "dFKzJQhg7rI",
+   "url": "https://youtube.com/shorts/dFKzJQhg7rI",
+   "title": "Shri Krishna Vishwaroop Darshan 🙏| Mahabharat #shorts #new #trending #viral #youtubeshorts #krishna",
+   "channel": "Urviza",
+   "views": 351448,
+   "signals": [
+    "new channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "z1QDqIfBJfQ",
+   "url": "https://youtube.com/shorts/z1QDqIfBJfQ",
+   "title": "🚩🔥प्रभु श्री राम की एक पुकार पर जाग उठे महाबली हनुमान जी!🙏❤️#JaiShreeRam#JaiHanuman #MahabaliHanuman",
+   "channel": "Sanatan Bhakti Sansar ",
+   "views": 330221,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "A0KC1fskEr4",
+   "url": "https://youtube.com/shorts/A0KC1fskEr4",
+   "title": "Who Would Dare Touch Arjuna? Krishna Is Behind Him 🔥  #mahabharat",
+   "channel": "MythicFrames",
+   "views": 326674,
+   "signals": [
+    "views far beyond subscribers",
+    "new channel"
+   ]
+  },
+  {
+   "id": "TpVoh24DmSk",
+   "url": "https://youtube.com/shorts/TpVoh24DmSk",
+   "title": "समुद्र के अंदर प्रभु श्रीराम को मुकुट लौटाने पहुँची दिव्य डॉल्फिन! 😱🙏 | हनुमान जी की अद्भुत भक्ति ❤️",
+   "channel": "storyTime 5.1",
+   "views": 321118,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "3HG8IkAU0yw",
+   "url": "https://youtube.com/shorts/3HG8IkAU0yw",
+   "title": "Arjuna Challenged a Hunter… But He Was LORD SHIVA! 🔱😱 | Mahabharata #mahabharat",
+   "channel": "Watch Epics",
+   "views": 254998,
+   "signals": [
+    "tiny channel",
+    "new channel"
+   ]
+  },
+  {
+   "id": "yE8nS10Lmic",
+   "url": "https://youtube.com/shorts/yE8nS10Lmic",
+   "title": "राम जी का वंशज… महाभारत में कौरवों के साथ? #ramayan #hanuman #viral #shorts",
+   "channel": "Tattva Bodh",
+   "views": 227599,
+   "signals": [
+    "tiny channel",
+    "spammy title"
+   ]
+  },
+  {
+   "id": "qPWjspBAqZk",
+   "url": "https://youtube.com/shorts/qPWjspBAqZk",
+   "title": "🚩श्री राम ने समझा लक्ष्मण जी को असली रहस्य 🌹👃 जय सियाराम👃🌹",
+   "channel": "Rahul Yadav",
+   "views": 390836,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "cDeJ1o4KVS4",
+   "url": "https://youtube.com/shorts/cDeJ1o4KVS4",
+   "title": "Shree Krishna's Empowering Advice To Subhadra! 🔥 \"Decide Your Own Life!\" 🚩 #mahabharat",
+   "channel": "Mythology by Tomesh",
+   "views": 341460,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "PsL5vtxmKDs",
+   "url": "https://youtube.com/shorts/PsL5vtxmKDs",
+   "title": "वीर अभिमन्यु ने अकेले ही महारथियों को परास्त किया🙏🔥🙏#कृष्ण #महाभारत #krishna #krishnastatus #shorts",
+   "channel": "Bhakti Drishayam 6.o",
+   "views": 339574,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  },
+  {
+   "id": "tlnfBEVa_tg",
+   "url": "https://youtube.com/shorts/tlnfBEVa_tg",
+   "title": "1 Mistake in Parshuram Scene😡 #shorts #ramayan",
+   "channel": "OG POCKET",
+   "views": 273514,
+   "signals": [
+    "TV / film still or watermark (thumbnail)"
+   ]
+  }
+ ],
+ "ideas_added": [
+  "facts:radar-kagbhushundi-kaun",
+  "facts:radar-akshauhini-kya",
+  "facts:radar-ram-janm-yagya",
+  "kailash:radar-atithi-bhikshu-kailash",
+  "pov:radar-ghalatfehmi-kshama"
+ ],
+ "analysis_problems": []
+}
