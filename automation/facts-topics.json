@@ -8283,6 +8283,93 @@
     "added": "2027-01-01"
    },
    "status": "idea"
+  },
+  {
+   "id": "radar-shiv-teesri-aankh",
+   "p": 2,
+   "deity": "shiv",
+   "name": "Shiv ki teesri aankh",
+   "playlist": "Shiv ji ki Kathayein",
+   "label": "tradition",
+   "variant_only": "kyun",
+   "hook": "Shiv ki teesri aankh kyun?",
+   "hook_hi": "शिव की तीसरी आँख क्यों?",
+   "angle": "Teesri aankh ko gyan, vivek aur dhyan ka pratik kehte hain; bataiye ki yeh prateek kin granthon ya lok-parampara se aaya, aur koi chamatkar ya dava nahi",
+   "cite": {
+    "work": "TODO: verify (likely Shiva Purana, third eye as wisdom)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "shiv teesri aankh",
+    "shiv gyan"
+   ],
+   "from": {
+    "source": "viral-radar 2027-01-02",
+    "refs": [
+     "https://www.youtube.com/watch?v=zNcFNoCJbWc"
+    ],
+    "added": "2027-01-02"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-shiv-pashupati-naam",
+   "p": 2,
+   "deity": "shiv",
+   "name": "Shiv ka Pashupati naam",
+   "playlist": "Shiv ji ki Kathayein",
+   "label": "scripture",
+   "variant_only": "kyun",
+   "hook": "Shiv ko Pashupati kyun kehte?",
+   "hook_hi": "शिव को पशुपति क्यों कहते?",
+   "angle": "Pashupati naam ka arth (pashu: sansari jeev, pati: swami) aur Mahabharat ke Anushasan Parva mein Shiv ke naamon ki suchi; bataiye naam kahan se aaya, koi naya dava nahi",
+   "cite": {
+    "work": "TODO: verify (likely Mahabharata, Anushasana Parva, list of Shiva's names)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "shiv pashupati",
+    "shiv naam"
+   ],
+   "from": {
+    "source": "viral-radar 2027-01-02",
+    "refs": [
+     "https://www.youtube.com/watch?v=xUIG_4DvU7g"
+    ],
+    "added": "2027-01-02"
+   },
+   "status": "idea"
+  },
+  {
+   "id": "radar-somvar-vrat-kyun",
+   "p": 2,
+   "deity": "shiv",
+   "name": "Somvar vrat",
+   "playlist": "Shiv ji ki Kathayein",
+   "label": "tradition",
+   "variant_only": "kyun",
+   "hook": "Somvar ka vrat kyun rakhte?",
+   "hook_hi": "सोमवार का व्रत क्यों रखते?",
+   "angle": "Somvar vrat ka sankalp aur Shiv se judi lok-parampara: kaun si katha ya vaar ki maanyata se yeh vrat chala, bina kisi dava ya chamatkar ke daave ke",
+   "cite": {
+    "work": "TODO: verify (likely Shiva Purana, Somvar vrat vidhi)",
+    "ref": "TODO: verify"
+   },
+   "sources": [],
+   "keywords": [
+    "somvar vrat",
+    "shiv vrat"
+   ],
+   "from": {
+    "source": "viral-radar 2027-01-02",
+    "refs": [
+     "https://www.youtube.com/watch?v=iTTLDO79zyA"
+    ],
+    "added": "2027-01-02"
+   },
+   "status": "idea"
   }
  ]
 }
